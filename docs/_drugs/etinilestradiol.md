@@ -57,7 +57,7 @@ pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para norgestimate and ethinyl estradiol (combinación que contiene Etinilestradiol) (traducción no oficial): «Si bien la combinación de etinilestradiol y norgestimato aumenta la globulina fijadora de hormonas sexuales (SHBG) y disminuye la testosterona libre, no se ha establecido la relación entre estos cambios y una disminución de la gravedad del acné facial en mujeres por lo demás sanas que presentan esta afección cutánea.» Texto original en inglés: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), versión del 2026-10-12; consultado el 2026-12-01). Etinilestradiol es un estrógeno sintético ampliamente usado en combinaciones anticonceptivas, y no hay un vínculo mecanístico demostrado con esta nueva indicación.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Etinilestradiol es (traducción no oficial): «Agonista del receptor de estrógenos alfa». Texto original en inglés: "Estrogen receptor alpha agonist" ([ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691), CC BY-SA 3.0; consultado el 2026-12-01). Etinilestradiol es un estrógeno sintético ampliamente usado en combinaciones anticonceptivas, y no hay un vínculo mecanístico demostrado con esta nueva indicación.
 
 Un vínculo indirecto posible, aunque especulativo, es que los estrógenos pueden modificar los niveles circulantes de oligoelementos, por ejemplo a través de la síntesis hepática de proteínas transportadoras como la ceruloplasmina y la albúmina. Ningún dato aportado respalda esta hipótesis.
 
@@ -116,12 +116,12 @@ La predicción se apoya solo en el puntaje del modelo, sin ensayos clínicos ni 
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «al menos 20, todas vigentes» → recogida parcial; cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
-| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-12-01; versión anterior conservada en el registro) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
 
 <!-- review:end log -->
 
