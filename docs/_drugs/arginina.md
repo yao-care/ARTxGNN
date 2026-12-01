@@ -39,7 +39,13 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-La arginina es un aminoácido que sirve de sustrato a la óxido nítrico sintasa (NOS), y en Argentina cuenta con una autorización vigente. El modelo TxGNN predice que podría ser útil para **Gastroparesia (gastroparesis (disease))**. Hasta ahora no hay **ensayos clínicos** registrados y la evidencia son **9 publicaciones**, casi todas preclínicas o indirectas.
+La arginina es un aminoácido que sirve de sustrato a la óxido nítrico sintasa (NOS), y en Argentina tiene un producto en los datos del listado de medicamentos de PAMI (las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado). El modelo TxGNN predice que podría ser útil para **Gastroparesia (gastroparesis (disease))**. Hasta ahora no hay **ensayos clínicos** registrados y la evidencia son **9 publicaciones**, casi todas preclínicas o indirectas.
+
+<!-- review:begin ar-lic-20261201s-arginina-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «y en Argentina cuenta con una autorización vigente.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-arginina-1 -->
 
 ---
 
@@ -91,7 +97,13 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ## Información de Mercado en Argentina
 
-La autorización registrada está vigente. Los datos locales no registran el texto de la indicación aprobada.
+El estado actual del producto está en el resumen rápido y en la tabla de esta sección. Los datos locales no registran el texto de la indicación aprobada.
+
+<!-- review:begin ar-lic-20261201s-arginina-2 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «La autorización registrada está vigente.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-arginina-2 -->
 
 <!-- licenses:begin -->
 
@@ -124,6 +136,20 @@ No hay ensayos clínicos y la literatura es casi toda preclínica o indirecta. S
 - Estudios clínicos, aunque sean exploratorios, que evalúen la arginina en pacientes con gastroparesia.
 - Análisis de compatibilidad entre la vía de administración del producto local y la necesaria para esta indicación.
 - Aclarar si el efecto de la arginina sobre el vaciamiento gástrico difiere según la región (fundus frente a píloro).
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «una autorización vigente» → un producto en los datos de PAMI; estado en el resumen rápido | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | «la autorización está vigente» → estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -117,13 +117,19 @@ La tabla muestra 5 de los 6 productos de este medicamento en los datos (listado 
 
 <!-- licenses:end -->
 
-Existe una sexta autorización vigente (15430, TANVIMIL GINSENG, cápsulas x 30). Todos los productos son asociaciones de ginseng con vitaminas, minerales u otros componentes.
+Entre los productos de estos datos figura también TANVIMIL GINSENG, cápsulas x 30 (15430); las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. Todos los productos son asociaciones de ginseng con vitaminas, minerales u otros componentes.
 
 <!-- review:begin ar-lic-20261124-ginseng-2 -->
 
 > **Corrección de verificación (2026-11-24)**: Texto original: «Las 6 autorizaciones son de producto único y están vigentes.» Corregido: según los datos (listado de medicamentos de PAMI), todos los productos (TANVIMIL GINSENG, MARATHON, TOTAL MAGNESIANO GINSENG) son asociaciones de ginseng con vitaminas, minerales u otros componentes; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades).
 
 <!-- review:end ar-lic-20261124-ginseng-2 -->
+
+<!-- review:begin ar-lic-20261201s-ginseng-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Existe una sexta autorización vigente (15430, TANVIMIL GINSENG, cápsulas x 30).» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-ginseng-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -156,6 +162,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-24 | «de producto único» → asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-11-24 | «de producto único» → asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | «sexta vigente» → TANVIMIL GINSENG cápsulas también en los datos; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

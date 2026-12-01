@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Camylofin es un antiespasmódico comercializado en Argentina bajo el nombre APASMO; la licencia de ANMAT no registra el texto de su indicación aprobada.
+Camylofin es un antiespasmódico; en los datos del listado de medicamentos de PAMI su producto es APASMO, y estos datos no incluyen el texto de su indicación aprobada (las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado).
 El modelo TxGNN predice que podría ser efectivo para **insomnio**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: se trata solo de una predicción computacional.
+
+<!-- review:begin ar-lic-20261201s-camylofin-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Camylofin es un antiespasmódico comercializado en Argentina bajo el nombre APASMO; la licencia de ANMAT no registra el texto de su indicación aprobada.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-camylofin-1 -->
 
 ## Resumen Rápido
 
@@ -92,6 +98,19 @@ La predicción se basa solo en un puntaje alto de TxGNN (nivel L5), sin ensayos 
 - Realizar una búsqueda de literatura y ensayos clínicos sobre camylofin e insomnio
 - Evaluar la compatibilidad de la vía de administración (actualmente presentación en gotas orales)
 - Generar evidencia preclínica o mecanística que respalde el vínculo con el insomnio
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado como APASMO» → producto APASMO en los datos de PAMI; estado en el resumen rápido | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

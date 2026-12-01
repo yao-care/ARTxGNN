@@ -85,7 +85,13 @@ Ninguna de las publicaciones estudia directamente el itraconazol en neumocistosi
 
 ## Información de Mercado en Argentina
 
-El itraconazol está comercializado en Argentina con 20 autorizaciones vigentes, todas de productos de un solo principio activo. Principales presentaciones:
+Los productos de itraconazol de estos datos son de un solo principio activo; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. Principales presentaciones:
+
+<!-- review:begin ar-lic-20261201s-itraconazol-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «El itraconazol está comercializado en Argentina con 20 autorizaciones vigentes, todas de productos de un solo principio activo.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-itraconazol-1 -->
 
 <!-- licenses:begin -->
 
@@ -117,6 +123,19 @@ No hay ensayos clínicos ni estudios que evalúen directamente el itraconazol en
 - Datos del mecanismo de acción que justifiquen una vía alternativa a la inhibición de CYP51
 - Información de seguridad del prospecto de ANMAT (advertencias, contraindicaciones e interacciones)
 - Comparación con trimetoprima-sulfametoxazol, pentamidina, atovacuona y dapsona antes de considerar cualquier ensayo clínico
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializado, 20 vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

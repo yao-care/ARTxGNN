@@ -73,7 +73,13 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en Argentina
 
-Hay 6 autorizaciones de productos de un solo principio activo. Todas están vigentes. Se listan 5:
+Los productos de estos datos son de un solo principio activo; las cifras actualizadas y el estado de cada autorización están en el resumen rápido y en la tabla de esta sección. Se listan 5:
+
+<!-- review:begin ar-lic-20261201s-biperideno-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Hay 6 autorizaciones de productos de un solo principio activo. Todas están vigentes.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-biperideno-1 -->
 
 <!-- licenses:begin -->
 
@@ -105,6 +111,19 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos cl
 - Obtener datos detallados del mecanismo de acción (por ejemplo, desde DrugBank).
 - Reunir estudios preclínicos o series de casos que evalúen el biperideno en esta enfermedad.
 - Valorar el beneficio sintomático frente a los efectos adversos cognitivos y anticolinérgicos en la población afectada.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «6 autorizaciones, todas vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -40,9 +40,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **8**
 
 ## Resumen en Una Frase
 
-La fludrocortisona es un mineralocorticoide con cierta actividad glucocorticoide, comercializado en Argentina como LONIKAN; la licencia de ANMAT no incluye el texto de la indicación aprobada.
+La fludrocortisona es un mineralocorticoide con cierta actividad glucocorticoide; en los datos del listado de medicamentos de PAMI su producto es LONIKAN, y estos datos no incluyen el texto de la indicación aprobada (las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado).
 El modelo TxGNN predice como primera posición el **linfoma cutáneo primario de células T** (sin evidencia alguna), y la predicción con mayor respaldo documental es **enfermedad ocular**, con **0 ensayos clínicos** y **20 publicaciones** (indirectas en su mayoría).
 La evidencia es débil: solo hay un estudio preclínico y un estudio de fase 1B de seguridad en atrofia geográfica.
+
+<!-- review:begin ar-lic-20261201s-fludrocortisone-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «La fludrocortisona es un mineralocorticoide con cierta actividad glucocorticoide, comercializado en Argentina como LONIKAN; la licencia de ANMAT no incluye el texto de la indicación aprobada.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-fludrocortisone-1 -->
 
 ## Resumen Rápido
 
@@ -116,19 +122,27 @@ Para advertencias y contraindicaciones, consultar el prospecto.
 - Obtener y analizar el prospecto de ANMAT (advertencias y contraindicaciones), una brecha de datos bloqueante para el cribado de seguridad.
 - Completar los datos del mecanismo de acción.
 - Confirmar la indicación original aprobada de LONIKAN.
-- Evaluar la compatibilidad de vías de administración (la vía intravítrea no corresponde a la forma oral comercializada).
+- Evaluar la compatibilidad de vías de administración (la vía intravítrea no corresponde a la forma oral del producto de estos datos).
 - Para enfermedad ocular, ensayos de eficacia (fase 2) en atrofia geográfica u otras patologías retinianas específicas, y revisión de la relevancia de la literatura recuperada, ya que gran parte es indirecta.
 - Para las demás predicciones (linfoma cutáneo, quistes, exostosis), no se recomienda inversión adicional salvo que surja evidencia biológica nueva.
+
+<!-- review:begin ar-lic-20261201s-fludrocortisone-2 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Evaluar la compatibilidad de vías de administración (la vía intravítrea no corresponde a la forma oral comercializada).» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-fludrocortisone-2 -->
 
 <!-- review:begin log -->
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: fludrocortisone acetate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=933e28ef-05e8-419e-a786-21eab67f33a2) |
+| 2026-12-01 | «comercializado como LONIKAN» → LONIKAN en los datos de PAMI; estado en el resumen rápido | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | «forma oral comercializada» → forma oral del producto de estos datos (recomendación intacta) | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

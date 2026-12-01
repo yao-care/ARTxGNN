@@ -39,7 +39,13 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Nandrolona (decanoato de nandrolona, comercializada en Argentina como DECA-DURABOLIN) es un esteroide anabólico-androgénico; la licencia de ANMAT disponible no incluye un texto de indicación aprobada. El modelo TxGNN predice que podría ser efectiva para la **enfermedad fibroquística de la mama**, pero la evidencia es muy limitada: **0 ensayos clínicos** y **1 publicación** de 1964 que respaldan esta dirección.
+Nandrolona (decanoato de nandrolona; en los datos del listado de medicamentos de PAMI, DECA-DURABOLIN) es un esteroide anabólico-androgénico; estos datos no incluyen un texto de indicación aprobada (las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado). El modelo TxGNN predice que podría ser efectiva para la **enfermedad fibroquística de la mama**, pero la evidencia es muy limitada: **0 ensayos clínicos** y **1 publicación** de 1964 que respaldan esta dirección.
+
+<!-- review:begin ar-lic-20261201s-nandrolone-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Nandrolona (decanoato de nandrolona, comercializada en Argentina como DECA-DURABOLIN) es un esteroide anabólico-androgénico; la licencia de ANMAT disponible no incluye un texto de indicación aprobada.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-nandrolone-1 -->
 
 ---
 
@@ -132,6 +138,19 @@ La predicción tiene un puntaje alto del modelo, pero la única evidencia es un 
 - Realizar una búsqueda sistemática de literatura moderna y de ensayos clínicos sobre andrógenos en patología mamaria benigna.
 - Comparar con las alternativas terapéuticas actuales para la enfermedad fibroquística de la mama y evaluar la relación beneficio-riesgo.
 - Explorar por separado la osteodistrofia renal como pregunta de investigación (efectos óseos y sobre la anemia en pacientes en diálisis), con evaluación de seguridad cardiovascular y hepática.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializada como DECA-DURABOLIN» → DECA-DURABOLIN en los datos de PAMI; estado en el resumen rápido | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

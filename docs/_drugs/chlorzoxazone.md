@@ -98,7 +98,13 @@ La tabla muestra 5 de los 7 productos de este medicamento en los datos (listado 
 
 <!-- licenses:end -->
 
-Hay 7 autorizaciones vigentes en total (6 de Pfizer y 1 de Siegfried, Flexina 600); se muestran las 5 principales.
+Los productos de estos datos son de Pfizer (IBUPIRAC FLEX) y de Siegfried (FLEXINA 600); las cifras actualizadas y el estado de cada autorización están en el resumen rápido y en la tabla de esta sección.
+
+<!-- review:begin ar-lic-20261201s-chlorzoxazone-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Hay 7 autorizaciones vigentes en total (6 de Pfizer y 1 de Siegfried, Flexina 600); se muestran las 5 principales.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-chlorzoxazone-1 -->
 
 ---
 
@@ -127,6 +133,19 @@ La predicción para migraña se apoya solo en el puntaje computacional de TxGNN 
 - Realizar estudios preclínicos en modelos de migraña y una revisión sistemática dirigida.
 - Evaluar la seguridad hepática en la población con migraña antes de considerar ensayos clínicos.
 - Otras predicciones del modelo (p. ej., artritis reumatoide, nivel L4) solo respaldarían un uso sintomático complementario del dolor; el resto carece de evidencia (L5).
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «7 vigentes (6 Pfizer, 1 Siegfried)» → titulares Pfizer y Siegfried; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

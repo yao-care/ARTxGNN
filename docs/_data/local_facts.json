@@ -21,11 +21,11 @@
   "items_current": 1409
  },
  "reviews": {
-  "records": 349,
-  "pages": 260,
-  "public_pages_with_records": 254,
+  "records": 457,
+  "pages": 294,
+  "public_pages_with_records": 288,
   "by_action": {
-   "correct": 124,
+   "correct": 232,
    "mechanism": 225
   }
  },
@@ -40,7 +40,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "Hipertricosis universal congénita tipo Ambras"
   },
   {
@@ -58,7 +58,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 0,
+   "r": 1,
    "i": "Neumocistosis"
   },
   {
@@ -135,8 +135,35 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 5,
+   "r": 6,
    "i": "queratoconjuntivitis epitelial punteada"
+  },
+  {
+   "t": "Cetirizina",
+   "u": "/drugs/cetirizina/",
+   "l": "L5",
+   "lt": 18,
+   "lv": 18,
+   "r": 4,
+   "i": "enfermedad de la cavidad nasal"
+  },
+  {
+   "t": "Ciclosporina",
+   "u": "/drugs/ciclosporina/",
+   "l": "L5",
+   "lt": 4,
+   "lv": 4,
+   "r": 4,
+   "i": "enfermedad granulomatosa crónica autosómica recesiva"
+  },
+  {
+   "t": "Acetazolamida",
+   "u": "/drugs/acetazolamida/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 3,
+   "i": "hipertermia maligna inducida por ejercicio"
   },
   {
    "t": "Beclometasona",
@@ -148,40 +175,13 @@
    "i": "Eccema atópico"
   },
   {
-   "t": "Cetirizina",
-   "u": "/drugs/cetirizina/",
+   "t": "Benznidazol",
+   "u": "/drugs/benznidazol/",
    "l": "L5",
-   "lt": 18,
-   "lv": 18,
+   "lt": 2,
+   "lv": 2,
    "r": 3,
-   "i": "enfermedad de la cavidad nasal"
-  },
-  {
-   "t": "Ciclosporina",
-   "u": "/drugs/ciclosporina/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 4,
-   "r": 3,
-   "i": "enfermedad granulomatosa crónica autosómica recesiva"
-  },
-  {
-   "t": "Idebenone",
-   "u": "/drugs/idebenone/",
-   "l": "L5",
-   "lt": 8,
-   "lv": 8,
-   "r": 3,
-   "i": "porfiria hepática"
-  },
-  {
-   "t": "Meloxicam",
-   "u": "/drugs/meloxicam/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 3,
-   "i": "Displasia acromesomélica tipo Hunter-Thompson"
+   "i": "analbuminemia congénita"
   }
  ],
  "example": {
@@ -195,198 +195,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Pridinol",
-   "u": "/drugs/pridinol/",
-   "s": "«20 autorizaciones … un solo registro» → mayoría asociaciones, sin cifra",
-   "d": "2026-11-25"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Metformina",
-   "u": "/drugs/metformina/",
-   "s": "«las 20 listadas» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "«comercializado, las 5 vigentes» → cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Meloxicam",
-   "u": "/drugs/meloxicam/",
-   "s": "«20 autorizaciones» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "«las cuatro vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "s": "«5 de las 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Vancomicina",
+   "u": "/drugs/vancomicina/",
+   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Hidrocortisona",
-   "u": "/drugs/hidrocortisona/",
-   "s": "«Se listan 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Trimetoprima",
+   "u": "/drugs/trimetoprima/",
+   "s": "«17 vigentes» → productos en los datos de PAMI; cifras en el resumen rápido",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ezetimibe",
-   "u": "/drugs/ezetimibe/",
-   "s": "«se muestran 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Trifluoperazina",
+   "u": "/drugs/trifluoperazina/",
+   "s": "«comercialización vigente» → producto en los datos de PAMI",
+   "d": "2026-12-01"
   },
   {
-   "t": "Etoricoxib",
-   "u": "/drugs/etoricoxib/",
-   "s": "«20 autorizaciones» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "«todas vigentes (8 de 8)» → cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clobetasol",
-   "u": "/drugs/clobetasol/",
-   "s": "«5 de las 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Tobramicina",
+   "u": "/drugs/tobramicina/",
+   "s": "eliminado: «Todas las autorizaciones listadas están vigentes.»",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clindamicina",
-   "u": "/drugs/clindamicina/",
-   "s": "«las 20 listadas» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Thioridazine",
+   "u": "/drugs/thioridazine/",
+   "s": "«las tres vigentes» → Siegfried, monofármaco; estado en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zolpidem",
-   "u": "/drugs/zolpidem/",
-   "s": "Número de autorizaciones eliminado",
-   "d": "2026-11-25"
+   "t": "Sotalol",
+   "u": "/drugs/sotalol/",
+   "s": "«las dos vigentes» → principio activo único; estado en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Terazosin",
-   "u": "/drugs/terazosin/",
-   "s": "«(18)» eliminado",
-   "d": "2026-11-25"
+   "t": "Simvastatin",
+   "u": "/drugs/simvastatin/",
+   "s": "eliminado: «Todas las listadas están vigentes.»",
+   "d": "2026-12-01"
   },
   {
-   "t": "Prednisolona",
-   "u": "/drugs/prednisolona/",
-   "s": "«nueve» eliminado",
-   "d": "2026-11-25"
+   "t": "Rotigotina",
+   "u": "/drugs/rotigotina/",
+   "s": "«las 4 vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenazopyridine",
-   "u": "/drugs/phenazopyridine/",
-   "s": "Se añade CISTALGINA",
-   "d": "2026-11-25"
+   "t": "Rasagilina",
+   "u": "/drugs/rasagilina/",
+   "s": "«las cinco vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxibutinina",
-   "u": "/drugs/oxibutinina/",
-   "s": "Número de autorizaciones eliminado",
-   "d": "2026-11-25"
+   "t": "Ramipril",
+   "u": "/drugs/ramipril/",
+   "s": "«las 9 vigentes» → cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Orlistat",
-   "u": "/drugs/orlistat/",
-   "s": "«5 de las 15» → todas",
-   "d": "2026-11-25"
+   "t": "Quetiapina",
+   "u": "/drugs/quetiapina/",
+   "s": "«al menos 20, todas vigentes» → monofármaco; recogida parcial; cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Modafinil",
-   "u": "/drugs/modafinil/",
-   "s": "Número de autorizaciones y «las otras dos» eliminados",
-   "d": "2026-11-25"
+   "t": "Prasugrel",
+   "u": "/drugs/prasugrel/",
+   "s": "«las 8 vigentes» → cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Midazolam",
-   "u": "/drugs/midazolam/",
-   "s": "«Las cinco … Soubeiran Chobet» → todas; se añade Siegfried",
-   "d": "2026-11-25"
+   "t": "Podofilox",
+   "u": "/drugs/podofilox/",
+   "s": "«comercializado como solución tópica» → solución tópica (PODOXIN) en los datos de PAMI",
+   "d": "2026-12-01"
   },
   {
-   "t": "Metilfenidato",
-   "u": "/drugs/metilfenidato/",
-   "s": "«5 de las 17» eliminado",
-   "d": "2026-11-25"
+   "t": "Pioglitazona",
+   "u": "/drugs/pioglitazona/",
+   "s": "«comercializado, las 12 vigentes» → monofármaco o con metformina; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Lactulose",
-   "u": "/drugs/lactulose/",
-   "s": "«(6 de 6)» eliminado",
-   "d": "2026-11-25"
+   "t": "Perindopril",
+   "u": "/drugs/perindopril/",
+   "s": "«5 de las 13 vigentes, Servier» → titular Servier; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Labetalol",
-   "u": "/drugs/labetalol/",
-   "s": "«Las cuatro» → todas",
-   "d": "2026-11-25"
+   "t": "Paroxetina",
+   "u": "/drugs/paroxetina/",
+   "s": "«al menos 20, todas vigentes» → recogida parcial; cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Imiquimod",
-   "u": "/drugs/imiquimod/",
-   "s": "Número de autorizaciones eliminado",
-   "d": "2026-11-25"
+   "t": "Oxymetazoline",
+   "u": "/drugs/oxymetazoline/",
+   "s": "«se comercializa como spray nasal» → OXILER D en los datos de PAMI",
+   "d": "2026-12-01"
   },
   {
-   "t": "Idebenone",
-   "u": "/drugs/idebenone/",
-   "s": "Se añade GENICERAL",
-   "d": "2026-11-25"
+   "t": "Oxcarbazepina",
+   "u": "/drugs/oxcarbazepina/",
+   "s": "«13 vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Fluorouracil",
-   "u": "/drugs/fluorouracil/",
-   "s": "«la única presentación … una crema» → crema y ungüento",
-   "d": "2026-11-25"
+   "t": "Olmesartan",
+   "u": "/drugs/olmesartan/",
+   "s": "«7 vigentes; las otras dos» → OLMETEC D también en los datos; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Flecainida",
-   "u": "/drugs/flecainida/",
-   "s": "«Las dos» → todas",
-   "d": "2026-11-25"
+   "t": "Olanzapina",
+   "u": "/drugs/olanzapina/",
+   "s": "«al menos 20, todas vigentes» → monofármaco; recogida parcial; cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Pridinol",
-   "u": "/drugs/pridinol/",
-   "s": "«20 autorizaciones … un solo registro» → mayoría asociaciones, sin cifra",
-   "d": "2026-11-25"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Metformina",
-   "u": "/drugs/metformina/",
-   "s": "«las 20 listadas» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "«comercializado, las 5 vigentes» → cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Meloxicam",
-   "u": "/drugs/meloxicam/",
-   "s": "«20 autorizaciones» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "«las cuatro vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "s": "«5 de las 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Vancomicina",
+   "u": "/drugs/vancomicina/",
+   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Hidrocortisona",
-   "u": "/drugs/hidrocortisona/",
-   "s": "«Se listan 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Trimetoprima",
+   "u": "/drugs/trimetoprima/",
+   "s": "«17 vigentes» → productos en los datos de PAMI; cifras en el resumen rápido",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ezetimibe",
-   "u": "/drugs/ezetimibe/",
-   "s": "«se muestran 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Trifluoperazina",
+   "u": "/drugs/trifluoperazina/",
+   "s": "«comercialización vigente» → producto en los datos de PAMI",
+   "d": "2026-12-01"
   },
   {
-   "t": "Etoricoxib",
-   "u": "/drugs/etoricoxib/",
-   "s": "«20 autorizaciones» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "«todas vigentes (8 de 8)» → cifras y estado en el resumen rápido y la tabla",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clobetasol",
-   "u": "/drugs/clobetasol/",
-   "s": "«5 de las 20» → sin cifra",
-   "d": "2026-11-25"
+   "t": "Tobramicina",
+   "u": "/drugs/tobramicina/",
+   "s": "eliminado: «Todas las autorizaciones listadas están vigentes.»",
+   "d": "2026-12-01"
   }
  ],
  "files": {

@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Clobetasona (comercializada en Argentina como EUMOVATE) es un corticosteroide tópico de potencia baja a moderada, utilizado en afecciones dermatológicas; la autorización de ANMAT consultada no detalla el texto de la indicación aprobada.
+Clobetasona (en los datos del listado de medicamentos de PAMI, EUMOVATE) es un corticosteroide tópico de potencia baja a moderada, utilizado en afecciones dermatológicas; estos datos no detallan el texto de la indicación aprobada (las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado).
 El modelo TxGNN predice que podría ser efectivo para el **linfoma cutáneo primario de células T**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección. Se trata de una predicción computacional con apoyo solo indirecto, basado en el efecto de clase de los corticosteroides.
+
+<!-- review:begin ar-lic-20261201s-clobetasone-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Clobetasona (comercializada en Argentina como EUMOVATE) es un corticosteroide tópico de potencia baja a moderada, utilizado en afecciones dermatológicas; la autorización de ANMAT consultada no detalla el texto de la indicación aprobada.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-clobetasone-1 -->
 
 ---
 
@@ -127,6 +133,19 @@ No existen ensayos clínicos ni literatura que respalden clobetasona en linfoma 
 - Revisar sistemáticamente la literatura sobre corticosteroides tópicos en micosis fungoide en estadio temprano y comparar la potencia de clobetasona con la de agentes de mayor potencia.
 - Evaluar la compatibilidad de vía de administración y formulación (la presentación local es una crema tópica).
 - Si se avanza, considerar estudios preclínicos o exploratorios en lesiones cutáneas tempranas antes de cualquier ensayo clínico.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercializada como EUMOVATE» → EUMOVATE en los datos de PAMI; estado en el resumen rápido | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

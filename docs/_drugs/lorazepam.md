@@ -71,7 +71,7 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en Argentina
 
-Se registran al menos 20 autorizaciones vigentes de producto de un solo principio activo (la lista puede ser parcial). Ninguna está cancelada ni sin comercializar según los datos disponibles. Principales autorizaciones:
+Se registran al menos 20 autorizaciones vigentes de producto de un solo principio activo (la lista puede ser parcial). Principales autorizaciones:
 
 <!-- licenses:begin -->
 
@@ -86,6 +86,12 @@ Se registran al menos 20 autorizaciones vigentes de producto de un solo principi
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lic-20261201s-lorazepam-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Ninguna está cancelada ni sin comercializar según los datos disponibles.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-lorazepam-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -109,6 +115,19 @@ La predicción se apoya únicamente en el puntaje del modelo (0,9987), sin ensay
 - Estudios preclínicos o clínicos que evalúen directamente esta enfermedad.
 - Revisión de advertencias y contraindicaciones del prospecto de ANMAT.
 - Definir si el posible uso sería antineoplásico o solo de apoyo sintomático, y evaluar la compatibilidad de vías de administración.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | eliminado: «Ninguna está cancelada ni sin comercializar…» | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

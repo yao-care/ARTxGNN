@@ -38,7 +38,13 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Glucagón es un péptido derivado del proglucagón que se comercializa en Argentina. El modelo TxGNN predice que podría ser útil para el **síndrome del intestino irritable (irritable bowel syndrome)**, pero ningún estudio evaluó el glucagón en esta enfermedad: los **2 ensayos clínicos** y las publicaciones disponibles se refieren a GLP-1 y sus análogos, que son fármacos distintos. Por eso el nivel de evidencia es L5.
+Glucagón es un péptido derivado del proglucagón; en los datos del listado de medicamentos de PAMI su producto es GLUCAGEN HYPOKIT. El modelo TxGNN predice que podría ser útil para el **síndrome del intestino irritable (irritable bowel syndrome)**, pero ningún estudio evaluó el glucagón en esta enfermedad: los **2 ensayos clínicos** y las publicaciones disponibles se refieren a GLP-1 y sus análogos, que son fármacos distintos. Por eso el nivel de evidencia es L5.
+
+<!-- review:begin ar-lic-20261201s-glucagon-2 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Glucagón es un péptido derivado del proglucagón que se comercializa en Argentina.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-glucagon-2 -->
 
 ## Resumen Rápido
 
@@ -93,7 +99,13 @@ La tabla muestra el único producto de este medicamento en los datos (listado de
 
 <!-- licenses:end -->
 
-El producto figura como vigente (1 autorización válida, ninguna cancelada).
+El estado actual del producto está en el resumen rápido y en la tabla de esta sección.
+
+<!-- review:begin ar-lic-20261201s-glucagon-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «El producto figura como vigente (1 autorización válida, ninguna cancelada).» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-glucagon-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -118,11 +130,13 @@ Ningún estudio evaluó el glucagón en el síndrome del intestino irritable; la
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
+| 2026-12-01 | «vigente, 1 válida, ninguna cancelada» → estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | «se comercializa en Argentina» → GLUCAGEN HYPOKIT en los datos de PAMI | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

@@ -94,7 +94,13 @@ La tabla muestra 5 de los 10 productos de este medicamento en los datos (listado
 
 <!-- licenses:end -->
 
-Se muestran las 5 principales; existen otras 5 autorizaciones vigentes (AVELOX x 7, MOXIDROP, MOFLAG, VIGADEXA y MOFLAG D).
+Se muestran las 5 principales; entre los productos de estos datos figuran también AVELOX x 7, MOXIDROP, MOFLAG, VIGADEXA y MOFLAG D (las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección).
+
+<!-- review:begin ar-lic-20261201s-moxifloxacina-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «existen otras 5 autorizaciones vigentes (AVELOX x 7, MOXIDROP, MOFLAG, VIGADEXA y MOFLAG D).» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-moxifloxacina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,6 +129,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
 | 2026-11-24 | «de un solo principio activo» → VIGADEXA y MOFLAG D son asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | «otras 5 vigentes» → otros productos de los datos; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

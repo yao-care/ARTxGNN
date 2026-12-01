@@ -96,7 +96,13 @@ La tabla muestra los 2 productos de este medicamento en los datos (listado de me
 
 <!-- licenses:end -->
 
-Ambas autorizaciones son de monofármaco, vigentes, y su titular es Pfizer.
+Los productos de estos datos son de monofármaco y su titular es Pfizer; el estado de cada uno está en la tabla de esta sección.
+
+<!-- review:begin ar-lic-20261201s-aniracetam-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Ambas autorizaciones son de monofármaco, vigentes, y su titular es Pfizer.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-aniracetam-1 -->
 
 ---
 
@@ -121,6 +127,19 @@ La predicción de TxGNN es alta, pero la evidencia real se limita a un informe c
 - Evaluar la plausibilidad mecanística entre la modulación AMPA y los circuitos del sueño
 - Buscar o diseñar estudios controlados que evalúen aniracetam solo (no en combinación) en insomnio
 - Evaluar la compatibilidad de vías de administración y la similitud con la indicación original una vez esta última esté definida
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «ambas vigentes, Pfizer» → monofármaco, Pfizer; estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

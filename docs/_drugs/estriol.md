@@ -91,7 +91,13 @@ La tabla muestra 5 de los 6 productos de este medicamento en los datos (listado 
 
 <!-- licenses:end -->
 
-Existe además una sexta autorización vigente (8412, ORGESTRIOL, óvulos x 10, Aspen Pharma). Las seis autorizaciones son de monofármaco y están vigentes.
+Entre los productos de estos datos figura también ORGESTRIOL óvulos x 10 (8412, Aspen Pharma). Los productos son de monofármaco; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección.
+
+<!-- review:begin ar-lic-20261201s-estriol-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Existe además una sexta autorización vigente (8412, ORGESTRIOL, óvulos x 10, Aspen Pharma). Las seis autorizaciones son de monofármaco y están vigentes.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-estriol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -112,6 +118,19 @@ La predicción del modelo es alta (0.9918) y el mecanismo es plausible. Sin emba
 - Realizar una revisión de la literatura centrada en desenlaces clínicos (retorno de la menstruación, ovulación, densidad ósea) en AHF.
 - Definir la compatibilidad de vías de administración: las formas locales son cremas y óvulos vaginales, y la hipótesis de AHF supone una acción neuroendocrina sistémica.
 - Diseñar un estudio clínico controlado en AHF con dosis bajas, si se decide avanzar.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «sexta vigente; las seis vigentes» → ORGESTRIOL óvulos también en los datos; monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

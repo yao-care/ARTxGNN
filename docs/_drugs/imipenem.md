@@ -80,11 +80,11 @@ La tabla muestra el único producto de este medicamento en los datos (listado de
 
 <!-- licenses:end -->
 
-El estado de mercado en Argentina es comercializado; el producto (IMIPENEM FABRA, fabricante: Fabra) es una asociación de imipenem con cilastatina.
+El producto de estos datos (IMIPENEM FABRA, fabricante: Fabra) es una asociación de imipenem con cilastatina; su estado actual está en el resumen rápido y en la tabla de esta sección.
 
 <!-- review:begin ar-lic-20261124-imipenem-1 -->
 
-> **Corrección de verificación (2026-11-24)**: Texto original: «El estado de mercado en Argentina es comercializado, con una autorización vigente de un producto de un solo principio activo (fabricante: Fabra).» Corregido: según los datos (listado de medicamentos de PAMI), IMIPENEM FABRA es una asociación de imipenem con cilastatina; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades).
+> **Corrección de verificación (2026-12-01)**: Texto original: «El estado de mercado en Argentina es comercializado, con una autorización vigente de un producto de un solo principio activo (fabricante: Fabra).» Corregido: según los datos (listado de medicamentos de PAMI), IMIPENEM FABRA es una asociación de imipenem con cilastatina; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. Actualizado el 2026-12-01: se quitaron las cifras y los estados fijos de los productos; la situación actual está en el resumen rápido y en la tabla de la información de mercado. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades).
 
 <!-- review:end ar-lic-20261124-imipenem-1 -->
 
@@ -119,7 +119,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; versión anterior conservada en el registro) | [ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708) |
-| 2026-11-24 | «de un solo principio activo» → asociación con cilastatina | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | «de un solo principio activo» → asociación con cilastatina | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 
 <!-- review:end log -->
 

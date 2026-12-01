@@ -104,7 +104,13 @@ La tabla muestra los 3 productos de este medicamento en los datos (listado de me
 
 <!-- licenses:end -->
 
-Las tres autorizaciones corresponden al fabricante Siegfried, son de un solo principio activo y están vigentes.
+Los productos de estos datos corresponden al fabricante Siegfried y son de un solo principio activo; el estado de cada uno está en la tabla de esta sección.
+
+<!-- review:begin ar-lic-20261201s-thioridazine-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Las tres autorizaciones corresponden al fabricante Siegfried, son de un solo principio activo y están vigentes.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-thioridazine-1 -->
 
 ---
 
@@ -136,6 +142,19 @@ La predicción se apoya sobre todo en el puntaje del modelo y en un mecanismo pl
 ### Nota sobre otras indicaciones predichas
 
 Las demás indicaciones predichas también quedan en **Hold**: síndrome de Tourette (L4), tricotilomanía (L5), síndrome nefrogénico de antidiuresis inapropiada (L5, probable artefacto de la red), trastorno afectivo mayor (L3), trastorno bipolar (L4), trastorno obsesivo-compulsivo (L4), TDAH (L3) y trastornos de personalidad esquizoide y esquizotípico (L4). Ninguna cuenta con ensayos clínicos que respalden la eficacia; el único ensayo recuperado (NCT02582736, para trastorno bipolar) es un estudio de cohorte retrospectivo sobre seguridad metabólica de antipsicóticos atípicos y no evalúa la eficacia de la tioridazina.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «las tres vigentes» → Siegfried, monofármaco; estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

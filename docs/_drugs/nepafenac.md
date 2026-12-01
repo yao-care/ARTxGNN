@@ -38,7 +38,13 @@ Nivel de evidencia: **L1** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Nepafenac es un antiinflamatorio no esteroideo (AINE) de uso tópico oftálmico, comercializado en Argentina como NEVANAC en colirio al 0,1 %. El modelo TxGNN predice que podría ser efectivo para **enfermedad ocular** (una categoría muy amplia), con **40 ensayos clínicos** y **20 publicaciones** registrados. Cabe señalar que esta categoría se solapa en gran medida con su uso ya conocido, por lo que no constituye un reposicionamiento en sentido estricto.
+Nepafenac es un antiinflamatorio no esteroideo (AINE) de uso tópico oftálmico; en los datos del listado de medicamentos de PAMI su producto es NEVANAC en colirio al 0,1 %. El modelo TxGNN predice que podría ser efectivo para **enfermedad ocular** (una categoría muy amplia), con **40 ensayos clínicos** y **20 publicaciones** registrados. Cabe señalar que esta categoría se solapa en gran medida con su uso ya conocido, por lo que no constituye un reposicionamiento en sentido estricto.
+
+<!-- review:begin ar-lic-20261201s-nepafenac-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Nepafenac es un antiinflamatorio no esteroideo (AINE) de uso tópico oftálmico, comercializado en Argentina como NEVANAC en colirio al 0,1 %.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-nepafenac-1 -->
 
 ---
 
@@ -60,7 +66,13 @@ Nepafenac es un antiinflamatorio no esteroideo (AINE) de uso tópico oftálmico,
 
 Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Nepafenac (traducción no oficial): «Después de la administración ocular tópica, el nepafenaco penetra en la córnea y es convertido por las hidrolasas del tejido ocular en amfenaco, un AINE. Se cree que el nepafenaco y el amfenaco inhiben la acción de la prostaglandina H sintasa (ciclooxigenasa), una enzima necesaria para la producción de prostaglandinas.» Texto original en inglés: "After topical ocular dosing, nepafenac penetrates the cornea and is converted by ocular tissue hydrolases to amfenac, a NSAID. Nepafenac and amfenac are thought to inhibit the action of prostaglandin H synthase (cyclooxygenase), an enzyme required for prostaglandin production." ([DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547), versión del 2026-04-01; consultado el 2026-11-19). Según la información compilada, nepafenac es un profármaco que los tejidos oculares convierten, mediante hidrolasas, en amfenac, un inhibidor de COX-1 y COX-2. Al reducirse la síntesis de prostaglandinas, disminuyen la inflamación ocular, el dolor y la ruptura de la barrera hematorretiniana.
 
-Este mecanismo concuerda con su uso comercializado en la inflamación y el dolor posteriores a la cirugía de catarata, y con la evidencia de penetración al segmento posterior del ojo. Por ello, la predicción de "enfermedad ocular" es coherente, pero tan general que coincide en buena medida con el uso oftálmico ya establecido. Las subindicaciones específicas (por ejemplo, edema macular o inflamación posvitrectomía) deberían evaluarse por separado.
+Este mecanismo concuerda con su uso conocido en la inflamación y el dolor posteriores a la cirugía de catarata, y con la evidencia de penetración al segmento posterior del ojo. Por ello, la predicción de "enfermedad ocular" es coherente, pero tan general que coincide en buena medida con el uso oftálmico ya establecido. Las subindicaciones específicas (por ejemplo, edema macular o inflamación posvitrectomía) deberían evaluarse por separado.
+
+<!-- review:begin ar-lic-20261201s-nepafenac-2 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Este mecanismo concuerda con su uso comercializado en la inflamación y el dolor posteriores a la cirugía de catarata, y con la evidencia de penetración al segmento posterior del ojo.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-nepafenac-2 -->
 
 Entre las demás predicciones del modelo, "papilitis óptica" (L4, Hold) y "desprendimiento vítreo" (L4, pregunta de investigación) tienen apoyo limitado o indirecto. Las restantes, como hipotricosis, queratosis seborreica o lagoftalmos, carecen de vínculo mecanístico y de evidencia; sus puntuaciones proceden del modelo TxGNN (aprendizaje profundo) y pueden reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica.
 
@@ -148,11 +160,13 @@ Existen múltiples ensayos de Fase 3 completados, con cientos de participantes, 
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-01 | «comercializado como NEVANAC» → NEVANAC (colirio 0,1 %) en los datos de PAMI | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | «uso comercializado» → «uso conocido» (razonamiento intacto) | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

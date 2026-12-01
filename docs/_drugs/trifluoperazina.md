@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Trifluoperazina es un antipsicótico de la clase de las fenotiazinas, con comercialización vigente en Argentina.
+Trifluoperazina es un antipsicótico de la clase de las fenotiazinas, con un producto en los datos del listado de medicamentos de PAMI (CUAIT TRIFLUOPERAZINA).
 El modelo TxGNN predice que podría ser útil para el **trastorno afectivo bipolar maníaco (manic bipolar affective disorder)**, pero actualmente **no hay ensayos clínicos** y las **20 publicaciones** halladas no estudian directamente esta indicación en trifluoperazina: son reportes de casos, revisiones generales y documentos históricos.
+
+<!-- review:begin ar-lic-20261201s-trifluoperazina-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «con comercialización vigente en Argentina.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-trifluoperazina-1 -->
 
 ## Resumen Rápido
 
@@ -113,6 +119,19 @@ La predicción se apoya solo en la similitud de clase con antipsicóticos usados
 - Completar los datos del mecanismo de acción (p. ej., desde DrugBank)
 - Revisión sistemática de la literatura sobre trifluoperazina en manía bipolar frente a antipsicóticos de referencia
 - Si la evidencia lo respalda, evaluar un ensayo clínico o estudio comparativo
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | «comercialización vigente» → producto en los datos de PAMI | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

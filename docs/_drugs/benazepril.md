@@ -63,7 +63,13 @@ Esta justificación es solo un razonamiento indirecto de clase. No hay estudios 
 
 ## Información de Mercado en Argentina
 
-Hay 12 autorizaciones vigentes, todas de productos con asociación a dosis fija (presentaciones con dos concentraciones, p. ej. 5/10 mg). Los datos locales no incluyen texto de indicación aprobada.
+Los productos de estos datos son asociaciones a dosis fija (presentaciones con dos concentraciones, p. ej. 5/10 mg); las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. Los datos locales no incluyen texto de indicación aprobada.
+
+<!-- review:begin ar-lic-20261201s-benazepril-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «Hay 12 autorizaciones vigentes, todas de productos con asociación a dosis fija (presentaciones con dos concentraciones, p. ej. 5/10 mg).» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201s-benazepril-1 -->
 
 <!-- licenses:begin -->
 
@@ -105,11 +111,12 @@ No existen ensayos clínicos ni literatura que estudien directamente benazepril 
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lotensin (benazepril hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2abb091b-a53e-46b0-9b84-e5ee8f2bdd8e) |
+| 2026-12-01 | «12 vigentes, todas asociaciones» → asociaciones a dosis fija; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 
