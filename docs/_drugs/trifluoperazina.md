@@ -62,7 +62,7 @@ El modelo TxGNN predice que podría ser útil para el **trastorno afectivo bipol
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción de este fármaco en los datos compilados para este informe. Según el conocimiento general, trifluoperazina es una fenotiazina con potente antagonismo del receptor de dopamina D2.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Trifluoperazina es (traducción no oficial): «Antagonista del receptor de serotonina 2a (5-HT2a); antagonista del receptor de serotonina 2c (5-HT2c); antagonista de los receptores de dopamina de tipo D2». Texto original en inglés: "Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist" ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; consultado el 2026-12-01). Según el conocimiento general, trifluoperazina es una fenotiazina con potente antagonismo del receptor de dopamina D2.
 
 Los antipsicóticos que bloquean D2 son una clase establecida para el tratamiento de la manía aguda, por lo que el razonamiento mecanístico es plausible. El puntaje alto (0,9951) probablemente refleja la similitud de clase con antipsicóticos ya usados en manía bipolar, y no evidencia específica de trifluoperazina.
 
@@ -124,11 +124,12 @@ La predicción se apoya solo en la similitud de clase con antipsicóticos usados
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercialización vigente» → producto en los datos de PAMI | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

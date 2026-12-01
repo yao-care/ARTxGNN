@@ -58,7 +58,7 @@ Nafazolina es un vasoconstrictor simpaticomimético (agonista alfa-adrenérgico)
 
 ## Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados en la base de datos. Según la información farmacológica compilada, la nafazolina es un agonista de los receptores adrenérgicos α1A, α2A y α2C (también se registra interacción con un receptor TAAR en ratón). Su efecto es la vasoconstricción, que reduce temporalmente el enrojecimiento ocular al estrechar los vasos sanguíneos inflamados, y la descongestión nasal.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Naphazoline es (traducción no oficial): «Agonista de los receptores adrenérgicos alfa». Texto original en inglés: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; consultado el 2026-12-01). Según la información farmacológica compilada, la nafazolina es un agonista de los receptores adrenérgicos α1A, α2A y α2C (también se registra interacción con un receptor TAAR en ratón). Su efecto es la vasoconstricción, que reduce temporalmente el enrojecimiento ocular al estrechar los vasos sanguíneos inflamados, y la descongestión nasal.
 
 **En este caso la prediccion no resulta mecanisticamente razonable.** La hipotricosis simple del cuero cabelludo es un trastorno de origen genético del folículo piloso, sin relación conocida con la vía alfa-adrenérgica. Además, la vasoconstricción de la microvasculatura del cuero cabelludo cabría esperarla como contraproducente para la perfusión folicular. El puntaje alto proviene del modelo TxGNN (aprendizaje profundo) y probablemente refleja similitudes que el modelo aprendió entre enfermedades relacionadas con el cabello, no evidencia biológica ni una farmacología real.
 
@@ -132,11 +132,12 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos clínico
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «9 autorizaciones vigentes, ninguna cancelada» → varias ya no figuran en PAMI | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

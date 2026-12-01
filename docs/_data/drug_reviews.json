@@ -12831,6 +12831,136 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261201-indacaterol-1",
+   "drug": "indacaterol",
+   "file": "indacaterol.md",
+   "action": "mechanism",
+   "claim": "No se dispone de datos detallados del mecanismo de acción en las fuentes consultadas; esta descripción corresponde al conocimiento farmacológico general de la clase.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Indacaterol es (traducción no oficial): «Agonista de los receptores adrenérgicos beta-2». Texto original en inglés: \"Beta-2 adrenergic receptor agonist\" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; consultado el 2026-12-01).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842",
+     "accessed": "2026-12-01",
+     "excerpt": "Beta-2 adrenergic receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1789842",
+     "note": "ChEMBL records this mechanism under the salt form (indacaterol maleate) of the same active substance",
+     "translation": "Agonista de los receptores adrenérgicos beta-2",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261201-naphazoline-1",
+   "drug": "naphazoline",
+   "file": "naphazoline.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados en la base de datos.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Naphazoline es (traducción no oficial): «Agonista de los receptores adrenérgicos alfa». Texto original en inglés: \"Adrenergic receptor alpha agonist\" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; consultado el 2026-12-01).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1706",
+     "note": "ChEMBL records this mechanism under the salt form (naphazoline hydrochloride) of the same active substance",
+     "translation": "Agonista de los receptores adrenérgicos alfa",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261201-phenazopyridine-1",
+   "drug": "phenazopyridine",
+   "file": "phenazopyridine.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Phenazopyridine es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022), CC BY-SA 3.0; consultado el 2026-12-01).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201022",
+     "note": "ChEMBL records this mechanism under the salt form (phenazopyridine hydrochloride) of the same active substance",
+     "translation": "Bloqueador de la subunidad alfa del canal de sodio",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261201-pheniramine-1",
+   "drug": "pheniramine",
+   "file": "pheniramine.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Pheniramine es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0; consultado el 2026-12-01).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1653",
+     "note": "ChEMBL records this mechanism under the salt form (pheniramine maleate) of the same active substance",
+     "translation": "Antagonista del receptor H1 de histamina",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261201-trifluoperazina-1",
+   "drug": "trifluoperazina",
+   "file": "trifluoperazina.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción de este fármaco en los datos compilados para este informe.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Trifluoperazina es (traducción no oficial): «Antagonista del receptor de serotonina 2a (5-HT2a); antagonista del receptor de serotonina 2c (5-HT2c); antagonista de los receptores de dopamina de tipo D2». Texto original en inglés: \"Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist\" ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; consultado el 2026-12-01).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040",
+     "accessed": "2026-12-01",
+     "excerpt": "Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1257040",
+     "note": "ChEMBL records this mechanism under the salt form (trifluoperazine hydrochloride) of the same active substance",
+     "translation": "Antagonista del receptor de serotonina 2a (5-HT2a); antagonista del receptor de serotonina 2c (5-HT2c); antagonista de los receptores de dopamina de tipo D2",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

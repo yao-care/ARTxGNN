@@ -59,7 +59,7 @@ El modelo TxGNN predice que podría ser efectivo para el **síndrome nefrogénic
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Indacaterol es un agonista beta2-adrenérgico de acción ultra-prolongada. Activa los receptores beta2 del músculo liso de las vías aéreas, aumenta el AMPc y produce broncodilatación sostenida. No se dispone de datos detallados del mecanismo de acción en las fuentes consultadas; esta descripción corresponde al conocimiento farmacológico general de la clase.
+Indacaterol es un agonista beta2-adrenérgico de acción ultra-prolongada. Activa los receptores beta2 del músculo liso de las vías aéreas, aumenta el AMPc y produce broncodilatación sostenida. Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Indacaterol es (traducción no oficial): «Agonista de los receptores adrenérgicos beta-2». Texto original en inglés: "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; consultado el 2026-12-01).
 
 El NSIAD está causado por mutaciones activadoras del receptor V2 de vasopresina (AVPR2), que señaliza a través de la vía Gs/AMPc. Mecanísticamente, el agonismo beta2 no suprimiría esta vía y, de hecho, podría sumar señalización de AMPc. **Por lo tanto, no existe una justificación clara de beneficio.** El puntaje alto del modelo no está respaldado por un vínculo biológico identificable.
 
@@ -133,11 +133,12 @@ La predicción para NSIAD carece de ensayos, literatura y mecanismo plausible (L
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «ambas vigentes» → monofármaco, Novartis; estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

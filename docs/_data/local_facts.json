@@ -21,12 +21,12 @@
   "items_current": 1409
  },
  "reviews": {
-  "records": 467,
+  "records": 472,
   "pages": 295,
   "public_pages_with_records": 289,
   "by_action": {
    "correct": 238,
-   "mechanism": 229
+   "mechanism": 234
   }
  },
  "fhir": {
@@ -123,7 +123,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Enfermedad de la cavidad nasal"
   }
  ],
