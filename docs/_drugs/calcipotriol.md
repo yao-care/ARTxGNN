@@ -5,7 +5,7 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 72
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: nueva indicación predicha, Queratosis seborreica (nivel de evidencia L3). Indicación original: No disponible en los datos de las autorizaciones de ANMAT"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -58,7 +58,7 @@ Calcipotriol es un análogo de la vitamina D3 de uso tópico, comercializado en 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la información compilada. Según el conocimiento general, calcipotriol es un análogo de la vitamina D3 que activa el receptor de vitamina D en los queratinocitos, inhibe su proliferación, promueve su diferenciación e induce apoptosis. Es un tratamiento tópico establecido para la psoriasis, aunque esa indicación no figura en los textos de autorización disponibles.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Calcipotriol (traducción no oficial): «El calcipotrieno es un análogo sintético de la vitamina D3 que tiene una afinidad de unión al receptor similar a la de la vitamina D3 natural. Sin embargo, se desconoce el mecanismo de acción exacto que contribuye a la eficacia clínica en el tratamiento de la psoriasis.» Texto original en inglés: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), versión del 2024-05-09; consultado el 2026-12-01). Según el conocimiento general, calcipotriol es un análogo de la vitamina D3 que activa el receptor de vitamina D en los queratinocitos, inhibe su proliferación, promueve su diferenciación e induce apoptosis. Es un tratamiento tópico establecido para la psoriasis, aunque esa indicación no figura en los textos de autorización disponibles.
 
 La queratosis seborreica es un tumor epitelial benigno, de crecimiento lento, que aparece sobre todo en personas mayores y en zonas expuestas al sol. Al tratarse de una lesión de hiperproliferación epidérmica, es plausible que los efectos antiproliferativos y prodiferenciadores del calcipotriol sean aplicables.
 
@@ -122,6 +122,19 @@ La evidencia para queratosis seborreica es de nivel L3: una serie de casos peque
 - Obtener datos del mecanismo de acción desde DrugBank.
 - Ensayo clínico controlado y aleatorizado de calcipotriol tópico en queratosis seborreica, con criterios de valoración definidos.
 - Evaluar la seguridad (irritación local, absorción sistémica y calcemia) y los datos de comparación frente a tratamientos estándar (crioterapia, curetaje, láser).
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

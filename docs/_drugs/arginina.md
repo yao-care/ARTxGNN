@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00125
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginina: nueva indicación predicha, Gastroparesia (gastroparesis (disease)) (nivel de evidencia L4). En Argentina, productos en el listado de PAMI: 1 (en el listado vigente: 1)"
 ---
 
@@ -65,7 +65,7 @@ La arginina es un aminoácido que sirve de sustrato a la óxido nítrico sintasa
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Se sabe que la L-arginina es el sustrato de la óxido nítrico sintasa. La neurotransmisión inhibitoria mediada por óxido nítrico (nitrérgica) es clave para la acomodación gástrica, la relajación del píloro y la coordinación entre antro y píloro.
+Según la sección «Clinical Pharmacology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Arginina (traducción no oficial): «La infusión intravenosa de R-Gene ® 10 suele inducir un aumento pronunciado de la concentración plasmática de la hormona de crecimiento humana (HGH) en sujetos con función hipofisaria intacta. Este aumento suele estar disminuido o ausente en pacientes con alteración de esta función.» Texto original en inglés: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), versión del 2024-04-02; consultado el 2026-12-01). Se sabe que la L-arginina es el sustrato de la óxido nítrico sintasa. La neurotransmisión inhibitoria mediada por óxido nítrico (nitrérgica) es clave para la acomodación gástrica, la relajación del píloro y la coordinación entre antro y píloro.
 
 La literatura preclínica asocia la gastroparesia con una señalización nitrérgica alterada y con neuropatía mientérica. Se observó pérdida de neuronas que expresan nNOS en ratas diabéticas BB, y una relajación nitrérgica deteriorada del esfínter pilórico en ratas con modelo de Parkinson. Un estudio en ratones (PMID 25057793) indica que los glucocorticoides inducen gastroparesia mediante el agotamiento de L-arginina. Esto apoya la hipótesis de una deficiencia de sustrato.
 
@@ -141,12 +141,13 @@ No hay ensayos clínicos y la literatura es casi toda preclínica o indirecta. S
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «una autorización vigente» → un producto en los datos de PAMI; estado en el resumen rápido | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 | 2026-12-01 | «la autorización está vigente» → estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "PERINDOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Perindopril: nueva indicación predicha, enfermedad renal hipertensiva maligna (malignant hypertensive renal disease) (nivel de evidencia L5). En Argentina, productos en el listado de PAMI: 13 (en el listado vigente: 13)"
 ---
 
@@ -56,7 +56,7 @@ pero actualmente **no hay ensayos clínicos** y solo hay **1 publicación** recu
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, perindopril pertenece a la clase de los IECA, que reducen la formación de angiotensina II. Mecanísticamente, esto disminuye la presión dentro de los glomérulos y podría ofrecer protección renal en un contexto de hipertensión grave.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Perindopril (traducción no oficial): «El perindopril erbumina es un profármaco del perindoprilat, que inhibe la ECA en seres humanos y en animales. Se cree que el mecanismo por el cual el perindoprilat reduce la presión arterial es principalmente la inhibición de la actividad de la ECA.» Texto original en inglés: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), versión del 2024-03-13; consultado el 2026-12-01). Según la información conocida, perindopril pertenece a la clase de los IECA, que reducen la formación de angiotensina II. Mecanísticamente, esto disminuye la presión dentro de los glomérulos y podría ofrecer protección renal en un contexto de hipertensión grave.
 
 La única publicación recuperada trata sobre la función de un riñón solitario tras nefrectomía por cáncer renal. No estudia la nefropatía hipertensiva maligna, por lo que el vínculo es solo indirecto. Por esta razón, aunque el puntaje del modelo es alto, el nivel de evidencia se limita a L5.
 
@@ -120,11 +120,12 @@ No existen ensayos clínicos ni estudios que investiguen directamente la enferme
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «5 de las 13 vigentes, Servier» → titular Servier; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 

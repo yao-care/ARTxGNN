@@ -207,7 +207,7 @@
   "with_current": 25,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 23,
+  "with_reviews": 24,
   "rows": [
    {
     "t": "Alprazolam",
@@ -238,8 +238,8 @@
     "i": "seborrheic keratosis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -392,7 +392,7 @@
     "i": "Gastroparesia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "«la autorización está vigente» → estado en el resumen rápido y la tabla",
     "x": 0
    },
@@ -798,7 +798,7 @@
     "i": "Zinc plasmático elevado",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "«al menos 20, todas vigentes» → recogida parcial; cifras y estado en el resumen rápido y la tabla",
     "x": 0
    },
@@ -1601,7 +1601,7 @@
     "i": "enfermedad renal hipertensiva maligna",
     "lt": 13,
     "lv": 13,
-    "r": 1,
+    "r": 2,
     "rs": "«5 de las 13 vigentes, Servier» → titular Servier; cifras en el resumen rápido y la tabla",
     "x": 0
    },

@@ -21,12 +21,12 @@
   "items_current": 1409
  },
  "reviews": {
-  "records": 463,
-  "pages": 294,
-  "public_pages_with_records": 288,
+  "records": 467,
+  "pages": 295,
+  "public_pages_with_records": 289,
   "by_action": {
    "correct": 238,
-   "mechanism": 225
+   "mechanism": 229
   }
  },
  "fhir": {
@@ -166,6 +166,15 @@
    "i": "hipertermia maligna inducida por ejercicio"
   },
   {
+   "t": "Arginina",
+   "u": "/drugs/arginina/",
+   "l": "L4",
+   "lt": 1,
+   "lv": 1,
+   "r": 3,
+   "i": "Gastroparesia"
+  },
+  {
    "t": "Beclometasona",
    "u": "/drugs/beclometasona/",
    "l": "L3",
@@ -173,15 +182,6 @@
    "lv": 2,
    "r": 3,
    "i": "Eccema atópico"
-  },
-  {
-   "t": "Benznidazol",
-   "u": "/drugs/benznidazol/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 2,
-   "r": 3,
-   "i": "analbuminemia congénita"
   }
  ],
  "example": {
