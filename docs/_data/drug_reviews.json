@@ -12508,6 +12508,106 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ar-lic-20261201f-budesonide-1",
+   "drug": "budesonide",
+   "file": "budesonide.md",
+   "action": "correct",
+   "claim": "Las formas disponibles son inhalatorias, nasales, nebulizables y rectales.",
+   "replacement": "Las formas disponibles son sobre todo inhalatorias, nasales, nebulizables y rectales; también hay cápsulas orales de liberación controlada (ENTOCORT).",
+   "summary": "formas disponibles: también cápsulas orales",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos.",
+   "finding": "entre los productos de budesonida del listado figura ENTOCORT cáps.lib.contr. (vía oral)",
+   "sources": [
+    {
+     "title": "PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)",
+     "url": "https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "ar-lic-20261201f-ciprofloxacina-1",
+   "drug": "ciprofloxacina",
+   "file": "ciprofloxacina.md",
+   "action": "correct",
+   "claim": "comercializado en Argentina en múltiples presentaciones orales.",
+   "replacement": "comercializado en Argentina en múltiples presentaciones, entre ellas comprimidos, suspensión oral y formas oftálmicas y óticas.",
+   "summary": "«presentaciones orales» → también oftálmicas y óticas",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos.",
+   "finding": "además de las presentaciones orales hay colirios, suspensiones y ungüentos oftálmicos y gotas óticas",
+   "sources": [
+    {
+     "title": "PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)",
+     "url": "https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "ar-lic-20261201f-dexametasona-1",
+   "drug": "dexametasona",
+   "file": "dexametasona.md",
+   "action": "correct",
+   "claim": "comercializado en Argentina en formas orales, inyectables y oftálmicas.",
+   "replacement": "comercializado en Argentina en varias formas, entre ellas orales, inyectables y oftálmicas.",
+   "summary": "formas de dexametasona: «entre ellas»",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos.",
+   "finding": "hay además una solución nasal para atomizar y soluciones para nebulizar",
+   "sources": [
+    {
+     "title": "PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)",
+     "url": "https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "ar-lic-20261201f-hidrocortisona-1",
+   "drug": "hidrocortisona",
+   "file": "hidrocortisona.md",
+   "action": "correct",
+   "claim": "comercializado en Argentina en presentaciones tópicas, orales e inyectables.",
+   "replacement": "comercializado en Argentina en varias presentaciones, entre ellas tópicas, rectales (pomadas y supositorios), óticas, orales e inyectables.",
+   "summary": "presentaciones: también rectales y óticas",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos.",
+   "finding": "hay además presentaciones rectales (supositorios, pomadas rectales) y gotas óticas",
+   "sources": [
+    {
+     "title": "PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)",
+     "url": "https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "ar-lic-20261201f-diosmin-1",
+   "drug": "diosmin",
+   "file": "diosmin.md",
+   "action": "correct",
+   "claim": "las presentaciones disponibles son principalmente orales y una crema",
+   "replacement": "las presentaciones disponibles son principalmente orales y cremas",
+   "summary": "«una crema» → cremas",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos.",
+   "finding": "las cremas son dos productos (DIOSMIN CREMA y DIPEMINA cr.)",
+   "sources": [
+    {
+     "title": "PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)",
+     "url": "https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
   }
  ]
 }

@@ -39,9 +39,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Dexametasona es un glucocorticoide con amplia actividad antiinflamatoria e inmunosupresora, comercializado en Argentina en formas orales, inyectables y oftálmicas.
+Dexametasona es un glucocorticoide con amplia actividad antiinflamatoria e inmunosupresora, comercializado en Argentina en varias formas, entre ellas orales, inyectables y oftálmicas.
 El modelo TxGNN predice que podría ser efectivo para **alopecia mucinosa (alopecia mucinosa)**, con un puntaje de 0.9999.
 Actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden directamente esta dirección, por lo que se trata de una predicción del modelo sin estudios reales.
+
+<!-- review:begin ar-lic-20261201f-dexametasona-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «comercializado en Argentina en formas orales, inyectables y oftálmicas.» Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201f-dexametasona-1 -->
 
 ## Resumen Rápido
 
@@ -122,6 +128,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | «todas … de un solo principio activo» → también asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | formas de dexametasona: «entre ellas» | Corregido | [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

@@ -95,7 +95,13 @@ La predicción se basa solo en el modelo (L5), sin ensayos clínicos ni literatu
 - Completar los datos del mecanismo de acción desde DrugBank
 - Realizar una revisión sistemática de literatura y de registros de ensayos clínicos sobre diosmina y trastornos menstruales
 - Evaluar la plausibilidad biológica (por ejemplo, función microvascular pélvica) con estudios preclínicos o de mecanismo
-- Verificar la compatibilidad de vías de administración, dado que las presentaciones disponibles son principalmente orales y una crema
+- Verificar la compatibilidad de vías de administración, dado que las presentaciones disponibles son principalmente orales y cremas
+
+<!-- review:begin ar-lic-20261201f-diosmin-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «las presentaciones disponibles son principalmente orales y una crema» Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201f-diosmin-1 -->
 
 <!-- review:begin log -->
 
@@ -107,6 +113,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; versión anterior conservada en el registro) | [ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884) |
 | 2026-11-24 | «todas de producto único» → mayoría asociaciones con hesperidina | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | «una crema» → cremas | Corregido | [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

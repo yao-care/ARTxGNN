@@ -168,3 +168,11 @@ noindex 不補、再跑 0 頁；另以拿掉市場／安全性／結論段的 ac
 - 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `ar-lic-20261201p-*` 1 筆；「至少 N」這類保留句不動。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 部分收錄頁的劑型全稱說法對全量查證（2026-12-01）
+
+用戶 2026-12-01 決定（「有全量資料的站對全量查證後更正」）：部分收錄頁（快照事實層 partial）上講劑型的全稱或只列部分劑型的描述句，對同成分全部品項查證：證據包 records＋records_not_stored（原收集規則算進總數的 ALFABETA 代碼），劑型取 ar_fda_drugs.json（2026-03 全量）與 pami_alfabeta.json（現行）的 presentacion；照本站口徑寫 PAMI 清單，不寫 ANMAT 註冊。
+- 兩支偵測全量掃 102 頁部分收錄頁：全稱字樣＋劑型 17 句、獨立寬掃（市場語境＋劑型）44 句，逐句對照全部品項。
+- 不成立 5 句以 5 筆 `ar-lic-20261201f-*` 更正（更正文字不寫張數）：budesonide「Las formas disponibles son inhalatorias, nasales, nebulizables y rectales」（另有 ENTOCORT 口服緩釋膠囊）、ciprofloxacina「presentaciones orales」（另有眼用、耳用）、dexametasona、hidrocortisona（劑型不只所列）、diosmin 待辦「una crema」（兩個乳膏產品）。
+- 查證成立、照留：clobetasol（全為外用）、levofloxacina（沒有眼用）、rivastigmina（膠囊與貼片）、aciclovir、clindamicina、metronidazol、salbutamol、salmeterol（全為與 fluticasona 的吸入複方）、levotiroxina 等。
+- 驗證：apply --check 0；status_claim_sim 0 句；checker、row-status 0；gate exit 0；本機排程 exit 0；full_check.sh 通過。

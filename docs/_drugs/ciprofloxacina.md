@@ -39,9 +39,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Ciprofloxacina es un antibiótico de la clase de las fluoroquinolonas, comercializado en Argentina en múltiples presentaciones orales.
+Ciprofloxacina es un antibiótico de la clase de las fluoroquinolonas, comercializado en Argentina en múltiples presentaciones, entre ellas comprimidos, suspensión oral y formas oftálmicas y óticas.
 El modelo TxGNN predice que podría ser efectivo para **esclerodermia difusa (diffuse scleroderma)**, con un puntaje de 0.9987.
 Actualmente no hay ensayos clínicos registrados y la evidencia se limita a **2 publicaciones**, ninguna de las cuales es concluyente.
+
+<!-- review:begin ar-lic-20261201f-ciprofloxacina-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «comercializado en Argentina en múltiples presentaciones orales.» Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201f-ciprofloxacina-1 -->
 
 ## Resumen Rápido
 
@@ -111,11 +117,12 @@ La predicción tiene un puntaje alto (0.9987), pero la evidencia directa es esca
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
+| 2026-12-01 | «presentaciones orales» → también oftálmicas y óticas | Corregido | [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 

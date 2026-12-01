@@ -39,7 +39,13 @@ Nivel de evidencia: **L1** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-La hidrocortisona es un corticosteroide con actividad antiinflamatoria e inmunosupresora, comercializado en Argentina en presentaciones tópicas, orales e inyectables. El modelo TxGNN predice que podría ser efectiva para **alopecia areata (alopecia areata)**, con **1 ensayo clínico** y **20 publicaciones** asociadas. Sin embargo, el único ensayo usó la hidrocortisona como comparador de baja potencia, por lo que no demuestra su eficacia.
+La hidrocortisona es un corticosteroide con actividad antiinflamatoria e inmunosupresora, comercializado en Argentina en varias presentaciones, entre ellas tópicas, rectales (pomadas y supositorios), óticas, orales e inyectables. El modelo TxGNN predice que podría ser efectiva para **alopecia areata (alopecia areata)**, con **1 ensayo clínico** y **20 publicaciones** asociadas. Sin embargo, el único ensayo usó la hidrocortisona como comparador de baja potencia, por lo que no demuestra su eficacia.
+
+<!-- review:begin ar-lic-20261201f-hidrocortisona-1 -->
+
+> **Corrección de verificación (2026-12-01)**: Texto original: «comercializado en Argentina en presentaciones tópicas, orales e inyectables.» Se corrigió la descripción de las formas farmacéuticas (verificación 2026-12-01): la frase se basaba solo en parte de los productos; se contrastó con todos los productos de este principio activo en el listado de medicamentos de PAMI (versión 2026-03 y listado vigente). Las cifras y el estado actuales están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
+
+<!-- review:end ar-lic-20261201f-hidrocortisona-1 -->
 
 ## Resumen Rápido
 
@@ -130,6 +136,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-12-01 | «Se listan 20» → sin cifra | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-01 | presentaciones: también rectales y óticas | Corregido | [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 
 <!-- review:end log -->
 
