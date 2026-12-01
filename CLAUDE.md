@@ -177,3 +177,10 @@ noindex 不補、再跑 0 頁；另以拿掉市場／安全性／結論段的 ac
 - 查證成立、照留：clobetasol（全為外用）、levofloxacina（沒有眼用）、rivastigmina（膠囊與貼片）、aciclovir、clindamicina、metronidazol、salbutamol、salmeterol（全為與 fluticasona 的吸入複方）、levotiroxina 等。
 - 驗證：apply --check 0；status_claim_sim 0 句；checker、row-status 0；gate exit 0；本機排程 exit 0；full_check.sh 通過。
 - 單方全稱說法對全量查證（2026-12-01 同日，用戶決定「逐句查證，不成立才更正」）：全量掃公開頁單方／複方全稱句（un solo principio activo、monofármaco、sin combinaciones、todos … combinación 等＋全稱字樣）14 句，對證據包全部代碼（records＋records_not_stored，成分取 ar_fda_drugs.json 2026-03 與 pami_alfabeta.json 現行，`ingredients.kind`）查證。不成立 1 句：metformina「los productos recogidos en estos datos son de un solo principio activo」（270 個代碼中複方 121：vildagliptina、sitagliptina、glimepirida、glibenclamida、pioglitazona），是 `ar-lic-20261125b-metformina-1` 的更正文字，同 id 重發（前版存 history）。成立、照留：espironolactona「comercializado … en múltiples presentaciones de un solo principio activo」（非全稱，單方 23、另有 espironolactona＋furosemida 複方 8）與「al menos 20 autorizaciones vigentes … de un solo principio activo」（現行單方 23）、ciprofloxacina、claritromicina、loperamida、rosuvastatina 的「al menos 20 … un solo principio activo」（現行單方都 ≥20）、olopatadine（全為單方）、allopurinol、candesartán、fexofenadina、pioglitazona（句中已寫單方與複方並存）。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：325 個藥中 325 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 2 個）。頁面沒有改。

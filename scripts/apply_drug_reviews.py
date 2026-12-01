@@ -420,6 +420,13 @@ def run(check=False, only=None, touch_date=False):
             changed.append(fname)
             if not check:
                 path.write_text(touch(new) if touch_date else new, encoding="utf-8")
+    if not check:
+        # 2026-12-01（用戶決定「全部改讀頁面」）：搜尋索引的 original 照頁面原適應症同步（scripts/sync_search_index_originals.py）
+        import importlib.util as _ilso
+        _spso = _ilso.spec_from_file_location("sync_search_index_originals", Path(__file__).resolve().parent / "sync_search_index_originals.py")
+        _msso = _ilso.module_from_spec(_spso)
+        _spso.loader.exec_module(_msso)
+        _msso.run()
     return problems, changed
 
 
