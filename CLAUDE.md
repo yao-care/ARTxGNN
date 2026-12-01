@@ -159,3 +159,12 @@ noindex 不補、再跑 0 頁；另以拿掉市場／安全性／結論段的 ac
   clobetasol、ketorolac「5 de las 20」（26、42 張）、hidrocortisona「Se listan 20」、ezetimibe「se muestran 20 registros」（表上 5 列）、clindamicina、metformina「las 20 (autorizaciones) listadas」、meloxicam「20 autorizaciones vigentes en la lista disponible」。單方／全部在清單的說法只講「存下的紀錄」（事實層只涵蓋這 20 筆），其餘只記號碼的代碼不另推定。
 - 另寫的獨立寬偵測（不靠名詞鄰接：許可字樣 ±80 字內任何數字或文字數詞，小於 total_matches、不是 5、同句沒有保留語；含 description、快速總覽格）：改前 16 句（6 句是上面的、metformina 1 句是 scan 漏的，已併入；其餘是作用機轉節錄與 Data Gaps 誤中），改後 10 句全是誤中。
 - 驗證：apply --check 0、rewrite_license_counts --check 0、sync_license_tables --from-snapshot --dry-run 0；checker 前後都是 P1 160（本機沒還原證據包，P1 前後相同、跟許可證無關）、--row-status 0；gate exit 0。正文有變的 9 頁 last_modified_at 改 2026-11-25。證據包沒有改，不用 data-overlay。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `ar-lic-20261201s-*` 108 筆、既有紀錄同 id 重發約 26 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `ar-lic-20261201p-*` 1 筆；「至少 N」這類保留句不動。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
