@@ -10254,9 +10254,9 @@
    "file": "metformina.md",
    "action": "correct",
    "claim": "las 20 listadas están vigentes y corresponden a productos de un solo principio activo.",
-   "replacement": "los productos recogidos en estos datos son de un solo principio activo (los datos solo incluyen una parte de los productos; las cifras están en el resumen rápido).",
-   "note": "Corregido: los datos de este medicamento solo incluyen una parte de los productos del listado de PAMI, y la frase daba como total o como número de filas mostradas una cifra fija que no coincide con ellos. Las cifras actuales están en el resumen rápido y en la tabla de Información de Mercado en Argentina. El estado del registro en ANMAT no está incluido en estos datos. Actualizado el 2026-12-01: se quitaron las cifras y los estados fijos de los productos; la situación actual está en el resumen rápido y en la tabla de la información de mercado.",
-   "finding": "2026-11-25 第七輪（用戶決定）：部分收錄頁（total_matches 270、存 20 筆、程式表列 5 列）：「las 20 listadas」讀起來是表上列數，改成不寫數字；存下的 20 筆全為單方（其餘 250 個代碼只記號碼，含複方與否不另推定，所以註明只收部分）。；2026-12-01 寫死狀態句改寫：«recopiladas … vigentes»",
+   "replacement": "los productos recogidos en estos datos son en parte de un solo principio activo y en parte asociaciones (con vildagliptina, sitagliptina, glimepirida, glibenclamida o pioglitazona) (los datos solo incluyen una parte de los productos; las cifras están en el resumen rápido).",
+   "note": "Corregido: los datos de este medicamento solo incluyen una parte de los productos del listado de PAMI, y la frase daba como total o como número de filas mostradas una cifra fija que no coincide con ellos. Las cifras actuales están en el resumen rápido y en la tabla de Información de Mercado en Argentina. El estado del registro en ANMAT no está incluido en estos datos. Actualizado el 2026-12-01: se quitaron las cifras y los estados fijos de los productos; la situación actual está en el resumen rápido y en la tabla de la información de mercado. Actualizado el 2026-12-01: en el conjunto completo de productos de metformina de estos datos figuran también asociaciones, no solo productos de un solo principio activo.",
+   "finding": "2026-11-25 第七輪（用戶決定）：部分收錄頁（total_matches 270、存 20 筆、程式表列 5 列）：「las 20 listadas」讀起來是表上列數，改成不寫數字；存下的 20 筆全為單方（其餘 250 個代碼只記號碼，含複方與否不另推定，所以註明只收部分）。；2026-12-01 寫死狀態句改寫：«recopiladas … vigentes»；2026-12-01 單方說法對全量查證：本藥 270 個代碼（records＋records_not_stored，成分取 ar_fda_drugs.json 2026-03 與 pami_alfabeta.json 現行）單方 149、複方 121（vildagliptin 49、sitagliptina 43、glimepiride 17、glibenclamida 8、pioglitazona 4），「son de un solo principio activo」不成立",
    "sources": [
     {
      "title": "PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)",
@@ -10270,7 +10270,7 @@
     }
    ],
    "checked": "2026-12-01",
-   "summary": "«las 20 listadas» → sin cifra",
+   "summary": "«las 20 listadas» → sin cifra; también asociaciones",
    "history": [
     {
      "id": "ar-lic-20261125b-metformina-1",
@@ -10297,6 +10297,33 @@
      "summary": "«las 20 listadas» → sin cifra",
      "retired": "2026-12-01",
      "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    },
+    {
+     "id": "ar-lic-20261125b-metformina-1",
+     "drug": "metformina",
+     "file": "metformina.md",
+     "action": "correct",
+     "claim": "las 20 listadas están vigentes y corresponden a productos de un solo principio activo.",
+     "replacement": "los productos recogidos en estos datos son de un solo principio activo (los datos solo incluyen una parte de los productos; las cifras están en el resumen rápido).",
+     "note": "Corregido: los datos de este medicamento solo incluyen una parte de los productos del listado de PAMI, y la frase daba como total o como número de filas mostradas una cifra fija que no coincide con ellos. Las cifras actuales están en el resumen rápido y en la tabla de Información de Mercado en Argentina. El estado del registro en ANMAT no está incluido en estos datos. Actualizado el 2026-12-01: se quitaron las cifras y los estados fijos de los productos; la situación actual está en el resumen rápido y en la tabla de la información de mercado.",
+     "finding": "2026-11-25 第七輪（用戶決定）：部分收錄頁（total_matches 270、存 20 筆、程式表列 5 列）：「las 20 listadas」讀起來是表上列數，改成不寫數字；存下的 20 筆全為單方（其餘 250 個代碼只記號碼，含複方與否不另推定，所以註明只收部分）。；2026-12-01 寫死狀態句改寫：«recopiladas … vigentes»",
+     "sources": [
+      {
+       "title": "PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)",
+       "url": "https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv",
+       "accessed": "2026-11-25"
+      },
+      {
+       "title": "PAMI – Medicamentos para entidades (ficha del conjunto de datos)",
+       "url": "https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-12-01",
+     "summary": "«las 20 listadas» → sin cifra",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "部分收錄頁的單方說法對全量查證後更正（2026-12-01 用戶決定「逐句查證，不成立才更正」）"
     }
    ],
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
