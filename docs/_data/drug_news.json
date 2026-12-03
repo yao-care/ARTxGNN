@@ -1,1 +1,566 @@
-{}
+{
+  "/drugs/acetazolamida/": [
+    {
+      "url": "/news/acetazolamida/",
+      "title": "Noticias sobre Acetazolamida",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrophic-cardiomyopathy/",
+      "title": "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)",
+      "count": 1
+    },
+    {
+      "url": "/news/cardiomyopathy/",
+      "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/acitretina/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/amantadina/": [
+    {
+      "url": "/news/amantadina/",
+      "title": "Noticias sobre Amantadina",
+      "count": 1
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    }
+  ],
+  "/drugs/baclofeno/": [
+    {
+      "url": "/news/baclofeno/",
+      "title": "Noticias sobre Baclofeno",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Noticias sobre tabaquismo (nicotine dependence)",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Noticias sobre Bimatoprost",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/biperideno/": [
+    {
+      "url": "/news/biperideno/",
+      "title": "Noticias sobre Biperideno",
+      "count": 2
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/bupropión/": [
+    {
+      "url": "/news/bupropión/",
+      "title": "Noticias sobre Bupropión",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/candesartán/": [
+    {
+      "url": "/news/candesartán/",
+      "title": "Noticias sobre Candesartán",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/carbamazepina/": [
+    {
+      "url": "/news/carbamazepina/",
+      "title": "Noticias sobre Carbamazepina",
+      "count": 4
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 4
+    }
+  ],
+  "/drugs/celecoxib/": [
+    {
+      "url": "/news/celecoxib/",
+      "title": "Noticias sobre Celecoxib",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Noticias sobre artritis (arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ciclosporina/": [
+    {
+      "url": "/news/ciclosporina/",
+      "title": "Noticias sobre Ciclosporina",
+      "count": 6
+    },
+    {
+      "url": "/news/brain-aneurysm/",
+      "title": "Noticias sobre aneurisma cerebral (brain aneurysm)",
+      "count": 6
+    }
+  ],
+  "/drugs/clobetasol/": [
+    {
+      "url": "/news/clobetasol/",
+      "title": "Noticias sobre Clobetasol",
+      "count": 4
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 4
+    }
+  ],
+  "/drugs/clomipramina/": [
+    {
+      "url": "/news/clomipramina/",
+      "title": "Noticias sobre Clomipramina",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/clotrimazol/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Noticias sobre Diazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazoxide/": [
+    {
+      "url": "/news/diazoxide/",
+      "title": "Noticias sobre Diazoxide",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/dorzolamida/": [
+    {
+      "url": "/news/dorzolamida/",
+      "title": "Noticias sobre Dorzolamida",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/entacapone/": [
+    {
+      "url": "/news/entacapone/",
+      "title": "Noticias sobre Entacapone",
+      "count": 1
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    }
+  ],
+  "/drugs/flunitrazepam/": [
+    {
+      "url": "/news/flunitrazepam/",
+      "title": "Noticias sobre Flunitrazepam",
+      "count": 7
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "Noticias sobre ansiedad (anxiety)",
+      "count": 7
+    }
+  ],
+  "/drugs/ginseng/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/glycerin/": [
+    {
+      "url": "/news/glycerin/",
+      "title": "Noticias sobre Glycerin",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Noticias sobre Indacaterol",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 2
+    }
+  ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Noticias sobre Ketoconazole",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Noticias sobre Levonorgestrel",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/loxoprofen/": [
+    {
+      "url": "/news/loxoprofen/",
+      "title": "Noticias sobre Loxoprofen",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Noticias sobre artritis (arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/mebendazol/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/miconazol/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Noticias sobre Midodrine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/naphazoline/": [
+    {
+      "url": "/news/naphazoline/",
+      "title": "Noticias sobre Naphazoline",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/nortriptilina/": [
+    {
+      "url": "/news/nortriptilina/",
+      "title": "Noticias sobre Nortriptilina",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/olmesartan/": [
+    {
+      "url": "/news/olmesartan/",
+      "title": "Noticias sobre Olmesartan",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/orfenadrina/": [
+    {
+      "url": "/news/orfenadrina/",
+      "title": "Noticias sobre Orfenadrina",
+      "count": 3
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 3
+    }
+  ],
+  "/drugs/oxazepam/": [
+    {
+      "url": "/news/oxazepam/",
+      "title": "Noticias sobre Oxazepam",
+      "count": 7
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "Noticias sobre ansiedad (anxiety)",
+      "count": 7
+    }
+  ],
+  "/drugs/piribedil/": [
+    {
+      "url": "/news/piribedil/",
+      "title": "Noticias sobre Piribedil",
+      "count": 1
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    }
+  ],
+  "/drugs/pramipexol/": [
+    {
+      "url": "/news/pramipexol/",
+      "title": "Noticias sobre Pramipexol",
+      "count": 4
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 3
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/rasagilina/": [
+    {
+      "url": "/news/rasagilina/",
+      "title": "Noticias sobre Rasagilina",
+      "count": 1
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    }
+  ],
+  "/drugs/rifampicin/": [
+    {
+      "url": "/news/acne/",
+      "title": "Noticias sobre acné (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/ropinirol/": [
+    {
+      "url": "/news/ropinirol/",
+      "title": "Noticias sobre Ropinirol",
+      "count": 4
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 3
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/rotigotina/": [
+    {
+      "url": "/news/rotigotina/",
+      "title": "Noticias sobre Rotigotina",
+      "count": 4
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 3
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Noticias sobre Salbutamol",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 2
+    }
+  ],
+  "/drugs/selegilina/": [
+    {
+      "url": "/news/selegilina/",
+      "title": "Noticias sobre Selegilina",
+      "count": 3
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Noticias sobre esquizofrenia (schizophrenia)",
+      "count": 3
+    }
+  ],
+  "/drugs/tamsulosina/": [
+    {
+      "url": "/news/tamsulosina/",
+      "title": "Noticias sobre Tamsulosina",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/terazosin/": [
+    {
+      "url": "/news/terazosin/",
+      "title": "Noticias sobre Terazosin",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ],
+  "/drugs/thioridazine/": [
+    {
+      "url": "/news/thioridazine/",
+      "title": "Noticias sobre Thioridazine",
+      "count": 5
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Noticias sobre bipolaridad (bipolar disorder)",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/tinidazol/": [
+    {
+      "url": "/news/tinidazol/",
+      "title": "Noticias sobre Tinidazol",
+      "count": 1
+    },
+    {
+      "url": "/news/aids/",
+      "title": "Noticias sobre sida (aids)",
+      "count": 1
+    }
+  ],
+  "/drugs/varenicline/": [
+    {
+      "url": "/news/varenicline/",
+      "title": "Noticias sobre Varenicline",
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 4
+    }
+  ]
+}

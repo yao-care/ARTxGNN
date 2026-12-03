@@ -1,0 +1,98 @@
+---
+layout: default
+title: "Noticias sobre Celecoxib"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Celecoxib. 7 indicaciones predichas."
+permalink: /news/celecoxib/
+last_modified_at: 2026-12-03
+---
+
+# Noticias sobre Celecoxib
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Celecoxib?">
+<strong>Celecoxib</strong> tiene actualmente <strong>1 noticias</strong> y 7 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Celecoxib con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (7)</strong>:<ul>
+<li>displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)</li>
+<li>brachyolmia-amelogenesis imperfecta syndrome</li>
+<li>myosclerosis</li>
+<li>hypermobility of coccyx</li>
+<li>brachyolmia</li>
+<li>rheumatoid nodulosis</li>
+<li>WHIM syndrome</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (1)
+
+### [La reumatóloga de Valdecilla Natalia Palmou, premiada por su trabajo contra la artritis infantil - El Diario Montañés](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGJrZ3FtVmd4TUhyUjVlZDlwdE5EbkprQWphemdZYU5xOWdCQmJycnpvUFNiQnlrNFN0bm9VQlhFTi00ZmpiZHdWSl9OUkF4cUVWZjA3YXhrLW4tNi1oTEN6cm1UY0cyY2sxZ0lsaUNzUHZpVTNwOE5waDNfcm9BZ0tDMmZuaDBtcmt2ZzlzeEstVEwyRUFPWUhMOEx5cDlZbEtwdExZTndSRWsyQWMzV1o4SUg1M1p2YzZCcDd1djRrWTRLcWU4?oc=5)
+
+2026-11-27 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [El Diario Montañés](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGJrZ3FtVmd4TUhyUjVlZDlwdE5EbkprQWphemdZYU5xOWdCQmJycnpvUFNiQnlrNFN0bm9VQlhFTi00ZmpiZHdWSl9OUkF4cUVWZjA3YXhrLW4tNi1oTEN6cm1UY0cyY2sxZ0lsaUNzUHZpVTNwOE5waDNfcm9BZ0tDMmZuaDBtcmt2ZzlzeEstVEwyRUFPWUhMOEx5cDlZbEtwdExZTndSRWsyQWMzV1o4SUg1M1p2YzZCcDd1djRrWTRLcWU4?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
