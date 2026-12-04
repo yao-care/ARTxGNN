@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Glycerin. 10 indicaciones predichas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Glycerin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Glycerin?">
-<strong>Glycerin</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Glycerin</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Glycerin con las úl
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Revolución en la salud capilar: la ciencia perfecciona la mesoterapia y el PRP de última generación para frenar la alopecia](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9QNTgyS2xpazRUXy0xcWZTcFMxa0JvYWkxRVl1Vk1EZHNXMVlZZjBwU28zT1V0aGhGVXZnTHNjdDdrYkdheS1iVnJET0pBVkRnbmJ4Y2w2OEVhZExJWk5zMU0wTVdVSV9MNkctNml1RTJESzJHLUJxcVZIQ3VyZnRTR3lzeF8wN1ozakh5bC02N0N3WDBKdENadzRsY2dlLXNuaVNncjRhbm8xbXdZMGF5OEstdWRNRm5uSUFSTG5QNGpFNFJ2cVFMeVNlV2RXRk9IdmRQTVgwNVVIMUE4VzlBMmFhd3U5N2J5OGlEMlE0OUkyOGhIcw?oc=5)
 
@@ -71,6 +71,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZx
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
+
+---
+
+### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
+
+2026-11-28 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/cefazolina/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Cefazolina"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Cefazolina. 8 indicaciones predichas."
+permalink: /news/cefazolina/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cefazolina/">
-<meta http-equiv="refresh" content="0; url=/drugs/cefazolina/">
-<script>location="/drugs/cefazolina/"</script>
-<a href="/drugs/cefazolina/">/drugs/cefazolina/</a>
-</html>
+
+# Noticias sobre Cefazolina
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Cefazolina?">
+<strong>Cefazolina</strong> tiene actualmente <strong>1 noticias</strong> y 8 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Cefazolina con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (8)</strong>:<ul>
+<li>Otitis media infecciosa (infectious otitis media)</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 Bronquitis</span></li>
+<li>middle ear disease</li>
+<li>chronic otitis media</li>
+<li>suppurative otitis media</li>
+<li>otosalpingitis</li>
+<li>non-suppurative otitis media</li>
+<li>allergic otitis media</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cefazolina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (1)
+
+### [Hábitos diarios para evitar resfriados, influenza y bronquitis durante el invierno - El Sol de la Laguna - El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «bronchitis» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

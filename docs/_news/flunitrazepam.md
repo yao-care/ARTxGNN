@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flunitrazepam. 8 indicaciones predichas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tiene actualmente <strong>7 noticias</strong> y 8 indicaciones predichas.
+<strong>Flunitrazepam</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (10)
 
 ### [Dentista chilena usa música jazz para mitigar el dolor y la ansiedad en consultas - Portal Metropolitano](https://news.google.com/rss/articles/CBMiswFBVV95cUxOei1oaHMwcUhxYWpIRDM2OGs1VHFoR0swMm0xbnFSWTNWcGh4MEo2ZnhTbWRKVXVWek5ZNWJvSTRXc2ctekpoWUFtVXlCR0hZOWRCSTBmSDRQYzdkNjRNLVVwX1BWa28xV2UzWWdORjRzRWExLWhaT1hXdmYzZWNqQkowUHhNdHBiNlhDd0hVZXMyYUZVODhFT09QMlhTS0xEYmVrcTNMYUFmYjNHNWpQSUowTQ?oc=5)
 
@@ -109,6 +109,36 @@ Fuente: [AlMomento.net](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZS1
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMirAJBVV95cUxOTEJTOUFCbjVKNVBDZUtQSU82QVUzeU05b0trOVJ5a3JmZDRFclZWRTFpNHUzWld5RzJDZTUwczVVVFlfX2NUVkNmSjlRTnBjcW4wLW9hV2U4UVBtOWNCaGFRckxRT3ZZMlp3M1RoVTdvX1VJLU1lWmxxNzlSanVVdXAycmlrZE5Cbmo0ZmNBQnF0NEF6WEF3NXg4MDJjZTJDdkxQRkJEWlMyQXljeGFkQTdWUVV5cnRFR2VPTHpKQmlxa2lJcGRzcGtxVUNQaE0xb0NMaDRGRVF0ZTVidDN0S2pLbTYzSUFyNUo5b3BQSGVJVjhUZWg2ckszTEZTNzJ5QlNzVDBua0U3Zm1rMkI4NmJjcGktOVZyLXlCTWRxOVhzUFI2YkhxWXpBaDTSAbICQVVfeXFMTklEdkh4SlVKVUU2MkJzUjhKY2hFLXM3MUtrYlg0LWFUTHBwUC1NN01QekNkcUE0eWRGUFVkYzhlWkJoZUIzSGdxcm80WGVTcjBEQThFR1JYY19nMUQtZlRsR25ueEp6eF91VGppWmVNbGlhZ3hwcEdVZXVIWVNoVGhSbjdxVEMwd2Nxal9ZSHVoc3lyc2tqZGFRR2doSC1fU0tJNlNjWUtJZm5aUUROLWRJUGZyQWpNLWxNalVxV1ZPUjZQdjFPNEQyV0ZOSkhSM2JLSGw4bUtfdW9ScTY2QWt6MkJRTUJ0dkpJMXo5RXZHeGNIRnBveTV4X0d3UnZ6T204a0ZPUDN5dTA3c0xwWFVMWU5vY1NuNk1hTnVld2RiT3ZJTWRSaXdLV3pqQjFmakRR?oc=5)
+
+---
+
+### [PsicoData registró más de 1.000 llamadas por ansiedad, pánico y duelo - El Estímulo](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sV1FqS0RXejMtTGVoellRM3pVSWZCa05icU4wN294T0FlUXZrZVQzV0VOSGRNQm5FTUlBbThSaGlCYmMzT0dmd3p6Y0pSb3hmazJHdGstVGl4LWFTMW5HSUg1eWpqY0p3ZjZ0bHgtLTRaR0J1SVJEMQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Estímulo](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sV1FqS0RXejMtTGVoellRM3pVSWZCa05icU4wN294T0FlUXZrZVQzV0VOSGRNQm5FTUlBbThSaGlCYmMzT0dmd3p6Y0pSb3hmazJHdGstVGl4LWFTMW5HSUg1eWpqY0p3ZjZ0bHgtLTRaR0J1SVJEMQ?oc=5)
+
+---
+
+### [Ansiedad al hablar por teléfono: causas y cómo superarla hoy - Revista Selecciones México](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXNUaEZFY1M5NHZPb0NMWjdMZVBMZTVtb3RBX0JWOW84bHhjMDhndG96dDdHeHJtV096U2JLNlNpVXRZQ0NldHZ5dkxoeklfbWpFUkt6emwzVEZ4TTJNU1dadTJuQ2V5OTJ2d2NFSEhEQkhpR05tdy1ZNlNubDdFZUJncTZOcWtVVmhic055Mkk?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXNUaEZFY1M5NHZPb0NMWjdMZVBMZTVtb3RBX0JWOW84bHhjMDhndG96dDdHeHJtV096U2JLNlNpVXRZQ0NldHZ5dkxoeklfbWpFUkt6emwzVEZ4TTJNU1dadTJuQ2V5OTJ2d2NFSEhEQkhpR05tdy1ZNlNubDdFZUJncTZOcWtVVmhic055Mkk?oc=5)
+
+---
+
+### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
+
+2026-11-28 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

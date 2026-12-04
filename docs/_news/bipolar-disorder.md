@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre bipolaridad (bipolar disorder)"
+title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre bipolaridad (bipolar disorder). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
-# Noticias sobre bipolaridad (bipolar disorder)
+# Noticias sobre trastorno bipolar (bipolar disorder)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre bipolaridad (bipolar disorder)?">
-<strong>bipolaridad (bipolar disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «bipolaridad» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «bipolaridad» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
+
+2026-12-04
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
+
+---
 
 ### [Crean un modelo de mini cerebro capaz de distinguir la esquizofrenia y bipolaridad con un 92% de precisión](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0QmY3MGRtOVNtWGduazNHNVlaeVVEOTZUUjM1M1JPbzQxZWNTZkE5VzdfcWUtdUJTeVZ6QW9icUVNWFBXR0tpWml2MXRjU2QyQ3hUbl84WjNxMTBXRjJ3Xzdmc0otZ1BmT3ItbEVGNXk4c3pET2RQVW5JY3p0TTN6QWwtek5XSEphX3JGM3pPUlVOUjVRT1h0N2h3QjJBcVJjb3BHbTBUM3M4RGFLdkpuTTNm0gG-AUFVX3lxTE54dXhwZEFCUHNHcEdYM202VUpUQ012TDJUaUdRTUlDazhUZ3JzU1VVZlI0bnJmVVMzTmU5ei11dUJqdEk4aU1uenoyV21haXJKV0RZeVFKa2lmX290SmQ5cElfZTdRTFB3czN6X19SYm5zMlktT0FsTnBlVi1tRzFJNjJzbjBValNWc1dHWDkzQ0pqUEVndG5DTEpoZ0QwZmkwNkFVNEdwaGxXLXNibm9TUXZ2YlpwV3VzZjJONnc?oc=5)
 

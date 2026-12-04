@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pramipexol?">
-<strong>Pramipexol</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
+<strong>Pramipexol</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Pramipexol con las �
 <p><a href="{{ '/drugs/pramipexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (21)
+
+### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5); “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
+
+---
 
 ### [Especialista alerta sobre aumento de diabetes en niños con TEA y TDAH en Monagas](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
 
@@ -94,6 +104,16 @@ Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORW
 
 ---
 
+### [Un trabajador al que el INSS y el juzgado negaron la incapacidad acaba logrando la gran incapacidad por esquizofrenia: "Necesitaba supervisión para asearse, cuidarse y tomar la medicación"](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Expansión](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5)
+
+---
+
 ### [Los futuros parques inundables de Valencia tendrán espacios terapéuticos para niños y personas con TDAH - Actualidad Valencia](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvcTZSVDN6N0xjenQyODl5ekY3ZE5YTVY5T1Bha2JjZHNXWjljMEVpZmJYdWZZZFpFaVlaNWxsQm5PNVFNaEl1NnVpVU1tbzgzbVYwcTQ4SmdXOEdzalNHYkFaZjB0OHYyQ3ZuLWdEUC0tYTR1LWZ6b0VfcnlVdw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">TDAH</span>
@@ -141,6 +161,46 @@ Fuente: [El Ciudadano](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjZ4
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMixAFBVV95cUxQemNYaGluYnZWdlBsTzk2Q09xbm1RcTZpc2I2aVlGa2V0ZnB5VWhteDY3R3BjMm9LcGdjenFoczJJM0xSYkY3Q1NhT2pXaDVKUFNFTHFPSkZYSndPRnZhaUY2M19sUzdGbnc4NjlzVEZvVjh4QjFRZi14Vy1EZlFkeUpUQWFObWhlUjQwS2NSRFE4c0NUYnpUQ3V0MVBKRWY2VjNNTGE2SlF5QzFLNkhQbDVlYjV3RS0xYXNmcTJlUHZZNzJ4?oc=5)
+
+---
+
+### [Prueba de albúmina en LCR podría ayudar a identificar esquizofrenia resistente al tratamiento - Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRFdkTUE2cW5nZWR2bHd0dzltUTRTcVpCa19LUkdfUEZtczFkVl85U0dVZzVYS19oY0t6X2JtSmpJeXdwODRKMDBEblQyZkRvbjNiZjF0a0ZUclRqNjFqLWF3ZlJRdEp0cDJ2U2Y2YXpFVkpfRmY0c1ZIMDBlNWFCMFFnNENpblBYT1paTVFjSnhXTmk2em1Odm1NRm15Q2I0ZGlMSlhWQjA1R2RhZjZlblNTSWRNVEdNVlFkTVFHa2c0ZV9hYjJscTl0T05lVEp6SE82dmRabzJpWHk1Xy1wX3MtRWxoUkVkOWNndHFLVdIB-AFBVV95cUxQVmtsbGRXdzNiQ09wbjFoSjVNclVwcTZ5ZVZkSmkzejBfMmZ6b0l4NjVCbDJJUnpZaTQ4TVYzVjhPcjAwN1JyNUFNczJwUXo1SmlPMjFyeXBJZndoc0ZVUFN2LW0zS2pjMUplWFozVFVZWmlzS0lyb2lkcDVDSzhZeWpqMlcyd2t5Q1d1WHdSenI0VHJKMHNEZnpZYjFmMzBiaHJCa2lWSG15RURtNmdKcWRyclkxd2lpaTdvYVVxeTVDQXIzUE1MNWN3azZ1TW8yOTczTHEtSnZMWDV0cy1kVU1YUW0yU19kTlVSankyQV9UdVpDMDZKSA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRFdkTUE2cW5nZWR2bHd0dzltUTRTcVpCa19LUkdfUEZtczFkVl85U0dVZzVYS19oY0t6X2JtSmpJeXdwODRKMDBEblQyZkRvbjNiZjF0a0ZUclRqNjFqLWF3ZlJRdEp0cDJ2U2Y2YXpFVkpfRmY0c1ZIMDBlNWFCMFFnNENpblBYT1paTVFjSnhXTmk2em1Odm1NRm15Q2I0ZGlMSlhWQjA1R2RhZjZlblNTSWRNVEdNVlFkTVFHa2c0ZV9hYjJscTl0T05lVEp6SE82dmRabzJpWHk1Xy1wX3MtRWxoUkVkOWNndHFLVdIB-AFBVV95cUxQVmtsbGRXdzNiQ09wbjFoSjVNclVwcTZ5ZVZkSmkzejBfMmZ6b0l4NjVCbDJJUnpZaTQ4TVYzVjhPcjAwN1JyNUFNczJwUXo1SmlPMjFyeXBJZndoc0ZVUFN2LW0zS2pjMUplWFozVFVZWmlzS0lyb2lkcDVDSzhZeWpqMlcyd2t5Q1d1WHdSenI0VHJKMHNEZnpZYjFmMzBiaHJCa2lWSG15RURtNmdKcWRyclkxd2lpaTdvYVVxeTVDQXIzUE1MNWN3azZ1TW8yOTczTHEtSnZMWDV0cy1kVU1YUW0yU19kTlVSankyQV9UdVpDMDZKSA?oc=5)
+
+---
+
+### [GRAN NOTICIA, inmigrantes legales e indocumentados en EE. UU.: ICE LIBERÓ a una haitiana con esquizofrenia que murió de hipotermia días después - Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
+
+---
+
+### [Reportan como desaparecidas a madre e hija con esquizofrenia en Capotillo - El Nuevo Diario](https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFHSUp0OGZ4cUlSNFItQjNhYVpPZVVHRVFjcFhoSUVfcEc2SDFyVmF4bXpjeEpwczRSZnQ2QXFyX3R2ZUNKa2w2SklWalNSMklpNldRMl94c2RwdDRfQkJaeEw1UUR0WF9RQ0k4cW9aampHSlVQSFZmSUdndFlwMTN0RjJrQkVOWjEzMUVNSkpZRVhuWXNKOGFOVzd2ZV9GNmNxZ1BB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFHSUp0OGZ4cUlSNFItQjNhYVpPZVVHRVFjcFhoSUVfcEc2SDFyVmF4bXpjeEpwczRSZnQ2QXFyX3R2ZUNKa2w2SklWalNSMklpNldRMl94c2RwdDRfQkJaeEw1UUR0WF9RQ0k4cW9aampHSlVQSFZmSUdndFlwMTN0RjJrQkVOWjEzMUVNSkpZRVhuWXNKOGFOVzd2ZV9GNmNxZ1BB?oc=5)
+
+---
+
+### [La esperanza de vida de personas con esquizofrenia es 15 años menor a la general - Médicos y Pacientes](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU4tVURJaWgyNmVuZzFwYm5pWFVqUFhYaENWczdxbkg1enJLbVJscUp2c1RfbU9zQTk4MDZnWGp5NDBSYWt6dU5lM1l2a2NOeGNKUE1udTZxakx3VXRRY0RxVGllRmVKQUw2a3k5eU1rTDl0WEZuUmxMTk1DSGJ1aEg1TGxaRWZzMUpHZ0t4WUQ5c2duZlpURUZDZ0FXTnliQVNwemRQM09GOV9CNGFmOEd4QldsX1R3ZUR2NVNKbw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Médicos y Pacientes](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU4tVURJaWgyNmVuZzFwYm5pWFVqUFhYaENWczdxbkg1enJLbVJscUp2c1RfbU9zQTk4MDZnWGp5NDBSYWt6dU5lM1l2a2NOeGNKUE1udTZxakx3VXRRY0RxVGllRmVKQUw2a3k5eU1rTDl0WEZuUmxMTk1DSGJ1aEg1TGxaRWZzMUpHZ0t4WUQ5c2duZlpURUZDZ0FXTnliQVNwemRQM09GOV9CNGFmOEd4QldsX1R3ZUR2NVNKbw?oc=5)
 
 ---
 

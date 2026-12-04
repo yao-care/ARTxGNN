@@ -1,16 +1,139 @@
 ---
-layout: id_redirect
-permalink: /news/fluoxetina/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Fluoxetina"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Fluoxetina. 8 indicaciones predichas."
+permalink: /news/fluoxetina/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/fluoxetina/">
-<meta http-equiv="refresh" content="0; url=/drugs/fluoxetina/">
-<script>location="/drugs/fluoxetina/"</script>
-<a href="/drugs/fluoxetina/">/drugs/fluoxetina/</a>
-</html>
+
+# Noticias sobre Fluoxetina
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Fluoxetina?">
+<strong>Fluoxetina</strong> tiene actualmente <strong>5 noticias</strong> y 8 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Fluoxetina con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L3</li>
+<li><strong>Indicaciones predichas (8)</strong>:<ul>
+<li>Trastorno esquizotípico de la personalidad (schizotypal personality disorder)</li>
+<li>schizoid personality disorder</li>
+<li>paranoid personality disorder</li>
+<li>histrionic personality disorder (disease)</li>
+<li>benign paroxysmal torticollis of infancy</li>
+<li>manic bipolar affective disorder</li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 fobia</span></li>
+<li>Ohdo syndrome and variants</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fluoxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (5)
+
+### [La insólita fobia que Soledad Pastorutti sufrió durante varios años: «Muy asquerosa» - El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
+
+---
+
+### [Nueva fobia desbloqueada: el momento en el que un bache oculto ‘devora’ a un motociclista (VIDEO)](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVRLWURTVFJfckRWU000ZU5aQ0FRVmVJSWJ6dHZZZG0zRlAwd1ZVXy1TNXVjdmxfSjNhdDUxbWxRMXZCUHdEUTVDZUFpdTV3NGtJemloaEdzUkhacWNqWkNvQXVmZUtBTFNFU2VRLXYweC0ySVltcnNlRG56OW1FWHM3WmE1VENvNDZ6alhSZXVuZzFEWUx0bXN2THd1WUowYkRHSWxsYmFCMlRRRmFCaVFXLXVZdEp5dUV4b2tJMjdsLVRZLVItWDJQSmZ3ZXp1T3BpWUhCM1VmS1JxYThXbVJEMk9JUG5JUjcyRg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVRLWURTVFJfckRWU000ZU5aQ0FRVmVJSWJ6dHZZZG0zRlAwd1ZVXy1TNXVjdmxfSjNhdDUxbWxRMXZCUHdEUTVDZUFpdTV3NGtJemloaEdzUkhacWNqWkNvQXVmZUtBTFNFU2VRLXYweC0ySVltcnNlRG56OW1FWHM3WmE1VENvNDZ6alhSZXVuZzFEWUx0bXN2THd1WUowYkRHSWxsYmFCMlRRRmFCaVFXLXVZdEp5dUV4b2tJMjdsLVRZLVItWDJQSmZ3ZXp1T3BpWUhCM1VmS1JxYThXbVJEMk9JUG5JUjcyRg?oc=5)
+
+---
+
+### [Fobia a la verdad - El Líbero](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zUXBmRjJ2U2VlT2l0S3hZRC1GdHFqYjhDejItTDc1d1F5RDZFa00zU0NETi1kOEhZRzRTQ195UXFJQUFBSTFMQTQ4RnlYbUYyUUF2RlkySDd5VGJIcGJSM1k0a19Gci1GZ3c?oc=5)
+
+2026-11-30 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [El Líbero](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zUXBmRjJ2U2VlT2l0S3hZRC1GdHFqYjhDejItTDc1d1F5RDZFa00zU0NETi1kOEhZRzRTQ195UXFJQUFBSTFMQTQ4RnlYbUYyUUF2RlkySDd5VGJIcGJSM1k0a19Gci1GZ3c?oc=5)
+
+---
+
+### [“Los gatos y su fobia a los veterinarios" - Si no me crees, compruébalo - La rosa de los vientos - Onda Cero](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVy1XN25HOGY0OE1ldy1INXVNTDl2VGRZTXpFamtQYTFIUXd3cDhlLUdhRy10ZzZEUjdWcGJ2SWkyYlR5djZYaFY0OEtqeGNZcnRnNkxHbVNuUW1UUGNuUXRoSERWWU95aW9wb3lGY2hsNllGUmN1YVlEX1BHbUFaVnh5ODZxRFBrNUVZTzY2REZXeWR5aXhLWEMzQTF4VVAxY01HbGRnNFRaRUFuWFI2UkpYdW9jYXdTbHNqeEFSSjkzclBxMW9mdU91UHZRbko1VDRjZmNmLTc3UXlvMExmM0tHclE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVy1XN25HOGY0OE1ldy1INXVNTDl2VGRZTXpFamtQYTFIUXd3cDhlLUdhRy10ZzZEUjdWcGJ2SWkyYlR5djZYaFY0OEtqeGNZcnRnNkxHbVNuUW1UUGNuUXRoSERWWU95aW9wb3lGY2hsNllGUmN1YVlEX1BHbUFaVnh5ODZxRFBrNUVZTzY2REZXeWR5aXhLWEMzQTF4VVAxY01HbGRnNFRaRUFuWFI2UkpYdW9jYXdTbHNqeEFSSjkzclBxMW9mdU91UHZRbko1VDRjZmNmLTc3UXlvMExmM0tHclE?oc=5)
+
+---
+
+### [Gustavo Petro respaldó a Nelfy Melo, que se defendió de las acusaciones de Angie Rodríguez por supuesta ilegalidad en sus títulos académicos: "Fobia social”](https://news.google.com/rss/articles/CBMiowJBVV95cUxNZkhrSld1ejZ5bGtPZEJVZmxaYkl6UVpQQUVwejdJeHBuQnB4bHVSclI1dWxqbC1tZk1ucGZZdHRYZ3hLa1ZidUxzUXF4aDdxX2hxdXkwWEVHb3hvSWdvbWc3dGhTR0JFcXF5UkJTd1FzZXRNYm5EcnRDVVdLQUZRbFBCZzliTnlQM1pyYUw3LWtlaWpDcmlBZHZPWkhhZnp4YVJzLVE0VGxlbGZOOTgwVjVlUWdBVXZtWWZqeEswUkozZWZNWlRacTBqY3l3MWZmd2l6S0V4SmxVZFVuYUxkVWxlblNJU3ppRUVkSDc1MWZGd1lDdFJXVHN2SnQ5Wll5eko3aUlrMVhmWjNIODZZcUdMcVg4ZDBzcXlNUGkzY2Y5M1HSAb4CQVVfeXFMT0I4ekhtOUY1REZTMVdodzl1X0Z5WW55YUhpZ1E5ZGlqVDFjS00xaWRQVzdqd3owVGtGNllCYU5LYkVJcDFienNmSnFSTGh5aVc0dkozM2xCUUFHMFhKSk05UjdLOEhQN2dhSy1NQjUwVmhNa25FTzRKcnBDVmFDal8yVWZnRnM2NkNjNmNGak5lYXc0Z2JpQVVhbHlDa25hTGlqNDQyeGIxdml2eGZldkkwT1ZxUDhyN240RldITFQ4UUMwSUIySTVGaG9wSnR1MmI0ai1zRENHbmxQU1h0SE1rME1jTlR2X3RlOG5jUzJ4cDZuRXdGS0hGTHdORXhuR2Y2V2dPVmpZZWk3TWZBNGFsNXpJSTlqdDdwVlRucUNmS3ZGSGdDOTlzeHlYQ2h0bTRrRzJoOHg3ZGdmVGd3?oc=5)
+
+2026-11-28 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiowJBVV95cUxNZkhrSld1ejZ5bGtPZEJVZmxaYkl6UVpQQUVwejdJeHBuQnB4bHVSclI1dWxqbC1tZk1ucGZZdHRYZ3hLa1ZidUxzUXF4aDdxX2hxdXkwWEVHb3hvSWdvbWc3dGhTR0JFcXF5UkJTd1FzZXRNYm5EcnRDVVdLQUZRbFBCZzliTnlQM1pyYUw3LWtlaWpDcmlBZHZPWkhhZnp4YVJzLVE0VGxlbGZOOTgwVjVlUWdBVXZtWWZqeEswUkozZWZNWlRacTBqY3l3MWZmd2l6S0V4SmxVZFVuYUxkVWxlblNJU3ppRUVkSDc1MWZGd1lDdFJXVHN2SnQ5Wll5eko3aUlrMVhmWjNIODZZcUdMcVg4ZDBzcXlNUGkzY2Y5M1HSAb4CQVVfeXFMT0I4ekhtOUY1REZTMVdodzl1X0Z5WW55YUhpZ1E5ZGlqVDFjS00xaWRQVzdqd3owVGtGNllCYU5LYkVJcDFienNmSnFSTGh5aVc0dkozM2xCUUFHMFhKSk05UjdLOEhQN2dhSy1NQjUwVmhNa25FTzRKcnBDVmFDal8yVWZnRnM2NkNjNmNGak5lYXc0Z2JpQVVhbHlDa25hTGlqNDQyeGIxdml2eGZldkkwT1ZxUDhyN240RldITFQ4UUMwSUIySTVGaG9wSnR1MmI0ai1zRENHbmxQU1h0SE1rME1jTlR2X3RlOG5jUzJ4cDZuRXdGS0hGTHdORXhuR2Y2V2dPVmpZZWk3TWZBNGFsNXpJSTlqdDdwVlRucUNmS3ZGSGdDOTlzeHlYQ2h0bTRrRzJoOHg3ZGdmVGd3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
