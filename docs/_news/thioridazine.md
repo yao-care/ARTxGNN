@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thioridazine?">
-<strong>Thioridazine</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Thioridazine</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 <p><a href="{{ '/drugs/thioridazine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
 
 ### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
 
@@ -201,6 +201,16 @@ Fuente: [El Tribuno](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1J4Um
 <span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [Página|12](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQUU1V1JtUElMaVZIZ1d2bFZBQ09LYWVsOWpuakwzZXJITHJJNFp2NDN6dm5fWmlyUEY3VGs0ZjJOUEkwY1Yzd2VuZVQzUWFXQ2REYVFKSFlmMy1YZnpubXNsbTZyNVZEQXU3MXBlc0xUbUpESFN6X3lCcWZlVEhBZzNGSWJXSFNUZ3FpWjdONy0wUDZ0S1ZLeXdseUt3UldJSXpEdG1lbWdzSkNyaFplMA?oc=5)
+
+---
+
+### [Kalimba padece bipolaridad en segundo grado: ¿qué es? - TV Azteca](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0VLZ19Lc1ZGcTh5eGt6UmhQOVl5OEg0a0ltT0NGT0N6bFhIcm4zS3ZZV18tZmtuLWRMemNEQVBRelhqeUlvdGhkVzI1Zm5ZWWVZTlIxQTg2bXhaenNmU1ROTWQ1NTJPLTVPZW4xTjY1dk9pMW1QYndwaW9fQzkxU3RBUmR3d01CQmhLWEpPSXU0N1IwS1JQS2dYWko?oc=5)
+
+2026-11-28 <span class="news-indication-tag">bipolaridad</span>
+
+<span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0VLZ19Lc1ZGcTh5eGt6UmhQOVl5OEg0a0ltT0NGT0N6bFhIcm4zS3ZZV18tZmtuLWRMemNEQVBRelhqeUlvdGhkVzI1Zm5ZWWVZTlIxQTg2bXhaenNmU1ROTWQ1NTJPLTVPZW4xTjY1dk9pMW1QYndwaW9fQzkxU3RBUmR3d01CQmhLWEpPSXU0N1IwS1JQS2dYWko?oc=5)
 
 ---
 

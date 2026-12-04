@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flunitrazepam?">
-<strong>Flunitrazepam</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
+<strong>Flunitrazepam</strong> tiene actualmente <strong>19 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <li class="indication-matched">anxiety<span class="indication-tag">📰 ansiedad</span></li>
 <li>anxiety disorder</li>
 <li>alcohol withdrawal delirium</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agorafobia</span></li>
 <li>tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy)</li>
 <li>atrophoderma vermiculata</li>
 </ul></li>
@@ -40,7 +40,97 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (19)
+
+### [Endurecimiento de medidas migratorias dispara ansiedad, pero 'círculos de sanación' ofrecen refugio en El Barrio - City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
+
+---
+
+### [Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta - La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkgxR2NpcUwyWERIY2ZVeGktbGtiV2ZVbHEteF90aGttRGJBaDJtOERxT21tUi1qLWlvcHVpTXVPdlBEZldVdjNXdDNSOGZpTkswV1pmcDF6c3JtRHBDRVNWNW5ZclFzYzVoalZ3VWNsRExtS2hIMnJRak4wX1dRYW5zTnp4WDBzTTF2emJQQmtaUlBuVkhKc3B0eWJWZlBzeno5XzRDYWkxRUtpbmd0M01oQV9Edm5RZmpVQ3o2X1pUNVRFSldSTHlMZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkgxR2NpcUwyWERIY2ZVeGktbGtiV2ZVbHEteF90aGttRGJBaDJtOERxT21tUi1qLWlvcHVpTXVPdlBEZldVdjNXdDNSOGZpTkswV1pmcDF6c3JtRHBDRVNWNW5ZclFzYzVoalZ3VWNsRExtS2hIMnJRak4wX1dRYW5zTnp4WDBzTTF2emJQQmtaUlBuVkhKc3B0eWJWZlBzeno5XzRDYWkxRUtpbmd0M01oQV9Edm5RZmpVQ3o2X1pUNVRFSldSTHlMZw?oc=5)
+
+---
+
+### [Alliana anticipa más cambios en el gabinete y dispara la ansiedad de los ministros - La Política Online](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT0FYZlZvN2hXSmtRTnVEeXJZaWZpQVUxTnl2ZWt4LWNqZWhUR0dCS3pEMGdPMlJlWEY5YWVxZFlUUTJlcU5aVnl4elhENFhtdVdscHVYT3l0WFVUbVVGbUZlVmRPVU05WHljZXU1VkduRm5qUlJMV2syblVMZ0hkTzdfWmJfazc4SldpV0NCRFVJWHBVZFB2eVdVTnRDRGpValI5NnBYWlQ1U3c3X0lBbTJYal9XamVWUUs1N2pNRXNFZ3VZUEJlWWhrSFNmRWNYVldB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [La Política Online](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT0FYZlZvN2hXSmtRTnVEeXJZaWZpQVUxTnl2ZWt4LWNqZWhUR0dCS3pEMGdPMlJlWEY5YWVxZFlUUTJlcU5aVnl4elhENFhtdVdscHVYT3l0WFVUbVVGbUZlVmRPVU05WHljZXU1VkduRm5qUlJMV2syblVMZ0hkTzdfWmJfazc4SldpV0NCRFVJWHBVZFB2eVdVTnRDRGpValI5NnBYWlQ1U3c3X0lBbTJYal9XamVWUUs1N2pNRXNFZ3VZUEJlWWhrSFNmRWNYVldB?oc=5)
+
+---
+
+### [Consuegra acoge una conferencia sobre ansiedad y manejo del estrés - Ayuntamiento de Consuegra](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3RGZHR6eExyYUhNRjl4dGt3WGdWZEdkdlB3NUtzajBhc2pQdzd1cjMxbEpCUkRRSHVOM1Z4emN1aHY2SGgxcWZBSXU0LWNKRWVrZGNubHRUMUtsYWVFVGdZX1E4cTA2RnMwVEhFSU5ubmRmTVJZN29uRFdyRUNUeVV0OF83cGFZUnRHekdBTWVabEJjVWlv?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Ayuntamiento de Consuegra](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3RGZHR6eExyYUhNRjl4dGt3WGdWZEdkdlB3NUtzajBhc2pQdzd1cjMxbEpCUkRRSHVOM1Z4emN1aHY2SGgxcWZBSXU0LWNKRWVrZGNubHRUMUtsYWVFVGdZX1E4cTA2RnMwVEhFSU5ubmRmTVJZN29uRFdyRUNUeVV0OF83cGFZUnRHekdBTWVabEJjVWlv?oc=5)
+
+---
+
+### [Ansiedad y estrés laboral dominan las consultas psicológicas; jóvenes buscan apoyo en la IA - Portal Liberación](https://news.google.com/rss/articles/CBMivgFBVV95cUxObTNFbVJyR1I4djBRWnhhNGZoazVxTGVNcUpvMW5ycGNZVlNvdlB4azVhMndVOXNwQ3FmUnRDT2JFWGxBZXJ4SzBYVmhzOW5Vdmo3VUFIclZfdnBqbjd0LThibXlZX2lteTdKOEJ2UHM3VFdVdEczTklBbmNfOW93a0dyNjFxaXJUNGU1YW5pclF5RERJT0JVM2c2WmlJSnhTa1ZRNHgyTHU1M0phYTNiSDdtNVhOMmpiU2tfdmFn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Portal Liberación](https://news.google.com/rss/articles/CBMivgFBVV95cUxObTNFbVJyR1I4djBRWnhhNGZoazVxTGVNcUpvMW5ycGNZVlNvdlB4azVhMndVOXNwQ3FmUnRDT2JFWGxBZXJ4SzBYVmhzOW5Vdmo3VUFIclZfdnBqbjd0LThibXlZX2lteTdKOEJ2UHM3VFdVdEczTklBbmNfOW93a0dyNjFxaXJUNGU1YW5pclF5RERJT0JVM2c2WmlJSnhTa1ZRNHgyTHU1M0phYTNiSDdtNVhOMmpiU2tfdmFn?oc=5)
+
+---
+
+### [Perdedor le canta a la ansiedad con 'Pasiflora' - Valencia Plaza](https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2VQNWE1Y3YzbFdhazRYSUxTb3NxRWNkTnE3WXJpWjNjem9iNms0NUZ0eUVlWWxaRFlzam83dGROangxTENWR1FZcFJ1RGRUd1JuWnpadlJ2aFQtMU5LNTNNbXoySzZHUDAtSGc5alBQdzhiQ2tpbkJsb0RNVnp5V1ozWVZHOEtfWU1kUV93SVZkWi1UYTgycm9LOW1HSEc2UDRzbmVScTZZN2lhQlhKOTMzZ3k?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2VQNWE1Y3YzbFdhazRYSUxTb3NxRWNkTnE3WXJpWjNjem9iNms0NUZ0eUVlWWxaRFlzam83dGROangxTENWR1FZcFJ1RGRUd1JuWnpadlJ2aFQtMU5LNTNNbXoySzZHUDAtSGc5alBQdzhiQ2tpbkJsb0RNVnp5V1ozWVZHOEtfWU1kUV93SVZkWi1UYTgycm9LOW1HSEc2UDRzbmVScTZZN2lhQlhKOTMzZ3k?oc=5)
+
+---
+
+### [Gabriela Pérez, psiquiatra, cómo activar el mecanismo natural del cuerpo para calmar la ansiedad en 5 minut...](https://news.google.com/rss/articles/CBMijwJBVV95cUxNTERzOXF1NVBtNTNWUG5uNUVGQXZMbWo2QzlBdmVrVW0tZjVzOGNZc1dmdk1nMVJ5a1VZTWx2TVhaWExGQ09RVS0tQndESEdxMFA4dlhLeThUMkZDaVlnXzBCYWVOS1k1NnFCRTkxQXZyLWFaVkRTMEExZWlBX3E1QzdEQ0VnVkJpVHZ6WGt1WU1sMjNGck9hMzU5aUZKZFQ4dHdlVTR5RU1KMER0LXRtR3hiSzh3Z1B4U0xQQWgxb2ljZDNEQ2JSbmwxUTV4RUJ0LVJ5ZDZfMnkwTkluOXhOakNSdWpRd3RSSmhFamlQcnhWdkdqNkRjUFp5VktZS3czRFNiMXA1MWwwc0hVM1Jj0gGUAkFVX3lxTE9VU2hhMlNybUtZcXUxbGhFR1liY21NV1NLWG5LWThiTjBkMTZFTWdvNDhmY1o3NkxQZEw4LXhESzlNaGJuRmJNbExJNzdSbk8xQTZaWVI3d09sX0dxRnZtQWtENnJ3YVJSR2owWV9YY0hJWmNUMVJWZmlmQ3QxZzJpVEFnbkU2eEtoV3JkbjExZHE0UC1PVGxaZVJHYTFxVjF5M1lCbFVUYjdmNGFyOFpiMVpNZ0FBY3pZS1ljT2xnck41cW1KWUpmTDI2LTZVWW96T2ozWkVtZlFuZTFscjg2NDNFNjB0R1M0V0pXRFduOVhmZEF1QWJ1Nk9TZml1aDdzMzBjb01mOEhiYXVWVWdIdHc4bg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMijwJBVV95cUxNTERzOXF1NVBtNTNWUG5uNUVGQXZMbWo2QzlBdmVrVW0tZjVzOGNZc1dmdk1nMVJ5a1VZTWx2TVhaWExGQ09RVS0tQndESEdxMFA4dlhLeThUMkZDaVlnXzBCYWVOS1k1NnFCRTkxQXZyLWFaVkRTMEExZWlBX3E1QzdEQ0VnVkJpVHZ6WGt1WU1sMjNGck9hMzU5aUZKZFQ4dHdlVTR5RU1KMER0LXRtR3hiSzh3Z1B4U0xQQWgxb2ljZDNEQ2JSbmwxUTV4RUJ0LVJ5ZDZfMnkwTkluOXhOakNSdWpRd3RSSmhFamlQcnhWdkdqNkRjUFp5VktZS3czRFNiMXA1MWwwc0hVM1Jj0gGUAkFVX3lxTE9VU2hhMlNybUtZcXUxbGhFR1liY21NV1NLWG5LWThiTjBkMTZFTWdvNDhmY1o3NkxQZEw4LXhESzlNaGJuRmJNbExJNzdSbk8xQTZaWVI3d09sX0dxRnZtQWtENnJ3YVJSR2owWV9YY0hJWmNUMVJWZmlmQ3QxZzJpVEFnbkU2eEtoV3JkbjExZHE0UC1PVGxaZVJHYTFxVjF5M1lCbFVUYjdmNGFyOFpiMVpNZ0FBY3pZS1ljT2xnck41cW1KWUpmTDI2LTZVWW96T2ozWkVtZlFuZTFscjg2NDNFNjB0R1M0V0pXRFduOVhmZEF1QWJ1Nk9TZml1aDdzMzBjb01mOEhiYXVWVWdIdHc4bg?oc=5)
+
+---
+
+### [Cuándo la ansiedad es señal de alerta, según Conrado Estol - Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT0dJV1RFSVBDV01iQklYal9aYlY1dGIteUVKem9WdWpLVkdtZFp3N0xWeE84cFlpM0U0VlVfckFvSzN3WUowUVFfOHJ3ZGNScHJEck40T2lXeThCcXUwY09Hd1MtX0pEWWZYdlRMZ1NrWFoxMHpoalZlWGpCby1hd0YzWlhvYXF6M1hCZGZ6bEw4cm0yWkE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT0dJV1RFSVBDV01iQklYal9aYlY1dGIteUVKem9WdWpLVkdtZFp3N0xWeE84cFlpM0U0VlVfckFvSzN3WUowUVFfOHJ3ZGNScHJEck40T2lXeThCcXUwY09Hd1MtX0pEWWZYdlRMZ1NrWFoxMHpoalZlWGpCby1hd0YzWlhvYXF6M1hCZGZ6bEw4cm0yWkE?oc=5)
+
+---
+
+### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">agorafobia</span>
+
+<span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
+
+---
 
 ### [Dentista chilena usa música jazz para mitigar el dolor y la ansiedad en consultas - Portal Metropolitano](https://news.google.com/rss/articles/CBMiswFBVV95cUxOei1oaHMwcUhxYWpIRDM2OGs1VHFoR0swMm0xbnFSWTNWcGh4MEo2ZnhTbWRKVXVWek5ZNWJvSTRXc2ctekpoWUFtVXlCR0hZOWRCSTBmSDRQYzdkNjRNLVVwX1BWa28xV2UzWWdORjRzRWExLWhaT1hXdmYzZWNqQkowUHhNdHBiNlhDd0hVZXMyYUZVODhFT09QMlhTS0xEYmVrcTNMYUFmYjNHNWpQSUowTQ?oc=5)
 

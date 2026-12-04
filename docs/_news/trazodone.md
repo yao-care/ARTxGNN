@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trazodone?">
-<strong>Trazodone</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Trazodone</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Trazodone con las ú
 <li>schizotypal personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li>tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy)</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agorafobia</span></li>
 <li class="indication-matched">phobic disorder<span class="indication-tag">📰 fobia</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Trazodone con las ú
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">agorafobia</span>
+
+<span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
+
+---
 
 ### [La insólita fobia que Soledad Pastorutti sufrió durante varios años: «Muy asquerosa» - El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
 

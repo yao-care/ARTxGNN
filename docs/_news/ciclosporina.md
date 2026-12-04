@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ciclosporina?">
-<strong>Ciclosporina</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
+<strong>Ciclosporina</strong> tiene actualmente <strong>8 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ciclosporina con las
 <p><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZ9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZ9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
+
+---
 
 ### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
 
