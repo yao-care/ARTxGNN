@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>4 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
 
 ### [El acné en adultos: una afección que va más allá de la adolescencia y puede afectar la autoestima - N Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFM1em5IOFZobGZRNzgzQmVoVlR1NXBRdElLdjBjeXMyRnJROFd3WXJDX29lcW1KNlJjS0dMQjgwT1JvNUkxNUNzaUlERE1nUDVuTzVqOTJlRjFEQ0JqanI0TTd4VmJDeFAycTRGS1FKWDhfcHJUd0VDNHNqVXFaZmdLcEZtWTFuUUNYTUl1eHd5cFQtMm5zcV9hNFBneU5aV2Q5VEpFYk5lSzJNZXdmT2c1S2g2T21sb1d5UVpUeFhZbkU?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
 
 Fuente: [N Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFM1em5IOFZobGZRNzgzQmVoVlR1NXBRdElLdjBjeXMyRnJROFd3WXJDX29lcW1KNlJjS0dMQjgwT1JvNUkxNUNzaUlERE1nUDVuTzVqOTJlRjFEQ0JqanI0TTd4VmJDeFAycTRGS1FKWDhfcHJUd0VDNHNqVXFaZmdLcEZtWTFuUUNYTUl1eHd5cFQtMm5zcV9hNFBneU5aV2Q5VEpFYk5lSzJNZXdmT2c1S2g2T21sb1d5UVpUeFhZbkU?oc=5)
+
+---
+
+### [Almirall abre mercado a su terapia contra el acné en el sudeste asiático con una licencia a Hyphens - El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwV9IB7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwVw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwV9IB7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwVw?oc=5)
 
 ---
 

@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/minoxidil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Minoxidil"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Minoxidil. 10 indicaciones predichas."
+permalink: /news/minoxidil/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/minoxidil/">
-<meta http-equiv="refresh" content="0; url=/drugs/minoxidil/">
-<script>location="/drugs/minoxidil/"</script>
-<a href="/drugs/minoxidil/">/drugs/minoxidil/</a>
-</html>
+
+# Noticias sobre Minoxidil
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Minoxidil?">
+<strong>Minoxidil</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Minoxidil con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (10)</strong>:<ul>
+<li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
+<li>congenital hypotrichosis milia</li>
+<li>diffuse alopecia areata</li>
+<li>pseudopelade of Brocq</li>
+<li>pulmonary arterial hypertension</li>
+<li>pulmonary arteriovenous malformation (disease)</li>
+<li>pulmonary arterial hypertension associated with congenital heart disease</li>
+<li>primary hereditary glaucoma</li>
+<li>pulmonary arterial hypertension associated with schistosomiasis</li>
+<li>pulmonary arterial hypertension associated with HIV infection</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (1)
+
+### [¿Por qué está de moda el minoxidil?](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
+
+Fuente: [EFESalud](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

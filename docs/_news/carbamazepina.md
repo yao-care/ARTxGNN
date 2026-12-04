@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbamazepina. 3 indicaciones predichas."
 permalink: /news/carbamazepina/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Carbamazepina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbamazepina?">
-<strong>Carbamazepina</strong> tiene actualmente <strong>4 noticias</strong> y 3 indicaciones predichas.
+<strong>Carbamazepina</strong> tiene actualmente <strong>5 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 <p><a href="{{ '/drugs/carbamazepina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Telemundo Chicago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5)
+
+---
 
 ### [La enfermedad de su hija cambió sus vidas y ahora buscan llevar alegría a otros niños con cáncer en Navidad - Tus Buenas Noticias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNN2FRVS1waGs2NVdFd2ZuNUZPaEVEU21UeHNvdlAwTWtxNWRnRDZCNUdiVFkwZnU5WFNpUnZacGV1YWVodlk0S0ZVMXZZWlhsWl9xbHZiR05CaHh3amFSTUVFUmgweF9CMnFnT1BBcFpkMS0tSVNkWnVDYVBvM2s3UHprTC1feDMxQmdib0lMWkRabG91S2hLcVZnYlBfYWh4a0U0ZER3R1otYWVNSEZrb3dJQy1kM096Rk9wZDNSNWJGLWRrcTYwU3FlQk8tdm5ONlcwNEptMFBNXzNINXR5SlFMT3pvZkF1NGZvVkZCblR4cmJw0gH6AUFVX3lxTE52eld0SmlSdE5GNzlQbFd3MFBabVBpQzJ0Wkp6cFpVbFlnNUY5azlnblpBWUhmd0k1TnhzUUtaMHVWUG5wLUhMdU5SZXRhaXRLOWxtWDByOHRGUThENEs4Y1piSkhFR05obDhVWjljMUVjYV83N1hRakJqMlBCTkxIaUlFUjF3VG5PWnZraHpRTkNPdl9XS1AxSUVlY0tiazcycEVocDdmNjM1UnBZczZUXy1jbVJFXzlQWmZOM2prWnlsWVJBVE9XOWtvYWxJZ3VCZ1ZpMUZvZGVGckhKdG9ua2dKaXZVUGZ0UGE5RGJESnV5VzB4NW50VXc?oc=5)
 
