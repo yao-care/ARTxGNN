@@ -1,7 +1,72 @@
 {
-  "generated": "2026-12-05T13:12:51.731620+00:00",
-  "count": 138,
+  "generated": "2026-12-05T21:51:43.211362+00:00",
+  "count": 162,
   "news": [
+    {
+      "id": "778aa2fd863e",
+      "title": "Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación",
+      "published": "2026-12-05T14:14:50+00:00",
+      "sources": [
+        {
+          "name": "Más Encarnación",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da499947415e",
+      "title": "Síndrome de intestino irritable: qué es, cómo tratar cada tipo y qué señales exigen ir al médico - Medicina y Salud Pública",
+      "published": "2026-12-05T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMVNNOGF3bk11QkNkSUktdmw0Q0o2U2R5UE1nVGprV05POTFzSnBGeFJSN0hySHpxX0VuM2MyT21vbXNadEJ0Q016anBxQ3laQk4yXzg0UXEzaDBZRnVDckZuSThyS0lYTHM1VU9sbkJqeHFBclFWZXp0MTE0VGZCRi01M09UNVpxam5EVE9mR0ZlOGJoS0hqbVdyNGJ2TTB5TlktM010U0cycVB4MDE0SzlqS083VjMyNXB2di1SVGNjellrQjh3eGoxemN4V1h0VldkSkZxSzY1LXIyZE1LWEZva2dEYk9EaUVnUE1PaFQ0SmPSAfgBQVVfeXFMUGU5WjM4NDZld0VNUlhtRTRrdi12RzVlMHBlUG9oVFpfVDRGMGxuYjN4ODlwZkJGbUFfZzlMVU96NmFQS18taGIwZzdpZlJjRGFvNkZWQWpaTS10NEFNN3A2Y2NrZUlYaGFacHV3UVI0M0I5Qzl1Q1NqT1FmcXV0eG44RXVreHNJRGFUV3hGNHJ0NWROVS1rSmFrWXc2MVFpd3BDakNlRGppQWMzLXFvX1o0MGZTalhnZVFEMTdxa1BpTDVINTk4bVM0UjEtUVZQdHJ4OV95WWF0VWd4X3FYMWdKOV82bndDUjJVMjk3cEExcWJ6WWFxRHI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "intestino irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4835f5be80c6",
       "title": "México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Nueva Inglaterra",
@@ -18,6 +83,606 @@
           "name": "obesity",
           "keyword": "obesidad",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1dd4d6330bdd",
+      "title": "“Tener VPH no significa cáncer”: así funciona la prueba casera que busca llegar a Colombia - Revista Semana",
+      "published": "2026-12-04T22:41:16+00:00",
+      "sources": [
+        {
+          "name": "Revista Semana",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQTVQZkJWTDBaelhXbU9WRG9Oak44YkNRejUzNWVMRVVVb0htYlRNYlRyeHBQY1FqUDR6cEZuM1YwRk1aaWlCWjJJd1AtbTI4eG1ydWgwYXBoT3A1a1BvdFMybnQ3UThuUWlNdnN4cTRCMkVFX3hFUjNGeUNuRjcyZ01WdmtBZXZHeW5XOFNWSFN6N1VGZlByMExtTEtCNkpiSHlpcHlKaWVwTFQ1ZENOXzhYd3dCRzhObTdvaUJGN2V5Q2VCOUcxOTExYjRCODdlQ1Y0TjFrRGFCZ9IB3wFBVV95cUxPSjFhWFBBVWo4akFPeG1RWGQ4dFZNVkFpUVFhZnNJNUtGa1V3WVBrT2hMRnlLUHBTTm1wTXVJRzU3V3hTUTA3TW44b2loak9wcDJoRlJIS1I4WFhBaG9RazBLSjhPSjFyb0tJTm5SNmpkbGRyR2dmUGtNMjRpUE1tdFZVOHZRSkx1VkNyVXpDU3JpeEpnWkxtMnl6cVRTUmZrMUZxWlVXbjZ4MlFpdi1UVlhRblBRaENWcUlYVlJzS1BRVVZIM1VMY2RhR1piVF9vdVhzaTN3bkVQa1BRQmlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ea67e002cf8",
+      "title": "¡Lo tuvo la Lepra: primero Fernández en el palo y después Salas! - ESPN Deportes",
+      "published": "2026-12-04T20:34:52+00:00",
+      "sources": [
+        {
+          "name": "ESPN Deportes",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSFhTQWVqSWVpWDlNUVd0dEcxR0dwS1BUS3JmckFWb1pBM2MwYnZuYVZqZHlUbldJaVVBWmdvelNReU5yTk5HNHJ3ZTlpVE03NGMyRzIyZTcwbzFJOUJXY1NRRnZ6enc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd1d8d2c2248",
+      "title": "Detección precoz del cáncer basada en el modelo japonés: Resultados tras 5 años de implementación.",
+      "published": "2026-12-03T14:32:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NqdlhLb0hraVU0c2NFVTcyR3hZZHJQQ0twdWgyUDY1TmlBQVNBTGdOVlFOemI5cVNfaFplc0E2U1lyTk5GdlFXbEM4ZENCcVczN1hHbXRxZzlrd3NJU3ZIMUp3RUp4WnpDSGduQjJMWmVnaXdVc1V5bFpkelRoU0xxZC1tclJUcDM4dFlFVVRNRzF5Uk93ZDJMQTBGTkFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6c66cff7cac",
+      "title": "¿Cómo sigue la abuela de 97 años del influencer Ricardo García tras sufrir un infarto cerebral? - El Vocero de Puerto Rico",
+      "published": "2026-12-03T14:13:00+00:00",
+      "sources": [
+        {
+          "name": "El Vocero de Puerto Rico",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35e27e865248",
+      "title": "Cao Thien Trang: Diagnosticada con lesiones precancerosas, a sus 33 años disfruta de una vida plena junto a su marido.",
+      "published": "2026-12-03T01:09:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNIbmJFRlNhMmFUeE84Zk9rRG92ZGxGQ1oyN2FSbzF0bmJNelhJZkxMZnBJT3JMTEhiOFNkVGcwRk4taUYzRGlLSTVSd1BEVk9CNVI2Z3VheDdkQ2I2MF9EeFN1bjhLdnU1STI2UHhNZ2lhazlfVWxvQ3JXcm5HeUYzWFk3T21EenF2U3VQQlprMVBpUzhLbUxxdzU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "lesiones precancerosas",
+          "related_drugs": [
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c62cb27bf6a",
+      "title": "Finerenona y empagliflozina a la vez: cuánto baja la presión arterial en el estudio CONFIDENCE",
+      "published": "2026-12-02T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjFpeEVnZjRReHBKbUx4VmgwSWRDQ2MzeTB3UnpLTXhXbnFiT1dPU2h2ZFJkeW8ySXJlOWpfb0pGaG5EV25PUW5XWTdCS0NPOFRVWUd1SW1KUURlRU9nYnZMeXdPcGlVSlJGdVUxZy1CaWhuMHp1VDB4X3lQeUtBcUlHRVJCd3FjUzd3MWNEQ09ZMXBIREt5VGt2V2NhTlRCbmhNWjRmYzd6N1ZnbGtOT05aU2Vadw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "empagliflozina",
+          "name": "Empagliflozina",
+          "slug": "empagliflozina",
+          "url": "/drugs/empagliflozina/"
+        }
+      ]
+    },
+    {
+      "id": "aac44d5946f9",
+      "title": "Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)",
+      "published": "2026-12-02T12:30:06+00:00",
+      "sources": [
+        {
+          "name": "Cubalite",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "isquemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1feefd6167fc",
+      "title": "¿Por qué las lesiones precancerosas del estómago no son visibles en la endoscopia después de un año?",
+      "published": "2026-12-02T10:48:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG92b3VmU1lJNDg5QXNhWVM3d243WGcwMzFEeV9DQkl5STZxNEdITWRLd19zM2l3NFNzZHBld0F1Zlpqc3UtalAxQ0NMR2RVU0ctYmxFdnFoM1FBLVNvOWpiOXlKTmpCRlJBdXV3N213amo5SDhpWVo3ZGd2a3dOZkRWNFRTdFRGd21jcm9XV2d2ZnUtNzJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "lesiones precancerosas",
+          "related_drugs": [
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faf9734fbe9a",
+      "title": "Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals",
+      "published": "2026-12-02T07:41:52+00:00",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHh6UEpCNWhXU1d5bUkyS0ppZ1ZVQW1lTTdvNlBidHp6NF8yZW5jVl8zdlI1eVNuc3pQVmRCXzAzUmt6NERmcWxtSklkZGU3bXJYSExNVVpoS1VEdVFmRi1ucXJJeUNWRnZMQUdxQjRCVXRsUXB2dTZhRXVidEhxWTVPQXpERHR1T25IYjhRVWM1YlFETEZ2c2tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "insuficiencia suprarrenal",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa400a1fb25e",
+      "title": "Rosa, sobre la menopausia precoz que la llevó a estar de baja: \"No he llegado a contar en mi empresa la causa, es un tema tabú\"",
+      "published": "2026-12-01T20:45:27+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVRrcWxXWFZCM3pNSmpfT0cwX0JSbHFRMmt4Qm1ORS1uWnR6ODdUYjNTRnRuN0JOODhyYjVaLV9JVGJBTTJTVTVJMlp6V1llYXpER2NJazhRcXVSVW5wYlpTTWpfWmRFN2hwTTBiV2pQQk04RWxtVkgtdGxzLTFVbDBRT3pVZkJGMGlqLS01bmdybG00MTZuNFc5U3lJTm1NU3hHZFNWdW1sZml4RE5MT0c0bUxVc29GbDdldGM0ZDFCTHBHdzhPcGN5bUF4cHdsenJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausia precoz",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9425f37ceef0",
+      "title": "IMSS llama a identificar señales de alerta del infarto cerebral",
+      "published": "2026-12-01T17:11:00+00:00",
+      "sources": [
+        {
+          "name": "https://www.elexpres.com/",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e077f9e269e",
+      "title": "Tlaxcala logra certificación internacional por salvar vidas ante un infarto cerebral - 385 Grados",
+      "published": "2026-12-01T16:45:31+00:00",
+      "sources": [
+        {
+          "name": "385 Grados",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c188d2e8746",
+      "title": "¿Se puede confiar en la IA para detectar el cáncer de piel? - El Debate",
+      "published": "2026-12-01T16:07:56+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHZIa3VZam8wNTB4ZkJ1SFZIemlXMzVWS3FFSnlfLTRvVkNiaS1NbHhUZ0dGSWMzVzItd0tIUk1UdWJIX2Y1UC1vbklRVW1ULUlaWW1kZGFDcmtSaXJUcHkxaDdsd28xeG12c0lfS2gyNEFIOUtsNjRWYm9Ib0pQN1ZCOEZkVXM4OEp6MGtObU50d2xOVUdTYTBzLUlPVGZ4VGhtSHFGenM3MVnSAbABQVVfeXFMUE5MU0MtYkFjVjFncmhSN3E1em02aE5DNTBxT19kYTNnT0o4TTh2SVd6ZVA5NXRvb2o5RHJNM19DcHM3YXdVZU9SVE95XzMzbVhMbjZqLWg3b0tVQU1udTNBd00xTGUyUzM0aTRzRW9MN3JqMU1nbTI0S0hhXzVoX1FmQmNmMVBVUDZialc2UjcwVzBOLVUwcmpGcFRBZHJZeXNncmJldGhpOFZyWTF0S1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "454ccf5a0d73",
+      "title": "Un estudio revela fallos en las aplicaciones de IA para detectar el cáncer de piel",
+      "published": "2026-12-01T11:34:41+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1NERVNSclJGOGx6bXViMDM0d0l2NXJ3VnRNZmhfWnoxNjRhNlhGNDg3Zjh2V05UUUtHQ2pHU05xVmJOWTlSdk15T0F6UlJBazc3NFV4dmRxQk51a1B4VmJEUE1vX1hrUzBsNjdEZG1kVDczYnktX2ticnV3Z1lsRmRseWxDUzd3VHcxQ2JR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0b63a5928c5",
+      "title": "Día Mundial del Sida: la prevención y el acceso al tratamiento continúan siendo desafíos globales - Diario Libre",
+      "published": "2026-12-01T11:28:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Libre",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3Q5RGlvS2hLalU5MFFqQVJwVjRKRWNIdl95Zlhwd3o4Y1RGb0J3MzVWaG1rQzBROXZCNmd1bVRHd0w3VTBXQ3BPSjBsN2hmc0wyX1RjZTlwMHNWVXJBVkVOTGVsRnpmbWNUdTBJTzNnd2xFZWU2cWFkaFBtUDVlZklQNmZyd2hycTVoYjdIaVlvNGM1WmNDSEszX1FkWE44T2Yzb04xZlV1Wk9Ddi1DRDE2LWQtZGFDT0R2aTlwVdIBxAFBVV95cUxNUVNxZXo2QW5Wc2NMeGd3Z0lZS1dRdVNJbDltUFFISGZCNkIwcEpNQmJySkJKUUg2SERRN051a2pQb05qcWVIR2Z3SURhLWhhRVo5T1dMV2VaczZtM01CSW9OX3k4blI1em5KUjcxenEtLW5hRjhtVTM1OGF6UXMyU2k2NzlpNTJCQ1NzWUI1YWszNVdzYnU5MThtMzBNOFJxRUxwbG05bC1MeHBBSTg4MDd2WDZOOU96M0V2aFNjYWQwTnFG?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "145a617e8baa",
+      "title": "Día Mundial de Respuesta al VIH/SIDA: transmisión, síntomas y cómo detectarlo - Primera Edición",
+      "published": "2026-12-01T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Primera Edición",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnlOalZkR29QdS1odTVUMlJxRmFQLTJOaDlPM0UxUFN6TVFCQ3Y0MzcxdG4tNFpXUW5KNV96X0NUWENuZGtqckZ1QVNJY1dTRWFueDlTUWotMTJMRFQ5SFZCT2g2WHZnZzh0dVhKWjhZc25pbGkzbmQ3M0FiZ19YNVB1MWZLOTBkQ1dtN1U1cVRxQUI4Qk82OHdPQ3ppelBXbG9LSnZiRGNtemswVllGb1NQVl9KRGFXNlU1dnlNTC1ybUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "894b2a2e6f65",
+      "title": "La Región alcanza la tasa más baja de nuevos casos de sida - Alcantarilla Digital",
+      "published": "2026-11-30T23:35:29+00:00",
+      "sources": [
+        {
+          "name": "Alcantarilla Digital",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSENicW1BNHRJMHgzWHlpcG5ZakxBNXdidUtMT19WcXVzcUZSc0hNSHdVRGFWTS05TTRPaGJMQnY4ZVA3aUpub1hBb0tYUnJRaUtvMG1acUtXUExWbVhINzc0ZlVkSG91VFh1R1ptNnZsaVZlMkMyZi1FY2FBR0I2cGdZcjM0TE1wb0JOcXo2UDdqVW5pSnE4S3RpNWk5d3Ftb0l6ag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc8878edf5d3",
+      "title": "Nuevo marcador podría mejorar evaluación del riesgo de cáncer en esófago de Barrett Barrett - Lab Medica en Español",
+      "published": "2026-11-30T22:58:57+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaTFmZHBKa3JMZGNHS2pQOGY5Z2ZLcENlYkctancwNnRBRTVNVDdubXFhSFhHdUwzMHJFZlNXdXNVaEY0MEhHTV9YSUEteHNJNzVOOW5wbTlBdGNRZzQwRVJEX3E5ZUVmZlNDaWRPdXVnMExCai1ZUEdMRTZhN1Q3bFFkNG1nTkZrT0hPYWYyNV9SckM1N3FiWnNIS1hwUGVqMVczTDZKV2NyLUVhOVhVblA4UzBTTnlGek50azBIX0prV1d2cFNTLVQwUnpKUXMwZk5zVXVwZk9KQm42S0ZhUTNVUDJHTUtub0NCM2owVm1nRUlX0gHzAUFVX3lxTE1fSWlfcTFpUjF1bHhhTnFRMjBXcDNpOTJaMkY5Z0RoYm45T29EcTNHdG5lVU4xbG1PeWthdU9JaFcyNUJNREhGWUthQ1pwVmpsaGhSWmJsckI4WE1nNWpzd1NtNi1YYVR2NF91NENuZlQ3VGE0Nkc1WTNYUzZieVh3d1lkd09TeEZnNFhXNy1DZWx1SXBMWDBQd1R5bXNoaTIxb0tOdG9ackRhSFY3VzN5YnJkeS1LakxZSXFYM09aMWV3QzZGSG9oc01rWHlhenUtQ0VRa0EtckN3MHY2WkRwNDV3Qk50RlJNcHhnR1NhYmI4bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d8995bfa981",
+      "title": "Casi dos meses de lucha contrarreloj para salvar a un bebé que sufría de shock séptico e insuficiencia respiratoria crítica.",
+      "published": "2026-11-30T16:25:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insuficiencia respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47e922841ce2",
+      "title": "Piden oraciones por doña Juana, abuelita de \"Ricardeateste\", tras sufrir infarto cerebral",
+      "published": "2026-11-30T13:30:07+00:00",
+      "sources": [
+        {
+          "name": "wapa.tv",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d853c74129d",
+      "title": "El minoxidil, medicamento para la caída del cabello, es altamente tóxico para los gatos (con un 15% de mortalidad, según un nuevo estudio) - La Vanguardia",
+      "published": "2026-11-30T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "f238890ff9da",
+      "title": "Els expertos alertan que la menopausia precoz eleva un 40% el riesgo cardíaco - El Món",
+      "published": "2026-11-29T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "El Món",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausia precoz",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
         }
       ]
     },

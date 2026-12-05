@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (13)
 
 ### [➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
 
@@ -104,11 +104,35 @@ Fuente: [Médicos Sin Fronteras Argentina](https://news.google.com/rss/articles/
 
 ---
 
+### [Día Mundial del Sida: la prevención y el acceso al tratamiento continúan siendo desafíos globales - Diario Libre](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3Q5RGlvS2hLalU5MFFqQVJwVjRKRWNIdl95Zlhwd3o4Y1RGb0J3MzVWaG1rQzBROXZCNmd1bVRHd0w3VTBXQ3BPSjBsN2hmc0wyX1RjZTlwMHNWVXJBVkVOTGVsRnpmbWNUdTBJTzNnd2xFZWU2cWFkaFBtUDVlZklQNmZyd2hycTVoYjdIaVlvNGM1WmNDSEszX1FkWE44T2Yzb04xZlV1Wk9Ddi1DRDE2LWQtZGFDT0R2aTlwVdIBxAFBVV95cUxNUVNxZXo2QW5Wc2NMeGd3Z0lZS1dRdVNJbDltUFFISGZCNkIwcEpNQmJySkJKUUg2SERRN051a2pQb05qcWVIR2Z3SURhLWhhRVo5T1dMV2VaczZtM01CSW9OX3k4blI1em5KUjcxenEtLW5hRjhtVTM1OGF6UXMyU2k2NzlpNTJCQ1NzWUI1YWszNVdzYnU5MThtMzBNOFJxRUxwbG05bC1MeHBBSTg4MDd2WDZOOU96M0V2aFNjYWQwTnFG?oc=5)
+
+2026-12-01
+
+Fuente: [Diario Libre](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3Q5RGlvS2hLalU5MFFqQVJwVjRKRWNIdl95Zlhwd3o4Y1RGb0J3MzVWaG1rQzBROXZCNmd1bVRHd0w3VTBXQ3BPSjBsN2hmc0wyX1RjZTlwMHNWVXJBVkVOTGVsRnpmbWNUdTBJTzNnd2xFZWU2cWFkaFBtUDVlZklQNmZyd2hycTVoYjdIaVlvNGM1WmNDSEszX1FkWE44T2Yzb04xZlV1Wk9Ddi1DRDE2LWQtZGFDT0R2aTlwVdIBxAFBVV95cUxNUVNxZXo2QW5Wc2NMeGd3Z0lZS1dRdVNJbDltUFFISGZCNkIwcEpNQmJySkJKUUg2SERRN051a2pQb05qcWVIR2Z3SURhLWhhRVo5T1dMV2VaczZtM01CSW9OX3k4blI1em5KUjcxenEtLW5hRjhtVTM1OGF6UXMyU2k2NzlpNTJCQ1NzWUI1YWszNVdzYnU5MThtMzBNOFJxRUxwbG05bC1MeHBBSTg4MDd2WDZOOU96M0V2aFNjYWQwTnFG?oc=5)
+
+---
+
+### [Día Mundial de Respuesta al VIH/SIDA: transmisión, síntomas y cómo detectarlo - Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnlOalZkR29QdS1odTVUMlJxRmFQLTJOaDlPM0UxUFN6TVFCQ3Y0MzcxdG4tNFpXUW5KNV96X0NUWENuZGtqckZ1QVNJY1dTRWFueDlTUWotMTJMRFQ5SFZCT2g2WHZnZzh0dVhKWjhZc25pbGkzbmQ3M0FiZ19YNVB1MWZLOTBkQ1dtN1U1cVRxQUI4Qk82OHdPQ3ppelBXbG9LSnZiRGNtemswVllGb1NQVl9KRGFXNlU1dnlNTC1ybUU?oc=5)
+
+2026-12-01
+
+Fuente: [Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnlOalZkR29QdS1odTVUMlJxRmFQLTJOaDlPM0UxUFN6TVFCQ3Y0MzcxdG4tNFpXUW5KNV96X0NUWENuZGtqckZ1QVNJY1dTRWFueDlTUWotMTJMRFQ5SFZCT2g2WHZnZzh0dVhKWjhZc25pbGkzbmQ3M0FiZ19YNVB1MWZLOTBkQ1dtN1U1cVRxQUI4Qk82OHdPQ3ppelBXbG9LSnZiRGNtemswVllGb1NQVl9KRGFXNlU1dnlNTC1ybUU?oc=5)
+
+---
+
 ### [Día Mundial del Sida: Celebramos la llegada de los primeros genéricos de lenacapavir y pedimos al Gobierno que mantenga la financiación mundial contra el sida - Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
 
 2026-12-01
 
 Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
+
+---
+
+### [La Región alcanza la tasa más baja de nuevos casos de sida - Alcantarilla Digital](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSENicW1BNHRJMHgzWHlpcG5ZakxBNXdidUtMT19WcXVzcUZSc0hNSHdVRGFWTS05TTRPaGJMQnY4ZVA3aUpub1hBb0tYUnJRaUtvMG1acUtXUExWbVhINzc0ZlVkSG91VFh1R1ptNnZsaVZlMkMyZi1FY2FBR0I2cGdZcjM0TE1wb0JOcXo2UDdqVW5pSnE4S3RpNWk5d3Ftb0l6ag?oc=5)
+
+2026-11-30
+
+Fuente: [Alcantarilla Digital](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSENicW1BNHRJMHgzWHlpcG5ZakxBNXdidUtMT19WcXVzcUZSc0hNSHdVRGFWTS05TTRPaGJMQnY4ZVA3aUpub1hBb0tYUnJRaUtvMG1acUtXUExWbVhINzc0ZlVkSG91VFh1R1ptNnZsaVZlMkMyZi1FY2FBR0I2cGdZcjM0TE1wb0JOcXo2UDdqVW5pSnE4S3RpNWk5d3Ftb0l6ag?oc=5)
 
 ---
 

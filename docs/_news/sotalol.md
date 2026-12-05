@@ -1,16 +1,127 @@
 ---
-layout: id_redirect
-permalink: /news/sotalol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Sotalol"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Sotalol. 6 indicaciones predichas."
+permalink: /news/sotalol/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/sotalol/">
-<meta http-equiv="refresh" content="0; url=/drugs/sotalol/">
-<script>location="/drugs/sotalol/"</script>
-<a href="/drugs/sotalol/">/drugs/sotalol/</a>
-</html>
+
+# Noticias sobre Sotalol
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Sotalol?">
+<strong>Sotalol</strong> tiene actualmente <strong>4 noticias</strong> y 6 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Sotalol con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (6)</strong>:<ul>
+<li>Síndrome del seno enfermo tipo 2, autosómico dominante (sick sinus syndrome 2, autosomal dominant)</li>
+<li>Wildervanck syndrome</li>
+<li>sarcoglycanopathy</li>
+<li class="indication-matched">stroke disorder<span class="indication-tag">📰 infarto cerebral</span></li>
+<li>Trastorno afectivo bipolar maníaco (manic bipolar affective disorder)</li>
+<li>macrocephaly, dysmorphic facies, and psychomotor retardation</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/sotalol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (4)
+
+### [¿Cómo sigue la abuela de 97 años del influencer Ricardo García tras sufrir un infarto cerebral? - El Vocero de Puerto Rico](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">infarto cerebral</span>
+
+<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
+
+Fuente: [El Vocero de Puerto Rico](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5)
+
+---
+
+### [IMSS llama a identificar señales de alerta del infarto cerebral](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5)
+
+2026-12-01 <span class="news-indication-tag">infarto cerebral</span>
+
+<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
+
+Fuente: [https://www.elexpres.com/](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5)
+
+---
+
+### [Tlaxcala logra certificación internacional por salvar vidas ante un infarto cerebral - 385 Grados](https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">infarto cerebral</span>
+
+<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
+
+Fuente: [385 Grados](https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5)
+
+---
+
+### [Piden oraciones por doña Juana, abuelita de "Ricardeateste", tras sufrir infarto cerebral](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5)
+
+2026-11-30 <span class="news-indication-tag">infarto cerebral</span>
+
+<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
+
+Fuente: [wapa.tv](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

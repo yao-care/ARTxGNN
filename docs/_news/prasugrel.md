@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prasugrel?">
-<strong>Prasugrel</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
+<strong>Prasugrel</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [¡Lo tuvo la Lepra: primero Fernández en el palo y después Salas! - ESPN Deportes](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSFhTQWVqSWVpWDlNUVd0dEcxR0dwS1BUS3JmckFWb1pBM2MwYnZuYVZqZHlUbldJaVVBWmdvelNReU5yTk5HNHJ3ZTlpVE03NGMyRzIyZTcwbzFJOUJXY1NRRnZ6enc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [ESPN Deportes](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSFhTQWVqSWVpWDlNUVd0dEcxR0dwS1BUS3JmckFWb1pBM2MwYnZuYVZqZHlUbldJaVVBWmdvelNReU5yTk5HNHJ3ZTlpVE03NGMyRzIyZTcwbzFJOUJXY1NRRnZ6enc?oc=5)
+
+---
 
 ### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 

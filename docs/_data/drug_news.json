@@ -215,12 +215,12 @@
     {
       "url": "/news/carbamazepina/",
       "title": "Noticias sobre Carbamazepina",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre carcinoma (cancer)",
-      "count": 16
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 22
     }
   ],
   "/drugs/cefazolina/": [
@@ -328,12 +328,24 @@
     {
       "url": "/news/clobetasol/",
       "title": "Noticias sobre Clobetasol",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre carcinoma (cancer)",
-      "count": 16
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 22
+    }
+  ],
+  "/drugs/clobetasone/": [
+    {
+      "url": "/news/clobetasone/",
+      "title": "Noticias sobre Clobetasone",
+      "count": 1
+    },
+    {
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
+      "count": 1
     }
   ],
   "/drugs/clomipramina/": [
@@ -401,6 +413,16 @@
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
       "count": 4
+    },
+    {
+      "url": "/news/desogestrel/",
+      "title": "Noticias sobre Desogestrel",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
+      "count": 2
     }
   ],
   "/drugs/desvenlafaxina/": [
@@ -451,16 +473,33 @@
       "count": 8
     }
   ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Noticias sobre Dienogest",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
+      "count": 2
+    }
+  ],
   "/drugs/dorzolamida/": [
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 8
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
+      "count": 1
     }
   ],
   "/drugs/doxazosina/": [
@@ -484,6 +523,13 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/empagliflozina/": [
+    {
+      "url": "/news/empagliflozina/",
+      "title": "Noticias sobre Empagliflozina",
       "count": 1
     }
   ],
@@ -521,6 +567,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/flecainida/": [
+    {
+      "url": "/news/flecainida/",
+      "title": "Noticias sobre Flecainida",
+      "count": 4
+    },
+    {
+      "url": "/news/stroke-disorder/",
+      "title": "Noticias sobre infarto cerebral (stroke disorder)",
+      "count": 4
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -610,16 +668,33 @@
       "count": 1
     }
   ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Noticias sobre Glucagon",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 8
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
@@ -668,6 +743,18 @@
       "count": 1
     }
   ],
+  "/drugs/imiquimod/": [
+    {
+      "url": "/news/imiquimod/",
+      "title": "Noticias sobre Imiquimod",
+      "count": 2
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
+      "count": 2
+    }
+  ],
   "/drugs/indacaterol/": [
     {
       "url": "/news/indacaterol/",
@@ -678,6 +765,18 @@
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
       "count": 3
+    }
+  ],
+  "/drugs/isoxsuprina/": [
+    {
+      "url": "/news/isoxsuprina/",
+      "title": "Noticias sobre Isoxsuprina",
+      "count": 1
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
+      "count": 1
     }
   ],
   "/drugs/ketoconazole/": [
@@ -794,7 +893,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/montelukast/": [
@@ -986,16 +1085,16 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
+      "count": 3
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Noticias sobre lepra (leprosy)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Noticias sobre enfermedad de Hansen (leprosy)",
       "count": 1
     }
   ],
@@ -1112,6 +1211,18 @@
       "count": 9
     }
   ],
+  "/drugs/sotalol/": [
+    {
+      "url": "/news/sotalol/",
+      "title": "Noticias sobre Sotalol",
+      "count": 4
+    },
+    {
+      "url": "/news/stroke-disorder/",
+      "title": "Noticias sobre infarto cerebral (stroke disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/tamsulosina/": [
     {
       "url": "/news/tamsulosina/",
@@ -1158,16 +1269,28 @@
       "count": 6
     }
   ],
+  "/drugs/ticagrelor/": [
+    {
+      "url": "/news/ticagrelor/",
+      "title": "Noticias sobre Ticagrelor",
+      "count": 1
+    },
+    {
+      "url": "/news/ischemic-disease/",
+      "title": "Noticias sobre isquemia (ischemic disease)",
+      "count": 1
+    }
+  ],
   "/drugs/tinidazol/": [
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 10
+      "count": 13
     }
   ],
   "/drugs/trazodone/": [
@@ -1184,6 +1307,18 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/tropicamida/": [
+    {
+      "url": "/news/tropicamida/",
+      "title": "Noticias sobre Tropicamida",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
       "count": 1
     }
   ],

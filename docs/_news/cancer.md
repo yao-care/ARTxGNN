@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre carcinoma (cancer)"
+title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre carcinoma (cancer). 16 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 22 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-05
 ---
 
-# Noticias sobre carcinoma (cancer)
+# Noticias sobre cáncer (cancer)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>22 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «carcinoma» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «carcinoma» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (22)
+
+### [Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
+
+2026-12-05
+
+Fuente: [Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
+
+---
+
+### [“Tener VPH no significa cáncer”: así funciona la prueba casera que busca llegar a Colombia - Revista Semana](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQTVQZkJWTDBaelhXbU9WRG9Oak44YkNRejUzNWVMRVVVb0htYlRNYlRyeHBQY1FqUDR6cEZuM1YwRk1aaWlCWjJJd1AtbTI4eG1ydWgwYXBoT3A1a1BvdFMybnQ3UThuUWlNdnN4cTRCMkVFX3hFUjNGeUNuRjcyZ01WdmtBZXZHeW5XOFNWSFN6N1VGZlByMExtTEtCNkpiSHlpcHlKaWVwTFQ1ZENOXzhYd3dCRzhObTdvaUJGN2V5Q2VCOUcxOTExYjRCODdlQ1Y0TjFrRGFCZ9IB3wFBVV95cUxPSjFhWFBBVWo4akFPeG1RWGQ4dFZNVkFpUVFhZnNJNUtGa1V3WVBrT2hMRnlLUHBTTm1wTXVJRzU3V3hTUTA3TW44b2loak9wcDJoRlJIS1I4WFhBaG9RazBLSjhPSjFyb0tJTm5SNmpkbGRyR2dmUGtNMjRpUE1tdFZVOHZRSkx1VkNyVXpDU3JpeEpnWkxtMnl6cVRTUmZrMUZxWlVXbjZ4MlFpdi1UVlhRblBRaENWcUlYVlJzS1BRVVZIM1VMY2RhR1piVF9vdVhzaTN3bkVQa1BRQmlr?oc=5)
+
+2026-12-04
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQTVQZkJWTDBaelhXbU9WRG9Oak44YkNRejUzNWVMRVVVb0htYlRNYlRyeHBQY1FqUDR6cEZuM1YwRk1aaWlCWjJJd1AtbTI4eG1ydWgwYXBoT3A1a1BvdFMybnQ3UThuUWlNdnN4cTRCMkVFX3hFUjNGeUNuRjcyZ01WdmtBZXZHeW5XOFNWSFN6N1VGZlByMExtTEtCNkpiSHlpcHlKaWVwTFQ1ZENOXzhYd3dCRzhObTdvaUJGN2V5Q2VCOUcxOTExYjRCODdlQ1Y0TjFrRGFCZ9IB3wFBVV95cUxPSjFhWFBBVWo4akFPeG1RWGQ4dFZNVkFpUVFhZnNJNUtGa1V3WVBrT2hMRnlLUHBTTm1wTXVJRzU3V3hTUTA3TW44b2loak9wcDJoRlJIS1I4WFhBaG9RazBLSjhPSjFyb0tJTm5SNmpkbGRyR2dmUGtNMjRpUE1tdFZVOHZRSkx1VkNyVXpDU3JpeEpnWkxtMnl6cVRTUmZrMUZxWlVXbjZ4MlFpdi1UVlhRblBRaENWcUlYVlJzS1BRVVZIM1VMY2RhR1piVF9vdVhzaTN3bkVQa1BRQmlr?oc=5)
+
+---
 
 ### [Se evalúa un conjugado biespecífico en carcinoma escamoso de esófago](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1U1MjFaSGFnV2NkaXk1YlpXTk9WVFVBbVk3QmxEZUtMcU5XTk1xNEJ1Q19QaXJTeFFHVkV3dHF0N0R6cWpub2hHVTZTTFlfWndPbkUxdVRZNVNSTEx1SG9YY2Rfd01CWDd5TWpPNVViWFJ0TXVzcFdpQXV4d1FCeTA2S3pXUy1ZYklRT3U2cHZKc0ktREozVXlfQklkVUNxM1VkTGlrRQ?oc=5)
 
@@ -73,6 +89,14 @@ Fuente: [KOHA.net](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZHpyOGQ3
 
 ---
 
+### [Detección precoz del cáncer basada en el modelo japonés: Resultados tras 5 años de implementación.](https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NqdlhLb0hraVU0c2NFVTcyR3hZZHJQQ0twdWgyUDY1TmlBQVNBTGdOVlFOemI5cVNfaFplc0E2U1lyTk5GdlFXbEM4ZENCcVczN1hHbXRxZzlrd3NJU3ZIMUp3RUp4WnpDSGduQjJMWmVnaXdVc1V5bFpkelRoU0xxZC1tclJUcDM4dFlFVVRNRzF5Uk93ZDJMQTBGTkFY?oc=5)
+
+2026-12-03
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NqdlhLb0hraVU0c2NFVTcyR3hZZHJQQ0twdWgyUDY1TmlBQVNBTGdOVlFOemI5cVNfaFplc0E2U1lyTk5GdlFXbEM4ZENCcVczN1hHbXRxZzlrd3NJU3ZIMUp3RUp4WnpDSGduQjJMWmVnaXdVc1V5bFpkelRoU0xxZC1tclJUcDM4dFlFVVRNRzF5Uk93ZDJMQTBGTkFY?oc=5)
+
+---
+
 ### [Detectan señales de riesgo de trombosis en pacientes con cáncer de pulmón antes de que se forme el coágulo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5)
 
 2026-12-02
@@ -97,6 +121,14 @@ Fuente: [Telemundo Chicago](https://news.google.com/rss/articles/CBMi6wFBVV95cUx
 
 ---
 
+### [¿Se puede confiar en la IA para detectar el cáncer de piel? - El Debate](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHZIa3VZam8wNTB4ZkJ1SFZIemlXMzVWS3FFSnlfLTRvVkNiaS1NbHhUZ0dGSWMzVzItd0tIUk1UdWJIX2Y1UC1vbklRVW1ULUlaWW1kZGFDcmtSaXJUcHkxaDdsd28xeG12c0lfS2gyNEFIOUtsNjRWYm9Ib0pQN1ZCOEZkVXM4OEp6MGtObU50d2xOVUdTYTBzLUlPVGZ4VGhtSHFGenM3MVnSAbABQVVfeXFMUE5MU0MtYkFjVjFncmhSN3E1em02aE5DNTBxT19kYTNnT0o4TTh2SVd6ZVA5NXRvb2o5RHJNM19DcHM3YXdVZU9SVE95XzMzbVhMbjZqLWg3b0tVQU1udTNBd00xTGUyUzM0aTRzRW9MN3JqMU1nbTI0S0hhXzVoX1FmQmNmMVBVUDZialc2UjcwVzBOLVUwcmpGcFRBZHJZeXNncmJldGhpOFZyWTF0S1k?oc=5)
+
+2026-12-01
+
+Fuente: [El Debate](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHZIa3VZam8wNTB4ZkJ1SFZIemlXMzVWS3FFSnlfLTRvVkNiaS1NbHhUZ0dGSWMzVzItd0tIUk1UdWJIX2Y1UC1vbklRVW1ULUlaWW1kZGFDcmtSaXJUcHkxaDdsd28xeG12c0lfS2gyNEFIOUtsNjRWYm9Ib0pQN1ZCOEZkVXM4OEp6MGtObU50d2xOVUdTYTBzLUlPVGZ4VGhtSHFGenM3MVnSAbABQVVfeXFMUE5MU0MtYkFjVjFncmhSN3E1em02aE5DNTBxT19kYTNnT0o4TTh2SVd6ZVA5NXRvb2o5RHJNM19DcHM3YXdVZU9SVE95XzMzbVhMbjZqLWg3b0tVQU1udTNBd00xTGUyUzM0aTRzRW9MN3JqMU1nbTI0S0hhXzVoX1FmQmNmMVBVUDZialc2UjcwVzBOLVUwcmpGcFRBZHJZeXNncmJldGhpOFZyWTF0S1k?oc=5)
+
+---
+
 ### [La enfermedad de su hija cambió sus vidas y ahora buscan llevar alegría a otros niños con cáncer en Navidad - Tus Buenas Noticias](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnpXdEppUnRORjc5UGxXdzBQWm1QaUMydFpKenBaVWxZZzVGOWs5Z25aQVlIZndJNU54c1FLWjB1VlBucC1ITHVOUmV0YWl0SzlsbVgwcjh0RlE4RDRLOGNaYkpIRUdOaGw4VVo5YzFFY2FfNzdYUWpCajJQQk5MSGlJRVIxd1RuT1p2a2h6UU5DT3ZfV0tQMUlFZWNLYms3MnBFaHA3ZjYzNVJwWXM2VF8tY21SRV85UFpmTjNqa1p5bFlSQVRPVzlrb2FsSWd1QmdWaTFGb2RlRnJISnRvbmtnSml2VVBmdFBhOURiREp1eVcweDVudFV30gH6AUFVX3lxTE52eld0SmlSdE5GNzlQbFd3MFBabVBpQzJ0Wkp6cFpVbFlnNUY5azlnblpBWUhmd0k1TnhzUUtaMHVWUG5wLUhMdU5SZXRhaXRLOWxtWDByOHRGUThENEs4Y1piSkhFR05obDhVWjljMUVjYV83N1hRakJqMlBCTkxIaUlFUjF3VG5PWnZraHpRTkNPdl9XS1AxSUVlY0tiazcycEVocDdmNjM1UnBZczZUXy1jbVJFXzlQWmZOM2prWnlsWVJBVE9XOWtvYWxJZ3VCZ1ZpMUZvZGVGckhKdG9ua2dKaXZVUGZ0UGE5RGJESnV5VzB4NW50VXc?oc=5)
 
 2026-12-01
@@ -113,6 +145,14 @@ Fuente: [Tus Buenas Noticias](https://news.google.com/rss/articles/CBMi9AFBVV95c
 
 ---
 
+### [Un estudio revela fallos en las aplicaciones de IA para detectar el cáncer de piel](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1NERVNSclJGOGx6bXViMDM0d0l2NXJ3VnRNZmhfWnoxNjRhNlhGNDg3Zjh2V05UUUtHQ2pHU05xVmJOWTlSdk15T0F6UlJBazc3NFV4dmRxQk51a1B4VmJEUE1vX1hrUzBsNjdEZG1kVDczYnktX2ticnV3Z1lsRmRseWxDUzd3VHcxQ2JR?oc=5)
+
+2026-12-01
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1NERVNSclJGOGx6bXViMDM0d0l2NXJ3VnRNZmhfWnoxNjRhNlhGNDg3Zjh2V05UUUtHQ2pHU05xVmJOWTlSdk15T0F6UlJBazc3NFV4dmRxQk51a1B4VmJEUE1vX1hrUzBsNjdEZG1kVDczYnktX2ticnV3Z1lsRmRseWxDUzd3VHcxQ2JR?oc=5)
+
+---
+
 ### [La Clínica Universidad de Navarra plantea cirugía curativa para algunos pacientes con cáncer de piel inoperable](https://news.google.com/rss/articles/CBMigAJBVV95cUxPOXZfQVJGZms1UGVBcUFORWVsamkxUC1TNGJURExURmE5dmV6MjkwUnQwSWJFc1dpSGFPdEoyVjZNVXRHenNCcVltZXRUTnpMejl5dlIwYjNfLVpLR1lFMUhnV1JfVkJDTFVlNVJWcjdiaEZaOFFaZmFaYl93QzdOdS1WOGdab2I0NkVub19KRHVTUjh0SnZFWk5aRXQ4VFk2MVA4WFlxdm5wMmNPOTJhSElhZms0UndhT042cjNHNUZhS3VhUEJEY1h0Rlp3TGNuRXJUc2R0dlVTNE9UeXkxUU1PQ1l0ajNFZkgxZjNadHZFQWpzc09WM2QzTW9FTnJJ0gGGAkFVX3lxTE9EOUh4eEZZS3doUkZENFNHMDlVNWRheEIxUXJwWk91RDJJblFSVnNlRXA4Mi11ejBHSXZqQmhoYk1YcGlZbTVQUGRjZkdWWVVOckpucEZ4czBZOFc3OE5NUkFITzc5NU1zUjNsVk8zem1QbF9IVTZfRkRYRHRzNWtnNnV4bmJmZy1JNWVrNW81XzVoaVNLeWw4dnhGYktGUEVyTHNZd1FjczVRMmpyTkc4ZUk4T3I5Mm1yNnlSLW0xc3lFT2lJX09tbmxMVElnZndhR1dyQ0FJVW9oblpvZXgza2w2OVZhTF9yQ1lndkhMb29Cek03dDdRY0FZRDlhT0lhQzRBa2c?oc=5)
 
 2026-12-01
@@ -126,6 +166,14 @@ Fuente: [Navarra.com](https://news.google.com/rss/articles/CBMigAJBVV95cUxPOXZfQ
 2026-12-01
 
 Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMizwJBVV95cUxQeFFvWURJTm5pUUE4RzFwcVgzY0JDdmVRVW1MaUVqcVN2bE5pSjlrUW1VNk5SdHFpbDREdlU4VVpldlhqNC1WaXRRUHlsV3JyOTB2SjJfV201S25KQzQtVEhFMGxNR2gzQW1IOTRlYjEyX19HSnQyNlpjOEh4aHVkZllYbmdRNVdCbVZ6Ri13R2E3ZlBsS1d0RFAyTWRmZmdRR0hfSVN2enN5UUN5M2ZxNm5qa2g2TlVQY2pEbXgtSl8tQmFhcG1OOFFzUDgxRl9CNjhYLVVwZXR6QlFkd3NlSGU4WngzVHJ0UWRfWFc2dTNndHotV21PSmFTR0hjZGgtMUpVcW9SOHJsOFlEYTVKWEcteFVQZnN0elBIODh0dy1rVVB6MEdNNVZRVE9HNDN3RGVjcDlTNmRGN0hkWGdCUlUxVHZqdXNmdWZxWHVNNA?oc=5)
+
+---
+
+### [Nuevo marcador podría mejorar evaluación del riesgo de cáncer en esófago de Barrett Barrett - Lab Medica en Español](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaTFmZHBKa3JMZGNHS2pQOGY5Z2ZLcENlYkctancwNnRBRTVNVDdubXFhSFhHdUwzMHJFZlNXdXNVaEY0MEhHTV9YSUEteHNJNzVOOW5wbTlBdGNRZzQwRVJEX3E5ZUVmZlNDaWRPdXVnMExCai1ZUEdMRTZhN1Q3bFFkNG1nTkZrT0hPYWYyNV9SckM1N3FiWnNIS1hwUGVqMVczTDZKV2NyLUVhOVhVblA4UzBTTnlGek50azBIX0prV1d2cFNTLVQwUnpKUXMwZk5zVXVwZk9KQm42S0ZhUTNVUDJHTUtub0NCM2owVm1nRUlX0gHzAUFVX3lxTE1fSWlfcTFpUjF1bHhhTnFRMjBXcDNpOTJaMkY5Z0RoYm45T29EcTNHdG5lVU4xbG1PeWthdU9JaFcyNUJNREhGWUthQ1pwVmpsaGhSWmJsckI4WE1nNWpzd1NtNi1YYVR2NF91NENuZlQ3VGE0Nkc1WTNYUzZieVh3d1lkd09TeEZnNFhXNy1DZWx1SXBMWDBQd1R5bXNoaTIxb0tOdG9ackRhSFY3VzN5YnJkeS1LakxZSXFYM09aMWV3QzZGSG9oc01rWHlhenUtQ0VRa0EtckN3MHY2WkRwNDV3Qk50RlJNcHhnR1NhYmI4bw?oc=5)
+
+2026-11-30
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaTFmZHBKa3JMZGNHS2pQOGY5Z2ZLcENlYkctancwNnRBRTVNVDdubXFhSFhHdUwzMHJFZlNXdXNVaEY0MEhHTV9YSUEteHNJNzVOOW5wbTlBdGNRZzQwRVJEX3E5ZUVmZlNDaWRPdXVnMExCai1ZUEdMRTZhN1Q3bFFkNG1nTkZrT0hPYWYyNV9SckM1N3FiWnNIS1hwUGVqMVczTDZKV2NyLUVhOVhVblA4UzBTTnlGek50azBIX0prV1d2cFNTLVQwUnpKUXMwZk5zVXVwZk9KQm42S0ZhUTNVUDJHTUtub0NCM2owVm1nRUlX0gHzAUFVX3lxTE1fSWlfcTFpUjF1bHhhTnFRMjBXcDNpOTJaMkY5Z0RoYm45T29EcTNHdG5lVU4xbG1PeWthdU9JaFcyNUJNREhGWUthQ1pwVmpsaGhSWmJsckI4WE1nNWpzd1NtNi1YYVR2NF91NENuZlQ3VGE0Nkc1WTNYUzZieVh3d1lkd09TeEZnNFhXNy1DZWx1SXBMWDBQd1R5bXNoaTIxb0tOdG9ackRhSFY3VzN5YnJkeS1LakxZSXFYM09aMWV3QzZGSG9oc01rWHlhenUtQ0VRa0EtckN3MHY2WkRwNDV3Qk50RlJNcHhnR1NhYmI4bw?oc=5)
 
 ---
 
