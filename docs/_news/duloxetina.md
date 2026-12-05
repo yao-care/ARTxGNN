@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Duloxetina. 10 indicaciones predichas."
 permalink: /news/duloxetina/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Duloxetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Duloxetina?">
-<strong>Duloxetina</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Duloxetina</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Duloxetina con las �
 <p><a href="{{ '/drugs/duloxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
 
 ### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Duloxetina con las �
 <span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
 
 Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
+
+---
+
+### [Científicos de la UA y la Fundación Teófilo Hernando descubren que la duloxetina protege la retina en un modelo de retinosis pigmentaria](https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVdCV25lMkJWM21Td0h2YXJORy1WdkNvSVZhN1pvenkwN2xvRGtNanA5dFlPYkV5Q3FtbDVXTEl3V2lqRU9YOHpRdVlQRXhodHYwOFB4T1VhcXlEZVloaHBKd01NTXpJSFN6THZhajVMUExvcDZpZVczLUxfUWc5VUpOVEZyOGRFV2w2dTBEVVdxUlg5aXNmYUJmRFRqUThaNGdralY5SGdRczJUc1HSAbMBQVVfeXFMUEdnVUJhSEtBcmttR2stcGZkbDRrMG1NM0hReFBfdWU3azdnZUhWelFSVWpOYjBWWk5xM3NadmNYcy1maXN5OGs5MFpLMjFfM3V2WlVxeEpTd1UtSGc1YVJhUlVzRFpTdEYxdTU3dW1Mam44OUY4aFdNZUQ0ek1oRFdrQ1ZBTlU3N0xKdVlvZkhFSkhCdmVQVWdwR29nWndBeC1sbTE1RmRpM0FTczJjdlJWLTQ?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Duloxetina</span>
+
+<span class="news-basis">Relación: “duloxetina” → la noticia menciona este medicamento</span>
+
+Fuente: [Información](https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVdCV25lMkJWM21Td0h2YXJORy1WdkNvSVZhN1pvenkwN2xvRGtNanA5dFlPYkV5Q3FtbDVXTEl3V2lqRU9YOHpRdVlQRXhodHYwOFB4T1VhcXlEZVloaHBKd01NTXpJSFN6THZhajVMUExvcDZpZVczLUxfUWc5VUpOVEZyOGRFV2w2dTBEVVdxUlg5aXNmYUJmRFRqUThaNGdralY5SGdRczJUc1HSAbMBQVVfeXFMUEdnVUJhSEtBcmttR2stcGZkbDRrMG1NM0hReFBfdWU3azdnZUhWelFSVWpOYjBWWk5xM3NadmNYcy1maXN5OGs5MFpLMjFfM3V2WlVxeEpTd1UtSGc1YVJhUlVzRFpTdEYxdTU3dW1Mam44OUY4aFdNZUQ0ek1oRFdrQ1ZBTlU3N0xKdVlvZkhFSkhCdmVQVWdwR29nWndBeC1sbTE1RmRpM0FTczJjdlJWLTQ?oc=5)
 
 ---
 

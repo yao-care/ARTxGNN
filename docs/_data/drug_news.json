@@ -479,7 +479,7 @@
     {
       "url": "/news/duloxetina/",
       "title": "Noticias sobre Duloxetina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
@@ -535,6 +535,18 @@
       "count": 3
     }
   ],
+  "/drugs/flumethasone/": [
+    {
+      "url": "/news/flumethasone/",
+      "title": "Noticias sobre Flumethasone",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
+    }
+  ],
   "/drugs/flunitrazepam/": [
     {
       "url": "/news/flunitrazepam/",
@@ -586,6 +598,16 @@
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
       "count": 4
+    },
+    {
+      "url": "/news/ginseng/",
+      "title": "Noticias sobre Ginseng",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/glycerin/": [
@@ -602,6 +624,30 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/griseofulvina/": [
+    {
+      "url": "/news/griseofulvina/",
+      "title": "Noticias sobre Griseofulvina",
+      "count": 1
+    },
+    {
+      "url": "/news/echinococcus-granulosus-infectious-disease/",
+      "title": "Noticias sobre quiste hidatídico (echinococcus granulosus infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/hidrocortisona/": [
+    {
+      "url": "/news/hidrocortisona/",
+      "title": "Noticias sobre Hidrocortisona",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
       "count": 1
     }
   ],
@@ -644,6 +690,18 @@
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
       "count": 4
+    }
+  ],
+  "/drugs/lactulose/": [
+    {
+      "url": "/news/lactulose/",
+      "title": "Noticias sobre Lactulose",
+      "count": 1
+    },
+    {
+      "url": "/news/nephrolithiasis/",
+      "title": "Noticias sobre piedras en el riñón (nephrolithiasis)",
+      "count": 1
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -839,12 +897,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oxazepam/": [
@@ -938,6 +996,30 @@
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre enfermedad de Hansen (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/prednisolona/": [
+    {
+      "url": "/news/prednisolona/",
+      "title": "Noticias sobre Prednisolona",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
+    }
+  ],
+  "/drugs/prednisona/": [
+    {
+      "url": "/news/prednisona/",
+      "title": "Noticias sobre Prednisona",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
       "count": 1
     }
   ],

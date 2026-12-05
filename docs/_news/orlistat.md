@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>4 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>5 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Nueva Inglaterra](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFNQeWV1amNsTDVaR3JhV3NjMWVDNXh6TF9oYzA5RWlPUlduS1hrTDRQUER0Vl8yU05DcWliMmh1U0kwZXFXZk1NRXZRZ3Vac3FGVFZMMnpPeURBd000ZjJIM0N2dGZkZ3VnVUt6a3g2U1VaSWhOVmNmdHg0WjdRVFFzZGdBam5BNm5iVjZodElrMl9ZMFcyREJlcko1OVNRakVKNkhJNDc1RE05WTJ2bVZNaEQ4emoyVUdj0gHDAUFVX3lxTE5wNm5JZWxXYzZTNFI0VU52SWl6Nl8xRm4zT214U1pQMS1HRG5hMnFKeHNmVHUwNVFmT0FLWUlWQzU3TXBPLTUwRHR4ek4yd3haT0N3SHkzNWRjTWJiZTZmekIzWGZQRUdWdmtrdVFud1FFRDJkeFNhd0Q2b1NLN3hOWXViMlF1SGhMaUkyRG91ekktLTU4M3Z3TlFvQWhrSFBoTUhxbUxUMVZjV01ST2dMUVJEQVo3VzlKNTFRUGp4WUY3NA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Telemundo Nueva Inglaterra](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFNQeWV1amNsTDVaR3JhV3NjMWVDNXh6TF9oYzA5RWlPUlduS1hrTDRQUER0Vl8yU05DcWliMmh1U0kwZXFXZk1NRXZRZ3Vac3FGVFZMMnpPeURBd000ZjJIM0N2dGZkZ3VnVUt6a3g2U1VaSWhOVmNmdHg0WjdRVFFzZGdBam5BNm5iVjZodElrMl9ZMFcyREJlcko1OVNRakVKNkhJNDc1RE05WTJ2bVZNaEQ4emoyVUdj0gHDAUFVX3lxTE5wNm5JZWxXYzZTNFI0VU52SWl6Nl8xRm4zT214U1pQMS1HRG5hMnFKeHNmVHUwNVFmT0FLWUlWQzU3TXBPLTUwRHR4ek4yd3haT0N3SHkzNWRjTWJiZTZmekIzWGZQRUdWdmtrdVFud1FFRDJkeFNhd0Q2b1NLN3hOWXViMlF1SGhMaUkyRG91ekktLTU4M3Z3TlFvQWhrSFBoTUhxbUxUMVZjV01ST2dMUVJEQVo3VzlKNTFRUGp4WUY3NA?oc=5)
+
+---
 
 ### [México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5)
 
