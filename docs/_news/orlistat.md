@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>3 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>4 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lwY2tQeUFuSDRsRDNNQVlGa3FrLUI5aktJbGkweWtpa3F2Sno4U1c2THBBSU00SHcyeWVkMXVaYWYzYmNUNmd6SThrdzY0RkM0cElPZFdiSi10TDYtU2Vxc2w4OEI2X0ZLQTNmdUdnOWdsT1FnRzNMczQweWhDdnZscHpCSXJPeXpQUFdaQ1hCaG92eU5EZlRYeURKSFg5VkFGWGhWSi1EZEhzRm5N0gG3AUFVX3lxTFAyakhyQkVmSHNJRlYtTGRVWTdxUWUydHJfeDNidWhsMklYbWRSckdtZ1VWRWpSSW1zOW9MQV9XQ05KSUlMMTlQMnR5dmRSbHhxcER6Sk90OWxaRTRwZ19QTm5XUzFRSzNjSjhrRm5iM0FTYW1nWXVpU0dVeGtCcFdqWjdyTi0zWExrbFd6MGd6bVAtdGlvdEVHTXFhN1NOYzgtbDR2VGI2WmJtSnIyTjN2b2gyaGE2aw?oc=5)
+
+---
 
 ### [Un estudio sobre Mounjaro confirma una pérdida media de 14 kg a los seis meses en pacientes con obesidad - Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxQMHN4SUZKYU9UcXBKZXBQVWRyUEpFVHVXMzBVNGZ6bDRvRGlEZmdtd2FPdmh3akk3VEQ0bDNMbnIyck5nMzBJV2xrTXhqeFJjdFgycEhabjlTZ2JYLXBZRkZLVGpvSHVBQnMzdzBoWkRCMlJvM0ZhSUttZzk2cnNpUlRLNTkxbmpKNGhDZ2JLODFYVnVWVmZEek5DSkJSTlZMS0twYnk5ME1lNldkN2lvdVREVHVsemtFNjA0RWFNU0V2NUVGVTFrT3Zkdy0tNEFEQ3ZSYWYxWTY2bzdpRi0xSEhnSlQ4UEVlUVhKQ1dzZmlEeE1XYUJra3hzUnpKUlR5RHg2M21zb00zQlNiQ3BlZldhelPSAZoCQVVfeXFMTkNTYzJhZUxpN3ZkdFNfOHdjSWM0MzE1ZGttdUZzUmZzeTFvTjBmZmpZLWg2dHFMZVMzTm9GSXFSczliNTNOekxSZXB4OS1xUXVKNkxmSFVadlJYZkotS0p1X1pTanRLNXJ4NkoxN2FHX3VsUHR3QnczNkhQS3FqbHkwa0xjTGIwbkdnelpiNDVLdlNSZWpnUHNiUTJ2QWE0VWJJSTkzdUQtN2FsZzMtTGtwMWNRVkV5R2l4WlZqd2FCQl91b01hWThnNjEwYzFDbmpWN2hZRE81dGIyRzN0aHJMNUoxdG1JeUVWZ04zeTRrdlBlYWNkSGdSWW5nYjZ5ZFNjcXo5RUlLY1JMblZxUFlYU1gwaS1BY3pR?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre carcinoma (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre carcinoma (cancer). 15 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre carcinoma (cancer). 16 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre carcinoma (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
+<strong>carcinoma (cancer)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «carcinoma» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
 
 ### [Se evalúa un conjugado biespecífico en carcinoma escamoso de esófago](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1U1MjFaSGFnV2NkaXk1YlpXTk9WVFVBbVk3QmxEZUtMcU5XTk1xNEJ1Q19QaXJTeFFHVkV3dHF0N0R6cWpub2hHVTZTTFlfWndPbkUxdVRZNVNSTEx1SG9YY2Rfd01CWDd5TWpPNVViWFJ0TXVzcFdpQXV4d1FCeTA2S3pXUy1ZYklRT3U2cHZKc0ktREozVXlfQklkVUNxM1VkTGlrRQ?oc=5)
 
@@ -142,6 +142,14 @@ Fuente: [El Comercio de Colorado](https://news.google.com/rss/articles/CBMiogFBV
 2026-11-29
 
 Fuente: [Imagen Zacatecas](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGF2NklaSEIyMjh4LVZnRTQ4UVR2TnFaSVhHcWhjbnJLQjMwejNOTlQ1Sm5PUVBSLVFKT0pNRDgxeU8wcEltOGwtOHR5dTl5X051elFQcktOY1pqRC03ZmY0eXdMcjctakRTN19YYmZGQ2ducTVURl9MazRSZVFxQnNjZkRDOFQ1WEdod29zRktRV0w2U1FYWUhFazFzWWsxNnFvQnZSTTdTU3VWWEViNE1kQUE1d3JPN1pNQUxn?oc=5)
+
+---
+
+### [¿Comer tomate o hacerse la vasectomía previene el cáncer de próstata? Oncólogo aclara seis mitos sobre la enfermedad - La Nación Costa Rica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQURQTHNvdnNySmxUam4zekV6WjdXSGVfQUlYbEtZbUhScGw1M3ExRzF6MVU5X1p0S2MtUU9hTVlISVVzMjdPWEdIX0xnMnoyZktlOEs5dGRXbXhYNHR3dy1Ed0FZeldsWEpUNzViejFuVlJ6SzJQZWJ0MGpDbzFVYU9XWlFsY2EyRHA3d1c0TGRJWG1oTHFaSlFhbGRKX2RvTGo5WXQySkJ4SC1iRHU1ODEzMA?oc=5)
+
+2026-11-28
+
+Fuente: [La Nación Costa Rica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQURQTHNvdnNySmxUam4zekV6WjdXSGVfQUlYbEtZbUhScGw1M3ExRzF6MVU5X1p0S2MtUU9hTVlISVVzMjdPWEdIX0xnMnoyZktlOEs5dGRXbXhYNHR3dy1Ed0FZeldsWEpUNzViejFuVlJ6SzJQZWJ0MGpDbzFVYU9XWlFsY2EyRHA3d1c0TGRJWG1oTHFaSlFhbGRKX2RvTGo5WXQySkJ4SC1iRHU1ODEzMA?oc=5)
 
 ---
 

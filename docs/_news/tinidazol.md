@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (10)
+
+### [➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
+
+---
+
+### [Día Mundial del Sida: detección temprana del VIH puede ayudar a proteger tu salud - Telemundo McAllen](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjBsMmpMbW1ncnBEY1h5ZnMtUGVYWjdDb1B2NnpmVzZHTFY0cElRYTI5YWpoSzZKVnpBZmxOSVdQNEJCNzgxRE1DNjYzYkU2cjdIZTBlWl9BdjZDZ2QtZ3hXM3JrUVhoc21jUmdSWFgwU2prVjVaZ1FXVmdZMXpZMDFpalhXcE5LVEZ4dzJlM2lhSGVzX1RQY0ZvcGM2SGNjaFZVTEFNNHQzYVRLS1hGMVZZVlRleS1Xbzg2R0ZPQW1CNGxKYkl5TUxkdGVtWUIySzhMYXl30gHeAUFVX3lxTE9Ca0pRTGNnUjdDekxLUlRPN3I3R0VXd0Z1dDVWdUNWaUs3REtvaGF1SnlmRUNtLXdlUm9kb2RzdXc0RU9jcU5nX1E5eTQtdnpkVXFreHBxVms4WEkxWFp6WHJ5aVptRW9JNHNKSGNoSVpReFRjU1FWSEhvSmljWWJSd1JNSFNJQ3hVZUhLR19Sa0duWnZDZHlWZGN3dTYtVExJenB0NlNaYkxjNlhZbEszMnpDTUk2VklFWGg5TUhyTEFkN3lsMzB0SWFtWjVieHNkSk9ITmwzSW5GQ2ZBZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Telemundo McAllen](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjBsMmpMbW1ncnBEY1h5ZnMtUGVYWjdDb1B2NnpmVzZHTFY0cElRYTI5YWpoSzZKVnpBZmxOSVdQNEJCNzgxRE1DNjYzYkU2cjdIZTBlWl9BdjZDZ2QtZ3hXM3JrUVhoc21jUmdSWFgwU2prVjVaZ1FXVmdZMXpZMDFpalhXcE5LVEZ4dzJlM2lhSGVzX1RQY0ZvcGM2SGNjaFZVTEFNNHQzYVRLS1hGMVZZVlRleS1Xbzg2R0ZPQW1CNGxKYkl5TUxkdGVtWUIySzhMYXl30gHeAUFVX3lxTE9Ca0pRTGNnUjdDekxLUlRPN3I3R0VXd0Z1dDVWdUNWaUs3REtvaGF1SnlmRUNtLXdlUm9kb2RzdXc0RU9jcU5nX1E5eTQtdnpkVXFreHBxVms4WEkxWFp6WHJ5aVptRW9JNHNKSGNoSVpReFRjU1FWSEhvSmljWWJSd1JNSFNJQ3hVZUhLR19Sa0duWnZDZHlWZGN3dTYtVExJenB0NlNaYkxjNlhZbEszMnpDTUk2VklFWGg5TUhyTEFkN3lsMzB0SWFtWjVieHNkSk9ITmwzSW5GQ2ZBZw?oc=5)
+
+---
+
+### [Nueva York conmemora el Día Mundial del Sida - Spectrum Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSjBlRjMzVVBsdTN3UGJYcWN1TjZva1g5S2o1OWpUNTQtQ1ZiLUduWTQxWDBoaldBQTlCMHRpYW80d2p1TlBwdUh0Q3A4RGliMlJQT3REbmNXTm1CS1ZDSXZqQ3lScXFLNXl0SDF4X1MyTmYyel94Unc5WGdEV0U1TGN1M01Wa0lvZk5LQmZlT1lMMHdtbWk1S1BTV1FPcDNibFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Spectrum Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSjBlRjMzVVBsdTN3UGJYcWN1TjZva1g5S2o1OWpUNTQtQ1ZiLUduWTQxWDBoaldBQTlCMHRpYW80d2p1TlBwdUh0Q3A4RGliMlJQT3REbmNXTm1CS1ZDSXZqQ3lScXFLNXl0SDF4X1MyTmYyel94Unc5WGdEV0U1TGN1M01Wa0lvZk5LQmZlT1lMMHdtbWk1S1BTV1FPcDNibFE?oc=5)
+
+---
+
+### [El Hospital público de La Princesa refuerza la prevención y el diagnóstico precoz en el Día Mundial del Sida - Comunidad de Madrid |](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmlSd3FxUS16VjI0WmdfSHFDYnEtOFczTDBQV0FuNVdrY0N1RGhqdURmVVF0MmtFZ1MxdVVqdHhlejA5eWFLSDZ0N3FhdGVHQnpCbEpxUnpnUUZ0akhjU2RnaklwbHZHT3l0MXlaa0l3eV9kb1VpZFR6LUpGMlFFY3RTOVN2elVqS0VtYTRhUmVCSnAtNkZxRm9GTVJudjlkOEFyc3dqZnBIbk5YWHZsTjdmNF8xN05xeWRvYWF4UklDcnRhT0x1aVBlNExGWkE2N2VRMA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Comunidad de Madrid |](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmlSd3FxUS16VjI0WmdfSHFDYnEtOFczTDBQV0FuNVdrY0N1RGhqdURmVVF0MmtFZ1MxdVVqdHhlejA5eWFLSDZ0N3FhdGVHQnpCbEpxUnpnUUZ0akhjU2RnaklwbHZHT3l0MXlaa0l3eV9kb1VpZFR6LUpGMlFFY3RTOVN2elVqS0VtYTRhUmVCSnAtNkZxRm9GTVJudjlkOEFyc3dqZnBIbk5YWHZsTjdmNF8xN05xeWRvYWF4UklDcnRhT0x1aVBlNExGWkE2N2VRMA?oc=5)
+
+---
+
+### [El Día Mundial del Sida encuentra a Republica Dominicana con una epidemia estabilizada y 88,134 personas que viven con esa condición. Persiste el estigma y discriminación.⁣ ⁣ Los reclamos de personas que viven con la condición ya no son persistentes](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43R1VPWUs0SnM5LTNlREJkVU5oM21HZXJaaldxeUdrNW5SWHJyZjNKXzZJblh5dFN2WXdtODBxMDlHdU9XRDFjMDlpSFI0RUVJX3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43R1VPWUs0SnM5LTNlREJkVU5oM21HZXJaaldxeUdrNW5SWHJyZjNKXzZJblh5dFN2WXdtODBxMDlHdU9XRDFjMDlpSFI0RUVJX3c?oc=5)
+
+---
+
+### [En el marco del Día Mundial del Sida, que se conmemora cada 1 de diciembre bajo el lema “Más Prevención, más salud sin estigmas”, la Seremi de Salud Los Lagos realizó una jornada de sensibilización del VIH, acercando información y herramientas de pr](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tVVMteENiM1JJdUtZcHY1VHdiNmNUT0tPcDM4dFU3Q0JZLWZlNXFPR0xsNksxaFVId2NTXzRKSFppaWFmZ2hFbXVyRVNCeDAwU2c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tVVMteENiM1JJdUtZcHY1VHdiNmNUT0tPcDM4dFU3Q0JZLWZlNXFPR0xsNksxaFVId2NTXzRKSFppaWFmZ2hFbXVyRVNCeDAwU2c?oc=5)
+
+---
+
+### [Concepción del Uruguay conmemoró el Día Mundial del Sida con una jornada de testeos rápidos y gratuitos - La Prensa Federal](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUhscmZROF9lX1drdll5VG5mRDVhM281WXNRNldzTjhCeW8yTWdJYVE4Uy1SYU05S2FsOUpfN05EYnhNU0RWc3FWSkU5MjJIMVR0WTdHM3R2bFdqb1QwdTVsWjZ1eWFLSE54b2wyVjhvNEVmSDkzQUJmSW16eXR3UTV6dGJfZ1kzVzFwdjk0M2N2ejQzYlJvOTBWUzlkcl9LTzVLSWNCZEVHMXcwMlJTLURPeG9la2tKSTMyUGdmb0R1NC1GZmt0UjR0aDB1WVQ4NnBQTmZ3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [La Prensa Federal](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUhscmZROF9lX1drdll5VG5mRDVhM281WXNRNldzTjhCeW8yTWdJYVE4Uy1SYU05S2FsOUpfN05EYnhNU0RWc3FWSkU5MjJIMVR0WTdHM3R2bFdqb1QwdTVsWjZ1eWFLSE54b2wyVjhvNEVmSDkzQUJmSW16eXR3UTV6dGJfZ1kzVzFwdjk0M2N2ejQzYlJvOTBWUzlkcl9LTzVLSWNCZEVHMXcwMlJTLURPeG9la2tKSTMyUGdmb0R1NC1GZmt0UjR0aDB1WVQ4NnBQTmZ3?oc=5) · [laGacetaOnline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTEdvVlB2N0xwU2VhYlg1Sy1mcUtacl9NOGZmOVZFYk9Zc0ZQR29Qc2ItUm5Yd1pWOFQxMGFTbmFlSlBaQmdCSEZIeGsyV3JudE9fSThZTDcybG9vMHBjSkw4Qk1xMDM4bGZTcTJpcG5iYTZCZk55RlZrVG80WFcwVXJwblRQM0RvazFrY2M0QWRtRG9aSXBYMkI4aTlvRDg0MEdDVUJfeGtCRkhxbEtyREhCMWV4aW15Mm9pdldKQTlfSlJKSHZia1JNeXJLN1FuY1h2bFh3NXBDQQ?oc=5)
+
+---
+
+### [Se realizará un encuentro sobre VIH/SIDA para adolescentes y jóvenes - Campana Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkVmN2NoRjc3aXFLVG5BU0hLYmxOb3BsVDRuRFpxWjEtZmhrN0dKQkR5bWw3eS1oZThfaGo1NU5ZeU4xMW5zRW5abERHRDc4M2o0VWVweVp4NGtsOUdkM1U2NDJOZkRWcVlYQnMxcFhIUmJ6VzJVS1RkQ3hLR2YxM0dNaGhodWdHNVF4cnI1SXAtNVczWnVWaU9EV2w1bjBZaVMzVGd5NVJqMTk2ZXc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Campana Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkVmN2NoRjc3aXFLVG5BU0hLYmxOb3BsVDRuRFpxWjEtZmhrN0dKQkR5bWw3eS1oZThfaGo1NU5ZeU4xMW5zRW5abERHRDc4M2o0VWVweVp4NGtsOUdkM1U2NDJOZkRWcVlYQnMxcFhIUmJ6VzJVS1RkQ3hLR2YxM0dNaGhodWdHNVF4cnI1SXAtNVczWnVWaU9EV2w1bjBZaVMzVGd5NVJqMTk2ZXc?oc=5)
+
+---
 
 ### [Día Mundial de la Lucha contra el SIDA: aún hay personas sin acceso a métodos clave para la prevención del VIH - Médicos Sin Fronteras Argentina](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMDJRMG9zUDRUS0RGNW9ybFFEU3d1cS1leHNWV3F5Vk51ZHRib0xPRy0wYnBlcVVtZ2ZfOVV0MjRoalpnaHlKTzlmdHdhaEFNZUZHQU4teU1qdHhjMDIwSWhteEpOTEM1MFVPVFFzVnJTcnFfclVDVndmZy1lYVJRQWxrQkpJMmotWERWLVdfVlpqT3p6Ynp6Zk9ZdXdPQml5UzVHQTJLR3MzLVFnV01IY0prMVBfQ2pMM2RVUHkzTDh3dUxHZ2VuRnRpWXc4YkxVZFE2R29tWkxYQTdF?oc=5)
 

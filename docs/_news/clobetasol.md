@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasol. 1 indicaciones predichas."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Clobetasol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasol?">
-<strong>Clobetasol</strong> tiene actualmente <strong>15 noticias</strong> y 1 indicaciones predichas.
+<strong>Clobetasol</strong> tiene actualmente <strong>16 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 <p><a href="{{ '/drugs/clobetasol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
 
 ### [Se evalúa un conjugado biespecífico en carcinoma escamoso de esófago](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1U1MjFaSGFnV2NkaXk1YlpXTk9WVFVBbVk3QmxEZUtMcU5XTk1xNEJ1Q19QaXJTeFFHVkV3dHF0N0R6cWpub2hHVTZTTFlfWndPbkUxdVRZNVNSTEx1SG9YY2Rfd01CWDd5TWpPNVViWFJ0TXVzcFdpQXV4d1FCeTA2S3pXUy1ZYklRT3U2cHZKc0ktREozVXlfQklkVUNxM1VkTGlrRQ?oc=5)
 
@@ -172,6 +172,16 @@ Fuente: [El Comercio de Colorado](https://news.google.com/rss/articles/CBMiogFBV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Imagen Zacatecas](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGF2NklaSEIyMjh4LVZnRTQ4UVR2TnFaSVhHcWhjbnJLQjMwejNOTlQ1Sm5PUVBSLVFKT0pNRDgxeU8wcEltOGwtOHR5dTl5X051elFQcktOY1pqRC03ZmY0eXdMcjctakRTN19YYmZGQ2ducTVURl9MazRSZVFxQnNjZkRDOFQ1WEdod29zRktRV0w2U1FYWUhFazFzWWsxNnFvQnZSTTdTU3VWWEViNE1kQUE1d3JPN1pNQUxn?oc=5)
+
+---
+
+### [¿Comer tomate o hacerse la vasectomía previene el cáncer de próstata? Oncólogo aclara seis mitos sobre la enfermedad - La Nación Costa Rica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQURQTHNvdnNySmxUam4zekV6WjdXSGVfQUlYbEtZbUhScGw1M3ExRzF6MVU5X1p0S2MtUU9hTVlISVVzMjdPWEdIX0xnMnoyZktlOEs5dGRXbXhYNHR3dy1Ed0FZeldsWEpUNzViejFuVlJ6SzJQZWJ0MGpDbzFVYU9XWlFsY2EyRHA3d1c0TGRJWG1oTHFaSlFhbGRKX2RvTGo5WXQySkJ4SC1iRHU1ODEzMA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [La Nación Costa Rica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQURQTHNvdnNySmxUam4zekV6WjdXSGVfQUlYbEtZbUhScGw1M3ExRzF6MVU5X1p0S2MtUU9hTVlISVVzMjdPWEdIX0xnMnoyZktlOEs5dGRXbXhYNHR3dy1Ed0FZeldsWEpUNzViejFuVlJ6SzJQZWJ0MGpDbzFVYU9XWlFsY2EyRHA3d1c0TGRJWG1oTHFaSlFhbGRKX2RvTGo5WXQySkJ4SC1iRHU1ODEzMA?oc=5)
 
 ---
 
