@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbamazepina. 3 indicaciones predichas."
 permalink: /news/carbamazepina/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Carbamazepina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbamazepina?">
-<strong>Carbamazepina</strong> tiene actualmente <strong>22 noticias</strong> y 3 indicaciones predichas.
+<strong>Carbamazepina</strong> tiene actualmente <strong>23 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 <p><a href="{{ '/drugs/carbamazepina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
 
 ### [Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 22 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 23 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre cáncer (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>22 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>23 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+2026-12-06
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
 
 ### [Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
 

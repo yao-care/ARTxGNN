@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>4 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [¿Por qué vuelven a salir granos a los 50? El acné de la menopausia y el error que puede empeorarlo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQMGZBTTVFSDd2Rlo5U1VqRFNRdHB2N1ZRb1BORWlHYmhvbjdZczAxWFd6bEZjWlplZC1yWDhtSVB4R2R4QmV6VXd5OG1iQ3hoUWxOUWUxb0RvTUhYQVl2N2c2NGtXWVh6TVRZd1I1UXV3REVlSFpvUFBJN0ZtTUVOSXZkOXVKN1RkcTdmc3Z4NVdNNThaM3N2b29FX3ZVZjdzU1JZQWh1SFY1cWJ3emhpNEZtMDROcmNrX216TUJa0gHKAUFVX3lxTE9EcWZNVE1BZTJiUjBKNng1ZlU0eThyMXZKbUl0X1lyWFB5TTF5TTliTXlDVnFJdzlTaGQ3LTZMZGROSmVGWWdxRnJYTjJsSmdpRE1GcXU5cVhLT2FES0FzamZlRUJEMFVDVnJPWHZ4OUR2LUQ4eXFqdXVFRENobm55RXJMaENuOUhxUTJsNXFPNkpXbDFKTFM1VkVMN21sU1YxWkxnNEJNbE8wYnRmR0gwY2lSMlRlR0RUMjlhOURIV0doT1hVb2V0Z3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQMGZBTTVFSDd2Rlo5U1VqRFNRdHB2N1ZRb1BORWlHYmhvbjdZczAxWFd6bEZjWlplZC1yWDhtSVB4R2R4QmV6VXd5OG1iQ3hoUWxOUWUxb0RvTUhYQVl2N2c2NGtXWVh6TVRZd1I1UXV3REVlSFpvUFBJN0ZtTUVOSXZkOXVKN1RkcTdmc3Z4NVdNNThaM3N2b29FX3ZVZjdzU1JZQWh1SFY1cWJ3emhpNEZtMDROcmNrX216TUJa0gHKAUFVX3lxTE9EcWZNVE1BZTJiUjBKNng1ZlU0eThyMXZKbUl0X1lyWFB5TTF5TTliTXlDVnFJdzlTaGQ3LTZMZGROSmVGWWdxRnJYTjJsSmdpRE1GcXU5cVhLT2FES0FzamZlRUJEMFVDVnJPWHZ4OUR2LUQ4eXFqdXVFRENobm55RXJMaENuOUhxUTJsNXFPNkpXbDFKTFM1VkVMN21sU1YxWkxnNEJNbE8wYnRmR0gwY2lSMlRlR0RUMjlhOURIV0doT1hVb2V0Z3c?oc=5)
+
+---
+
+### [Antimicrobiano y muy eficaz contra el acné: así actúa el ácido hipocloroso, el activo coreano que necesitan las pieles sensibles](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlZFSGtzdkRNUXNYdWttYXdpSkN2SlBjWGhWRWpjSGxRSUZ0N0ZOdVJGRm1YbEVMTnZIa0lJcWJEeUNBTjJMajBVZzNSRXVIaS1WNVpIZU1Pa2VIdzFCdDRoXy1LM3cwNk1ES2RWV2M0elpMY0FkUklyeVpmU2hFTl95LVB6T0pPN3lmenRwZV9aQVZ4ODhkbkJtVURIeF94Q3QybmpQVTBBajd1NmFjRVBwbUFmQmVWVDgtYndyNNIBxAFBVV95cUxQczJwTWtOWklSY25ZeFdrMzlMLVRiblFNU2lNLWIwVlFYY2pPYnN2c2x1V2FHRVJzQ2RHYnh3ZEw3Vk5aNkFQQl9vcm56V1QxZWEtMi0zVUhFQmxLdTFxVzNXd3hicUItYmt4aEs4VThMX2hjOXc3VFdKTjdOM3EwYURmSmU0WnR5WVdnbU5IaEpyRXU3TG9xNUVLYUZRaWFHQzc5QmMtbDM3QmpJNHU2LU1pODcyc1BFQXNvVDBoclh4b0Rr?oc=5)
+
+2026-12-04 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlZFSGtzdkRNUXNYdWttYXdpSkN2SlBjWGhWRWpjSGxRSUZ0N0ZOdVJGRm1YbEVMTnZIa0lJcWJEeUNBTjJMajBVZzNSRXVIaS1WNVpIZU1Pa2VIdzFCdDRoXy1LM3cwNk1ES2RWV2M0elpMY0FkUklyeVpmU2hFTl95LVB6T0pPN3lmenRwZV9aQVZ4ODhkbkJtVURIeF94Q3QybmpQVTBBajd1NmFjRVBwbUFmQmVWVDgtYndyNNIBxAFBVV95cUxQczJwTWtOWklSY25ZeFdrMzlMLVRiblFNU2lNLWIwVlFYY2pPYnN2c2x1V2FHRVJzQ2RHYnh3ZEw3Vk5aNkFQQl9vcm56V1QxZWEtMi0zVUhFQmxLdTFxVzNXd3hicUItYmt4aEs4VThMX2hjOXc3VFdKTjdOM3EwYURmSmU0WnR5WVdnbU5IaEpyRXU3TG9xNUVLYUZRaWFHQzc5QmMtbDM3QmpJNHU2LU1pODcyc1BFQXNvVDBoclh4b0Rr?oc=5)
+
+---
 
 ### [El acné en adultos: una afección que va más allá de la adolescencia y puede afectar la autoestima - N Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFM1em5IOFZobGZRNzgzQmVoVlR1NXBRdElLdjBjeXMyRnJROFd3WXJDX29lcW1KNlJjS0dMQjgwT1JvNUkxNUNzaUlERE1nUDVuTzVqOTJlRjFEQ0JqanI0TTd4VmJDeFAycTRGS1FKWDhfcHJUd0VDNHNqVXFaZmdLcEZtWTFuUUNYTUl1eHd5cFQtMm5zcV9hNFBneU5aV2Q5VEpFYk5lSzJNZXdmT2c1S2g2T21sb1d5UVpUeFhZbkU?oc=5)
 
@@ -49,16 +69,6 @@ Fuente: [N Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFM1em5
 
 ---
 
-### [Almirall abre mercado a su terapia contra el acné en el sudeste asiático con una licencia a Hyphens - El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwV9IB7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwVw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">acné</span>
-
-<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
-
-Fuente: [El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwV9IB7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwVw?oc=5)
-
----
-
 ### [Almirall abre mercado a su terapia contra el acné en el sudeste asiático con una licencia a Hyphens - El Economista](https://news.google.com/rss/articles/CBMiggJBVV95cUxOSjBXOVpUNG1XZVJLY2w5MmdnUVRCaEsyUkRpdlBtdWJRNDJBckViMFVJLXN0aHRSMV9GLUlPZWJybFFnSHFUMldnX1JReDJjSHVsSzViYjlfYlhBa2o5cUl4YXE5d1F1a3VhM0Q2ZF92UkxMV1JrUHlzR0hReUUzVUxnNUUtRTdrMzVjZHE0bWo0Z0xQU1RBQnNrTDNVRFd4RGZ3aTNfQlJ4TnFKdmdkWFJtTzZXOXoxbG15b2VzSVNqMG5lUjI2Tkt1dmh5YnhkeE5PVFNtYUxzbWVHV2ZaTzhwVkdGWmttQnlZVE0xUkVJNTNDeTQ0aDFlMkV6bzM1NXfSAewBQVVfeXFMTXhMbDhyWThyeGZ2Q1AxNGpYYTNpaFh3bjNBRGR0a2RIOUR3YkMwbl9XUllHQTdtOVRwV3lNSG4zT2luM3c5Q1pSTzVXZ2U5X05nMUk3TEFxVC1wcjRzdGtZVHBRY0FoNjZJbTllVnFLdWRuZU9CRVZZWmVyYnBQWktEeF9MWUlaSWNkMWR1eEVVZjBGLTAyOGVBNVRHcEwxZDk2SnlTUlpVcFk1MlVvLVQ5ZnR3NzZoVGFEU1J5cm5BZnBxZW5abjRwRzFfYmxmOVA5QnpFRkxLMFRJeDJUR2d2NFZMWC1obDdCMFc?oc=5)
 
 2026-12-01 <span class="news-indication-tag">acné</span>
@@ -66,6 +76,16 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeEx
 <span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
 
 Fuente: [El Economista](https://news.google.com/rss/articles/CBMiggJBVV95cUxOSjBXOVpUNG1XZVJLY2w5MmdnUVRCaEsyUkRpdlBtdWJRNDJBckViMFVJLXN0aHRSMV9GLUlPZWJybFFnSHFUMldnX1JReDJjSHVsSzViYjlfYlhBa2o5cUl4YXE5d1F1a3VhM0Q2ZF92UkxMV1JrUHlzR0hReUUzVUxnNUUtRTdrMzVjZHE0bWo0Z0xQU1RBQnNrTDNVRFd4RGZ3aTNfQlJ4TnFKdmdkWFJtTzZXOXoxbG15b2VzSVNqMG5lUjI2Tkt1dmh5YnhkeE5PVFNtYUxzbWVHV2ZaTzhwVkdGWmttQnlZVE0xUkVJNTNDeTQ0aDFlMkV6bzM1NXfSAewBQVVfeXFMTXhMbDhyWThyeGZ2Q1AxNGpYYTNpaFh3bjNBRGR0a2RIOUR3YkMwbl9XUllHQTdtOVRwV3lNSG4zT2luM3c5Q1pSTzVXZ2U5X05nMUk3TEFxVC1wcjRzdGtZVHBRY0FoNjZJbTllVnFLdWRuZU9CRVZZWmVyYnBQWktEeF9MWUlaSWNkMWR1eEVVZjBGLTAyOGVBNVRHcEwxZDk2SnlTUlpVcFk1MlVvLVQ5ZnR3NzZoVGFEU1J5cm5BZnBxZW5abjRwRzFfYmxmOVA5QnpFRkxLMFRJeDJUR2d2NFZMWC1obDdCMFc?oc=5)
+
+---
+
+### [Almirall abre mercado a su terapia contra el acné en el sudeste asiático con una licencia a Hyphens - El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwV9IB7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwVw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwV9IB7AFBVV95cUxNeExsOHJZOHJ4ZnZDUDE0alhhM2loWHduM0FEZHRrZEg5RHdiQzBuX1dSWUdBN205VHBXeU1IbjNPaW4zdzlDWlJPNVdnZTlfTmcxSTdMQXFULXByNHN0a1lUcFFjQWg2NkltOWVWcUt1ZG5lT0JFVllaZXJicFBaS0R4X0xZSVpJY2QxZHV4RVVmMEYtMDI4ZUE1VEdwTDFkOTZKeVNSWlVwWTUyVW8tVDlmdHc3NmhUYURTUnlybkFmcHFlblpuNHBHMV9ibGY5UDlCekVGTEswVEl4MlRHZ3Y0VkxYLWhsN0IwVw?oc=5)
 
 ---
 

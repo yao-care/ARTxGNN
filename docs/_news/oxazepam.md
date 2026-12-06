@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxazepam. 1 indicaciones predichas."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Oxazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxazepam?">
-<strong>Oxazepam</strong> tiene actualmente <strong>17 noticias</strong> y 1 indicaciones predichas.
+<strong>Oxazepam</strong> tiene actualmente <strong>22 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,15 +33,55 @@ Esta página combina las indicaciones predichas por IA para Oxazepam con las úl
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (22)
 
-### [Endurecimiento de medidas migratorias dispara ansiedad, pero 'círculos de sanación' ofrecen refugio en El Barrio - City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
+### [El boom de la cerámica contra la ansiedad y la experiencia de un taller de La Plata - Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc28wYUIySHlWSVlETF9ma24tOFJtbnM1c0lmSWhLNjVEOHdLSG5iWkw3NE9xR2FxX0VMU0N4YllwWDMtSmtYVkJoQXBpeHVZY29nXzRMVTUxVGFmUkstUHBZY1dobFl0ZWlLZHlnYzh4OVJ3ai1VZURKNUxHRTRuN21ZT2dXS05vb0g1ZGZuSlhzYlRvTTNOTWxZNnA1R2tUNEZEeHMyQW85UW1rYktDRzBkdFVRVnVOUFgyZkVCWXBIWGViU05JMFBfZjVOQUpjQWc?oc=5)
 
-2026-12-04 <span class="news-indication-tag">ansiedad</span>
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
 
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
-Fuente: [City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
+Fuente: [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc28wYUIySHlWSVlETF9ma24tOFJtbnM1c0lmSWhLNjVEOHdLSG5iWkw3NE9xR2FxX0VMU0N4YllwWDMtSmtYVkJoQXBpeHVZY29nXzRMVTUxVGFmUkstUHBZY1dobFl0ZWlLZHlnYzh4OVJ3ai1VZURKNUxHRTRuN21ZT2dXS05vb0g1ZGZuSlhzYlRvTTNOTWxZNnA1R2tUNEZEeHMyQW85UW1rYktDRzBkdFVRVnVOUFgyZkVCWXBIWGViU05JMFBfZjVOQUpjQWc?oc=5)
+
+---
+
+### [Florencia Troiano cerró su ciclo 2026 en Canal 9 con una reflexión sobre el fin de año, el autocuidado y la ansiedad - Norte Misionero](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakI1azd4WldMQmNlcWdNd1JfQlRHMmhEcWFWbzZvYmhrVjh0WVNEUWxaUTB5T3E5eVBZNjB6Vkg1N3Q1MnA2ZjMzbHB3ZU1SVWVBUkpsU3djc29MZFBVbUpBdzhSZm8taF9mTHlFTTdhUWNEaE9qNVpLblBySUl5VjNkUFU4N0JjTFpmYzU3NVMzZlRwY1RhTjY3RTZXcVJWMUp3djBWcVFwYkFsUEZRSnBtWms5ZWdDWEVRT2tZOU9PUFJ1bTVlZUZDWWYyOGNXYktUS3N0RWNmSGZoazhFM0VLdFZ1dDBGVDVXNWZn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Norte Misionero](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakI1azd4WldMQmNlcWdNd1JfQlRHMmhEcWFWbzZvYmhrVjh0WVNEUWxaUTB5T3E5eVBZNjB6Vkg1N3Q1MnA2ZjMzbHB3ZU1SVWVBUkpsU3djc29MZFBVbUpBdzhSZm8taF9mTHlFTTdhUWNEaE9qNVpLblBySUl5VjNkUFU4N0JjTFpmYzU3NVMzZlRwY1RhTjY3RTZXcVJWMUp3djBWcVFwYkFsUEZRSnBtWms5ZWdDWEVRT2tZOU9PUFJ1bTVlZUZDWWYyOGNXYktUS3N0RWNmSGZoazhFM0VLdFZ1dDBGVDVXNWZn?oc=5)
+
+---
+
+### [Anders Bell, ingeniero de Volvo: “El problema del auto eléctrico no es la autonomía, es la ‘ansiedad del hot-dog’” - Motorpasión México](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjVrQXlCbTFjbng4RFhrWjJpM2NtdmZBdlpINFU4WVROcE9ySndraXNITEVYZjgyeXZpUDZLWHViVTlPbEtpMWMtZUw2VW9BQzhDSHFjOFBzOG1lMW9zV1JDcnVISEMtX282OXRqeGpLYWdicTdYWWxTRjNGNE1MTTBxbTJFR0hWODJQU3B1dm5DX21WTzVVZng5RGtsYzFMSUlGWERub1ZONzUtVjUtSkttRU9FTF9XblhWeTVGb9IBxAFBVV95cUxOTGQ1ZWE2ZWlLb1FacUphX09ZZy1uN3lUVm9KazQ2N0JHSGxLbmRndWpXcHJQU1huZDhnVkF4ZFVjRzFPZHZ6S0xHWW9WOTZjeXNGVEw4TlFFZHNYVFJwblFDOEhIREhsQmQwSWNPNnlyeExmN3FhajEtYkV5RDlGNVdlUExDcFVOMWFHREdmNkZmbm1KTHZ4Sm1SSU93X3NUcFBac2xxU3k3M3diSGhqLVE1QzVqSDQzcmZpdnphb1ZsSTJW?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Motorpasión México](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjVrQXlCbTFjbng4RFhrWjJpM2NtdmZBdlpINFU4WVROcE9ySndraXNITEVYZjgyeXZpUDZLWHViVTlPbEtpMWMtZUw2VW9BQzhDSHFjOFBzOG1lMW9zV1JDcnVISEMtX282OXRqeGpLYWdicTdYWWxTRjNGNE1MTTBxbTJFR0hWODJQU3B1dm5DX21WTzVVZng5RGtsYzFMSUlGWERub1ZONzUtVjUtSkttRU9FTF9XblhWeTVGb9IBxAFBVV95cUxOTGQ1ZWE2ZWlLb1FacUphX09ZZy1uN3lUVm9KazQ2N0JHSGxLbmRndWpXcHJQU1huZDhnVkF4ZFVjRzFPZHZ6S0xHWW9WOTZjeXNGVEw4TlFFZHNYVFJwblFDOEhIREhsQmQwSWNPNnlyeExmN3FhajEtYkV5RDlGNVdlUExDcFVOMWFHREdmNkZmbm1KTHZ4Sm1SSU93X3NUcFBac2xxU3k3M3diSGhqLVE1QzVqSDQzcmZpdnphb1ZsSTJW?oc=5)
+
+---
+
+### [Ansiedad y Alzheimer: un estudio halló que la angustia persistente se asocia con mayor deterioro cognitivo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLTZVM3NXbzYzd3o0T1l1Vk10WThER0lwb1REOGE0RngwYnhJdG8wYlA3aEstdEdXWDg2d0licVZTVWZIZGVzWjlXNG5iaTVSakZnQnZJRVV1LXNhVHdZRHBMQjg5ODhwQ2Rsak0yM0xBcUNRczNsQzI5Z2FJOWJSb3ZyWENHaE9yamt3Z2QzbHdNS1JBMnJsOU0wTW0wcGZtU1lrRHdxNEpEdXRhdmJteFNRTWxIekVtUWtYZktjNmdmZ2lBNldrRGJzcFZBS04wd3h3a1pSTVhJT2hmQVNaUGpHbE9qRVB0LUw00gGGAkFVX3lxTFBySzNUSllnN2s1VXEzb3lTWF95Qmg5dEEwSW0tbUpuOVctVko0bWNiaE1yZG00dEVNYTdhYzRuOFBGQUJ5QjRWTjE0QTVpY21MQ3VfY2ZUaEF1VUZCVDczNHN1T1BXcmtNdDktQjlnT3hvUjkxcUFtSkJfRjZKV3FkOGthQmk1UEl0N2tDem4wdnhxa1pWUHlNWl91cmpPcVJWS0pobU5ac0d2bDRUbDFqSDloNTZkNlAxM0pQMXZ1LWlEeHBacmtya0hpZXF6enNaNE1lb0ktWW11dTZKUHNtbnVDSXFJaFRYZUxQUDYydkp4VzJoTV9JcEdiR1o1TnN5YVhwVVE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLTZVM3NXbzYzd3o0T1l1Vk10WThER0lwb1REOGE0RngwYnhJdG8wYlA3aEstdEdXWDg2d0licVZTVWZIZGVzWjlXNG5iaTVSakZnQnZJRVV1LXNhVHdZRHBMQjg5ODhwQ2Rsak0yM0xBcUNRczNsQzI5Z2FJOWJSb3ZyWENHaE9yamt3Z2QzbHdNS1JBMnJsOU0wTW0wcGZtU1lrRHdxNEpEdXRhdmJteFNRTWxIekVtUWtYZktjNmdmZ2lBNldrRGJzcFZBS04wd3h3a1pSTVhJT2hmQVNaUGpHbE9qRVB0LUw00gGGAkFVX3lxTFBySzNUSllnN2s1VXEzb3lTWF95Qmg5dEEwSW0tbUpuOVctVko0bWNiaE1yZG00dEVNYTdhYzRuOFBGQUJ5QjRWTjE0QTVpY21MQ3VfY2ZUaEF1VUZCVDczNHN1T1BXcmtNdDktQjlnT3hvUjkxcUFtSkJfRjZKV3FkOGthQmk1UEl0N2tDem4wdnhxa1pWUHlNWl91cmpPcVJWS0pobU5ac0d2bDRUbDFqSDloNTZkNlAxM0pQMXZ1LWlEeHBacmtya0hpZXF6enNaNE1lb0ktWW11dTZKUHNtbnVDSXFJaFRYZUxQUDYydkp4VzJoTV9JcEdiR1o1TnN5YVhwVVE?oc=5)
+
+---
+
+### [Estrés, ansiedad y soledad: la otra cara de las fiestas de fin de año - El Mostrador](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenNUeklDbVFldXByVnV2WTVvY2RmYWpLSUg2cVpHV0hEc3p3OEpaRDhRN3prODA4SktCSGdQZVVRRm1OZzFFbTM4SkNhdFhmMlpkUVNObEpBVjl5N3hLa09jaVNiU0htVlZoT1NqTG5RQ1NKRXdCRUp1U3Q3UkVDUDF0Uzd3ZWlaX01yQlRIVFhVWDlWT2tPWHhzQnV5cE5fVVpjV0ZlekJPbE80Q2ZMOG0tWHJ5TGJ3OXZta09mVFlZNUliZFdfeGR5Wm8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [El Mostrador](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenNUeklDbVFldXByVnV2WTVvY2RmYWpLSUg2cVpHV0hEc3p3OEpaRDhRN3prODA4SktCSGdQZVVRRm1OZzFFbTM4SkNhdFhmMlpkUVNObEpBVjl5N3hLa09jaVNiU0htVlZoT1NqTG5RQ1NKRXdCRUp1U3Q3UkVDUDF0Uzd3ZWlaX01yQlRIVFhVWDlWT2tPWHhzQnV5cE5fVVpjV0ZlekJPbE80Q2ZMOG0tWHJ5TGJ3OXZta09mVFlZNUliZFdfeGR5Wm8?oc=5)
 
 ---
 
@@ -52,6 +92,16 @@ Fuente: [City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkgxR2NpcUwyWERIY2ZVeGktbGtiV2ZVbHEteF90aGttRGJBaDJtOERxT21tUi1qLWlvcHVpTXVPdlBEZldVdjNXdDNSOGZpTkswV1pmcDF6c3JtRHBDRVNWNW5ZclFzYzVoalZ3VWNsRExtS2hIMnJRak4wX1dRYW5zTnp4WDBzTTF2emJQQmtaUlBuVkhKc3B0eWJWZlBzeno5XzRDYWkxRUtpbmd0M01oQV9Edm5RZmpVQ3o2X1pUNVRFSldSTHlMZw?oc=5)
+
+---
+
+### [Endurecimiento de medidas migratorias dispara ansiedad, pero 'círculos de sanación' ofrecen refugio en El Barrio - City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
 
 ---
 

@@ -32,7 +32,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/agomelatina/": [
@@ -92,16 +92,28 @@
     {
       "url": "/news/baclofeno/",
       "title": "Noticias sobre Baclofeno",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
+      "count": 1
+    }
+  ],
+  "/drugs/bencidamina/": [
+    {
+      "url": "/news/bencidamina/",
+      "title": "Noticias sobre Bencidamina",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Noticias sobre hiperplasia prostática benigna (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -121,12 +133,12 @@
     {
       "url": "/news/biperideno/",
       "title": "Noticias sobre Biperideno",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
@@ -174,12 +186,12 @@
     {
       "url": "/news/bupropión/",
       "title": "Noticias sobre Bupropión",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     }
   ],
   "/drugs/calcitriol/": [
@@ -215,12 +227,12 @@
     {
       "url": "/news/carbamazepina/",
       "title": "Noticias sobre Carbamazepina",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/cefazolina/": [
@@ -328,12 +340,12 @@
     {
       "url": "/news/clobetasol/",
       "title": "Noticias sobre Clobetasol",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/clobetasone/": [
@@ -352,12 +364,12 @@
     {
       "url": "/news/clomipramina/",
       "title": "Noticias sobre Clomipramina",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/agoraphobia/",
@@ -405,14 +417,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/desogestrel/",
@@ -453,12 +465,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Noticias sobre Diazepam",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     }
   ],
   "/drugs/diazoxide/": [
@@ -609,12 +621,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Noticias sobre Flunitrazepam",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 17
+      "count": 22
     },
     {
       "url": "/news/agoraphobia/",
@@ -655,7 +667,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/ginseng/",
@@ -759,18 +771,23 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/isoxsuprina/": [
     {
       "url": "/news/isoxsuprina/",
       "title": "Noticias sobre Isoxsuprina",
+      "count": 2
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Noticias sobre hiperplasia prostática benigna (benign prostatic hyperplasia)",
       "count": 1
     },
     {
@@ -783,12 +800,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/lactulose/": [
@@ -807,12 +824,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/lornoxicam/": [
@@ -843,7 +860,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/memantine/": [
@@ -874,19 +891,19 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/midodrine/": [
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     }
   ],
   "/drugs/minoxidil/": [
@@ -936,12 +953,12 @@
     {
       "url": "/news/nortriptilina/",
       "title": "Noticias sobre Nortriptilina",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     }
   ],
   "/drugs/olanzapina/": [
@@ -1008,12 +1025,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Noticias sobre Oxazepam",
-      "count": 17
+      "count": 22
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 17
+      "count": 22
     }
   ],
   "/drugs/oxcarbazepina/": [
@@ -1068,12 +1085,12 @@
     {
       "url": "/news/pramipexol/",
       "title": "Noticias sobre Pramipexol",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/schizophrenia/",
@@ -1150,19 +1167,19 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/ropinirol/": [
     {
       "url": "/news/ropinirol/",
       "title": "Noticias sobre Ropinirol",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/schizophrenia/",
@@ -1174,12 +1191,12 @@
     {
       "url": "/news/rotigotina/",
       "title": "Noticias sobre Rotigotina",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/schizophrenia/",
@@ -1191,12 +1208,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/selegilina/": [
@@ -1256,12 +1273,12 @@
     {
       "url": "/news/thioridazine/",
       "title": "Noticias sobre Thioridazine",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/bipolar-disorder/",
