@@ -32,7 +32,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/agomelatina/": [
@@ -51,12 +51,12 @@
     {
       "url": "/news/amantadina/",
       "title": "Noticias sobre Amantadina",
-      "count": 1
+      "count": 10
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 10
     }
   ],
   "/drugs/amikacina/": [
@@ -133,7 +133,7 @@
     {
       "url": "/news/biperideno/",
       "title": "Noticias sobre Biperideno",
-      "count": 18
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -143,7 +143,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 10
     }
   ],
   "/drugs/bromazepam/": [
@@ -417,14 +417,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/desogestrel/",
@@ -549,12 +549,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 1
+      "count": 10
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 10
     }
   ],
   "/drugs/estreptomicina/": [
@@ -579,6 +579,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/fenoterol/": [
+    {
+      "url": "/news/fenoterol/",
+      "title": "Noticias sobre Fenoterol",
+      "count": 3
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
+      "count": 3
     }
   ],
   "/drugs/flecainida/": [
@@ -667,17 +679,17 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/ginseng/",
       "title": "Noticias sobre Ginseng",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/glucagon/": [
@@ -800,12 +812,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lactulose/": [
@@ -824,12 +836,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lornoxicam/": [
@@ -856,11 +868,23 @@
       "count": 1
     }
   ],
+  "/drugs/mazindol/": [
+    {
+      "url": "/news/mazindol/",
+      "title": "Noticias sobre Mazindol",
+      "count": 3
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
+      "count": 3
+    }
+  ],
   "/drugs/mebendazol/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/memantine/": [
@@ -891,7 +915,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/midodrine/": [
@@ -1073,12 +1097,12 @@
     {
       "url": "/news/piribedil/",
       "title": "Noticias sobre Piribedil",
-      "count": 1
+      "count": 10
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 10
     }
   ],
   "/drugs/pramipexol/": [
@@ -1155,19 +1179,19 @@
     {
       "url": "/news/rasagilina/",
       "title": "Noticias sobre Rasagilina",
-      "count": 1
+      "count": 10
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 10
     }
   ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/ropinirol/": [

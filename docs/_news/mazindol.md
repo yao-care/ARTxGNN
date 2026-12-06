@@ -1,16 +1,118 @@
 ---
-layout: id_redirect
-permalink: /news/mazindol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Mazindol"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Mazindol. 7 indicaciones predichas."
+permalink: /news/mazindol/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/mazindol/">
-<meta http-equiv="refresh" content="0; url=/drugs/mazindol/">
-<script>location="/drugs/mazindol/"</script>
-<a href="/drugs/mazindol/">/drugs/mazindol/</a>
-</html>
+
+# Noticias sobre Mazindol
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Mazindol?">
+<strong>Mazindol</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Mazindol con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (7)</strong>:<ul>
+<li>hipervitaminosis (hypervitaminosis)</li>
+<li>proximal 16p11.2 microdeletion syndrome</li>
+<li>obsolete hypertelorism (disease)</li>
+<li>frontorhiny</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
+<li>pentosuria</li>
+<li>lethal polymalformative syndrome, Boissel type</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/mazindol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (3)
+
+### [Noticias: Estrategia para splash pots | Estrategia con Barry](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWRYdHlsRFlnZ0dPZ2R5dGZUTENVaFo5bFA2cVVqanpQUUJ1SG92ZXVKdmU0dW1UMkx1TWJVTE4tTUI3bXNtTXpRMzJXTk5TN3NWd3o2SXRXenNrMHc2SHY5WmJZbFRtZFNKSkRWOFRwN3NfbXpUVG12SDh2c3RPcnRzMjFiUXNqUTJpVzRyeE5ZUHg3U19oRUhrbw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [PokerStrategy.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWRYdHlsRFlnZ0dPZ2R5dGZUTENVaFo5bFA2cVVqanpQUUJ1SG92ZXVKdmU0dW1UMkx1TWJVTE4tTUI3bXNtTXpRMzJXTk5TN3NWd3o2SXRXenNrMHc2SHY5WmJZbFRtZFNKSkRWOFRwN3NfbXpUVG12SDh2c3RPcnRzMjFiUXNqUTJpVzRyeE5ZUHg3U19oRUhrbw?oc=5)
+
+---
+
+### [Una cobertura cerámica. «Cool-ing Pots» por Haitam Daoudi y cruz.atelier](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1pZZEtpWDFDZHBfdm0tcU9rcmF1YnQyWW9NU0RJa2QyeG51QWpYNENkTUZSaTFnYW5kY0F4dEpJRXo1T25nRWRPS2d6c0NnM0FfTUFRNFBzWW1rZlJTZnplcURDU0xKSXJnNENrMWNnNW5FaU1CYnF5bFZtME1ZTnBjTkpFTFo0cHhpRnVraGtnV3pHN1Y3bHhOQlB6ZWNyWDVQN0w0ZWI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Metalocus](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1pZZEtpWDFDZHBfdm0tcU9rcmF1YnQyWW9NU0RJa2QyeG51QWpYNENkTUZSaTFnYW5kY0F4dEpJRXo1T25nRWRPS2d6c0NnM0FfTUFRNFBzWW1rZlJTZnplcURDU0xKSXJnNENrMWNnNW5FaU1CYnF5bFZtME1ZTnBjTkpFTFo0cHhpRnVraGtnV3pHN1Y3bHhOQlB6ZWNyWDVQN0w0ZWI?oc=5)
+
+---
+
+### [Draw of the Copa del Rey 2026-27: teams, pots, rules and pairings of the Round of 16](https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1NSYnJ2aVFIUG1HUWJnelhGYWczaHdQNnhyeEtQYk1kOEVFa2NaNVpvODR0UmdOR0NNbHExeFhDeUQxWUdiUDNramJuUTdXd2RLOG0wcEtmUFQ1RWlmYWFUU1FFelN0VVlvN3ZzWS1DUkVxQzY0eEhKT3dld0dSNjI5d09pVmRmTDFsNm1VX0w1dF82SEM0U1dhV0JKRjM5aHJzWUI2RDF4aVpYX2c2RDRWYkcyd1Zoay0yZ0N30gG-AUFVX3lxTE1zU1JicnZpUUhQbUdRYmd6WEZhZzNod1A2eHJ4S1BiTWQ4RUVrY1o1Wm84NHRSZ05HQ01scTF4WEN5RDFZR2JQM2tqYm5RN1d3ZEs4bTBwS2ZQVDVFaWZhYVRTUUV6U3RVWW83dnNZLUNSRXFDNjR4SEpPd2V3R1I2Mjl3T2lWZGZMMWw2bVVfTDV0XzZIQzRTV2FXQkpGMzlocnNZQjZEMXhpWlhfZzZENFZiRzJ3VmhrLTJnQ3c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1NSYnJ2aVFIUG1HUWJnelhGYWczaHdQNnhyeEtQYk1kOEVFa2NaNVpvODR0UmdOR0NNbHExeFhDeUQxWUdiUDNramJuUTdXd2RLOG0wcEtmUFQ1RWlmYWFUU1FFelN0VVlvN3ZzWS1DUkVxQzY0eEhKT3dld0dSNjI5d09pVmRmTDFsNm1VX0w1dF82SEM0U1dhV0JKRjM5aHJzWUI2RDF4aVpYX2c2RDRWYkcyd1Zoay0yZ0N30gG-AUFVX3lxTE1zU1JicnZpUUhQbUdRYmd6WEZhZzNod1A2eHJ4S1BiTWQ4RUVrY1o1Wm84NHRSZ05HQ01scTF4WEN5RDFZR2JQM2tqYm5RN1d3ZEs4bTBwS2ZQVDVFaWZhYVRTUUV6U3RVWW83dnNZLUNSRXFDNjR4SEpPd2V3R1I2Mjl3T2lWZGZMMWw2bVVfTDV0XzZIQzRTV2FXQkpGMzlocnNZQjZEMXhpWlhfZzZENFZiRzJ3VmhrLTJnQ3c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
