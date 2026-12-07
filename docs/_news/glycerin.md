@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Glycerin. 10 indicaciones predichas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Glycerin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Glycerin?">
-<strong>Glycerin</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Glycerin</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Glycerin con las úl
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (17)
+
+### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
+
+---
+
+### [Una argentina fue elegida para llevar la voz de los pacientes con migraña a la ciencia internacional - Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
+
+2026-12-06 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
+
+---
+
+### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
+
+---
 
 ### [Síndrome de intestino irritable: qué es, cómo tratar cada tipo y qué señales exigen ir al médico - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMVNNOGF3bk11QkNkSUktdmw0Q0o2U2R5UE1nVGprV05POTFzSnBGeFJSN0hySHpxX0VuM2MyT21vbXNadEJ0Q016anBxQ3laQk4yXzg0UXEzaDBZRnVDckZuSThyS0lYTHM1VU9sbkJqeHFBclFWZXp0MTE0VGZCRi01M09UNVpxam5EVE9mR0ZlOGJoS0hqbVdyNGJ2TTB5TlktM010U0cycVB4MDE0SzlqS083VjMyNXB2di1SVGNjellrQjh3eGoxemN4V1h0VldkSkZxSzY1LXIyZE1LWEZva2dEYk9EaUVnUE1PaFQ0SmPSAfgBQVVfeXFMUGU5WjM4NDZld0VNUlhtRTRrdi12RzVlMHBlUG9oVFpfVDRGMGxuYjN4ODlwZkJGbUFfZzlMVU96NmFQS18taGIwZzdpZlJjRGFvNkZWQWpaTS10NEFNN3A2Y2NrZUlYaGFacHV3UVI0M0I5Qzl1Q1NqT1FmcXV0eG44RXVreHNJRGFUV3hGNHJ0NWROVS1rSmFrWXc2MVFpd3BDakNlRGppQWMzLXFvX1o0MGZTalhnZVFEMTdxa1BpTDVINTk4bVM0UjEtUVZQdHJ4OV95WWF0VWd4X3FYMWdKOV82bndDUjJVMjk3cEExcWJ6WWFxRHI?oc=5)
 
@@ -61,6 +91,47 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8wF
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HLUpSckg2eC0xZmxISUpXalR6ZDBRaDJYT0pNbVVoMkRLOVdjWFJCRmtBa29SUk0zYnViTFU2QWRhQ3g1ekVXcUVKanI1QzRGX0I2cDF5NXB2V0R6ZDM4YzhiUTZDaE00MkxDWU9ndFo4M1pUMFE?oc=5)
+
+---
+
+### [Migraña en Colombia tuvo 5 veces más atendidos en contributivo](https://news.google.com/rss/articles/CBMie0FVX3lxTE9zcXU4YXhMdEY2bXJJeDM5M2dNQTFSR3RHYjJNTllDTzZjUTgtbzJxMUZjOVVJaFV0MjZIeUlWa0NUaVNvMmpLUE1mbzM4OGdSaHYxYVJsckllX1JqSEpzNWxURXVaVHBwRkdYYmROYm1nbFItSG5UWDJwOA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE9zcXU4YXhMdEY2bXJJeDM5M2dNQTFSR3RHYjJNTllDTzZjUTgtbzJxMUZjOVVJaFV0MjZIeUlWa0NUaVNvMmpLUE1mbzM4OGdSaHYxYVJsckllX1JqSEpzNWxURXVaVHBwRkdYYmROYm1nbFItSG5UWDJwOA?oc=5)
+
+---
+
+### [El entrenamiento con
+biorretroalimentación puede ayudar a aliviar la migraña episódica - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjRDRGdxSV9qSlhlTUFhbmRhSTQtWjFqQ3JUbEd0RERrUlRJVHd0eEJXeUU3S0xsRE12YWFoLXF6bkVfZjY3UVcxMzRIQnpwVmoxb1BTS1FCaUJtS2ZTUnBaN19JRFlxZUd2MVZzby1nVTFZdVp1OEhsQVBveEJlX0RZdmR1THU3Umowb2xoalJtbnF6UjB1NGVhdXNVR3NiRlFyS2NxakNrSnkwSExJX2otTk41VHNpLW9jN1FIMNIBugFBVV95cUxORVhtdGJjRFVTNi11UXNrSl9YVDRVdjB4bEYwNGpPbUpkWE9qSTdzdjItWDBRMEJCVl9YV0FPcXMzMmJrWkpiOXVIRWhqM3hnejVocldaci1LbndCREVjbjk0YW8tby10bzh5eU5LRi0yaXR4cHNiSGpmVlU2N1pmV3ZOcFBOa3prU1BNbkJhcVBYbUw2UFZQR25hOTBJZWZ6TnU1TjRBWFVrSnNTZXFTdjhkWWpzSjZ4ZVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjRDRGdxSV9qSlhlTUFhbmRhSTQtWjFqQ3JUbEd0RERrUlRJVHd0eEJXeUU3S0xsRE12YWFoLXF6bkVfZjY3UVcxMzRIQnpwVmoxb1BTS1FCaUJtS2ZTUnBaN19JRFlxZUd2MVZzby1nVTFZdVp1OEhsQVBveEJlX0RZdmR1THU3Umowb2xoalJtbnF6UjB1NGVhdXNVR3NiRlFyS2NxakNrSnkwSExJX2otTk41VHNpLW9jN1FIMNIBugFBVV95cUxORVhtdGJjRFVTNi11UXNrSl9YVDRVdjB4bEYwNGpPbUpkWE9qSTdzdjItWDBRMEJCVl9YV0FPcXMzMmJrWkpiOXVIRWhqM3hnejVocldaci1LbndCREVjbjk0YW8tby10bzh5eU5LRi0yaXR4cHNiSGpmVlU2N1pmV3ZOcFBOa3prU1BNbkJhcVBYbUw2UFZQR25hOTBJZWZ6TnU1TjRBWFVrSnNTZXFTdjhkWWpzSjZ4ZVE?oc=5)
+
+---
+
+### [Cristian Morales, neurólogo: "Las personas con migraña son unas mentirosas. Lo digo como persona que también las tiene" - El Confidencial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd19STkMxTUFTdVAwV2poajA5MkhGZ0VJY0RqVV9oYlU3U3BaLTdXUGZfcUd1RVZhajNYeU1WQXA0aEtaLXZVSkw4bVZIMTRwYWd4dWRLYTN1M2UwM2psRUdZRTRsSHExZXFOV3M1SEFENVR4cmNjZHhhRm5mUGFBR0IxU3JacjRyUE14ZDFweHRyR2dBX2hFRG9McUVZM0djV01NUDJUZE9PM3hWdVlVaVFfWE9zMTY1VHlqd3VScXNJSmd0c1BXRA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd19STkMxTUFTdVAwV2poajA5MkhGZ0VJY0RqVV9oYlU3U3BaLTdXUGZfcUd1RVZhajNYeU1WQXA0aEtaLXZVSkw4bVZIMTRwYWd4dWRLYTN1M2UwM2psRUdZRTRsSHExZXFOV3M1SEFENVR4cmNjZHhhRm5mUGFBR0IxU3JacjRyUE14ZDFweHRyR2dBX2hFRG9McUVZM0djV01NUDJUZE9PM3hWdVlVaVFfWE9zMTY1VHlqd3VScXNJSmd0c1BXRA?oc=5)
+
+---
+
+### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
 
 ---
 

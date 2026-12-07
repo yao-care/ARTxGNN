@@ -3,12 +3,12 @@
     {
       "url": "/news/acetazolamida/",
       "title": "Noticias sobre Acetazolamida",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -51,12 +51,12 @@
     {
       "url": "/news/amantadina/",
       "title": "Noticias sobre Amantadina",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/amikacina/": [
@@ -157,7 +157,7 @@
     {
       "url": "/news/biperideno/",
       "title": "Noticias sobre Biperideno",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -167,19 +167,19 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/bromazepam/": [
     {
       "url": "/news/bromazepam/",
       "title": "Noticias sobre Bromazepam",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/bromfenac/": [
@@ -246,29 +246,29 @@
     {
       "url": "/news/candesartán/",
       "title": "Noticias sobre Candesartán",
-      "count": 9
+      "count": 16
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 8
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/carbamazepina/": [
     {
       "url": "/news/carbamazepina/",
       "title": "Noticias sobre Carbamazepina",
-      "count": 25
+      "count": 32
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 25
+      "count": 32
     }
   ],
   "/drugs/carboximetilcisteína/": [
@@ -311,12 +311,12 @@
     {
       "url": "/news/chlorzoxazone/",
       "title": "Noticias sobre Chlorzoxazone",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/ciclosporina/": [
@@ -364,12 +364,12 @@
     {
       "url": "/news/clenbuterol/",
       "title": "Noticias sobre Clenbuterol",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/clobazam/": [
@@ -388,12 +388,12 @@
     {
       "url": "/news/clobetasol/",
       "title": "Noticias sobre Clobetasol",
-      "count": 25
+      "count": 32
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 25
+      "count": 32
     }
   ],
   "/drugs/clobetasone/": [
@@ -441,24 +441,24 @@
     {
       "url": "/news/clonidina/",
       "title": "Noticias sobre Clonidina",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/clopidogrel/": [
     {
       "url": "/news/clopidogrel/",
       "title": "Noticias sobre Clopidogrel",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/clotrimazol/": [
@@ -501,7 +501,12 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Noticias sobre Dexketoprofen",
-      "count": 13
+      "count": 20
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/fibromyalgia/",
@@ -512,11 +517,6 @@
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 4
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/diazepam/": [
@@ -576,12 +576,12 @@
     {
       "url": "/news/doxazosina/",
       "title": "Noticias sobre Doxazosina",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/duloxetina/": [
@@ -607,12 +607,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/estreptomicina/": [
@@ -631,17 +631,17 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Noticias sobre Etoricoxib",
-      "count": 5
+      "count": 12
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 4
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/fenoterol/": [
@@ -696,7 +696,7 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Noticias sobre Flunitrazepam",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/anxiety/",
@@ -704,13 +704,13 @@
       "count": 22
     },
     {
-      "url": "/news/agoraphobia/",
-      "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre agorafobia (agoraphobia)",
       "count": 1
     }
   ],
@@ -771,7 +771,12 @@
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
-      "count": 10
+      "count": 17
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
@@ -782,17 +787,22 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
       "count": 1
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/griseofulvina/": [
     {
       "url": "/news/griseofulvina/",
       "title": "Noticias sobre Griseofulvina",
+      "count": 4
+    },
+    {
+      "url": "/news/myiasis/",
+      "title": "Noticias sobre miasis (myiasis)",
+      "count": 3
+    },
+    {
+      "url": "/news/wound-myiasis/",
+      "title": "Noticias sobre miasis cutánea (wound myiasis)",
       "count": 1
     },
     {
@@ -928,17 +938,17 @@
     {
       "url": "/news/lornoxicam/",
       "title": "Noticias sobre Lornoxicam",
-      "count": 5
+      "count": 12
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 4
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/loxoprofen/": [
@@ -976,12 +986,24 @@
     {
       "url": "/news/memantine/",
       "title": "Noticias sobre Memantine",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
+    }
+  ],
+  "/drugs/metronidazol/": [
+    {
+      "url": "/news/metronidazol/",
+      "title": "Noticias sobre Metronidazol",
+      "count": 3
+    },
+    {
+      "url": "/news/myiasis/",
+      "title": "Noticias sobre miasis (myiasis)",
+      "count": 3
     }
   ],
   "/drugs/mianserin/": [
@@ -1108,17 +1130,17 @@
     {
       "url": "/news/olmesartan/",
       "title": "Noticias sobre Olmesartan",
-      "count": 9
+      "count": 16
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 8
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/omeprazol/": [
@@ -1216,12 +1238,12 @@
     {
       "url": "/news/piribedil/",
       "title": "Noticias sobre Piribedil",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/pramipexol/": [
@@ -1245,17 +1267,17 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
-      "count": 3
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Noticias sobre lepra (leprosy)",
-      "count": 2
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Noticias sobre lepra (leprosy)",
+      "count": 4
     }
   ],
   "/drugs/prednisolona/": [
@@ -1286,12 +1308,12 @@
     {
       "url": "/news/pregabalina/",
       "title": "Noticias sobre Pregabalina",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/ramipril/": [
@@ -1310,12 +1332,12 @@
     {
       "url": "/news/rasagilina/",
       "title": "Noticias sobre Rasagilina",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/rifampicin/": [
@@ -1423,17 +1445,17 @@
     {
       "url": "/news/terazosin/",
       "title": "Noticias sobre Terazosin",
-      "count": 9
+      "count": 16
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 8
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/thioridazine/": [
@@ -1527,7 +1549,12 @@
     {
       "url": "/news/varenicline/",
       "title": "Noticias sobre Varenicline",
-      "count": 13
+      "count": 20
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
@@ -1538,11 +1565,6 @@
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 4
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
     }
   ],
   "/drugs/zolpidem/": [
