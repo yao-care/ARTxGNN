@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre aneurisma cerebral (brain aneurysm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 9 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2026-12-07
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre aneurisma cerebral (brain aneurysm)?">
-<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
+<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «aneurisma cerebral» 
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [La confesión de Tato Young después del aneurisma cerebral: “Yo ya me morí y le perdí el...” - Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2xBTVNlVGxHTTl1cnMxZ1E5czFkYnBiYnNaRWR1Rmx5NDM3Rm9fNlUyOWtOa3J2RjZneDJiWTNzWEhoQ2xxcGVoWnJDUHpXcFZKNlc3YUJLTGxGTXZLa21MZzFOQ2hlS2VtZVJyTTh3M0Q4dUdPZEluMjJyTEVlN2tPQjItLXktUFB0MFdydEIxLTJ3eWE4YktOdDRRSFVwZUVzZFVibnh5U2xLcU41aUJIRElJdnlhaGFKaWFqSFJ5bEtzMTF2Yk9ILUdPNUZL?oc=5)
+
+2026-12-06
+
+Fuente: [Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2xBTVNlVGxHTTl1cnMxZ1E5czFkYnBiYnNaRWR1Rmx5NDM3Rm9fNlUyOWtOa3J2RjZneDJiWTNzWEhoQ2xxcGVoWnJDUHpXcFZKNlc3YUJLTGxGTXZLa21MZzFOQ2hlS2VtZVJyTTh3M0Q4dUdPZEluMjJyTEVlN2tPQjItLXktUFB0MFdydEIxLTJ3eWE4YktOdDRRSFVwZUVzZFVibnh5U2xLcU41aUJIRElJdnlhaGFKaWFqSFJ5bEtzMTF2Yk9ILUdPNUZL?oc=5)
+
+---
 
 ### [Tato Young recordó el aneurisma cerebral que sufrió y confesó: “Yo ya me morí y le perdí el miedo a la muerte” - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDZNeFdTeGV0YmVNQzgtbkdGX0FqUW9OVzcyanI2d085VDUyTXpoeEZpWDdmWEVGZjd4MmtyX3QwVUFxMnAxcEd3ZUhfWThoRjhocDhCRVpzNjFDZkE2MkhlSm9VUlNQdTNUcFU1Nnp6YzBXNXBkQzNtODZNVDBkTzhjVmhqRkMzWFBBemhyaC1kb2k4bUJmVld6dXhjSHdsZXFsdjF0RHBHTm1sUlBRZWdqMzczaWF1Sk9RakRGaGVFT3hlWlRKbmJDaHYtMUo4dms4?oc=5)
 

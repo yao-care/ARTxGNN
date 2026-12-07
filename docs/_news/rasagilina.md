@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagilina. 6 indicaciones predichas."
 permalink: /news/rasagilina/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Rasagilina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rasagilina?">
-<strong>Rasagilina</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
+<strong>Rasagilina</strong> tiene actualmente <strong>11 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Rasagilina con las �
 <p><a href="{{ '/drugs/rasagilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
+
+---
 
 ### [Presentaron un plan provincial de cobertura sanitaria para los perros de los Bomberos Voluntarios - Vet Market](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSW9qeVN3SHV0bFpXTDdkLXp1b2RNM0tpNkJyQ2p1RzNDWjJPZlVFcmxlQWdtWWpfRDlaU2NOYW5UWXIza0tvcDdqTllUQkhRcGd4aDVvTkh1dkxWVW81N0JVRm05TUdLT09yTVMxbUJ2OFJMLVN6Q3VWSzRRZkN3LWNVdS1yUXlWbC0xaXpwWnp5YWtoWTduREdNYWhKdHdETEdYeE1EUUd5ZUJrdG1yTHljeV9VZlpqeGpvaVBZdF9BWE1nQUMtazBVci1OUlBmRE9mN3dR?oc=5)
 
