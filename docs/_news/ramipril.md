@@ -1,16 +1,160 @@
 ---
-layout: id_redirect
-permalink: /news/ramipril/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Ramipril"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Ramipril. 9 indicaciones predichas."
+permalink: /news/ramipril/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ramipril/">
-<meta http-equiv="refresh" content="0; url=/drugs/ramipril/">
-<script>location="/drugs/ramipril/"</script>
-<a href="/drugs/ramipril/">/drugs/ramipril/</a>
-</html>
+
+# Noticias sobre Ramipril
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Ramipril?">
+<strong>Ramipril</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Ramipril con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (9)</strong>:<ul>
+<li>Hipertensión pulmonar por enfermedad pulmonar y/o hipoxia (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)</li>
+<li>Braddock syndrome</li>
+<li>Infarto del tronco encefálico (brain stem infarction)</li>
+<li>Angina de Prinzmetal (Prinzmetal angina)</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 hemorragia cerebral</span></li>
+<li>ABri amyloidosis</li>
+<li>cerebral artery occlusion</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (7)
+
+### [Muere una palestina por hemorragia cerebral tras una incursión israelí en su casa al este de Salfit - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJOb0VCWlhOU0VpSFhjZEZodU1OaHY0aHU2R2ZCbWM4dWpHZmh0Q0QyVE1sZkNta2xIbkIzRVktUnVMMVozUVY1MklVQWh2MFVDdm5BV01ZSy12TDBHRVBXbjV2blpBd2I4LVNlRmRfT3JxaUVuNWdsMi1CWlYzUTZnZ0hvTVlLVDdGZXdybFBOODBKWHdWYXdLbWpQSGFoVXo0SXZhSEZ1bjlRTzA1MUVvRjl2a1ZLZTNhZ0p5Xy1GdGpaNmZGZzBnY0p6X0VMa20zR0JoeEtteF9VX21vYTFHYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJOb0VCWlhOU0VpSFhjZEZodU1OaHY0aHU2R2ZCbWM4dWpHZmh0Q0QyVE1sZkNta2xIbkIzRVktUnVMMVozUVY1MklVQWh2MFVDdm5BV01ZSy12TDBHRVBXbjV2blpBd2I4LVNlRmRfT3JxaUVuNWdsMi1CWlYzUTZnZ0hvTVlLVDdGZXdybFBOODBKWHdWYXdLbWpQSGFoVXo0SXZhSEZ1bjlRTzA1MUVvRjl2a1ZLZTNhZ0p5Xy1GdGpaNmZGZzBnY0p6X0VMa20zR0JoeEtteF9VX21vYTFHYw?oc=5)
+
+---
+
+### [La brutal llave que ha provocado la muerte de un luchador de 33 años en las MMA por hemorragia cerebral](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5)
+
+---
+
+### [José Juan Carrasco: de una hemorragia cerebral a Ingeniería en la UPCT - Cartagena Diario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Cartagena Diario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5)
+
+---
+
+### [De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Universidad Politécnica de Cartagena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5)
+
+---
+
+### [Mario Alonso Puig: "No nos cuidamos porque pensamos que el infarto y la hemorragia cerebral siempre le dan al otro"](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU91dDZwdFRMNGdYQUZkUml3UkVsLXhEVUNrUDRFcmF1RFlPS2kxbEQzZGJ5NnJBd2VXem1zWFc2bXM0dXl5RkYxUG9fUkMwQnhRdXNzVkRKZ3ZDX2k4b3ZCSEd1a182RGs3YmJpOVdmRU1RQjdSQndCR3VUSzNGbkFwUWtZX0RaZjR2VnNnZjc5VjBYWGROQ2tTWWV4MW1wVWczNmpHTGp3ZVNYV0YtdXVpM0tWdUxTQUpvd05QUXR1LWFHUnpvUjR1aVNEcmpDbNIB2gFBVV95cUxQREpUWElPb1RyQVk1Q2E4a0hORTR6UmxfY2U3MmVHQ2tCZ2RCaFplV29RQV9BMEhEVEVRSTNWdlRuaVppZzhCbkI2a0Rrak5fNzdURlZ1bzlOdmM2dkxaakR6ejFJZ3g2RXJhSHRyMllqUGliU1RuUFdyOGJCTDA0eWJGaGxLR041WDF0X205VDhHVWwyVVZLYTdJam04ZTBtU3FQbXdFMFVlakxVMVRtRWFCU08tdTBYclZkZnMtQWJYejlfYWU1MVpYTDR5SmlHa3lqNG9EU2Nxdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Vitónica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU91dDZwdFRMNGdYQUZkUml3UkVsLXhEVUNrUDRFcmF1RFlPS2kxbEQzZGJ5NnJBd2VXem1zWFc2bXM0dXl5RkYxUG9fUkMwQnhRdXNzVkRKZ3ZDX2k4b3ZCSEd1a182RGs3YmJpOVdmRU1RQjdSQndCR3VUSzNGbkFwUWtZX0RaZjR2VnNnZjc5VjBYWGROQ2tTWWV4MW1wVWczNmpHTGp3ZVNYV0YtdXVpM0tWdUxTQUpvd05QUXR1LWFHUnpvUjR1aVNEcmpDbNIB2gFBVV95cUxQREpUWElPb1RyQVk1Q2E4a0hORTR6UmxfY2U3MmVHQ2tCZ2RCaFplV29RQV9BMEhEVEVRSTNWdlRuaVppZzhCbkI2a0Rrak5fNzdURlZ1bzlOdmM2dkxaakR6ejFJZ3g2RXJhSHRyMllqUGliU1RuUFdyOGJCTDA0eWJGaGxLR041WDF0X205VDhHVWwyVVZLYTdJam04ZTBtU3FQbXdFMFVlakxVMVRtRWFCU08tdTBYclZkZnMtQWJYejlfYWU1MVpYTDR5SmlHa3lqNG9EU2Nxdw?oc=5)
+
+---
+
+### [Tragedia en las MMA: muere un luchador de 33 años tras sufrir una hemorragia cerebral por una llave prohibida en la UFC - 20 Minutos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5)
+
+---
+
+### [Caso Sandoval: la autopsia determinó que el policía murió por una hemorragia cerebral](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRJaFlpUFlnd1c2V09QeFVBMUpfSkpjRVc4OG1YeDdYUEFjZ29mUzlWaG1DQ21hdGxua1RpR3BINE5TbjNSTXh5NmdOX1ZGMHBYM1F3dmFCOXRqcWZqRnMtaUYwN3VMajBobXhKUHBUQzg5WEhGYmJRN2FFTjVta0RPOWJhdzB1NXAyX01FQ2ZSaERrQ1dPeDlOZmctUUdNMzlha3NDOXNtZl8z?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Infoqom](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRJaFlpUFlnd1c2V09QeFVBMUpfSkpjRVc4OG1YeDdYUEFjZ29mUzlWaG1DQ21hdGxua1RpR3BINE5TbjNSTXh5NmdOX1ZGMHBYM1F3dmFCOXRqcWZqRnMtaUYwN3VMajBobXhKUHBUQzg5WEhGYmJRN2FFTjVta0RPOWJhdzB1NXAyX01FQ2ZSaERrQ1dPeDlOZmctUUdNMzlha3NDOXNtZl8z?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Midodrine. 10 indicaciones predichas."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Midodrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Midodrine?">
-<strong>Midodrine</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Midodrine</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Midodrine con las ú
 <li>prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy)</li>
 <li>faciodigitogenital syndrome</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 TDAH</span></li>
-<li>hypotensive disorder</li>
+<li class="indication-matched">hypotensive disorder<span class="indication-tag">📰 hipotensión</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li>sinoatrial node disease</li>
 <li>monogenic obesity</li>
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Midodrine con las ú
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (19)
+
+### [Hipotensión ortostática: por qué baja la presión al levantarse](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZldQR09EaEx0c3g4dkdjdHJuZFRKWmdWcm9KeWs3QmkwSkxlVmh2RndXTE9rRHNNa1VNQWJNT3JXRVJKMFRqMjgtTUt5WEEwazBRNzJRT0RoUWNjeGJQTlM3T2pzQWllNmhyOFRBRDNUTkJKeWlUa2I3c0htR25JdzM3Ujk0UTN1T2lXanlwaVZEem9QMk5OTk9rX3V4Rk83MFRQU9IBmAFBVV95cUxQWDRuSUM0QlVHSXZieEZXRUZIRndrYVNTVnJFOVEtT3BKTDZKdlZnb2lNeTJ5b2FRdG1nMG8yaHZiYjhKTzFISnM1M1dqT0VmRjAwclJfQ3ltX0EwcHRxaTU4YUM1LTMxM0ZUVEUyazFfNWg5WFpOYms5Qk5sTFZIS0djd1BBVDloQkk1eDlINGRWa2N0V0s2SA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hipotensión</span>
+
+<span class="news-basis">Relación: “hipotensión” → indicación predicha «hypotensive disorder» (L5)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZldQR09EaEx0c3g4dkdjdHJuZFRKWmdWcm9KeWs3QmkwSkxlVmh2RndXTE9rRHNNa1VNQWJNT3JXRVJKMFRqMjgtTUt5WEEwazBRNzJRT0RoUWNjeGJQTlM3T2pzQWllNmhyOFRBRDNUTkJKeWlUa2I3c0htR25JdzM3Ujk0UTN1T2lXanlwaVZEem9QMk5OTk9rX3V4Rk83MFRQU9IBmAFBVV95cUxQWDRuSUM0QlVHSXZieEZXRUZIRndrYVNTVnJFOVEtT3BKTDZKdlZnb2lNeTJ5b2FRdG1nMG8yaHZiYjhKTzFISnM1M1dqT0VmRjAwclJfQ3ltX0EwcHRxaTU4YUM1LTMxM0ZUVEUyazFfNWg5WFpOYms5Qk5sTFZIS0djd1BBVDloQkk1eDlINGRWa2N0V0s2SA?oc=5)
+
+---
+
+### [Hipotensión ortostática: por qué ocurren los mareos al levantarse - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWxyQjF4WGpkS3JOVElGTnVGWE1aZWxBTnJUY0RlVGg2TXdWQkJMS0o5QWdiUGdJS1Y5dDNJekZEZzZKeXY3R2t5RTdKT3NLUWNTaHVjV01hakc4OWdZdmxmaVdxNkZyZ0NuSEpDQmx2VlVId09MbTB1MlJQUnFlX2dKb21oSDlSQWZNc0tVS3BaSndLMndKVEYzeElsQXg3RUVSOWp1ZnhhR2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hipotensión</span>
+
+<span class="news-basis">Relación: “hipotensión” → indicación predicha «hypotensive disorder» (L5)</span>
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWxyQjF4WGpkS3JOVElGTnVGWE1aZWxBTnJUY0RlVGg2TXdWQkJMS0o5QWdiUGdJS1Y5dDNJekZEZzZKeXY3R2t5RTdKT3NLUWNTaHVjV01hakc4OWdZdmxmaVdxNkZyZ0NuSEpDQmx2VlVId09MbTB1MlJQUnFlX2dKb21oSDlSQWZNc0tVS3BaSndLMndKVEYzeElsQXg3RUVSOWp1ZnhhR2c?oc=5)
+
+---
 
 ### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ciclosporina. 7 indicaciones predichas."
 permalink: /news/ciclosporina/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Ciclosporina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ciclosporina?">
-<strong>Ciclosporina</strong> tiene actualmente <strong>8 noticias</strong> y 7 indicaciones predichas.
+<strong>Ciclosporina</strong> tiene actualmente <strong>9 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ciclosporina con las
 <p><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Tato Young recordó el aneurisma cerebral que sufrió y confesó: “Yo ya me morí y le perdí el miedo a la muerte” - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDZNeFdTeGV0YmVNQzgtbkdGX0FqUW9OVzcyanI2d085VDUyTXpoeEZpWDdmWEVGZjd4MmtyX3QwVUFxMnAxcEd3ZUhfWThoRjhocDhCRVpzNjFDZkE2MkhlSm9VUlNQdTNUcFU1Nnp6YzBXNXBkQzNtODZNVDBkTzhjVmhqRkMzWFBBemhyaC1kb2k4bUJmVld6dXhjSHdsZXFsdjF0RHBHTm1sUlBRZWdqMzczaWF1Sk9RakRGaGVFT3hlWlRKbmJDaHYtMUo4dms4?oc=5)
+
+2026-12-06 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDZNeFdTeGV0YmVNQzgtbkdGX0FqUW9OVzcyanI2d085VDUyTXpoeEZpWDdmWEVGZjd4MmtyX3QwVUFxMnAxcEd3ZUhfWThoRjhocDhCRVpzNjFDZkE2MkhlSm9VUlNQdTNUcFU1Nnp6YzBXNXBkQzNtODZNVDBkTzhjVmhqRkMzWFBBemhyaC1kb2k4bUJmVld6dXhjSHdsZXFsdjF0RHBHTm1sUlBRZWdqMzczaWF1Sk9RakRGaGVFT3hlWlRKbmJDaHYtMUo4dms4?oc=5)
+
+---
 
 ### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Isoxsuprina. 10 indicaciones predichas."
 permalink: /news/isoxsuprina/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Isoxsuprina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Isoxsuprina?">
-<strong>Isoxsuprina</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Isoxsuprina</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Isoxsuprina con las 
 <p><a href="{{ '/drugs/isoxsuprina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Trasladan de urgencia a bebé de mes y medio a Durango por insuficiencia respiratoria - Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
+
+---
 
 ### [Hiperplasia prostática benigna: señales que los hombres no deberían ignorar](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmJ0TnR1QXN0aVBKY2VnUUY3ZFJPSzdYdjVmWUtVQjcwNlNSdzRiQy1lcF9tU0hOSkozMXlReG1xbTBiOVhGNnN3b2RfaV9URVlsQmRhMElUeXRmQVJqT0ZvTm1HdEVnbkNTc3pKUnZwZVJWc1B1NUg1UlFCdEpoeU9GVmxYeEtFZ3NMYUhUQ0J3SEpuXzE1aVNR?oc=5)
 

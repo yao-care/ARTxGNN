@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Minoxidil. 10 indicaciones predichas."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Minoxidil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Minoxidil?">
-<strong>Minoxidil</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Minoxidil</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina las indicaciones predichas por IA para Minoxidil con las ú
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
 <li>pseudopelade of Brocq</li>
-<li>pulmonary arterial hypertension</li>
+<li class="indication-matched">pulmonary arterial hypertension<span class="indication-tag">📰 hipertensión arterial pulmonar</span></li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 <li>pulmonary arterial hypertension associated with congenital heart disease</li>
 <li>primary hereditary glaucoma</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Minoxidil con las ú
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (5)
+
+### [Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
+
+---
 
 ### [¿Por qué está de moda el minoxidil?](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
 
@@ -51,6 +61,26 @@ Esta página combina las indicaciones predichas por IA para Minoxidil con las ú
 <span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
 
 Fuente: [EFESalud](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5)
+
+---
+
+### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+---
+
+### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
 
 ---
 

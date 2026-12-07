@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>9 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>10 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Trasladan de urgencia a bebé de mes y medio a Durango por insuficiencia respiratoria - Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
+
+---
 
 ### [Estudio sobre jugo de cebolla no probó que sirva contra la calvicie masculina - Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HLUpSckg2eC0xZmxISUpXalR6ZDBRaDJYT0pNbVVoMkRLOVdjWFJCRmtBa29SUk0zYnViTFU2QWRhQ3g1ekVXcUVKanI1QzRGX0I2cDF5NXB2V0R6ZDM4YzhiUTZDaE00MkxDWU9ndFo4M1pUMFE?oc=5)
 

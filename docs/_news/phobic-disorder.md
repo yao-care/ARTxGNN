@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 8 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (8)
+
+### [Un camionero con fobia a conducir gana en el Supremo: la exclusión iba en mayúsculas como el resto](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
+
+2026-12-06
+
+Fuente: [roams.es](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
+
+---
+
+### [10 curiosidades de Javier Bardem: tiene una gran fobia, fue stripper por un día y le rompieron dos veces la nariz](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
+
+2026-12-05
+
+Fuente: [Divinity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
+
+---
+
+### [Millones, divorcios y fobia a los medios: la vida oculta y hermética de Mary Kate y Ashley Olsen - Big Bang! News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5)
+
+2026-12-04
+
+Fuente: [Big Bang! News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5)
+
+---
 
 ### [La insólita fobia que Soledad Pastorutti sufrió durante varios años: «Muy asquerosa» - El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre insuficiencia respiratoria (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Trasladan de urgencia a bebé de mes y medio a Durango por insuficiencia respiratoria - Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
+
+2026-12-06
+
+Fuente: [Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
+
+---
 
 ### [Casi dos meses de lucha contrarreloj para salvar a un bebé que sufría de shock séptico e insuficiencia respiratoria crítica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5)
 

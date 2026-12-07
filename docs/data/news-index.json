@@ -1,7 +1,1322 @@
 {
-  "generated": "2026-12-06T21:52:22.283624+00:00",
-  "count": 191,
+  "generated": "2026-12-07T03:16:57.255592+00:00",
+  "count": 227,
   "news": [
+    {
+      "id": "9fb998357e7d",
+      "title": "Hipotensión ortostática: por qué baja la presión al levantarse",
+      "published": "2026-12-07T00:42:31+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZldQR09EaEx0c3g4dkdjdHJuZFRKWmdWcm9KeWs3QmkwSkxlVmh2RndXTE9rRHNNa1VNQWJNT3JXRVJKMFRqMjgtTUt5WEEwazBRNzJRT0RoUWNjeGJQTlM3T2pzQWllNmhyOFRBRDNUTkJKeWlUa2I3c0htR25JdzM3Ujk0UTN1T2lXanlwaVZEem9QMk5OTk9rX3V4Rk83MFRQU9IBmAFBVV95cUxQWDRuSUM0QlVHSXZieEZXRUZIRndrYVNTVnJFOVEtT3BKTDZKdlZnb2lNeTJ5b2FRdG1nMG8yaHZiYjhKTzFISnM1M1dqT0VmRjAwclJfQ3ltX0EwcHRxaTU4YUM1LTMxM0ZUVEUyazFfNWg5WFpOYms5Qk5sTFZIS0djd1BBVDloQkk1eDlINGRWa2N0V0s2SA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "hipotensión",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd54076bf58c",
+      "title": "Trasladan de urgencia a bebé de mes y medio a Durango por insuficiencia respiratoria - Contacto Hoy",
+      "published": "2026-12-06T22:52:55+00:00",
+      "sources": [
+        {
+          "name": "Contacto Hoy",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insuficiencia respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dba03d7ba21",
+      "title": "Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo",
+      "published": "2026-12-06T20:44:35+00:00",
+      "sources": [
+        {
+          "name": "Atlas Global de Riesgo",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "fiebre tifoidea",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfd689e83c7c",
+      "title": "Más de 20 años viviendo con fibromialgia: «Nos duele desde la raíz del pelo hasta los pies» - Voces de Cuenca",
+      "published": "2026-12-06T18:51:06+00:00",
+      "sources": [
+        {
+          "name": "Voces de Cuenca",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEljQTdFRTNUU3ZOdHQ4bS1GMUZBcjRaTzk1R0dIaWNmSjNiMUdxTkhLc05weWVmWmF0NGFYT0drcnpDOWozWTRDMXZHZDhpTkJldEY3S0Q1RUl5SmpQUVhzQTM5U0NBNkFUTExLNTJHaktKUjgtUlp4S1llbkdYUUZZVGd4UmppT3RSLThtNlBWbmNBY3liRTR4d3lzZDd6VU9qLTFyaW83XzEwTlNzc3ZZdHFVaXl0UVVKWXdyRC05RmVQblgxNDk4WWU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f21430e1086e",
+      "title": "Tato Young recordó el aneurisma cerebral que sufrió y confesó: “Yo ya me morí y le perdí el miedo a la muerte” - Diario El Norte - San Nicolás",
+      "published": "2026-12-06T15:01:49+00:00",
+      "sources": [
+        {
+          "name": "Diario El Norte - San Nicolás",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDZNeFdTeGV0YmVNQzgtbkdGX0FqUW9OVzcyanI2d085VDUyTXpoeEZpWDdmWEVGZjd4MmtyX3QwVUFxMnAxcEd3ZUhfWThoRjhocDhCRVpzNjFDZkE2MkhlSm9VUlNQdTNUcFU1Nnp6YzBXNXBkQzNtODZNVDBkTzhjVmhqRkMzWFBBemhyaC1kb2k4bUJmVld6dXhjSHdsZXFsdjF0RHBHTm1sUlBRZWdqMzczaWF1Sk9RakRGaGVFT3hlWlRKbmJDaHYtMUo4dms4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a396c773e96",
+      "title": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua - UN News",
+      "published": "2026-12-06T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "UN News",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2QjBHd2VkZzV5eEJjSHVOXzlfZEg3ZUtacTVGM3lyVW54b2t1c3VUQ2w1NW9pWjJTeFhTVk1EVHcyclNnbXp6M296eFBwdXhVLUdYbUlQbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c61dc8c93c1",
+      "title": "Deuda saldada en la Legislatura: la fibromialgia ya tiene ley de asistencia integral en Buenos Aires",
+      "published": "2026-12-06T14:49:59+00:00",
+      "sources": [
+        {
+          "name": "Infocielo",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3JGZlZyMXp5ZnJnQ2F4YUwxM1ZxamtUcmswN0pudFZzNWpsdGMtb3RabkRTN2w2WXAyVURubl80M0dVYWttYl9sQi1DSWNwU1pHQ2owTzdtQ2pqNUZFZlh6clczamp5VDh4NmRhQ3pzYmR0TVRpZks0NE9MTkxSSE15aFhMRWVsWS1sVEJIRHAxSE1MOEQ0NGJFY3ItaFJKdnprU29Cc2pwcUVRdzNIbkdGZVlmNWdXYW5mT2JaV3k0WUFTVXo0LUhVLXVmaDRERmc5bTViRGJaM2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec069399c7b0",
+      "title": "Hipotensión ortostática: por qué ocurren los mareos al levantarse - Dosya Haber",
+      "published": "2026-12-06T08:35:09+00:00",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWxyQjF4WGpkS3JOVElGTnVGWE1aZWxBTnJUY0RlVGg2TXdWQkJMS0o5QWdiUGdJS1Y5dDNJekZEZzZKeXY3R2t5RTdKT3NLUWNTaHVjV01hakc4OWdZdmxmaVdxNkZyZ0NuSEpDQmx2VlVId09MbTB1MlJQUnFlX2dKb21oSDlSQWZNc0tVS3BaSndLMndKVEYzeElsQXg3RUVSOWp1ZnhhR2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "hipotensión",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ae65548d913",
+      "title": "Un camionero con fobia a conducir gana en el Supremo: la exclusión iba en mayúsculas como el resto",
+      "published": "2026-12-06T08:30:49+00:00",
+      "sources": [
+        {
+          "name": "roams.es",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ee71fba155d",
+      "title": "Adiós al diésel, el Rexton 2027 abandona el diésel, pero ahora recorrerá 141 km sin gastar gota de gasolina y 1.191 km sin que pares a repostar",
+      "published": "2026-12-06T07:00:29+00:00",
+      "sources": [
+        {
+          "name": "Diariomotor",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12RFZNSXB3Ynd4SlVfMm9fbmNnOTVVc2JyODBSQ05jdV91aERBU3NBUTlJUXkyQUIzUUhlY2Q2THNTWWlkX0xta0hINGhCOURnQ1ZhYzFTbU5nNFVQNHJOUGpJbUt6Mi1JUVhQTGF2b2RRaXl5NWluWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03120437d069",
+      "title": "González de Echávarri, neurólogo: \"La fibromialgia no es algo que la gente se invente; hay una alteración\" - El Confidencial",
+      "published": "2026-12-06T05:45:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEptcERZSzJUdmNHaVUyQVU4cjBHa2VqRjRNRko5Vm9XVjBERHR5c3lnWXBsUjUzTG4wV2s4d1FhUWk3UzNVcjhlczRJd3dCeE1nV1Y0NVJGWGhCSV9fbFU3QWNhSXA4NUxHemE2SlhaazFpdW5mVjBnaVhGRWNxVUlvSXdQRjdLYmJFMVJTT3lvbXA1UkMwZEdWVXc0RzFEWlM5VUJPeGdGaDFiR3ViVHR1Y0lVSmk0R2h3YThzdTM4LUdD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40679ae2cee3",
+      "title": "Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento",
+      "published": "2026-12-06T00:00:57+00:00",
+      "sources": [
+        {
+          "name": "Farmacosalud",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1707f9deca28",
+      "title": "Agonistas del receptor de GLP-1 y el ojo: algo más de retinopatía y menos glaucoma en un metaanálisis de 142 estudios",
+      "published": "2026-12-05T23:09:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa1p2VC1rT0xnbm5tTTBranFiRVZMTzVNUjZobTQ1Z2RCd0ZkUGRtN3RsMjBRR3l0dFdZTkp6c2M1U0NBdW1OY3VVVVpWS1FKbUZITVRPdkl4REVFU3U4ZEhudXJJcGpLeFl0RHVtT2UtNi1rRzRjYVlpUThOMFZMeXpacDhOWU5QQmdZSHYxbElWMm9SOTdnUnl2M19OMHFOZ2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "cabergolina",
+              "name": "Cabergolina",
+              "url": "/drugs/cabergolina/"
+            },
+            {
+              "slug": "rivastigmina",
+              "name": "Rivastigmina",
+              "url": "/drugs/rivastigmina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21b9cc5c8ff7",
+      "title": "La fibromialgia ya tiene una ley bonaerense después de años de reclamos",
+      "published": "2026-12-05T22:05:27+00:00",
+      "sources": [
+        {
+          "name": "Página|12",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlpjVXNIV3Q5T1NPUlhFbEx3ZFd1SW15SWhJX0JRQXFic3BpcFprcXV0T2hiRnpSeWhaTlRVQXBhSVVBNGFOcmZVM1JlVUN0bDBJUVB2Z3YyXzdyamRQaTQ2cW9BVE9uNUlvdHF0c1FaOEZSbzhfNUcySGFZdzhCRTlmUElJZmFuSVRrd0RuRlJHQnYyejg5ZjVJLXAzTFAtOHZZakxNWGJ2N09ZYWR6ZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c447270c24e",
+      "title": "Las duras palabras de Lady Gaga sobre la fibromialgia: \"Todo el lado derecho de mi cuerpo está sufriendo espasmos. Me duele la cara\" - Cadena 100",
+      "published": "2026-12-05T18:57:00+00:00",
+      "sources": [
+        {
+          "name": "Cadena 100",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkhKdTJMSHlpQnAxb0I0V1hiWGFUNTh3UFh0VjJYWVJiQ0t2eDhSVnk2YkVJLTBJbDM2ZGVMMkZLT0xwV2otN2VxTXotMmE5eDhOZGRsNmZOOHctWGNySi02d3dXVUxmd3NfUnhjVjNLSU1iSFo1NWVPUTc5N3FpckxqY09VblRCdWl4X3V2T2RnUDZfTTEySXBtZ2hkR1VobHRoTDk0bUg3bUw4RTZmeU1vSDVoaG1sWHRZY0tTQ2ZBdWEzV19yT1l4RXRxVDNGSG42R19BSkhwVEw5M2JjMm0tSjN2VE9kVFlhc3J0Z1E4SXfSAfgBQVVfeXFMTjduT1ZtcjBWUUZSdFZuTFlYWVU4QzZ4S21UYS14b05NSWhRUXJPN2lyX0FBZHZsR3ZqcGdiT29pRl9DWV94ZWVNZUtFbFBScF9VVXVhTHFfakp1RHpjMTIxOHNLamNvb0dwaXluWWdfUmhfTXRIRnEybmQ4YmRFMTFqbkdZZkpYLXJ4WFpfSXNFYjFkaDQ3YlA2MU5OMjZlYjIzTDZMU1pGdmZwS054SW96d09NSWdlQU9PRXExYmxaRTlKM2MwSDVtR3ZEeWVtMHBfd21fNUJBVThRZnZBSHlnY3VRZFdSZ195YklaUUg5bUtsd3ctRmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80e8ed52115a",
+      "title": "El violento imperio de ‘La Oficina’: los préstamos ‘gota a gota’ que eran cobrados con secuestros y torturas - El Tiempo",
+      "published": "2026-12-05T16:43:57+00:00",
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaG1TaEE5SDJFTkdDS1dYLTFyM2VJUmZzR3hIMHc2Vk5vakw5OTRObm5qNGVDdS13MFlUTWpIOHYyakJxejd1bmxXaVh4T3RNRUMwUVpqUzZOOEVpcGtTQjhpQmc2aFJpUk9QcnJ0RWlrN3lldXlOQTA1MURYR1pMLUgtRXA3bVhDOGExTkswOFAtdzNjejQ0TU1HX2hPNDlvclNYRmVzV09BSWpxUHFNd3B2Y1ItdHpvMk9RVENYbTNTSmZURW8wWXJVZnYwUktQak0tQms3amZHSXNHZjRCck1aTzNIQ1ZzZzRDcHdHNC1oRW1yeDdmS0wxV0JzOHPSAYQCQVVfeXFMT0J2SUpGVUhuWWEyNzdDWGxqZGtramtvbUR0UUdXaXpMbm0zY01fVTVwWm9seWNyZWtRdlQ4ZVk0Vmlja0I2WGZVc3F1RlZrUFR2YjB1R1Fxd01ic1pWcnBZVGcwOVFLWkE1dW16cjBGcUZBNUs2OWhUWXJDWU1QX0NfUFRRMGlueHltVTkzS1VTVTBPYkdDaV84ZVZhS19PSFpPZVlIeWFvMXZLQ09XRVRBaEg4a2NzcW5zeGdWVUJhX2c3dTNpVDlKSjBuSll1Z0xxbWlQZ2ZGRk1aamJQSnpoV0hRaG5Ra0IzSHotNHhoSGJQUTQ2RmtMQnpXc2VvU210cEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ce5a0866893",
+      "title": "Norberto González expone 'La gota que colma' en la Sala Cultura de Postas - Diario MÁS Aranjuez - Noticias de Aranjuez - Diario MÁS Aranjuez",
+      "published": "2026-12-05T15:52:16+00:00",
+      "sources": [
+        {
+          "name": "Diario MÁS Aranjuez",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ia0gzY3ZQSWNzY0VyekZjUk0wUy12SmxfT2FFMDRhbkEzZVdWQjQyYm43VXg4a2NTd0VRdzRPQU5MUDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d0a412150d6",
+      "title": "Concierto solidario de Navidad en La Mercè de Palma por la fibromialgia",
+      "published": "2026-12-05T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXJablUyVTBMUFdHcXBkbkN0bVk0amhlaFBzM0s5Z0VSOEdZM2xKQktQMzItOHlyRDlUNjNNbjloNHBwMHo5TGFKVm5wR01JSWFLTVdwOXNHQlJGOGtFMmMzb1VvTXplYV85MUFIUF9jWWNQaWFBajhTX0JvSjVEUXdEdS1rZDFxdlJHaHhBYkUzM3htb1pfVmVqTjFjVkgzSGVDV29Cc2FuSXBJbEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2239c99d4da2",
+      "title": "10 curiosidades de Javier Bardem: tiene una gran fobia, fue stripper por un día y le rompieron dos veces la nariz",
+      "published": "2026-12-05T09:30:17+00:00",
+      "sources": [
+        {
+          "name": "Divinity",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c1ca7e55282",
+      "title": "Muere una palestina por hemorragia cerebral tras una incursión israelí en su casa al este de Salfit - وكالة سوا الإخبارية",
+      "published": "2026-12-05T07:10:43+00:00",
+      "sources": [
+        {
+          "name": "وكالة سوا الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJOb0VCWlhOU0VpSFhjZEZodU1OaHY0aHU2R2ZCbWM4dWpHZmh0Q0QyVE1sZkNta2xIbkIzRVktUnVMMVozUVY1MklVQWh2MFVDdm5BV01ZSy12TDBHRVBXbjV2blpBd2I4LVNlRmRfT3JxaUVuNWdsMi1CWlYzUTZnZ0hvTVlLVDdGZXdybFBOODBKWHdWYXdLbWpQSGFoVXo0SXZhSEZ1bjlRTzA1MUVvRjl2a1ZLZTNhZ0p5Xy1GdGpaNmZGZzBnY0p6X0VMa20zR0JoeEtteF9VX21vYTFHYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a990dcef4f90",
+      "title": "Xavi Abat, abogado: \"Si tienes fibromialgia, ya puedes obtener la pension de incapacidad; el Tribunal entiende que es incompatible con trabajar\" - El Confidencial",
+      "published": "2026-12-05T01:45:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWZhakhOUlk4UnFFOHlzRFRvY09mN3JSLWNETWJmTTF6VXI4LTd5MVY0SnFnbWdVbFBqbjN6azhRMHRSUi16ZE9yWVZFNDE0UzkycjM1WTBEQmc0S2tYSDdZSDJlNjVselBJSVBmZl9DOTVUTVFvTG81QndsaU95ZmJpT2RMLVlZMURkUWliM3hDbDhHM2piNlRxaktqZE16VHlhY1JoRGtmaElfOTVTV2RRLWExQV9wSVAwRzF1LU5tQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7dc5377ac71",
+      "title": "Hiperplasia prostática benigna: señales que los hombres no deberían ignorar",
+      "published": "2026-12-04T23:27:47+00:00",
+      "sources": [
+        {
+          "name": "CódigoF",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmJ0TnR1QXN0aVBKY2VnUUY3ZFJPSzdYdjVmWUtVQjcwNlNSdzRiQy1lcF9tU0hOSkozMXlReG1xbTBiOVhGNnN3b2RfaV9URVlsQmRhMElUeXRmQVJqT0ZvTm1HdEVnbkNTc3pKUnZwZVJWc1B1NUg1UlFCdEpoeU9GVmxYeEtFZ3NMYUhUQ0J3SEpuXzE1aVNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "hiperplasia prostática benigna",
+          "related_drugs": [
+            {
+              "slug": "bencidamina",
+              "name": "Bencidamina",
+              "url": "/drugs/bencidamina/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "888f5c78666d",
+      "title": "Chimbote: dictan prisión preventiva contra colombiano vinculado a préstamos “gota a gota” - Radio RSD",
+      "published": "2026-12-04T22:37:05+00:00",
+      "sources": [
+        {
+          "name": "Radio RSD",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0hwMkNqdURqZnpzZ3lVOFUxbVhqenMzT0NVTUdna0Q1eDE1Qk9uZGNOY01RN2ZwZWhkVnczS3VkRkVPUWJOTnpxUmprZ3g1QkNCS0t6aXJOOVRscmlJc2FvSFFRQ013d0FtTjNtRVY0a3RDT2Y5YUhXZGlBbndzUnJ4QmFWTXlpYWhhdVJDRTdhdVBCZU55cjNFRUNNN0dVZFF4R2pDd0pSZXhTdFNOMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64608e98b601",
+      "title": "Arata sobre la ley de Fibromialgia: “Es un avance muy importante para miles de familias” - Diario Democracia",
+      "published": "2026-12-04T20:07:07+00:00",
+      "sources": [
+        {
+          "name": "Diario Democracia",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWFVMHVzUUI4czA2b2JHLVJfX2kzSmRvVWdwTDdya3ppUlJ5UmhIUTMxbU41dFZTREphdVBfclAtdS1rMm1iZXB3akVBZ09MTzBrOW91bThaUzFjd3UwQnowakZJNXZsdkltTXI5djZhVDBrNS1FYVdZY21Fd2hpWUF3Z0N2aGsyVHo1TG96aFVEbnRCaTNqODVhd1hRelBXX0dNQ18xaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "709cf26b28d0",
+      "title": "Millones, divorcios y fobia a los medios: la vida oculta y hermética de Mary Kate y Ashley Olsen - Big Bang! News",
+      "published": "2026-12-04T14:59:00+00:00",
+      "sources": [
+        {
+          "name": "Big Bang! News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f97d6560bd07",
+      "title": "Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar",
+      "published": "2026-12-03T23:05:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "hipertensión arterial pulmonar",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0a674db4ab0",
+      "title": "Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero",
+      "published": "2026-12-03T22:03:00+00:00",
+      "sources": [
+        {
+          "name": "El Vocero - El Vocero",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27e0f8cad278",
+      "title": "En lo que va del año se notificaron 36 casos de salmonelosis en la provincia - HolaSalta Noticias",
+      "published": "2026-12-03T18:45:03+00:00",
+      "sources": [
+        {
+          "name": "HolaSalta Noticias",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3gyN2dyN0hEc005YmNZWTdnaDNhYnA2MXJHaGFWYU5JR3pabmdyQ0E4dExDV1Q4UzhXSl9HRzBMc1VfLXFzSzk1NEJHdnFYYnlQdHFfSzFKdUlCb09OU1BreF8tamxrSV9MeG9NbWxnZmpUTGJKOVgyMGNZclZ3anlONVpXX2ZraXNFQW10SUFOMEFzejJKcjRGUFhjZi0tQmVYeXlHTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6c66cff7cac",
+      "title": "¿Cómo sigue la abuela de 97 años del influencer Ricardo García tras sufrir un infarto cerebral? - El Vocero de Puerto Rico",
+      "published": "2026-12-03T14:13:00+00:00",
+      "sources": [
+        {
+          "name": "El Vocero de Puerto Rico",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae27b4b1d4d5",
+      "title": "La brutal llave que ha provocado la muerte de un luchador de 33 años en las MMA por hemorragia cerebral",
+      "published": "2026-12-03T13:48:23+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24afd743f469",
+      "title": "José Juan Carrasco: de una hemorragia cerebral a Ingeniería en la UPCT - Cartagena Diario",
+      "published": "2026-12-03T11:09:59+00:00",
+      "sources": [
+        {
+          "name": "Cartagena Diario",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c9094589f97",
+      "title": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena",
+      "published": "2026-12-03T09:08:49+00:00",
+      "sources": [
+        {
+          "name": "Universidad Politécnica de Cartagena",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "801e13e9aa99",
+      "title": "Mario Alonso Puig: \"No nos cuidamos porque pensamos que el infarto y la hemorragia cerebral siempre le dan al otro\"",
+      "published": "2026-12-03T09:00:21+00:00",
+      "sources": [
+        {
+          "name": "Vitónica",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU91dDZwdFRMNGdYQUZkUml3UkVsLXhEVUNrUDRFcmF1RFlPS2kxbEQzZGJ5NnJBd2VXem1zWFc2bXM0dXl5RkYxUG9fUkMwQnhRdXNzVkRKZ3ZDX2k4b3ZCSEd1a182RGs3YmJpOVdmRU1RQjdSQndCR3VUSzNGbkFwUWtZX0RaZjR2VnNnZjc5VjBYWGROQ2tTWWV4MW1wVWczNmpHTGp3ZVNYV0YtdXVpM0tWdUxTQUpvd05QUXR1LWFHUnpvUjR1aVNEcmpDbNIB2gFBVV95cUxQREpUWElPb1RyQVk1Q2E4a0hORTR6UmxfY2U3MmVHQ2tCZ2RCaFplV29RQV9BMEhEVEVRSTNWdlRuaVppZzhCbkI2a0Rrak5fNzdURlZ1bzlOdmM2dkxaakR6ejFJZ3g2RXJhSHRyMllqUGliU1RuUFdyOGJCTDA0eWJGaGxLR041WDF0X205VDhHVWwyVVZLYTdJam04ZTBtU3FQbXdFMFVlakxVMVRtRWFCU08tdTBYclZkZnMtQWJYejlfYWU1MVpYTDR5SmlHa3lqNG9EU2Nxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c62cb27bf6a",
+      "title": "Finerenona y empagliflozina a la vez: cuánto baja la presión arterial en el estudio CONFIDENCE",
+      "published": "2026-12-02T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjFpeEVnZjRReHBKbUx4VmgwSWRDQ2MzeTB3UnpLTXhXbnFiT1dPU2h2ZFJkeW8ySXJlOWpfb0pGaG5EV25PUW5XWTdCS0NPOFRVWUd1SW1KUURlRU9nYnZMeXdPcGlVSlJGdVUxZy1CaWhuMHp1VDB4X3lQeUtBcUlHRVJCd3FjUzd3MWNEQ09ZMXBIREt5VGt2V2NhTlRCbmhNWjRmYzd6N1ZnbGtOT05aU2Vadw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "empagliflozina",
+          "name": "Empagliflozina",
+          "slug": "empagliflozina",
+          "url": "/drugs/empagliflozina/"
+        }
+      ]
+    },
+    {
+      "id": "921fb945717c",
+      "title": "Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals",
+      "published": "2026-12-02T16:52:41+00:00",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "insuficiencia suprarrenal",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffdf67caa27a",
+      "title": "Tragedia en las MMA: muere un luchador de 33 años tras sufrir una hemorragia cerebral por una llave prohibida en la UFC - 20 Minutos",
+      "published": "2026-12-02T09:34:47+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ae301f2a32a",
+      "title": "Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)",
+      "published": "2026-12-01T23:09:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "hipertensión arterial pulmonar",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fe96a02886a",
+      "title": "Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo",
+      "published": "2026-12-01T23:05:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "hipertensión arterial pulmonar",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfa4076bef94",
+      "title": "Caso Sandoval: la autopsia determinó que el policía murió por una hemorragia cerebral",
+      "published": "2026-12-01T21:37:17+00:00",
+      "sources": [
+        {
+          "name": "Infoqom",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRJaFlpUFlnd1c2V09QeFVBMUpfSkpjRVc4OG1YeDdYUEFjZ29mUzlWaG1DQ21hdGxua1RpR3BINE5TbjNSTXh5NmdOX1ZGMHBYM1F3dmFCOXRqcWZqRnMtaUYwN3VMajBobXhKUHBUQzg5WEhGYmJRN2FFTjVta0RPOWJhdzB1NXAyX01FQ2ZSaERrQ1dPeDlOZmctUUdNMzlha3NDOXNtZl8z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9425f37ceef0",
+      "title": "IMSS llama a identificar señales de alerta del infarto cerebral",
+      "published": "2026-12-01T17:11:00+00:00",
+      "sources": [
+        {
+          "name": "https://www.elexpres.com/",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e077f9e269e",
+      "title": "Tlaxcala logra certificación internacional por salvar vidas ante un infarto cerebral - 385 Grados",
+      "published": "2026-12-01T16:45:31+00:00",
+      "sources": [
+        {
+          "name": "385 Grados",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de093a81af00",
+      "title": "Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2",
+      "published": "2026-11-30T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47e922841ce2",
+      "title": "Piden oraciones por doña Juana, abuelita de \"Ricardeateste\", tras sufrir infarto cerebral",
+      "published": "2026-11-30T13:30:07+00:00",
+      "sources": [
+        {
+          "name": "wapa.tv",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e68b39d92bc6",
+      "title": "Puebla reporta más del doble de casos de cáncer de próstata que hace un año",
+      "published": "2026-11-30T11:00:30+00:00",
+      "sources": [
+        {
+          "name": "Poblanerías",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3TnJVS0YwTU1aWUZYUWk5aVBfcVJ6WlVFWHJEYkI2NG9hSnNLMVB2R1gwRFFwYTV6Ujg4LVlrZV94VjBIeGprRmI4VENaTzg5MEUxNGtfVTVya0RrT0lncWNWc2s4c1VQaGpvcWdHUmRxZWQ2TmF4dEhzbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d853c74129d",
+      "title": "El minoxidil, medicamento para la caída del cabello, es altamente tóxico para los gatos (con un 15% de mortalidad, según un nuevo estudio) - La Vanguardia",
+      "published": "2026-11-30T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
     {
       "id": "bc2f2202ca5d",
       "title": "Presentaron un plan provincial de cobertura sanitaria para los perros de los Bomberos Voluntarios - Vet Market",
@@ -348,36 +1663,6 @@
       ]
     },
     {
-      "id": "40679ae2cee3",
-      "title": "Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento",
-      "published": "2026-12-06T00:00:57+00:00",
-      "sources": [
-        {
-          "name": "Farmacosalud",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d9f12f6c6c5a",
       "title": "Marcos Buscaglia: ¿Qué cambios profundos necesita el plan Milei? - Plan M",
       "published": "2026-12-05T22:16:36+00:00",
@@ -611,36 +1896,6 @@
               "slug": "thioridazine",
               "name": "Thioridazine",
               "url": "/drugs/thioridazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7dc5377ac71",
-      "title": "Hiperplasia prostática benigna: señales que los hombres no deberían ignorar",
-      "published": "2026-12-04T23:27:47+00:00",
-      "sources": [
-        {
-          "name": "CódigoF",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmJ0TnR1QXN0aVBKY2VnUUY3ZFJPSzdYdjVmWUtVQjcwNlNSdzRiQy1lcF9tU0hOSkozMXlReG1xbTBiOVhGNnN3b2RfaV9URVlsQmRhMElUeXRmQVJqT0ZvTm1HdEVnbkNTc3pKUnZwZVJWc1B1NUg1UlFCdEpoeU9GVmxYeEtFZ3NMYUhUQ0J3SEpuXzE1aVNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "benign prostatic hyperplasia",
-          "keyword": "hiperplasia prostática benigna",
-          "related_drugs": [
-            {
-              "slug": "bencidamina",
-              "name": "Bencidamina",
-              "url": "/drugs/bencidamina/"
-            },
-            {
-              "slug": "isoxsuprina",
-              "name": "Isoxsuprina",
-              "url": "/drugs/isoxsuprina/"
             }
           ]
         }
@@ -2500,36 +3755,6 @@
       ]
     },
     {
-      "id": "d6c66cff7cac",
-      "title": "¿Cómo sigue la abuela de 97 años del influencer Ricardo García tras sufrir un infarto cerebral? - El Vocero de Puerto Rico",
-      "published": "2026-12-03T14:13:00+00:00",
-      "sources": [
-        {
-          "name": "El Vocero de Puerto Rico",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke disorder",
-          "keyword": "infarto cerebral",
-          "related_drugs": [
-            {
-              "slug": "flecainida",
-              "name": "Flecainida",
-              "url": "/drugs/flecainida/"
-            },
-            {
-              "slug": "sotalol",
-              "name": "Sotalol",
-              "url": "/drugs/sotalol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "35e27e865248",
       "title": "Cao Thien Trang: Diagnosticada con lesiones precancerosas, a sus 33 años disfruta de una vida plena junto a su marido.",
       "published": "2026-12-03T01:09:06+00:00",
@@ -2551,26 +3776,6 @@
               "url": "/drugs/imiquimod/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "1c62cb27bf6a",
-      "title": "Finerenona y empagliflozina a la vez: cuánto baja la presión arterial en el estudio CONFIDENCE",
-      "published": "2026-12-02T23:01:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjFpeEVnZjRReHBKbUx4VmgwSWRDQ2MzeTB3UnpLTXhXbnFiT1dPU2h2ZFJkeW8ySXJlOWpfb0pGaG5EV25PUW5XWTdCS0NPOFRVWUd1SW1KUURlRU9nYnZMeXdPcGlVSlJGdVUxZy1CaWhuMHp1VDB4X3lQeUtBcUlHRVJCd3FjUzd3MWNEQ09ZMXBIREt5VGt2V2NhTlRCbmhNWjRmYzd6N1ZnbGtOT05aU2Vadw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "empagliflozina",
-          "name": "Empagliflozina",
-          "slug": "empagliflozina",
-          "url": "/drugs/empagliflozina/"
         }
       ]
     },
@@ -2674,66 +3879,6 @@
               "slug": "dienogest",
               "name": "Dienogest",
               "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9425f37ceef0",
-      "title": "IMSS llama a identificar señales de alerta del infarto cerebral",
-      "published": "2026-12-01T17:11:00+00:00",
-      "sources": [
-        {
-          "name": "https://www.elexpres.com/",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke disorder",
-          "keyword": "infarto cerebral",
-          "related_drugs": [
-            {
-              "slug": "flecainida",
-              "name": "Flecainida",
-              "url": "/drugs/flecainida/"
-            },
-            {
-              "slug": "sotalol",
-              "name": "Sotalol",
-              "url": "/drugs/sotalol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e077f9e269e",
-      "title": "Tlaxcala logra certificación internacional por salvar vidas ante un infarto cerebral - 385 Grados",
-      "published": "2026-12-01T16:45:31+00:00",
-      "sources": [
-        {
-          "name": "385 Grados",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke disorder",
-          "keyword": "infarto cerebral",
-          "related_drugs": [
-            {
-              "slug": "flecainida",
-              "name": "Flecainida",
-              "url": "/drugs/flecainida/"
-            },
-            {
-              "slug": "sotalol",
-              "name": "Sotalol",
-              "url": "/drugs/sotalol/"
             }
           ]
         }
@@ -2931,56 +4076,6 @@
               "url": "/drugs/isoxsuprina/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "47e922841ce2",
-      "title": "Piden oraciones por doña Juana, abuelita de \"Ricardeateste\", tras sufrir infarto cerebral",
-      "published": "2026-11-30T13:30:07+00:00",
-      "sources": [
-        {
-          "name": "wapa.tv",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke disorder",
-          "keyword": "infarto cerebral",
-          "related_drugs": [
-            {
-              "slug": "flecainida",
-              "name": "Flecainida",
-              "url": "/drugs/flecainida/"
-            },
-            {
-              "slug": "sotalol",
-              "name": "Sotalol",
-              "url": "/drugs/sotalol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d853c74129d",
-      "title": "El minoxidil, medicamento para la caída del cabello, es altamente tóxico para los gatos (con un 15% de mortalidad, según un nuevo estudio) - La Vanguardia",
-      "published": "2026-11-30T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
         }
       ]
     },
@@ -3207,46 +4302,6 @@
         {
           "name": "El Expreso de Salta",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGJpR3hsTTNGVEU0dE9JMksyYVZHUXhrYWtUWFlseklycDVtY1d4Mmd2ZW01M082ZUVmaUQwamVNUlQ5SWdyVVlCTHdxeU5ickRhR21UYWZsSzRfV1U3YUxNSHVIZkNicldOU0JUX0tDZjYtV3JXaGF3bTFxdERMOHR5NjJKM1VxQ2lDS1VicmdtTnR6YjhIVWRxbW04M184cVphbnFOZGVhWTBk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d0a674db4ab0",
-      "title": "Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero",
-      "published": "2026-12-03T22:03:00+00:00",
-      "sources": [
-        {
-          "name": "El Vocero - El Vocero",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5"
         }
       ],
       "keywords": [

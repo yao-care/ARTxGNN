@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 2 noticias, 1 medicamentos relacionados."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia suprarrenal (adrenocortical insufficiency)?">
-<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia suprarr
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5)
+
+2026-12-02
+
+Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOblY1WVNENkZzekFCc0FaSGNwY2lNMU1FTlVOZnVTaHJ1emxsZUYxRkJhLXJxTXNUdDJmSkNUeXVyWmE2cERveldNNDc3anpLOUlBam9YenV1cHNJalQ5Q1h2N0JHUjBOTDVSVVRHcThKYmMybkhaOS1HOXBFUG9Dc3RvTTVjdzNhMWZiUFdZTDZNTnJpVkh6NXNaaGZPWGk5c1FybzYySF9fbEduT3VrWHRnN3ZINkE?oc=5)
+
+---
 
 ### [Video: Mitos médicos: insuficiencia suprarrenal-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHh6UEpCNWhXU1d5bUkyS0ppZ1ZVQW1lTTdvNlBidHp6NF8yZW5jVl8zdlI1eVNuc3pQVmRCXzAzUmt6NERmcWxtSklkZGU3bXJYSExNVVpoS1VEdVFmRi1ucXJJeUNWRnZMQUdxQjRCVXRsUXB2dTZhRXVidEhxWTVPQXpERHR1T25IYjhRVWM1YlFETEZ2c2tR?oc=5)
 

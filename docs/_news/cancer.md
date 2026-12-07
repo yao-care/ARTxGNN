@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 23 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 24 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre cáncer (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>23 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>24 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
 
 ### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
@@ -182,6 +182,14 @@ Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMizwJBVV95cUx
 2026-11-30
 
 Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaTFmZHBKa3JMZGNHS2pQOGY5Z2ZLcENlYkctancwNnRBRTVNVDdubXFhSFhHdUwzMHJFZlNXdXNVaEY0MEhHTV9YSUEteHNJNzVOOW5wbTlBdGNRZzQwRVJEX3E5ZUVmZlNDaWRPdXVnMExCai1ZUEdMRTZhN1Q3bFFkNG1nTkZrT0hPYWYyNV9SckM1N3FiWnNIS1hwUGVqMVczTDZKV2NyLUVhOVhVblA4UzBTTnlGek50azBIX0prV1d2cFNTLVQwUnpKUXMwZk5zVXVwZk9KQm42S0ZhUTNVUDJHTUtub0NCM2owVm1nRUlX0gHzAUFVX3lxTE1fSWlfcTFpUjF1bHhhTnFRMjBXcDNpOTJaMkY5Z0RoYm45T29EcTNHdG5lVU4xbG1PeWthdU9JaFcyNUJNREhGWUthQ1pwVmpsaGhSWmJsckI4WE1nNWpzd1NtNi1YYVR2NF91NENuZlQ3VGE0Nkc1WTNYUzZieVh3d1lkd09TeEZnNFhXNy1DZWx1SXBMWDBQd1R5bXNoaTIxb0tOdG9ackRhSFY3VzN5YnJkeS1LakxZSXFYM09aMWV3QzZGSG9oc01rWHlhenUtQ0VRa0EtckN3MHY2WkRwNDV3Qk50RlJNcHhnR1NhYmI4bw?oc=5)
+
+---
+
+### [Puebla reporta más del doble de casos de cáncer de próstata que hace un año](https://news.google.com/rss/articles/CBMie0FVX3lxTFA3TnJVS0YwTU1aWUZYUWk5aVBfcVJ6WlVFWHJEYkI2NG9hSnNLMVB2R1gwRFFwYTV6Ujg4LVlrZV94VjBIeGprRmI4VENaTzg5MEUxNGtfVTVya0RrT0lncWNWc2s4c1VQaGpvcWdHUmRxZWQ2TmF4dEhzbw?oc=5)
+
+2026-11-30
+
+Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMie0FVX3lxTFA3TnJVS0YwTU1aWUZYUWk5aVBfcVJ6WlVFWHJEYkI2NG9hSnNLMVB2R1gwRFFwYTV6Ujg4LVlrZV94VjBIeGprRmI4VENaTzg5MEUxNGtfVTVya0RrT0lncWNWc2s4c1VQaGpvcWdHUmRxZWQ2TmF4dEhzbw?oc=5)
 
 ---
 

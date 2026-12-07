@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trazodone. 9 indicaciones predichas."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Trazodone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trazodone?">
-<strong>Trazodone</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Trazodone</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Trazodone con las ú
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (9)
+
+### [Un camionero con fobia a conducir gana en el Supremo: la exclusión iba en mayúsculas como el resto](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [roams.es](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
+
+---
+
+### [10 curiosidades de Javier Bardem: tiene una gran fobia, fue stripper por un día y le rompieron dos veces la nariz](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Divinity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
+
+---
+
+### [Millones, divorcios y fobia a los medios: la vida oculta y hermética de Mary Kate y Ashley Olsen - Big Bang! News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Big Bang! News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5)
+
+---
 
 ### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
 

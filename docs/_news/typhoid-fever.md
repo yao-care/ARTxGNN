@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fiebre tifoidea (typhoid fever)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fiebre tifoidea (typhoid fever). 1 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre fiebre tifoidea (typhoid fever). 2 noticias, 3 medicamentos relacionados."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre fiebre tifoidea (typhoid fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fiebre tifoidea (typhoid fever)?">
-<strong>fiebre tifoidea (typhoid fever)</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
+<strong>fiebre tifoidea (typhoid fever)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «fiebre tifoidea» y e
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
+
+2026-12-06
+
+Fuente: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
+
+---
 
 ### [Casos de cólera y fiebre tifoidea en Filipinas en 2026 - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXFSMjhfXzFiOE1xWnY0VDF3TWk1NmFYMF9CRWJlNko3ZHV2RzludWdoWjVQQ21GOWhKb2tGZDhpZGRSSmd5OTZ6OXBkczNWemE5S1BPQXY2b2lnSFZEWE9EWTVFWnBOYmxUYlZBMko4VzNMSHFqbU5Ea1pjZTUzaU1VWW5VaUZlZW9J?oc=5)
 

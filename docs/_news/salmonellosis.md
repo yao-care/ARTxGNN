@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre salmonelosis (salmonellosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre salmonelosis (salmonellosis). 13 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre salmonelosis (salmonellosis). 14 noticias, 4 medicamentos relacionados."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre salmonelosis (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre salmonelosis (salmonellosis)?">
-<strong>salmonelosis (salmonellosis)</strong> tiene actualmente <strong>13 noticias</strong> y 4 medicamentos relacionados.
+<strong>salmonelosis (salmonellosis)</strong> tiene actualmente <strong>14 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne las últimas noticias de salud sobre «salmonelosis» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
 
 ### [Fuerte concentración de salmonelosis en Salta Capital - Infonoa Salta](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmdXNmhfTk5DSjlERFJKRndzU0sxXzY4VEFqSHhPb3Q1R01yTzNiNDFwY0FOOWp3aWdFTnk2RWdkSnJvVG41ZVVHTENSNmhUS2VJRHdHUjNGYk9wbHFVMjJFdTNaeU9wRDh6bG9TMlNxVkZxcUx6MFMxNVVialVyS291R0hneE9oekHSAY8BQVVfeXFMTWdaMGF6U1NEdnpodUpTRFZpUjg5M3FVU19ZTGhpTkRJbXBWN3NHQ1lVSlBDMzdzMHJ4UDRjQ2ZlOFFlMlZkX0twekZab3luVk9jQnV6dWNJUHNvX1lBZjVJWUE2bTRnWDV6ZEJPSmV1NE03QTBqRk51Wkg3UVpTXzFLSW9wX0U4RV9pREd5MDA?oc=5)
 
@@ -96,6 +96,14 @@ Fuente: [El Vocero - El Vocero](https://news.google.com/rss/articles/CBMivAFBVV9
 2026-12-03
 
 Fuente: [Cuarto Poder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE1IRDBjLUxwcUtjLWJUYUdKaGRYRG0zNEdFczlSVFhXQ2Izc2g5QkNQQTg2cUJCeEl4NENPVEpFNTBLZmQxN2Vfa1Y1QWo3NDViQXRLdXJFS3h6R3FfNVNWMElNYjY1Ri1oS1VNZzVXLXBGcXNHUDJsVUxsWVc3ZXNaUGNOU0xVTHB3Nm15R3pOcTlFd0V2WDlVWkx3S2hk?oc=5)
+
+---
+
+### [En lo que va del año se notificaron 36 casos de salmonelosis en la provincia - HolaSalta Noticias](https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3gyN2dyN0hEc005YmNZWTdnaDNhYnA2MXJHaGFWYU5JR3pabmdyQ0E4dExDV1Q4UzhXSl9HRzBMc1VfLXFzSzk1NEJHdnFYYnlQdHFfSzFKdUlCb09OU1BreF8tamxrSV9MeG9NbWxnZmpUTGJKOVgyMGNZclZ3anlONVpXX2ZraXNFQW10SUFOMEFzejJKcjRGUFhjZi0tQmVYeXlHTQ?oc=5)
+
+2026-12-03
+
+Fuente: [HolaSalta Noticias](https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3gyN2dyN0hEc005YmNZWTdnaDNhYnA2MXJHaGFWYU5JR3pabmdyQ0E4dExDV1Q4UzhXSl9HRzBMc1VfLXFzSzk1NEJHdnFYYnlQdHFfSzFKdUlCb09OU1BreF8tamxrSV9MeG9NbWxnZmpUTGJKOVgyMGNZclZ3anlONVpXX2ZraXNFQW10SUFOMEFzejJKcjRGUFhjZi0tQmVYeXlHTQ?oc=5)
 
 ---
 
