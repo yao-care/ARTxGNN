@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartán. 9 indicaciones predichas."
 permalink: /news/candesartán/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Candesartán
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Candesartán?">
-<strong>Candesartán</strong> tiene actualmente <strong>16 noticias</strong> y 9 indicaciones predichas.
+<strong>Candesartán</strong> tiene actualmente <strong>19 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Candesartán con las
 <p><a href="{{ '/drugs/candesartán/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (19)
+
+### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
+
+---
+
+### [Alopecia: prevención y tratamientos de avanzada para recuperar calidad y densidad capilar - El Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3N6NVJPRTYwNXpDMmJBWFlZT0czLVRwUl8tdXhuMVZHM3o0TDJYbGNGM2g0aTJmRE01YzhDM25qcnZLR0o4dXFVeVRoSVZFN24xdTZiWFZvd18xd3A3YVBmWnlrY0Y1MEtNelR0ZW1iaElPOVN2R1N3b2VQNWhTeE44NGNtNk8zcV81WVZIeUZRN3A3M1JGTllnMmxuY2gyR0RhdHMtVE9NQ3lJeUJSQU43ZmFkT3JJSWdn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3N6NVJPRTYwNXpDMmJBWFlZT0czLVRwUl8tdXhuMVZHM3o0TDJYbGNGM2g0aTJmRE01YzhDM25qcnZLR0o4dXFVeVRoSVZFN24xdTZiWFZvd18xd3A3YVBmWnlrY0Y1MEtNelR0ZW1iaElPOVN2R1N3b2VQNWhTeE44NGNtNk8zcV81WVZIeUZRN3A3M1JGTllnMmxuY2gyR0RhdHMtVE9NQ3lJeUJSQU43ZmFkT3JJSWdn?oc=5)
+
+---
 
 ### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
 
@@ -50,6 +70,16 @@ Esta página combina las indicaciones predichas por IA para Candesartán con las
 <span class="news-basis">Relación: “migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L2)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
+
+---
+
+### [Martina la Peligrosa tiene alopecia: así se cuida para no perder su cabello - Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn0gG_AUFVX3lxTFByd2lUWmhnQXpQYWtBZ29rS2RtdTZkVmk2N212QUlaOEZIZ1VpYjlEdkxlU25rZEFiSk5CcXV0T0pBeUtDZTM1ano3TDdnV3ZQY1hseGZGYVhWTjZLMGhraHVmVmpXNy1iYm1EWVNJMGNCeHBNZzJISWJFTFZoTGNwVXZDaU1GT1ZWc0dVcWJrbzhqQnpucmxZZlBMcnZ1MmJrV1NDUGdCOU5Va3VldFpiZjVlTllEY21OcVdhUzlV?oc=5)
+
+2026-12-06 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Caracol TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxNazhleFlNM2hXNmdwcFpacXNTeWZIOTV6b25zOUVLY1pJazZUMGdWeUNCYlNyM2tTSFp2WXB4SEwwUUx4VnpPU2laWDk0YzdzQkRzN0IzSHZhWUtkWmRqaUp0WVZIZUcxYm05V3FDQmNoWGFWanV1RDFUNzZ6dTdYSE9UTHNORk9PcDRQdG83MEZVT1NhRmcwY1NMR1V0U193MEZpUVRfMTBPYWJiZ0FxUldn0gG_AUFVX3lxTFByd2lUWmhnQXpQYWtBZ29rS2RtdTZkVmk2N212QUlaOEZIZ1VpYjlEdkxlU25rZEFiSk5CcXV0T0pBeUtDZTM1ano3TDdnV3ZQY1hseGZGYVhWTjZLMGhraHVmVmpXNy1iYm1EWVNJMGNCeHBNZzJISWJFTFZoTGNwVXZDaU1GT1ZWc0dVcWJrbzhqQnpucmxZZlBMcnZ1MmJrV1NDUGdCOU5Va3VldFpiZjVlTllEY21OcVdhUzlV?oc=5)
 
 ---
 

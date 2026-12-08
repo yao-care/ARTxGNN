@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Atomoxetina. 10 indicaciones predichas."
 permalink: /news/atomoxetina/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Atomoxetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Atomoxetina?">
-<strong>Atomoxetina</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Atomoxetina</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Atomoxetina con las 
 <p><a href="{{ '/drugs/atomoxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Tourette syndrome» (L5)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+---
 
 ### [Jornada de presentación del proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
 

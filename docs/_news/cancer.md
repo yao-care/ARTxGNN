@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 42 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 44 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>42 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>44 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (44)
+
+### [Rusia registró tres nuevos medicamentos contra el cáncer de mama, estómago y sangre - Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2M3LW0tQk1RWHgxTmhuNWptcDFkWTJBVk9oeFZOQkRjRF9BTm5XMVM1NUdDdUtlZk03OW9mQk9aNkU1RU9Ualc5NURETU5faVBmR05YQ0FSeEUyTnNOMERtV3dBV0lJbVFaamRCSGRzQi1HY3ZYOGEzcUVKQXBscWR5ZGJsVjJrcFRBcXc0VWJqaGRLQkd6aUNUczVpUnU0dUJQcnFUeXp4a2VQLW00RlFtYkpENXNxWk1V?oc=5)
+
+2026-12-08
+
+Fuente: [Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2M3LW0tQk1RWHgxTmhuNWptcDFkWTJBVk9oeFZOQkRjRF9BTm5XMVM1NUdDdUtlZk03OW9mQk9aNkU1RU9Ualc5NURETU5faVBmR05YQ0FSeEUyTnNOMERtV3dBV0lJbVFaamRCSGRzQi1HY3ZYOGEzcUVKQXBscWR5ZGJsVjJrcFRBcXc0VWJqaGRLQkd6aUNUczVpUnU0dUJQcnFUeXp4a2VQLW00RlFtYkpENXNxWk1V?oc=5)
+
+---
 
 ### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
 
@@ -86,6 +94,14 @@ Fuente: [DIARIO VIRAL](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWVZ
 2026-12-07
 
 Fuente: [Diario de Morelos](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaU5OSnJFNEc1dklBbTkwclQ0elozWGs0R3BJN2ZkTE1LQkIwU3VnTnUzRk1ZckF2dXBlTVd0a0psSV9zcm1LN1pwekdEdndIQlBuNUxoQXlZdnZqZHdQOGpVUDlnTmRxM1MwWE52azB5MThpeE9BcXYybG5kSG5XekxCalNQcnZ2SjlGbzJmTi1XNlF4SDdtcW5JWUZ6M01jNjZpZWU1ZHJ2TkhwNzZtNG9IS3lmUdIBuwFBVV95cUxNVkpUWG1zVVl6SE1MdEQxamFJZVNXTGxhLV9fRllCUXF3OU5DbXpLa2RleExNY2JNVWVxdkFlVl9VaGdfLWNEVDI0OXJ4VUJyNF9zUHF5UlZNdVU0aDBIQzhUZ2lSLUdEOThTVEl3VEowallDRWZ1Q2REMEhaQ3MyZks2d3NPR2c3WGw5YUZRUGZJSV9HSGZMRWlEby1zSGh5bHJoRmdZNjdXdFlKYWNMNlBiNDNyZ0k2YkxJ?oc=5)
+
+---
+
+### [Noviembre Azul: el urólogo Andrés Abdo destacó la importancia de los controles para prevenir el cáncer de próstata - Canal 1](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNS1zZWVLM1FvQmNmUHZ1VEtjWnhPak5FSHlZYjNndlRPWmlST1h5Um5TYWxWTUhWdjVCSEFwUlg0aVRsb0lVNU9sX05KenNVVGY3R2ZlSDh5MWQzaHdEdEs2dnljTkVyNFVxQTRvOW9Qd1pNYU03a2l4MWVHbVpNc3NncUFINTRlUllkWVFUSGxfZnlZa1IxSGZ6dENZYkFjeXExOGNRbUJIQ011eUdWejBwUEpIU1hrN1JReWNYdVVVR0kwc2ZiZERfNy1iUl92cWc?oc=5)
+
+2026-12-07
+
+Fuente: [Canal 1](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNS1zZWVLM1FvQmNmUHZ1VEtjWnhPak5FSHlZYjNndlRPWmlST1h5Um5TYWxWTUhWdjVCSEFwUlg0aVRsb0lVNU9sX05KenNVVGY3R2ZlSDh5MWQzaHdEdEs2dnljTkVyNFVxQTRvOW9Qd1pNYU03a2l4MWVHbVpNc3NncUFINTRlUllkWVFUSGxfZnlZa1IxSGZ6dENZYkFjeXExOGNRbUJIQ011eUdWejBwUEpIU1hrN1JReWNYdVVVR0kwc2ZiZERfNy1iUl92cWc?oc=5)
 
 ---
 

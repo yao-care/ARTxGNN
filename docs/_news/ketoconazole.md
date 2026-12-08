@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketoconazole. 1 indicaciones predichas."
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Ketoconazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketoconazole?">
-<strong>Ketoconazole</strong> tiene actualmente <strong>7 noticias</strong> y 1 indicaciones predichas.
+<strong>Ketoconazole</strong> tiene actualmente <strong>8 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Ketoconazole con las
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### ["Dejé de salir por vergüenza y no tenía autoestima": el testimonio de Lucía sobre el acné y cómo lo superó - Los Andes](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3AyNmFPeXByZXpJUmh4a09kQU9MenY0N1RicVl5Yldlb3loR1phZXhDUDZ0YmdrQkR0XzR0Tmg0Rl94SFd3UFdsTEZqcDFjVnVpX0tOZWFmYzZMcGtBNFlqd3V3RGNiRE9ab2JYbVZvczNRZU90Z2lUSmN5SFl2RWU4NUtselUtNzdlcUlCdFIzQVI5S1FrRmo0TURsaVJKTHQ1bjBpQ2I5TzNtV0dBempDZDFzb1o1WDh5NUwyaTR2WHBsbHZxSHBVTURHQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3AyNmFPeXByZXpJUmh4a09kQU9MenY0N1RicVl5Yldlb3loR1phZXhDUDZ0YmdrQkR0XzR0Tmg0Rl94SFd3UFdsTEZqcDFjVnVpX0tOZWFmYzZMcGtBNFlqd3V3RGNiRE9ab2JYbVZvczNRZU90Z2lUSmN5SFl2RWU4NUtselUtNzdlcUlCdFIzQVI5S1FrRmo0TURsaVJKTHQ1bjBpQ2I5TzNtV0dBempDZDFzb1o1WDh5NUwyaTR2WHBsbHZxSHBVTURHQQ?oc=5)
+
+---
 
 ### [Cuidado de la piel grasa, con tendencia al acné y sensible: ¿Qué hace que este dúo de Trioderma destaque?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0dhUHZPRlRnQ29tcFViaTl6c19zanlkQkVZZ0RLbHpqZjh0RUhwN25lendKa1d5SlVWZXRDdW1HbmkwN25UdzRBeE04SU96enJDRTZhdlZlT3NyYnZnenZGWl9EQk10U01wVXRWWEx4OUhMLWVkSGtQbmhBRnVtcFd3eXhLREE3NlZDemZTSGswZw?oc=5)
 
