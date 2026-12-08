@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre retinopatía diabética (diabetic retinopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre retinopatía diabética (diabetic retinopathy). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre retinopatía diabética (diabetic retinopathy). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre retinopatía diabética (diabetic retinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre retinopatía diabética (diabetic retinopathy)?">
-<strong>retinopatía diabética (diabetic retinopathy)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>retinopatía diabética (diabetic retinopathy)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «retinopatía diabéti
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
 
 2026-12-05
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
+
+---
+
+### [Diabetes y salud visual: advierten sobre el riesgo en aumento de retinopatía diabética - Así es nuestra vida](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWNhM3JSbW9tWVFkRTR5azJlc0hDRmJGakR5YXB0OUcxYkVWV3lyck9McDBOTzNmSE9sczB6eUJmVGRveGtWc1ZIVGREN21nNVZaai1KaVZlWGlORGljMFpZRmRKeVEtaFlNWkVsQUFDRUxzVjJLdWFEVkpwQjNNWUx6U21sRFExLVhybnhEOWZ3TmNjODhPNzVvcW8xT182V2Nxa1QwYV9DODhXbHhIZWtKdGNYcE95M2c?oc=5)
+
+2026-12-04
+
+Fuente: [Así es nuestra vida](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWNhM3JSbW9tWVFkRTR5azJlc0hDRmJGakR5YXB0OUcxYkVWV3lyck9McDBOTzNmSE9sczB6eUJmVGRveGtWc1ZIVGREN21nNVZaai1KaVZlWGlORGljMFpZRmRKeVEtaFlNWkVsQUFDRUxzVjJLdWFEVkpwQjNNWUx6U21sRFExLVhybnhEOWZ3TmNjODhPNzVvcW8xT182V2Nxa1QwYV9DODhXbHhIZWtKdGNYcE95M2c?oc=5)
 
 ---
 
