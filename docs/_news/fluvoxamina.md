@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluvoxamina. 9 indicaciones predichas."
 permalink: /news/fluvoxamina/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Fluvoxamina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluvoxamina?">
-<strong>Fluvoxamina</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Fluvoxamina</strong> tiene actualmente <strong>4 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina las indicaciones predichas por IA para Fluvoxamina con las 
 <li>schizotypal personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li>schizoid personality disorder</li>
-<li>anxiety disorder</li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 trastorno de ansiedad</span></li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agorafobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Fluvoxamina con las 
 <p><a href="{{ '/drugs/fluvoxamina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (4)
+
+### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">trastornos de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «anxiety disorder» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+---
+
+### [Trastorno de ansiedad - TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «anxiety disorder» (L5)</span>
+
+Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
+
+---
 
 ### [Ciclo Pilares de Los Andes: por qué Carlos Pagni habló de la agorafobia de los gobernadores al salir de sus provincias - Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
 
@@ -50,6 +70,16 @@ Esta página combina las indicaciones predichas por IA para Fluvoxamina con las 
 <span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
 
 Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV1TzZoR0ZxRmhqQ3NicmNYcFZLU2JsanJ3OFpwV2NobWx3cU50WFlLRzZLaFU2bkxTVFVpcWJRX3BNR1FnRnZjWnUxeVJUWjlPRnRSOVpiV3ZMSVpSVFNqaEJLejhEaUNrMmlBbDJ3dVlFekduYTljSnRfeVhiTnd5YVhGdERPMVk1QkMwdTVrTjBIUGx1UFJOXzZJZGJOT2RjMHFtdU1RQWh5QWU4N09FNWRlV18zNGZOWlFSVVJqTUpwdno5VEYxeXpJMjlfM0xNeHluak93clZ3bg?oc=5)
+
+---
+
+### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «anxiety disorder» (L5)</span>
+
+Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
 
 ---
 

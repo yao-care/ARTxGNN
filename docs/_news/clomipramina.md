@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramina. 8 indicaciones predichas."
 permalink: /news/clomipramina/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Clomipramina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramina?">
-<strong>Clomipramina</strong> tiene actualmente <strong>18 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramina</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Clomipramina con las
 <p><a href="{{ '/drugs/clomipramina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (21)
+
+### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">trastornos de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+---
+
+### [Trastorno de ansiedad - TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
+
+---
 
 ### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 
@@ -219,6 +239,16 @@ Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYn
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
+
+---
+
+### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
 
 ---
 

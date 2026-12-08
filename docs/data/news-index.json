@@ -1,7 +1,284 @@
 {
-  "generated": "2026-12-08T02:34:26.588661+00:00",
-  "count": 261,
+  "generated": "2026-12-08T04:14:59.123231+00:00",
+  "count": 285,
   "news": [
+    {
+      "id": "d74c7b15dc12",
+      "title": "‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello",
+      "published": "2026-12-08T00:00:45+00:00",
+      "sources": [
+        {
+          "name": "Farmacosalud",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e91e1b1926f",
+      "title": "Mujer Pide Apoyo para Operarse por Tumor en la Cabeza en Veracruz",
+      "published": "2026-12-07T22:02:40+00:00",
+      "sources": [
+        {
+          "name": "N+",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTJTRUM2Nkl2XzBIRGlhQWZsQ0dIdGRjRGZHdDJ2M1ZZY0htWGVaelNKRktxVnZuNnJ0R2gzRzh5dXludzc0Q1RSU2c4OGVIOTRTYUhUb3FuT2VTZnJ4dXAteklOMnJUdWpuemhkZDVWel9TTW5DYTRMZzdYc0owOHlVblhpVlBsY2tmUjhveEdNaThnVk5yaGEwT0dIejJRV0dTbDFzM2ZiMlhwRXViZ0Ziclg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71e0f30ff55e",
+      "title": "Adelanto de Bahar: el perdón a Rengin antes de entrar a quirófano por su tumor y la promesa de Harun - Canal 9 Televida",
+      "published": "2026-12-07T22:01:56+00:00",
+      "sources": [
+        {
+          "name": "Canal 9 Televida",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQalJCaG9sY3NRcS1wbHZOZGttbGdxT1BNWnFhTzQ3NU5XUmtnQUstYWs1cEhWdHpEd25VNTN6R3JyaFZoUDl3b3k4UHhrZExBTHlHd2FhLWJIcURPWnRic3V0Rldfb3hDSW1EcFhxV1drRUpfczBjU2hodUpCN0xNTmJpQ0FRSW1ZQUloUkdSNkc1aE1KaDdMSld0bnBvM2Y1akVUVC15QjhRU0MxZmVxRUhIT21iRGo0OEJQVzZRX1lkYmR2LXN1ZTRzYXFPWnFEaF9EMFVya3NPTTRE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fc189a45d9d",
+      "title": "Ensayo en cáncer de pulmón destaca ADN tumoral circulante como marcador de respuesta terapéutica - Lab Medica en Español",
+      "published": "2026-12-07T20:23:53+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMXBzSjB0VC1KbDRYV3I0SGdSelpzOUJwM0FGSWlEbEdhOGpsdDhCZ2s0N05kX01IN0RsREtES2w4U2ZyTTVtQnBUSS1tSVRuT0phbmRBYXpmX0dGZnN4Qk8zdkkxN0V5TG5FUlR5b3hGU1Y3c0xkclN3ZHRFQjRKMUZ1M2ltaDYwWGNVaFNfYVRXX1hVZG82TlZGQUl2ZWpRZTR1M1o2SFlpaGNwOVVnUE1SaC1EU1llUVJQcmVTcHdtS1VhTEQ2M2JwUlhlb05GN24zN21CY3pkd2NXTzhEVmtqdTdHNVB5SE9rWnhNZm9FeGlDRXNMNHdGMNIBhAJBVV95cUxQWDdTUkwxc2VuTlZLdGU3aU1EVW9fcG1DdWJHQllXWGplN3A5bkY3US1keWotMmJTOGJzckpnMEFQeUcxV1Z2TTRPT0xDUXR4YU9LQ0hmOXBQN1htelRRdTJMVlNwU1F4SFYxZkJqSnlvSzJkUjFaUEFET1BhNHlGcjVzSWRzRldWbm9EbWNnWm1wOVlUa3ZjRTF5bFdpRlVnNHBTY2tiMFNWNGtscjNVS3dkeGNhQ3FGbm4xbWhPRDhPaW8tNWJ4ZVVEM2I1Ql9WNVAzOER3Yl9oX1k0UTRnbVpPUUFXcUpTTHkxYUVpeHh0eFhnNmxKZExUSHJOb19VZi1XZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3abd910660b",
+      "title": "Un estudio alerta de la posible relación entre la creatina y el trastorno bipolar - Crónica Balear",
+      "published": "2026-12-07T20:21:00+00:00",
+      "sources": [
+        {
+          "name": "Crónica Balear",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2l2LWxsZk53cHoteWFXak9NaHFySjdQZE8wTmNCMGRmZjEzT1U4MGlkWTRUR3lKTUJhRWhxdUJ5VmhPb3hzc3BzWlc3ZklpMUN0TVhmRmxOc0dQQ1FkS0Q1NEhIR2JxV3ltcW9YQkc3UmlILXhxMUUtSVVkdjhJQ1paOXB2bjJNVmxZenB4RjBPdVBxMW9Dc05sSklUcWx6WGtsZ2dHVFRwOGlHYTBGSzlHb0xQRzhOV0ctYTliRDFwc3pIem9kUF9UQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "trastorno bipolar",
+          "related_drugs": [
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b4b21f8b4d9",
+      "title": "Vocalista de Río supera complicada cirugía y afrontará tratamiento por tumor cerebral - DIARIO VIRAL",
+      "published": "2026-12-07T16:41:30+00:00",
+      "sources": [
+        {
+          "name": "DIARIO VIRAL",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWVZTkEtWkgya0gtNGlGLVUxODE1TVg0bWtHWUk1ZXEwbWg2RjZFN282OXlBa0VidXJMTGZ1b0lIbUcwcU9XR05uTUVWbkpVYmVfaWhnN3k1SXFGRXg4R0tRVFp6VUdTMDJrR2laV3BQbXcxRElTYkFlQ2Ftby1adHdqTHhMR3VqMWlIdFFZUjNoenFCM2h2VGFrdHUxVTk0X1R2Tm1HaWlFUFpZbzF5NXNnaEFVaTFoTktxN1Z4MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "486509372a16",
+      "title": "Médicos del Hospital Parres extirpan tumor de más de seis kilos a hombre - Diario de Morelos",
+      "published": "2026-12-07T16:15:59+00:00",
+      "sources": [
+        {
+          "name": "Diario de Morelos",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaU5OSnJFNEc1dklBbTkwclQ0elozWGs0R3BJN2ZkTE1LQkIwU3VnTnUzRk1ZckF2dXBlTVd0a0psSV9zcm1LN1pwekdEdndIQlBuNUxoQXlZdnZqZHdQOGpVUDlnTmRxM1MwWE52azB5MThpeE9BcXYybG5kSG5XekxCalNQcnZ2SjlGbzJmTi1XNlF4SDdtcW5JWUZ6M01jNjZpZWU1ZHJ2TkhwNzZtNG9IS3lmUdIBuwFBVV95cUxNVkpUWG1zVVl6SE1MdEQxamFJZVNXTGxhLV9fRllCUXF3OU5DbXpLa2RleExNY2JNVWVxdkFlVl9VaGdfLWNEVDI0OXJ4VUJyNF9zUHF5UlZNdVU0aDBIQzhUZ2lSLUdEOThTVEl3VEowallDRWZ1Q2REMEhaQ3MyZks2d3NPR2c3WGw5YUZRUGZJSV9HSGZMRWlEby1zSGh5bHJoRmdZNjdXdFlKYWNMNlBiNDNyZ0k2YkxJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac6500ee9de8",
+      "title": "La creatina, bajo la lupa por su posible relación con los episodios maníacos del trastorno bipolar - La Razón",
+      "published": "2026-12-07T15:36:48+00:00",
+      "sources": [
+        {
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE45VDNoT2xWUXhOMzRfSEtqYlpSRUxPRXJCQUpsNEsxZEpiOExuUTd0UkVDcmNNcEI1Q21YVUpHaU1fNncySExxMmdrUE5IcGJidkhSbWJrXzVDVmlXcU9DVzdvWGVfTkFCTVFncDZ1R1RVemwwTXBOcHNQOG5od3R6WTA2T0xSdHJ2dmNVdzV2QXZlVlcyUF9GQjFWaFNmUlFmYzBJakRFTUg4Y3lma3VYTWY3aHU5YzV2V1JsajRwVTZRUGIwMzU3a3FqTVZDV0Fub3RLUdIB6wFBVV95cUxQSzhHOHpQWFhsc3QyVFBJWllXUjZuVmR3WURpUFFJd2RDQ05HanZCZ1dUQ1R3WWpXRDJIcE9TQVJ2MFFtbXBBZEhjVU82SE9WMnZlSkxXclM3bWhYN0JBVndLeDJ6WHlyT3RQWkZJNjVrV1AwUEt1OFVuS0RmLXpUNFFYTkZrUy16WUI0RTZPeDA4dmo4VEtWNnVYcUJjclJHc2YwUFhVbWVMbkRiRmlkSTl3QTdNWkxCREtiVDNuNW1PN3pkLWNmRWJYQ1pfV1IxcEUwOFBhN0taenZrNWp6Z3RWUXB0VDRadVJJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "trastorno bipolar",
+          "related_drugs": [
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb23105251ac",
+      "title": "Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo",
+      "published": "2026-12-07T13:41:41+00:00",
+      "sources": [
+        {
+          "name": "consultorsalud",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "trastornos de ansiedad",
+          "related_drugs": [
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamina",
+              "name": "Fluvoxamina",
+              "url": "/drugs/fluvoxamina/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f051f7d64a5e",
       "title": "ANMAT prohibió un lote de fentanilo tras una denuncia en La Pampa - Plan B Noticias",
@@ -48,46 +325,6 @@
       ]
     },
     {
-      "id": "ff1a3e3cf65b",
-      "title": "Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia",
-      "published": "2026-12-07T11:56:16+00:00",
-      "sources": [
-        {
-          "name": "www.adn40.mx",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5f88f12871e6",
       "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
       "published": "2026-12-07T10:26:44+00:00",
@@ -127,6 +364,520 @@
               "slug": "rasagilina",
               "name": "Rasagilina",
               "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89b71a085289",
+      "title": "Antoni Bolinches tiene 79 años y es psicólogo: “El estrés solo es un problema de gestión de tiempo, pero la ansiedad aparece cuando te complicas la vida o estás gestionando un tiempo que no es el que te gustaría vivir” - La Vanguardia",
+      "published": "2026-12-07T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNX1U3dm12VWcxN25seVBvTXlqVll1Q1JkRHpYVFpTTUZsVTQzYW5iQ2Q3V2k0QlppZmZ6S0lOc3RWWVJGVE5ISDdmX3MwelpSWWJzbUtDeUdzMFV1RW9POGNFQnBnNWkxUzg4dUh3ZFVTVzVzX29Vck1ENnd1b1R6SW5TZ0pCWjN1RjRRSmJkYXh5RDkzaGNwUGZUMkFMVWM5VGlSb0huUGlCMGhyV25EVWZzNlRBM193NTdSQXNjOFpoOGIycTVMYlVWVDBDN3FnUEVjREp1RndhNUNtMTBvRkdXMkNOLTJ5WWJGQ2EzOHZpSV9CSjJMS0xoemZXSFJEaUNlY3l0bHRxQdIBjwJBVV95cUxOVlROLVRob19jNDJqcW4ya01jcnhZdXFXZlpfMDVvenNKUm1vUUR5WG54S0s0TVAxZVg2NEpFN0RHaktzVGtsWWw2ZnV1NmMyajdVNHRHWnBFWVF3VmdHNUZ6eUhBV1dJdUNtTzJCSWc1Q204U0R5VVdyQXdySVFaRkhQVXhqNHhsQU9mZXNwTm5fem9DSkFCMEJJRlhQNHZUQlJzdlh0U0tsYlp2UWk5RWdLdHg5VWdiMjh5M1Q2LUVnZDJxUjcwRkczMnVLRVZ2czdTSElvekZJZE5HOXZnZnNBRmcwSndreXBSd1VQMmdJRUlWekk1WnlNeXJzenBFU2tYNkloWXRMZVZEdVpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "852e9f8f6d17",
+      "title": "Qué señales de ansiedad pueden aparecer en jóvenes y cuándo consultar",
+      "published": "2026-12-06T19:51:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0VZOG9MNmlHQXBrU3MzT1VuWmF5Y3d0c3kwZWZxOGZFOGRDSHplTWJ4aERDWVlPaVEwZ0VWMFFid0tyQlI3c2ZCbVpQUXREdXFsY1VxVldQVlRxN0JnMXVjbzAyYThlbXRuUDhGLTRLb2xicldrLVRZWU1uVVZ5ajN3b290RHlOZjhMb1JTMVhjSm1xWEQ3QmpYQVlFY2FkdE9nUjhhWGd0NDROdUkzdUNTVEVfc0tldGZZ0gHWAUFVX3lxTFBZbzdmZ0RuUE40TEV3NmxRckFIQ2tPcXVSSENfbjNweWVGMDlTUkRHMGNSMXlXNTBIbXpGZ3pDV0tJelVSam05dml3UGxzaU5tTHFITHRfNTlvaV9MTnhUQlFaYTB2Z2I5WVdGQ1kyby03ZndvUWNsLTU0b3c2YkNYUXVzSUliVy1RYVlKbWtuTWdIV0xKUjJYbExpU2w3TkVwaVlqYmZ1TFNJbV8yeVFjYkN1dldSLU1xVkpzTl9qWExlM09EWmo3VXFPUC1fczk4ZjVKaWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5454f01e7a66",
+      "title": "Cuatro señales que pueden ocultar ansiedad detrás de la productividad constante",
+      "published": "2026-12-06T18:45:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOVZtTGVoVnFVSzN5ZHhJWGJScl9tRmlHVjBSazZSR3dicEJQUE5IRndBR3hyaXJpdks5MFdxbXhRYjYybTVGNU9qTFNmbXlLbm4yeEVRMWNyWnV6TVdqV0w5cEl2eUI3b1V5Q3Nud1dXTzhFVC10T21lTE5LcEoxZjZIa21qUzhndnp6UnJ3X09vU1Y1NkVpem5qTzhJaTJVSFBWellqZHRUS3hwR0dkNExfTXRGX2hnMmg3ZVFCZFlJN1JCZWF6YdIB4wFBVV95cUxQRl9zU29NSC1YUkY0MEJucTVjZUVnNzlFTVFqM0g1NGgxZHVaSVBSa0FMUGRMaVF2YUlYOUUyNTMzWjNHLUhzcGxYMHE5STUtYmU5VFF0OFAzRzF4RG1kVEtNYzBoNzVUN1p4blhTUnpEMWpoOHAzSFBwVTJTQl9WVXlHMjNjZGVMNWZneXNaLVRNWGhnUENzbzFrYnJhT3dfYUt5TTJ1UFh5dEhpMDhIRzVJSVB5SEdIU19hZENmWkROcWVvM0VxY2JwbUFBNkFnZ2VaY0VqWEswQi1RT1R2d3lCdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "957d99d46000",
+      "title": "Un estudio alerta de la falta de tratamiento psiquiátrico en personas con trastorno bipolar juzgadas en España - El Diario de Madrid",
+      "published": "2026-12-05T16:04:49+00:00",
+      "sources": [
+        {
+          "name": "El Diario de Madrid",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1FjaHB2OU4xeFhNc2NZQlI4a2EwUVloNl9fV1JyZ0pWcUxDeTNoUTBKNndPMTdVMVVWWS1wbkJYeFY0dWpSa0lMRlozZTdydWhDUzltX2JMU2lLYXRhZWtFRjZodG12eWZwbE9LYko0Y3VVMEd4UWRoQlV6UmVYR3poZzU3SXVxNF9lTDI0WkE1cU0zalpIWGV2aFZYaTlHa1BBeGRBUnVMcFgxM2Nuemg5MWliaFY1dmxBcldaODIwV21IaXRpaGNOeXfSAdIBQVVfeXFMUGlPSmFmTWVQTmxFN0tVOW9HVFBveTdxS0IwOW5CRGl6b0FqOTc0MEZtNzY1bEpLdnUzVkxxeWhEZDZoV1dlMWR4SG9RaVpST3NOTjJDblFTT3Frd21vbGZmT2U1NzJNSk9WanMyWDRVWUphNDBrSlhUOUgyWW9HVnVtTm9PNXExWE53MzB3WXhHTVhxSTRFb0ZHcmEwUDBTUmhDTGNRVjB0N2o0VDZhS0RpYzduM2dlcDNlRjZublZhUGtuTS1uaFFoYkh3djhfUDVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "trastorno bipolar",
+          "related_drugs": [
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e77ece93b3e",
+      "title": "Seis de cada diez personas con trastorno bipolar juzgadas en España no estaban en seguimiento psiquiátrico",
+      "published": "2026-12-05T15:12:00+00:00",
+      "sources": [
+        {
+          "name": "Servimedia",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDdWT1VoRUM2X19LYTNRU2pBM2x3Z29xM2xKT2dNNWhHRFFqVnE0ajFyNVVIdXh5ZnNHX1g0eHczYjJDUjhhell4a09VR29fUnM3RTh3LTVtaDlPd2VMMU5GWWdIUEs2QV9TSTUxU3Z1ODBqTXd1NWljUnk1Y0NnTDFURExsMzdlQ3NLbnBhNWducEFXWG43SDNQSjF2MGY0OXVmWVV5aHV4UHY5WThjczg2anIzb09ZN2V5YTJWTW1Ia2RremMwVG5wQkdZaE42T3BCZ0V3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "trastorno bipolar",
+          "related_drugs": [
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "114a641a7fab",
+      "title": "Trastorno de ansiedad - TV Azteca",
+      "published": "2026-12-05T14:04:48+00:00",
+      "sources": [
+        {
+          "name": "TV Azteca",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "trastorno de ansiedad",
+          "related_drugs": [
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamina",
+              "name": "Fluvoxamina",
+              "url": "/drugs/fluvoxamina/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a7fa4587277",
+      "title": "Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad.",
+      "published": "2026-12-04T07:14:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ff26831616a",
+      "title": "Joven fue operada de un tumor que tenía pelo, dientes y ojo: qué es el teratoma y cómo se desarrolla",
+      "published": "2026-12-02T22:04:42+00:00",
+      "sources": [
+        {
+          "name": "Teletrece",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkJteURUdzk3bUh6dmZTbjFObkVWSDVjX2t2UG5uWXc2Nmo5SHlURnFqeDJ3NzVfOEFBTGVlQkI0RlBib0hWSGlvdmM3S1MxOUV3a3JuZ0N1NHdJazJNZWk3WkgwVUNtRVhHRThEREd0OU12NkNaQnJwNTJLekRKbkVqU0lUSDRCckVHRUN3cEs1cHd6TklfOEdrVTJoVk5jbFRvRUVNM1lsWFNodS1kbm9MMzQ1SmxCTk1oWENlaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "042a2513f56e",
+      "title": "\"Es más frecuente entre los 20 y 40 años\": el desconocido tumor que puede tener pelo y dientes",
+      "published": "2026-12-02T15:26:00+00:00",
+      "sources": [
+        {
+          "name": "24horas",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDlwMjhDVEVkMU9zcl96N3NUZW5FN1hWMnFpUXBjOWE2ZXhCYklEQWNJYnF4Z1pxQVRUYUxGbjVBTk5XSVVNVGY1MnpTRGNRdlhTeTlMVUxORmZPWHNrUmxNUHZibGZRV1lKNEdoZFpwOUpPUHJ3emZUdk1la2hta3JNckYtcVUxVDI4d1JKeVUxbk3SAZgBQVVfeXFMT25BQVBoa0dwaVE4NDdWR3VPdUo4alpoT2E2U3EyZUZHOUgtRTcwbnlnTFMxTU40akJTdG5GSDh0YzRabmNCY0RRVHpfM3hQVkwzc05TMHJaR1NiTkpVTTFHblFNdnJXeHc5VXR4bE9VWERDN0dOUDJwTVNFUkRLYlV1Nkd0LWVIUTQ0Y0k0bkFvTmNMcHdCSUc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e928f645d847",
+      "title": "Antonio de Dios, psicólogo: “La ansiedad también tiene una parte física y puede aparecer junto con molestias digestivas como hinchazón o dolor de barriga”",
+      "published": "2026-12-02T11:22:05+00:00",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTEJTOUFCbjVKNVBDZUtQSU82QVUzeU05b0trOVJ5a3JmZDRFclZWRTFpNHUzWld5RzJDZTUwczVVVFlfX2NUVkNmSjlRTnBjcW4wLW9hV2U4UVBtOWNCaGFRckxRT3ZZMlp3M1RoVTdvX1VJLU1lWmxxNzlSanVVdXAycmlrZE5Cbmo0ZmNBQnF0NEF6WEF3NXg4MDJjZTJDdkxQRkJEWlMyQXljeGFkQTdWUVV5cnRFR2VPTHpKQmlxa2lJcGRzcGtxVUNQaE0xb0NMaDRGRVF0ZTVidDN0S2pLbTYzSUFyNUo5b3BQSGVJVjhUZWg2ckszTEZTNzJ5QlNzVDBua0U3Zm1rMkI4NmJjcGktOVZyLXlCTWRxOVhzUFI2YkhxWXpBaDTSAbICQVVfeXFMTklEdkh4SlVKVUU2MkJzUjhKY2hFLXM3MUtrYlg0LWFUTHBwUC1NN01QekNkcUE0eWRGUFVkYzhlWkJoZUIzSGdxcm80WGVTcjBEQThFR1JYY19nMUQtZlRsR25ueEp6eF91VGppWmVNbGlhZ3hwcEdVZXVIWVNoVGhSbjdxVEMwd2Nxal9ZSHVoc3lyc2tqZGFRR2doSC1fU0tJNlNjWUtJZm5aUUROLWRJUGZyQWpNLWxNalVxV1ZPUjZQdjFPNEQyV0ZOSkhSM2JLSGw4bUtfdW9ScTY2QWt6MkJRTUJ0dkpJMXo5RXZHeGNIRnBveTV4X0d3UnZ6T204a0ZPUDN5dTA3c0xwWFVMWU5vY1NuNk1hTnVld2RiT3ZJTWRSaXdLV3pqQjFmakRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28af237f51f4",
+      "title": "La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse.",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc124b68b100",
+      "title": "Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - Portal Red Salud",
+      "published": "2026-12-02T02:22:18+00:00",
+      "sources": [
+        {
+          "name": "Portal Red Salud",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "trastorno de ansiedad",
+          "related_drugs": [
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamina",
+              "name": "Fluvoxamina",
+              "url": "/drugs/fluvoxamina/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "745d7180352b",
+      "title": "Ansiedad en la adultez: experto advierte sobre señales que suelen confundirse con estrés - Diario Tiempo21",
+      "published": "2026-12-01T23:59:50+00:00",
+      "sources": [
+        {
+          "name": "Diario Tiempo21",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTFJWjJwTDZLczFrZl9vMmtWQkVLSm9vZjhGdnRONHVSNzlEcHcwNF9ITjIzYk05S0hCWVZxb2hJTl9fdTRjc1YxRU9oMXBHRmNQX0RVZnRLOHdleFdjOHRGbnBvTm1wa1VUdGRMZmJDUE9YX0l5OHhrdnZ6M0J2c0FIRUYzSUZJckpUWlRLSy0zUDA0T202VTZYMHU3X2dISGRJRW05OFF4RVZHV0NXY05n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad0b5d275317",
+      "title": "La ansiedad no siempre llega con una gran crisis: seis síntomas de que algo va mal según los expertos",
+      "published": "2026-12-01T21:24:04+00:00",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHJ5a1Fib3U1X3M3aTdUNjFUc3FUZ1NDazd5bkE2bk9GeW5KTEt6V2dESHNtSmNhR3BkN3F6NEJNeU52c3V5emhhQmRMM215MXI5WVV0aWJoV1hWLXhRdkxlb3hTd2FHcEk1U0QydFZMa29VU1ppcEJzZkRYOHp5RWdPdnpsbjJYcU85eFJlcUFhak40dGxFdFRjZUtmOEFuR0tDaUpvcnRSSlp3TEZTOHNrdFBlZXBMQ3FBYWFR0gHDAUFVX3lxTE55NERSWmw3SldoY0Rlclk5OXM0c3QxUHFVaktjcWFEU0RnVlFlTWs5amd6N09aVV9FLXpfUW1id25xbWFqUDFIMEk5S3hreWVtUjMxZV9WX1ViN01EaHRBM3pRcVdHS0EzaVRleTV1S0hsQlI0bW1senFjQUU2OFg3ZlpPWDk0UWxIT19SRnBjRG55Smh3RnJkUmxlMmZTSE9TenhsSHZRd0NWem9sMEpZeFU4dFotZm1QZ24yT1NjMS1FTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8595e3d0370",
+      "title": "\"Tengo esquizofrenia y sigo conduciendo\". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet",
+      "published": "2026-12-01T12:32:20+00:00",
+      "sources": [
+        {
+          "name": "Motorpasión",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11822142c525",
+      "title": "Salud Mental: \"Más que epidémico, el fenómeno de la ansiedad hoy es endémico\" - Alvear Ya",
+      "published": "2026-12-01T10:43:55+00:00",
+      "sources": [
+        {
+          "name": "Alvear Ya",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOczR5V3MxOEJlbWN4S3BkWDRvbXhTMmlqdnhnU0ZwU1RnYTN5eGNjR01aU25qSUF6VllKWTltbkNkYTJLTW5naUtSVkMxc05hMjVyM1lwYWlzanZYYTljSktUVnpkUHhGMnhSSmJkWjZTcG5RU1RSMk5QMlhfTWxXaUplYWM3MFAtcWFvdWE3Z2xKUnBTWWlNbk9odFA1RF9lXzN6UmFiWTBXd1gxeGFyX25xMDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff1a3e3cf65b",
+      "title": "Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia",
+      "published": "2026-12-07T11:56:16+00:00",
+      "sources": [
+        {
+          "name": "www.adn40.mx",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
             }
           ]
         }
@@ -9505,31 +10256,6 @@
               "slug": "thioridazine",
               "name": "Thioridazine",
               "url": "/drugs/thioridazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e928f645d847",
-      "title": "Antonio de Dios, psicólogo: “La ansiedad también tiene una parte física y puede aparecer junto con molestias digestivas como hinchazón o dolor de barriga”",
-      "published": "2026-12-02T11:22:05+00:00",
-      "sources": [
-        {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTEJTOUFCbjVKNVBDZUtQSU82QVUzeU05b0trOVJ5a3JmZDRFclZWRTFpNHUzWld5RzJDZTUwczVVVFlfX2NUVkNmSjlRTnBjcW4wLW9hV2U4UVBtOWNCaGFRckxRT3ZZMlp3M1RoVTdvX1VJLU1lWmxxNzlSanVVdXAycmlrZE5Cbmo0ZmNBQnF0NEF6WEF3NXg4MDJjZTJDdkxQRkJEWlMyQXljeGFkQTdWUVV5cnRFR2VPTHpKQmlxa2lJcGRzcGtxVUNQaE0xb0NMaDRGRVF0ZTVidDN0S2pLbTYzSUFyNUo5b3BQSGVJVjhUZWg2ckszTEZTNzJ5QlNzVDBua0U3Zm1rMkI4NmJjcGktOVZyLXlCTWRxOVhzUFI2YkhxWXpBaDTSAbICQVVfeXFMTklEdkh4SlVKVUU2MkJzUjhKY2hFLXM3MUtrYlg0LWFUTHBwUC1NN01QekNkcUE0eWRGUFVkYzhlWkJoZUIzSGdxcm80WGVTcjBEQThFR1JYY19nMUQtZlRsR25ueEp6eF91VGppWmVNbGlhZ3hwcEdVZXVIWVNoVGhSbjdxVEMwd2Nxal9ZSHVoc3lyc2tqZGFRR2doSC1fU0tJNlNjWUtJZm5aUUROLWRJUGZyQWpNLWxNalVxV1ZPUjZQdjFPNEQyV0ZOSkhSM2JLSGw4bUtfdW9ScTY2QWt6MkJRTUJ0dkpJMXo5RXZHeGNIRnBveTV4X0d3UnZ6T204a0ZPUDN5dTA3c0xwWFVMWU5vY1NuNk1hTnVld2RiT3ZJTWRSaXdLV3pqQjFmakRR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
             }
           ]
         }

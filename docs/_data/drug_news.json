@@ -263,12 +263,12 @@
     {
       "url": "/news/carbamazepina/",
       "title": "Noticias sobre Carbamazepina",
-      "count": 32
+      "count": 40
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 32
+      "count": 40
     }
   ],
   "/drugs/carboximetilcisteína/": [
@@ -388,12 +388,12 @@
     {
       "url": "/news/clobetasol/",
       "title": "Noticias sobre Clobetasol",
-      "count": 32
+      "count": 40
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 32
+      "count": 40
     }
   ],
   "/drugs/clobetasone/": [
@@ -412,12 +412,17 @@
     {
       "url": "/news/clomipramina/",
       "title": "Noticias sobre Clomipramina",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 17
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -696,17 +701,22 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Noticias sobre Flunitrazepam",
-      "count": 31
+      "count": 42
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 22
+      "count": 33
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -730,7 +740,12 @@
     {
       "url": "/news/fluvoxamina/",
       "title": "Noticias sobre Fluvoxamina",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -1154,12 +1169,12 @@
     {
       "url": "/news/orfenadrina/",
       "title": "Noticias sobre Orfenadrina",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/orlistat/": [
@@ -1178,12 +1193,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Noticias sobre Oxazepam",
-      "count": 22
+      "count": 33
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 22
+      "count": 33
     }
   ],
   "/drugs/oxcarbazepina/": [
@@ -1250,7 +1265,7 @@
     {
       "url": "/news/pramipexol/",
       "title": "Noticias sobre Pramipexol",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1260,7 +1275,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/prasugrel/": [
@@ -1363,7 +1378,7 @@
     {
       "url": "/news/ropinirol/",
       "title": "Noticias sobre Ropinirol",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1373,14 +1388,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/rotigotina/": [
     {
       "url": "/news/rotigotina/",
       "title": "Noticias sobre Rotigotina",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1390,7 +1405,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/salbutamol/": [
@@ -1409,12 +1424,12 @@
     {
       "url": "/news/selegilina/",
       "title": "Noticias sobre Selegilina",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/sotalol/": [
@@ -1462,7 +1477,7 @@
     {
       "url": "/news/thioridazine/",
       "title": "Noticias sobre Thioridazine",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1472,7 +1487,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Noticias sobre trastorno bipolar (bipolar disorder)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/ticagrelor/": [

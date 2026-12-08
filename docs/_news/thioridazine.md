@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thioridazine. 10 indicaciones predichas."
 permalink: /news/thioridazine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Thioridazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thioridazine?">
-<strong>Thioridazine</strong> tiene actualmente <strong>22 noticias</strong> y 10 indicaciones predichas.
+<strong>Thioridazine</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 <p><a href="{{ '/drugs/thioridazine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (26)
+
+### [Un estudio alerta de la posible relación entre la creatina y el trastorno bipolar - Crónica Balear](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2l2LWxsZk53cHoteWFXak9NaHFySjdQZE8wTmNCMGRmZjEzT1U4MGlkWTRUR3lKTUJhRWhxdUJ5VmhPb3hzc3BzWlc3ZklpMUN0TVhmRmxOc0dQQ1FkS0Q1NEhIR2JxV3ltcW9YQkc3UmlILXhxMUUtSVVkdjhJQ1paOXB2bjJNVmxZenB4RjBPdVBxMW9Dc05sSklUcWx6WGtsZ2dHVFRwOGlHYTBGSzlHb0xQRzhOV0ctYTliRDFwc3pIem9kUF9UQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2l2LWxsZk53cHoteWFXak9NaHFySjdQZE8wTmNCMGRmZjEzT1U4MGlkWTRUR3lKTUJhRWhxdUJ5VmhPb3hzc3BzWlc3ZklpMUN0TVhmRmxOc0dQQ1FkS0Q1NEhIR2JxV3ltcW9YQkc3UmlILXhxMUUtSVVkdjhJQ1paOXB2bjJNVmxZenB4RjBPdVBxMW9Dc05sSklUcWx6WGtsZ2dHVFRwOGlHYTBGSzlHb0xQRzhOV0ctYTliRDFwc3pIem9kUF9UQQ?oc=5)
+
+---
+
+### [La creatina, bajo la lupa por su posible relación con los episodios maníacos del trastorno bipolar - La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE45VDNoT2xWUXhOMzRfSEtqYlpSRUxPRXJCQUpsNEsxZEpiOExuUTd0UkVDcmNNcEI1Q21YVUpHaU1fNncySExxMmdrUE5IcGJidkhSbWJrXzVDVmlXcU9DVzdvWGVfTkFCTVFncDZ1R1RVemwwTXBOcHNQOG5od3R6WTA2T0xSdHJ2dmNVdzV2QXZlVlcyUF9GQjFWaFNmUlFmYzBJakRFTUg4Y3lma3VYTWY3aHU5YzV2V1JsajRwVTZRUGIwMzU3a3FqTVZDV0Fub3RLUdIB6wFBVV95cUxQSzhHOHpQWFhsc3QyVFBJWllXUjZuVmR3WURpUFFJd2RDQ05HanZCZ1dUQ1R3WWpXRDJIcE9TQVJ2MFFtbXBBZEhjVU82SE9WMnZlSkxXclM3bWhYN0JBVndLeDJ6WHlyT3RQWkZJNjVrV1AwUEt1OFVuS0RmLXpUNFFYTkZrUy16WUI0RTZPeDA4dmo4VEtWNnVYcUJjclJHc2YwUFhVbWVMbkRiRmlkSTl3QTdNWkxCREtiVDNuNW1PN3pkLWNmRWJYQ1pfV1IxcEUwOFBhN0taenZrNWp6Z3RWUXB0VDRadVJJ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE45VDNoT2xWUXhOMzRfSEtqYlpSRUxPRXJCQUpsNEsxZEpiOExuUTd0UkVDcmNNcEI1Q21YVUpHaU1fNncySExxMmdrUE5IcGJidkhSbWJrXzVDVmlXcU9DVzdvWGVfTkFCTVFncDZ1R1RVemwwTXBOcHNQOG5od3R6WTA2T0xSdHJ2dmNVdzV2QXZlVlcyUF9GQjFWaFNmUlFmYzBJakRFTUg4Y3lma3VYTWY3aHU5YzV2V1JsajRwVTZRUGIwMzU3a3FqTVZDV0Fub3RLUdIB6wFBVV95cUxQSzhHOHpQWFhsc3QyVFBJWllXUjZuVmR3WURpUFFJd2RDQ05HanZCZ1dUQ1R3WWpXRDJIcE9TQVJ2MFFtbXBBZEhjVU82SE9WMnZlSkxXclM3bWhYN0JBVndLeDJ6WHlyT3RQWkZJNjVrV1AwUEt1OFVuS0RmLXpUNFFYTkZrUy16WUI0RTZPeDA4dmo4VEtWNnVYcUJjclJHc2YwUFhVbWVMbkRiRmlkSTl3QTdNWkxCREtiVDNuNW1PN3pkLWNmRWJYQ1pfV1IxcEUwOFBhN0taenZrNWp6Z3RWUXB0VDRadVJJ?oc=5)
+
+---
+
+### [Un estudio alerta de la falta de tratamiento psiquiátrico en personas con trastorno bipolar juzgadas en España - El Diario de Madrid](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1FjaHB2OU4xeFhNc2NZQlI4a2EwUVloNl9fV1JyZ0pWcUxDeTNoUTBKNndPMTdVMVVWWS1wbkJYeFY0dWpSa0lMRlozZTdydWhDUzltX2JMU2lLYXRhZWtFRjZodG12eWZwbE9LYko0Y3VVMEd4UWRoQlV6UmVYR3poZzU3SXVxNF9lTDI0WkE1cU0zalpIWGV2aFZYaTlHa1BBeGRBUnVMcFgxM2Nuemg5MWliaFY1dmxBcldaODIwV21IaXRpaGNOeXfSAdIBQVVfeXFMUGlPSmFmTWVQTmxFN0tVOW9HVFBveTdxS0IwOW5CRGl6b0FqOTc0MEZtNzY1bEpLdnUzVkxxeWhEZDZoV1dlMWR4SG9RaVpST3NOTjJDblFTT3Frd21vbGZmT2U1NzJNSk9WanMyWDRVWUphNDBrSlhUOUgyWW9HVnVtTm9PNXExWE53MzB3WXhHTVhxSTRFb0ZHcmEwUDBTUmhDTGNRVjB0N2o0VDZhS0RpYzduM2dlcDNlRjZublZhUGtuTS1uaFFoYkh3djhfUDVR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [El Diario de Madrid](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1FjaHB2OU4xeFhNc2NZQlI4a2EwUVloNl9fV1JyZ0pWcUxDeTNoUTBKNndPMTdVMVVWWS1wbkJYeFY0dWpSa0lMRlozZTdydWhDUzltX2JMU2lLYXRhZWtFRjZodG12eWZwbE9LYko0Y3VVMEd4UWRoQlV6UmVYR3poZzU3SXVxNF9lTDI0WkE1cU0zalpIWGV2aFZYaTlHa1BBeGRBUnVMcFgxM2Nuemg5MWliaFY1dmxBcldaODIwV21IaXRpaGNOeXfSAdIBQVVfeXFMUGlPSmFmTWVQTmxFN0tVOW9HVFBveTdxS0IwOW5CRGl6b0FqOTc0MEZtNzY1bEpLdnUzVkxxeWhEZDZoV1dlMWR4SG9RaVpST3NOTjJDblFTT3Frd21vbGZmT2U1NzJNSk9WanMyWDRVWUphNDBrSlhUOUgyWW9HVnVtTm9PNXExWE53MzB3WXhHTVhxSTRFb0ZHcmEwUDBTUmhDTGNRVjB0N2o0VDZhS0RpYzduM2dlcDNlRjZublZhUGtuTS1uaFFoYkh3djhfUDVR?oc=5)
+
+---
+
+### [Seis de cada diez personas con trastorno bipolar juzgadas en España no estaban en seguimiento psiquiátrico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDdWT1VoRUM2X19LYTNRU2pBM2x3Z29xM2xKT2dNNWhHRFFqVnE0ajFyNVVIdXh5ZnNHX1g0eHczYjJDUjhhell4a09VR29fUnM3RTh3LTVtaDlPd2VMMU5GWWdIUEs2QV9TSTUxU3Z1ODBqTXd1NWljUnk1Y0NnTDFURExsMzdlQ3NLbnBhNWducEFXWG43SDNQSjF2MGY0OXVmWVV5aHV4UHY5WThjczg2anIzb09ZN2V5YTJWTW1Ia2RremMwVG5wQkdZaE42T3BCZ0V3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Servimedia](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDdWT1VoRUM2X19LYTNRU2pBM2x3Z29xM2xKT2dNNWhHRFFqVnE0ajFyNVVIdXh5ZnNHX1g0eHczYjJDUjhhell4a09VR29fUnM3RTh3LTVtaDlPd2VMMU5GWWdIUEs2QV9TSTUxU3Z1ODBqTXd1NWljUnk1Y0NnTDFURExsMzdlQ3NLbnBhNWducEFXWG43SDNQSjF2MGY0OXVmWVV5aHV4UHY5WThjczg2anIzb09ZN2V5YTJWTW1Ia2RremMwVG5wQkdZaE42T3BCZ0V3?oc=5)
+
+---
 
 ### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 
