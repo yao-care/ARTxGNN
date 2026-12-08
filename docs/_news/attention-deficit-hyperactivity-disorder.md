@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 17 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 18 noticias, 11 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>17 noticias</strong> y 11 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>18 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Día Internacional del TDAH: historia, origen y objetivos de la efeméride](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
+
+2026-12-07
+
+Fuente: [Saludiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
+
+---
 
 ### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 

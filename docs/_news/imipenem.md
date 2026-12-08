@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <li>esclerodermia difusa (diffuse scleroderma)</li>
 <li>paratyphoid fever</li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonela</span></li>
-<li>sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li>rinosinusitis crónica (chronic rhinosinusitis)</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 fiebre tifoidea</span></li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
 
 ### [Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
 
@@ -70,6 +70,16 @@ Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM
 <span class="news-basis">Relación: “fiebre tifoidea” → indicación predicha «typhoid fever» (L5)</span>
 
 Fuente: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
+
+---
+
+### [Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Biperideno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Biperideno?">
-<strong>Biperideno</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
+<strong>Biperideno</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 <p><a href="{{ '/drugs/biperideno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
 
 ### [ANMAT prohibió un lote de fentanilo tras una denuncia en La Pampa - Plan B Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0hSX09udUswUEZfU25Xclk5UGtDSDBjVThReWRnM3l5dW1udUFfM0MtS1c3SmdfM3l6akNNUU1XT3RBUnM3SlRFY2JNQ2tIb1NrN2ZyaGVmRVFmaWhBLTFaeXRnbXNRVUFqb0xOQmktVkMwUUYxdmRrelU1WDRsRTBGQ2ZNZ1Q4dlZ6djI2MWxLVTczZU50bE9PdndyVzB3c2J2TVlZaGdJVDRXZ0owWGcyOFlLRUlIUmdUdQ?oc=5)
 
@@ -61,6 +61,16 @@ Fuente: [Plan B Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxQN
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
+
+---
+
+### [Día Internacional del TDAH: historia, origen y objetivos de la efeméride](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Saludiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (19)
+
+### [VIH y SIDA en Mar del Plata: una foto epidemiológica incompleta - Qué digital](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXpjWHptV25SQURCS1hXQ3pJd1FDTExoWE5ZZ1hiSDRWdDYzVDRGd0xkX2F0ZTRSRFVuWDNlRlQyc2dPYVNFVmxsNDhfZzVtYzZUdjRkLUM3LVZUcktHVko1dEU1RVdFOU9hMEhMbl9abVVvVVRDenNKWkRyS0ZDTlhNdjE1cXhkQU9Ob2JNeFVHOXBaZWQxZWNweVpTckHSAaQBQVVfeXFMUFZvZjcwbExlTzIzd21RRDZVZUFoVVJRajRWV05PcnV1TGU1YVVmOEZpaUVLeTFDVE5laVYzdVNzZzJWZWx1NkNkRmI5dVd4UjlBRmY0WVMxOWNxRDd1aG1PUVVheGtBLXN1WVA5UGNLekZ5VEhhUy1jTHVVOFZOdUdyYldxWlc5U3F4SlRQNVM0eDBiY1JLTHhlbXJBLU5LQUs4WGw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Qué digital](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXpjWHptV25SQURCS1hXQ3pJd1FDTExoWE5ZZ1hiSDRWdDYzVDRGd0xkX2F0ZTRSRFVuWDNlRlQyc2dPYVNFVmxsNDhfZzVtYzZUdjRkLUM3LVZUcktHVko1dEU1RVdFOU9hMEhMbl9abVVvVVRDenNKWkRyS0ZDTlhNdjE1cXhkQU9Ob2JNeFVHOXBaZWQxZWNweVpTckHSAaQBQVVfeXFMUFZvZjcwbExlTzIzd21RRDZVZUFoVVJRajRWV05PcnV1TGU1YVVmOEZpaUVLeTFDVE5laVYzdVNzZzJWZWx1NkNkRmI5dVd4UjlBRmY0WVMxOWNxRDd1aG1PUVVheGtBLXN1WVA5UGNLekZ5VEhhUy1jTHVVOFZOdUdyYldxWlc5U3F4SlRQNVM0eDBiY1JLTHhlbXJBLU5LQUs4WGw?oc=5)
+
+---
+
+### [La UPA Nº 2 realizó actividades de prevención y promoción por el Día Mundial del VIH-Sida - El Liberal](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWE5NnlZbnh6a01LaFpkcFNGTnF6cklXbWhHamlkblluNDJjMXZWN3pZWnM5UGwzWVpvQUp4S0t0V21EeHlqVVliQmJQc0tOZXlJU3NwYUJMaUNxMUQzcXpqTlFOUXNKZFBjd05jdGp2U3gxUFN4bUU3UnZjYVdRYW15ajVUU1ZNeXBkd0dqaVMxeHp5RXBnS0dHbmxOak5YN3Z1a1ZTZHF0bTR2cHVZVmxRR3JmeVNXU1lZSEhfMUppVUpWaHFWeUFYLUxzbFBnVW9v0gHcAUFVX3lxTE9sNkRmRDlSS2p1dTdvMWY3S3lvbnpVUHI2MUxmV1NUblczVmR1cXgxVzM2NDBIYWdoOHhzSFlIZHV0aU1kSEVJaGlUQ3p2MV9la0pzLVA1dDlULUpFS3djVEptWGI3enpNTWU4Vk5QMmFmMEZYWl80Qk95aURUbmtQUHVEd1Fyc3ZFX2FXbE5DTDF3dF9wWEsxNjhYcWFUaVotWE1uRHdLQzZzTVp4bXl4MUd3Njd1LUVGU1ZVVzlseXRtS1pPOTg5UGk1TEczajZJcXRVTFUwOUpSZGw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [El Liberal](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWE5NnlZbnh6a01LaFpkcFNGTnF6cklXbWhHamlkblluNDJjMXZWN3pZWnM5UGwzWVpvQUp4S0t0V21EeHlqVVliQmJQc0tOZXlJU3NwYUJMaUNxMUQzcXpqTlFOUXNKZFBjd05jdGp2U3gxUFN4bUU3UnZjYVdRYW15ajVUU1ZNeXBkd0dqaVMxeHp5RXBnS0dHbmxOak5YN3Z1a1ZTZHF0bTR2cHVZVmxRR3JmeVNXU1lZSEhfMUppVUpWaHFWeUFYLUxzbFBnVW9v0gHcAUFVX3lxTE9sNkRmRDlSS2p1dTdvMWY3S3lvbnpVUHI2MUxmV1NUblczVmR1cXgxVzM2NDBIYWdoOHhzSFlIZHV0aU1kSEVJaGlUQ3p2MV9la0pzLVA1dDlULUpFS3djVEptWGI3enpNTWU4Vk5QMmFmMEZYWl80Qk95aURUbmtQUHVEd1Fyc3ZFX2FXbE5DTDF3dF9wWEsxNjhYcWFUaVotWE1uRHdLQzZzTVp4bXl4MUd3Njd1LUVGU1ZVVzlseXRtS1pPOTg5UGk1TEczajZJcXRVTFUwOUpSZGw?oc=5)
+
+---
+
+### [VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Publimetro](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
+
+---
+
+### [SIDA: de la muerte a la vida - El Obrero](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [El Obrero](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5)
+
+---
+
+### [Archivan la investigación a Bolsonaro por asociar la vacuna contra la covid con el sida](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3V0SFVLMUVVSlRZT0RTSFA3My0wN0V0UVlPRjhRQUg3c2RHblM1WklaRy0tS1VFcVV2d05qSVNQNmNmcHJNdGJaUERHdEY3RTZBQko5LW5zQkFyajRMQWdkanpHek1Yd1FJaVFjV0hCUnlxUEE2TDlHRjJELUkya1dlMXU2VVVFR2Etc3RycDRLNkZEN3J1Q0U2SG54ZVBkXzFCSlFVTlZwSTRnbzhLWkFaSjJ5aGhrU1htU0Q3Y2VOWFlxZS1rem44LWhPaEtXa0VVOENYONIB8gFBVV95cUxPN1I3RXdHNjlHY19hbUZOcmFwTkozdUNQOXhoRUJ2U2FwcEVOaUQ4N0tRRDdJM2hNdm0zSWljNTM3VlYzTG85dWNWb1B3eVlTdWRrRHZoRkdBcnFtOXVnOGxDb19yZmRxU0NxV3E4OU9SREZJVkc5YTl4ckt4dHJkdGdqcFlyemJ4eExNMW5od2l6Nk5KZmlyYWJPVXFLT0R6d3VZQ0pkU1F5ZzlRNnd3aE0xc2I4QXd4bUxLNGV2Mld0aXAycnBRbGR6cHZmdDU0SzVCdWJ1ZUtJQkRkY2RzeU00d01wWGRaS0hhMkZFY0o4Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3V0SFVLMUVVSlRZT0RTSFA3My0wN0V0UVlPRjhRQUg3c2RHblM1WklaRy0tS1VFcVV2d05qSVNQNmNmcHJNdGJaUERHdEY3RTZBQko5LW5zQkFyajRMQWdkanpHek1Yd1FJaVFjV0hCUnlxUEE2TDlHRjJELUkya1dlMXU2VVVFR2Etc3RycDRLNkZEN3J1Q0U2SG54ZVBkXzFCSlFVTlZwSTRnbzhLWkFaSjJ5aGhrU1htU0Q3Y2VOWFlxZS1rem44LWhPaEtXa0VVOENYONIB8gFBVV95cUxPN1I3RXdHNjlHY19hbUZOcmFwTkozdUNQOXhoRUJ2U2FwcEVOaUQ4N0tRRDdJM2hNdm0zSWljNTM3VlYzTG85dWNWb1B3eVlTdWRrRHZoRkdBcnFtOXVnOGxDb19yZmRxU0NxV3E4OU9SREZJVkc5YTl4ckt4dHJkdGdqcFlyemJ4eExNMW5od2l6Nk5KZmlyYWJPVXFLT0R6d3VZQ0pkU1F5ZzlRNnd3aE0xc2I4QXd4bUxLNGV2Mld0aXAycnBRbGR6cHZmdDU0SzVCdWJ1ZUtJQkRkY2RzeU00d01wWGRaS0hhMkZFY0o4Zw?oc=5)
+
+---
 
 ### [➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
 
@@ -131,6 +181,16 @@ Fuente: [Campana Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxP
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Médicos Sin Fronteras Argentina](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMDJRMG9zUDRUS0RGNW9ybFFEU3d1cS1leHNWV3F5Vk51ZHRib0xPRy0wYnBlcVVtZ2ZfOVV0MjRoalpnaHlKTzlmdHdhaEFNZUZHQU4teU1qdHhjMDIwSWhteEpOTEM1MFVPVFFzVnJTcnFfclVDVndmZy1lYVJRQWxrQkpJMmotWERWLVdfVlpqT3p6Ynp6Zk9ZdXdPQml5UzVHQTJLR3MzLVFnV01IY0prMVBfQ2pMM2RVUHkzTDh3dUxHZ2VuRnRpWXc4YkxVZFE2R29tWkxYQTdF?oc=5)
+
+---
+
+### [01 de diciembre, Día Mundial de la Lucha Contra el Sida · ENfoque - Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
+
+2026-12-01 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
 
 ---
 

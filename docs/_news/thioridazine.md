@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thioridazine?">
-<strong>Thioridazine</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
+<strong>Thioridazine</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 <p><a href="{{ '/drugs/thioridazine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
 
 ### [Un estudio alerta de la posible relación entre la creatina y el trastorno bipolar - Crónica Balear](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2l2LWxsZk53cHoteWFXak9NaHFySjdQZE8wTmNCMGRmZjEzT1U4MGlkWTRUR3lKTUJhRWhxdUJ5VmhPb3hzc3BzWlc3ZklpMUN0TVhmRmxOc0dQQ1FkS0Q1NEhIR2JxV3ltcW9YQkc3UmlILXhxMUUtSVVkdjhJQ1paOXB2bjJNVmxZenB4RjBPdVBxMW9Dc05sSklUcWx6WGtsZ2dHVFRwOGlHYTBGSzlHb0xQRzhOV0ctYTliRDFwc3pIem9kUF9UQQ?oc=5)
 
@@ -61,6 +61,16 @@ Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM
 <span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE45VDNoT2xWUXhOMzRfSEtqYlpSRUxPRXJCQUpsNEsxZEpiOExuUTd0UkVDcmNNcEI1Q21YVUpHaU1fNncySExxMmdrUE5IcGJidkhSbWJrXzVDVmlXcU9DVzdvWGVfTkFCTVFncDZ1R1RVemwwTXBOcHNQOG5od3R6WTA2T0xSdHJ2dmNVdzV2QXZlVlcyUF9GQjFWaFNmUlFmYzBJakRFTUg4Y3lma3VYTWY3aHU5YzV2V1JsajRwVTZRUGIwMzU3a3FqTVZDV0Fub3RLUdIB6wFBVV95cUxQSzhHOHpQWFhsc3QyVFBJWllXUjZuVmR3WURpUFFJd2RDQ05HanZCZ1dUQ1R3WWpXRDJIcE9TQVJ2MFFtbXBBZEhjVU82SE9WMnZlSkxXclM3bWhYN0JBVndLeDJ6WHlyT3RQWkZJNjVrV1AwUEt1OFVuS0RmLXpUNFFYTkZrUy16WUI0RTZPeDA4dmo4VEtWNnVYcUJjclJHc2YwUFhVbWVMbkRiRmlkSTl3QTdNWkxCREtiVDNuNW1PN3pkLWNmRWJYQ1pfV1IxcEUwOFBhN0taenZrNWp6Z3RWUXB0VDRadVJJ?oc=5)
+
+---
+
+### [Día Internacional del TDAH: historia, origen y objetivos de la efeméride](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Saludiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
 
 ---
 
