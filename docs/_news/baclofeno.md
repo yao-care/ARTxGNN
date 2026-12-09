@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofeno?">
-<strong>Baclofeno</strong> tiene actualmente <strong>29 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofeno</strong> tiene actualmente <strong>31 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <p><a href="{{ '/drugs/baclofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (31)
+
+### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
+
+---
 
 ### [Médicos británicos comparan peligros de redes sociales en los jóvenes con los del tabaquismo - Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
 
@@ -43,6 +53,16 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
 
 Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
+
+---
+
+### [Las familias con TDAH reclaman más profesionales y recursos terapéuticos en Segovia - El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
 
 ---
 

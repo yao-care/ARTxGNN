@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxazepam?">
-<strong>Oxazepam</strong> tiene actualmente <strong>38 noticias</strong> y 1 indicaciones predichas.
+<strong>Oxazepam</strong> tiene actualmente <strong>39 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Oxazepam con las úl
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
+
+### [Según la psicología, las personas que siguen rituales inofensivos en su rutina suelen tener más ansiedad de la que creen - Radio Mitre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1lRdG5lTXRvYnpfUnFBSE90bDF6VnFZZ1pTQ2ZQSXJfVWQ3dk95RlpBRFpaRW0xSnE2eUFxa2ZRTFZ3Vnk0YnJJNU9fTlU0ZF9mYkw1S2hXVFloc0VXRkFVWVZJX1dlRFV6OWMtWEdNWTRBNUxVcmFabUh4am12bDJVc0Z1WktqN1MwWUxaWi1FTzR5Si1rd0t0YmQ0UWhLMFJ3TkFfUmYxUXptNjBBUkVsVTU0LXRrZUNJUHZNaTNvSmJNYVQ5cS1pSnh6ME9qYUpKdnViZEc2N29UVEp2YllOUl9wdXdXZlVhbjZ3UTlUVFd3OWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1lRdG5lTXRvYnpfUnFBSE90bDF6VnFZZ1pTQ2ZQSXJfVWQ3dk95RlpBRFpaRW0xSnE2eUFxa2ZRTFZ3Vnk0YnJJNU9fTlU0ZF9mYkw1S2hXVFloc0VXRkFVWVZJX1dlRFV6OWMtWEdNWTRBNUxVcmFabUh4am12bDJVc0Z1WktqN1MwWUxaWi1FTzR5Si1rd0t0YmQ0UWhLMFJ3TkFfUmYxUXptNjBBUkVsVTU0LXRrZUNJUHZNaTNvSmJNYVQ5cS1pSnh6ME9qYUpKdnViZEc2N29UVEp2YllOUl9wdXdXZlVhbjZ3UTlUVFd3OWc?oc=5)
+
+---
 
 ### [Un detective encuentra a una trabajadora de una cadena de supermercados de baja por ansiedad atendiendo la recepción de la clínica de su marido y la justicia avala su despido](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQRkFDcDlHelJFVF9qZWdXTGZZdWdydzNUckMyUTQxZzB1UGJSczBBZ2txenZNWjN5S2ZlTEtqWGtBQkM0VWM5OGVMSDNXTVZaOEZfLVdfejRGekp1bzd5UVM4aGxUTWJWUWd6cFNZV2RSdjhabFZ0TWxoUFhIcXdkWGF4R1FlZFdEQmhwSDlOTUxsSzZOUnphVTZMMHpmNWlHdTZNSWxsTG1OX0lLdTVFdEJBUy0tcEZ5ZHdyNWNNZ085azl6aUR6WklDV1ZSWk9IZHM5Uy1jUko4bHo2blRsN00yVGFQbXMwakNyUVNocHlsbEdpOTV2QlliRWNnU2dpQ0RJRlAxNDZxaGdwNUdXUUx3anh4aWFsM0F1UG5SOGNPNl9TOXFzWVdpQU9CcG5fUWV6VzFmN2lDY1lOaFpxWTNuNNIByAJBVV95cUxQaEtIa2ZRWW1Lemx0OUNocFEwTlJYaFh0Y28zY3JzOGdrakhlWnluQzVKbTN4dDVyUjVrLVVVNUpxYnlDVERyWVZiaUdTSEJHNXU1c19iejJDLVdiTFI3NzRCVUo5ZDdvRlk2cDg1ZmY0M1R6S29oSDk1VzdfU1VJSk1pdVZxb3pwMXJnNmlwNWlwbDlOcVNMMm9NTkh0cG4wQzNPRzBoMi1xVTFlT0xtVjVUWTRBMTc0R054UndDYXdNQWEtUmtOMnh3OG15eWhVWUdRLWZqVEZBcWFyamozZTdDNmdsZHpEZ2hVT0FFOUpKUUZ2OHlCaC1aYm5Dazlkd09Ib2o3UEhDQ3hmUlotbTNpYTQzMENxZHB5VUNoaExGbXIwTGM5dFR1bndILWJJSkxYalliLTBCTUNiU3lqbENnMG51VnJ0?oc=5)
 

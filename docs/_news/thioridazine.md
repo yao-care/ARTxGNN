@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thioridazine?">
-<strong>Thioridazine</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
+<strong>Thioridazine</strong> tiene actualmente <strong>37 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 <p><a href="{{ '/drugs/thioridazine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (37)
+
+### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
+
+---
+
+### [Las familias con TDAH reclaman más profesionales y recursos terapéuticos en Segovia - El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
+
+---
 
 ### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
 

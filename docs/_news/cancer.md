@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 47 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 48 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-09
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>47 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>48 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (48)
 
 ### [Sin plata para pagar sus remedios contra el cáncer, una riojana fue a la Justicia: PAMI apeló y la Cámara Federal le dio la razón a la mujer - Diario Chilecito](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOclFTeGFFVU4tT1dib0FNOU5UVHczYWlCRVhPeEpscFIwbkZLMlBkQ3MtenlLTmVIMVhMX3hZRFB5SEtISmJ0WTBGMWViMUZPNnlzNUVJOVg3a2NYZUdSR1o1UFlmcHFKUXlzbzJCRWNVYjBwNzRwbWlwa3dpWDVLb1dQbnh5SjB6VzFDUnl4b1dlZlUtY3lfejk1ZjdMMVgtdUVuUHZpX1ZRc29tQnA2MXN3dk1Fa25DQ1BXNmt4Rml1ajY4NV8zZ2o5UDBIcGF2a3ZndFc0RDZ3aFNBTnpZWXBLTVp5UUIzOW9meVZMUm0wTDhYTElPZnEzRQ?oc=5)
 
@@ -54,6 +54,14 @@ Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUx3eU
 2026-12-08
 
 Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+---
+
+### [Divorcio, cáncer y la anorexia de su hija: Antonio Sanint relató el “caos absoluto” que vivió al separarse - Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
+
+2026-12-08
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
 
 ---
 

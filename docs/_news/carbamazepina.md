@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbamazepina?">
-<strong>Carbamazepina</strong> tiene actualmente <strong>47 noticias</strong> y 3 indicaciones predichas.
+<strong>Carbamazepina</strong> tiene actualmente <strong>48 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 <p><a href="{{ '/drugs/carbamazepina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (48)
 
 ### [Sin plata para pagar sus remedios contra el cáncer, una riojana fue a la Justicia: PAMI apeló y la Cámara Federal le dio la razón a la mujer - Diario Chilecito](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOclFTeGFFVU4tT1dib0FNOU5UVHczYWlCRVhPeEpscFIwbkZLMlBkQ3MtenlLTmVIMVhMX3hZRFB5SEtISmJ0WTBGMWViMUZPNnlzNUVJOVg3a2NYZUdSR1o1UFlmcHFKUXlzbzJCRWNVYjBwNzRwbWlwa3dpWDVLb1dQbnh5SjB6VzFDUnl4b1dlZlUtY3lfejk1ZjdMMVgtdUVuUHZpX1ZRc29tQnA2MXN3dk1Fa25DQ1BXNmt4Rml1ajY4NV8zZ2o5UDBIcGF2a3ZndFc0RDZ3aFNBTnpZWXBLTVp5UUIzOW9meVZMUm0wTDhYTElPZnEzRQ?oc=5)
 
@@ -64,6 +64,16 @@ Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUx3eU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+---
+
+### [Divorcio, cáncer y la anorexia de su hija: Antonio Sanint relató el “caos absoluto” que vivió al separarse - Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
 
 ---
 
