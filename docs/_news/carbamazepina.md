@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbamazepina. 3 indicaciones predichas."
 permalink: /news/carbamazepina/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Carbamazepina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carbamazepina?">
-<strong>Carbamazepina</strong> tiene actualmente <strong>44 noticias</strong> y 3 indicaciones predichas.
+<strong>Carbamazepina</strong> tiene actualmente <strong>47 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 <p><a href="{{ '/drugs/carbamazepina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (47)
+
+### [Sin plata para pagar sus remedios contra el cáncer, una riojana fue a la Justicia: PAMI apeló y la Cámara Federal le dio la razón a la mujer - Diario Chilecito](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOclFTeGFFVU4tT1dib0FNOU5UVHczYWlCRVhPeEpscFIwbkZLMlBkQ3MtenlLTmVIMVhMX3hZRFB5SEtISmJ0WTBGMWViMUZPNnlzNUVJOVg3a2NYZUdSR1o1UFlmcHFKUXlzbzJCRWNVYjBwNzRwbWlwa3dpWDVLb1dQbnh5SjB6VzFDUnl4b1dlZlUtY3lfejk1ZjdMMVgtdUVuUHZpX1ZRc29tQnA2MXN3dk1Fa25DQ1BXNmt4Rml1ajY4NV8zZ2o5UDBIcGF2a3ZndFc0RDZ3aFNBTnpZWXBLTVp5UUIzOW9meVZMUm0wTDhYTElPZnEzRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Diario Chilecito](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOclFTeGFFVU4tT1dib0FNOU5UVHczYWlCRVhPeEpscFIwbkZLMlBkQ3MtenlLTmVIMVhMX3hZRFB5SEtISmJ0WTBGMWViMUZPNnlzNUVJOVg3a2NYZUdSR1o1UFlmcHFKUXlzbzJCRWNVYjBwNzRwbWlwa3dpWDVLb1dQbnh5SjB6VzFDUnl4b1dlZlUtY3lfejk1ZjdMMVgtdUVuUHZpX1ZRc29tQnA2MXN3dk1Fa25DQ1BXNmt4Rml1ajY4NV8zZ2o5UDBIcGF2a3ZndFc0RDZ3aFNBTnpZWXBLTVp5UUIzOW9meVZMUm0wTDhYTElPZnEzRQ?oc=5)
+
+---
+
+### [El cáncer de colon no entiende de edad: la historia de Sophie - Il Mattino](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUx3eUxSTzlydFNXajBPZTJtdjdOMktWSjdqbjlydWxNZ1dBNk5JdkFyLWdEZ21JaVBZN20yQ2ptQ1FmXzVORTVZaUZ6ZFZlUHhkeTBBcTVEVHVhQVplOEd6dFM3SjBRR0F6NjJhQ2NaVE8tcGVXSWlseHN6RHpTenVPa3hSTjM1eWY4UmstYkxicVZoRWF0RFJMRWFXRk1obGdN0gGoAUFVX3lxTE1mdnpQUFhlcFM3U0UybjZRSzdJMlU4S2Y4eFNNbVNseEdRZmExQllxaEVwLUh4cWRlQzBLMmR4R3VzYXBwYXFZd3dBSUhXT3dGQzBVSzZIMjhWZWxNY2N3T09VdlZRTlRJU2FBZTBtcDE3NExuQWR0bnJYeG9ONGUyaDM2N2RmdUMtaDRhQUR2ZUtPbG1sT25SMXBwbDBrTXFubEI5V2t0Qg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUx3eUxSTzlydFNXajBPZTJtdjdOMktWSjdqbjlydWxNZ1dBNk5JdkFyLWdEZ21JaVBZN20yQ2ptQ1FmXzVORTVZaUZ6ZFZlUHhkeTBBcTVEVHVhQVplOEd6dFM3SjBRR0F6NjJhQ2NaVE8tcGVXSWlseHN6RHpTenVPa3hSTjM1eWY4UmstYkxicVZoRWF0RFJMRWFXRk1obGdN0gGoAUFVX3lxTE1mdnpQUFhlcFM3U0UybjZRSzdJMlU4S2Y4eFNNbVNseEdRZmExQllxaEVwLUh4cWRlQzBLMmR4R3VzYXBwYXFZd3dBSUhXT3dGQzBVSzZIMjhWZWxNY2N3T09VdlZRTlRJU2FBZTBtcDE3NExuQWR0bnJYeG9ONGUyaDM2N2RmdUMtaDRhQUR2ZUtPbG1sT25SMXBwbDBrTXFubEI5V2t0Qg?oc=5)
+
+---
+
+### [Diagnosticada con cáncer terminal lucha por tratamientos - Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+---
 
 ### [Rusia registró tres nuevos medicamentos contra el cáncer de mama, estómago y sangre - Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2M3LW0tQk1RWHgxTmhuNWptcDFkWTJBVk9oeFZOQkRjRF9BTm5XMVM1NUdDdUtlZk03OW9mQk9aNkU1RU9Ualc5NURETU5faVBmR05YQ0FSeEUyTnNOMERtV3dBV0lJbVFaamRCSGRzQi1HY3ZYOGEzcUVKQXBscWR5ZGJsVjJrcFRBcXc0VWJqaGRLQkd6aUNUczVpUnU0dUJQcnFUeXp4a2VQLW00RlFtYkpENXNxWk1V?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofeno. 2 indicaciones predichas."
 permalink: /news/baclofeno/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Baclofeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofeno?">
-<strong>Baclofeno</strong> tiene actualmente <strong>25 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofeno</strong> tiene actualmente <strong>29 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <p><a href="{{ '/drugs/baclofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (29)
+
+### [Médicos británicos comparan peligros de redes sociales en los jóvenes con los del tabaquismo - Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
+
+---
+
+### [Bolsas de nicotina bajo investigación para reducir los daños del tabaquismo - El Sol de México](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajdiYzc5clBVc05MWm4wTzd4dnhLU1g4UFc5TlhJNnEyZ3BpazU2eDEyTWNXSjVYSjVTcUN3VmxzeDNIb1VrQVQ1SnR6WHhjbWZhY1d2Zmt5VzNEcGJ4X2liblFuSGRmOC04aU8wLWZlS04talZSd1ZyTlFENDB5RnhzVVpMZmhBY1ZqVXRwclZJU1NxZXRZMVJSVmJhbVExRkpaTkhneHJueHNuajRSc2M3TGNKOHNqUk5GbXY0SS1laEpvVVZYUw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajdiYzc5clBVc05MWm4wTzd4dnhLU1g4UFc5TlhJNnEyZ3BpazU2eDEyTWNXSjVYSjVTcUN3VmxzeDNIb1VrQVQ1SnR6WHhjbWZhY1d2Zmt5VzNEcGJ4X2liblFuSGRmOC04aU8wLWZlS04talZSd1ZyTlFENDB5RnhzVVpMZmhBY1ZqVXRwclZJU1NxZXRZMVJSVmJhbVExRkpaTkhneHJueHNuajRSc2M3TGNKOHNqUk5GbXY0SS1laEpvVVZYUw?oc=5)
+
+---
 
 ### [El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
 
@@ -43,6 +63,16 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
+
+---
+
+### [olsas de nicotina, alternativa novedosa y científicamente comprobada para combatir el tabaquismo - Mi Punto de Vista](https://news.google.com/rss/articles/CBMiygFBVV95cUxQazA1bHlVR0E0a19uMzZQY0tqQ3J4WEsybjJ1RWl3OXR0MU9OdmJoYTdBRHhUeTNubHNZNUZCREpwQ2tycGxQUUlTazVRYU81TzFTMVpKX0d6VUtDZjdJMklyM1psTDhOeXlacEJ4bjUtUGhGOUlIdDJtcFp6OVRwR0JWWnZobTB6SW5iWWxnOWV6REQyTEhsd3h2aHRUSk9abFRMR2hPdTBlbi1QNE1VOEZ5Z3ZVeGxRaHlmUlU4aU9jTkh4QlR0c2l3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMiygFBVV95cUxQazA1bHlVR0E0a19uMzZQY0tqQ3J4WEsybjJ1RWl3OXR0MU9OdmJoYTdBRHhUeTNubHNZNUZCREpwQ2tycGxQUUlTazVRYU81TzFTMVpKX0d6VUtDZjdJMklyM1psTDhOeXlacEJ4bjUtUGhGOUlIdDJtcFp6OVRwR0JWWnZobTB6SW5iWWxnOWV6REQyTEhsd3h2aHRUSk9abFRMR2hPdTBlbi1QNE1VOEZ5Z3ZVeGxRaHlmUlU4aU9jTkh4QlR0c2l3?oc=5)
 
 ---
 
@@ -273,6 +303,16 @@ Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYn
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
+
+---
+
+### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
 
 ---
 

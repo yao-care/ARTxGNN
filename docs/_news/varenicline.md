@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Varenicline. 10 indicaciones predichas."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Varenicline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Varenicline?">
-<strong>Varenicline</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
+<strong>Varenicline</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Varenicline con las 
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Dolor de cabeza en verano: cuándo hay que consultar con urgencia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Pronto](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
+
+---
 
 ### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
 

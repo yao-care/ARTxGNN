@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pregabalina. 6 indicaciones predichas."
 permalink: /news/pregabalina/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Pregabalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pregabalina?">
-<strong>Pregabalina</strong> tiene actualmente <strong>8 noticias</strong> y 6 indicaciones predichas.
+<strong>Pregabalina</strong> tiene actualmente <strong>9 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Pregabalina con las 
 <p><a href="{{ '/drugs/pregabalina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Investigadores de la CEU UCH mejoran la precisión de la termografía para detectar la tendinopatía rotuliana en deportistas](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tendinopatía</span>
+
+<span class="news-basis">Relación: “tendinopatía” → indicación predicha «Tendinitis» (L5)</span>
+
+Fuente: [Información](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
+
+---
 
 ### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
 

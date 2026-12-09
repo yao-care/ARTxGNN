@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre obesidad (obesity)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obesidad (obesity). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre obesidad (obesity). 6 noticias, 1 medicamentos relacionados."
 permalink: /news/obesity/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre obesidad (obesity)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obesidad (obesity)?">
-<strong>obesidad (obesity)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>obesidad (obesity)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «obesidad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Nuevo medicamento contra la obesidad supera resultados de Zepbound en ensayo clínico: ¿Cómo funciona?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjNFUWVEOTFqZlBhckVKR21WamJsNmtORzdFR3Q2MXJONTdPVTEtTmxzODZOaFJpcHdtdHB4LS1IZ1Q3UmNJZGRZekVoLVF0bUtGV1RuR2dMX2NqRk5kR1p2RHp4YmZ2TUU4bk50Vnc0OXdhZGVuMVhQcVZuLVVwZVpEclZhNjZuVExXVHpMTEprS1JXVjJEdUFHOGNzTjlkU3dVNjdtY3NmbFVmSWhtV0I1N0lLNklSeXpNMUhhSnAxTHUyMk54cWxiNXlSRVVISjlPaGl3?oc=5)
+
+2026-12-08
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjNFUWVEOTFqZlBhckVKR21WamJsNmtORzdFR3Q2MXJONTdPVTEtTmxzODZOaFJpcHdtdHB4LS1IZ1Q3UmNJZGRZekVoLVF0bUtGV1RuR2dMX2NqRk5kR1p2RHp4YmZ2TUU4bk50Vnc0OXdhZGVuMVhQcVZuLVVwZVpEclZhNjZuVExXVHpMTEprS1JXVjJEdUFHOGNzTjlkU3dVNjdtY3NmbFVmSWhtV0I1N0lLNklSeXpNMUhhSnAxTHUyMk54cWxiNXlSRVVISjlPaGl3?oc=5)
+
+---
 
 ### [México alerta sobre venta ilegal de fármacos para tratar la diabetes y la obesidad - Telemundo Nueva Inglaterra](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFNQeWV1amNsTDVaR3JhV3NjMWVDNXh6TF9oYzA5RWlPUlduS1hrTDRQUER0Vl8yU05DcWliMmh1U0kwZXFXZk1NRXZRZ3Vac3FGVFZMMnpPeURBd000ZjJIM0N2dGZkZ3VnVUt6a3g2U1VaSWhOVmNmdHg0WjdRVFFzZGdBam5BNm5iVjZodElrMl9ZMFcyREJlcko1OVNRakVKNkhJNDc1RE05WTJ2bVZNaEQ4emoyVUdj0gHDAUFVX3lxTE5wNm5JZWxXYzZTNFI0VU52SWl6Nl8xRm4zT214U1pQMS1HRG5hMnFKeHNmVHUwNVFmT0FLWUlWQzU3TXBPLTUwRHR4ek4yd3haT0N3SHkzNWRjTWJiZTZmekIzWGZQRUdWdmtrdVFud1FFRDJkeFNhd0Q2b1NLN3hOWXViMlF1SGhMaUkyRG91ekktLTU4M3Z3TlFvQWhrSFBoTUhxbUxUMVZjV01ST2dMUVJEQVo3VzlKNTFRUGp4WUY3NA?oc=5)
 

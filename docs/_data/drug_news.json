@@ -121,17 +121,17 @@
     {
       "url": "/news/baclofeno/",
       "title": "Noticias sobre Baclofeno",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/bencidamina/": [
@@ -162,12 +162,12 @@
     {
       "url": "/news/biperideno/",
       "title": "Noticias sobre Biperideno",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
@@ -215,12 +215,12 @@
     {
       "url": "/news/bupropión/",
       "title": "Noticias sobre Bupropión",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/cabergolina/": [
@@ -268,12 +268,12 @@
     {
       "url": "/news/carbamazepina/",
       "title": "Noticias sobre Carbamazepina",
-      "count": 44
+      "count": 47
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 44
+      "count": 47
     }
   ],
   "/drugs/carboximetilcisteína/": [
@@ -398,12 +398,12 @@
     {
       "url": "/news/clobetasol/",
       "title": "Noticias sobre Clobetasol",
-      "count": 44
+      "count": 47
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 44
+      "count": 47
     }
   ],
   "/drugs/clobetasone/": [
@@ -422,12 +422,12 @@
     {
       "url": "/news/clomipramina/",
       "title": "Noticias sobre Clomipramina",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -473,12 +473,17 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Noticias sobre Clopidogrel",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Noticias sobre tendinopatía (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/clotrimazol/": [
@@ -521,7 +526,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Noticias sobre Dexketoprofen",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -536,19 +541,24 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Noticias sobre tendinopatía (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/diazepam/": [
     {
       "url": "/news/diazepam/",
       "title": "Noticias sobre Diazepam",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/diazoxide/": [
@@ -651,7 +661,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Noticias sobre Etoricoxib",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
@@ -661,7 +671,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/fenoterol/": [
@@ -716,12 +726,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Noticias sobre Flunitrazepam",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/migraine-disorder/",
@@ -891,17 +901,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 11
+      "count": 12
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
       "count": 6
-    },
-    {
-      "url": "/news/headache-disorder/",
-      "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
     }
   ],
   "/drugs/isoxsuprina/": [
@@ -937,12 +947,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/lactulose/": [
@@ -973,7 +983,7 @@
     {
       "url": "/news/lornoxicam/",
       "title": "Noticias sobre Lornoxicam",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
@@ -983,7 +993,12 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Noticias sobre tendinopatía (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/loxoprofen/": [
@@ -1064,12 +1079,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -1141,12 +1156,12 @@
     {
       "url": "/news/nortriptilina/",
       "title": "Noticias sobre Nortriptilina",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/olanzapina/": [
@@ -1201,24 +1216,24 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/oxazepam/": [
     {
       "url": "/news/oxazepam/",
       "title": "Noticias sobre Oxazepam",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 36
+      "count": 38
     }
   ],
   "/drugs/oxcarbazepina/": [
@@ -1249,12 +1264,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "Noticias sobre Oxymetazoline",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/phenazopyridine/": [
@@ -1285,12 +1300,12 @@
     {
       "url": "/news/pramipexol/",
       "title": "Noticias sobre Pramipexol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/schizophrenia/",
@@ -1343,12 +1358,17 @@
     {
       "url": "/news/pregabalina/",
       "title": "Noticias sobre Pregabalina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Noticias sobre tendinopatía (tendinitis)",
+      "count": 1
     }
   ],
   "/drugs/ramipril/": [
@@ -1398,12 +1418,12 @@
     {
       "url": "/news/ropinirol/",
       "title": "Noticias sobre Ropinirol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/schizophrenia/",
@@ -1415,12 +1435,12 @@
     {
       "url": "/news/rotigotina/",
       "title": "Noticias sobre Rotigotina",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/schizophrenia/",
@@ -1497,12 +1517,12 @@
     {
       "url": "/news/thioridazine/",
       "title": "Noticias sobre Thioridazine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -1589,7 +1609,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Noticias sobre Varenicline",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
@@ -1604,7 +1624,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/ziprasidona/": [
