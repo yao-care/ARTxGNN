@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orfenadrina. 7 indicaciones predichas."
 permalink: /news/orfenadrina/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Orfenadrina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orfenadrina?">
-<strong>Orfenadrina</strong> tiene actualmente <strong>10 noticias</strong> y 7 indicaciones predichas.
+<strong>Orfenadrina</strong> tiene actualmente <strong>14 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ Esta página combina las indicaciones predichas por IA para Orfenadrina con las 
 <p><a href="{{ '/drugs/orfenadrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (14)
+
+### [Bolojan acusa al PSD de esquizofrenia política / Cuando se enfrenta a algo difícil, el PSD huye. Eso es lo que ha hecho cada vez hasta ahora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Informat.ro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5)
+
+---
+
+### [Palabra de Antígona / Derechos fundamentales: esquizofrenia gubernamental - El Sol de México](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5)
+
+---
+
+### [Una revisión Thought Leaders combina una enzima del metabolismo energético del líquido cefalorraquídeo con la respuesta a los antipsicóticos a las dos semanas para identificar precozmente la esquizofrenia resistente al tratamiento](https://news.google.com/rss/articles/CBMic0FVX3lxTE82bHdUdVd6T3RqLXNRZzhLc1FMQ242ZHlZYmlRcVMyY1hfeVpUcjJOMHBhc19CTlNTTzk0T2s0TTRSTl8zMkZoNy1BTFdqRHB5bE1IbGV0MzBraFVNZTJGRE1PdzhnRFJNbE9uN1BqQnhLU28?oc=5)
+
+2026-12-08 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [EurekAlert!](https://news.google.com/rss/articles/CBMic0FVX3lxTE82bHdUdVd6T3RqLXNRZzhLc1FMQ242ZHlZYmlRcVMyY1hfeVpUcjJOMHBhc19CTlNTTzk0T2s0TTRSTl8zMkZoNy1BTFdqRHB5bE1IbGV0MzBraFVNZTJGRE1PdzhnRFJNbE9uN1BqQnhLU28?oc=5)
+
+---
+
+### [Archivan el caso del hombre que mató con un lápiz a una residente de la Clínica Álava por sufrir «esquizofrenia» - El Correo](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd2NXJLTHp5eUJmcmo4LU1CVmpCWVNRWF9qUTB1MnZNejU2dmdKX1BwcFNseFB5TE9LVGxuMGZOWExud3VzS0dLekgxb2kzMnlXZWdBcnZvcHhHVVVfeXJrUk9abzF1MkpLZS1wbXFVdmcwbDIxWmdUdmVycFR0X0NZdUp2dmUweHdGTXNfdFlNNHYwTDdINEpHalpQeVV0V1ZpMkVYNS14UjE1d3Rn0gG3AUFVX3lxTFA4LWU4MlRDaW1PXzVvRHVWQjZ6cmpXM19hVHZyNWlqTllQV0tITFJWYS1Cam9PalloN0g4VnVGbFVWX1ZhVkp2QTdnNFUyU1hCQnUyUVRDcDg3WnJwU3BSalRXRjhOYTdYVk93cFA3TlBFTkd2YzdUUmNER1dqUEVHRTF0WmxwSHZuSmFVZUhrN0N0bDVaeUR2UTBhTnM5R2t1QnhQeG1xck1IZFBDdmxNUzlZb2NVUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Correo](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd2NXJLTHp5eUJmcmo4LU1CVmpCWVNRWF9qUTB1MnZNejU2dmdKX1BwcFNseFB5TE9LVGxuMGZOWExud3VzS0dLekgxb2kzMnlXZWdBcnZvcHhHVVVfeXJrUk9abzF1MkpLZS1wbXFVdmcwbDIxWmdUdmVycFR0X0NZdUp2dmUweHdGTXNfdFlNNHYwTDdINEpHalpQeVV0V1ZpMkVYNS14UjE1d3Rn0gG3AUFVX3lxTFA4LWU4MlRDaW1PXzVvRHVWQjZ6cmpXM19hVHZyNWlqTllQV0tITFJWYS1Cam9PalloN0g4VnVGbFVWX1ZhVkp2QTdnNFUyU1hCQnUyUVRDcDg3WnJwU3BSalRXRjhOYTdYVk93cFA3TlBFTkd2YzdUUmNER1dqUEVHRTF0WmxwSHZuSmFVZUhrN0N0bDVaeUR2UTBhTnM5R2t1QnhQeG1xck1IZFBDdmxNUzlZb2NVUQ?oc=5)
+
+---
 
 ### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
 

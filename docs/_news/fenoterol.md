@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fenoterol. 8 indicaciones predichas."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fenoterol?">
-<strong>Fenoterol</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
+<strong>Fenoterol</strong> tiene actualmente <strong>4 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Fenoterol con las ú
 <li>Atrofia multisistémica (multiple system atrophy)</li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>prionopatía variablemente sensible a proteasas (variably protease-sensitive prionopathy)</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 glaucoma de ángulo abierto</span></li>
 <li>Raynaud disease</li>
 <li>primary hereditary glaucoma</li>
 <li>sinoatrial block</li>
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Fenoterol con las ú
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Un estudio relaciona las estatinas con un menor riesgo de glaucoma de ángulo abierto](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">glaucoma de ángulo abierto</span>
+
+<span class="news-basis">Relación: “glaucoma de ángulo abierto” → indicación predicha «open-angle glaucoma» (L5)</span>
+
+Fuente: [EntreMayores](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
+
+---
 
 ### [Noticias: Estrategia para splash pots | Estrategia con Barry](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWRYdHlsRFlnZ0dPZ2R5dGZUTENVaFo5bFA2cVVqanpQUUJ1SG92ZXVKdmU0dW1UMkx1TWJVTE4tTUI3bXNtTXpRMzJXTk5TN3NWd3o2SXRXenNrMHc2SHY5WmJZbFRtZFNKSkRWOFRwN3NfbXpUVG12SDh2c3RPcnRzMjFiUXNqUTJpVzRyeE5ZUHg3U19oRUhrbw?oc=5)
 

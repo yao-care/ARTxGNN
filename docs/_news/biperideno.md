@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Biperideno?">
-<strong>Biperideno</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
+<strong>Biperideno</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 <p><a href="{{ '/drugs/biperideno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026 - El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0tKcXNZcDVOcnA3RHBTOHJJS2x5ZmxWcWIwOVFaMVJpTE4xcXpQRlR1bTF3dTYtaHZqMWJ3VnNSdTRiYUVDVjFuQnJhUGJaOEFxbnNhQ2NQb1NwWUZ4Qmg4VHc4Q3dJSWN6cWtTRDRXNTR4OVFCQ19rQnJieXpDVXBPMG5aYmFsVXZ2OHdnMEFsMWRNdEdXcDdWdlVzcnYycl9SZ2ZSdEQ2RG5CTDhN?oc=5)
+
+2026-12-09 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0tKcXNZcDVOcnA3RHBTOHJJS2x5ZmxWcWIwOVFaMVJpTE4xcXpQRlR1bTF3dTYtaHZqMWJ3VnNSdTRiYUVDVjFuQnJhUGJaOEFxbnNhQ2NQb1NwWUZ4Qmg4VHc4Q3dJSWN6cWtTRDRXNTR4OVFCQ19rQnJieXpDVXBPMG5aYmFsVXZ2OHdnMEFsMWRNdEdXcDdWdlVzcnYycl9SZ2ZSdEQ2RG5CTDhN?oc=5)
+
+---
 
 ### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
 

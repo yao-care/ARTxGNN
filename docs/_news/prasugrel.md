@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prasugrel?">
-<strong>Prasugrel</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
+<strong>Prasugrel</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (15)
+
+### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+---
+
+### ["Los mejores tratamientos para la migraña deben poder usarse desde el principio para mejorar la adherencia y evitar la cronificación" - Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5)
+
+---
 
 ### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
 
@@ -141,6 +161,16 @@ Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
+
+---
+
+### [Enseñar la inclusión, construir la pertenencia: poner fin al estigma relacionado con la lepra (enfermedad de Hansen) mediante la educación inclusiva - Education International](https://news.google.com/rss/articles/CBMijAJBVV95cUxNeS11aVZjakN0Ylk1WmRudGpTX3E2RUZFMmRpWDI5cS1mQ0lXaV8xX0VUR0ZlRXlGcVMzMmpRcWhVenF1YVoyVWVTWFFxSHJ6U2syeFZabjhUeHhubG9GOEFMZndyZUcwUGJPSk00US1GbzhKZXFoUHBvb21fd0JqZTkyZm14UnRsWkRCZzlCOWRGNnhCaFNaSVlWVmxEZDNDVFlxZTBGMlNZZmpSX0x2dEFteDhBd21MdlhmMTdpUV9WRE5CRWdfZUczcnFhaktBaWdQOWN2Qm80QnNjdDZlZ3hYM1BTdVhZQ1FwQ0VxRUNPQ1pSSFlOdE5ESHIycm1xVGNyNUFIakl4WllW?oc=5)
+
+2026-12-03 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [Education International](https://news.google.com/rss/articles/CBMijAJBVV95cUxNeS11aVZjakN0Ylk1WmRudGpTX3E2RUZFMmRpWDI5cS1mQ0lXaV8xX0VUR0ZlRXlGcVMzMmpRcWhVenF1YVoyVWVTWFFxSHJ6U2syeFZabjhUeHhubG9GOEFMZndyZUcwUGJPSk00US1GbzhKZXFoUHBvb21fd0JqZTkyZm14UnRsWkRCZzlCOWRGNnhCaFNaSVlWVmxEZDNDVFlxZTBGMlNZZmpSX0x2dEFteDhBd21MdlhmMTdpUV9WRE5CRWdfZUczcnFhaktBaWdQOWN2Qm80QnNjdDZlZ3hYM1BTdVhZQ1FwQ0VxRUNPQ1pSSFlOdE5ESHIycm1xVGNyNUFIakl4WllW?oc=5)
 
 ---
 

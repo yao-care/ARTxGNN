@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naphazoline. 10 indicaciones predichas."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Naphazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Naphazoline?">
-<strong>Naphazoline</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Naphazoline</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Naphazoline con las 
 <li>primary hereditary glaucoma</li>
 <li>hypertrichosis (disease)</li>
 <li>Hipertricosis universal congénita tipo Ambras (Ambras type hypertrichosis universalis congenita)</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 glaucoma de ángulo abierto</span></li>
 <li>Síndrome de malformación con componente odontológico y/o periodontal (malformation syndrome with odontal and/or periodontal component)</li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 </ul></li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Naphazoline con las 
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Un estudio relaciona las estatinas con un menor riesgo de glaucoma de ángulo abierto](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">glaucoma de ángulo abierto</span>
+
+<span class="news-basis">Relación: “glaucoma de ángulo abierto” → indicación predicha «open-angle glaucoma» (L5)</span>
+
+Fuente: [EntreMayores](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
+
+---
 
 ### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
 

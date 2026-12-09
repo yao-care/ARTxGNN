@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rasagilina?">
-<strong>Rasagilina</strong> tiene actualmente <strong>22 noticias</strong> y 6 indicaciones predichas.
+<strong>Rasagilina</strong> tiene actualmente <strong>23 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Rasagilina con las �
 <p><a href="{{ '/drugs/rasagilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026 - El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0tKcXNZcDVOcnA3RHBTOHJJS2x5ZmxWcWIwOVFaMVJpTE4xcXpQRlR1bTF3dTYtaHZqMWJ3VnNSdTRiYUVDVjFuQnJhUGJaOEFxbnNhQ2NQb1NwWUZ4Qmg4VHc4Q3dJSWN6cWtTRDRXNTR4OVFCQ19rQnJieXpDVXBPMG5aYmFsVXZ2OHdnMEFsMWRNdEdXcDdWdlVzcnYycl9SZ2ZSdEQ2RG5CTDhN?oc=5)
+
+2026-12-09 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0tKcXNZcDVOcnA3RHBTOHJJS2x5ZmxWcWIwOVFaMVJpTE4xcXpQRlR1bTF3dTYtaHZqMWJ3VnNSdTRiYUVDVjFuQnJhUGJaOEFxbnNhQ2NQb1NwWUZ4Qmg4VHc4Q3dJSWN6cWtTRDRXNTR4OVFCQ19rQnJieXpDVXBPMG5aYmFsVXZ2OHdnMEFsMWRNdEdXcDdWdlVzcnYycl9SZ2ZSdEQ2RG5CTDhN?oc=5)
+
+---
 
 ### [Mano Menezes califica el plan de altura de Perú como “estratégico” y confirma que se aplicará a los oponentes de mayor nivel en Eliminatorias 2030](https://news.google.com/rss/articles/CBMinwJBVV95cUxNdXJPWGVwZERlYTB2bWpFd3ExbGVqRUphRkhXTXk4ZGxjbXNVcW03bFFKc2V3cW5Ga0dIeFdheFRDVWZFd0pVSXlMa3p1YlJGemVxRC1TQjE3ZkdvMFBtWXpmQjVEeGVqV1FPZTY3N2FrRy0yYnU2aVd3RUFuVi1vOEJLRnRjLVcyQ2ZON3pyWno4NkhMZ0x2T1hKLU91UDdpVmF5ZEpIR0dSNFNZTTJjOUd4WU9UeXVPVzl4UHNzUDBUXzladHpfc0trSi1ycjNtQkNGd1pGRmJvVHBVamYyeUZXX3duNU5GQk9fZnE2ckRGNkh3OTdXZUxvSTBDeDQzRWRSOG9sRFRMMGtETnVONG51Tm9rSmRVOFdLTVNZb9IBugJBVV95cUxQRlNHS2ZOMFNPV2ZmWnJvSlNFQUp1dHI5UWdCWWx4RFY1NTctTjVHQmpuN1pCVHlReFNIYXNEdmczdWpDZ28tOUlyY3FtS2hUb3pEc0k4eVhPZnFLRTlXd1BmV3pkTHNrenJIMlYyYi02ZFVZamVsUlJYeHREMTdNdDFJbmFNTXZ3MnlTTDI3YUtpc2t0a0xkWnRHaTlTWFRWZkFyOFN0Z3YwcGFveVhFOUtYREM1ZFRadDF2VF96UUZkRGxqMHdlOFNMcHp5WXduV0xHdzFNVFJlVlcyZUNwQ1VGd1hmZHgzRnZzZ2pFMmxzd2lCblRnbG9tc0hpR0IwRzFMX1QweHlJMU43QVFOMVNNc2xoeDlIRUtQWXNnckFFMnZtU0lpb2VLT1lYWE8wWS1EQ254YUN0UQ?oc=5)
 

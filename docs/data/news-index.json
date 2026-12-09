@@ -1,7 +1,994 @@
 {
-  "generated": "2026-12-09T02:29:09.210806+00:00",
-  "count": 338,
+  "generated": "2026-12-09T15:29:39.035939+00:00",
+  "count": 355,
   "news": [
+    {
+      "id": "d1e1d59222b3",
+      "title": "Un estudio relaciona las estatinas con un menor riesgo de glaucoma de ángulo abierto",
+      "published": "2026-12-09T15:08:20+00:00",
+      "sources": [
+        {
+          "name": "EntreMayores",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "cabergolina",
+              "name": "Cabergolina",
+              "url": "/drugs/cabergolina/"
+            },
+            {
+              "slug": "rivastigmina",
+              "name": "Rivastigmina",
+              "url": "/drugs/rivastigmina/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "open-angle glaucoma",
+          "keyword": "glaucoma de ángulo abierto",
+          "related_drugs": [
+            {
+              "slug": "clortalidona",
+              "name": "Clortalidona",
+              "url": "/drugs/clortalidona/"
+            },
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5f2e0f0ec9e",
+      "title": "Cabezales provocan dolor de cabeza para el tránsito: al menos siete hechos en ingresos a la ciudad - La Hora",
+      "published": "2026-12-09T13:12:13+00:00",
+      "sources": [
+        {
+          "name": "La Hora",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmlrUFdKMTQxbWpIX2dGNmJWZGJFcXJYTS0tV0daUUtmSl9EUmhwdktGYVoteTNmMGRoMm9uZGsxQi1tckJhMXQ5NG1Sb05hTW1LdExIUjZSRVhjR3R1cWQyVFJlc3l5ZS1YS1p0eF9vczIzQzY2UHNTVWViNjZxWF9QVEJrZUxib3Y0V09DdjJlYXc3SXZJN3p5a01qQnJ3bmZOVWVPc1Y4VTV3OWxLdEdxc09CLXJqRUVXckJQX3pMaUI2d2FiNjVXRV9fOFpXVGVRWFhvUkxwcnBYVmxn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c070daa8ac44",
+      "title": "Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026 - El Globalfarma",
+      "published": "2026-12-09T11:47:51+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0tKcXNZcDVOcnA3RHBTOHJJS2x5ZmxWcWIwOVFaMVJpTE4xcXpQRlR1bTF3dTYtaHZqMWJ3VnNSdTRiYUVDVjFuQnJhUGJaOEFxbnNhQ2NQb1NwWUZ4Qmg4VHc4Q3dJSWN6cWtTRDRXNTR4OVFCQ19rQnJieXpDVXBPMG5aYmFsVXZ2OHdnMEFsMWRNdEdXcDdWdlVzcnYycl9SZ2ZSdEQ2RG5CTDhN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf0fcfbc405d",
+      "title": "Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera",
+      "published": "2026-12-09T11:30:38+00:00",
+      "sources": [
+        {
+          "name": "Justicia de Primera",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b80f679ea32",
+      "title": "Inesperado dolor de cabeza para Xabi Alonso: Palmer y Rogers, en el foco tras ser expulsados de un hotel",
+      "published": "2026-12-09T08:29:32+00:00",
+      "sources": [
+        {
+          "name": "ABC",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXZlZ0NoMFItZGNMMDhDTkFlamNZNHlmcHZvMUlkbEttQUpoWFJIb1BhMjhCaXlMSy1wMy14dTk0WkRvRXdud2kweEdnbGNyYi1kYlZIR0FIdDl6akk1eC1oaDY0TElrdkxjdWNXYTBWbXo0WUpHNDRLR0FkU3VkSzY4SkJjYV9QcVQtdkhYU2ZWeGJZSC11ak5VRGZ2Q3RjQU5iWVRmOVZaV0nSAbABQVVfeXFMTUI2WjJ4ZTB0cUg2ckNEMlBwVU1Ec0NKdV9FOG1yMGFzY0JkTkJlLUUwVDNTSV9qT21wb0phQWJubXVnWDVQc3FVUTYxX25rWVF6cjhNNkIwWlRjYUpZdXcxenRBbjFGbkVWQnh6RFU5YnJRcjI1R1Z4bUluMmRlSU5KSXRMY1hGZXIwbDVqLXVOdW5zemRUVXZSVmNKaEdKb0xpRk50a1RfTmhna184RmI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41974490c4ba",
+      "title": "Bolojan acusa al PSD de esquizofrenia política / Cuando se enfrenta a algo difícil, el PSD huye. Eso es lo que ha hecho cada vez hasta ahora",
+      "published": "2026-12-09T05:33:11+00:00",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "655e55710460",
+      "title": "La herencia de Mónica García: el freno a nuevos medicamentos contra el cáncer o el alzhéimer marca otro cap...",
+      "published": "2026-12-09T04:40:35+00:00",
+      "sources": [
+        {
+          "name": "OkDiario",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f47fcec70d28",
+      "title": "\"Los mejores tratamientos para la migraña deben poder usarse desde el principio para mejorar la adherencia y evitar la cronificación\" - Redacción Médica",
+      "published": "2026-12-09T04:03:00+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "155a6aba15dc",
+      "title": "¿Necesidad de mover las piernas al acostarte? Qué es el síndrome de piernas inquietas y cómo abordarlo - Medicina y Salud Pública",
+      "published": "2026-12-09T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWl2SU1vQjRQbkd4QnRYejRBN1ZyVUJhcTBLTXZSRDIxUFcyRkNNblVaY09ram9EQklodW9YaFdObllMTVpUSDBwZXFEVTZtSWkyNnR6enpNSU5WemZ6MlVGRkJNYWg1Q0xuZTlOUC1lM09fTzRaWTJha0RZOG9iVEtQY3JOaW1ZYWRrVWRzeGZvT0dIU1ZBdnIydVItN2htbkVvOEEyQnRuRU1VM01oRDVPNmRQMVljaGRZX0FDdEZ5TTdJQmNFNzJqclNRY2JnSkwtUk4xWjY3QzE4MnhONGEtc21iTWpzbWdDaUpxeVp3QdIB9wFBVV95cUxQaWZZMUxIaENEM3pIS0JqMFRFV3N4R29WUlRTbkg1RGhidlY0RmtpUVlrb0NiTVM5VkJ3dVdfRHE1dmNjVUpMNEQ5a2Y5MlN6QmhpcHlsaDYzdVBuMjBCemx0Z1ZfQXpwWUdXN041T2Y3d05EUmZ1VlphYThBVjRsSFozWFRtN2J1VlQ2WXhPNmhmWFdTVTdGeDZMWUhvVmpOYVc2RDNRRVA1QldmZ3E2c1lGR0RNRkJnZERrcHp2R3FSUDJlZV9yZXFWODlhdXdqTVU5UWN2V3pfMWhJMXhONW9IbDNQTzVIVlktWUZRbHBpZXpCTXJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Síndrome de piernas inquietas",
+          "related_drugs": [
+            {
+              "slug": "atomoxetina",
+              "name": "Atomoxetina",
+              "url": "/drugs/atomoxetina/"
+            },
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "CLONAZEPAM",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "oxcarbazepina",
+              "name": "Oxcarbazepina",
+              "url": "/drugs/oxcarbazepina/"
+            },
+            {
+              "slug": "oxibutinina",
+              "name": "Oxibutinina",
+              "url": "/drugs/oxibutinina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25d6d9a2bd3c",
+      "title": "Un estudio en Oberá detectó más casos de déficit de vitamina D en primavera - Primera Edición",
+      "published": "2026-12-08T18:17:55+00:00",
+      "sources": [
+        {
+          "name": "Primera Edición",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFBQOTBKX3RxbDh5ODdhZDFDQjlIZDNMR25ETTlHVDNqc2w1SXpuR1pYNmxNNFhoUEs2X3o0X2pMWnZqT250LTNhWlFpQlB0SHdNR096dEF5M0lJbDB5LTdzWGQyaWpDY3VBVlhRREYzUkhEX1VoVjJxdDItY0NKczNMclFveW1BZzNDbURGbXJmM0JTajJXNkNvY0ltQmRsU2V3YmFYaXo4RGZzRF9PRl9Md3RfelVpVXRsRW84TXNOYlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "déficit de vitamina D",
+          "related_drugs": [
+            {
+              "slug": "calcitriol",
+              "name": "Calcitriol",
+              "url": "/drugs/calcitriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a2176f8db1c",
+      "title": "Palabra de Antígona / Derechos fundamentales: esquizofrenia gubernamental - El Sol de México",
+      "published": "2026-12-08T16:52:55+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f07aea539486",
+      "title": "La obesidad condiciona la fertilidad y aumenta los riesgos durante el embarazo - Somos Pacientes",
+      "published": "2026-12-08T14:44:31+00:00",
+      "sources": [
+        {
+          "name": "Somos Pacientes",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0lSUkNRb0Y3YlVwb1c0Wm9heGhOQ0tuX2lSMTBSVTlsRWVJSzVnTU0xZThyVmVqSjNzdHlUS2xsYWNlSjJieHpmbGlXbTVhSG02bEhfSEh4bUNjVW5kMWhTU0lPcFZheUtCWURaNFM4dE1pTTFOU0dzRG5nM0ZJbnpNSnhzZHg0UDNHZ01kSnB4NFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3e53defc9ae0",
+      "title": "Una revisión Thought Leaders combina una enzima del metabolismo energético del líquido cefalorraquídeo con la respuesta a los antipsicóticos a las dos semanas para identificar precozmente la esquizofrenia resistente al tratamiento",
+      "published": "2026-12-08T06:11:19+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82bHdUdVd6T3RqLXNRZzhLc1FMQ242ZHlZYmlRcVMyY1hfeVpUcjJOMHBhc19CTlNTTzk0T2s0TTRSTl8zMkZoNy1BTFdqRHB5bE1IbGV0MzBraFVNZTJGRE1PdzhnRFJNbE9uN1BqQnhLU28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d7db28e950e",
+      "title": "Archivan el caso del hombre que mató con un lápiz a una residente de la Clínica Álava por sufrir «esquizofrenia» - El Correo",
+      "published": "2026-12-07T23:08:24+00:00",
+      "sources": [
+        {
+          "name": "El Correo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd2NXJLTHp5eUJmcmo4LU1CVmpCWVNRWF9qUTB1MnZNejU2dmdKX1BwcFNseFB5TE9LVGxuMGZOWExud3VzS0dLekgxb2kzMnlXZWdBcnZvcHhHVVVfeXJrUk9abzF1MkpLZS1wbXFVdmcwbDIxWmdUdmVycFR0X0NZdUp2dmUweHdGTXNfdFlNNHYwTDdINEpHalpQeVV0V1ZpMkVYNS14UjE1d3Rn0gG3AUFVX3lxTFA4LWU4MlRDaW1PXzVvRHVWQjZ6cmpXM19hVHZyNWlqTllQV0tITFJWYS1Cam9PalloN0g4VnVGbFVWX1ZhVkp2QTdnNFUyU1hCQnUyUVRDcDg3WnJwU3BSalRXRjhOYTdYVk93cFA3TlBFTkd2YzdUUmNER1dqUEVHRTF0WmxwSHZuSmFVZUhrN0N0bDVaeUR2UTBhTnM5R2t1QnhQeG1xck1IZFBDdmxNUzlZb2NVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70bd77c6f9c6",
+      "title": "Resumen semanal: Contrato de Ixiaro y revisión regulatoria de la vacuna contra la enfermedad de Lyme",
+      "published": "2026-12-07T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZmYyR0RrTVdZcFNKNk9Jd0xxWjN0S3liQnVrelRPWUhNVnhpdUhZV1FJREZEWmYtc1Zmai1teWRlZF90c2xFdjFOWTVYQlFfcE42aXhiY3hpM3l0RUtPWHNUVnJ2a3A1ZGtKeUxR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f88f12871e6",
+      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
+      "published": "2026-12-07T10:26:44+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85c72eb2aa38",
+      "title": "Kany García confirma que padece de espondilitis anquilosante y habla sobre cómo sobrelleva la enfermedad - La Opinión",
+      "published": "2026-12-06T16:48:11+00:00",
+      "sources": [
+        {
+          "name": "La Opinión",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2hEamZDOTR6SE9jRnVENlBDeWwzVkZoX2NaXzV5d1FFRzlkczFkdDIwYnhkMnE3OVE5X0hhMUpzNk9MZHRJOVhJdU0yVG8xWXdwVGNXTzZjWWFiZ3RSQ09IbkFOY19rWHZGWFFyTDFWTVVSNmlfOU1xQ2tOZ1ZVNGFUN2RDbVpvYmlJTW9IeDl3OEV1RHpCLUVReHFrUHBWenpwR0JsM2pubVRFUmNsaEZFLS1rWFd3alRueHJiMExJeElJTHU5cTdOV3dhWTlsMmx1Rg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "espondilitis anquilosante",
+          "related_drugs": [
+            {
+              "slug": "etofenamato",
+              "name": "Etofenamato",
+              "url": "/drugs/etofenamato/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8cd5c9b57772",
+      "title": "La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico",
+      "published": "2026-12-06T08:56:29+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "cáncer hematológico",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacina",
+              "name": "Moxifloxacina",
+              "url": "/drugs/moxifloxacina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c81faa603257",
+      "title": "Superar los retos en el diagnóstico de enfermedades oculares infantiles con tecnología moderna.",
+      "published": "2026-12-04T02:23:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVjdFNmRlYkRuZmJGbkxGdU9PQW5kRUpXLVJmelZBRDc4OEt1V1UxM2VPNV9Vc3VQNDA5TkpzRDdDeFpCRGVGMjhGRDBKZlp5dGZfSTJWdG8teHJMMnVZbzA2ZkxaTWxWMzdqWHAyRjU2QjBHS2RCNWtmUkNLZm9WM01xZmtCTTBrMk01dUhxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "enfermedades oculares",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a251e99a099",
+      "title": "Enseñar la inclusión, construir la pertenencia: poner fin al estigma relacionado con la lepra (enfermedad de Hansen) mediante la educación inclusiva - Education International",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Education International",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeS11aVZjakN0Ylk1WmRudGpTX3E2RUZFMmRpWDI5cS1mQ0lXaV8xX0VUR0ZlRXlGcVMzMmpRcWhVenF1YVoyVWVTWFFxSHJ6U2syeFZabjhUeHhubG9GOEFMZndyZUcwUGJPSk00US1GbzhKZXFoUHBvb21fd0JqZTkyZm14UnRsWkRCZzlCOWRGNnhCaFNaSVlWVmxEZDNDVFlxZTBGMlNZZmpSX0x2dEFteDhBd21MdlhmMTdpUV9WRE5CRWdfZUczcnFhaktBaWdQOWN2Qm80QnNjdDZlZ3hYM1BTdVhZQ1FwQ0VxRUNPQ1pSSFlOdE5ESHIycm1xVGNyNUFIakl4WllW?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1512ec437e2a",
+      "title": "La obesidad condiciona la fertilidad y aumenta los riesgos durante el embarazo: congreso SEEDO - La Web de la Salud",
+      "published": "2026-12-02T18:34:00+00:00",
+      "sources": [
+        {
+          "name": "La Web de la Salud",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMV9LUmRSTGZnampiTlFKNU5jdktZaklCM1Vyb0c2NHhhcDFkUDJmamZDZjRDVXJGdDZYWldqSkxxek5XX0JYZTlGby1sdWJkNzNZZ0xKUUVBMXlaeUJhUXZmemZ5YUszNEhvT09xUVh4TW5sRXhTbG5QSklLNmRPTDhzQTduSTI2SjZDdWlnS0VuWU5jTXZjT3dDM051R043d0Z5V21hOU5WVnhDQ1N5dGJoQTlyYkk2VEJyN1hR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "89eda3c594e8",
+      "title": "Detectan señales de riesgo de trombosis en pacientes con cáncer de pulmón antes de que se forme el coágulo",
+      "published": "2026-12-02T18:25:47+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "bfd72b4ccec6",
       "title": "Según la psicología, las personas que siguen rituales inofensivos en su rutina suelen tener más ansiedad de la que creen - Radio Mitre",
@@ -1705,51 +2692,6 @@
               "slug": "flunitrazepam",
               "name": "Flunitrazepam",
               "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f88f12871e6",
-      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
-      "published": "2026-12-07T10:26:44+00:00",
-      "sources": [
-        {
-          "name": "Diariofarma",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
             }
           ]
         }
@@ -6279,102 +7221,6 @@
               "url": "/drugs/varenicline/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8cd5c9b57772",
-      "title": "La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico",
-      "published": "2026-12-06T08:56:29+00:00",
-      "sources": [
-        {
-          "name": "iSanidad",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hematopoietic and lymphoid system neoplasm",
-          "keyword": "cáncer hematológico",
-          "related_drugs": [
-            {
-              "slug": "moxifloxacina",
-              "name": "Moxifloxacina",
-              "url": "/drugs/moxifloxacina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c81faa603257",
-      "title": "Superar los retos en el diagnóstico de enfermedades oculares infantiles con tecnología moderna.",
-      "published": "2026-12-04T02:23:24+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVjdFNmRlYkRuZmJGbkxGdU9PQW5kRUpXLVJmelZBRDc4OEt1V1UxM2VPNV9Vc3VQNDA5TkpzRDdDeFpCRGVGMjhGRDBKZlp5dGZfSTJWdG8teHJMMnVZbzA2ZkxaTWxWMzdqWHAyRjU2QjBHS2RCNWtmUkNLZm9WM01xZmtCTTBrMk01dUhxQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "enfermedades oculares",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1512ec437e2a",
-      "title": "La obesidad condiciona la fertilidad y aumenta los riesgos durante el embarazo: congreso SEEDO - La Web de la Salud",
-      "published": "2026-12-02T18:34:00+00:00",
-      "sources": [
-        {
-          "name": "La Web de la Salud",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMV9LUmRSTGZnampiTlFKNU5jdktZaklCM1Vyb0c2NHhhcDFkUDJmamZDZjRDVXJGdDZYWldqSkxxek5XX0JYZTlGby1sdWJkNzNZZ0xKUUVBMXlaeUJhUXZmemZ5YUszNEhvT09xUVh4TW5sRXhTbG5QSklLNmRPTDhzQTduSTI2SjZDdWlnS0VuWU5jTXZjT3dDM051R043d0Z5V21hOU5WVnhDQ1N5dGJoQTlyYkk2VEJyN1hR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
         }
       ]
     },
@@ -11235,36 +12081,6 @@
               "slug": "selegilina",
               "name": "Selegilina",
               "url": "/drugs/selegilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "89eda3c594e8",
-      "title": "Detectan señales de riesgo de trombosis en pacientes con cáncer de pulmón antes de que se forme el coágulo",
-      "published": "2026-12-02T18:25:47+00:00",
-      "sources": [
-        {
-          "name": "iSanidad",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
             }
           ]
         }

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Lincoln: hallazgos en un hospital medieval de lepra](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ01TYVYwR2lOd214U0JhMmROZmZHS3c1VVgtYVdHTFZaRWlxWWtKOHVQRDhrOUo0VkNKN2NMcXA2V3BPcHpPVy1RZUYxM1pQWnNRMTJaREVaX3R0YmhBM3JjdmgyNjFjRjJQcFZNekhFNUNoVVlLRlVIQm5YcGlwdmdCTFhpcUVaam05WTBvMFU3bXFlN0ZBdTl1RmhoM0VRMHVaTmFpTXZZeFZoUjk4SS1HMzZ1QWM4UVIyNE1n?oc=5)
 
@@ -53,6 +53,14 @@ Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcmM0dU
 2026-12-04
 
 Fuente: [ESPN Deportes](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSFhTQWVqSWVpWDlNUVd0dEcxR0dwS1BUS3JmckFWb1pBM2MwYnZuYVZqZHlUbldJaVVBWmdvelNReU5yTk5HNHJ3ZTlpVE03NGMyRzIyZTcwbzFJOUJXY1NRRnZ6enc?oc=5)
+
+---
+
+### [Enseñar la inclusión, construir la pertenencia: poner fin al estigma relacionado con la lepra (enfermedad de Hansen) mediante la educación inclusiva - Education International](https://news.google.com/rss/articles/CBMijAJBVV95cUxNeS11aVZjakN0Ylk1WmRudGpTX3E2RUZFMmRpWDI5cS1mQ0lXaV8xX0VUR0ZlRXlGcVMzMmpRcWhVenF1YVoyVWVTWFFxSHJ6U2syeFZabjhUeHhubG9GOEFMZndyZUcwUGJPSk00US1GbzhKZXFoUHBvb21fd0JqZTkyZm14UnRsWkRCZzlCOWRGNnhCaFNaSVlWVmxEZDNDVFlxZTBGMlNZZmpSX0x2dEFteDhBd21MdlhmMTdpUV9WRE5CRWdfZUczcnFhaktBaWdQOWN2Qm80QnNjdDZlZ3hYM1BTdVhZQ1FwQ0VxRUNPQ1pSSFlOdE5ESHIycm1xVGNyNUFIakl4WllW?oc=5)
+
+2026-12-03
+
+Fuente: [Education International](https://news.google.com/rss/articles/CBMijAJBVV95cUxNeS11aVZjakN0Ylk1WmRudGpTX3E2RUZFMmRpWDI5cS1mQ0lXaV8xX0VUR0ZlRXlGcVMzMmpRcWhVenF1YVoyVWVTWFFxSHJ6U2syeFZabjhUeHhubG9GOEFMZndyZUcwUGJPSk00US1GbzhKZXFoUHBvb21fd0JqZTkyZm14UnRsWkRCZzlCOWRGNnhCaFNaSVlWVmxEZDNDVFlxZTBGMlNZZmpSX0x2dEFteDhBd21MdlhmMTdpUV9WRE5CRWdfZUczcnFhaktBaWdQOWN2Qm80QnNjdDZlZ3hYM1BTdVhZQ1FwQ0VxRUNPQ1pSSFlOdE5ESHIycm1xVGNyNUFIakl4WllW?oc=5)
 
 ---
 

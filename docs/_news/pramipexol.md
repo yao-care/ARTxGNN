@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pramipexol?">
-<strong>Pramipexol</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
+<strong>Pramipexol</strong> tiene actualmente <strong>40 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Pramipexol con las �
 <p><a href="{{ '/drugs/pramipexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (40)
+
+### [Bolojan acusa al PSD de esquizofrenia política / Cuando se enfrenta a algo difícil, el PSD huye. Eso es lo que ha hecho cada vez hasta ahora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Informat.ro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5)
+
+---
 
 ### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
 
@@ -64,6 +74,26 @@ Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95
 
 ---
 
+### [Palabra de Antígona / Derechos fundamentales: esquizofrenia gubernamental - El Sol de México](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5)
+
+---
+
+### [Una revisión Thought Leaders combina una enzima del metabolismo energético del líquido cefalorraquídeo con la respuesta a los antipsicóticos a las dos semanas para identificar precozmente la esquizofrenia resistente al tratamiento](https://news.google.com/rss/articles/CBMic0FVX3lxTE82bHdUdVd6T3RqLXNRZzhLc1FMQ242ZHlZYmlRcVMyY1hfeVpUcjJOMHBhc19CTlNTTzk0T2s0TTRSTl8zMkZoNy1BTFdqRHB5bE1IbGV0MzBraFVNZTJGRE1PdzhnRFJNbE9uN1BqQnhLU28?oc=5)
+
+2026-12-08 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [EurekAlert!](https://news.google.com/rss/articles/CBMic0FVX3lxTE82bHdUdVd6T3RqLXNRZzhLc1FMQ242ZHlZYmlRcVMyY1hfeVpUcjJOMHBhc19CTlNTTzk0T2s0TTRSTl8zMkZoNy1BTFdqRHB5bE1IbGV0MzBraFVNZTJGRE1PdzhnRFJNbE9uN1BqQnhLU28?oc=5)
+
+---
+
 ### [El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
 
 2026-12-08 <span class="news-indication-tag">TDAH</span>
@@ -71,6 +101,16 @@ Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
+
+---
+
+### [Archivan el caso del hombre que mató con un lápiz a una residente de la Clínica Álava por sufrir «esquizofrenia» - El Correo](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd2NXJLTHp5eUJmcmo4LU1CVmpCWVNRWF9qUTB1MnZNejU2dmdKX1BwcFNseFB5TE9LVGxuMGZOWExud3VzS0dLekgxb2kzMnlXZWdBcnZvcHhHVVVfeXJrUk9abzF1MkpLZS1wbXFVdmcwbDIxWmdUdmVycFR0X0NZdUp2dmUweHdGTXNfdFlNNHYwTDdINEpHalpQeVV0V1ZpMkVYNS14UjE1d3Rn0gG3AUFVX3lxTFA4LWU4MlRDaW1PXzVvRHVWQjZ6cmpXM19hVHZyNWlqTllQV0tITFJWYS1Cam9PalloN0g4VnVGbFVWX1ZhVkp2QTdnNFUyU1hCQnUyUVRDcDg3WnJwU3BSalRXRjhOYTdYVk93cFA3TlBFTkd2YzdUUmNER1dqUEVHRTF0WmxwSHZuSmFVZUhrN0N0bDVaeUR2UTBhTnM5R2t1QnhQeG1xck1IZFBDdmxNUzlZb2NVUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Correo](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd2NXJLTHp5eUJmcmo4LU1CVmpCWVNRWF9qUTB1MnZNejU2dmdKX1BwcFNseFB5TE9LVGxuMGZOWExud3VzS0dLekgxb2kzMnlXZWdBcnZvcHhHVVVfeXJrUk9abzF1MkpLZS1wbXFVdmcwbDIxWmdUdmVycFR0X0NZdUp2dmUweHdGTXNfdFlNNHYwTDdINEpHalpQeVV0V1ZpMkVYNS14UjE1d3Rn0gG3AUFVX3lxTFA4LWU4MlRDaW1PXzVvRHVWQjZ6cmpXM19hVHZyNWlqTllQV0tITFJWYS1Cam9PalloN0g4VnVGbFVWX1ZhVkp2QTdnNFUyU1hCQnUyUVRDcDg3WnJwU3BSalRXRjhOYTdYVk93cFA3TlBFTkd2YzdUUmNER1dqUEVHRTF0WmxwSHZuSmFVZUhrN0N0bDVaeUR2UTBhTnM5R2t1QnhQeG1xck1IZFBDdmxNUzlZb2NVUQ?oc=5)
 
 ---
 

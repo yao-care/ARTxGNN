@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre obesidad (obesity)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obesidad (obesity). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre obesidad (obesity). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/obesity/
 last_modified_at: 2026-12-09
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obesidad (obesity)?">
-<strong>obesidad (obesity)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>obesidad (obesity)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «obesidad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [Nuevo medicamento contra la obesidad supera resultados de Zepbound en ensayo clínico: ¿Cómo funciona?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjNFUWVEOTFqZlBhckVKR21WamJsNmtORzdFR3Q2MXJONTdPVTEtTmxzODZOaFJpcHdtdHB4LS1IZ1Q3UmNJZGRZekVoLVF0bUtGV1RuR2dMX2NqRk5kR1p2RHp4YmZ2TUU4bk50Vnc0OXdhZGVuMVhQcVZuLVVwZVpEclZhNjZuVExXVHpMTEprS1JXVjJEdUFHOGNzTjlkU3dVNjdtY3NmbFVmSWhtV0I1N0lLNklSeXpNMUhhSnAxTHUyMk54cWxiNXlSRVVISjlPaGl3?oc=5)
 
 2026-12-08
 
 Fuente: [Univision](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjNFUWVEOTFqZlBhckVKR21WamJsNmtORzdFR3Q2MXJONTdPVTEtTmxzODZOaFJpcHdtdHB4LS1IZ1Q3UmNJZGRZekVoLVF0bUtGV1RuR2dMX2NqRk5kR1p2RHp4YmZ2TUU4bk50Vnc0OXdhZGVuMVhQcVZuLVVwZVpEclZhNjZuVExXVHpMTEprS1JXVjJEdUFHOGNzTjlkU3dVNjdtY3NmbFVmSWhtV0I1N0lLNklSeXpNMUhhSnAxTHUyMk54cWxiNXlSRVVISjlPaGl3?oc=5)
+
+---
+
+### [La obesidad condiciona la fertilidad y aumenta los riesgos durante el embarazo - Somos Pacientes](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0lSUkNRb0Y3YlVwb1c0Wm9heGhOQ0tuX2lSMTBSVTlsRWVJSzVnTU0xZThyVmVqSjNzdHlUS2xsYWNlSjJieHpmbGlXbTVhSG02bEhfSEh4bUNjVW5kMWhTU0lPcFZheUtCWURaNFM4dE1pTTFOU0dzRG5nM0ZJbnpNSnhzZHg0UDNHZ01kSnB4NFU?oc=5)
+
+2026-12-08
+
+Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0lSUkNRb0Y3YlVwb1c0Wm9heGhOQ0tuX2lSMTBSVTlsRWVJSzVnTU0xZThyVmVqSjNzdHlUS2xsYWNlSjJieHpmbGlXbTVhSG02bEhfSEh4bUNjVW5kMWhTU0lPcFZheUtCWURaNFM4dE1pTTFOU0dzRG5nM0ZJbnpNSnhzZHg0UDNHZ01kSnB4NFU?oc=5)
 
 ---
 

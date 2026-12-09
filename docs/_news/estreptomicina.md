@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Estreptomicina. 10 indicaciones predichas."
 permalink: /news/estreptomicina/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Estreptomicina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Estreptomicina?">
-<strong>Estreptomicina</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Estreptomicina</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Estreptomicina con l
 <p><a href="{{ '/drugs/estreptomicina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Resumen semanal: Contrato de Ixiaro y revisión regulatoria de la vacuna contra la enfermedad de Lyme](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZmYyR0RrTVdZcFNKNk9Jd0xxWjN0S3liQnVrelRPWUhNVnhpdUhZV1FJREZEWmYtc1Zmai1teWRlZF90c2xFdjFOWTVYQlFfcE42aXhiY3hpM3l0RUtPWHNUVnJ2a3A1ZGtKeUxR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">enfermedad de Lyme</span>
+
+<span class="news-basis">Relación: “enfermedad de Lyme” → indicación predicha «Lyme disease» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZmYyR0RrTVdZcFNKNk9Jd0xxWjN0S3liQnVrelRPWUhNVnhpdUhZV1FJREZEWmYtc1Zmai1teWRlZF90c2xFdjFOWTVYQlFfcE42aXhiY3hpM3l0RUtPWHNUVnJ2a3A1ZGtKeUxR?oc=5)
+
+---
 
 ### [Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5)
 
