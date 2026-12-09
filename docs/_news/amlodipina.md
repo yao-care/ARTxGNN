@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amlodipina. 9 indicaciones predichas."
 permalink: /news/amlodipina/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Amlodipina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amlodipina?">
-<strong>Amlodipina</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Amlodipina</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Amlodipina con las �
 <p><a href="{{ '/drugs/amlodipina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [A esta querida actriz la encontraron inconsciente en el baño de su casa, murió después de un mes por una hemorragia cerebral - El Heraldo de México](https://news.google.com/rss/articles/CBMimgJBVV95cUxPV3RhY0JBUGRUOXU5dUFFT1phYkRaTHF6ZGpiQjlwd0JJdWNicFk4UjJDaEpWa1RpU1VrRTdib3dFM2ljclA0bGp1X2VQeE82VWJOWm0zWmN3S1V1NFgyakFPeGZNWTRPM0U1T0h1TzlhVlpkcTE5aWR0S2FfVDBrQVlZcUNtT2ZtdWFYdGJHY3NDWlZ5TzlGS1BEbzZaNDVCa3k0R2pBZnF4RUNlanhVaElwN0kwX25RSVpGNGJUSDlNcnkyRXBoYS1BNlFYcXN3a25BX0xNbmRsaHgzQllrWVBZU3hyWERDcnpoajc0RFMwTFZiNThkUzNLcnlDUWg2Ty1fZGFHUFNzYzFlTFUzYkNFbElac3BXRWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMimgJBVV95cUxPV3RhY0JBUGRUOXU5dUFFT1phYkRaTHF6ZGpiQjlwd0JJdWNicFk4UjJDaEpWa1RpU1VrRTdib3dFM2ljclA0bGp1X2VQeE82VWJOWm0zWmN3S1V1NFgyakFPeGZNWTRPM0U1T0h1TzlhVlpkcTE5aWR0S2FfVDBrQVlZcUNtT2ZtdWFYdGJHY3NDWlZ5TzlGS1BEbzZaNDVCa3k0R2pBZnF4RUNlanhVaElwN0kwX25RSVpGNGJUSDlNcnkyRXBoYS1BNlFYcXN3a25BX0xNbmRsaHgzQllrWVBZU3hyWERDcnpoajc0RFMwTFZiNThkUzNLcnlDUWg2Ty1fZGFHUFNzYzFlTFUzYkNFbElac3BXRWc?oc=5)
+
+---
 
 ### [Muere una palestina por hemorragia cerebral tras una incursión israelí en su casa al este de Salfit - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJOb0VCWlhOU0VpSFhjZEZodU1OaHY0aHU2R2ZCbWM4dWpHZmh0Q0QyVE1sZkNta2xIbkIzRVktUnVMMVozUVY1MklVQWh2MFVDdm5BV01ZSy12TDBHRVBXbjV2blpBd2I4LVNlRmRfT3JxaUVuNWdsMi1CWlYzUTZnZ0hvTVlLVDdGZXdybFBOODBKWHdWYXdLbWpQSGFoVXo0SXZhSEZ1bjlRTzA1MUVvRjl2a1ZLZTNhZ0p5Xy1GdGpaNmZGZzBnY0p6X0VMa20zR0JoeEtteF9VX21vYTFHYw?oc=5)
 

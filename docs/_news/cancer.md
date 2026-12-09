@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer (cancer). 49 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-09
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
-<strong>cáncer (cancer)</strong> tiene actualmente <strong>49 noticias</strong> y 2 medicamentos relacionados.
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [Los primeros síntomas del cáncer de cuello uterino a los que debes prestar atención y por los cuales deberías ir urgente al médico - La Gaceta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnFQajdiSlRtbm0wVTJ6eE83ZzhiTl9kaTFOY1FmOUJtMXUwdmJuUzlrcUxVaWNlajNyaXRubEJmMVNsRmVtT2pDN0E5X0dOQXUybnZjRGlHZ3kxRzhfSWV0Vm1qbW5ZeVRaYVFSLURJN0cwdmx5bEw5bXdTeHhYMXJ6LW1oeUh1UkVsNkluOExsNnJhT0J5Z3c5ZERhVHRWV0VmV0FPQnN0WHE2NTR6NUY3NktVSFhXbl9yYmp6QUFveF9hMFc4RUkxdVZsbUpEbE9xb1JqYTFab1RuaWdFd1B4OUlJenfSAe8BQVVfeXFMTjRWTzZGMXN3QU9IazNXeUJDRXdrYm5pVHZRYmtsQ0pBODF1c0tOMlVhVGNuQTV0U1RudW84WFlGUVpTQkpVSDllMG42bGU0cVNfd29wb01oVWJyeFJTcUZGajRPTjJmaEtSZFNoMFhXdjFfU09YZDJMQ0RqLWNmTDl4NjhtZzBMS0NpTnRXVGIxOXAwbDFZMlA1S01EaVFLZGlWTXlrZjM1QnNmWGJDbE5vTG5SU05xclJTY1lLMXJNZTBDbDlYcG5LdUJldUhRWWx4TmwwMVNRaGlOQklzRlNwYjJjRUpjLWNpVzU3UDA?oc=5)
+
+2026-12-09
+
+Fuente: [La Gaceta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnFQajdiSlRtbm0wVTJ6eE83ZzhiTl9kaTFOY1FmOUJtMXUwdmJuUzlrcUxVaWNlajNyaXRubEJmMVNsRmVtT2pDN0E5X0dOQXUybnZjRGlHZ3kxRzhfSWV0Vm1qbW5ZeVRaYVFSLURJN0cwdmx5bEw5bXdTeHhYMXJ6LW1oeUh1UkVsNkluOExsNnJhT0J5Z3c5ZERhVHRWV0VmV0FPQnN0WHE2NTR6NUY3NktVSFhXbl9yYmp6QUFveF9hMFc4RUkxdVZsbUpEbE9xb1JqYTFab1RuaWdFd1B4OUlJenfSAe8BQVVfeXFMTjRWTzZGMXN3QU9IazNXeUJDRXdrYm5pVHZRYmtsQ0pBODF1c0tOMlVhVGNuQTV0U1RudW84WFlGUVpTQkpVSDllMG42bGU0cVNfd29wb01oVWJyeFJTcUZGajRPTjJmaEtSZFNoMFhXdjFfU09YZDJMQ0RqLWNmTDl4NjhtZzBMS0NpTnRXVGIxOXAwbDFZMlA1S01EaVFLZGlWTXlrZjM1QnNmWGJDbE5vTG5SU05xclJTY1lLMXJNZTBDbDlYcG5LdUJldUhRWWx4TmwwMVNRaGlOQklzRlNwYjJjRUpjLWNpVzU3UDA?oc=5)
+
+---
 
 ### [La herencia de Mónica García: el freno a nuevos medicamentos contra el cáncer o el alzhéimer marca otro cap...](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
 

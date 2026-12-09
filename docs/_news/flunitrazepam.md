@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 
 ## Noticias relacionadas (50)
 
+### [OSDE deberá cubrir el 70% de un medicamento para una paciente con migraña refractaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [elsello.info](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
+
+---
+
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 
 2026-12-09 <span class="news-indication-tag">migraña</span>
@@ -530,16 +540,6 @@ Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMik
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Alvear Ya](https://news.google.com/rss/articles/CBMitAFBVV95cUxOczR5V3MxOEJlbWN4S3BkWDRvbXhTMmlqdnhnU0ZwU1RnYTN5eGNjR01aU25qSUF6VllKWTltbkNkYTJLTW5naUtSVkMxc05hMjVyM1lwYWlzanZYYTljSktUVnpkUHhGMnhSSmJkWjZTcG5RU1RSMk5QMlhfTWxXaUplYWM3MFAtcWFvdWE3Z2xKUnBTWWlNbk9odFA1RF9lXzN6UmFiWTBXd1gxeGFyX25xMDQ?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

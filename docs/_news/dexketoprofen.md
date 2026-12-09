@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexketoprofen?">
-<strong>Dexketoprofen</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexketoprofen</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [OSDE deberá cubrir el 70% de un medicamento para una paciente con migraña refractaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [elsello.info](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
+
+---
 
 ### [Cabezales provocan dolor de cabeza para el tránsito: al menos siete hechos en ingresos a la ciudad - La Hora](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmlrUFdKMTQxbWpIX2dGNmJWZGJFcXJYTS0tV0daUUtmSl9EUmhwdktGYVoteTNmMGRoMm9uZGsxQi1tckJhMXQ5NG1Sb05hTW1LdExIUjZSRVhjR3R1cWQyVFJlc3l5ZS1YS1p0eF9vczIzQzY2UHNTVWViNjZxWF9QVEJrZUxib3Y0V09DdjJlYXc3SXZJN3p5a01qQnJ3bmZOVWVPc1Y4VTV3OWxLdEdxc09CLXJqRUVXckJQX3pMaUI2d2FiNjVXRV9fOFpXVGVRWFhvUkxwcnBYVmxn?oc=5)
 

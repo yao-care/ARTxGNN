@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cabergolina?">
-<strong>Cabergolina</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Cabergolina</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Cabergolina con las 
 <p><a href="{{ '/drugs/cabergolina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [Un estudio relaciona las estatinas con un menor riesgo de glaucoma de ángulo abierto](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
 
@@ -45,6 +45,16 @@ Esta página combina las indicaciones predichas por IA para Cabergolina con las 
 <span class="news-basis">Relación: “glaucoma” → indicación predicha «glaucoma» (L5)</span>
 
 Fuente: [EntreMayores](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
+
+---
+
+### [ViaLase anuncia resultados positivos a cinco años del primer ensayo en humanos del novedoso procedimiento FLIGHT para el glaucoma - Business Wire](https://news.google.com/rss/articles/CBMivgJBVV95cUxPc3J6dUo3UllhNG9lR1VLOG5famF1MXhKTktUR0VwZ1N4UUhjbWR3ejR6RDdmYl8xelpTVW5kRUdGX2k1bWlwejllUUs2OEFBWk1jRTN0OVp3cHNkeVV6TTZIanB4ZDZJQTg5a292dWIxQXJ6cUpWRW1jOGdyVGxhcUdvVEF3bmZiOVloclYybGI4Y2p4eDhoVmN5N0d1ck9neER4MkVIaW5JWWtDTFJEXzZJRVl4OWVSTU9kRUlHdFNIR3VLeUlqa1FCaWZVTk9SWEZWbWMtb0x4b1MxYXJOekJxVFdPT1pzdmNMQk1LS3pEeGRaM1I1RFpncTlDeFVScC1jNVRrRkI4Vkg5RzJaNlhVY2dPb1VuWXZzSHlHdHI0eVpGa202U0t4aE01SnBTcy00bVhIMTRPX3hoUUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Relación: “glaucoma” → indicación predicha «glaucoma» (L5)</span>
+
+Fuente: [Business Wire](https://news.google.com/rss/articles/CBMivgJBVV95cUxPc3J6dUo3UllhNG9lR1VLOG5famF1MXhKTktUR0VwZ1N4UUhjbWR3ejR6RDdmYl8xelpTVW5kRUdGX2k1bWlwejllUUs2OEFBWk1jRTN0OVp3cHNkeVV6TTZIanB4ZDZJQTg5a292dWIxQXJ6cUpWRW1jOGdyVGxhcUdvVEF3bmZiOVloclYybGI4Y2p4eDhoVmN5N0d1ck9neER4MkVIaW5JWWtDTFJEXzZJRVl4OWVSTU9kRUlHdFNIR3VLeUlqa1FCaWZVTk9SWEZWbWMtb0x4b1MxYXJOekJxVFdPT1pzdmNMQk1LS3pEeGRaM1I1RFpncTlDeFVScC1jNVRrRkI4Vkg5RzJaNlhVY2dPb1VuWXZzSHlHdHI0eVpGa202U0t4aE01SnBTcy00bVhIMTRPX3hoUUE?oc=5)
 
 ---
 
