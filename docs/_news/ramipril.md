@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ramipril?">
-<strong>Ramipril</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Ramipril</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ramipril con las úl
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Querida actriz mexicana sufrió una hemorragia cerebral que le quitó la vida a los 82 años; así la despidieron](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbl9BLTViZzNtaHgwa0tobkxSbU02clJDc1c1bFdjTFhFbHZwc0FKN0t4X01wY1NLNWdWZ0tCamlhT2FoalhnUjRMcWFCTGNHb3VvYVB0OGk1dkV0WkZ3dnR4Z0phd0p2TWFfVGtydkVfYVZ6RkxicWpzUmpiMXNOQ0hfNWVWWFlCbUE4LUZTYS1rRXAwWmFsUktWZTBETUhtdnYycDBtRFQxSVFaUmhfRThZWFNzWDdjN1FMZW5LSDlDREtmWThOQWI2X0FnT2wtWUZZNTVHbEFpMkhFaXBrODNONm9BNkhRZ2ZpcDJGSUk0aFQxYWJ6SNIB-AFBVV95cUxQbl9BLTViZzNtaHgwa0tobkxSbU02clJDc1c1bFdjTFhFbHZwc0FKN0t4X01wY1NLNWdWZ0tCamlhT2FoalhnUjRMcWFCTGNHb3VvYVB0OGk1dkV0WkZ3dnR4Z0phd0p2TWFfVGtydkVfYVZ6RkxicWpzUmpiMXNOQ0hfNWVWWFlCbUE4LUZTYS1rRXAwWmFsUktWZTBETUhtdnYycDBtRFQxSVFaUmhfRThZWFNzWDdjN1FMZW5LSDlDREtmWThOQWI2X0FnT2wtWUZZNTVHbEFpMkhFaXBrODNONm9BNkhRZ2ZpcDJGSUk0aFQxYWJ6SA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [TVNotas](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbl9BLTViZzNtaHgwa0tobkxSbU02clJDc1c1bFdjTFhFbHZwc0FKN0t4X01wY1NLNWdWZ0tCamlhT2FoalhnUjRMcWFCTGNHb3VvYVB0OGk1dkV0WkZ3dnR4Z0phd0p2TWFfVGtydkVfYVZ6RkxicWpzUmpiMXNOQ0hfNWVWWFlCbUE4LUZTYS1rRXAwWmFsUktWZTBETUhtdnYycDBtRFQxSVFaUmhfRThZWFNzWDdjN1FMZW5LSDlDREtmWThOQWI2X0FnT2wtWUZZNTVHbEFpMkhFaXBrODNONm9BNkhRZ2ZpcDJGSUk0aFQxYWJ6SNIB-AFBVV95cUxQbl9BLTViZzNtaHgwa0tobkxSbU02clJDc1c1bFdjTFhFbHZwc0FKN0t4X01wY1NLNWdWZ0tCamlhT2FoalhnUjRMcWFCTGNHb3VvYVB0OGk1dkV0WkZ3dnR4Z0phd0p2TWFfVGtydkVfYVZ6RkxicWpzUmpiMXNOQ0hfNWVWWFlCbUE4LUZTYS1rRXAwWmFsUktWZTBETUhtdnYycDBtRFQxSVFaUmhfRThZWFNzWDdjN1FMZW5LSDlDREtmWThOQWI2X0FnT2wtWUZZNTVHbEFpMkhFaXBrODNONm9BNkhRZ2ZpcDJGSUk0aFQxYWJ6SA?oc=5)
+
+---
 
 ### [Querida actriz mexicana sufrió una hemorragia cerebral que le quitó la vida a los 82 años; así la despidieron](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV01ILUNHUDhlNkVncGtMbDNuNTB4VGY1YTNrbTVvcDZZa2p2RnhSM212cWU1ZjkxYlRwS184UTl0LUVqZjNDekZoY245N25BbW4ybktxc3c4RmdkZmxjOVF6RUNGZzM2a3lFWlR0VDdqcUJydDdfNEJueG5qNTQ5WXNQTEcwMlFuXy1XcU10RzM0ZmFQSFFJdGZnY3hsX2VBWVVWVTNYcDc2N3FKUTI0clNndS0tclVsQ1V3RnF4ekhneGhILVlYa2ROT3NnektJWVBSRXpidTloeTdUa3ZzZXUtR2d2ZUo2cWpJ0gH4AUFVX3lxTFBuX0EtNWJnM21oeDBrS2huTFJtTTZyUkNzVzVsV2NMWEVsdnBzQUo3S3hfTXBjU0s1Z1ZnS0JqaWFPYWhqWGdSNExxYUJMY0dvdW9hUHQ4aTV2RXRaRnd2dHhnSmF3SnZNYV9Ua3J2RV9hVnpGTGJxanNSamIxc05DSF81ZVZYWUJtQTgtRlNhLWtFcDBaYWxSS1ZlMERNSG12djJwMG1EVDFJUVpSaF9FOFlYU3NYN2M3UUxlbktIOUNES2ZZOE5BYjZfQWdPbC1ZRlk1NUdsQWkySEVpcGs4M042b0E2SFFnZmlwMkZJSTRoVDFhYnpI?oc=5)
 
