@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T06:26:41.247962+00:00",
-  "count": 97,
+  "fetched_at": "2026-12-10T06:44:36.781512+00:00",
+  "count": 96,
   "queries": [
     "shock anafiláctico",
     "sida",
@@ -64,7 +64,7 @@
     "tensión baja",
     "teratoma quístico"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
       "id": "e08f5001ac06",
@@ -249,6 +249,19 @@
       "query": "sida"
     },
     {
+      "id": "fbf99fb67ba6",
+      "title": "El Ejército Nacional reforzó la prevención y el diagnóstico oportuno en respuesta al VIH - Ejército Nacional de Colombia",
+      "published": "2026-12-09T16:00:47+00:00",
+      "summary": "El Ejército Nacional reforzó la prevención y el diagnóstico oportuno en respuesta al VIH&nbsp;&nbsp;Ejército Nacional de Colombia",
+      "sources": [
+        {
+          "name": "Ejército Nacional de Colombia",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanB0RzRqZDZOaEdYWjhJMUJVOGRmZW9POXBsZFJWamc3SmpMUlBMRXNKR3B3azEtdWRnU3ZET1lMekVhTEZCRW9uTTJBa2JYYnNTN3d4a2lrbHlsOTNrTTVSZDZ5QXFvdjBPX1llYWtwTWdVTnF5VVJvYVZ2cUMxbnZQa3p5MUFLY0lWS2V0RDZZUUE1QmFoc2NsazNrZGs0Q2xrSEg4c3dvRjFlM2Y2RTZn?oc=5"
+        }
+      ],
+      "query": "sida"
+    },
+    {
       "id": "fbea2785c342",
       "title": "El IES Valle del Segura arranca los actos de su 30º Aniversario recordando casi dos décadas de compromiso frente al VIH/SIDA - Murcia Actualidad",
       "published": "2026-12-09T15:40:35+00:00",
@@ -309,19 +322,6 @@
         {
           "name": "El Planeta",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGozeldvQzFOV0Mxc3BFTmoxbTJ4MlVJbkdJdjVqeldDUEhsRHJLM0plQ0FxWFlINkxjMW85VWxNY09FRzRxQ2NobW5LenJ3Zm9WNnZXbjFtSk96YkpFdVBLOWdBaUFyMlRhX1RWcXNoVkt6dzRyVUs0ZE5BQ1ZoeFpkMmdOSU83bnBfN0Q5WWdPVHlHbHo3Um5BOHdoSTd4TnJ5SThUQzVUYmNzNU9Qd2EtM1RZRkk?oc=5"
-        }
-      ],
-      "query": "sida"
-    },
-    {
-      "id": "756ed16e19cb",
-      "title": "“Me quieren matar\": hombre con VIH teme quedarse sin su tratamiento tras cambios en reglas del seguro médico - Univision",
-      "published": "2026-12-08T16:51:12+00:00",
-      "summary": "“Me quieren matar\": hombre con VIH teme quedarse sin su tratamiento tras cambios en reglas del seguro médico&nbsp;&nbsp;Univision",
-      "sources": [
-        {
-          "name": "Univision",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNVJrNnJDaThkT010eGUzQnBsOTNOMHNtM0RGTkFOS0p1NVo2QU9oTHdqTE9OQnJqX01kZno0bGtZVkF4dzlmN3hiZXREY1hZaUFBUU5wT0NJTVJWbTN5V1hmMDJlQTdnMFlqMUpnOG9NN2ZkRlc1MFdfUWN6c1FxMmRpRHR1bnRadTRoNDZTemlZdnczS2YyZVhHWkdSRlZ4djhKQk5mTER5eHdkODg3U21DWDJ4XzdPS1B5bTRSbUJodw?oc=5"
         }
       ],
       "query": "sida"
@@ -442,19 +442,6 @@
         }
       ],
       "query": "síndrome de boca ardiente"
-    },
-    {
-      "id": "cf2599e11b34",
-      "title": "¿Dolor que baja del glúteo a la pierna? Así se reconoce la ciática y estas señales exigen urgencia - Medicina y Salud Pública",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": "¿Dolor que baja del glúteo a la pierna? Así se reconoce la ciática y estas señales exigen urgencia&nbsp;&nbsp;Medicina y Salud Pública",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYVViQWxCU29Fb0d4VXcwSXZvMVZldlFfWXVaU3hWdTlNNGpqRUtHSTN2bHh4dWpEeWphY1p4NEo0V2tVX0F6WjNRTU1yNUJUeWVYZ3I1Mm9vdVhvd09LVG5MVXBtTmpzR01pNXl4Nko1cGFlR2tMS0RpUXVJbV90cEN6WVR3LUc4VUtpRERORE91eTZtN2tsYzFGWnVzLVl6X1JaTHlWbDQ4VmM4cVRUYjV1RzcwT1NnY3BOdGhNaUU2QWFSTURtMk9yaFJMelZleklLSENSUVAxUXV4cjVIU0lzTHpwcElncHBTTtIB8gFBVV95cUxNUDUtWmstM0NydVpmRmNrTS1MU0dvU0otYVNqN3V0WXZUbE9kcnBZem1qdnNjcHpIS3RXUXh6WjVvYlp1ZXhfdk1HZE9YS0NNZ3NyWTk4TWJydG5mWkJGWDhrSEJBb3BLX0dTRnNBWE5Jd3MxWVdHX3Z3VGptWHdHNlNxWHBsRmQ0UWNsYUZwWDUwRDFhN25xZUZtN1J1ZmVESmpJOG9IdGlsaEJ5eFQ1MkdxLXhfeG5tT3N2RmhPUDc5UWpaWk5UczZmRTdGVUpOR1hlTUVnanU4bDlYSHNpZnh2cHFlbkVTaVJjR1l3Vmk3UQ?oc=5"
-        }
-      ],
-      "query": "síndrome de cauda equina"
     },
     {
       "id": "e8d0efc43b38",
