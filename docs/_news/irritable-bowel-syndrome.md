@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre colon irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 2 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 4 noticias, 3 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
-<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
+<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «colon irritable» y e
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Fani García, bioquímica, sobre el colon irritable y la microbiota: 'A veces es más importante el cómo comemos que el qué comemos para sentirnos bien' - El Tiempo](https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5)
+
+2026-12-10
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5)
+
+---
+
+### [Hallan diferencias transcriptómicas según el sexo en el síndrome de intestino irritable - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUE5MTd1TWo1d0lvQnZTWXBFeGhwMDFjcW5zY0h0d1l0UVg5RTdxN1dpNGdWOVROeVVyc2d0RlZOM0hNYl9jdjFQWFp1S05nTWN6S2JQNG5lT3hGQTBwb0JTamNldDNqMFpwRXpLNlVmamY0eF9vSWpHN3loX1lLU21TY1R5ZGg0WGZzaTV4SlN2VTZTb1RpRHRjc3ZFSWk3M1U0U2JDX3BZUkQ2N1hxLVBQU3kxa1lqMTUtN2FwRdIBugFBVV95cUxOYlE1VHEzUk90bUMyVzlET29XVW41WEFncGJXX0xfcGV6M2t5ZFROQ0NOaldXd3hNOEQtOVh4dzdnLXVaQ3F1S3ZFR3BqTHVSWlFPZFpUblpzYlotSGMySzFXYlRWZklCOE5ULUl0UlZBaEc0T3J5MGx3SDIxdzdTVFhRaEhBeUkwWGJNdlBFN2d3Uzc5c3AzQkZmMlpRN05uZHZjVzVoYkZvWkZkZUNyOWJpYURjb3laQUE?oc=5)
+
+2026-12-10
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUE5MTd1TWo1d0lvQnZTWXBFeGhwMDFjcW5zY0h0d1l0UVg5RTdxN1dpNGdWOVROeVVyc2d0RlZOM0hNYl9jdjFQWFp1S05nTWN6S2JQNG5lT3hGQTBwb0JTamNldDNqMFpwRXpLNlVmamY0eF9vSWpHN3loX1lLU21TY1R5ZGg0WGZzaTV4SlN2VTZTb1RpRHRjc3ZFSWk3M1U0U2JDX3BZUkQ2N1hxLVBQU3kxa1lqMTUtN2FwRdIBugFBVV95cUxOYlE1VHEzUk90bUMyVzlET29XVW41WEFncGJXX0xfcGV6M2t5ZFROQ0NOaldXd3hNOEQtOVh4dzdnLXVaQ3F1S3ZFR3BqTHVSWlFPZFpUblpzYlotSGMySzFXYlRWZklCOE5ULUl0UlZBaEc0T3J5MGx3SDIxdzdTVFhRaEhBeUkwWGJNdlBFN2d3Uzc5c3AzQkZmMlpRN05uZHZjVzVoYkZvWkZkZUNyOWJpYURjb3laQUE?oc=5)
+
+---
 
 ### [Fani García, especialista en digestión: "Cuando hay un colon irritable, normalmente hay un desajuste en la microbiota" - El Confidencial](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5)
 

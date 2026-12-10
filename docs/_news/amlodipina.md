@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amlodipina. 9 indicaciones predichas."
 permalink: /news/amlodipina/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Amlodipina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amlodipina?">
-<strong>Amlodipina</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Amlodipina</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Amlodipina con las �
 <p><a href="{{ '/drugs/amlodipina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Querida actriz mexicana sufrió una hemorragia cerebral que le quitó la vida a los 82 años; así la despidieron](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV01ILUNHUDhlNkVncGtMbDNuNTB4VGY1YTNrbTVvcDZZa2p2RnhSM212cWU1ZjkxYlRwS184UTl0LUVqZjNDekZoY245N25BbW4ybktxc3c4RmdkZmxjOVF6RUNGZzM2a3lFWlR0VDdqcUJydDdfNEJueG5qNTQ5WXNQTEcwMlFuXy1XcU10RzM0ZmFQSFFJdGZnY3hsX2VBWVVWVTNYcDc2N3FKUTI0clNndS0tclVsQ1V3RnF4ekhneGhILVlYa2ROT3NnektJWVBSRXpidTloeTdUa3ZzZXUtR2d2ZUo2cWpJ0gH4AUFVX3lxTFBuX0EtNWJnM21oeDBrS2huTFJtTTZyUkNzVzVsV2NMWEVsdnBzQUo3S3hfTXBjU0s1Z1ZnS0JqaWFPYWhqWGdSNExxYUJMY0dvdW9hUHQ4aTV2RXRaRnd2dHhnSmF3SnZNYV9Ua3J2RV9hVnpGTGJxanNSamIxc05DSF81ZVZYWUJtQTgtRlNhLWtFcDBaYWxSS1ZlMERNSG12djJwMG1EVDFJUVpSaF9FOFlYU3NYN2M3UUxlbktIOUNES2ZZOE5BYjZfQWdPbC1ZRlk1NUdsQWkySEVpcGs4M042b0E2SFFnZmlwMkZJSTRoVDFhYnpI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [TVNotas](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV01ILUNHUDhlNkVncGtMbDNuNTB4VGY1YTNrbTVvcDZZa2p2RnhSM212cWU1ZjkxYlRwS184UTl0LUVqZjNDekZoY245N25BbW4ybktxc3c4RmdkZmxjOVF6RUNGZzM2a3lFWlR0VDdqcUJydDdfNEJueG5qNTQ5WXNQTEcwMlFuXy1XcU10RzM0ZmFQSFFJdGZnY3hsX2VBWVVWVTNYcDc2N3FKUTI0clNndS0tclVsQ1V3RnF4ekhneGhILVlYa2ROT3NnektJWVBSRXpidTloeTdUa3ZzZXUtR2d2ZUo2cWpJ0gH4AUFVX3lxTFBuX0EtNWJnM21oeDBrS2huTFJtTTZyUkNzVzVsV2NMWEVsdnBzQUo3S3hfTXBjU0s1Z1ZnS0JqaWFPYWhqWGdSNExxYUJMY0dvdW9hUHQ4aTV2RXRaRnd2dHhnSmF3SnZNYV9Ua3J2RV9hVnpGTGJxanNSamIxc05DSF81ZVZYWUJtQTgtRlNhLWtFcDBaYWxSS1ZlMERNSG12djJwMG1EVDFJUVpSaF9FOFlYU3NYN2M3UUxlbktIOUNES2ZZOE5BYjZfQWdPbC1ZRlk1NUdsQWkySEVpcGs4M042b0E2SFFnZmlwMkZJSTRoVDFhYnpI?oc=5)
+
+---
 
 ### [A esta querida actriz la encontraron inconsciente en el baño de su casa, murió después de un mes por una hemorragia cerebral - El Heraldo de México](https://news.google.com/rss/articles/CBMimgJBVV95cUxPV3RhY0JBUGRUOXU5dUFFT1phYkRaTHF6ZGpiQjlwd0JJdWNicFk4UjJDaEpWa1RpU1VrRTdib3dFM2ljclA0bGp1X2VQeE82VWJOWm0zWmN3S1V1NFgyakFPeGZNWTRPM0U1T0h1TzlhVlpkcTE5aWR0S2FfVDBrQVlZcUNtT2ZtdWFYdGJHY3NDWlZ5TzlGS1BEbzZaNDVCa3k0R2pBZnF4RUNlanhVaElwN0kwX25RSVpGNGJUSDlNcnkyRXBoYS1BNlFYcXN3a25BX0xNbmRsaHgzQllrWVBZU3hyWERDcnpoajc0RFMwTFZiNThkUzNLcnlDUWg2Ty1fZGFHUFNzYzFlTFUzYkNFbElac3BXRWc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>13 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>14 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
 
 ### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
 
@@ -58,6 +58,16 @@ Fuente: [Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cU
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Eco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3N6NVJPRTYwNXpDMmJBWFlZT0czLVRwUl8tdXhuMVZHM3o0TDJYbGNGM2g0aTJmRE01YzhDM25qcnZLR0o4dXFVeVRoSVZFN24xdTZiWFZvd18xd3A3YVBmWnlrY0Y1MEtNelR0ZW1iaElPOVN2R1N3b2VQNWhTeE44NGNtNk8zcV81WVZIeUZRN3A3M1JGTllnMmxuY2gyR0RhdHMtVE9NQ3lJeUJSQU43ZmFkT3JJSWdn?oc=5)
+
+---
+
+### [Bebé recién nacida es trasladada de emergencia a Durango por insuficiencia respiratoria](https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Telediario](https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omeprazol. 1 indicaciones predichas."
 permalink: /news/omeprazol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Omeprazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omeprazol?">
-<strong>Omeprazol</strong> tiene actualmente <strong>1 noticias</strong> y 1 indicaciones predichas.
+<strong>Omeprazol</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Omeprazol con las ú
 <p><a href="{{ '/drugs/omeprazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Las pastillas para el colesterol desbancan al omeprazol y ya son la familia de fármacos más recetada en España - Redacción Médica](https://news.google.com/rss/articles/CBMioAJBVV95cUxQelBQYW9fd0Z4dDlKNThRLS1hX2hZbEpYemM0ZnpLRWhNNk9oalB3aG5MZW16VGdxaHV4XzF5RXhudHRKdTlUOHBwakMxVXBBNm9VSUJlTUgwck1ZeHpYVzdJZ192V1RuN19IcHdjd1g3NlRDSnduTGJuTzhydHNfT0tMNExXT1JySk1RVmp1ZHYyNlB6QnlKVHlBYThVaDF2X0dkdzBGNkowZExpLUdGNGxRQ1QyVEl3LVZkUWY2SVZBTUlWYVduSGpCcWJEQjZpZDNZSVllcTQyTHBYcjRTMU9kSkUwX1ZsSmNWVjN1eC00ZlRQUkNqcEtRNlpmdC1ZX1ZDUW5mOWpoZXlyMl9VOGh5cjFmR25pU0NzRE45VnjSAaYCQVVfeXFMT3VFRHBVS2RkbEg1SldwLWhZbU44N3NDdm9Id0hFNWFGNU5VRWpOZnNPNjlQNk1iUzdOR01SN05XZER6emczSnFXU2JQaGEwRl9lQW9pWkpLaFhBdTF4dDhoQXRvVmFGS0xURnpoblZ1RnVrNFVIZlRCejhNa1hVWFZlWEZtUENQOHF0Q1ZFc1d1MWRwTkU5a3BmUHdNWnE5SUdIVUY4NHdQaUVJekpDTEMwXy1KOWRjU055Y1ZzVXF5YjhfVFZlZG9PSmlhZXEyR0JnZE1QQWhNRS1lUGdvRWdJR2NSZElNb2U3WFd4REkySkFlRHZMcWJZRGxhdC1jTFBaSzhCWXhUejB5cWdDZXhaaVQyNjBCLXMyT21kN1dpWVluNkpn?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Omeprazol</span>
+
+<span class="news-basis">Relación: “omeprazol” → la noticia menciona este medicamento</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMioAJBVV95cUxQelBQYW9fd0Z4dDlKNThRLS1hX2hZbEpYemM0ZnpLRWhNNk9oalB3aG5MZW16VGdxaHV4XzF5RXhudHRKdTlUOHBwakMxVXBBNm9VSUJlTUgwck1ZeHpYVzdJZ192V1RuN19IcHdjd1g3NlRDSnduTGJuTzhydHNfT0tMNExXT1JySk1RVmp1ZHYyNlB6QnlKVHlBYThVaDF2X0dkdzBGNkowZExpLUdGNGxRQ1QyVEl3LVZkUWY2SVZBTUlWYVduSGpCcWJEQjZpZDNZSVllcTQyTHBYcjRTMU9kSkUwX1ZsSmNWVjN1eC00ZlRQUkNqcEtRNlpmdC1ZX1ZDUW5mOWpoZXlyMl9VOGh5cjFmR25pU0NzRE45VnjSAaYCQVVfeXFMT3VFRHBVS2RkbEg1SldwLWhZbU44N3NDdm9Id0hFNWFGNU5VRWpOZnNPNjlQNk1iUzdOR01SN05XZER6emczSnFXU2JQaGEwRl9lQW9pWkpLaFhBdTF4dDhoQXRvVmFGS0xURnpoblZ1RnVrNFVIZlRCejhNa1hVWFZlWEZtUENQOHF0Q1ZFc1d1MWRwTkU5a3BmUHdNWnE5SUdIVUY4NHdQaUVJekpDTEMwXy1KOWRjU055Y1ZzVXF5YjhfVFZlZG9PSmlhZXEyR0JnZE1QQWhNRS1lUGdvRWdJR2NSZElNb2U3WFd4REkySkFlRHZMcWJZRGxhdC1jTFBaSzhCWXhUejB5cWdDZXhaaVQyNjBCLXMyT21kN1dpWVluNkpn?oc=5)
+
+---
 
 ### [Sanidad confirma problemas de suministro de omeprazol y otros diez medicamentos en España: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWNZZDNWTGl3R3A5c0RLRXlkS3lRYXEtMUUtRmNOTEtnT09HQ0RpMHVTLTZTbVhPX0FMa01zSXZCMHZHWjdQeVpBWHhvU2hfbl9JdDBLNDdpdjZDUE1Hb0preWRRRnR4MDFkR0ZWSm1VeWtwbVVRLXFuZUhlQWVGcGFYTzFBazFmTGNDS01hdFdDVWt2QVBQZy1KaVV0eWR0cHJDcm9oaHVhZlNtWGVuWHFxdFZmSUFlWko1Z1hjN1o3M25UZG13cnVpWHhsb3Z3RjhnRVZpVXcwYi1fZDdXdFJKdF9tOUtJT2c?oc=5)
 

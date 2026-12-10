@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Griseofulvina. 5 indicaciones predichas."
 permalink: /news/griseofulvina/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Griseofulvina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Griseofulvina?">
-<strong>Griseofulvina</strong> tiene actualmente <strong>4 noticias</strong> y 5 indicaciones predichas.
+<strong>Griseofulvina</strong> tiene actualmente <strong>5 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Griseofulvina con la
 <p><a href="{{ '/drugs/griseofulvina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Un gran operativo para fortalecer la prevención de la Hidatidosis se desarrolló en Futaleufú - Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
+
+---
 
 ### [Miasis cutánea: causas, síntomas y claves para prevenirla - El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0ZtSXgxMFNpaWdVSFpGREl0WXFuZ1JYU0Rkcy1OWTJ3Q19yNFFTRlhlSGlhV0tRdFhWTWdyYkRDalpLTHF1RXZFMXNVc254cExCRWM4OXoxQjMwVnRqaDg2UlZvS01RaG92RWVsUC1idnBJRE9lcWhlbkcwUlFGalBjeFZhcm92cnFFV2RZMFnSAZMBQVVfeXFMUExZVmtGbUl4MTBTaWlnVUhaRkRJdFlxbmdSWFNEZHMtTlkyd0NfcjRRU0ZYZUhpYVdLUXRYVk1ncmJEQ2paS0xxdUV2RTFzVXNueHBMQkVjODl6MUIzMFZ0amg4NlJWb0tNUWhvdkVlbFAtYnZwSURPZXFoZW5HMFJRRmpQY3hWYXJvdnJxRVdkWTBZ?oc=5)
 

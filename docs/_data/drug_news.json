@@ -92,12 +92,12 @@
     {
       "url": "/news/amlodipina/",
       "title": "Noticias sobre Amlodipina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/atomoxetina/": [
@@ -156,6 +156,18 @@
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 11
+    }
+  ],
+  "/drugs/biotina/": [
+    {
+      "url": "/news/biotina/",
+      "title": "Noticias sobre Biotina",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "Noticias sobre dispepsia funcional (dyspepsia)",
+      "count": 1
     }
   ],
   "/drugs/biperideno/": [
@@ -606,7 +618,7 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
@@ -616,7 +628,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/doxazosina/": [
@@ -833,19 +845,19 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/migraine-disorder/",
@@ -860,7 +872,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -872,7 +884,7 @@
     {
       "url": "/news/griseofulvina/",
       "title": "Noticias sobre Griseofulvina",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/myiasis/",
@@ -880,13 +892,13 @@
       "count": 3
     },
     {
-      "url": "/news/wound-myiasis/",
-      "title": "Noticias sobre miasis cutánea (wound myiasis)",
-      "count": 1
+      "url": "/news/echinococcus-granulosus-infectious-disease/",
+      "title": "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)",
+      "count": 2
     },
     {
-      "url": "/news/echinococcus-granulosus-infectious-disease/",
-      "title": "Noticias sobre quiste hidatídico (echinococcus granulosus infectious disease)",
+      "url": "/news/wound-myiasis/",
+      "title": "Noticias sobre miasis cutánea (wound myiasis)",
       "count": 1
     }
   ],
@@ -969,12 +981,12 @@
     {
       "url": "/news/isoxsuprina/",
       "title": "Noticias sobre Isoxsuprina",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -1147,12 +1159,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/montelukast/": [
@@ -1270,7 +1282,7 @@
     {
       "url": "/news/omeprazol/",
       "title": "Noticias sobre Omeprazol",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/orfenadrina/": [
@@ -1390,7 +1402,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
-      "count": 16
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1400,7 +1412,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre lepra (leprosy)",
-      "count": 5
+      "count": 10
     }
   ],
   "/drugs/prednisolona/": [
@@ -1448,12 +1460,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Noticias sobre Ramipril",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/rasagilina/": [
@@ -1612,12 +1624,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/ischemic-disease/",
       "title": "Noticias sobre isquemia (ischemic disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tinidazol/": [
@@ -1665,12 +1677,12 @@
     {
       "url": "/news/tropicamida/",
       "title": "Noticias sobre Tropicamida",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/vancomicina/": [

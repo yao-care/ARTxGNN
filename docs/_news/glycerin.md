@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Glycerin?">
-<strong>Glycerin</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Glycerin</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Glycerin con las úl
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
+
+### [Fani García, bioquímica, sobre el colon irritable y la microbiota: 'A veces es más importante el cómo comemos que el qué comemos para sentirnos bien' - El Tiempo](https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5)
+
+---
+
+### [Hallan diferencias transcriptómicas según el sexo en el síndrome de intestino irritable - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUE5MTd1TWo1d0lvQnZTWXBFeGhwMDFjcW5zY0h0d1l0UVg5RTdxN1dpNGdWOVROeVVyc2d0RlZOM0hNYl9jdjFQWFp1S05nTWN6S2JQNG5lT3hGQTBwb0JTamNldDNqMFpwRXpLNlVmamY0eF9vSWpHN3loX1lLU21TY1R5ZGg0WGZzaTV4SlN2VTZTb1RpRHRjc3ZFSWk3M1U0U2JDX3BZUkQ2N1hxLVBQU3kxa1lqMTUtN2FwRdIBugFBVV95cUxOYlE1VHEzUk90bUMyVzlET29XVW41WEFncGJXX0xfcGV6M2t5ZFROQ0NOaldXd3hNOEQtOVh4dzdnLXVaQ3F1S3ZFR3BqTHVSWlFPZFpUblpzYlotSGMySzFXYlRWZklCOE5ULUl0UlZBaEc0T3J5MGx3SDIxdzdTVFhRaEhBeUkwWGJNdlBFN2d3Uzc5c3AzQkZmMlpRN05uZHZjVzVoYkZvWkZkZUNyOWJpYURjb3laQUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">intestino irritable</span>
+
+<span class="news-basis">Relación: “intestino irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUE5MTd1TWo1d0lvQnZTWXBFeGhwMDFjcW5zY0h0d1l0UVg5RTdxN1dpNGdWOVROeVVyc2d0RlZOM0hNYl9jdjFQWFp1S05nTWN6S2JQNG5lT3hGQTBwb0JTamNldDNqMFpwRXpLNlVmamY0eF9vSWpHN3loX1lLU21TY1R5ZGg0WGZzaTV4SlN2VTZTb1RpRHRjc3ZFSWk3M1U0U2JDX3BZUkQ2N1hxLVBQU3kxa1lqMTUtN2FwRdIBugFBVV95cUxOYlE1VHEzUk90bUMyVzlET29XVW41WEFncGJXX0xfcGV6M2t5ZFROQ0NOaldXd3hNOEQtOVh4dzdnLXVaQ3F1S3ZFR3BqTHVSWlFPZFpUblpzYlotSGMySzFXYlRWZklCOE5ULUl0UlZBaEc0T3J5MGx3SDIxdzdTVFhRaEhBeUkwWGJNdlBFN2d3Uzc5c3AzQkZmMlpRN05uZHZjVzVoYkZvWkZkZUNyOWJpYURjb3laQUE?oc=5)
+
+---
 
 ### [OSDE deberá cubrir el 70% de un medicamento para una paciente con migraña refractaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 3 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre insuficiencia respiratoria (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Bebé recién nacida es trasladada de emergencia a Durango por insuficiencia respiratoria](https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5)
+
+2026-12-07
+
+Fuente: [Telediario](https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5)
+
+---
 
 ### [Trasladan de urgencia a bebé de mes y medio a Durango por insuficiencia respiratoria - Contacto Hoy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPazY0bmIyRGg4SEpLaGFOR05nWFJGT1BMVGF1QXJZWkFpQU1GV0Faeng1ZjVqS1NQMnIwTVBQQXdCUHdmZlNJdmU1RTJ6QUkzSVgwdTA1Z19ZNzFCeC0zRDJVZkpHdXd3d2hKUURDTVBfVTljYXROOG5SWWJyOTFJY3FQMHhDWTZRV2ZXVzBiY0JlV0hJd05jN0VnZFhUOUFtMFJRUHNWaXlxNTY4cjVKdjEza0ljeXhvX2xQTw?oc=5)
 
