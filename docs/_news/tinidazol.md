@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (23)
+
+### [El Hospital de Fortín Lugones brindó una charla sobre prevención del VIH/SIDA en una escuela secundaria](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmk0RDZSRG5MaXNFOEdIM2FINUxHUWxhU0NvbXRzdm1LWmEwRWVscmczUXJ1clA0ank1RkFQZUhsTVlVQVFJb1BsMWdobWh1cllBNmtJQ0R1enZPRE9vMHctaXQyNmpfM1lwSlAzdHQyQjBGN3VFSjgwZWUwR3NWSFdUUDAtZW50SWFUYU5USFc0bHIxRlc4NExsVHFzZ2hHMU00cEVKazBkX3prMW83SGVuY3ZidUV1ZnJVTDF4R2V5TlgxNVZTS0tzRDJWNFlw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Agenfor](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmk0RDZSRG5MaXNFOEdIM2FINUxHUWxhU0NvbXRzdm1LWmEwRWVscmczUXJ1clA0ank1RkFQZUhsTVlVQVFJb1BsMWdobWh1cllBNmtJQ0R1enZPRE9vMHctaXQyNmpfM1lwSlAzdHQyQjBGN3VFSjgwZWUwR3NWSFdUUDAtZW50SWFUYU5USFc0bHIxRlc4NExsVHFzZ2hHMU00cEVKazBkX3prMW83SGVuY3ZidUV1ZnJVTDF4R2V5TlgxNVZTS0tzRDJWNFlw?oc=5)
+
+---
+
+### [El IES Valle del Segura arranca los actos de su 30º Aniversario recordando casi dos décadas de compromiso frente al VIH/SIDA - Murcia Actualidad](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Murcia Actualidad](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5)
+
+---
 
 ### [VIH y SIDA en Mar del Plata: una foto epidemiológica incompleta - Qué digital](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXpjWHptV25SQURCS1hXQ3pJd1FDTExoWE5ZZ1hiSDRWdDYzVDRGd0xkX2F0ZTRSRFVuWDNlRlQyc2dPYVNFVmxsNDhfZzVtYzZUdjRkLUM3LVZUcktHVko1dEU1RVdFOU9hMEhMbl9abVVvVVRDenNKWkRyS0ZDTlhNdjE1cXhkQU9Ob2JNeFVHOXBaZWQxZWNweVpTckHSAaQBQVVfeXFMUFZvZjcwbExlTzIzd21RRDZVZUFoVVJRajRWV05PcnV1TGU1YVVmOEZpaUVLeTFDVE5laVYzdVNzZzJWZWx1NkNkRmI5dVd4UjlBRmY0WVMxOWNxRDd1aG1PUVVheGtBLXN1WVA5UGNLekZ5VEhhUy1jTHVVOFZOdUdyYldxWlc5U3F4SlRQNVM0eDBiY1JLTHhlbXJBLU5LQUs4WGw?oc=5)
 
@@ -81,6 +101,26 @@ Fuente: [Publimetro](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUl
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [El Obrero](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5)
+
+---
+
+### [Corte Suprema de Brasil cierra investigación contra Bolsonaro por vincular vacunas contra Covid con el sida](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnNuekQwZG5DLW80Y3FVUHEzYVppa3RuYzMwT1JjZy1zdTN6T1dLaV8wNmdjaHQtNWxiTG1nZG01ekJSVUxBNTZ4SzVZU0J0UTlOZkh2bi1FVWcyNWFIeXBVcnhiWVlmX1Y5eTBHOTRSOHFrQUE1Q2tGLUxXemJyLWFxcUlDMmRPU1V2VGY5bEx1ODF2RTFlNVFqVlUzNW15RU1YSFUwMGRVLXQ3SG5CdW5SdkJWVTkxc2VCbjBDd2otODVlZjEwUFBaZHZIZGFvajByam1Od0tIU1g1ZVFPeDJabmJMcnhvQ1E?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [LatinUS](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnNuekQwZG5DLW80Y3FVUHEzYVppa3RuYzMwT1JjZy1zdTN6T1dLaV8wNmdjaHQtNWxiTG1nZG01ekJSVUxBNTZ4SzVZU0J0UTlOZkh2bi1FVWcyNWFIeXBVcnhiWVlmX1Y5eTBHOTRSOHFrQUE1Q2tGLUxXemJyLWFxcUlDMmRPU1V2VGY5bEx1ODF2RTFlNVFqVlUzNW15RU1YSFUwMGRVLXQ3SG5CdW5SdkJWVTkxc2VCbjBDd2otODVlZjEwUFBaZHZIZGFvajByam1Od0tIU1g1ZVFPeDJabmJMcnhvQ1E?oc=5)
+
+---
+
+### [Realizará UMF No. 64 del IMSS de Tuxtepec desfile alusivo al Día Mundial del SIDA - Agencia Oaxaca MX](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVJYQkNmOFdoVmFRRExmSWdLOFROaXBlRDd5WUhybUZteTNhODlkTFdVajE1STAzNHUxcjNTUzUxVkpJQVd5VS01VEZBRllEMWF2UnUxTElyNmpPVjZDRnA2dTZFNUtQU1NrWHEtX3VTYjVsalM0REpNeU9Nc0RuYTRqYnpwODNlcjBSQmJBQ0YwNGdJLVlxN0hxZFV4UW5TdHZ3ZFNKQ045a01xSnc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Agencia Oaxaca MX](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVJYQkNmOFdoVmFRRExmSWdLOFROaXBlRDd5WUhybUZteTNhODlkTFdVajE1STAzNHUxcjNTUzUxVkpJQVd5VS01VEZBRllEMWF2UnUxTElyNmpPVjZDRnA2dTZFNUtQU1NrWHEtX3VTYjVsalM0REpNeU9Nc0RuYTRqYnpwODNlcjBSQmJBQ0YwNGdJLVlxN0hxZFV4UW5TdHZ3ZFNKQ045a01xSnc?oc=5)
 
 ---
 

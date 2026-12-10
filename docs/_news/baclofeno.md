@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofeno. 2 indicaciones predichas."
 permalink: /news/baclofeno/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Baclofeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofeno?">
-<strong>Baclofeno</strong> tiene actualmente <strong>31 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofeno</strong> tiene actualmente <strong>33 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <p><a href="{{ '/drugs/baclofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (33)
+
+### [Médicos comparan peligros de redes sociales en niños con los del tabaquismo - Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
+
+---
+
+### [Galicia alcanza mínimos históricos en el consumo de alcohol y reduce el tabaquismo por debajo de la media estatal - Diario de Santiago](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcERkSEFpQzlONENKQXlsY0xXN2drM3JPTDVUZEh3Z2NaWC1iOVpNak5SdVV4VmtzMkFZc0t5VU10dVB1eHBmS2hfWmRkS3p4OF9OZXVGemZPeGVMM3NvUHdZYy1hNFB4b2FJMFRMUW5jZlJ3amxfSXJtemIyVWFnVXhDOHVLaGxHR3YtLTlnVHFxTUNfZW5wc0JkcmczSEl0bXF4dW1EUmxnRUlvZXpjZWtrNVEzWF8yTWtaV1FvVHB3R1FhY3ctQ3Z1TFE0QzJ0YVpKZ1ZyUFF1aXcwWkhnRXFiUzhCZnJyTnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Diario de Santiago](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcERkSEFpQzlONENKQXlsY0xXN2drM3JPTDVUZEh3Z2NaWC1iOVpNak5SdVV4VmtzMkFZc0t5VU10dVB1eHBmS2hfWmRkS3p4OF9OZXVGemZPeGVMM3NvUHdZYy1hNFB4b2FJMFRMUW5jZlJ3amxfSXJtemIyVWFnVXhDOHVLaGxHR3YtLTlnVHFxTUNfZW5wc0JkcmczSEl0bXF4dW1EUmxnRUlvZXpjZWtrNVEzWF8yTWtaV1FvVHB3R1FhY3ctQ3Z1TFE0QzJ0YVpKZ1ZyUFF1aXcwWkhnRXFiUzhCZnJyTnc?oc=5)
+
+---
 
 ### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
 

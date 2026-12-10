@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 6 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Médicos comparan peligros de redes sociales en niños con los del tabaquismo - Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
+
+2026-12-09
+
+Fuente: [Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
+
+---
+
+### [Galicia alcanza mínimos históricos en el consumo de alcohol y reduce el tabaquismo por debajo de la media estatal - Diario de Santiago](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcERkSEFpQzlONENKQXlsY0xXN2drM3JPTDVUZEh3Z2NaWC1iOVpNak5SdVV4VmtzMkFZc0t5VU10dVB1eHBmS2hfWmRkS3p4OF9OZXVGemZPeGVMM3NvUHdZYy1hNFB4b2FJMFRMUW5jZlJ3amxfSXJtemIyVWFnVXhDOHVLaGxHR3YtLTlnVHFxTUNfZW5wc0JkcmczSEl0bXF4dW1EUmxnRUlvZXpjZWtrNVEzWF8yTWtaV1FvVHB3R1FhY3ctQ3Z1TFE0QzJ0YVpKZ1ZyUFF1aXcwWkhnRXFiUzhCZnJyTnc?oc=5)
+
+2026-12-09
+
+Fuente: [Diario de Santiago](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcERkSEFpQzlONENKQXlsY0xXN2drM3JPTDVUZEh3Z2NaWC1iOVpNak5SdVV4VmtzMkFZc0t5VU10dVB1eHBmS2hfWmRkS3p4OF9OZXVGemZPeGVMM3NvUHdZYy1hNFB4b2FJMFRMUW5jZlJ3amxfSXJtemIyVWFnVXhDOHVLaGxHR3YtLTlnVHFxTUNfZW5wc0JkcmczSEl0bXF4dW1EUmxnRUlvZXpjZWtrNVEzWF8yTWtaV1FvVHB3R1FhY3ctQ3Z1TFE0QzJ0YVpKZ1ZyUFF1aXcwWkhnRXFiUzhCZnJyTnc?oc=5)
+
+---
 
 ### [Médicos británicos comparan peligros de redes sociales en los jóvenes con los del tabaquismo - Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbamazepina. 3 indicaciones predichas."
 permalink: /news/carbamazepina/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Carbamazepina
@@ -37,6 +37,26 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 
 ## Noticias relacionadas (50)
 
+### [La Justicia ordenó a PAMI La Rioja cubrir el 100% de un tratamiento contra el cáncer para una afiliada - Nueva Rioja](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQmtYOHoxU1RwODZzYnJQd2hrOU4xZ1hJZ0JLMlNpZDRKM3BzTEE5OGVidHJiZlRIT0RjdlI3ek8wMTFxS0ZTOEE2U1lydnVWcXkyaGJib3A0ZnFuYTN1Y1h5dFo4ckI2UndmdndleEh3RXl0YUp5S1d4VzBzV0Z2UDFCVVZNYjdPN3dCd1dMUTJMR1Q3aDN1TjBsYmlOQzl2STY1SlpRaWJoeEw0bzF4X2V4YVB6SUxoYTRNX1VRZDlRSkJnZ0xnTUZlcU1WMGlmR2ZvLXBpa9IB0AFBVV95cUxQUWd3YnphOU9PWjlMeWluNmpsR1ZzWHEtNzFheWVJV2k2RHYtNnpXTlk4RUJGV3RHejNQc1FVNm5BLWJYOG5BSE5JdWFleVc0UVRmNW1zMzhNX2lOdGVFcjlFbE9tSF9GZUpmQ2pPdTVXTXZIbVdCbnVpQVF1MjFrclJ3Skk0M1liUkIyWkYta2dJb01qVVRkSXF4NW16OEFaZURyNS1ESG45d085TEI0QnA1aTA2cTZXdVpXRURUc0Ewek1rbjJ1SEFzYlNiQXZ6?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Nueva Rioja](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQmtYOHoxU1RwODZzYnJQd2hrOU4xZ1hJZ0JLMlNpZDRKM3BzTEE5OGVidHJiZlRIT0RjdlI3ek8wMTFxS0ZTOEE2U1lydnVWcXkyaGJib3A0ZnFuYTN1Y1h5dFo4ckI2UndmdndleEh3RXl0YUp5S1d4VzBzV0Z2UDFCVVZNYjdPN3dCd1dMUTJMR1Q3aDN1TjBsYmlOQzl2STY1SlpRaWJoeEw0bzF4X2V4YVB6SUxoYTRNX1VRZDlRSkJnZ0xnTUZlcU1WMGlmR2ZvLXBpa9IB0AFBVV95cUxQUWd3YnphOU9PWjlMeWluNmpsR1ZzWHEtNzFheWVJV2k2RHYtNnpXTlk4RUJGV3RHejNQc1FVNm5BLWJYOG5BSE5JdWFleVc0UVRmNW1zMzhNX2lOdGVFcjlFbE9tSF9GZUpmQ2pPdTVXTXZIbVdCbnVpQVF1MjFrclJ3Skk0M1liUkIyWkYta2dJb01qVVRkSXF4NW16OEFaZURyNS1ESG45d085TEI0QnA1aTA2cTZXdVpXRURUc0Ewek1rbjJ1SEFzYlNiQXZ6?oc=5)
+
+---
+
+### [La mitad de todos los tipos de cáncer se deben a solo dos hábitos evitables - Independent en Español](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZnhLWTg1elFjZ3BHeGlBZ3FMbVJZTV93NTVKNVE0VUhXQUdXTkdpY0p5Q2FuSG45T2VmeXBuUGZKdHlVR3hOQ0VVRml4YlFoZVFST2d6VlN2eF9jd1pwNzZEc25jY19ZekU3emM1WVRIMVRyTUhPMlhrdXROVWdtSnA2LUloQ200cm81UDl5WkRBTzRtNUpjcHNWSy0zUk1s?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Independent en Español](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZnhLWTg1elFjZ3BHeGlBZ3FMbVJZTV93NTVKNVE0VUhXQUdXTkdpY0p5Q2FuSG45T2VmeXBuUGZKdHlVR3hOQ0VVRml4YlFoZVFST2d6VlN2eF9jd1pwNzZEc25jY19ZekU3emM1WVRIMVRyTUhPMlhrdXROVWdtSnA2LUloQ200cm81UDl5WkRBTzRtNUpjcHNWSy0zUk1s?oc=5)
+
+---
+
 ### [Los primeros síntomas del cáncer de cuello uterino a los que debes prestar atención y por los cuales deberías ir urgente al médico - La Gaceta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnFQajdiSlRtbm0wVTJ6eE83ZzhiTl9kaTFOY1FmOUJtMXUwdmJuUzlrcUxVaWNlajNyaXRubEJmMVNsRmVtT2pDN0E5X0dOQXUybnZjRGlHZ3kxRzhfSWV0Vm1qbW5ZeVRaYVFSLURJN0cwdmx5bEw5bXdTeHhYMXJ6LW1oeUh1UkVsNkluOExsNnJhT0J5Z3c5ZERhVHRWV0VmV0FPQnN0WHE2NTR6NUY3NktVSFhXbl9yYmp6QUFveF9hMFc4RUkxdVZsbUpEbE9xb1JqYTFab1RuaWdFd1B4OUlJenfSAe8BQVVfeXFMTjRWTzZGMXN3QU9IazNXeUJDRXdrYm5pVHZRYmtsQ0pBODF1c0tOMlVhVGNuQTV0U1RudW84WFlGUVpTQkpVSDllMG42bGU0cVNfd29wb01oVWJyeFJTcUZGajRPTjJmaEtSZFNoMFhXdjFfU09YZDJMQ0RqLWNmTDl4NjhtZzBMS0NpTnRXVGIxOXAwbDFZMlA1S01EaVFLZGlWTXlrZjM1QnNmWGJDbE5vTG5SU05xclJTY1lLMXJNZTBDbDlYcG5LdUJldUhRWWx4TmwwMVNRaGlOQklzRlNwYjJjRUpjLWNpVzU3UDA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cáncer</span>
@@ -47,6 +67,16 @@ Fuente: [La Gaceta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnF
 
 ---
 
+### [Infosalus.- CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+---
+
 ### [La herencia de Mónica García: el freno a nuevos medicamentos contra el cáncer o el alzhéimer marca otro cap...](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cáncer</span>
@@ -54,6 +84,16 @@ Fuente: [La Gaceta](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1NQQnF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
+
+---
+
+### [El 11-S sigue matando 25 años después: 6.897 fallecidos por cáncer como consecuencia del atentado](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUGFTcW91S1VmQW5idURjaFJiTUhsWkNpbWx6N1dmbGVqcWFNbkM3ZjZyRDB3OXQ5SjdsRWlsaHQ4N0szSEE2RlBrMnVpVjBIMmlueGJjV2FHc0xnRURZeXJMZFZZYV9aNWtHaEtlX0x4MTB5SERlS1JqaDlRemx6YWJuYlRJd3BYcmJlUjUzYU13WHBCU0NvMWdkNVphLWRqLWg0ZVlsMVZZMWVKYmZ3RURQdmFVNVA4Yldnby13TElraFdxYk4wNk56YUpZTnpGcUJOXy1MVdIB3AFBVV95cUxNdFl4M0lLOVd2S192UFl1UDE0ZDIxQUxPaGlHeXVwbDhkT3VoNHdqaFk2amY4T21CQVMxMTNmd3pZRUdCd2lmLXRPS0xjM1NiSzNHWFN0eEhZWnFMd1VFeWw4NFRBQkExMXhtVk5mSmwwaEVFcUpPdWFDeURRX2tfcGdGLUEwT2d0MVpKWE1yUnk0VkV4QlNLMW9EXzRKUHEyMHBLeGwxSVpSMHkwQVRlaFloSkRVOEtBOVVNMlFEQVExblNma3l2eGhPdXptVFlXRnM3dHRHdlhtMDJt?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUGFTcW91S1VmQW5idURjaFJiTUhsWkNpbWx6N1dmbGVqcWFNbkM3ZjZyRDB3OXQ5SjdsRWlsaHQ4N0szSEE2RlBrMnVpVjBIMmlueGJjV2FHc0xnRURZeXJMZFZZYV9aNWtHaEtlX0x4MTB5SERlS1JqaDlRemx6YWJuYlRJd3BYcmJlUjUzYU13WHBCU0NvMWdkNVphLWRqLWg0ZVlsMVZZMWVKYmZ3RURQdmFVNVA4Yldnby13TElraFdxYk4wNk56YUpZTnpGcUJOXy1MVdIB3AFBVV95cUxNdFl4M0lLOVd2S192UFl1UDE0ZDIxQUxPaGlHeXVwbDhkT3VoNHdqaFk2amY4T21CQVMxMTNmd3pZRUdCd2lmLXRPS0xjM1NiSzNHWFN0eEhZWnFMd1VFeWw4NFRBQkExMXhtVk5mSmwwaEVFcUpPdWFDeURRX2tfcGdGLUEwT2d0MVpKWE1yUnk0VkV4QlNLMW9EXzRKUHEyMHBLeGwxSVpSMHkwQVRlaFloSkRVOEtBOVVNMlFEQVExblNma3l2eGhPdXptVFlXRnM3dHRHdlhtMDJt?oc=5)
 
 ---
 
@@ -494,46 +534,6 @@ Fuente: [Remolacha](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1Z3htbXl
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMie0FVX3lxTFA3TnJVS0YwTU1aWUZYUWk5aVBfcVJ6WlVFWHJEYkI2NG9hSnNLMVB2R1gwRFFwYTV6Ujg4LVlrZV94VjBIeGprRmI4VENaTzg5MEUxNGtfVTVya0RrT0lncWNWc2s4c1VQaGpvcWdHUmRxZWQ2TmF4dEhzbw?oc=5)
-
----
-
-### [Princesa Kate enfrenta su mortalidad en documental sobre el cáncer - El Comercio de Colorado](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeThCOGEzRlU3SWRyY3F1VmVuRHVCM2VtaEUzUC1pVTJuMk1xeU12RFRnXzlCV3Awb25hM1JDVXNkY2ZHT0hGeG1nVHE2b2t6eXJmeTgwQjFZQ3JtTUMydXVpY3p0SnBhUHdfX21VbnBJZG1lTTJvaVNJd0lSdzk3d2M5X1NiMnVmTTNHSThudnNZMmFrMkZsV2pMZzRQYlNLaEE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [El Comercio de Colorado](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeThCOGEzRlU3SWRyY3F1VmVuRHVCM2VtaEUzUC1pVTJuMk1xeU12RFRnXzlCV3Awb25hM1JDVXNkY2ZHT0hGeG1nVHE2b2t6eXJmeTgwQjFZQ3JtTUMydXVpY3p0SnBhUHdfX21VbnBJZG1lTTJvaVNJd0lSdzk3d2M5X1NiMnVmTTNHSThudnNZMmFrMkZsV2pMZzRQYlNLaEE?oc=5)
-
----
-
-### [Jonathan Frakes revela que enfrentó cáncer de vejiga y cuenta cómo descubrió la enfermedad - Imagen Zacatecas](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGF2NklaSEIyMjh4LVZnRTQ4UVR2TnFaSVhHcWhjbnJLQjMwejNOTlQ1Sm5PUVBSLVFKT0pNRDgxeU8wcEltOGwtOHR5dTl5X051elFQcktOY1pqRC03ZmY0eXdMcjctakRTN19YYmZGQ2ducTVURl9MazRSZVFxQnNjZkRDOFQ1WEdod29zRktRV0w2U1FYWUhFazFzWWsxNnFvQnZSTTdTU3VWWEViNE1kQUE1d3JPN1pNQUxn?oc=5)
-
-2026-11-29 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Imagen Zacatecas](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGF2NklaSEIyMjh4LVZnRTQ4UVR2TnFaSVhHcWhjbnJLQjMwejNOTlQ1Sm5PUVBSLVFKT0pNRDgxeU8wcEltOGwtOHR5dTl5X051elFQcktOY1pqRC03ZmY0eXdMcjctakRTN19YYmZGQ2ducTVURl9MazRSZVFxQnNjZkRDOFQ1WEdod29zRktRV0w2U1FYWUhFazFzWWsxNnFvQnZSTTdTU3VWWEViNE1kQUE1d3JPN1pNQUxn?oc=5)
-
----
-
-### [¿Comer tomate o hacerse la vasectomía previene el cáncer de próstata? Oncólogo aclara seis mitos sobre la enfermedad - La Nación Costa Rica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQURQTHNvdnNySmxUam4zekV6WjdXSGVfQUlYbEtZbUhScGw1M3ExRzF6MVU5X1p0S2MtUU9hTVlISVVzMjdPWEdIX0xnMnoyZktlOEs5dGRXbXhYNHR3dy1Ed0FZeldsWEpUNzViejFuVlJ6SzJQZWJ0MGpDbzFVYU9XWlFsY2EyRHA3d1c0TGRJWG1oTHFaSlFhbGRKX2RvTGo5WXQySkJ4SC1iRHU1ODEzMA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [La Nación Costa Rica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQURQTHNvdnNySmxUam4zekV6WjdXSGVfQUlYbEtZbUhScGw1M3ExRzF6MVU5X1p0S2MtUU9hTVlISVVzMjdPWEdIX0xnMnoyZktlOEs5dGRXbXhYNHR3dy1Ed0FZeldsWEpUNzViejFuVlJ6SzJQZWJ0MGpDbzFVYU9XWlFsY2EyRHA3d1c0TGRJWG1oTHFaSlFhbGRKX2RvTGo5WXQySkJ4SC1iRHU1ODEzMA?oc=5)
-
----
-
-### [El diagnóstico de cáncer que sorprendió a Jonathan Frakes, estrella de ‘Star Trek’: así logró detectarlo a tiempo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOFd4MTZSSGxXOENqa0pzSEZraWxLRFFJeHRtQTRtVHRSMXc1RERlMW1IQkY2V0d2a1VLbVBHN2xfa3pXWVk5YVBDeDFSQ0pPY1Nmbjl5bnM3SVZQOXlRajVpbVJiX2RpbjVkNUVvandfNmtDZjFFNnhDTjJYQnU4LVRLazJKSmFacVRVdWdlOGVhLUJzYzJ5NjFCRldvU0c0dW9PUGV3b1ZlLW1UZ296cmhxaFJRekoybHVISzVzeDNybWlacWlpeENFS3JWVmFTeGs2b2xPa1Z4N2h5NVdvSnZlZElleUxPNlNDRnAzcUtIbTDSAY4CQVVfeXFMUEZTRHo3MGRHd19BNkFBdHY0cUFVNG96MHpIa1psRjF1R3VRTGxCRkRhdG9kNUFWSzFTM0FkTlFOdXNxZFJ5RFpNMVdEWldiTzdUM2h0ZVk2eXV6Y2ktV3dMVWRRby1IWC1RS1ZkbktlbXB2VkVGNV9neEl3dkFDU25PTEtMeWc3QmxUMHlUNzdGNmkwTEk0UExzN3pqZ2N2c3VFZmFoSk1mcUQ0MGdPUk02bzRSSVVGcjVTRGVkX0FzbmFJVWVtcTZUc1lvWDh2MVA5NS1CQW9WWUNBdEJaZjc2bTN5bzhLcUx4VnRfdm5TNl9MQU1aYmlod3FQWjBuUFZoazJucDB0bmdRQW5B?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOFd4MTZSSGxXOENqa0pzSEZraWxLRFFJeHRtQTRtVHRSMXc1RERlMW1IQkY2V0d2a1VLbVBHN2xfa3pXWVk5YVBDeDFSQ0pPY1Nmbjl5bnM3SVZQOXlRajVpbVJiX2RpbjVkNUVvandfNmtDZjFFNnhDTjJYQnU4LVRLazJKSmFacVRVdWdlOGVhLUJzYzJ5NjFCRldvU0c0dW9PUGV3b1ZlLW1UZ296cmhxaFJRekoybHVISzVzeDNybWlacWlpeENFS3JWVmFTeGs2b2xPa1Z4N2h5NVdvSnZlZElleUxPNlNDRnAzcUtIbTDSAY4CQVVfeXFMUEZTRHo3MGRHd19BNkFBdHY0cUFVNG96MHpIa1psRjF1R3VRTGxCRkRhdG9kNUFWSzFTM0FkTlFOdXNxZFJ5RFpNMVdEWldiTzdUM2h0ZVk2eXV6Y2ktV3dMVWRRby1IWC1RS1ZkbktlbXB2VkVGNV9neEl3dkFDU25PTEtMeWc3QmxUMHlUNzdGNmkwTEk0UExzN3pqZ2N2c3VFZmFoSk1mcUQ0MGdPUk02bzRSSVVGcjVTRGVkX0FzbmFJVWVtcTZUc1lvWDh2MVA5NS1CQW9WWUNBdEJaZjc2bTN5bzhLcUx4VnRfdm5TNl9MQU1aYmlod3FQWjBuUFZoazJucDB0bmdRQW5B?oc=5)
 
 ---
 

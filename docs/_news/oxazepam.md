@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxazepam. 1 indicaciones predichas."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Oxazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxazepam?">
-<strong>Oxazepam</strong> tiene actualmente <strong>39 noticias</strong> y 1 indicaciones predichas.
+<strong>Oxazepam</strong> tiene actualmente <strong>40 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Oxazepam con las úl
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (40)
+
+### [Prometían quemar grasa y reducir la ansiedad, pero una serie de denuncias encendió las alarmas de la ANMAT](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTldybk5lUWlVY1diRnJ5V1pPSnAzamwtM1pwcE1hTnFDaGp5SVRGSUVHOGYyUDU0RTVPYWllbmpxNlJESGU2XzZJT1doUVFQVFcwdW5Vd2pLaURIM1hKY2VadGNVNHA5V2xzN2ZqX1hzSWR6VzhkS2ZTMDZzVU10WVNPQ3BicGY1YW96UXhDV0M1T0xWY2RiTTRNNDg2XzVhSHprbjNqcTJNLXdYaGFrWktndl91ZHFnTDljVzN2dTVB0gHeAUFVX3lxTFBhV3JtMHNURnFMOGZZdjMySE1JMFFoT0hZS016RW9CTGFyNUJEbDAwejgzRnA2RmM2cVhGODZIdll5SWRicFhEaUlZNVQ1SEo4Z2VlRFQtZFVWMW5QRmF3MGowTmJmX18yRlRXSnZBYzN5WlZyWURid2dIS1hrN1NmdmxpbnhmdnQtT1pkUmtmTnlHZXhDWEVfMG82a2p0R0FiTGJpa09YV00zNmhtTG5YNEx4MG1zVnJfTjBaMTIyMi1aRVVKcUxKcV9PRWdqcTZhYm8tSmFLdUttR1B2Zw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [TN](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTldybk5lUWlVY1diRnJ5V1pPSnAzamwtM1pwcE1hTnFDaGp5SVRGSUVHOGYyUDU0RTVPYWllbmpxNlJESGU2XzZJT1doUVFQVFcwdW5Vd2pLaURIM1hKY2VadGNVNHA5V2xzN2ZqX1hzSWR6VzhkS2ZTMDZzVU10WVNPQ3BicGY1YW96UXhDV0M1T0xWY2RiTTRNNDg2XzVhSHprbjNqcTJNLXdYaGFrWktndl91ZHFnTDljVzN2dTVB0gHeAUFVX3lxTFBhV3JtMHNURnFMOGZZdjMySE1JMFFoT0hZS016RW9CTGFyNUJEbDAwejgzRnA2RmM2cVhGODZIdll5SWRicFhEaUlZNVQ1SEo4Z2VlRFQtZFVWMW5QRmF3MGowTmJmX18yRlRXSnZBYzN5WlZyWURid2dIS1hrN1NmdmxpbnhmdnQtT1pkUmtmTnlHZXhDWEVfMG82a2p0R0FiTGJpa09YV00zNmhtTG5YNEx4MG1zVnJfTjBaMTIyMi1aRVVKcUxKcV9PRWdqcTZhYm8tSmFLdUttR1B2Zw?oc=5)
+
+---
 
 ### [Según la psicología, las personas que siguen rituales inofensivos en su rutina suelen tener más ansiedad de la que creen - Radio Mitre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1lRdG5lTXRvYnpfUnFBSE90bDF6VnFZZ1pTQ2ZQSXJfVWQ3dk95RlpBRFpaRW0xSnE2eUFxa2ZRTFZ3Vnk0YnJJNU9fTlU0ZF9mYkw1S2hXVFloc0VXRkFVWVZJX1dlRFV6OWMtWEdNWTRBNUxVcmFabUh4am12bDJVc0Z1WktqN1MwWUxaWi1FTzR5Si1rd0t0YmQ0UWhLMFJ3TkFfUmYxUXptNjBBUkVsVTU0LXRrZUNJUHZNaTNvSmJNYVQ5cS1pSnh6ME9qYUpKdnViZEc2N29UVEp2YllOUl9wdXdXZlVhbjZ3UTlUVFd3OWc?oc=5)
 
