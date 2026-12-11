@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 40 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 42 noticias, 2 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>40 noticias</strong> y 2 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>42 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,29 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (42)
+
+### [Ansiedad, insomnio y depresión: los problemas de salud mental que más se ven en las consultas de Primaria - 20 Minutos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVpPc19HT3hYaUhyWWZILTd2cWd3VHhkY3IteVFZM1RtZGxsMDVQV3AzME9UUEtIbTZXel9WRDNFTFZPMmJBeFExZnJjNFBBNHk2Z3JUVDV2b0pONFR4OWV6cGZRaEhvbTc4dExCRnFEYmo3ZmdlXzZra3B2UXhTTHFMaFFjQ2NRTUxwdm9oYUJqTEtRVUgtWllMa0VxdmZiRWo3d0hoQVlQNmR2NS1DZHdQWmVzZUJXMU81ajdlOHE1a2FnVDB6UEpFa1JoNEpLRTllaQ?oc=5)
+
+2026-12-10
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVpPc19HT3hYaUhyWWZILTd2cWd3VHhkY3IteVFZM1RtZGxsMDVQV3AzME9UUEtIbTZXel9WRDNFTFZPMmJBeFExZnJjNFBBNHk2Z3JUVDV2b0pONFR4OWV6cGZRaEhvbTc4dExCRnFEYmo3ZmdlXzZra3B2UXhTTHFMaFFjQ2NRTUxwdm9oYUJqTEtRVUgtWllMa0VxdmZiRWo3d0hoQVlQNmR2NS1DZHdQWmVzZUJXMU81ajdlOHE1a2FnVDB6UEpFa1JoNEpLRTllaQ?oc=5)
+
+---
 
 ### [Prometían quemar grasa y reducir la ansiedad, pero una serie de denuncias encendió las alarmas de la ANMAT](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTldybk5lUWlVY1diRnJ5V1pPSnAzamwtM1pwcE1hTnFDaGp5SVRGSUVHOGYyUDU0RTVPYWllbmpxNlJESGU2XzZJT1doUVFQVFcwdW5Vd2pLaURIM1hKY2VadGNVNHA5V2xzN2ZqX1hzSWR6VzhkS2ZTMDZzVU10WVNPQ3BicGY1YW96UXhDV0M1T0xWY2RiTTRNNDg2XzVhSHprbjNqcTJNLXdYaGFrWktndl91ZHFnTDljVzN2dTVB0gHeAUFVX3lxTFBhV3JtMHNURnFMOGZZdjMySE1JMFFoT0hZS016RW9CTGFyNUJEbDAwejgzRnA2RmM2cVhGODZIdll5SWRicFhEaUlZNVQ1SEo4Z2VlRFQtZFVWMW5QRmF3MGowTmJmX18yRlRXSnZBYzN5WlZyWURid2dIS1hrN1NmdmxpbnhmdnQtT1pkUmtmTnlHZXhDWEVfMG82a2p0R0FiTGJpa09YV00zNmhtTG5YNEx4MG1zVnJfTjBaMTIyMi1aRVVKcUxKcV9PRWdqcTZhYm8tSmFLdUttR1B2Zw?oc=5)
 
 2026-12-10
 
 Fuente: [TN](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTldybk5lUWlVY1diRnJ5V1pPSnAzamwtM1pwcE1hTnFDaGp5SVRGSUVHOGYyUDU0RTVPYWllbmpxNlJESGU2XzZJT1doUVFQVFcwdW5Vd2pLaURIM1hKY2VadGNVNHA5V2xzN2ZqX1hzSWR6VzhkS2ZTMDZzVU10WVNPQ3BicGY1YW96UXhDV0M1T0xWY2RiTTRNNDg2XzVhSHprbjNqcTJNLXdYaGFrWktndl91ZHFnTDljVzN2dTVB0gHeAUFVX3lxTFBhV3JtMHNURnFMOGZZdjMySE1JMFFoT0hZS016RW9CTGFyNUJEbDAwejgzRnA2RmM2cVhGODZIdll5SWRicFhEaUlZNVQ1SEo4Z2VlRFQtZFVWMW5QRmF3MGowTmJmX18yRlRXSnZBYzN5WlZyWURid2dIS1hrN1NmdmxpbnhmdnQtT1pkUmtmTnlHZXhDWEVfMG82a2p0R0FiTGJpa09YV00zNmhtTG5YNEx4MG1zVnJfTjBaMTIyMi1aRVVKcUxKcV9PRWdqcTZhYm8tSmFLdUttR1B2Zw?oc=5)
+
+---
+
+### [¿Es el miedo a lo desconocido un factor que intensifica la ansiedad en adultos jóvenes?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGdfa0JVTEx3TURvX2I5cWZvU2hLY1ZHRmdVa1ZZRVdNTzgxejRuUTRhbHozWkpMMGUxLWJRWmFFNzJtZXhlMnRtelcxREpSTFNXX2VlQkZpR0dRLTdONXhrSUZXN0drbENyVjYyc29TaXEyb1ptTFJuVU5rZDVFOVdpM2h4cm96YkstcnRrVzlwRDVpRGhiT19wZ2Y3WEY5ems1bmUwaFFwTWpmcWc?oc=5)
+
+2026-12-09
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGdfa0JVTEx3TURvX2I5cWZvU2hLY1ZHRmdVa1ZZRVdNTzgxejRuUTRhbHozWkpMMGUxLWJRWmFFNzJtZXhlMnRtelcxREpSTFNXX2VlQkZpR0dRLTdONXhrSUZXN0drbENyVjYyc29TaXEyb1ptTFJuVU5rZDVFOVdpM2h4cm96YkstcnRrVzlwRDVpRGhiT19wZ2Y3WEY5ems1bmUwaFFwTWpmcWc?oc=5)
 
 ---
 

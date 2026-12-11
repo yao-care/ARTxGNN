@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flunitrazepam. 8 indicaciones predichas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Flunitrazepam
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 
 ## Noticias relacionadas (50)
 
+### [Ansiedad, insomnio y depresión: los problemas de salud mental que más se ven en las consultas de Primaria - 20 Minutos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVpPc19HT3hYaUhyWWZILTd2cWd3VHhkY3IteVFZM1RtZGxsMDVQV3AzME9UUEtIbTZXel9WRDNFTFZPMmJBeFExZnJjNFBBNHk2Z3JUVDV2b0pONFR4OWV6cGZRaEhvbTc4dExCRnFEYmo3ZmdlXzZra3B2UXhTTHFMaFFjQ2NRTUxwdm9oYUJqTEtRVUgtWllMa0VxdmZiRWo3d0hoQVlQNmR2NS1DZHdQWmVzZUJXMU81ajdlOHE1a2FnVDB6UEpFa1JoNEpLRTllaQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVpPc19HT3hYaUhyWWZILTd2cWd3VHhkY3IteVFZM1RtZGxsMDVQV3AzME9UUEtIbTZXel9WRDNFTFZPMmJBeFExZnJjNFBBNHk2Z3JUVDV2b0pONFR4OWV6cGZRaEhvbTc4dExCRnFEYmo3ZmdlXzZra3B2UXhTTHFMaFFjQ2NRTUxwdm9oYUJqTEtRVUgtWllMa0VxdmZiRWo3d0hoQVlQNmR2NS1DZHdQWmVzZUJXMU81ajdlOHE1a2FnVDB6UEpFa1JoNEpLRTllaQ?oc=5)
+
+---
+
 ### [Prometían quemar grasa y reducir la ansiedad, pero una serie de denuncias encendió las alarmas de la ANMAT](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTldybk5lUWlVY1diRnJ5V1pPSnAzamwtM1pwcE1hTnFDaGp5SVRGSUVHOGYyUDU0RTVPYWllbmpxNlJESGU2XzZJT1doUVFQVFcwdW5Vd2pLaURIM1hKY2VadGNVNHA5V2xzN2ZqX1hzSWR6VzhkS2ZTMDZzVU10WVNPQ3BicGY1YW96UXhDV0M1T0xWY2RiTTRNNDg2XzVhSHprbjNqcTJNLXdYaGFrWktndl91ZHFnTDljVzN2dTVB0gHeAUFVX3lxTFBhV3JtMHNURnFMOGZZdjMySE1JMFFoT0hZS016RW9CTGFyNUJEbDAwejgzRnA2RmM2cVhGODZIdll5SWRicFhEaUlZNVQ1SEo4Z2VlRFQtZFVWMW5QRmF3MGowTmJmX18yRlRXSnZBYzN5WlZyWURid2dIS1hrN1NmdmxpbnhmdnQtT1pkUmtmTnlHZXhDWEVfMG82a2p0R0FiTGJpa09YV00zNmhtTG5YNEx4MG1zVnJfTjBaMTIyMi1aRVVKcUxKcV9PRWdqcTZhYm8tSmFLdUttR1B2Zw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">ansiedad</span>
@@ -49,6 +59,16 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [TN](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTldybk5lUWlVY1diRnJ5V1pPSnAzamwtM1pwcE1hTnFDaGp5SVRGSUVHOGYyUDU0RTVPYWllbmpxNlJESGU2XzZJT1doUVFQVFcwdW5Vd2pLaURIM1hKY2VadGNVNHA5V2xzN2ZqX1hzSWR6VzhkS2ZTMDZzVU10WVNPQ3BicGY1YW96UXhDV0M1T0xWY2RiTTRNNDg2XzVhSHprbjNqcTJNLXdYaGFrWktndl91ZHFnTDljVzN2dTVB0gHeAUFVX3lxTFBhV3JtMHNURnFMOGZZdjMySE1JMFFoT0hZS016RW9CTGFyNUJEbDAwejgzRnA2RmM2cVhGODZIdll5SWRicFhEaUlZNVQ1SEo4Z2VlRFQtZFVWMW5QRmF3MGowTmJmX18yRlRXSnZBYzN5WlZyWURid2dIS1hrN1NmdmxpbnhmdnQtT1pkUmtmTnlHZXhDWEVfMG82a2p0R0FiTGJpa09YV00zNmhtTG5YNEx4MG1zVnJfTjBaMTIyMi1aRVVKcUxKcV9PRWdqcTZhYm8tSmFLdUttR1B2Zw?oc=5)
+
+---
+
+### [¿Es el miedo a lo desconocido un factor que intensifica la ansiedad en adultos jóvenes?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGdfa0JVTEx3TURvX2I5cWZvU2hLY1ZHRmdVa1ZZRVdNTzgxejRuUTRhbHozWkpMMGUxLWJRWmFFNzJtZXhlMnRtelcxREpSTFNXX2VlQkZpR0dRLTdONXhrSUZXN0drbENyVjYyc29TaXEyb1ptTFJuVU5rZDVFOVdpM2h4cm96YkstcnRrVzlwRDVpRGhiT19wZ2Y3WEY5ems1bmUwaFFwTWpmcWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGdfa0JVTEx3TURvX2I5cWZvU2hLY1ZHRmdVa1ZZRVdNTzgxejRuUTRhbHozWkpMMGUxLWJRWmFFNzJtZXhlMnRtelcxREpSTFNXX2VlQkZpR0dRLTdONXhrSUZXN0drbENyVjYyc29TaXEyb1ptTFJuVU5rZDVFOVdpM2h4cm96YkstcnRrVzlwRDVpRGhiT19wZ2Y3WEY5ems1bmUwaFFwTWpmcWc?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxP
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Diario Tiempo21](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTFJWjJwTDZLczFrZl9vMmtWQkVLSm9vZjhGdnRONHVSNzlEcHcwNF9ITjIzYk05S0hCWVZxb2hJTl9fdTRjc1YxRU9oMXBHRmNQX0RVZnRLOHdleFdjOHRGbnBvTm1wa1VUdGRMZmJDUE9YX0l5OHhrdnZ6M0J2c0FIRUYzSUZJckpUWlRLSy0zUDA0T202VTZYMHU3X2dISGRJRW05OFF4RVZHV0NXY05n?oc=5)
-
----
-
-### [La ansiedad no siempre llega con una gran crisis: seis síntomas de que algo va mal según los expertos](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHJ5a1Fib3U1X3M3aTdUNjFUc3FUZ1NDazd5bkE2bk9GeW5KTEt6V2dESHNtSmNhR3BkN3F6NEJNeU52c3V5emhhQmRMM215MXI5WVV0aWJoV1hWLXhRdkxlb3hTd2FHcEk1U0QydFZMa29VU1ppcEJzZkRYOHp5RWdPdnpsbjJYcU85eFJlcUFhak40dGxFdFRjZUtmOEFuR0tDaUpvcnRSSlp3TEZTOHNrdFBlZXBMQ3FBYWFR0gHDAUFVX3lxTE55NERSWmw3SldoY0Rlclk5OXM0c3QxUHFVaktjcWFEU0RnVlFlTWs5amd6N09aVV9FLXpfUW1id25xbWFqUDFIMEk5S3hreWVtUjMxZV9WX1ViN01EaHRBM3pRcVdHS0EzaVRleTV1S0hsQlI0bW1senFjQUU2OFg3ZlpPWDk0UWxIT19SRnBjRG55Smh3RnJkUmxlMmZTSE9TenhsSHZRd0NWem9sMEpZeFU4dFotZm1QZ24yT1NjMS1FTQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHJ5a1Fib3U1X3M3aTdUNjFUc3FUZ1NDazd5bkE2bk9GeW5KTEt6V2dESHNtSmNhR3BkN3F6NEJNeU52c3V5emhhQmRMM215MXI5WVV0aWJoV1hWLXhRdkxlb3hTd2FHcEk1U0QydFZMa29VU1ppcEJzZkRYOHp5RWdPdnpsbjJYcU85eFJlcUFhak40dGxFdFRjZUtmOEFuR0tDaUpvcnRSSlp3TEZTOHNrdFBlZXBMQ3FBYWFR0gHDAUFVX3lxTE55NERSWmw3SldoY0Rlclk5OXM0c3QxUHFVaktjcWFEU0RnVlFlTWs5amd6N09aVV9FLXpfUW1id25xbWFqUDFIMEk5S3hreWVtUjMxZV9WX1ViN01EaHRBM3pRcVdHS0EzaVRleTV1S0hsQlI0bW1senFjQUU2OFg3ZlpPWDk0UWxIT19SRnBjRG55Smh3RnJkUmxlMmZTSE9TenhsSHZRd0NWem9sMEpZeFU4dFotZm1QZ24yT1NjMS1FTQ?oc=5)
-
----
-
-### [Ansiedad al hablar por teléfono: causas y cómo superarla hoy - Revista Selecciones México](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXNUaEZFY1M5NHZPb0NMWjdMZVBMZTVtb3RBX0JWOW84bHhjMDhndG96dDdHeHJtV096U2JLNlNpVXRZQ0NldHZ5dkxoeklfbWpFUkt6emwzVEZ4TTJNU1dadTJuQ2V5OTJ2d2NFSEhEQkhpR05tdy1ZNlNubDdFZUJncTZOcWtVVmhic055Mkk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXNUaEZFY1M5NHZPb0NMWjdMZVBMZTVtb3RBX0JWOW84bHhjMDhndG96dDdHeHJtV096U2JLNlNpVXRZQ0NldHZ5dkxoeklfbWpFUkt6emwzVEZ4TTJNU1dadTJuQ2V5OTJ2d2NFSEhEQkhpR05tdy1ZNlNubDdFZUJncTZOcWtVVmhic055Mkk?oc=5)
 
 ---
 

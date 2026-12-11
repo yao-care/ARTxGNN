@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 24 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 27 noticias, 5 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>24 noticias</strong> y 5 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>27 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (27)
+
+### [Matute aboga por cambio "radical" del plan de formación sanitaria para "crecer de forma ordenada" y no como "un tumor"](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYkQ4WjNnZEFLa0stZEZWRmo4Q1I1QzdjR1FKa1BDTWJqb2RZS25iY0t5MEVzU1FWMGgwMFAwUV8zc2x4SEFzLVFzRk81ejRMY3lhazRtVzNueGo2aVFnb2thdF9pMG84ekdrWHR4ank4UGZzWDZORXE0QnZuX0c0MVYtNksxaXYyT0hUMzUwdkRUby1PcGRzUG5weHJIMXVBSGxNNjRldHRQdUxfVW14TVhzLWVHenljYW1MODVuZEtIMDh2a2hlNnBPeTFaRmV6N0lFZW4zdEozQzd0dWRQc3FB?oc=5)
+
+2026-12-11
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYkQ4WjNnZEFLa0stZEZWRmo4Q1I1QzdjR1FKa1BDTWJqb2RZS25iY0t5MEVzU1FWMGgwMFAwUV8zc2x4SEFzLVFzRk81ejRMY3lhazRtVzNueGo2aVFnb2thdF9pMG84ekdrWHR4ank4UGZzWDZORXE0QnZuX0c0MVYtNksxaXYyT0hUMzUwdkRUby1PcGRzUG5weHJIMXVBSGxNNjRldHRQdUxfVW14TVhzLWVHenljYW1MODVuZEtIMDh2a2hlNnBPeTFaRmV6N0lFZW4zdEozQzd0dWRQc3FB?oc=5)
+
+---
+
+### [Plan de choque en salud supera 632.000 atenciones, pero persisten trabas por deudas de las EPS](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyWXRnWHVIRTJKRHRmQVNPQzQ0YWx5YUdjcnM2RnJ5YTYwTjdtckhQRnJxcVAxSHdGajk3VThzc05kOEU4Rm5BU0pVN01fckFuUEM3XzZaT0M2QjJkUE5OU3EtWHgtNS1oMkcxV25haXAzdXRpRlRYam02dzFmMEhQMWNkVHAzLXQ4blBmUmJ6bTNPX1RwUWxRajJ4a29hU1NXV3JydmJ2eDBrWHlKU2p4aHpIbVFmUTZkckpoMDdISFJETjlUTTA0YW5TS1Iw0gHuAUFVX3lxTE5LSU14bFo1NVJhR2VDbDBmS0wzOVoxXzlQSTVjU05SM21MdlRRbGpJSDdtSC1DQ2lJZ2lnVHRkNzVHQ2pPZTd5aFYyVjV6UzZlYTBsazlFS2h6azJBMnFoNlVRcXlGZ2RtR25JMnB6SExfeWhoTE44TU5rb0Flelk2d1Q4UEJpcjNxQUR1X3RNX1dGMWJDZWtKaS00M05mNncwSEtnNlBiZXFOU0pzUDJYakJIR1MwWWVXZTFuUHZpOTNmeld1UVF5eFp6V3dPRVRvdjcwcVJIbER1VTJVaEFhaEtmdTBPd1ZTVmg4Ync?oc=5)
+
+2026-12-11
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyWXRnWHVIRTJKRHRmQVNPQzQ0YWx5YUdjcnM2RnJ5YTYwTjdtckhQRnJxcVAxSHdGajk3VThzc05kOEU4Rm5BU0pVN01fckFuUEM3XzZaT0M2QjJkUE5OU3EtWHgtNS1oMkcxV25haXAzdXRpRlRYam02dzFmMEhQMWNkVHAzLXQ4blBmUmJ6bTNPX1RwUWxRajJ4a29hU1NXV3JydmJ2eDBrWHlKU2p4aHpIbVFmUTZkckpoMDdISFJETjlUTTA0YW5TS1Iw0gHuAUFVX3lxTE5LSU14bFo1NVJhR2VDbDBmS0wzOVoxXzlQSTVjU05SM21MdlRRbGpJSDdtSC1DQ2lJZ2lnVHRkNzVHQ2pPZTd5aFYyVjV6UzZlYTBsazlFS2h6azJBMnFoNlVRcXlGZ2RtR25JMnB6SExfeWhoTE44TU5rb0Flelk2d1Q4UEJpcjNxQUR1X3RNX1dGMWJDZWtKaS00M05mNncwSEtnNlBiZXFOU0pzUDJYakJIR1MwWWVXZTFuUHZpOTNmeld1UVF5eFp6V3dPRVRvdjcwcVJIbER1VTJVaEFhaEtmdTBPd1ZTVmg4Ync?oc=5)
+
+---
+
+### [Plan de choque en salud: Gobierno reporta avance del 67,5 % en entrega de medicamentos - La FM](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZdk9WdU1qUGhTc21SVlNwODAwRFBtY3piWGh6eDkxR1JiUVVpNThEbWEwRjRPdEk2NHdEbzNmQUxJbWFJMy1sVkhubnEwZEJpaEVEcmF2Tjh3cFhES201WXZ1ejl6UGJvM2tPdmZhSnRFRXg2aWo5MElKLVVQR2tHdGV3Q2FHaE1NSGVMSmV4Zm1PTVNYYWJsckIzakgySVFjRmppYWhiOVVMZGloX3JFWWNpcFd3RjR6MW1zY2U5VTRyNkHSAcYBQVVfeXFMTTZtQlBhRHRfX2pUY1dNbndQWkphdTgza1U0VW5vMFppbFZvbG1OUTFXRDhoaTRMQVE4bVd1T2FvYWxSVVBYWlgzbmxkQTByMGg0NEdBUXNyUDU1Uk56Nkk3WjJtY0g2VEdIVXh6TjZlV081SEIzQnRuSHVoMFNRMXB6Y0k1czBPanE4NTJYNmZUdW9iRkw1dUpIcGVueHJOTmRNd25JbTlCUndLWmNVc0lyY093eW1lU1BwaktkbjBUd3FZOER3?oc=5)
+
+2026-12-10
+
+Fuente: [La FM](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZdk9WdU1qUGhTc21SVlNwODAwRFBtY3piWGh6eDkxR1JiUVVpNThEbWEwRjRPdEk2NHdEbzNmQUxJbWFJMy1sVkhubnEwZEJpaEVEcmF2Tjh3cFhES201WXZ1ejl6UGJvM2tPdmZhSnRFRXg2aWo5MElKLVVQR2tHdGV3Q2FHaE1NSGVMSmV4Zm1PTVNYYWJsckIzakgySVFjRmppYWhiOVVMZGloX3JFWWNpcFd3RjR6MW1zY2U5VTRyNkHSAcYBQVVfeXFMTTZtQlBhRHRfX2pUY1dNbndQWkphdTgza1U0VW5vMFppbFZvbG1OUTFXRDhoaTRMQVE4bVd1T2FvYWxSVVBYWlgzbmxkQTByMGg0NEdBUXNyUDU1Uk56Nkk3WjJtY0g2VEdIVXh6TjZlV081SEIzQnRuSHVoMFNRMXB6Y0k1czBPanE4NTJYNmZUdW9iRkw1dUpIcGVueHJOTmRNd25JbTlCUndLWmNVc0lyY093eW1lU1BwaktkbjBUd3FZOER3?oc=5)
+
+---
 
 ### [El nuevo plan de estudios de Farmacia incorpora contenidos en genética, inmunología y farmacoeconomía](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
 

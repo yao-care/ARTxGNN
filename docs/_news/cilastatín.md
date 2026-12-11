@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatín. 9 indicaciones predichas."
 permalink: /news/cilastatín/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Cilastatín
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatín?">
-<strong>Cilastatín</strong> tiene actualmente <strong>24 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatín</strong> tiene actualmente <strong>25 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Cilastatín con las 
 <p><a href="{{ '/drugs/cilastatín/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Bronquiolitis y bronquitis en menores de cinco años: la tasa sube a 416 casos por 100.000 en España y avanzan la gripe y el VRS - Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «bronchitis» (L5)</span>
+
+Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
+
+---
 
 ### [Mercado de alergias y sinusitis hasta 2035: la demanda se acelera con el cuidado durante todo el año y los formatos premium - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlZ0YndBNzBfdUJmVkVvQlJGOVFFOHZUOWNVMHNKWTlzdzZLN0hOZjEzWlZlUXRxSEJibVZfSzBNdUZMT1l3ZUMwVHhmNDV1VEllT3ZiTkdUVkg3R3poWFFCaVBpTHJib3JFT2lrMjh2SGVTYmJGdnlRNVE1cG9ERmowV2kwX3FyTndTbnBTM1MwVFpBVkMzd2VsVGV6b1FvZ1lNOUkteFZWNVR0cU5BWDRtdG9WVU8zajQ0bENhNnIzLVl1RXR2UzY5UmJpLWNCanJrYklYTzZDazBWb1VGYg?oc=5)
 

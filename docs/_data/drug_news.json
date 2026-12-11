@@ -47,16 +47,28 @@
       "count": 1
     }
   ],
+  "/drugs/allopurinol/": [
+    {
+      "url": "/news/allopurinol/",
+      "title": "Noticias sobre Allopurinol",
+      "count": 1
+    },
+    {
+      "url": "/news/primitive-portal-vein-thrombosis/",
+      "title": "Noticias sobre trombosis de la vena porta (primitive portal vein thrombosis)",
+      "count": 1
+    }
+  ],
   "/drugs/amantadina/": [
     {
       "url": "/news/amantadina/",
       "title": "Noticias sobre Amantadina",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "count": 27
     }
   ],
   "/drugs/amikacina/": [
@@ -121,7 +133,7 @@
     {
       "url": "/news/baclofeno/",
       "title": "Noticias sobre Baclofeno",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -131,7 +143,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/bencidamina/": [
@@ -177,14 +189,14 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
       "count": 27
     },
     {
-      "url": "/news/pla2g6-associated-neurodegeneration/",
-      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "count": 27
     }
   ],
   "/drugs/bromazepam/": [
@@ -203,24 +215,24 @@
     {
       "url": "/news/bromfenac/",
       "title": "Noticias sobre Bromfenac",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/eye-disease/",
-      "title": "Noticias sobre enfermedades oculares (eye disease)",
-      "count": 3
+      "title": "Noticias sobre Enfermedad ocular (eye disease)",
+      "count": 5
     }
   ],
   "/drugs/budesonide/": [
     {
       "url": "/news/budesonide/",
       "title": "Noticias sobre Budesonide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bupropión/": [
@@ -284,7 +296,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -304,24 +316,24 @@
     {
       "url": "/news/cefazolina/",
       "title": "Noticias sobre Cefazolina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/celecoxib/": [
     {
       "url": "/news/celecoxib/",
       "title": "Noticias sobre Celecoxib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/chlorzoxazone/": [
@@ -352,12 +364,17 @@
     {
       "url": "/news/cilastatín/",
       "title": "Noticias sobre Cilastatín",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
       "count": 20
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 2
     },
     {
       "url": "/news/sinusitis/",
@@ -368,23 +385,18 @@
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 1
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 1
     }
   ],
   "/drugs/cinchocaine/": [
     {
       "url": "/news/cinchocaine/",
       "title": "Noticias sobre Cinchocaine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clenbuterol/": [
@@ -403,7 +415,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 2
+      "count": 6
+    },
+    {
+      "url": "/news/febrile-infection-related-epilepsy-syndrome/",
+      "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -419,7 +436,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -500,6 +517,18 @@
     {
       "url": "/news/tendinitis/",
       "title": "Noticias sobre tendinopatía (tendinitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/cloroquina/": [
+    {
+      "url": "/news/cloroquina/",
+      "title": "Noticias sobre Cloroquina",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)",
       "count": 1
     }
   ],
@@ -602,6 +631,18 @@
       "count": 11
     }
   ],
+  "/drugs/diclofenac/": [
+    {
+      "url": "/news/diclofenac/",
+      "title": "Noticias sobre Diclofenac",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/dienogest/": [
     {
       "url": "/news/dienogest/",
@@ -666,12 +707,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "count": 27
     }
   ],
   "/drugs/estreptomicina/": [
@@ -690,6 +731,11 @@
     {
       "url": "/news/etofenamato/",
       "title": "Noticias sobre Etofenamato",
+      "count": 2
+    },
+    {
+      "url": "/news/polyarticular-juvenile-rheumatoid-arthritis/",
+      "title": "Noticias sobre artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis)",
       "count": 1
     },
     {
@@ -748,12 +794,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Noticias sobre Fludrocortisone",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/eye-disease/",
-      "title": "Noticias sobre enfermedades oculares (eye disease)",
-      "count": 3
+      "title": "Noticias sobre Enfermedad ocular (eye disease)",
+      "count": 5
     }
   ],
   "/drugs/flumethasone/": [
@@ -777,7 +823,7 @@
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
@@ -914,16 +960,28 @@
       "count": 1
     }
   ],
+  "/drugs/idebenone/": [
+    {
+      "url": "/news/idebenone/",
+      "title": "Noticias sobre Idebenone",
+      "count": 1
+    },
+    {
+      "url": "/news/primitive-portal-vein-thrombosis/",
+      "title": "Noticias sobre trombosis de la vena porta (primitive portal vein thrombosis)",
+      "count": 1
+    }
+  ],
   "/drugs/idoxuridina/": [
     {
       "url": "/news/idoxuridina/",
       "title": "Noticias sobre Idoxuridina",
-      "count": 1
+      "count": 6
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
       "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
-      "count": 1
+      "count": 6
     }
   ],
   "/drugs/imipenem/": [
@@ -975,6 +1033,18 @@
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
       "count": 6
+    }
+  ],
+  "/drugs/indometacina/": [
+    {
+      "url": "/news/indometacina/",
+      "title": "Noticias sobre Indometacina",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)",
+      "count": 1
     }
   ],
   "/drugs/isoxsuprina/": [
@@ -1068,12 +1138,12 @@
     {
       "url": "/news/loxoprofen/",
       "title": "Noticias sobre Loxoprofen",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/mazindol/": [
@@ -1171,12 +1241,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Noticias sobre Montelukast",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/moxifloxacina/": [
@@ -1212,24 +1282,24 @@
     {
       "url": "/news/natamycin/",
       "title": "Noticias sobre Natamycin",
-      "count": 1
+      "count": 6
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
       "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
-      "count": 1
+      "count": 6
     }
   ],
   "/drugs/nepafenac/": [
     {
       "url": "/news/nepafenac/",
       "title": "Noticias sobre Nepafenac",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/eye-disease/",
-      "title": "Noticias sobre enfermedades oculares (eye disease)",
-      "count": 3
+      "title": "Noticias sobre Enfermedad ocular (eye disease)",
+      "count": 5
     }
   ],
   "/drugs/nortriptilina/": [
@@ -1301,24 +1371,24 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/oxazepam/": [
     {
       "url": "/news/oxazepam/",
       "title": "Noticias sobre Oxazepam",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/oxcarbazepina/": [
@@ -1361,24 +1431,36 @@
     {
       "url": "/news/phenazopyridine/",
       "title": "Noticias sobre Phenazopyridine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/piribedil/": [
     {
       "url": "/news/piribedil/",
       "title": "Noticias sobre Piribedil",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "count": 27
+    }
+  ],
+  "/drugs/piroxicam/": [
+    {
+      "url": "/news/piroxicam/",
+      "title": "Noticias sobre Piroxicam",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)",
+      "count": 1
     }
   ],
   "/drugs/pramipexol/": [
@@ -1472,12 +1554,12 @@
     {
       "url": "/news/rasagilina/",
       "title": "Noticias sobre Rasagilina",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "count": 27
     }
   ],
   "/drugs/rifampicin/": [
@@ -1636,12 +1718,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/tiotropio/": [
@@ -1653,6 +1735,18 @@
     {
       "url": "/news/tracheal-stenosis/",
       "title": "Noticias sobre estenosis traqueal (tracheal stenosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/tramadol/": [
+    {
+      "url": "/news/tramadol/",
+      "title": "Noticias sobre Tramadol",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)",
       "count": 1
     }
   ],
