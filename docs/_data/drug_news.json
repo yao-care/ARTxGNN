@@ -3,7 +3,12 @@
     {
       "url": "/news/acetazolamida/",
       "title": "Noticias sobre Acetazolamida",
-      "count": 3
+      "count": 7
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "Noticias sobre obstrucción intestinal (intestinal obstruction)",
+      "count": 4
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -20,12 +25,12 @@
     {
       "url": "/news/acetilcisteína/",
       "title": "Noticias sobre Acetilcisteína",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/acitretina/": [
@@ -39,6 +44,11 @@
     {
       "url": "/news/agomelatina/",
       "title": "Noticias sobre Agomelatina",
+      "count": 2
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Noticias sobre neurosis (neurotic disorder)",
       "count": 1
     },
     {
@@ -296,7 +306,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -346,6 +356,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 11
+    }
+  ],
+  "/drugs/ciclobenzaprina/": [
+    {
+      "url": "/news/ciclobenzaprina/",
+      "title": "Noticias sobre Ciclobenzaprina",
+      "count": 1
+    },
+    {
+      "url": "/news/neuralgia/",
+      "title": "Noticias sobre neuralgia",
+      "count": 1
     }
   ],
   "/drugs/ciclosporina/": [
@@ -436,7 +458,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -759,6 +781,30 @@
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 8
+    }
+  ],
+  "/drugs/felbamato/": [
+    {
+      "url": "/news/felbamato/",
+      "title": "Noticias sobre Felbamato",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Noticias sobre neuralgia del trigémino (trigeminal neuralgia)",
+      "count": 1
+    }
+  ],
+  "/drugs/fenobarbital/": [
+    {
+      "url": "/news/fenobarbital/",
+      "title": "Noticias sobre Fenobarbital",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Noticias sobre neuralgia del trigémino (trigeminal neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/fenoterol/": [
@@ -1100,6 +1146,18 @@
       "count": 1
     }
   ],
+  "/drugs/lamotrigina/": [
+    {
+      "url": "/news/lamotrigina/",
+      "title": "Noticias sobre Lamotrigina",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Noticias sobre neuralgia del trigémino (trigeminal neuralgia)",
+      "count": 1
+    }
+  ],
   "/drugs/levonorgestrel/": [
     {
       "url": "/news/levonorgestrel/",
@@ -1193,6 +1251,11 @@
     {
       "url": "/news/mianserin/",
       "title": "Noticias sobre Mianserin",
+      "count": 2
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Noticias sobre neurosis (neurotic disorder)",
       "count": 1
     },
     {

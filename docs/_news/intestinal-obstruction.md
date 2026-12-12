@@ -1,0 +1,70 @@
+---
+layout: default
+title: "Noticias sobre obstrucción intestinal (intestinal obstruction)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 4 noticias, 1 medicamentos relacionados."
+permalink: /news/intestinal-obstruction/
+last_modified_at: 2026-12-12
+---
+
+# Noticias sobre obstrucción intestinal (intestinal obstruction)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre obstrucción intestinal (intestinal obstruction)?">
+<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «obstrucción intestinal» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Acetazolamida</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (4)
+
+### [Detectaron una obstrucción intestinal antes de su nacimiento y la operaron a las 4 horas de vida - Comodoro 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXRxZnBpWVZQa3lndFQ4YjVsX0ZYVFlJeWZua2J0bXBjREdfWWdwMkNicUtQQ2Fxd0tGX3czM3E2RGJnWW1QZG5SY0dsbVB0YjV4TVB1S2Z6TWVET0VUUmdHSHlhWTczZU9UbzNnVW1PN3dLVk93eVlMRjZsaExtTllILUY2dVYxajBDa2pjZ0x2bTBFam1tWWItbkFHeEFuY0IwR3BwWEdCakgtNDctQW9JYkhrZW5OQ28tZWF2NVU?oc=5)
+
+2026-12-09
+
+Fuente: [Comodoro 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXRxZnBpWVZQa3lndFQ4YjVsX0ZYVFlJeWZua2J0bXBjREdfWWdwMkNicUtQQ2Fxd0tGX3czM3E2RGJnWW1QZG5SY0dsbVB0YjV4TVB1S2Z6TWVET0VUUmdHSHlhWTczZU9UbzNnVW1PN3dLVk93eVlMRjZsaExtTllILUY2dVYxajBDa2pjZ0x2bTBFam1tWWItbkFHeEFuY0IwR3BwWEdCakgtNDctQW9JYkhrZW5OQ28tZWF2NVU?oc=5)
+
+---
+
+### [Bolsonaro sale del hospital tras 16 días de internación por obstrucción intestinal y neumonía - La Nación](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG82VFFfSklkMkRVamRJVVVFOWtPZW1ObEFCSEpLSDZudGlvVHBnS3BhdG1hUHI2NWgtLXc3ZWxhbnpWSlNuWmwtMGNGelhySGUxSWV4eHZTcjhOQklWaml0SzVRM29tZEowNjU0ZEhSdlhMajlnWFdpNVptLWt4blQxOGNOV0RVUWJRQmRUOGVtYlNBM0hfTDh0aVhwMWxXZElEZ0p4WXg1VGxvaEVHdU9ick9ST3JublA2UVdDZklSRkRLUkpVTEZDckJTZWc0MXRXRzlR?oc=5)
+
+2026-12-06
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG82VFFfSklkMkRVamRJVVVFOWtPZW1ObEFCSEpLSDZudGlvVHBnS3BhdG1hUHI2NWgtLXc3ZWxhbnpWSlNuWmwtMGNGelhySGUxSWV4eHZTcjhOQklWaml0SzVRM29tZEowNjU0ZEhSdlhMajlnWFdpNVptLWt4blQxOGNOV0RVUWJRQmRUOGVtYlNBM0hfTDh0aVhwMWxXZElEZ0p4WXg1VGxvaEVHdU9ick9ST3JublA2UVdDZklSRkRLUkpVTEZDckJTZWc0MXRXRzlR?oc=5)
+
+---
+
+### [Jair Bolsonaro recibe el alta tras dos semanas hospitalizado por una obstrucción intestinal y neumonía y regresa a prisión domiciliaria - El Tiempo](https://news.google.com/rss/articles/CBMilwJBVV95cUxPa2djc1M3SU5UQ3d3MlplazJjV0E1WUtHVmlGUDV2QTBIOEE3MmtKRFc3dzhnR1BQWU9mdnFKRi1BcnlfZjZvSmpiNTd3eGxtWGdmR2w5dUo3bDBTSThPVGpuUFhfNFlZSy1OVXBhRmZWOG9yVVhtbDV6UW9Hd0t4cTRGdDRBaWFnV25UTUxQZnVMeDVsZmxoeW1QNXFtQlVGUDc3TFpnSWwzcV9zeGxJYXZ2SmxSaDRhMWl3WTR5My01VmJEUGp0aHd3OVQzZzdmUmZsRVVJNU5KaGl5SHd1NEh1c3E1OGtqYmltX2RtdDJ5TUI2UDI4cW5IN0JDVUtCTkxMdGRxVDM4OGFlWVNCUnFqMkFWcmPSAZwCQVVfeXFMTl9iVmQ4RDhBdWw4ZVM1YlJoaThsczhyZnktZWpoNDRMY2RKUFJfWDBkZmxIU0QtMFBGcllaSUNrcUE2OVVWdUV2XzMxVjFhWEdLc3BhS1lJUnhoNWdkVTR6eFRlNUFPVkI0RzVqUGNpb0ZpcWFyWi1aT0tSemVJRlpHbnI5VnZkdUlvdmhWX1c4Sl8wVGViQnVoMDB6Vkl5N3Y4VnFhMEdiV2tEM0pKYTdtQ3JjME5qaFlmQkxZNWZ1eDhzWHVFT21CTmtPbzlYeDZiQ0Jxd0dHb1dnNkw0QUxzZ0hsZGNYcVJEMDFMTWF3UFhlWXJtNFFYdVRRUDJ2NUVkTUd2NkQ3OTNndm5ZZUZGOU9XUTdUenNmX2I?oc=5)
+
+2026-12-06
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMilwJBVV95cUxPa2djc1M3SU5UQ3d3MlplazJjV0E1WUtHVmlGUDV2QTBIOEE3MmtKRFc3dzhnR1BQWU9mdnFKRi1BcnlfZjZvSmpiNTd3eGxtWGdmR2w5dUo3bDBTSThPVGpuUFhfNFlZSy1OVXBhRmZWOG9yVVhtbDV6UW9Hd0t4cTRGdDRBaWFnV25UTUxQZnVMeDVsZmxoeW1QNXFtQlVGUDc3TFpnSWwzcV9zeGxJYXZ2SmxSaDRhMWl3WTR5My01VmJEUGp0aHd3OVQzZzdmUmZsRVVJNU5KaGl5SHd1NEh1c3E1OGtqYmltX2RtdDJ5TUI2UDI4cW5IN0JDVUtCTkxMdGRxVDM4OGFlWVNCUnFqMkFWcmPSAZwCQVVfeXFMTl9iVmQ4RDhBdWw4ZVM1YlJoaThsczhyZnktZWpoNDRMY2RKUFJfWDBkZmxIU0QtMFBGcllaSUNrcUE2OVVWdUV2XzMxVjFhWEdLc3BhS1lJUnhoNWdkVTR6eFRlNUFPVkI0RzVqUGNpb0ZpcWFyWi1aT0tSemVJRlpHbnI5VnZkdUlvdmhWX1c4Sl8wVGViQnVoMDB6Vkl5N3Y4VnFhMEdiV2tEM0pKYTdtQ3JjME5qaFlmQkxZNWZ1eDhzWHVFT21CTmtPbzlYeDZiQ0Jxd0dHb1dnNkw0QUxzZ0hsZGNYcVJEMDFMTWF3UFhlWXJtNFFYdVRRUDJ2NUVkTUd2NkQ3OTNndm5ZZUZGOU9XUTdUenNmX2I?oc=5)
+
+---
+
+### [Bolsonaro recibe el alta tras 16 días hospitalizado por una obstrucción intestinal y una neumonía - El HuffPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUJ4Y0JQbkR0d1prZ2lDc3QzeGFNa1g4a0pGeWlYV2dDYjB6V0p2T2tmN0h2NVlPeXY3ZkpxMUw5UmZwVTdCWFQ1cktFM2J6UENVUVJqdW81S0xJbGpNQllCZml2aXBORDZMRG5CaXNCT29rZlFRV1liWnAzM2VQQUs0eUwzRmFqWlF0NlROUFhxTHVrVlZEeVY4YURRMG9ZTFpieC0wdjbSAbwBQVVfeXFMTVBoVnZaRXNpUE1HMTZEMnRWN0ZyV1VlSjlVZGV2Z0ZZRm43WHJJOTZYd0VLMzlkb2FOWk9nOUVkQ2xEQkNnRGFKUmJBck10T0dCcVBsQzhOeFNiX1JkRFdvcHRHQTNMVHBXMTdKX01Jemw4NFBRSjRaanVqcC1oWVlGV2VEcUhncnVDaTV1Tm8tdUdBQTJHYVptNzcwLXdEeUxZY3NQOXI0YS1SR1ZrTFRHTXVXRGZSUUFVOEQ?oc=5)
+
+2026-12-06
+
+Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUJ4Y0JQbkR0d1prZ2lDc3QzeGFNa1g4a0pGeWlYV2dDYjB6V0p2T2tmN0h2NVlPeXY3ZkpxMUw5UmZwVTdCWFQ1cktFM2J6UENVUVJqdW81S0xJbGpNQllCZml2aXBORDZMRG5CaXNCT29rZlFRV1liWnAzM2VQQUs0eUwzRmFqWlF0NlROUFhxTHVrVlZEeVY4YURRMG9ZTFpieC0wdjbSAbwBQVVfeXFMTVBoVnZaRXNpUE1HMTZEMnRWN0ZyV1VlSjlVZGV2Z0ZZRm43WHJJOTZYd0VLMzlkb2FOWk9nOUVkQ2xEQkNnRGFKUmJBck10T0dCcVBsQzhOeFNiX1JkRFdvcHRHQTNMVHBXMTdKX01Jemw4NFBRSjRaanVqcC1oWVlGV2VEcUhncnVDaTV1Tm8tdUdBQTJHYVptNzcwLXdEeUxZY3NQOXI0YS1SR1ZrTFRHTXVXRGZSUUFVOEQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
