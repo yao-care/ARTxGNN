@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prasugrel?">
-<strong>Prasugrel</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Prasugrel</strong> tiene actualmente <strong>24 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (24)
+
+### [Migraña: señales de alerta y cuándo buscar atención médica](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+---
 
 ### [El Tomba, el Lobo y la Lepra ya saben cuándo comienza el Apertura 2027 - Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
 
@@ -70,6 +80,16 @@ Fuente: [Mendoza Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXlM
 <span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
 
 Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRUZVTENvX1p2Smd5Y2tseE5ZVHNqSjBNLW9TeXZEdkRaQXlDeFRuV3FveE9aT2cwOVJZUk9IejJndk95LWFKSmM1OFliOTM0amZrWUxUZ9IBUEFVX3lxTE5CVEY5bVE2Wi1fcnRoWDhZYUsxTWRhRHp0bnh5RlhVdThuekxQVndMMnJwUFktek1RNEVLV1ZVS1B2aVNzaXR0aE9oWngtVi1y?oc=5)
+
+---
+
+### [Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
 
 ---
 
@@ -120,6 +140,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
 
 Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93R2plRmZWRUlMbHF4YTFDYjVVNktUeFc4ejBWRGt2RVE5cUtna0tZaVNEb0loMHVhMk1fUmQtMXFZQjhURThXZjI2MGViMHVGYlBoSmN4T3ZxV2F2bmfSAVdBVV95cUxQeU1XR0lyU1dQZWlGZXhVWVc4UVJfZjFvTmJ4c0hTV1JEYXNoRW83a1EtNG4zUllFUk1ITVd6Ni04YjJ6WE9LVDFPemJrT0JIUGl4ZjFQR2c?oc=5)
+
+---
+
+### [Un estudio asegura que la migraña frecuente podría dejar una huella inflamatoria en el cráneo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
 
 ---
 

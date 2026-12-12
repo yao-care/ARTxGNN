@@ -1,7 +1,1558 @@
 {
-  "generated": "2026-12-12T07:37:15.822405+00:00",
-  "count": 458,
+  "generated": "2026-12-12T23:59:11.661438+00:00",
+  "count": 488,
   "news": [
+    {
+      "id": "41003b17e1a1",
+      "title": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica",
+      "published": "2026-12-12T21:25:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73d85bdd2ef0",
+      "title": "🔴🔵Radiación UV también afecta en días nublados: ☀️🌡️INEN advierte sobre el riesgo silencioso del cáncer de piel👇",
+      "published": "2026-12-12T19:21:46+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTkpBSnAybFNZZEpCQzQyTjNZRWl1ejFTSTVWV3NudllmTWl3dFN5SmdDSnUzSEgyazl4cEFQOEtUQjNoYWhyTzBfcG02eVFXMG9ZQTh4Z0VUZEwzSWpSS29hckZPVDFjWHhJTEZ4NGdSN2FFN3VIRzZSLWZ5SWs5TFlIU3o3YWt2TVctNjBsS0k2WmlrRjBTeUxwbXROSVpfSHpXMTlXMDhUQXJkcnB3VlN1VjRmVTdHd2FQZ20yejJxajVJTXpfSEFNUFY0R1VtaVNFTTZWejlIX1NHUThOTUNJMG5sSWVJV3U3d3ZnS3c2MGhRRlE3UXFsRmJ0LVFxSHQ5cjMyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c30ae2d662dc",
+      "title": "Cuando el catarro se va... pero la tos se queda - Diario de Navarra",
+      "published": "2026-12-12T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Diario de Navarra",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fae7d5e2d72d",
+      "title": "Migraña: señales de alerta y cuándo buscar atención médica",
+      "published": "2026-12-12T01:55:06+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "989de1d5b6bd",
+      "title": "Esta empresa de 5,000 mdd quiere que su píldora contra la calvicie sea el 'Ozempic del cabello' - Forbes México",
+      "published": "2026-12-11T15:56:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes México",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f384ab10a1dd",
+      "title": "La EMA da visto bueno condicional a 'Yorlivi' para colangitis esclerosante primaria de conductos grandes",
+      "published": "2026-12-11T14:34:54+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemR6TWdtQlVYRlNxRkpaaEpZSTJvQnJ4OE9YbmxraDFTZkNuUklVQnNCMG5mT2VsT3JSQVFOVEdRZGFCSTYzNXRHWmFvclRYaHFoNDlPSzNBRXdNYW5yczhaQ3RXaXU4SW1tVHR1UEdPY2t1TW5LaXYxa0F1dFA1Mm5jMzhfZ1ZqSDU1ZENFMUFSUUFTbUxuRTlqTUtSb0FrdWJXbXBqQ3I0dzN1bmZMY3VndXl3OFB4Tno5Vzk0UVJIOV9WdzNCZjhxcTNCXzFuQUpWUkpBY0RYcWtBaUFYNVlvTzNXTWFUSld0amlZdDJfdWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sclerosing cholangitis",
+          "keyword": "colangitis esclerosante",
+          "related_drugs": [
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b8752ab6fbb",
+      "title": "Por qué los antibióticos no sirven para tratar un catarro - Las Rozas Hoy",
+      "published": "2026-12-11T11:04:14+00:00",
+      "sources": [
+        {
+          "name": "Las Rozas Hoy",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGoxbGRBcWtObF9mUUZ2eXFndjY3VVpibVhWZG8yNDlqX2RCNnBHOWwyZ0hKb2ZqM0pmOWRybkYxRTB6azBYdS1IWTl5cWZJT2o1ZkdDVDJtMFNfX3VnMkR1b09DRFNJaXZhMFUzSTVia1JBdk9vMk9tc2laSUo2akc4X2V4VTBoLXdONnlzTTVwZHJqU25fSGM4R0vSAaIBQVVfeXFMTjY1QjBaRlBiMXF5bWY2RHE4V19VakZtakg1ZEFHR0wtZk54c1RjUno5ZjNLNEtaOE95V21OYS0wYUlURkVHbThCY1hvMXNfOEEybEU1NmhJZWlycU1qeS1KcXpMRm5DT0pmRWxBZm5UTGVKaUxlTVhsTzA1T3lQeGNHWlVyMVFFRnU2ZEpFWDR1a3pPa2VncTBuZzVSOTdmNlNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04f5a9dd61f1",
+      "title": "Primer consenso internacional para sentar las bases del abordaje del carcinoma ampular - Gaceta Médica",
+      "published": "2026-12-11T07:55:58+00:00",
+      "sources": [
+        {
+          "name": "Gaceta Médica",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1tY0p6NWRRMmhmTkE1TGVsZGZXdXNJSWluVTIyc1c1WjFFWkh3bV9Hd0RxVFBXaWhYSi0xQTc1NVJteVVIQlFVN0ZpdG15TkoxVVdPdmttOV90NWJMeG8xdWtlVWpUWDNZOGFRS0t3ekNuR1ZmZE5UUVY0T09STjlJTXk5ckt0bVZsNDNvUW00Y0JJZ3BTN01sS0gtaEV1b0k1WnVhNU5weDROb0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4399ee6e8c49",
+      "title": "¿Por qué empeora mi catarro tras varios días?: los síntomas de la neumonía que no debes ignorar",
+      "published": "2026-12-11T04:40:00+00:00",
+      "sources": [
+        {
+          "name": "OkDiario",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTjFUcHc0QkZrN0M4ZDRiNDV1STNRMWhFRVBaNS1nMHJFVWVudmZaSk5yR2V0Wi1OZ0hJOTRtNzQ3Uk1aNkJ1d29JY3N0YzF3dkx0V1RRb3JYTnNGbDV0Y2FtV1E2Qy1uUlpzd0ctR1JvNTc4M1V4ajFROUJ1YVNVeHY4bXQ1dzVLYTlPYlUzLTZMRC12Ykh6NlVQZ0U2TXJUOXgzUVRKanQ2UdIBrwFBVV95cUxPNEdubk9sblFjN0pzU1A0bGcwbnF0Z1RpWVh4U2VIb3laZDhpNnJyRXpVMm92UTVZNm1xS3c4RHl5b0MtY0QxNE93M1EySGFXNl9TX3NOZXhEbVBSaWJHMk5McVBselN0emd6bFVVNVlranJoSjBZc2Y2T01laXhuV1VQMGZ3WjR1NnpfOXBUZlNVR3NYU3p1ZW5UUVIyQjRCaGFZcHpUT3laVm96SWtJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "254c450c55dc",
+      "title": "Lee Yoon-seok se quita el peluquín y muestra su calvicie: \"Empezó a los 30\"",
+      "published": "2026-12-10T23:55:00+00:00",
+      "sources": [
+        {
+          "name": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d5336637b76",
+      "title": "‘Trabajamos juntos como equipo’: Una cirugía complicada brinda esperanza a un paciente con un cáncer de las vías biliares poco frecuente y agresivo - University of Colorado Anschutz",
+      "published": "2026-12-10T23:23:15+00:00",
+      "sources": [
+        {
+          "name": "University of Colorado Anschutz",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUNZSVBnWDVZSXhGZi16QzJDb1R3TGU4VlZOVmlHUUdkUkJKeUEtQ3BpSjBfZHRrUmVNa1R5bzdHTGRlRXpxOWlFdDdsdFhCTHU4Wk91NVFRUHJrRDROTVVoajJ2VFpvaHlORktrSk1TQXRCRndGc29TN1I0MVFBbzg5NU9UVzJlNHJJMWNaU0xOWjllS3pRdmdjeVBxSmxkLUpKVk9qYlY5b2p4M3dyVjNaSdIBswFBVV95cUxQQUNZSVBnWDVZSXhGZi16QzJDb1R3TGU4VlZOVmlHUUdkUkJKeUEtQ3BpSjBfZHRrUmVNa1R5bzdHTGRlRXpxOWlFdDdsdFhCTHU4Wk91NVFRUHJrRDROTVVoajJ2VFpvaHlORktrSk1TQXRCRndGc29TN1I0MVFBbzg5NU9UVzJlNHJJMWNaU0xOWjllS3pRdmdjeVBxSmxkLUpKVk9qYlY5b2p4M3dyVjNaSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4e3098b275d",
+      "title": "¿Es este Lee Yun-seok de 54 años? Impactante imagen por la calvicie: «Mi madre lloró», su actual estado conmovedor [Star Issue]",
+      "published": "2026-12-10T22:49:54+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "454ad0c3b3a7",
+      "title": "Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia",
+      "published": "2026-12-10T17:59:16+00:00",
+      "sources": [
+        {
+          "name": "La Nueva Provincia",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f91a999f61f",
+      "title": "Ciertas combinaciones de cepas de alto riesgo del virus de Epstein-Barr elevan el riesgo de cáncer nasofaríngeo - IM Médico",
+      "published": "2026-12-10T17:02:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmZ1ZGd4elRvSDZxaXBHZU1FNzJoRktCcmhYNERfQUo3WmxIc2Q4RTZqRkxGYlBZcVVnc0UyX29wbWxoLW9OeWk3UWFLVnVqM0p4aWs2YjBRSEV0TG1uYW9fcU9LT0V6enFhdnFNY3hxaF9yc3BGekZpbGl1T3lWV0Zpd0NlcGYySEU2Nk9lZFJzd1pGdnZKT0VCNVJxdm9tdXg2Ny1KWlZYVW5iVTBEc29pNU85bm10YU1hbTRXZXpLQdIBvAFBVV95cUxPRVBlcjlEQlFyc01JazlTYTF1OThWWUZjLVBtbTY1b1V6WHg0bXU5Z19uOGo2YUhNdXZIcy1Kc19hd3RZX2t2UmdoR3JtN01GNDJtMTUxWjB2anBoMl9wT1o2ZDdnMnk3SW1rb3hEclhYSWVnekVSUUJ1cWlEak1ncERxMDZkZjlpN3daQUtoeUVMMmI3aUpZczc1dVg1TlJBU1V6cF9KcU9vbVBKWDRfbEdoRG1QM1JtcXZobA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9a6403c72f2",
+      "title": "Catarro, gripe o Covid-19: cómo distinguir los síntomas y detectar cuándo una infección respiratoria exige ir a Urgencias",
+      "published": "2026-12-10T14:37:52+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQUZybjdONEQwTWo4RXNfa0h0MFJsT01PZnF5MWhhbVRCWHdmUHlhSUFvb3hrVVJPcWhvajRSaENRV294Qm5tNmZ5X2xFX1ZVWTZUa0JRa0ptbUlQTzZQa05ma2YybnlBLTNhcHQzd3hYRlE1MFBtcWo0N1RDM1JhV1VOT1pOSWVuNVBPeDc2QUNFdldwVTJxYnBCcHhWOEJBbWpvbnE3cldqZ3VUOXZXSk9zWXBHOUNEV180RWx5NndtUHZJQnJmN0kyWXlQSV9tSXd2dTQ4N2EzRnlESGVvZVQwS2g4U0ZUU1BNR3RBSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f210790684f2",
+      "title": "Fani García, bioquímica, sobre el colon irritable y la microbiota: 'A veces es más importante el cómo comemos que el qué comemos para sentirnos bien' - El Tiempo",
+      "published": "2026-12-10T14:06:53+00:00",
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61533aa055b7",
+      "title": "Añadir inmunoterapia retrasa la progresión del carcinoma hepático",
+      "published": "2026-12-10T12:22:16+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTdxeWhvTmRCYzdSOHVGSVdOdHZkbjlsdnNTbllkenB3ZG9kckdsaXNaVG1zZnlZSWdIV0Q2enlTXzd5MGctQU13VVY3ZlFkcURLR0NObVlMQzl0WDNyeGZYeWpzRm5YWHBNbkZJVWlMU09wVnZ3RThrekh3REZOcjBsMFlsa3RHNzNYX2c1ZjBLd1NGLVNpY3lUajdUR0tja1hwTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a2b6babeb67",
+      "title": "Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN - Consenso Salud",
+      "published": "2026-12-10T12:06:16+00:00",
+      "sources": [
+        {
+          "name": "Consenso Salud",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTFqbnZqbUVENzRqTmpJbVZzWUlobWdSU0RwcGt6dU9VZk9YcE5na2txanplNTRDTkdzX25DcmlIRzQ5QU1CYjByTEx5cnhDdWFzS1B1UWJlUVRYcGJhcjZjdGFkRHE2WW94WHpxVjJGQ3RiMnZVMjlUWmd5YjIteUdqTHlxZXR4WmNxRVFxLWRUZEhhZUc5dmZLQ1p1eXZLN0VONi13RjE5UUNUbE5na0EtdEtZZkdPZlpMclZvTjRLVV90eWJDSjBFOGJOek92YlB3dg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cáncer de vías biliares",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ae37150f920",
+      "title": "Quedarse pelado, un miedo que se remonta a la Antigua Roma: la historia de Julio César y su obsesión por ocultar la calvicie",
+      "published": "2026-12-10T11:06:48+00:00",
+      "sources": [
+        {
+          "name": "www.examedia.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2cb77c46f7c",
+      "title": "Cáncer digestivo aumenta en jóvenes: crecen casos en menores de 50 años",
+      "published": "2026-12-10T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "UnoTV",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NWGpkb2ZQU1FrSWQyTmdfY1RMMXYwQWp1SjhwcFBsNDZjdmlfSVFpaG5ZQmt2bVB6YlR4SFlQYTRHX0NmM1d2NmhISGxCSFhrR2htOGRBazhBUnpEWnNWUldaWGlXY0VaaGVjOUZhdnpKNUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "813c57dfe83d",
+      "title": "Egresada UV aplica IA para rastrear células de cáncer de hígado - Universidad Veracruzana",
+      "published": "2026-12-09T23:50:41+00:00",
+      "sources": [
+        {
+          "name": "Universidad Veracruzana",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdnpUVUFQWXdyUUlFLUw0RG9WdHhlb3dXTmlTY2k2QjhEU0l5bDN1Q0tXdlBlejBCQ19uUjlKclV2RWwtX3pQQmYyNmdlM0ZyallBSmJTZ3ZFd0JYRm85S1Vfb2o0VXUyYnhfVkdBYWF3S2dCYjQzQ2tCYmp0LVlKWVpRcTFLVmFMYlRpMXhYVHZfUHBOeHZ5d2ZxcG5MUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6409b85443d6",
+      "title": "«El sacrificio de la calvicie por el arte»: Lee Jung-hoo, ex actor infantil, fallece tras luchar contra el cáncer de estómago… Hoy (día 10) se cumplen 10 años de su muerte",
+      "published": "2026-12-09T22:17:41+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ae1e13a23e4",
+      "title": "Investiga UV detección temprana del cáncer de hígado - El Heraldo de Tuxpan",
+      "published": "2026-12-09T15:45:51+00:00",
+      "sources": [
+        {
+          "name": "El Heraldo de Tuxpan",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVpkMVNkYWRCUUdLeDlNVndkeENHWUJFS3k0cUJJV2d6b2Y1alJVNjVvM2RvUGVYaDlnUFJzaVI5Y1ExaHg5NFN6NjJlTXVZYnd5dDNpNnlIbV9qZC1iWm1FamdVR2xYcFNubFh6aXdHNGQ1Mmk5WHZ1OEFyRFlBTHRfcjVyaEdRbE4zNlFsMmV0ZDRqTFk5UV9IMTNSaU4xOTdpU0gtaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "027209531de9",
+      "title": "Fani García, especialista en digestión: \"Cuando hay un colon irritable, normalmente hay un desajuste en la microbiota\" - El Confidencial",
+      "published": "2026-12-09T14:21:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24ce2dee19ff",
+      "title": "Enfrentaba cáncer y enfermedad arterial - El Mañana de Reynosa",
+      "published": "2026-12-09T14:16:00+00:00",
+      "sources": [
+        {
+          "name": "El Mañana de Reynosa",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm40eGc0N2owdWtiRlVBYjJPMnR3dTJBZTZ4b1VSNm9YYVFWZEpZT3ZaM2hiLVNTTDVSMzlJMFA2SE00YmVqY3o0Zkp2RS1uU09tbG13V3VVRmtxMnJDai1Zb0I0VXZVUy1LQzlocXJjbDR1MGI5LWdfT3E3NHRoVzlsNVJwUjdrcUw0cW92X2h5WTItWXE40gGXAUFVX3lxTFBubjR4ZzQ3ajB1a2JGVUFiMk8ydHd1MkFlNnhvVVI2b1hhUVZkSllPdlozaGItU1NMNVIzOUkwUDZITTRiZWpjejRmSnZFLW5TT21sbXdXdVVGa3EyckNqLVlvQjRVdlVTLUtDOWhxcmNsNHUwYjktZ19PcTc0dGhXOWw1UnBSN2txTDRxb3ZfaHlZMi1ZcTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48f4b28175ea",
+      "title": "Cristina de Hoyos, tricóloga española: “No hay más calvicie que antes, pero la presión estética hace que ya no se asuma la caída del pelo”",
+      "published": "2026-12-09T11:34:33+00:00",
+      "sources": [
+        {
+          "name": "TN",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQdIBigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "092da0916ce9",
+      "title": "Rafa Guerrero, psicólogo: \"Una psoriasis, un herpes, un colon irritable o incluso las taquicardias pueden ser señales de que tu cuerpo se queja\" - Mundo Deportivo",
+      "published": "2026-12-09T11:28:26+00:00",
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWtMZ2M5aTZMWVVkb1hSQ0x4MjZpY2F6R1YwUWdqNG5HYjFCdFRXWGZONFR0cDFhVXlxZkdqUnhMamxBOXc5MFRrVjB3NTB6OVI4eGJScHlLVFgzQmJWcGtmaEQ0OXZTY2hJZWNxLVRJWUNPdnFVZUJBOHFHMk9BMFdqOGVXdV80Zy1BbmxqbFpxRDA3OVZNcmgtRVR6bGhZY0NYTFI2X2gyUngteVdlTDhIQmNTRnBBbEdtd0pveUwxR2tyOXFzUEo5MUVzdE80RDVPNVFLWG5iTEFIb3pwaG9BVm1GdDYwZHFnUUh5Q1JlUk5KcGFr0gGEAkFVX3lxTE9nc2tLbTBsNG5xN1JOOGdKbUxrQlRZZk8zNFpGM3hQSk45NkxUMkc3MVJKYlZIR3pHU3JXRnQ5UWNfcUIzMWxBSnlZYzVJRVhGX1FSUWJLeTZBb2pPa0FKMWtMd2ZzYTg1blpYS2d0OV81Qy1acDRxMFFmSUpTZVRkZ3M0TS1XcW4zNjZYTjczQkFpMy1ZdXBWLTB5X2ZZTkVsa0JzWkw4Y3pYMGItQWFMTkZ2bmc1UDhhRGlnd0FlSDBZc0R1R0R0RXR3MXpQOXV2UlRjUXBqZkQ5ZWVYbXdjR0VpRjR4OEt2dEVCeFRra0FGY21GdExzcXFGSVFSUncwWW5O?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb2f20ad365f",
+      "title": "Los expertos lo tienen claro: \"No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética\"",
+      "published": "2026-12-09T11:01:59+00:00",
+      "sources": [
+        {
+          "name": "Xataka",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6360ebc80a6",
+      "title": "La Aemps publica el IPT de retifanlimab para carcinoma de células de Merkel avanzado",
+      "published": "2026-12-09T10:07:23+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFM3NWg0bzY5QV9EckpMd1d4V3N0OXNCRTg5VDhBZVpFRW1iOHkxdWkxa2MxX3REd0RBOXFJcTIxYkN4Q1FIbXBlRHJlaTFtNGJyYnJkT2VPNXhNa3Z6eFlzRFRPRUxRT1Fqd1FfOHJQeGxpRlU5eTFFbnhDZzhjVUw5ajhjMkRraFdLUnl1d3dRbmYxV3ZZU1hJOFFyR1d2cjFjQklGbDNuQ3hwZTNKV0JnbXNIWnR6a2U0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0a113b65995",
+      "title": "Detangle, el peine eléctrico que promete acabar con la calvicie: investigadores chinos aseguran que recupera el 98% del pelo - El Español",
+      "published": "2026-12-09T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d6a3c9ab95d",
+      "title": "Un estudio asegura que la migraña frecuente podría dejar una huella inflamatoria en el cráneo",
+      "published": "2026-12-08T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ba5363668b8",
+      "title": "Rafa Guerrero, psicólogo experto en trauma: \"Nuestro cuerpo se queja y lo puede hacer mediante una psoriasis, un herpes, un colon irritable...\" - El Confidencial",
+      "published": "2026-12-07T11:45:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnNmNGNhMzhCZ2tidEFXZmZma0lBWXZfZUtTT0JJb1VBanFIZDlOcGZLdUtXZXlKV1hUWTBFVnFKUDJjeGVhOHBoWkdNUUdVMnR5Yk8xM0swbENDTjlDNEhkZ29GSDFRUTkxR2NLWlZiZmJzU1JkWlZhcktWWGJzNzl5WDFCR2Z3VHZ0ekczM0RJMnRWbTIzWFlXbzg2TDd0bGZuaUl0b0FuVllwVHdfWndHVGdyb2dERWVYdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8671b8dd185d",
       "title": "Tos seca persistente, seguida de un examen médico que reveló el diagnóstico simultáneo de dos tipos de cáncer de pulmón.",
@@ -2087,41 +3638,6 @@
       ]
     },
     {
-      "id": "f210790684f2",
-      "title": "Fani García, bioquímica, sobre el colon irritable y la microbiota: 'A veces es más importante el cómo comemos que el qué comemos para sentirnos bien' - El Tiempo",
-      "published": "2026-12-10T14:06:53+00:00",
-      "sources": [
-        {
-          "name": "El Tiempo",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMGRaSnZfS05jZGgzU0IyUWx5LUNBNTZLRGFPWVhQb0cydWhYVDczYkpSZUtHeEpKeVg5N3pMYzVCbVVsQldFZVIyR183bEhXZEtudVRHQi1tMDVRQ2pIYU5YVENZTTFoM0R1SWpCb2dWRFd3LVBLOWc5QmFZZldYMVJGYmY4M0ZvNTVrdzhzVUhaM0J2SUVxbHl2MTNLeS0zYnJnSFFFd0RuUEpRZ1RrcUt3Q0pyakRnbWR0UzhRRlZfLVZTMlRURkVLZGhLUFpuMWNvZHltWm1zVnVleWt1LWxrall0VmhyeEdwck5sRHZqdU5wRGxILU11UGpxWkhzdF9oU1pueWsxUnBON21qZDFuYnRkdG9XaWdZ0gGgAkFVX3lxTE9EME5sa1I4VmQtalhYSnF2dHV2bi1VSVRRb3FhdlM5dG1kallqQm42a1BNeC1xakF4MmtUNnFpQkd4dzFqeWtrQ294YWlFRFgxQnIxazV0RFZDeHFsSm9BNFFyS3BEOFV0OGc4eE12UXQ4QklseHluWnZFM0FzRVctRlJxTUJudHhpUGo0RXpKVmIwRTBFbHNTNmlxSGhXRFljaC1TbW9lQXZDNTl0RHN4MTJwcExEc2RwcFFZVlJqUlY3dXRNYS1ObWJnZzJuZHJULVBLckM4c0VrWkh5d19iNHlwN1NaZmJnMk5obW1qcXZHWktTVDdPbVJPWUhkQnBkbG1kNFVYVmI2ZG94ZWFsaGpMbXFlWVlwT1g2MlhyOQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "colon irritable",
-          "related_drugs": [
-            {
-              "slug": "glucagon",
-              "name": "Glucagon",
-              "url": "/drugs/glucagon/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "tropicamida",
-              "name": "Tropicamida",
-              "url": "/drugs/tropicamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "73a48abd4ebd",
       "title": "Hallan diferencias transcriptómicas según el sexo en el síndrome de intestino irritable - IM Médico",
       "published": "2026-12-10T14:00:00+00:00",
@@ -2351,41 +3867,6 @@
               "slug": "ramipril",
               "name": "Ramipril",
               "url": "/drugs/ramipril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "027209531de9",
-      "title": "Fani García, especialista en digestión: \"Cuando hay un colon irritable, normalmente hay un desajuste en la microbiota\" - El Confidencial",
-      "published": "2026-12-09T14:21:00+00:00",
-      "sources": [
-        {
-          "name": "El Confidencial",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "colon irritable",
-          "related_drugs": [
-            {
-              "slug": "glucagon",
-              "name": "Glucagon",
-              "url": "/drugs/glucagon/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "tropicamida",
-              "name": "Tropicamida",
-              "url": "/drugs/tropicamida/"
             }
           ]
         }

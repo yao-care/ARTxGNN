@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>14 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>22 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,87 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (22)
+
+### [Esta empresa de 5,000 mdd quiere que su píldora contra la calvicie sea el 'Ozempic del cabello' - Forbes México](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes México](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5)
+
+---
+
+### [Lee Yoon-seok se quita el peluquín y muestra su calvicie: "Empezó a los 30"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
+
+---
+
+### [¿Es este Lee Yun-seok de 54 años? Impactante imagen por la calvicie: «Mi madre lloró», su actual estado conmovedor [Star Issue]](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
+
+---
+
+### [Quedarse pelado, un miedo que se remonta a la Antigua Roma: la historia de Julio César y su obsesión por ocultar la calvicie](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5)
+
+---
+
+### [«El sacrificio de la calvicie por el arte»: Lee Jung-hoo, ex actor infantil, fallece tras luchar contra el cáncer de estómago… Hoy (día 10) se cumplen 10 años de su muerte](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+---
+
+### [Cristina de Hoyos, tricóloga española: “No hay más calvicie que antes, pero la presión estética hace que ya no se asuma la caída del pelo”](https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQdIBigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [TN](https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQdIBigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQQ?oc=5)
+
+---
+
+### [Los expertos lo tienen claro: "No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética"](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
+
+---
+
+### [Detangle, el peine eléctrico que promete acabar con la calvicie: investigadores chinos aseguran que recupera el 98% del pelo - El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5)
+
+---
 
 ### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
 

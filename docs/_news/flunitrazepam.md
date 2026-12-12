@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flunitrazepam. 8 indicaciones predichas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Flunitrazepam
@@ -41,6 +41,26 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña: señales de alerta y cuándo buscar atención médica](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+---
+
+### [Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
+
+---
 
 ### [Ansiedad, insomnio y depresión: los problemas de salud mental que más se ven en las consultas de Primaria - 20 Minutos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVpPc19HT3hYaUhyWWZILTd2cWd3VHhkY3IteVFZM1RtZGxsMDVQV3AzME9UUEtIbTZXel9WRDNFTFZPMmJBeFExZnJjNFBBNHk2Z3JUVDV2b0pONFR4OWV6cGZRaEhvbTc4dExCRnFEYmo3ZmdlXzZra3B2UXhTTHFMaFFjQ2NRTUxwdm9oYUJqTEtRVUgtWllMa0VxdmZiRWo3d0hoQVlQNmR2NS1DZHdQWmVzZUJXMU81ajdlOHE1a2FnVDB6UEpFa1JoNEpLRTllaQ?oc=5)
 
@@ -119,6 +139,16 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1lRd
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQRkFDcDlHelJFVF9qZWdXTGZZdWdydzNUckMyUTQxZzB1UGJSczBBZ2txenZNWjN5S2ZlTEtqWGtBQkM0VWM5OGVMSDNXTVZaOEZfLVdfejRGekp1bzd5UVM4aGxUTWJWUWd6cFNZV2RSdjhabFZ0TWxoUFhIcXdkWGF4R1FlZFdEQmhwSDlOTUxsSzZOUnphVTZMMHpmNWlHdTZNSWxsTG1OX0lLdTVFdEJBUy0tcEZ5ZHdyNWNNZ085azl6aUR6WklDV1ZSWk9IZHM5Uy1jUko4bHo2blRsN00yVGFQbXMwakNyUVNocHlsbEdpOTV2QlliRWNnU2dpQ0RJRlAxNDZxaGdwNUdXUUx3anh4aWFsM0F1UG5SOGNPNl9TOXFzWVdpQU9CcG5fUWV6VzFmN2lDY1lOaFpxWTNuNNIByAJBVV95cUxQaEtIa2ZRWW1Lemx0OUNocFEwTlJYaFh0Y28zY3JzOGdrakhlWnluQzVKbTN4dDVyUjVrLVVVNUpxYnlDVERyWVZiaUdTSEJHNXU1c19iejJDLVdiTFI3NzRCVUo5ZDdvRlk2cDg1ZmY0M1R6S29oSDk1VzdfU1VJSk1pdVZxb3pwMXJnNmlwNWlwbDlOcVNMMm9NTkh0cG4wQzNPRzBoMi1xVTFlT0xtVjVUWTRBMTc0R054UndDYXdNQWEtUmtOMnh3OG15eWhVWUdRLWZqVEZBcWFyamozZTdDNmdsZHpEZ2hVT0FFOUpKUUZ2OHlCaC1aYm5Dazlkd09Ib2o3UEhDQ3hmUlotbTNpYTQzMENxZHB5VUNoaExGbXIwTGM5dFR1bndILWJJSkxYalliLTBCTUNiU3lqbENnMG51VnJ0?oc=5)
+
+---
+
+### [Un estudio asegura que la migraña frecuente podría dejar una huella inflamatoria en el cráneo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Fuente: [El Estímulo](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sV1Fq
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
-
----
-
-### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
-
----
-
-### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «anxiety disorder» (L5); “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
-
----
-
-### [Ansiedad en la adultez: experto advierte sobre señales que suelen confundirse con estrés - Diario Tiempo21](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTFJWjJwTDZLczFrZl9vMmtWQkVLSm9vZjhGdnRONHVSNzlEcHcwNF9ITjIzYk05S0hCWVZxb2hJTl9fdTRjc1YxRU9oMXBHRmNQX0RVZnRLOHdleFdjOHRGbnBvTm1wa1VUdGRMZmJDUE9YX0l5OHhrdnZ6M0J2c0FIRUYzSUZJckpUWlRLSy0zUDA0T202VTZYMHU3X2dISGRJRW05OFF4RVZHV0NXY05n?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Diario Tiempo21](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTFJWjJwTDZLczFrZl9vMmtWQkVLSm9vZjhGdnRONHVSNzlEcHcwNF9ITjIzYk05S0hCWVZxb2hJTl9fdTRjc1YxRU9oMXBHRmNQX0RVZnRLOHdleFdjOHRGbnBvTm1wa1VUdGRMZmJDUE9YX0l5OHhrdnZ6M0J2c0FIRUYzSUZJckpUWlRLSy0zUDA0T202VTZYMHU3X2dISGRJRW05OFF4RVZHV0NXY05n?oc=5)
 
 ---
 

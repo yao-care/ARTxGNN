@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafiláctico</span></li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 catarro</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
 </ul></li>
@@ -40,7 +40,47 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Cuando el catarro se va... pero la tos se queda - Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
+
+---
+
+### [Por qué los antibióticos no sirven para tratar un catarro - Las Rozas Hoy](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGoxbGRBcWtObF9mUUZ2eXFndjY3VVpibVhWZG8yNDlqX2RCNnBHOWwyZ0hKb2ZqM0pmOWRybkYxRTB6azBYdS1IWTl5cWZJT2o1ZkdDVDJtMFNfX3VnMkR1b09DRFNJaXZhMFUzSTVia1JBdk9vMk9tc2laSUo2akc4X2V4VTBoLXdONnlzTTVwZHJqU25fSGM4R0vSAaIBQVVfeXFMTjY1QjBaRlBiMXF5bWY2RHE4V19VakZtakg1ZEFHR0wtZk54c1RjUno5ZjNLNEtaOE95V21OYS0wYUlURkVHbThCY1hvMXNfOEEybEU1NmhJZWlycU1qeS1KcXpMRm5DT0pmRWxBZm5UTGVKaUxlTVhsTzA1T3lQeGNHWlVyMVFFRnU2ZEpFWDR1a3pPa2VncTBuZzVSOTdmNlNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Las Rozas Hoy](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGoxbGRBcWtObF9mUUZ2eXFndjY3VVpibVhWZG8yNDlqX2RCNnBHOWwyZ0hKb2ZqM0pmOWRybkYxRTB6azBYdS1IWTl5cWZJT2o1ZkdDVDJtMFNfX3VnMkR1b09DRFNJaXZhMFUzSTVia1JBdk9vMk9tc2laSUo2akc4X2V4VTBoLXdONnlzTTVwZHJqU25fSGM4R0vSAaIBQVVfeXFMTjY1QjBaRlBiMXF5bWY2RHE4V19VakZtakg1ZEFHR0wtZk54c1RjUno5ZjNLNEtaOE95V21OYS0wYUlURkVHbThCY1hvMXNfOEEybEU1NmhJZWlycU1qeS1KcXpMRm5DT0pmRWxBZm5UTGVKaUxlTVhsTzA1T3lQeGNHWlVyMVFFRnU2ZEpFWDR1a3pPa2VncTBuZzVSOTdmNlNR?oc=5)
+
+---
+
+### [¿Por qué empeora mi catarro tras varios días?: los síntomas de la neumonía que no debes ignorar](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTjFUcHc0QkZrN0M4ZDRiNDV1STNRMWhFRVBaNS1nMHJFVWVudmZaSk5yR2V0Wi1OZ0hJOTRtNzQ3Uk1aNkJ1d29JY3N0YzF3dkx0V1RRb3JYTnNGbDV0Y2FtV1E2Qy1uUlpzd0ctR1JvNTc4M1V4ajFROUJ1YVNVeHY4bXQ1dzVLYTlPYlUzLTZMRC12Ykh6NlVQZ0U2TXJUOXgzUVRKanQ2UdIBrwFBVV95cUxPNEdubk9sblFjN0pzU1A0bGcwbnF0Z1RpWVh4U2VIb3laZDhpNnJyRXpVMm92UTVZNm1xS3c4RHl5b0MtY0QxNE93M1EySGFXNl9TX3NOZXhEbVBSaWJHMk5McVBselN0emd6bFVVNVlranJoSjBZc2Y2T01laXhuV1VQMGZ3WjR1NnpfOXBUZlNVR3NYU3p1ZW5UUVIyQjRCaGFZcHpUT3laVm96SWtJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTjFUcHc0QkZrN0M4ZDRiNDV1STNRMWhFRVBaNS1nMHJFVWVudmZaSk5yR2V0Wi1OZ0hJOTRtNzQ3Uk1aNkJ1d29JY3N0YzF3dkx0V1RRb3JYTnNGbDV0Y2FtV1E2Qy1uUlpzd0ctR1JvNTc4M1V4ajFROUJ1YVNVeHY4bXQ1dzVLYTlPYlUzLTZMRC12Ykh6NlVQZ0U2TXJUOXgzUVRKanQ2UdIBrwFBVV95cUxPNEdubk9sblFjN0pzU1A0bGcwbnF0Z1RpWVh4U2VIb3laZDhpNnJyRXpVMm92UTVZNm1xS3c4RHl5b0MtY0QxNE93M1EySGFXNl9TX3NOZXhEbVBSaWJHMk5McVBselN0emd6bFVVNVlranJoSjBZc2Y2T01laXhuV1VQMGZ3WjR1NnpfOXBUZlNVR3NYU3p1ZW5UUVIyQjRCaGFZcHpUT3laVm96SWtJ?oc=5)
+
+---
+
+### [Catarro, gripe o Covid-19: cómo distinguir los síntomas y detectar cuándo una infección respiratoria exige ir a Urgencias](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQUZybjdONEQwTWo4RXNfa0h0MFJsT01PZnF5MWhhbVRCWHdmUHlhSUFvb3hrVVJPcWhvajRSaENRV294Qm5tNmZ5X2xFX1ZVWTZUa0JRa0ptbUlQTzZQa05ma2YybnlBLTNhcHQzd3hYRlE1MFBtcWo0N1RDM1JhV1VOT1pOSWVuNVBPeDc2QUNFdldwVTJxYnBCcHhWOEJBbWpvbnE3cldqZ3VUOXZXSk9zWXBHOUNEV180RWx5NndtUHZJQnJmN0kyWXlQSV9tSXd2dTQ4N2EzRnlESGVvZVQwS2g4U0ZUU1BNR3RBSQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQUZybjdONEQwTWo4RXNfa0h0MFJsT01PZnF5MWhhbVRCWHdmUHlhSUFvb3hrVVJPcWhvajRSaENRV294Qm5tNmZ5X2xFX1ZVWTZUa0JRa0ptbUlQTzZQa05ma2YybnlBLTNhcHQzd3hYRlE1MFBtcWo0N1RDM1JhV1VOT1pOSWVuNVBPeDc2QUNFdldwVTJxYnBCcHhWOEJBbWpvbnE3cldqZ3VUOXZXSk9zWXBHOUNEV180RWx5NndtUHZJQnJmN0kyWXlQSV9tSXd2dTQ4N2EzRnlESGVvZVQwS2g4U0ZUU1BNR3RBSQ?oc=5)
+
+---
 
 ### [Alergias en Navidad: cómo evitar y actuar ante una anafilaxia](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnkxWkFRendLdVB1TGZqcGVBclE5clZ1TkVEaGxIV2dPWHpaY3JXYjNUb1pDQmdBMUxRV3l1S2hnRnFESDJJV2VYc1p5QUF0Y0pjVkhOWTJxVkN1VGhYMDF4QU5jaHItandmc2wtZ2h2T2tIeGJRWkJsTXBUR01YeERncGJLNDhUMGRVbXJBQUtka3RJeEE?oc=5)
 

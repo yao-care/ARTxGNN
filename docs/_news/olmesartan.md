@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Olmesartan. 10 indicaciones predichas."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Olmesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Olmesartan?">
-<strong>Olmesartan</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
+<strong>Olmesartan</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Esta página combina las indicaciones predichas por IA para Olmesartan con las �
 <p><a href="{{ '/drugs/olmesartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (34)
+
+### [Migraña: señales de alerta y cuándo buscar atención médica](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+---
+
+### [Esta empresa de 5,000 mdd quiere que su píldora contra la calvicie sea el 'Ozempic del cabello' - Forbes México](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes México](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHNFZlFkNG5VZWFuZGFnc3ktQ1JfdmxKOUxkSEJGQzZlajVHcm84UlBEQ3VCajhWc21WY2E2TjdCaGhoOEw4TmxtN3Bpc3YxbzRxTlBTRGZtZ19WVWhsdG91UnRjLS15YW1KT2hhQVVlQUM2Nm96NmdKOTVwS0ZyaWpOWVRYQVF3VnJrekt3X0tTZ0VOVWlWNkFPWUFMeVFfYzRodFFDZWd6VGlZQ0U4cUpLc1BTZw?oc=5)
+
+---
+
+### [Lee Yoon-seok se quita el peluquín y muestra su calvicie: "Empezó a los 30"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
+
+---
+
+### [¿Es este Lee Yun-seok de 54 años? Impactante imagen por la calvicie: «Mi madre lloró», su actual estado conmovedor [Star Issue]](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
+
+---
+
+### [Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
+
+---
+
+### [Quedarse pelado, un miedo que se remonta a la Antigua Roma: la historia de Julio César y su obsesión por ocultar la calvicie](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5)
+
+---
+
+### [«El sacrificio de la calvicie por el arte»: Lee Jung-hoo, ex actor infantil, fallece tras luchar contra el cáncer de estómago… Hoy (día 10) se cumplen 10 años de su muerte](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+---
 
 ### [OSDE deberá cubrir el 70% de un medicamento para una paciente con migraña refractaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
 
@@ -64,6 +134,16 @@ Fuente: [EntreMayores](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNC
 
 ---
 
+### [Cristina de Hoyos, tricóloga española: “No hay más calvicie que antes, pero la presión estética hace que ya no se asuma la caída del pelo”](https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQdIBigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [TN](https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQdIBigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQQ?oc=5)
+
+---
+
 ### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
 
 2026-12-09 <span class="news-indication-tag">migraña</span>
@@ -71,6 +151,16 @@ Fuente: [EntreMayores](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNC
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
+
+---
+
+### [Los expertos lo tienen claro: "No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética"](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
 
 ---
 
@@ -84,6 +174,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cU
 
 ---
 
+### [Detangle, el peine eléctrico que promete acabar con la calvicie: investigadores chinos aseguran que recupera el 98% del pelo - El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5)
+
+---
+
 ### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">calvicie</span>
@@ -91,6 +191,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
+
+---
+
+### [Un estudio asegura que la migraña frecuente podría dejar una huella inflamatoria en el cráneo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
 
 ---
 

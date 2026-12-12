@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lactulose. 8 indicaciones predichas."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lactulose?">
-<strong>Lactulose</strong> tiene actualmente <strong>1 noticias</strong> y 8 indicaciones predichas.
+<strong>Lactulose</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,23 @@ Esta página combina las indicaciones predichas por IA para Lactulose con las ú
 <li>biliary tract disease</li>
 <li>hyperphosphatemia (disease)</li>
 <li>exercise-induced malignant hyperthermia</li>
-<li>bile duct neoplasm</li>
+<li class="indication-matched">bile duct neoplasm<span class="indication-tag">📰 cáncer de vías biliares</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN - Consenso Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTFqbnZqbUVENzRqTmpJbVZzWUlobWdSU0RwcGt6dU9VZk9YcE5na2txanplNTRDTkdzX25DcmlIRzQ5QU1CYjByTEx5cnhDdWFzS1B1UWJlUVRYcGJhcjZjdGFkRHE2WW94WHpxVjJGQ3RiMnZVMjlUWmd5YjIteUdqTHlxZXR4WmNxRVFxLWRUZEhhZUc5dmZLQ1p1eXZLN0VONi13RjE5UUNUbE5na0EtdEtZZkdPZlpMclZvTjRLVV90eWJDSjBFOGJOek92YlB3dg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
+
+<span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [Consenso Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTFqbnZqbUVENzRqTmpJbVZzWUlobWdSU0RwcGt6dU9VZk9YcE5na2txanplNTRDTkdzX25DcmlIRzQ5QU1CYjByTEx5cnhDdWFzS1B1UWJlUVRYcGJhcjZjdGFkRHE2WW94WHpxVjJGQ3RiMnZVMjlUWmd5YjIteUdqTHlxZXR4WmNxRVFxLWRUZEhhZUc5dmZLQ1p1eXZLN0VONi13RjE5UUNUbE5na0EtdEtZZkdPZlpMclZvTjRLVV90eWJDSjBFOGJOek92YlB3dg?oc=5)
+
+---
 
 ### [Osakidetza pagará 30.000 euros a un paciente por confundir una pancreatitis con piedras en el riñón - El Correo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFViTEptaEc5SWFSUmhQNWVzcW81aGFzRm15QmlVanRheTVpVU92N211c25pVjFRbi1IbWVibnRoakduRF8tYk1OalRaQmhDOWctVXp6S3dnTXIzeU1OMlNONVA2YWlRRWhQM3VCbzJEcHRCdHVDYlQ4LW9GZkZXOHNXMzFIRHc1VGZXRS1oa1pXWWhyeV9faWFCdnRpYk9wYWUyMUMzYXB3ZmIwYTNFSG0ySzQ3c3hGRXAtd2p30gHDAUFVX3lxTE96QXZURjQzVEstZVFjSHJac2NNS1YyeWVfRXJPSjV3bXhDRk5NeTRCbG1RanpkcC1UTlV2dXZfNHd1ZWYzSlAzakFaMnM4V2JUTnZWZjFCZk5USGFMcVpyRnNmYmY1VWg2a1JSZmpDT1VlWFMydTlfek5DdlVmSktMWVlSX3FMWlFYcjJ5eXNhYmRDMDdRTzhZQkxXUXBnbHp0bWZEZ1dzYUdDVVQ2YUh0WTQ0Z1B6SWVtYWhsRzVIYWpWdw?oc=5)
 
