@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5)
+
+---
 
 ### [Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pregabalina. 6 indicaciones predichas."
 permalink: /news/pregabalina/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Pregabalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Pregabalina?">
-<strong>Pregabalina</strong> tiene actualmente <strong>15 noticias</strong> y 6 indicaciones predichas.
+<strong>Pregabalina</strong> tiene actualmente <strong>21 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Pregabalina con las 
 <p><a href="{{ '/drugs/pregabalina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (21)
+
+### [En Argentina, 4,3 millones de personas viven con migraña](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpISnp0UElwSVFXVW45VGc4TEhpY001ZjRyeUlnVG1TR2w2QUYxT0p0bUZibEdIU3ZGemtfY1ZVVmZsc1N4TTVIZjQ5c2hSbzhoQTRRLUVQNmEzSHM1Q0tsUC1pNG9seE9ZaGNYb1J6MWxfZWtia2hGRUhURHd4VzQxV2FKcnRnaTNsbEJmNDhGYzZMbWIzV0J4UGtlejVVOXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpISnp0UElwSVFXVW45VGc4TEhpY001ZjRyeUlnVG1TR2w2QUYxT0p0bUZibEdIU3ZGemtfY1ZVVmZsc1N4TTVIZjQ5c2hSbzhoQTRRLUVQNmEzSHM1Q0tsUC1pNG9seE9ZaGNYb1J6MWxfZWtia2hGRUhURHd4VzQxV2FKcnRnaTNsbEJmNDhGYzZMbWIzV0J4UGtlejVVOXc?oc=5)
+
+---
 
 ### [Migraña: señales de alerta y cuándo buscar atención médica](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
 
@@ -47,6 +57,56 @@ Esta página combina las indicaciones predichas por IA para Pregabalina con las 
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
 
 Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
+
+---
+
+### [Más de 4 millones de argentinos tienen migraña y pueden pasar 11 años sin un diagnóstico - Diario Noticias De La Calle de Misiones](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzlVTDZTcjhfUDVxRlZJdGNuM1FOTGhyRTVhMzY5UHdIdk4xQUFacmQwSDd5M1prdFpTSUxVVUhNTjE5T0p3NXBKVnlhQlpLbHlqcEtRQm1iYjFRcU5XaFpkUU9TZ25ldEtWaHc4YkFIUmNONjNIZENRNGZxUGV4Mko0OE53RnNJT1lVTHcwZGM1U1FwSGxiVXRYaHpPS3FjM05EX0RLWjhnLUVOREs3WlJFeFAyNWRhNWVWVklRbzZESktBa0Z6a1BBUTh3RmdEa2NIWl9YRkp4cFdXTDBVaWZkMmlONVHSAewBQVVfeXFMTmpIRlZyUXR2OUdtTmotSkIteXBjcVotUWdmR3hOUUl0V1JfR1ZmTlBNTENVZnh1eGY5ZjVmVFZWLTJTYzdLazdUcUJJclNuRmtGUVdab09FQ1VUUW9EMkIyN3E0SGpZbzFwT2luOEkyWklhOHRJUVJiV01od2xMQXJTVHM1bG03WUlMZzUzcFlFa3JKbjNadHY5SHdvaHg3cG5DYXdpajdxWVcySW4tZm15c3BnVFI1eENydG1jaWNfZ0dMVE93VWI1M2R3UU00YU5abFg0M0YtYzhnV3BTaVJtX0NkZXN1UXVzbHY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [Diario Noticias De La Calle de Misiones](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzlVTDZTcjhfUDVxRlZJdGNuM1FOTGhyRTVhMzY5UHdIdk4xQUFacmQwSDd5M1prdFpTSUxVVUhNTjE5T0p3NXBKVnlhQlpLbHlqcEtRQm1iYjFRcU5XaFpkUU9TZ25ldEtWaHc4YkFIUmNONjNIZENRNGZxUGV4Mko0OE53RnNJT1lVTHcwZGM1U1FwSGxiVXRYaHpPS3FjM05EX0RLWjhnLUVOREs3WlJFeFAyNWRhNWVWVklRbzZESktBa0Z6a1BBUTh3RmdEa2NIWl9YRkp4cFdXTDBVaWZkMmlONVHSAewBQVVfeXFMTmpIRlZyUXR2OUdtTmotSkIteXBjcVotUWdmR3hOUUl0V1JfR1ZmTlBNTENVZnh1eGY5ZjVmVFZWLTJTYzdLazdUcUJJclNuRmtGUVdab09FQ1VUUW9EMkIyN3E0SGpZbzFwT2luOEkyWklhOHRJUVJiV01od2xMQXJTVHM1bG03WUlMZzUzcFlFa3JKbjNadHY5SHdvaHg3cG5DYXdpajdxWVcySW4tZm15c3BnVFI1eENydG1jaWNfZ0dMVE93VWI1M2R3UU00YU5abFg0M0YtYzhnV3BTaVJtX0NkZXN1UXVzbHY?oc=5)
+
+---
+
+### [Más de 4 millones de argentinos viven con migraña y la mayoría demora una década en recibir tratamiento](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TWVEX1hLanNoVWxMU1VzaEQ4NDdtM2RDMkw1WUxmRUlpUDFSRlV0ZnpyR2JmLUVaT0NtWFQ4cVhKcXJNaGJ4OHdOZ29tSW93dlpmWjJPWTVaTVUta0lMVHJkZ2c4cWZTcWJaSjZuNEoySGJsVjNHRFE1cnBfQjFLNElGN2F4UWUtQ2xfWW9wWE5ZMGNTak5xdXhrLUhhc3FCMDhVZWtGSVZuX0psblFkY25KUnZzdmE4eVhNNkxkM2hTMVB1OHI1TEhCRlpTZmkzc2JnNzVtbjYwZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [Perfil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TWVEX1hLanNoVWxMU1VzaEQ4NDdtM2RDMkw1WUxmRUlpUDFSRlV0ZnpyR2JmLUVaT0NtWFQ4cVhKcXJNaGJ4OHdOZ29tSW93dlpmWjJPWTVaTVUta0lMVHJkZ2c4cWZTcWJaSjZuNEoySGJsVjNHRFE1cnBfQjFLNElGN2F4UWUtQ2xfWW9wWE5ZMGNTak5xdXhrLUhhc3FCMDhVZWtGSVZuX0psblFkY25KUnZzdmE4eVhNNkxkM2hTMVB1OHI1TEhCRlpTZmkzc2JnNzVtbjYwZw?oc=5)
+
+---
+
+### [“La migraña no se ve, pero discapacita”: las señales de alerta detrás de un dolor de cabeza que obliga a frenar](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkhJTWtmTWg2ZnRhUmhicTc5Zy14NzhvWVBXTWl2elNROE5WeXhVREZTSVVCVEVvT0NDbHVna0ZjV3p2d3UzekxhZDdILUZaLVUta01ZTm1tbEFWUFYtNDJkWHRVTll2eWJid1JycjFWT2FMZE9nYmR2MHRsN1k1RG5BTGZVTjROdEJPR3VJYTR4bFV0R1ZNS1JHRWVSZHA0REVKRDBscEZwS0Rhc2g3aXJLeVpRMU9kZFpJZHRYWHNnMWVpUC11dWYySFdOMnNDcU4wVUt0YkwtcnVLSEVNbGttZ9IB_gFBVV95cUxQLW1ZclZmc0hDZElUSElZVTlTMlgxWHFVelIyNFAzNjZHWFM4eTBTc01lYVROZXgwU0c3QkhhcWkwZmdmVThlMmkwbUxIcnJtU1lHakROV3RLOFFCSW9lZlFTaWlyQlRDcTVnYkE5cXoyMHNaTTRfeVdnTzVJdGZlczBPTlN3NUQ0cWlDWFo0eFpTQ1VrdUlkRkdIeDhHZjJfdzZFVnRBT1c3MFdoR2ZxTGxzYVpSQ2dsWDNkT3BjeEtocDdlVlpDaGZjbjBPcWhiRmdaa3lmYzhrRWtjcVpFZ0xVcmVJem5rQjVOb21PdmFJRGhtREdZelNvMVpXQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkhJTWtmTWg2ZnRhUmhicTc5Zy14NzhvWVBXTWl2elNROE5WeXhVREZTSVVCVEVvT0NDbHVna0ZjV3p2d3UzekxhZDdILUZaLVUta01ZTm1tbEFWUFYtNDJkWHRVTll2eWJid1JycjFWT2FMZE9nYmR2MHRsN1k1RG5BTGZVTjROdEJPR3VJYTR4bFV0R1ZNS1JHRWVSZHA0REVKRDBscEZwS0Rhc2g3aXJLeVpRMU9kZFpJZHRYWHNnMWVpUC11dWYySFdOMnNDcU4wVUt0YkwtcnVLSEVNbGttZ9IB_gFBVV95cUxQLW1ZclZmc0hDZElUSElZVTlTMlgxWHFVelIyNFAzNjZHWFM4eTBTc01lYVROZXgwU0c3QkhhcWkwZmdmVThlMmkwbUxIcnJtU1lHakROV3RLOFFCSW9lZlFTaWlyQlRDcTVnYkE5cXoyMHNaTTRfeVdnTzVJdGZlczBPTlN3NUQ0cWlDWFo0eFpTQ1VrdUlkRkdIeDhHZjJfdzZFVnRBT1c3MFdoR2ZxTGxzYVpSQ2dsWDNkT3BjeEtocDdlVlpDaGZjbjBPcWhiRmdaa3lmYzhrRWtjcVpFZ0xVcmVJem5rQjVOb21PdmFJRGhtREdZelNvMVpXQQ?oc=5)
+
+---
+
+### [La migraña, una afección que suele ser mal tratada y que afecta a uno de cada diez argentinos - El nuevo rojense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1BGS0hwMHB6QlhvS2dOSEQ1OThQWlgxZHRtRU5yUlE1MkVYVmhKUk1MT0dEcE1qMlY3NllaX1JoXzFsTjhlU3JoQl9kTVhVcDBmaGhwVXZLczh4MTBneWR3N1BRR3k5anl5NGU3TFpER2ZhWlZvRm5FbzBUSU9HclJrcm1pRmhneGdiWnZMcndTWktBYUJjNWdkSlpVT1g1SzFDZUY2dlRQWVZsTGp4dURXQlpDWVVNenE3VjA0Slg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [El nuevo rojense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1BGS0hwMHB6QlhvS2dOSEQ1OThQWlgxZHRtRU5yUlE1MkVYVmhKUk1MT0dEcE1qMlY3NllaX1JoXzFsTjhlU3JoQl9kTVhVcDBmaGhwVXZLczh4MTBneWR3N1BRR3k5anl5NGU3TFpER2ZhWlZvRm5FbzBUSU9HclJrcm1pRmhneGdiWnZMcndTWktBYUJjNWdkSlpVT1g1SzFDZUY2dlRQWVZsTGp4dURXQlpDWVVNenE3VjA0Slg?oc=5)
+
+---
+
+### [Mujer fue al médico por dolor de cabeza, le dijeron que era perimenopausia y le recetaron algo para la migraña: ahora no sabe cuánto le queda de vida](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
 
 ---
 

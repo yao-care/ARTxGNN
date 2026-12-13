@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>8 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>9 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [FDA APRUEBA ORFORGLIPRON ORAL PARA LA DIABETES TIPO 2 - Sociedad Chilena de Obesidad](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekl5dGNOaXFKZ2gwYlhhMlVRZzYybHhOOTVTS1ExTXRveGRqcmkwSzR4N0t0eF9JWEY0R2Zyckp0YmQ2M1FpQjBEeTdtUDVFbElGeThxdW9TQWhXWGthX2JMMGRfQkcxQUZzcVJ4WTN2MGtNQmxRU0Y3UFBJYWlDQ1JBdmNabVlr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Sociedad Chilena de Obesidad](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekl5dGNOaXFKZ2gwYlhhMlVRZzYybHhOOTVTS1ExTXRveGRqcmkwSzR4N0t0eF9JWEY0R2Zyckp0YmQ2M1FpQjBEeTdtUDVFbElGeThxdW9TQWhXWGthX2JMMGRfQkcxQUZzcVJ4WTN2MGtNQmxRU0Y3UFBJYWlDQ1JBdmNabVlr?oc=5)
+
+---
 
 ### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 

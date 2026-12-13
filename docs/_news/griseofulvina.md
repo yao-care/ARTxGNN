@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Griseofulvina. 5 indicaciones predichas."
 permalink: /news/griseofulvina/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Griseofulvina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Griseofulvina?">
-<strong>Griseofulvina</strong> tiene actualmente <strong>5 noticias</strong> y 5 indicaciones predichas.
+<strong>Griseofulvina</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Griseofulvina con la
 <p><a href="{{ '/drugs/griseofulvina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Yucatán suma dos nuevos casos de miasis por gusano barrenador y eleva a 58 las personas afectadas - Por Esto!](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdlphWm85YkNMRjBIeGkzVVlzeVl3UXMzeGNmNTBTZF9aaVlXUzgtRXcxWEhvWExfc1JhVGpLYlBPOUFHQVc2U2ZsRk9CU2hrSzlCV2lqeHhaaWxWTHJqSlB6UWFCMlRDaVIwVFQ3eXppcWw2b2lQQnFuVnN6cTVDWi1yWS01and6NjRHZDBwZUZCaF9QQy1ieG1fNEFFM01HSkw3b1NCbFo2ZHJhdXhBSXZUMG04aUhPcFlKY3kySXl4TE1xOTRUM1FJRdIBywFBVV95cUxOdlphWm85YkNMRjBIeGkzVVlzeVl3UXMzeGNmNTBTZF9aaVlXUzgtRXcxWEhvWExfc1JhVGpLYlBPOUFHQVc2U2ZsRk9CU2hrSzlCV2lqeHhaaWxWTHJqSlB6UWFCMlRDaVIwVFQ3eXppcWw2b2lQQnFuVnN6cTVDWi1yWS01and6NjRHZDBwZUZCaF9QQy1ieG1fNEFFM01HSkw3b1NCbFo2ZHJhdXhBSXZUMG04aUhPcFlKY3kySXl4TE1xOTRUM1FJRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">miasis</span>
+
+<span class="news-basis">Relación: “miasis” → indicación predicha «miasis (myiasis)» (L5)</span>
+
+Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdlphWm85YkNMRjBIeGkzVVlzeVl3UXMzeGNmNTBTZF9aaVlXUzgtRXcxWEhvWExfc1JhVGpLYlBPOUFHQVc2U2ZsRk9CU2hrSzlCV2lqeHhaaWxWTHJqSlB6UWFCMlRDaVIwVFQ3eXppcWw2b2lQQnFuVnN6cTVDWi1yWS01and6NjRHZDBwZUZCaF9QQy1ieG1fNEFFM01HSkw3b1NCbFo2ZHJhdXhBSXZUMG04aUhPcFlKY3kySXl4TE1xOTRUM1FJRdIBywFBVV95cUxOdlphWm85YkNMRjBIeGkzVVlzeVl3UXMzeGNmNTBTZF9aaVlXUzgtRXcxWEhvWExfc1JhVGpLYlBPOUFHQVc2U2ZsRk9CU2hrSzlCV2lqeHhaaWxWTHJqSlB6UWFCMlRDaVIwVFQ3eXppcWw2b2lQQnFuVnN6cTVDWi1yWS01and6NjRHZDBwZUZCaF9QQy1ieG1fNEFFM01HSkw3b1NCbFo2ZHJhdXhBSXZUMG04aUhPcFlKY3kySXl4TE1xOTRUM1FJRQ?oc=5)
+
+---
 
 ### [Un gran operativo para fortalecer la prevención de la Hidatidosis se desarrolló en Futaleufú - Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
 

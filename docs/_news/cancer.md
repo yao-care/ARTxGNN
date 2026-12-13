@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre cáncer (cancer)
@@ -297,6 +297,14 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanJFaWU0Z
 
 ---
 
+### [Señales que podrían advertir cáncer de piel infantil - - Perú Informa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5)
+
+2026-12-10
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5)
+
+---
+
 ### [Egresada UV aplica IA para rastrear células de cáncer de hígado - Universidad Veracruzana](https://news.google.com/rss/articles/CBMingFBVV95cUxOdnpUVUFQWXdyUUlFLUw0RG9WdHhlb3dXTmlTY2k2QjhEU0l5bDN1Q0tXdlBlejBCQ19uUjlKclV2RWwtX3pQQmYyNmdlM0ZyallBSmJTZ3ZFd0JYRm85S1Vfb2o0VXUyYnhfVkdBYWF3S2dCYjQzQ2tCYmp0LVlKWVpRcTFLVmFMYlRpMXhYVHZfUHBOeHZ5d2ZxcG5MUQ?oc=5)
 
 2026-12-09
@@ -422,14 +430,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfek
 2026-12-09
 
 Fuente: [Infosalus](https://news.google.com/rss/articles/CBMijAJBVV95cUxOSWZ3UnU3QVlaZnhqVS00ZE8zVUZRdXM1QmVORWFvaVJ1Z2p0RUlmTHBheUU1WVZaa0RXMDRBb05JSHRQVm5WNmZjTlBTa3RmdmZWcFJuWTNodUZVSV9mNkw4Q0lkN0lfQTlrdVN6Sm5qdVJaT1piNV9ySkRqQnVpcjdsSlZFWTBfR1p3SVhTLVNoTlZ5RUZmeFpwUVJHWVJmcm9Pdnc4RFBCd01obEJrQ0M2eXhwNG13d1NYRXRoVjZONWVHdFVOR2xncmVmMFREQ0J6LWRGeGVUb1M5N2lacUlQSTdvMWVhZGFfZW11R2xxU1gyWFpXRDdVLW5BcGZ1N2VXNXdrbXBBQUd2?oc=5)
-
----
-
-### [La herencia de Mónica García: el freno a nuevos medicamentos contra el cáncer o el alzhéimer marca otro cap...](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
-
-2026-12-09
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
 
 ---
 
