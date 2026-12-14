@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofeno?">
-<strong>Baclofeno</strong> tiene actualmente <strong>40 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofeno</strong> tiene actualmente <strong>43 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <p><a href="{{ '/drugs/baclofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (43)
+
+### [Así afecta la soledad no deseada al cerebro y al cuerpo: un riesgo para la salud comparable al tabaquismo - Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVVxS0pfOEFNOGNHWDdyRzdlUERGRWFLYlItalNqTEJmSTRZbU1UUGNxU0ZGd2pUUDU2ZTRMVzBTNGNVaDZvdkoxUF92RWFmS2tsR3BkODhaUDJGbWxUNDVtLWFpQU1MZGNCQzFXVy1SLXBwQ0poQlRjeldkaFpuaTdKR3d6OThTdjVET2YwMERlNlRzdTkzbWczRVQ3NDFYdEFVdkNacVFkTjdERDJqNElwdjgyaXJMZFFSbHJMWUVnaXpPd1g5dk5RQkVNR1pmWjN0YQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVVxS0pfOEFNOGNHWDdyRzdlUERGRWFLYlItalNqTEJmSTRZbU1UUGNxU0ZGd2pUUDU2ZTRMVzBTNGNVaDZvdkoxUF92RWFmS2tsR3BkODhaUDJGbWxUNDVtLWFpQU1MZGNCQzFXVy1SLXBwQ0poQlRjeldkaFpuaTdKR3d6OThTdjVET2YwMERlNlRzdTkzbWczRVQ3NDFYdEFVdkNacVFkTjdERDJqNElwdjgyaXJMZFFSbHJMWUVnaXpPd1g5dk5RQkVNR1pmWjN0YQ?oc=5)
+
+---
+
+### [Riesgos del consumo de tabaco y efectos del tabaquismo en la salud](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmRGY3VUNG90eGxpNms5LUtnZlNhTG9XQ0h1RHZoZDNyUEc1dWNldHNIREdDM19acnpOVWd4TmxLOERqUzJtT05RdmRnWkNxQmxXWlI2cE9uVVRiY2p2V0pNNWtfMnJDZDhRRjlnT0pncXk1UzhCdUpUWElHeEhBVzBaUTB0TVNrNVg2aDM0aVJ3VlpTS1RkNHBReUhiQ3E5eTlWUGZVajdvVTRPNDF1Yll6TQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmRGY3VUNG90eGxpNms5LUtnZlNhTG9XQ0h1RHZoZDNyUEc1dWNldHNIREdDM19acnpOVWd4TmxLOERqUzJtT05RdmRnWkNxQmxXWlI2cE9uVVRiY2p2V0pNNWtfMnJDZDhRRjlnT0pncXk1UzhCdUpUWElHeEhBVzBaUTB0TVNrNVg2aDM0aVJ3VlpTS1RkNHBReUhiQ3E5eTlWUGZVajdvVTRPNDF1Yll6TQ?oc=5)
+
+---
+
+### [Iliana Calabró habló de la salud de su pareja y lanzó un contundente mensaje sobre el tabaquismo - Revista Para Ti](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFozM0tiRzgxeHh4Umx4QmJpV0s1OGxhUzJXd0pXNVpYR3VtZ0E0LVBNTUJjNzY5Qi14MGhsSTljLU45dTU1MzBpMjc1eE5WZHphcmx3SFlibTBVM1JaUVVSZkoxZUlNaHRIT0NxeUxwZXEtcHlBMDJMelhrSi1BN0VmQ3ZjbTNHX3dFWHA3U0o3UDAtaGNWdFFlZnlGM1Fob2RqdHNHa1IwNi1MamdqdGVQM0F3Y25JcDl1UGRYVnlDbnVVQ0J3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Revista Para Ti](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFozM0tiRzgxeHh4Umx4QmJpV0s1OGxhUzJXd0pXNVpYR3VtZ0E0LVBNTUJjNzY5Qi14MGhsSTljLU45dTU1MzBpMjc1eE5WZHphcmx3SFlibTBVM1JaUVVSZkoxZUlNaHRIT0NxeUxwZXEtcHlBMDJMelhrSi1BN0VmQ3ZjbTNHX3dFWHA3U0o3UDAtaGNWdFFlZnlGM1Fob2RqdHNHa1IwNi1MamdqdGVQM0F3Y25JcDl1UGRYVnlDbnVVQ0J3?oc=5)
+
+---
 
 ### [Una joven con TDAH narra su historia en un cuento: "Me aprendí en Wikipedia de qué país era cada princesa Disney; que si la Blancanieves era alemana, la Bella Durmiente y la Cenicienta eran francesas..."](https://news.google.com/rss/articles/CBMiswJBVV95cUxNN1VGU0ZzdlNTcHJMdEJsazM4RVZVVERVdEdUNWNqT05MWnl3Nnpsemh0SlVfWVFlbEV0MGd3ZTlfWGx2MDIwZXVJUmlha2phOVRNUjVtWUdIbW5hVDFtUVdrV0tHbjZEWkdDMFRiTEFROGdmaUZ1b1BnNmFoSXcycDdxcktTakNrMm9XTmlYd1RHaFVScmlkRVo5Uk1Kczg2UjFjUWc1Z3RfT1ZxM0s0UlNNT1Q4R1AwZDY2Qkc0d180dWJJcGhRcGZ5MTRmOHBEdG1Ma0ZGZElRNHJhZWlYcndCTFdpMTZmeE9pRFpVaHZMVXVtZGdabG12NXByMk1pbUdNby1NcXRWalZ2Y29mQkprcTdYYi1vNDFVTG5CRXRxVlJqdU0zaUhBaEdpYm8tU1Fj0gGzAkFVX3lxTE03VUZTRnN2U1Nwckx0QmxrMzhFVlVURFV0R1Q1Y2pPTkxaeXc2emx6aHRKVV9ZUWVsRXQwZ3dlOV9YbHYwMjBldUlSaWFramE5VE1SNW1ZR0htbmFUMW1RV2tXS0duNkRaR0MwVGJMQVE4Z2ZpRnVvUGc2YWhJdzJwN3FyS1NqQ2syb1dOaVh3VEdoVVJyaWRFWjlSTUpzODZSMWNRZzVndF9PVnEzSzRSU01PVDhHUDBkNjZCRzR3XzR1YklwaFFwZnkxNGY4cER0bUxrRkZkSVE0cmFlaVhyd0JMV2kxNmZ4T2lEWlVodkxVdW1kZ1psbXY1cHIyTWltR01vLU1xdFZqVnZjb2ZCSmtxN1hiLW80MVVMbkJFdHFWUmp1TTNpSEFoR2liby1TUWM?oc=5)
 

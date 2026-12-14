@@ -37,6 +37,26 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 
 ## Noticias relacionadas (50)
 
+### [García considera una injusticia que Madrid rechace limitar el tabaco y solo promueva la detección temprana del cáncer - Uruguay Al Día](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV2Rjd1FRTGtLQXcyblVVV0QzaXloQlp2ZmdPRjVTT2Flb19TS1E2eVpSbzlzVXFMNGh0ck84NFBhN3QxeDRNajNfX2RpSDdlZ21xc2tRX3JlYmtObE5TMld4WlZ2dTQyNWExUm51NG53aGw2SXNkaWl5bzVEUUU3LS1uUHVHNWw3T1h5TTdlVk94emlvQjdCVTUzOG43NGpIc3NPTFNKcm83T2p3RGw5eW1seVUzQ2U4ZzQ0OUhNbDBkLWVWcWZUeFpiU3RKTThOeWFiekZ5SmxVTFZuU3E4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV2Rjd1FRTGtLQXcyblVVV0QzaXloQlp2ZmdPRjVTT2Flb19TS1E2eVpSbzlzVXFMNGh0ck84NFBhN3QxeDRNajNfX2RpSDdlZ21xc2tRX3JlYmtObE5TMld4WlZ2dTQyNWExUm51NG53aGw2SXNkaWl5bzVEUUU3LS1uUHVHNWw3T1h5TTdlVk94emlvQjdCVTUzOG43NGpIc3NPTFNKcm83T2p3RGw5eW1seVUzQ2U4ZzQ0OUhNbDBkLWVWcWZUeFpiU3RKTThOeWFiekZ5SmxVTFZuU3E4?oc=5)
+
+---
+
+### [El cáncer que no buscamos - La Discusión](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBucVRTLXRvbmROaUthbGtYVm4wMnNWNmNOWG03ZHVEaExFcGkzM3lrcWhVUFJvLURNVExNcmhBTTlBQUVFV3J4VWdNZWJpSFdBdHVCZzlFWDJRSlBnbkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [La Discusión](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBucVRTLXRvbmROaUthbGtYVm4wMnNWNmNOWG03ZHVEaExFcGkzM3lrcWhVUFJvLURNVExNcmhBTTlBQUVFV3J4VWdNZWJpSFdBdHVCZzlFWDJRSlBnbkE?oc=5)
+
+---
+
 ### [🔴🔵Radiación UV también afecta en días nublados: ☀️🌡️INEN advierte sobre el riesgo silencioso del cáncer de piel👇](https://news.google.com/rss/articles/CBMihwJBVV95cUxPTkpBSnAybFNZZEpCQzQyTjNZRWl1ejFTSTVWV3NudllmTWl3dFN5SmdDSnUzSEgyazl4cEFQOEtUQjNoYWhyTzBfcG02eVFXMG9ZQTh4Z0VUZEwzSWpSS29hckZPVDFjWHhJTEZ4NGdSN2FFN3VIRzZSLWZ5SWs5TFlIU3o3YWt2TVctNjBsS0k2WmlrRjBTeUxwbXROSVpfSHpXMTlXMDhUQXJkcnB3VlN1VjRmVTdHd2FQZ20yejJxajVJTXpfSEFNUFY0R1VtaVNFTTZWejlIX1NHUThOTUNJMG5sSWVJV3U3d3ZnS3c2MGhRRlE3UXFsRmJ0LVFxSHQ5cjMyUQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cáncer</span>
@@ -514,26 +534,6 @@ Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFM3N
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRUdtZkRqblQ1V1ZBSjZnYTRoQzAwVHVtYTZUeXpPN3pXbTNIWUtqY0hwZTRMdDQ0dWhRb3NQRlNsLTdUT0V2bjl6ZlEzSU0wOFhuYzNRenpoUlFOaXJLSk9IMHZ3dURURXRUb0pQNUl0YUNJYjl0YU1MT3VUQW1scDF6Sm5QSkoyQ29JZDl6Ni1jUkJFMmt0d3JUU0loR1VUaXhtYTRYM2xkQ2dvNTBWRXVnb19KcHBwZ3VTYTlmbkxobi1rS1otTTV5b1FUbVNxRkliZXN2S1FDcTdNWm9QVVVBQdIB9wFBVV95cUxOMnQ1R2FlaFlNcW1zeGM3bVE0QzFHcTNtTnctYmdMSDFmTGxTdGpJUjRPVHhuWE1CY3VYZGNZRUY5OGp3dXI0X21DM2VRTnE1aHR0VDBROFBZbVZTVjJHQVhkUFZkMzZ2dGh5Y0t0WllpWnJFd1ZvUHFtQWVmVEVUVlVZMy1aOUhJMVRFS0lJMWpUcW42Qk40XzZfUGprY0NMSDdXQ0VlNzBmcUJFcU5Zc0dNdHp6WGNEdTVsaHBTZ3NmU0VmSDBWV0c4MFNRNDNJalNuUTl2TWRSQVA5LUdlT3I5OXBsazhtZmFHUXpEWEp6V3V2blhj?oc=5)
-
----
-
-### [Infosalus.- CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Notimérica](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
-
----
-
-### [CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfekMyTmphLTZaQlQ4N21yQzdHa0xXTXJmb0c2VS0weWpkM2czaDU5M2tLYVVoMnpPSzJlaFBmVVdtQ1hENm9ndTZOU2hDcTc2VWxRTmV5STUtT2VuQ3FIOFZ3U3ExSkl6T0FoWHFhODZ1YTBNSDlpMXl2NEk3U3lLMnc0NnZpTkgxai04RU1Yem95ZlNWZGdReUdISjZvNHhmb0ZhWG9ZN3pPaFlUVmRyMjlNSlZSM1dlY3BXTjVDSlZZY3IzWUlkUlVvWmJ0bFRrZ3RuRDVjWnZzQVVlSmFiWnJ6aU9fRFHSAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfekMyTmphLTZaQlQ4N21yQzdHa0xXTXJmb0c2VS0weWpkM2czaDU5M2tLYVVoMnpPSzJlaFBmVVdtQ1hENm9ndTZOU2hDcTc2VWxRTmV5STUtT2VuQ3FIOFZ3U3ExSkl6T0FoWHFhODZ1YTBNSDlpMXl2NEk3U3lLMnc0NnZpTkgxai04RU1Yem95ZlNWZGdReUdISjZvNHhmb0ZhWG9ZN3pPaFlUVmRyMjlNSlZSM1dlY3BXTjVDSlZZY3IzWUlkUlVvWmJ0bFRrZ3RuRDVjWnZzQVVlSmFiWnJ6aU9fRFHSAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (10)
+
+### [Así afecta la soledad no deseada al cerebro y al cuerpo: un riesgo para la salud comparable al tabaquismo - Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVVxS0pfOEFNOGNHWDdyRzdlUERGRWFLYlItalNqTEJmSTRZbU1UUGNxU0ZGd2pUUDU2ZTRMVzBTNGNVaDZvdkoxUF92RWFmS2tsR3BkODhaUDJGbWxUNDVtLWFpQU1MZGNCQzFXVy1SLXBwQ0poQlRjeldkaFpuaTdKR3d6OThTdjVET2YwMERlNlRzdTkzbWczRVQ3NDFYdEFVdkNacVFkTjdERDJqNElwdjgyaXJMZFFSbHJMWUVnaXpPd1g5dk5RQkVNR1pmWjN0YQ?oc=5)
+
+2026-12-14
+
+Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVVxS0pfOEFNOGNHWDdyRzdlUERGRWFLYlItalNqTEJmSTRZbU1UUGNxU0ZGd2pUUDU2ZTRMVzBTNGNVaDZvdkoxUF92RWFmS2tsR3BkODhaUDJGbWxUNDVtLWFpQU1MZGNCQzFXVy1SLXBwQ0poQlRjeldkaFpuaTdKR3d6OThTdjVET2YwMERlNlRzdTkzbWczRVQ3NDFYdEFVdkNacVFkTjdERDJqNElwdjgyaXJMZFFSbHJMWUVnaXpPd1g5dk5RQkVNR1pmWjN0YQ?oc=5)
+
+---
+
+### [Riesgos del consumo de tabaco y efectos del tabaquismo en la salud](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmRGY3VUNG90eGxpNms5LUtnZlNhTG9XQ0h1RHZoZDNyUEc1dWNldHNIREdDM19acnpOVWd4TmxLOERqUzJtT05RdmRnWkNxQmxXWlI2cE9uVVRiY2p2V0pNNWtfMnJDZDhRRjlnT0pncXk1UzhCdUpUWElHeEhBVzBaUTB0TVNrNVg2aDM0aVJ3VlpTS1RkNHBReUhiQ3E5eTlWUGZVajdvVTRPNDF1Yll6TQ?oc=5)
+
+2026-12-14
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmRGY3VUNG90eGxpNms5LUtnZlNhTG9XQ0h1RHZoZDNyUEc1dWNldHNIREdDM19acnpOVWd4TmxLOERqUzJtT05RdmRnWkNxQmxXWlI2cE9uVVRiY2p2V0pNNWtfMnJDZDhRRjlnT0pncXk1UzhCdUpUWElHeEhBVzBaUTB0TVNrNVg2aDM0aVJ3VlpTS1RkNHBReUhiQ3E5eTlWUGZVajdvVTRPNDF1Yll6TQ?oc=5)
+
+---
+
+### [Iliana Calabró habló de la salud de su pareja y lanzó un contundente mensaje sobre el tabaquismo - Revista Para Ti](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFozM0tiRzgxeHh4Umx4QmJpV0s1OGxhUzJXd0pXNVpYR3VtZ0E0LVBNTUJjNzY5Qi14MGhsSTljLU45dTU1MzBpMjc1eE5WZHphcmx3SFlibTBVM1JaUVVSZkoxZUlNaHRIT0NxeUxwZXEtcHlBMDJMelhrSi1BN0VmQ3ZjbTNHX3dFWHA3U0o3UDAtaGNWdFFlZnlGM1Fob2RqdHNHa1IwNi1MamdqdGVQM0F3Y25JcDl1UGRYVnlDbnVVQ0J3?oc=5)
+
+2026-12-13
+
+Fuente: [Revista Para Ti](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFozM0tiRzgxeHh4Umx4QmJpV0s1OGxhUzJXd0pXNVpYR3VtZ0E0LVBNTUJjNzY5Qi14MGhsSTljLU45dTU1MzBpMjc1eE5WZHphcmx3SFlibTBVM1JaUVVSZkoxZUlNaHRIT0NxeUxwZXEtcHlBMDJMelhrSi1BN0VmQ3ZjbTNHX3dFWHA3U0o3UDAtaGNWdFFlZnlGM1Fob2RqdHNHa1IwNi1MamdqdGVQM0F3Y25JcDl1UGRYVnlDbnVVQ0J3?oc=5)
+
+---
 
 ### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 
