@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatín. 9 indicaciones predichas."
 permalink: /news/cilastatín/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Cilastatín
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatín?">
-<strong>Cilastatín</strong> tiene actualmente <strong>25 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatín</strong> tiene actualmente <strong>26 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Cilastatín con las 
 <p><a href="{{ '/drugs/cilastatín/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [Gimnasia Concepción vs Sarm. Resistencia compositions - Torneo Federal 2025/26 - BeSoccer Livescore](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUUtNTNFeE1xQmRYaXl3TkhOdDRDMXV6WnV4QVJESTZwMFE0LVBHNjI4VTNGQ21CeEZMd0NuX1JxaHBnU0tJeGl4UWpTRlkzLVNvZk5LMElTN2E5cWJoTjRBeXMwM3I4RThLSGpHOU1iT1hNMGZRelBoTzFXdkVfRmZwTkw1RUltUlhMRUNVNlpGZHowRk04?oc=5)
+
+2026-12-12 <span class="news-indication-tag">SARM</span>
+
+<span class="news-basis">Relación: “SARM” → indicación predicha «Infección por Staphylococcus aureus (staphylococcus aureus infection)» (L3)</span>
+
+Fuente: [BeSoccer Livescore](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUUtNTNFeE1xQmRYaXl3TkhOdDRDMXV6WnV4QVJESTZwMFE0LVBHNjI4VTNGQ21CeEZMd0NuX1JxaHBnU0tJeGl4UWpTRlkzLVNvZk5LMElTN2E5cWJoTjRBeXMwM3I4RThLSGpHOU1iT1hNMGZRelBoTzFXdkVfRmZwTkw1RUltUlhMRUNVNlpGZHowRk04?oc=5)
+
+---
 
 ### [Bronquiolitis y bronquitis en menores de cinco años: la tasa sube a 416 casos por 100.000 en España y avanzan la gripe y el VRS - Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
 

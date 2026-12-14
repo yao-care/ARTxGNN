@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagilina. 6 indicaciones predichas."
 permalink: /news/rasagilina/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Rasagilina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rasagilina?">
-<strong>Rasagilina</strong> tiene actualmente <strong>27 noticias</strong> y 6 indicaciones predichas.
+<strong>Rasagilina</strong> tiene actualmente <strong>37 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,107 @@ Esta página combina las indicaciones predichas por IA para Rasagilina con las �
 <p><a href="{{ '/drugs/rasagilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (37)
+
+### [Incendios y bosque nativo. Córdoba avanza con un plan de prevención que abarca más de 200.000 hectáreas del noroeste provincial](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdnI5eUtYTXYyRGI3LUw5cC1kUVd6MXhfdm5qVzhJcW9qTzF4YUlCQUp1WUJNR0NXSmhGcGZadEJDTG9FcEtNaktlai1yeDhSMktWVWZHU0t0NllkYXJKM3MtVFJ2YU5fVzcxcThzc1hsRGhsUkxSLVN4WGJFQm5Tb1BabmRibl9TTE4zNE5Cam5PLTVnZy1mMzF0cVVyYmYxblhaM1lTbUg0UFFWTi0tT3lNa1ZDaS12cEFwWHlXMVh5ZndMYWFTaUVrSU5VNlhOLUFUMHJENF9QS3ExOHFlRnBqYzFoVkNIYk9iSHZycVExUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Agroverdad](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdnI5eUtYTXYyRGI3LUw5cC1kUVd6MXhfdm5qVzhJcW9qTzF4YUlCQUp1WUJNR0NXSmhGcGZadEJDTG9FcEtNaktlai1yeDhSMktWVWZHU0t0NllkYXJKM3MtVFJ2YU5fVzcxcThzc1hsRGhsUkxSLVN4WGJFQm5Tb1BabmRibl9TTE4zNE5Cam5PLTVnZy1mMzF0cVVyYmYxblhaM1lTbUg0UFFWTi0tT3lNa1ZDaS12cEFwWHlXMVh5ZndMYWFTaUVrSU5VNlhOLUFUMHJENF9QS3ExOHFlRnBqYzFoVkNIYk9iSHZycVExUQ?oc=5)
+
+---
+
+### [Más de 217.000 Has del Noroeste cordobés contarán con un plan para prevenir incendios forestales](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM283T1VULXRsLUdVNDRuN2Zvcl9WQXNGUHk0b0RwemZSYmFfVnJkckloakltRGY2MTRjQ1RxMWFweV96c2liX2RvR2RXdjlnYmN6Vmk1bGRVTnhiVXl2ZFphX2N6aXBNTzlfU2xLZE5kcXZjakc2T1ZDVUxPQm15UlBiRkhsVFpYX3ZOT0ZjZTl1dzE3VXFKNXd6cVhPN0xON1VKVDVacHBTVVZRR1Z0SHV6NHRGM2VlRnN5bTBmVlJtaEVWWnlYMFFoUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [diarioeldespertador.com.ar](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM283T1VULXRsLUdVNDRuN2Zvcl9WQXNGUHk0b0RwemZSYmFfVnJkckloakltRGY2MTRjQ1RxMWFweV96c2liX2RvR2RXdjlnYmN6Vmk1bGRVTnhiVXl2ZFphX2N6aXBNTzlfU2xLZE5kcXZjakc2T1ZDVUxPQm15UlBiRkhsVFpYX3ZOT0ZjZTl1dzE3VXFKNXd6cVhPN0xON1VKVDVacHBTVVZRR1Z0SHV6NHRGM2VlRnN5bTBmVlJtaEVWWnlYMFFoUQ?oc=5)
+
+---
+
+### [Reconversión vitícola en San Juan: plan en marcha](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXdfSkFiSVhvSG1hSTMzRV9mbjlMalR0ZUJzdG9Xc1UtbkRVVm5ONEs2NFlTTGg5T0l1WVRhTWtIUUNwTGtwS3h5RE9qR3VBc0hjREttV3JuY0VNX2xRNjZPdHJiSUFvNDlJbWEzN0xVX3VucWlfbXBVOFUzbGdBcDdHbmpNa3ZIeF9ESlNGWHRaWVk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [CuyoNoticias](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXdfSkFiSVhvSG1hSTMzRV9mbjlMalR0ZUJzdG9Xc1UtbkRVVm5ONEs2NFlTTGg5T0l1WVRhTWtIUUNwTGtwS3h5RE9qR3VBc0hjREttV3JuY0VNX2xRNjZPdHJiSUFvNDlJbWEzN0xVX3VucWlfbXBVOFUzbGdBcDdHbmpNa3ZIeF9ESlNGWHRaWVk?oc=5)
+
+---
+
+### [El presidente de Challenger Gold explicó por qué Hualilán cambió su plan de explotación en San Juan - Minería & Desarrollo](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEZJY1g2UFNsWlZCbXJCaUFWX2VyeXVnN3Z0N3h2UHZya1B6QVpybGMwVlByVHNMazhzenZOU2NWb0dtTEc1NUh4X0V0SkRjWGNDdXJIeVVHSU1uMWFnOGtIUkF1NmlFR2UydjJLUFQxTzFVRk8tV2NYMEZ5VTJPTWZwQ2YzMzR4VjJZYjBqdmFGWWZOUUJ5QlR2cVBFQ0htVU1ReERoTnpKdkFad0lOMjF6clp4OGZZeG1ZamRJN3ZlUzBNUEZUNWxENXJ0RDA3NnBWR2wzYm5lcHNIdFhLanhFR3ZObTl0QkNmb2czcmFjQdIB9wFBVV95cUxQZXVHUlNsb0RtcjQ0SldrN1dZZmJjbXJIZFlzT3hGWlRxTE1pSndkbmRIX2xOS1pBVFg0c0FKRi1HR29zcEE2aHlEYW5USXhPaWoyajc1cnR0NS1PX3NaZ2xjTkZIQjN6NkZ6a3E5V1pSN3FrR1RlX3RwMjRDOThJZ196aldNeU9hbDFEamg3T01MUUIxaEo5djBmaDZVRVRMN3E1bFBPWFZPcjhaX1g3Rk52WEtINVpLTFpDU0FsTWlJd25hTy1ySXBOMnNlWGJScnpNZV9Ua0tOSFA4d0JQRmRxYWQ3d1pTNW9FUFhqRkpTRFVKZkNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Minería & Desarrollo](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEZJY1g2UFNsWlZCbXJCaUFWX2VyeXVnN3Z0N3h2UHZya1B6QVpybGMwVlByVHNMazhzenZOU2NWb0dtTEc1NUh4X0V0SkRjWGNDdXJIeVVHSU1uMWFnOGtIUkF1NmlFR2UydjJLUFQxTzFVRk8tV2NYMEZ5VTJPTWZwQ2YzMzR4VjJZYjBqdmFGWWZOUUJ5QlR2cVBFQ0htVU1ReERoTnpKdkFad0lOMjF6clp4OGZZeG1ZamRJN3ZlUzBNUEZUNWxENXJ0RDA3NnBWR2wzYm5lcHNIdFhLanhFR3ZObTl0QkNmb2czcmFjQdIB9wFBVV95cUxQZXVHUlNsb0RtcjQ0SldrN1dZZmJjbXJIZFlzT3hGWlRxTE1pSndkbmRIX2xOS1pBVFg0c0FKRi1HR29zcEE2aHlEYW5USXhPaWoyajc1cnR0NS1PX3NaZ2xjTkZIQjN6NkZ6a3E5V1pSN3FrR1RlX3RwMjRDOThJZ196aldNeU9hbDFEamg3T01MUUIxaEo5djBmaDZVRVRMN3E1bFBPWFZPcjhaX1g3Rk52WEtINVpLTFpDU0FsTWlJd25hTy1ySXBOMnNlWGJScnpNZV9Ua0tOSFA4d0JQRmRxYWQ3d1pTNW9FUFhqRkpTRFVKZkNV?oc=5)
+
+---
+
+### [Sáenz demora su definición y Jarsún y Durand ensayan el plan B del oficialismo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQajZGOWx4cGFXeDdKb01rMWozc2MyNExKbTIxd2dGeWppTGVvWmdtQkE3ZHVwbEwzc2lnZ3RTU1dod0lZUk5BU2o0OFkzMWlXUEs2UjVMVXh0dmZ2OHY0ZzFjb29YVG1CVks5WDM5Sm9ucUsxSjdQSjNLM2ZEbDFzU1RLVjJXb3BkQVozZUV4bzliX2tJbTZrTDNCd3hWTHIwWVBBZTE1dG5PS3QxclJLZEpWS3B2Y0I0V2c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Página|12](https://news.google.com/rss/articles/CBMiugFBVV95cUxQajZGOWx4cGFXeDdKb01rMWozc2MyNExKbTIxd2dGeWppTGVvWmdtQkE3ZHVwbEwzc2lnZ3RTU1dod0lZUk5BU2o0OFkzMWlXUEs2UjVMVXh0dmZ2OHY0ZzFjb29YVG1CVks5WDM5Sm9ucUsxSjdQSjNLM2ZEbDFzU1RLVjJXb3BkQVozZUV4bzliX2tJbTZrTDNCd3hWTHIwWVBBZTE1dG5PS3QxclJLZEpWS3B2Y0I0V2c?oc=5)
+
+---
+
+### [Plan Güemes: la Nación sigue usando la Casa de la Cultura de Aguas Blancas como alojamiento](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHo5cVI3LXFHZEVURmtzclRtaXFSRG1EU0tvdUNGME9lNnRHUmJCcVV3N1AwRHg0SVhQUUpia3JTeTBieWJjVjFmVGFkUVdEbzVCajNaUDYxZlY3Y096YUNIQ0dwQUwtNFliLUNSYnBwcnZ3bnA3WkJqbVlzWURMYk5yUkFEby04SjNSSEFpbGlmOS04LVZJTWZLNnFqa0NZNmRzaThnV1FkOWNwWjZCR21PMEh0ZUV1T2hLdFlTMWVzU0wtU2c1aDF3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Página|12](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHo5cVI3LXFHZEVURmtzclRtaXFSRG1EU0tvdUNGME9lNnRHUmJCcVV3N1AwRHg0SVhQUUpia3JTeTBieWJjVjFmVGFkUVdEbzVCajNaUDYxZlY3Y096YUNIQ0dwQUwtNFliLUNSYnBwcnZ3bnA3WkJqbVlzWURMYk5yUkFEby04SjNSSEFpbGlmOS04LVZJTWZLNnFqa0NZNmRzaThnV1FkOWNwWjZCR21PMEh0ZUV1T2hLdFlTMWVzU0wtU2c1aDF3?oc=5)
+
+---
+
+### [Plan Pastor en Bogotá: así funcionarán los controles de movilidad contra el mal parqueo del 14 al 31 de diciembre](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQTk2aGNoVnR6VUY1aWY4bVdZQnM0U25yUnUySkNibElMYnR1NldmcmxZTlRzU0VtUFRLLWw3WC16dHdiWmc3QnVwYVFUUk9EaWRHejBLU0xOXzlTSmlEMlNlVkhBd3hzWjFXb2R4ZFJLLVloRjVLOHpZZVFyXzFpekFlZjN6Y0J3VkhTbTAtbE5oSElrdThfc3oyLXd4TGFLcXRCYk40ODhBOXNiQkhldEszLVNkNGVPM3FVWTNTbEdIRjlhUVZmdXZUSHdVVG1VUFlnZkxTOWV4cnR2RGtWSVpWd3kzd0dEYk5KcVJB0gGIAkFVX3lxTE5ISTZwS2phdjRJRmM3U1Y2akQtVVNMSkw2cWJKcE1NRmc1Mjh5RENSUDFPTlBSNk51eHlMTEFUbVNhNHQybDhkeDI0RE84NXg2a01sdnNNZkxTeWhzYTRVdDNNdXRjS3MwcWN6V1d1NTdyY005Z0dPdUQ5ejktM0N6aGRWSEFydmVzN1FyckthaEZGcEdXcTVkem9mR0xZWW1UNGlqVlg2YnJRRUlJdEoxYlF0V3dzS1A0YllyTHVwV2ZicGlEaUEyTjFDZlB3aTZUWUx3RmJOVkFNN2lYa1BHaUFCTU8yaWtoSTlyQzhubDBfVzZ5aTBNdzRnTDNoc0hRcE9FZVM3Ug?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQTk2aGNoVnR6VUY1aWY4bVdZQnM0U25yUnUySkNibElMYnR1NldmcmxZTlRzU0VtUFRLLWw3WC16dHdiWmc3QnVwYVFUUk9EaWRHejBLU0xOXzlTSmlEMlNlVkhBd3hzWjFXb2R4ZFJLLVloRjVLOHpZZVFyXzFpekFlZjN6Y0J3VkhTbTAtbE5oSElrdThfc3oyLXd4TGFLcXRCYk40ODhBOXNiQkhldEszLVNkNGVPM3FVWTNTbEdIRjlhUVZmdXZUSHdVVG1VUFlnZkxTOWV4cnR2RGtWSVpWd3kzd0dEYk5KcVJB0gGIAkFVX3lxTE5ISTZwS2phdjRJRmM3U1Y2akQtVVNMSkw2cWJKcE1NRmc1Mjh5RENSUDFPTlBSNk51eHlMTEFUbVNhNHQybDhkeDI0RE84NXg2a01sdnNNZkxTeWhzYTRVdDNNdXRjS3MwcWN6V1d1NTdyY005Z0dPdUQ5ejktM0N6aGRWSEFydmVzN1FyckthaEZGcEdXcTVkem9mR0xZWW1UNGlqVlg2YnJRRUlJdEoxYlF0V3dzS1A0YllyTHVwV2ZicGlEaUEyTjFDZlB3aTZUWUx3RmJOVkFNN2lYa1BHaUFCTU8yaWtoSTlyQzhubDBfVzZ5aTBNdzRnTDNoc0hRcE9FZVM3Ug?oc=5)
+
+---
+
+### [Avanza el dictamen del Plan General de Desarrollo de la CDMX 2027-2047 y pasa al pleno. - La Política Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2pESkZEbUlVX2U5LTJhWGV6amo2b1BTMDNydTlPWUdQUkJicC1rcGUwdkVpdGtBZkNid1RFaGN1eUZQSXJJSUQ0R3ZfdkZqTFRYWFpPV0ptOVZYbW9JbEwwNENybHZBOURWSnBCRGRpY1BOQkN6T1hnckZxRVJHZkRJandzbVNnWDJ0bXJZTFBhdjdSS1I3TFFubjdhaERTTnRJYUwyYWRNY255ZU5Xb05GQ2F6Nkw4Tkd2MEhpd2FEeDF6NXkzU2lfd9IBywFBVV95cUxOc2pESkZEbUlVX2U5LTJhWGV6amo2b1BTMDNydTlPWUdQUkJicC1rcGUwdkVpdGtBZkNid1RFaGN1eUZQSXJJSUQ0R3ZfdkZqTFRYWFpPV0ptOVZYbW9JbEwwNENybHZBOURWSnBCRGRpY1BOQkN6T1hnckZxRVJHZkRJandzbVNnWDJ0bXJZTFBhdjdSS1I3TFFubjdhaERTTnRJYUwyYWRNY255ZU5Xb05GQ2F6Nkw4Tkd2MEhpd2FEeDF6NXkzU2lfdw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [La Política Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2pESkZEbUlVX2U5LTJhWGV6amo2b1BTMDNydTlPWUdQUkJicC1rcGUwdkVpdGtBZkNid1RFaGN1eUZQSXJJSUQ0R3ZfdkZqTFRYWFpPV0ptOVZYbW9JbEwwNENybHZBOURWSnBCRGRpY1BOQkN6T1hnckZxRVJHZkRJandzbVNnWDJ0bXJZTFBhdjdSS1I3TFFubjdhaERTTnRJYUwyYWRNY255ZU5Xb05GQ2F6Nkw4Tkd2MEhpd2FEeDF6NXkzU2lfd9IBywFBVV95cUxOc2pESkZEbUlVX2U5LTJhWGV6amo2b1BTMDNydTlPWUdQUkJicC1rcGUwdkVpdGtBZkNid1RFaGN1eUZQSXJJSUQ0R3ZfdkZqTFRYWFpPV0ptOVZYbW9JbEwwNENybHZBOURWSnBCRGRpY1BOQkN6T1hnckZxRVJHZkRJandzbVNnWDJ0bXJZTFBhdjdSS1I3TFFubjdhaERTTnRJYUwyYWRNY255ZU5Xb05GQ2F6Nkw4Tkd2MEhpd2FEeDF6NXkzU2lfdw?oc=5)
+
+---
+
+### [Crónica del plan de Milei para destruir el Mercosur - La Política Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJkMHFXMHhFR1VzVVBKRHljMldiNWpMXzNrMm1yaW42ZVJlTWRPbnk1RTVPb1BoN25KWTJJTFlOa2xmQkpDSXNPUEJMYkhBR1dMRHFrNzVaVXUtXzRpRUVtMFRNemx4ZTlaMEtUcmNreXRiaGQyOXp6bGY5TzBQdGMwcHAwNXBldHNmaV9B0gGcAUFVX3lxTE9CSkpLaW9vdlY1UDRESDluc3A1UFRBWkREVXpkUTdQNFIwRmxPVE42ck1xNUxYTFpCS191eTNBTDYzT0tTUzM5Zlh2WjF1bHJXTkkxb01kam9HLUdYN0FGNURzYWF0M2pyQ29ENExBaVdHMWpVVDNCX1NpMVJuNG1jYjhUYWpiWWc3di1QRTZBQkFaVXFSRGw2LVJuag?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [La Política Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJkMHFXMHhFR1VzVVBKRHljMldiNWpMXzNrMm1yaW42ZVJlTWRPbnk1RTVPb1BoN25KWTJJTFlOa2xmQkpDSXNPUEJMYkhBR1dMRHFrNzVaVXUtXzRpRUVtMFRNemx4ZTlaMEtUcmNreXRiaGQyOXp6bGY5TzBQdGMwcHAwNXBldHNmaV9B0gGcAUFVX3lxTE9CSkpLaW9vdlY1UDRESDluc3A1UFRBWkREVXpkUTdQNFIwRmxPVE42ck1xNUxYTFpCS191eTNBTDYzT0tTUzM5Zlh2WjF1bHJXTkkxb01kam9HLUdYN0FGNURzYWF0M2pyQ29ENExBaVdHMWpVVDNCX1NpMVJuNG1jYjhUYWpiWWc3di1QRTZBQkFaVXFSRGw2LVJuag?oc=5)
+
+---
+
+### [Avanza el plan de asfalto en Cipolletti: abren el registro de oposición para otras 146 cuadras - LM Cipolletti](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMk9jVlQwTW5RY2JIVFdwdnljcWVHQmZkeHZoakJFODdmYzBSRDlQVlo5QmZTVWxsNElSYnRLUFpsdmtlN3pJdU9sQlZiY3BReDJUR0h0ektaS05CVnZUYmZlaWZHVEVRWVUwdTR0Z2JsaGF1dlEtOXJCLTc3Mm9RcXc4N3JRZUNQYS1JZExOUVluenVBdE9tQjZrZjZhMnA3RG5WQUVSdF82WmFROGxqUWln0gG3AUFVX3lxTFBLNXMyOEU1Rm1sMW94NHhrZ0ItaGtUTWlGcUZkQWg4Mm5BSGI4bmtKb3ppN280ZGxaYm1yWjBxemkxdENRWVdFWkkxTFk2UzBjUjRybXRqRVpSZGNsdUJuNVBMaXBWdzlnUFNlT3BvU3hKTTNjVXpIRHpsd19xR2Rkak9kT0xxbnNWUVhhdEVTb01LaWswenEwcVVWdDB2bHFMcVZVeVAzSTUxMVl5SVpfLTQ0YUJURQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [LM Cipolletti](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMk9jVlQwTW5RY2JIVFdwdnljcWVHQmZkeHZoakJFODdmYzBSRDlQVlo5QmZTVWxsNElSYnRLUFpsdmtlN3pJdU9sQlZiY3BReDJUR0h0ektaS05CVnZUYmZlaWZHVEVRWVUwdTR0Z2JsaGF1dlEtOXJCLTc3Mm9RcXc4N3JRZUNQYS1JZExOUVluenVBdE9tQjZrZjZhMnA3RG5WQUVSdF82WmFROGxqUWln0gG3AUFVX3lxTFBLNXMyOEU1Rm1sMW94NHhrZ0ItaGtUTWlGcUZkQWg4Mm5BSGI4bmtKb3ppN280ZGxaYm1yWjBxemkxdENRWVdFWkkxTFk2UzBjUjRybXRqRVpSZGNsdUJuNVBMaXBWdzlnUFNlT3BvU3hKTTNjVXpIRHpsd19xR2Rkak9kT0xxbnNWUVhhdEVTb01LaWswenEwcVVWdDB2bHFMcVZVeVAzSTUxMVl5SVpfLTQ0YUJURQ?oc=5)
+
+---
 
 ### [Matute aboga por cambio "radical" del plan de formación sanitaria para "crecer de forma ordenada" y no como "un tumor"](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYkQ4WjNnZEFLa0stZEZWRmo4Q1I1QzdjR1FKa1BDTWJqb2RZS25iY0t5MEVzU1FWMGgwMFAwUV8zc2x4SEFzLVFzRk81ejRMY3lhazRtVzNueGo2aVFnb2thdF9pMG84ekdrWHR4ank4UGZzWDZORXE0QnZuX0c0MVYtNksxaXYyT0hUMzUwdkRUby1PcGRzUG5weHJIMXVBSGxNNjRldHRQdUxfVW14TVhzLWVHenljYW1MODVuZEtIMDh2a2hlNnBPeTFaRmV6N0lFZW4zdEozQzd0dWRQc3FB?oc=5)
 

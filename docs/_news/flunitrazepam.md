@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flunitrazepam. 8 indicaciones predichas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Flunitrazepam
@@ -62,6 +62,16 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV
 
 ---
 
+### [Crisis de salud mental en Colombia: atenciones por ansiedad se triplicaron y faltan psiquiatras en cuatro departamentos](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
+
+---
+
 ### [Más de 4 millones de argentinos tienen migraña y pueden pasar 11 años sin un diagnóstico - Diario Noticias De La Calle de Misiones](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzlVTDZTcjhfUDVxRlZJdGNuM1FOTGhyRTVhMzY5UHdIdk4xQUFacmQwSDd5M1prdFpTSUxVVUhNTjE5T0p3NXBKVnlhQlpLbHlqcEtRQm1iYjFRcU5XaFpkUU9TZ25ldEtWaHc4YkFIUmNONjNIZENRNGZxUGV4Mko0OE53RnNJT1lVTHcwZGM1U1FwSGxiVXRYaHpPS3FjM05EX0RLWjhnLUVOREs3WlJFeFAyNWRhNWVWVklRbzZESktBa0Z6a1BBUTh3RmdEa2NIWl9YRkp4cFdXTDBVaWZkMmlONVHSAewBQVVfeXFMTmpIRlZyUXR2OUdtTmotSkIteXBjcVotUWdmR3hOUUl0V1JfR1ZmTlBNTENVZnh1eGY5ZjVmVFZWLTJTYzdLazdUcUJJclNuRmtGUVdab09FQ1VUUW9EMkIyN3E0SGpZbzFwT2luOEkyWklhOHRJUVJiV01od2xMQXJTVHM1bG03WUlMZzUzcFlFa3JKbjNadHY5SHdvaHg3cG5DYXdpajdxWVcySW4tZm15c3BnVFI1eENydG1jaWNfZ0dMVE93VWI1M2R3UU00YU5abFg0M0YtYzhnV3BTaVJtX0NkZXN1UXVzbHY?oc=5)
 
 2026-12-11 <span class="news-indication-tag">migraña</span>
@@ -89,6 +99,16 @@ Fuente: [Perfil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TW
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkhJTWtmTWg2ZnRhUmhicTc5Zy14NzhvWVBXTWl2elNROE5WeXhVREZTSVVCVEVvT0NDbHVna0ZjV3p2d3UzekxhZDdILUZaLVUta01ZTm1tbEFWUFYtNDJkWHRVTll2eWJid1JycjFWT2FMZE9nYmR2MHRsN1k1RG5BTGZVTjROdEJPR3VJYTR4bFV0R1ZNS1JHRWVSZHA0REVKRDBscEZwS0Rhc2g3aXJLeVpRMU9kZFpJZHRYWHNnMWVpUC11dWYySFdOMnNDcU4wVUt0YkwtcnVLSEVNbGttZ9IB_gFBVV95cUxQLW1ZclZmc0hDZElUSElZVTlTMlgxWHFVelIyNFAzNjZHWFM4eTBTc01lYVROZXgwU0c3QkhhcWkwZmdmVThlMmkwbUxIcnJtU1lHakROV3RLOFFCSW9lZlFTaWlyQlRDcTVnYkE5cXoyMHNaTTRfeVdnTzVJdGZlczBPTlN3NUQ0cWlDWFo0eFpTQ1VrdUlkRkdIeDhHZjJfdzZFVnRBT1c3MFdoR2ZxTGxzYVpSQ2dsWDNkT3BjeEtocDdlVlpDaGZjbjBPcWhiRmdaa3lmYzhrRWtjcVpFZ0xVcmVJem5rQjVOb21PdmFJRGhtREdZelNvMVpXQQ?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXVmdnZxQjVNaTUtSzZPSmNmd2k0SmkzLVVyVTdNYS1velpmR3FWcEpMeGtySUQxVFFQMmYxTUxqa0ZhWHc2RHdtTDVHV3EweWlVY0lYc0pMclNUV1ZKdkRDQlRfNjdvdG9sZFd2QkptbEZQSW1KNnlOMG5FTW1mVUJvT3ZhbVFwRXd1SFU1b3pTYlFRZGxKaDhhMFM3U2JiaFlZb2NDZjNVNi01OE80Y9IBtgFBVV95cUxNOFc3VWx3RWpNMDF1NEpZOVU0SGZrWGZQM3ppYlFTVGIwT1hqZTdXSmZOZ0hJSXBwRmN4enZwMlMzTkMwNmh6d2djNUZ5bGFCRUtyZlFmUmluSnVsdXR1dkZfUU1PTnRFNzFnVkc4MWZVYUs2SjNZblgxZDhOejJfdkhSUzBtLUNQTUVQenkyWmx0QjVieURhSFkxTS1xT1V6dzZhM1h0emZ4THdYUFZOUWFLRXlaQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXVmdnZxQjVNaTUtSzZPSmNmd2k0SmkzLVVyVTdNYS1velpmR3FWcEpMeGtySUQxVFFQMmYxTUxqa0ZhWHc2RHdtTDVHV3EweWlVY0lYc0pMclNUV1ZKdkRDQlRfNjdvdG9sZFd2QkptbEZQSW1KNnlOMG5FTW1mVUJvT3ZhbVFwRXd1SFU1b3pTYlFRZGxKaDhhMFM3U2JiaFlZb2NDZjNVNi01OE80Y9IBtgFBVV95cUxNOFc3VWx3RWpNMDF1NEpZOVU0SGZrWGZQM3ppYlFTVGIwT1hqZTdXSmZOZ0hJSXBwRmN4enZwMlMzTkMwNmh6d2djNUZ5bGFCRUtyZlFmUmluSnVsdXR1dkZfUU1PTnRFNzFnVkc4MWZVYUs2SjNZblgxZDhOejJfdkhSUzBtLUNQTUVQenkyWmx0QjVieURhSFkxTS1xT1V6dzZhM1h0emZ4THdYUFZOUWFLRXlaQQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Portal Metropolitano](https://news.google.com/rss/articles/CBMiswFBVV95cUxOei1oaHMwcUhxYWpIRDM2OGs1VHFoR0swMm0xbnFSWTNWcGh4MEo2ZnhTbWRKVXVWek5ZNWJvSTRXc2ctekpoWUFtVXlCR0hZOWRCSTBmSDRQYzdkNjRNLVVwX1BWa28xV2UzWWdORjRzRWExLWhaT1hXdmYzZWNqQkowUHhNdHBiNlhDd0hVZXMyYUZVODhFT09QMlhTS0xEYmVrcTNMYUFmYjNHNWpQSUowTQ?oc=5)
-
----
-
-### [“La ansiedad de cada uno que la administre”, expresó Ferro ante el adelantamiento de los tiempos electorales - 19640 Noticias](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2FzT2wxNEFjYnhISWtLdGF6RFV4NXVlTW8xYW1pQzBWWW1oaTRhZmM2eVJDNW1hdDFJQVY2WXhlT1NFZjJIcHdJNlZXN0VLNnd2QW90Yy1WR0stZG5tVldwdWpYNldzZzkyZHBHRS1CTXZTcy1XdEQzM2hFQVV3QUhpRm04UjA1RzdFRzdEZWRDR3ZVQkVreUxHUFFScm9DcnBYTWc5VHE2UVl0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [19640 Noticias](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2FzT2wxNEFjYnhISWtLdGF6RFV4NXVlTW8xYW1pQzBWWW1oaTRhZmM2eVJDNW1hdDFJQVY2WXhlT1NFZjJIcHdJNlZXN0VLNnd2QW90Yy1WR0stZG5tVldwdWpYNldzZzkyZHBHRS1CTXZTcy1XdEQzM2hFQVV3QUhpRm04UjA1RzdFRzdEZWRDR3ZVQkVreUxHUFFScm9DcnBYTWc5VHE2UVl0?oc=5)
-
----
-
-### [Ansiedad, vínculos, estrés laboral e IA: las 4 tendencias de salud mental que marcarán 2027](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTE5pdmthU2JTLU9uc0VhVVdwTm5DV095bDRCYnRjY0JlMjJna3NvVmhVRjB3Y0pkUWNCTWx4eWFfYUxYdi1PWjMzdzZYMHNxYnRNcjlBd0FVTWNpd25Cc0hjWVg1OHdFbEx5enZMM08wLUJwOXdVZG5lc2tQbl9uMjEwbk5WYmRyblN4bW1iTHVGSjVVTFFqU1RkSlNvSmpfenBWRmVyaEhPanFNNGRlS3hHem9YMUFkLXpBTlFpN2Z6M0M0OUkySm9HUdIB5gFBVV95cUxPYUxYRzhBeTg0eWtlbkk0NjlMbXNEZ0NDNXpyX2s0RXZrY3hJa3lGcUcyTW1xM2ZNYlBQYWZPNnFhbnNNZ0J1a0JWWFNFRzBWclJsUlM2bmlqU19mU1BHaTZTNm1JVTB1Tm9wMHhtbWtzNzFYcXNzcHF2NVI4aVJMMjRJMkNoLTEtT3AyOGVoM1JWY1VtTmx6MmRvQmFETUtxMy1mQjZUTWNTV1ROSTA0ZTBhUkVGNjNjeTBCelR3NlBjdS13ODFOUUhRaHEzNk4ydE9hemU0VjhGcHF3NFdzaDMyQ2xrZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTE5pdmthU2JTLU9uc0VhVVdwTm5DV095bDRCYnRjY0JlMjJna3NvVmhVRjB3Y0pkUWNCTWx4eWFfYUxYdi1PWjMzdzZYMHNxYnRNcjlBd0FVTWNpd25Cc0hjWVg1OHdFbEx5enZMM08wLUJwOXdVZG5lc2tQbl9uMjEwbk5WYmRyblN4bW1iTHVGSjVVTFFqU1RkSlNvSmpfenBWRmVyaEhPanFNNGRlS3hHem9YMUFkLXpBTlFpN2Z6M0M0OUkySm9HUdIB5gFBVV95cUxPYUxYRzhBeTg0eWtlbkk0NjlMbXNEZ0NDNXpyX2s0RXZrY3hJa3lGcUcyTW1xM2ZNYlBQYWZPNnFhbnNNZ0J1a0JWWFNFRzBWclJsUlM2bmlqU19mU1BHaTZTNm1JVTB1Tm9wMHhtbWtzNzFYcXNzcHF2NVI4aVJMMjRJMkNoLTEtT3AyOGVoM1JWY1VtTmx6MmRvQmFETUtxMy1mQjZUTWNTV1ROSTA0ZTBhUkVGNjNjeTBCelR3NlBjdS13ODFOUUhRaHEzNk4ydE9hemU0VjhGcHF3NFdzaDMyQ2xrZw?oc=5)
 
 ---
 

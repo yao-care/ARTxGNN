@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 24 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 25 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>24 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>25 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
 
 ### [El Hospital de Fortín Lugones brindó una charla sobre prevención del VIH/SIDA en una escuela secundaria](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmk0RDZSRG5MaXNFOEdIM2FINUxHUWxhU0NvbXRzdm1LWmEwRWVscmczUXJ1clA0ank1RkFQZUhsTVlVQVFJb1BsMWdobWh1cllBNmtJQ0R1enZPRE9vMHctaXQyNmpfM1lwSlAzdHQyQjBGN3VFSjgwZWUwR3NWSFdUUDAtZW50SWFUYU5USFc0bHIxRlc4NExsVHFzZ2hHMU00cEVKazBkX3prMW83SGVuY3ZidUV1ZnJVTDF4R2V5TlgxNVZTS0tzRDJWNFlw?oc=5)
 
@@ -45,6 +45,14 @@ Fuente: [Agenfor](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmk0RDZSR
 2026-12-09
 
 Fuente: [Murcia Actualidad](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb0pRUGhwSlZHUXRfd2xFMTJGMXR4cXFtaXBTbTRCQnFBczdpWkV0ei1neUQzUlQ4VU1WOTZVVUVKdWZldEgwal9wN1lQWXNVNGdKbWpJRmY0U2F1a0Z3akYycnhfTEg0NkxkY3B6WDZ5NjdvRE9GXzRxeEM5SXRELVR5bi13QndQYUZVRFlFbllVRmJGOS1LWE1wdzM2eDFWLWRpTk05Si1LRS1pSERVeTRtdjZaMGxSNGZSVERnRkluNENTVEI4bFJNS0hJNmNkWVJXZXFSek41SGo0MFZPQzI5NmVwUmVJZ2ozVEVIMlhUckxYcUtGeWgzbFFkSm1abTZORzI1NWtQT0E?oc=5)
+
+---
+
+### [Eliminar el estigma para ampliar las oportunidades de acabar con el VIH/SIDA.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2pZZTJOWXF6QVBqZUJGbHFmSVhVTmxyUzBGUmpyeGEtdE9XYThmOEpReDkzWDB1QjkxMUtnM01iSjNXVW1QcVY5RWhmb0FYMk1QUkRLYnlKOG84S2Z6eHVkbi1hblRQMUdjYTltR2VRLS14TUQzX0pFWWhuWjVYekVNWkg?oc=5)
+
+2026-12-09
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2pZZTJOWXF6QVBqZUJGbHFmSVhVTmxyUzBGUmpyeGEtdE9XYThmOEpReDkzWDB1QjkxMUtnM01iSjNXVW1QcVY5RWhmb0FYMk1QUkRLYnlKOG84S2Z6eHVkbi1hblRQMUdjYTltR2VRLS14TUQzX0pFWWhuWjVYekVNWkg?oc=5)
 
 ---
 

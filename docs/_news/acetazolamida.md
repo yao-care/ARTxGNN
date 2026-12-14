@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Caso interactivo: un atleta que lleva la variante de una miocardiopatía arritmogénica sin tener la enfermedad, del deporte al estudio de su hermano](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZXRMZ2RlNmFXbGtIYVJlcWhITjdfb1M4SVBEYVNfZ01QX3E4V09XRklGR0dBRFVtTjNERnZBeDRXeXZsNGtRTnpQbUoyYjg3VjNDOGZnZkNGN1pFV3ozMWh6TlJoOTVwbU9pZkJXbExCbmdfcXhMR1QyZVJaM0duekowUmk5RlhJb05XdzlVSjVKNERBcWRpT09qTmJqMnFES1BEMHhrcGctdXdzeW5pbnpEX2NERDA5bnRBMFdxQmZvZURRb1U3bE5XT1JFaFlhcXNnWFQydWtvSy1ITEtB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZXRMZ2RlNmFXbGtIYVJlcWhITjdfb1M4SVBEYVNfZ01QX3E4V09XRklGR0dBRFVtTjNERnZBeDRXeXZsNGtRTnpQbUoyYjg3VjNDOGZnZkNGN1pFV3ozMWh6TlJoOTVwbU9pZkJXbExCbmdfcXhMR1QyZVJaM0duekowUmk5RlhJb05XdzlVSjVKNERBcWRpT09qTmJqMnFES1BEMHhrcGctdXdzeW5pbnpEX2NERDA5bnRBMFdxQmZvZURRb1U3bE5XT1JFaFlhcXNnWFQydWtvSy1ITEtB?oc=5)
+
+---
 
 ### [Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5)
 

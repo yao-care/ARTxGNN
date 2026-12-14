@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 42 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 44 noticias, 2 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>42 noticias</strong> y 2 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>44 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (44)
+
+### [Crisis de salud mental en Colombia: atenciones por ansiedad se triplicaron y faltan psiquiatras en cuatro departamentos](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
+
+2026-12-11
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXVmdnZxQjVNaTUtSzZPSmNmd2k0SmkzLVVyVTdNYS1velpmR3FWcEpMeGtySUQxVFFQMmYxTUxqa0ZhWHc2RHdtTDVHV3EweWlVY0lYc0pMclNUV1ZKdkRDQlRfNjdvdG9sZFd2QkptbEZQSW1KNnlOMG5FTW1mVUJvT3ZhbVFwRXd1SFU1b3pTYlFRZGxKaDhhMFM3U2JiaFlZb2NDZjNVNi01OE80Y9IBtgFBVV95cUxNOFc3VWx3RWpNMDF1NEpZOVU0SGZrWGZQM3ppYlFTVGIwT1hqZTdXSmZOZ0hJSXBwRmN4enZwMlMzTkMwNmh6d2djNUZ5bGFCRUtyZlFmUmluSnVsdXR1dkZfUU1PTnRFNzFnVkc4MWZVYUs2SjNZblgxZDhOejJfdkhSUzBtLUNQTUVQenkyWmx0QjVieURhSFkxTS1xT1V6dzZhM1h0emZ4THdYUFZOUWFLRXlaQQ?oc=5)
+
+2026-12-11
+
+Fuente: [Diario de Noticias de Álava](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXVmdnZxQjVNaTUtSzZPSmNmd2k0SmkzLVVyVTdNYS1velpmR3FWcEpMeGtySUQxVFFQMmYxTUxqa0ZhWHc2RHdtTDVHV3EweWlVY0lYc0pMclNUV1ZKdkRDQlRfNjdvdG9sZFd2QkptbEZQSW1KNnlOMG5FTW1mVUJvT3ZhbVFwRXd1SFU1b3pTYlFRZGxKaDhhMFM3U2JiaFlZb2NDZjNVNi01OE80Y9IBtgFBVV95cUxNOFc3VWx3RWpNMDF1NEpZOVU0SGZrWGZQM3ppYlFTVGIwT1hqZTdXSmZOZ0hJSXBwRmN4enZwMlMzTkMwNmh6d2djNUZ5bGFCRUtyZlFmUmluSnVsdXR1dkZfUU1PTnRFNzFnVkc4MWZVYUs2SjNZblgxZDhOejJfdkhSUzBtLUNQTUVQenkyWmx0QjVieURhSFkxTS1xT1V6dzZhM1h0emZ4THdYUFZOUWFLRXlaQQ?oc=5)
+
+---
 
 ### [Ansiedad, insomnio y depresión: los problemas de salud mental que más se ven en las consultas de Primaria - 20 Minutos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVpPc19HT3hYaUhyWWZILTd2cWd3VHhkY3IteVFZM1RtZGxsMDVQV3AzME9UUEtIbTZXel9WRDNFTFZPMmJBeFExZnJjNFBBNHk2Z3JUVDV2b0pONFR4OWV6cGZRaEhvbTc4dExCRnFEYmo3ZmdlXzZra3B2UXhTTHFMaFFjQ2NRTUxwdm9oYUJqTEtRVUgtWllMa0VxdmZiRWo3d0hoQVlQNmR2NS1DZHdQWmVzZUJXMU81ajdlOHE1a2FnVDB6UEpFa1JoNEpLRTllaQ?oc=5)
 

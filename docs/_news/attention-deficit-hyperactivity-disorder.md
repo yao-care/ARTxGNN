@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 27 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 33 noticias, 11 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>27 noticias</strong> y 11 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>33 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,55 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (33)
+
+### [Una joven con TDAH narra su historia en un cuento: "Me aprendí en Wikipedia de qué país era cada princesa Disney; que si la Blancanieves era alemana, la Bella Durmiente y la Cenicienta eran francesas..."](https://news.google.com/rss/articles/CBMiswJBVV95cUxNN1VGU0ZzdlNTcHJMdEJsazM4RVZVVERVdEdUNWNqT05MWnl3Nnpsemh0SlVfWVFlbEV0MGd3ZTlfWGx2MDIwZXVJUmlha2phOVRNUjVtWUdIbW5hVDFtUVdrV0tHbjZEWkdDMFRiTEFROGdmaUZ1b1BnNmFoSXcycDdxcktTakNrMm9XTmlYd1RHaFVScmlkRVo5Uk1Kczg2UjFjUWc1Z3RfT1ZxM0s0UlNNT1Q4R1AwZDY2Qkc0d180dWJJcGhRcGZ5MTRmOHBEdG1Ma0ZGZElRNHJhZWlYcndCTFdpMTZmeE9pRFpVaHZMVXVtZGdabG12NXByMk1pbUdNby1NcXRWalZ2Y29mQkprcTdYYi1vNDFVTG5CRXRxVlJqdU0zaUhBaEdpYm8tU1Fj0gGzAkFVX3lxTE03VUZTRnN2U1Nwckx0QmxrMzhFVlVURFV0R1Q1Y2pPTkxaeXc2emx6aHRKVV9ZUWVsRXQwZ3dlOV9YbHYwMjBldUlSaWFramE5VE1SNW1ZR0htbmFUMW1RV2tXS0duNkRaR0MwVGJMQVE4Z2ZpRnVvUGc2YWhJdzJwN3FyS1NqQ2syb1dOaVh3VEdoVVJyaWRFWjlSTUpzODZSMWNRZzVndF9PVnEzSzRSU01PVDhHUDBkNjZCRzR3XzR1YklwaFFwZnkxNGY4cER0bUxrRkZkSVE0cmFlaVhyd0JMV2kxNmZ4T2lEWlVodkxVdW1kZ1psbXY1cHIyTWltR01vLU1xdFZqVnZjb2ZCSmtxN1hiLW80MVVMbkJFdHFWUmp1TTNpSEFoR2liby1TUWM?oc=5)
+
+2026-12-13
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMiswJBVV95cUxNN1VGU0ZzdlNTcHJMdEJsazM4RVZVVERVdEdUNWNqT05MWnl3Nnpsemh0SlVfWVFlbEV0MGd3ZTlfWGx2MDIwZXVJUmlha2phOVRNUjVtWUdIbW5hVDFtUVdrV0tHbjZEWkdDMFRiTEFROGdmaUZ1b1BnNmFoSXcycDdxcktTakNrMm9XTmlYd1RHaFVScmlkRVo5Uk1Kczg2UjFjUWc1Z3RfT1ZxM0s0UlNNT1Q4R1AwZDY2Qkc0d180dWJJcGhRcGZ5MTRmOHBEdG1Ma0ZGZElRNHJhZWlYcndCTFdpMTZmeE9pRFpVaHZMVXVtZGdabG12NXByMk1pbUdNby1NcXRWalZ2Y29mQkprcTdYYi1vNDFVTG5CRXRxVlJqdU0zaUhBaEdpYm8tU1Fj0gGzAkFVX3lxTE03VUZTRnN2U1Nwckx0QmxrMzhFVlVURFV0R1Q1Y2pPTkxaeXc2emx6aHRKVV9ZUWVsRXQwZ3dlOV9YbHYwMjBldUlSaWFramE5VE1SNW1ZR0htbmFUMW1RV2tXS0duNkRaR0MwVGJMQVE4Z2ZpRnVvUGc2YWhJdzJwN3FyS1NqQ2syb1dOaVh3VEdoVVJyaWRFWjlSTUpzODZSMWNRZzVndF9PVnEzSzRSU01PVDhHUDBkNjZCRzR3XzR1YklwaFFwZnkxNGY4cER0bUxrRkZkSVE0cmFlaVhyd0JMV2kxNmZ4T2lEWlVodkxVdW1kZ1psbXY1cHIyTWltR01vLU1xdFZqVnZjb2ZCSmtxN1hiLW80MVVMbkJFdHFWUmp1TTNpSEFoR2liby1TUWM?oc=5)
+
+---
+
+### [Mujeres con TDAH sin diagnosticar: una vida con antidepresivos creyendo que el problema era ella - Artículo 14](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjdFTW9hVy1yN2hYbzd1aENZb2o3b05mWm1wbmRhcTRTdlNUWEQtd1FyNE1zdG9FdEJFNHpjbGZJaTg4RlhkWFA5VHFOdkh6YkNhaS0xUXFPZTkzWVNnTXVXX3Y3c1A2c1BVZFF4UW9kYlZjTkYwWlBTVEtuMzduak45VTB1VGR5S08yN2ZrQmFVTW55bGRZeXNiS243UXBuVEZERGpCc05JcjhPNmtqV3RiUlJmZExLYVNXUjBicnBMQ2tBc1kxbzl1U2trZDJCOWVPa0JmbDc?oc=5)
+
+2026-12-13
+
+Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjdFTW9hVy1yN2hYbzd1aENZb2o3b05mWm1wbmRhcTRTdlNUWEQtd1FyNE1zdG9FdEJFNHpjbGZJaTg4RlhkWFA5VHFOdkh6YkNhaS0xUXFPZTkzWVNnTXVXX3Y3c1A2c1BVZFF4UW9kYlZjTkYwWlBTVEtuMzduak45VTB1VGR5S08yN2ZrQmFVTW55bGRZeXNiS243UXBuVEZERGpCc05JcjhPNmtqV3RiUlJmZExLYVNXUjBicnBMQ2tBc1kxbzl1U2trZDJCOWVPa0JmbDc?oc=5)
+
+---
+
+### [CDHEC emite recomendación contra Educación de Coahuila por baja de menor con TDAH en Torreón - El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
+
+2026-12-12
+
+Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
+
+---
+
+### [Acelerados: edtech de Misiones con IA para TDAH y TEA - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VHZGxJR2M5Z3NJLXlSanlQU3N1aldKbXBYdVlwenpYSUxOeTFjcGZaNnQ0bjJ6YzVILVRYb2RpV3VrcHJrcGhSMkdHTnVpN1dETkl3dFFtTldrRk5RRTRJQ2k0dXRfN0tRZ3ItWUtrYmg2SUJ4R01qOW5WcmgtZHNyZHNUWngwMDVN?oc=5)
+
+2026-12-12
+
+Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VHZGxJR2M5Z3NJLXlSanlQU3N1aldKbXBYdVlwenpYSUxOeTFjcGZaNnQ0bjJ6YzVILVRYb2RpV3VrcHJrcGhSMkdHTnVpN1dETkl3dFFtTldrRk5RRTRJQ2k0dXRfN0tRZ3ItWUtrYmg2SUJ4R01qOW5WcmgtZHNyZHNUWngwMDVN?oc=5)
+
+---
+
+### [TDAH y TEA en adultos: por qué las instituciones educativas dificultan el estudio - Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNtUHZWcFdXSHJlY0NQUGdqUHJuQzAxM3hSUjF0a0VPT2pZSzdZY0JuWTVKZE9iQU5zUzAwam12Tkgyd2IyaGN3RTdTX0dLLThXSkFvRlJJVGpkTTlhWERDOXR0aldLRFdpa3U0MktkVzFJRjlMNG5lR3ZYbGdBQVd0MTI3amRmbHpOczdFdHNHU0x3R0dZM2VCblRtU1kzb3JGWTV5T1hpWVY3UERBNld3?oc=5)
+
+2026-12-12
+
+Fuente: [Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNtUHZWcFdXSHJlY0NQUGdqUHJuQzAxM3hSUjF0a0VPT2pZSzdZY0JuWTVKZE9iQU5zUzAwam12Tkgyd2IyaGN3RTdTX0dLLThXSkFvRlJJVGpkTTlhWERDOXR0aldLRFdpa3U0MktkVzFJRjlMNG5lR3ZYbGdBQVd0MTI3amRmbHpOczdFdHNHU0x3R0dZM2VCblRtU1kzb3JGWTV5T1hpWVY3UERBNld3?oc=5)
+
+---
+
+### [Altas capacidades y TDAH: niños que necesitan aprender de otra manera](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdiakpWQ2Q1ZTBYQzh6a0tScXNzdXFBSzI1Tmtrc0M1UC1JOHJMcWRQVC1acmFjaGlzcHFVTmZnVGF2Mm1DeDl1OFQtdmlRZEdLdjFiZmxRaF96aDBYUEpmTjJ1T1pWV2lrdndwMUdaQVh4cEJ3Y21YWk5Cc2tlMVpYT2JBQ0VUQXp4cVY0dEx4cTY2eGdHN3M?oc=5)
+
+2026-12-12
+
+Fuente: [RTVE.es](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdiakpWQ2Q1ZTBYQzh6a0tScXNzdXFBSzI1Tmtrc0M1UC1JOHJMcWRQVC1acmFjaGlzcHFVTmZnVGF2Mm1DeDl1OFQtdmlRZEdLdjFiZmxRaF96aDBYUEpmTjJ1T1pWV2lrdndwMUdaQVh4cEJ3Y21YWk5Cc2tlMVpYT2JBQ0VUQXp4cVY0dEx4cTY2eGdHN3M?oc=5)
+
+---
 
 ### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
 
