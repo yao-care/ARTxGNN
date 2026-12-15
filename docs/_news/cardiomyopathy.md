@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía (cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre miocardiopatía (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
-<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y e
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5)
+
+2026-12-14
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5)
+
+---
+
+### [“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica” - El Globalfarma](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5)
+
+2026-12-14
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5)
+
+---
 
 ### [Caso interactivo: un atleta que lleva la variante de una miocardiopatía arritmogénica sin tener la enfermedad, del deporte al estudio de su hermano](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZXRMZ2RlNmFXbGtIYVJlcWhITjdfb1M4SVBEYVNfZ01QX3E4V09XRklGR0dBRFVtTjNERnZBeDRXeXZsNGtRTnpQbUoyYjg3VjNDOGZnZkNGN1pFV3ozMWh6TlJoOTVwbU9pZkJXbExCbmdfcXhMR1QyZVJaM0duekowUmk5RlhJb05XdzlVSjVKNERBcWRpT09qTmJqMnFES1BEMHhrcGctdXdzeW5pbnpEX2NERDA5bnRBMFdxQmZvZURRb1U3bE5XT1JFaFlhcXNnWFQydWtvSy1ITEtB?oc=5)
 
 2026-12-13
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZXRMZ2RlNmFXbGtIYVJlcWhITjdfb1M4SVBEYVNfZ01QX3E4V09XRklGR0dBRFVtTjNERnZBeDRXeXZsNGtRTnpQbUoyYjg3VjNDOGZnZkNGN1pFV3ozMWh6TlJoOTVwbU9pZkJXbExCbmdfcXhMR1QyZVJaM0duekowUmk5RlhJb05XdzlVSjVKNERBcWRpT09qTmJqMnFES1BEMHhrcGctdXdzeW5pbnpEX2NERDA5bnRBMFdxQmZvZURRb1U3bE5XT1JFaFlhcXNnWFQydWtvSy1ITEtB?oc=5)
+
+---
+
+### [Cuándo derivar y señales de alarma en la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWc3eGczU1VoWDVaTzVtMDV6Njh3RUU0UEIzRWY0Vy1rTWFUc21qMUlYVFpGNnN0UzVHcWVvdHJQTjd0NnNkbUpFbnROT0ZlUFgxcGdZdHU1OXRYcUhDRlZXYS0yZTBrRWhQUGtWaWlQd2dsdnF6c0I0ZFBXcHR2c3NuYk1ONU5nS2Iwcy1fVk4xTlE4T1ZrWVRrLUlMUGdiS25hektrUEg2WkpKb2JWcG1OUGYyUENXRk9jOHNqeHU?oc=5)
+
+2026-12-13
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWc3eGczU1VoWDVaTzVtMDV6Njh3RUU0UEIzRWY0Vy1rTWFUc21qMUlYVFpGNnN0UzVHcWVvdHJQTjd0NnNkbUpFbnROT0ZlUFgxcGdZdHU1OXRYcUhDRlZXYS0yZTBrRWhQUGtWaWlQd2dsdnF6c0I0ZFBXcHR2c3NuYk1ONU5nS2Iwcy1fVk4xTlE4T1ZrWVRrLUlMUGdiS25hektrUEg2WkpKb2JWcG1OUGYyUENXRk9jOHNqeHU?oc=5)
+
+---
+
+### [Dosis de los fármacos de la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5)
+
+2026-12-13
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5)
 
 ---
 

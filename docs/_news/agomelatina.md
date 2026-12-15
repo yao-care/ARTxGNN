@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Agomelatina. 7 indicaciones predichas."
 permalink: /news/agomelatina/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Agomelatina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Agomelatina?">
-<strong>Agomelatina</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Agomelatina</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Agomelatina con las 
 <p><a href="{{ '/drugs/agomelatina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Neurosis en Chile: Venta de entradas](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «neurotic disorder» (L5)</span>
+
+Fuente: [iRock.CL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
+
+---
 
 ### [Anuncio de un nuevo tour europeo de Neurosis en junio de 2027](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFA3UDlXMEJjVWhZbG85WXZoTG91RjhYZ0pVRFVKQjFUam1LbFRPRkN1UHVabHU4Wk12OVJ0RldSTGgwWGR0d2xXczZEZ2tXd2M2d2duYnNodUZXdmdpWWpOeWQ4TmxKaFdHN2dXQ2JFN05sUWJRWGhwUDF2b3ZyMkIxa3dWbWFnb2R2Nw?oc=5)
 

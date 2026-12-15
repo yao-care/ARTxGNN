@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofeno. 2 indicaciones predichas."
 permalink: /news/baclofeno/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Baclofeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofeno?">
-<strong>Baclofeno</strong> tiene actualmente <strong>43 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofeno</strong> tiene actualmente <strong>44 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 <p><a href="{{ '/drugs/baclofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (43)
+## Noticias relacionadas (44)
+
+### [El CACOF reivindica el papel de la farmacia comunitaria en la prevención del tabaquismo - El Globalfarma](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5)
+
+---
 
 ### [Así afecta la soledad no deseada al cerebro y al cuerpo: un riesgo para la salud comparable al tabaquismo - Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVVxS0pfOEFNOGNHWDdyRzdlUERGRWFLYlItalNqTEJmSTRZbU1UUGNxU0ZGd2pUUDU2ZTRMVzBTNGNVaDZvdkoxUF92RWFmS2tsR3BkODhaUDJGbWxUNDVtLWFpQU1MZGNCQzFXVy1SLXBwQ0poQlRjeldkaFpuaTdKR3d6OThTdjVET2YwMERlNlRzdTkzbWczRVQ3NDFYdEFVdkNacVFkTjdERDJqNElwdjgyaXJMZFFSbHJMWUVnaXpPd1g5dk5RQkVNR1pmWjN0YQ?oc=5)
 

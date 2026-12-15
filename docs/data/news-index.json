@@ -1,7 +1,276 @@
 {
-  "generated": "2026-12-14T22:17:08.727394+00:00",
-  "count": 540,
+  "generated": "2026-12-15T16:41:02.162512+00:00",
+  "count": 558,
   "news": [
+    {
+      "id": "0872996b3c4f",
+      "title": "El CACOF reivindica el papel de la farmacia comunitaria en la prevención del tabaquismo - El Globalfarma",
+      "published": "2026-12-15T15:22:37+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabaquismo",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc946ba5b13c",
+      "title": "Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario",
+      "published": "2026-12-15T13:12:38+00:00",
+      "sources": [
+        {
+          "name": "Diario Sanitario",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f92932001d65",
+      "title": "Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones - Redacción Médica",
+      "published": "2026-12-15T11:22:14+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1dnTXJ0R1VrNEdnNmlQdWNZMTdGem1jQUNhSHEzUXc4V0pDNnlTTURwejZ6M0pzZXJTUXdWVUxZZk1rSXVicGlrUHRSYkpha21LWjdQcnkzV1RvS1R5dFdQa0VSZXVoMDNRY3Z3ejROSUdpdEIwWGlmTk9RWU9hRDJXckVhVGFaSUdZQTFEOTVaNEk3SVZMY3NIUzR5YktLVkMweXJCRlBoRWdyUmRQb29Ha3FHbDlHSWlkVWZVcmF5WDlhTkxlUVJhbzlKcGFYaUhpbGhxUkFXbHRmWnRjeDNkcTZ0alJ5VXo4ckgzOXF2d2hGTVM1RFNB0gH_AUFVX3lxTE1TRnRKaGg0WHQzV2h0b0N1YmFGdnc2NUNqdWdCS1h4T2tTVXRSekdJelB2RUNNZEFYYk1mU1kwSEsxbzlNdERZNExtQlBneDA0WDVZVkxKemJLQzVuYlBvLUMtNl9Vb1BXazZqUW5ibmw0SmMxM19KZVNYSEtkM0RZWnpoTTFKUkZFRVRUcXh5NGNQcTNqbTR2SnU0QVo5WW8zTE9pQnJRcFBzWnRwejJOYTNGRDF5dGFEbEhENEVQTUpNMFU5WTR3aWFlN2dhZmZyNzE0ODVkZG0wTXc5WVVDWklYTFJROWhqUVJ5ZlI5U19XYUFjT1E1NHlweE4wcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afceef694adc",
+      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025",
+      "published": "2026-12-15T10:31:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmoxRGZkdEVqbjI2ajVkTlZoSFBiNFZ6X2NvOWk1eFlWT1dmUEdmeFBDV205MWpYdzVLeWc1YXQwb01RcFcyaUs0NmYzbXZvYnpBNnZRYnJFbTRLTDJ0OXlLVnQyOG05V1J0Q2QxY282VGZWRllzRWNsNE43bnhmWFI2WVREaFBtTEJrMThBRjJ3QmtndFNEQ3RZQnM0bFYwS1hoVGFfTkNHdk9UbzNoZXRYeE1BWmdUREh1Ml9ZTHZJSjhqRjRQdGRVSkhIRVZOTlVtekdIOW5KSWRYbmNXUDE2TzVHQjUzLVItSWFlamJkWDhMczlQQnpVNVJxUdIBmAJBVV95cUxPdS1YZXJldDNnLUwwSmE2Um1OVVRvdEpubV8xNUppYkd0RUU2SWxScUhZd09SeDNfYkc2WFgtYjExLTJ0bWlaQVhuZHE0cjJOZW1mR3FfZ2lhMVpRT0hUREVIdzdoMWJ2SGpEOXdueTNHRUlBcmM4ZXViWllXbFFLSWR3S1F4M0R6TDlpV3ZuUWhGOGQwZTNOdnNkQ3pvOUNINFoyejVDWGdDS2JGZUEzdlY2ei1JRnMteGtxaGdlV1lkREZyM1lXWmhaU3I3NG10X0RUeWlnTFRPOXRzVHVERTJhNVJyNjZYSTg5QVlnd3RsdXNIQmhIZTh1V0EzekVCZ0ttdDQxR2w3R2pQMlVJUHM3V3NEYlBP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "672e8d613d7a",
+      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
+      "published": "2026-12-15T10:13:27+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d55bf3a2918",
+      "title": "El COF de Gipuzkoa advierte de que el omeprazol no es un “protector de estómago” para las comidas copiosas - El Globalfarma",
+      "published": "2026-12-15T08:24:00+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2VrTmN5RGVsVTZFNUdrdWpwZDRXVjBpN0xCTTR5VGFuMzc3UUxOQVh5WXBvNkxLOWdCckt5Y3ZkVDR5N1RLOURqb0E4cW9vdnpGVVNqVERKRTdKdlVPZE9uOEpETnAwbVU2YU1pdGQxSERXZE1vT2ZjMTZ5YTFoelB4V0RQSzNjNlZiSGNidUlBRGt6enEwaS1leGItUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omeprazol",
+          "name": "Omeprazol",
+          "slug": "omeprazol",
+          "url": "/drugs/omeprazol/"
+        }
+      ]
+    },
+    {
+      "id": "2d83f70625e1",
+      "title": "Porciones más pequeñas y menús ajustados: cómo los medicamentos contra la obesidad están transformando la comida rápida en EEUU",
+      "published": "2026-12-15T05:43:28+00:00",
+      "sources": [
+        {
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSllGQUtmaFE4cjQ4MS13TmZlSW1Zc2xKVG1QMjNzQ2lDYmU2VEFLTnowcTFOX1I3RjNQemRQRWN0RGUxTUhfODJ6aFlyTU9jdTRyQ05NeVUwa09SemhENFEtU0ZDenZCeXZyeWxMVjRPdWJrMVVIR0M5MDVITGR3SElUcDRZVjF0R3pYazYyTnBFd3lWVmVISG5fV3RMTU1oRlhaZzgwWmJGMnFNWWxqQzliVVJHRUFlMGI1eTZUeUl1dms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8e53f5b3f260",
+      "title": "Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada",
+      "published": "2026-12-14T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "79d3912abf5b",
       "title": "EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto",
@@ -22,6 +291,1055 @@
               "slug": "gemfibrozil",
               "name": "Gemfibrozil",
               "url": "/drugs/gemfibrozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41b9a8685aa8",
+      "title": "Cómo evitar las crisis de migraña durante las fiestas navideñas - La Razón",
+      "published": "2026-12-14T18:00:19+00:00",
+      "sources": [
+        {
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUNJa1BXSVpmXzJmWlF4NWlPbG5nbERiblB0clJKSzNNZTFwRjNrSnplSDBUbEIwVlJQSGVpMG1NRWM3Q2R5T2p0YkdtbzI1d3dieFJmNmFCYzQ3UDd5Y1FVVjJEelNNUUREXzVaR2U2RGhhZFp3QnBOaEx4eHFWY1h6MERUMWwycDA2bWg3NDFXeEZwWEZTWUJXT0lDQmplSkVDS3dxRzZKcTlvaNIBxAFBVV95cUxPV25EMDJDVy1mbFhIa29tS01aTWN5cm4xZG1xamxaaU9lUWlQakYySUYyd0VkS0h1QXQtbVl3TW5MYWxBbVI2T1RiYXhhaXFkRWpRNVVaSDg1a1c5c1hiYVpQUUM2ZTdIMk9kc1EwQ0JKNWFlRzNmbTU1dXo0VDJ4YlVpTVpUMXJfLUNVTkRyZF9PMUtWckwxYW55cmp1MFBOZkxscDJHcjZObjl0cXJfdnRwbU81WlpicVYyNmppSE9fSDZk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b078f07fc05b",
+      "title": "Migraña en Argentina: 4,3 millones de personas conviven con una enfermedad subdiagnosticada",
+      "published": "2026-12-14T13:32:20+00:00",
+      "sources": [
+        {
+          "name": "Memo.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXbS1uUjlQZ0dHemFmVEJuclBvQzA1cll1QTBpWDFrYWRDMjRkZ2FHR1g0cEpOWW9oaEJWY0JrN1VfVFpzU3g3Y2lBcmJtSlBkbnNKMFRReWpEOEpuaFBkbUhkSl9KN3FXODNSNDFoNTlxNzNuZDdyV1A5Z25TMjAxNVZKa1JUOGNSY3NMQ0ZFTmJoMUJFSkdvam5RejczYjEyTDBnaHB1MmxUaHpGdlFhUGVjWk1nTHpWUXJR0gHDAUFVX3lxTE13Vm96VHE3dHZXd2w4YkpydmFYT2lBMUxCdkhBRGNjVTFLdnJGN2dhbkFHSjVFRmIzbzBreEswc0hSRWdsbVhVX3hJenlEblRxc0pmcTFRT3lfSElMRDZncm9jWmVkXzVVYW4tbXlpTEI1WXJvOF9IeUFzTlVRa05lUW1iOTZoTDdnMGhiamdGOVdoQWNDUXg5RHNZWUEtWHdYS0hnSnY4aEM2Y0Z5R1FhaVVQTWhmTGZfbUZOc2tSZXpKWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db48c7f2ff52",
+      "title": "Una entrerriana representó al país en una alianza mundial sobre migraña y cefaleas - La voz 90.1",
+      "published": "2026-12-14T13:01:59+00:00",
+      "sources": [
+        {
+          "name": "La voz 90.1",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclk1VE1WTS1nUlZsVFJOWVNabUhQOTM5eVJoWXJEbnhULWpmZUlmb2t5YXpuWHRvNUJzTU9sNG0wVWpzTC1Bc1ppWnFvbXVQcTJpY3VsNEdXZjVmTmdxdnlzTDJvR3VyaDNnd2drLU5oVGRoeTdiQ2haempFaXByQTZJMFdfLU5EVGlLZDE1VXNpMUs4US1jYmtIRkw2TGE4SjJOLUp2dmk4QzhJTndMLXNvck13Y1ZD0gGyAUFVX3lxTE9mcWdzXzlVWDdMUC13aW5abE1GQUVxeTdTWllNVGdzV3htLUhKUmpGS3lqWlFUc3FhVmJMa0ppUVhxTGkxZW8wbWRQWXVmcmZfWXZRNF9oLU5ObzV5Znl0V1dzWFhqSVY2TkJ0VlZ4Z28tLVFmSkFRZXJzOXBtSlpJa3dad05EVVVOMjhtdzZFUXROckFlbS1QN3IwN3ZEb0pmR1ptSjdiYXNWLXpLYmFDWFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48afb9922d07",
+      "title": "“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica” - El Globalfarma",
+      "published": "2026-12-14T08:46:57+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6160209e6e59",
+      "title": "Acumula Veracruz 133 casos de miasis humana y dos defunciones - Hora Cero | Noticias de Veracruz",
+      "published": "2026-12-14T06:23:56+00:00",
+      "sources": [
+        {
+          "name": "Hora Cero | Noticias de Veracruz",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelkyeHdaYWFTc3F1V2N6N2owLTgxZm50bXZFdk5iaU82V0xtMWZaN3h0ckM4djNsYi1hbUNiTnJFQnlmdFU2S2dWOGVnV3JoSWRKN1RZXzNzX0g2WjFmdXVBbjgtQ2xmalNxb3VDLURRRl9qdS1tZGJzeFJaNEhkZ0lfWW1JdGg3eUpfSVdlRWg2WVhSNmZGdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "miasis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            },
+            {
+              "slug": "metronidazol",
+              "name": "Metronidazol",
+              "url": "/drugs/metronidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dd9b278416a",
+      "title": "La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial",
+      "published": "2026-12-14T03:27:01+00:00",
+      "sources": [
+        {
+          "name": "PMFarma",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3de215a8e54",
+      "title": "¿Cómo actuar ante una migraña?",
+      "published": "2026-12-13T18:25:40+00:00",
+      "sources": [
+        {
+          "name": "Trabajadores.cu",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sV0hEblJaTHl0aGFoYkZudVMxeU1SV1l3UGxCa1N5VlY4Z3JuWEZzdHhjYXJOY0w4UzVOcUstSGhkX20tYUZjNFN0T2lCdENtbTEwVmdrN0drQ0N2dC1lN19YZkZWUW9ZSnA0V242RUJ5MFh40gF0QVVfeXFMTWxXSERuUlpMeXRoYWhiRm51UzF5TVJXWXdQbEJrU3lWVjhncm5YRnN0eGNhck5jTDhTNU5xSy1IaGRfbS1hRmM0U3RPaUJ0Q21tMTBWZ2s3R2tDQ3Z0LWU3X1hmRlZRb1lKcDRXbjZFQnkwWHg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "921dac4ea590",
+      "title": "Cuándo derivar y señales de alarma en la miocardiopatía hipertrófica",
+      "published": "2026-12-13T03:00:31+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWc3eGczU1VoWDVaTzVtMDV6Njh3RUU0UEIzRWY0Vy1rTWFUc21qMUlYVFpGNnN0UzVHcWVvdHJQTjd0NnNkbUpFbnROT0ZlUFgxcGdZdHU1OXRYcUhDRlZXYS0yZTBrRWhQUGtWaWlQd2dsdnF6c0I0ZFBXcHR2c3NuYk1ONU5nS2Iwcy1fVk4xTlE4T1ZrWVRrLUlMUGdiS25hektrUEg2WkpKb2JWcG1OUGYyUENXRk9jOHNqeHU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69b1ba0c2d99",
+      "title": "Dosis de los fármacos de la miocardiopatía hipertrófica",
+      "published": "2026-12-13T02:59:04+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2885f2bd7d03",
+      "title": "FDA APRUEBA ORFORGLIPRON ORAL PARA LA DIABETES TIPO 2 - Sociedad Chilena de Obesidad",
+      "published": "2026-12-12T22:20:32+00:00",
+      "sources": [
+        {
+          "name": "Sociedad Chilena de Obesidad",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekl5dGNOaXFKZ2gwYlhhMlVRZzYybHhOOTVTS1ExTXRveGRqcmkwSzR4N0t0eF9JWEY0R2Zyckp0YmQ2M1FpQjBEeTdtUDVFbElGeThxdW9TQWhXWGthX2JMMGRfQkcxQUZzcVJ4WTN2MGtNQmxRU0Y3UFBJYWlDQ1JBdmNabVlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "08bac5d6e230",
+      "title": "Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI",
+      "published": "2026-12-12T21:25:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41003b17e1a1",
+      "title": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica",
+      "published": "2026-12-12T21:25:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed26fb872a38",
+      "title": "Neurosis en Chile: Venta de entradas",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "iRock.CL",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0458ce90165",
+      "title": "Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular",
+      "published": "2026-12-11T07:06:46+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausia precoz",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d140782f71ef",
+      "title": "Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable” - La Prensa Gráfica",
+      "published": "2026-12-10T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Prensa Gráfica",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUHZEMm4wcVUtd2xSeTdKbDgxSHpzS1BEZ044Ylp0bXp2V1BuZVJLM1Ezcnd4MUtQR25BYmVXR1FiNUFEWW9LdjVLNm1ucmhOSGlNSGxuV3JUSXQ2WHAzY1JZaWRHTjRudDI1REFTUmF6bG0teWxSYlZvRFIxUm9FTDNZSXA3M1N1YVV1M052Rm1CakV5eldrRmx2alg2WnNseExsV3RkSUNZQU9Zc0VHN1BCNy1FRVJwRmc2RzRsalpsTEZRVzdqNngwMHVReGRPeldSSXpsbmpRRTRvS0dOU05hdEJYX0lrdE81azBhQmJzajR6clE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausia precoz",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34590c2979a9",
+      "title": "Le operan de un cáncer de páncreas que no tenía y reclama 245.000 euros al SAS por las graves secuelas",
+      "published": "2026-12-10T08:10:37+00:00",
+      "sources": [
+        {
+          "name": "lavozdelsur.es",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckdnazJ4LUNmRUJBeWlmLWJvRzJPUHJrVTNPTzBjckU2Sks3U2ZNVWVBVkh4aW81YjFCN2JWNUNQZ1h2aEI4dGN0Y2dKdnRlSXJFSVJMc0Z1THZYcTlNUUNVSkZQV1N5blh6VlhGTV9vNmVWcDMwb3Fwa05xWlJDMFcxMnc2XzFvSFRXNnlNZjh0azFrZ3FfdWNKSS16NWJHZDh1VF9oa2lTVnFsWE1HTHE0ckFvUHRDendDcExQOFJvNC1LWmFtS1lHYnBxeHgzcUhoNVBBUjF0azgxbmZTYVhlVVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2415d7ab3921",
+      "title": "Señales que podrían advertir cáncer de piel infantil - - Perú Informa",
+      "published": "2026-12-10T01:56:25+00:00",
+      "sources": [
+        {
+          "name": "Perú Informa",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4721145bdc5",
+      "title": "Detectaron una obstrucción intestinal antes de su nacimiento y la operaron a las 4 horas de vida - Comodoro 24",
+      "published": "2026-12-09T17:46:09+00:00",
+      "sources": [
+        {
+          "name": "Comodoro 24",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXRxZnBpWVZQa3lndFQ4YjVsX0ZYVFlJeWZua2J0bXBjREdfWWdwMkNicUtQQ2Fxd0tGX3czM3E2RGJnWW1QZG5SY0dsbVB0YjV4TVB1S2Z6TWVET0VUUmdHSHlhWTczZU9UbzNnVW1PN3dLVk93eVlMRjZsaExtTllILUY2dVYxajBDa2pjZ0x2bTBFam1tWWItbkFHeEFuY0IwR3BwWEdCakgtNDctQW9JYkhrZW5OQ28tZWF2NVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4cc3b33f45d3",
+      "title": "La actriz Naomi Watts recuerda la soledad que vivió tras recibir diagnóstico de Menopausia Precoz",
+      "published": "2026-12-09T17:24:25+00:00",
+      "sources": [
+        {
+          "name": "Romántica",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2ZrSXQ4Q3BsaFJydjBaT1ZCcmFpRUJEbVVLMmxXYmg3Z2VjdnNnWGl0dVk2RnBMSW1UbWJVRHg0QTBFS2prcFRDTG5IUk9ETE5zazB6UkVIcXVBVkV2UHNfbTlWZ2ZfakhWR1R1cTc4Zk4yNkZEX0lsV3hLUUxpazh4MmhlZ9IBjgFBVV95cUxPYzM4aWhHMklqaTBiM1JZd1VRV2stSUduc2preE9nRHVGTkpaMk1ZRjlrdlNMQ1prOXFNYnBadklhZ1VsVDgwRlFZekVZQnE0YldTZXFmQ1RHaTdSZWtJV2lEX3lmNDJxaDhiTDcyQVR1MEpFSU5SazdFWWJORGpqNG9RUlF5Q1RVMzhnMUtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausia precoz",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d802ac80065",
+      "title": "Naomi Watts habla sin tabúes sobre la menopausia precoz y la sexualidad femenina: “Es el comienzo de algo más”",
+      "published": "2026-12-09T16:19:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR3lQNGxVOUhidktkc0VQMWpzYV94MERxZW0tMVNORVc2SmpqNGMtaHhZX2JxMkRnZ2NPa04tSVR4WVNsOHp5WlJ5X3ZhRzNObU8xNDBkTDR4b0F4TXpUa3djYzNUU0F3cGRGNEZ3aC1JMmRwQ054bW1tVE1kRHRIWG14M3RjRGdTbk5lVkZJU3kwSmdwV2VLdkEwUmVxYkp0TkVJUTFPaWthem5sOXFxNS1sczBWWjZyYTByeFNsTXlscGw3VVppZFVXOUlkMXBaMk9XdTZhR2ZLa2I2d3MzV09PV1N5Q3pQVHMyOU1yNG7SAYsCQVVfeXFMTjJxUGZrazN5VWZKZWVPa05jUUFXWnhWN19KaWZBMWlFRzNRWmotTzFvd0ctRk9nREU0VW5ucmZqY21IRVBxU0VpZ1pYbjhfSnJNRTJYVWt2RXJ2OXY3SHlLTlZyeWlGV3Nza0NGX2g1aGllWXBpN1REdDZBdVpIWGxZZ2tfMzA3cmZWQlk1c0pQVWVlQjhNMk9yUTNUYnRPSVd2encxeVlXemxNSkhKTFpXekw5MUNEVkNlaGdTVFpqTmh0R1hMWlU2N2ZKUXVtWklMVWJvUGhncDlXa0p4N21VM3NHQ2ZDeVY5cVBHMDJiN0pWNUkzTGxsVzQzOWpRa0dtTGVxUGJ3ZHNz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "menopausia precoz",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10a6474acf51",
+      "title": "Sanidad aprueba un nuevo IPT para un cáncer de piel poco frecuente - Redacción Médica",
+      "published": "2026-12-09T13:17:38+00:00",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORmU5b19SYXNJTWRpY1RaRmZPQkh3dU5LanpEYktEeU1ld3ZycHNRRmtFbFBieEFjSldfTUJ2czBBZkZFTHpaelE2aHNub0xsSkt2NXRBS1l5U2F5LUhRYXZHU21qUXlkXzN4elNVR1RoTl9NeUtWbV9nOUJieGVBSTE5NUVMRjR6eWdNVDBRdGIzaFpGMmZOQzFScDZUSWsySU9Xc2FCMU5pQXk2VU1SNDFoM293TFBsZkZOeG05UUozVFZLcmluWEgtZGV2cnJKZVZMdDFFQ2w5M3pkNVVVRkhKX1rSAeoBQVVfeXFMUGpvS0o0QkR3YS1kb0psdzFCalk1U0dTdGxDdmZWUkpvUXhnNjVzbjhaWE1ZLWd5VzhCcTBzNnRtZmJXUVFCYkNEWTNLRnRBTGJhRGg4cmRDTlg0QWUybnZGXzVyWlROWkNIeFNDM0pXVzZXVzVEa05VQVprNmFPY0pHTjJsUWQ1VU9keVN0cE1tcTZGOHNJbF9Vd0xLRXFveTZWS2pSU3JqNmN6eTVmTXVUQmhhM01WbGo5OHIwcXdHVW11c3VfQk53Qy1nN2l3YVhJNTZpYjMzZjdia1dEemM4V0RFOVdPNUVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
             }
           ]
         }
@@ -1206,80 +2524,6 @@
       ]
     },
     {
-      "id": "08bac5d6e230",
-      "title": "Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI",
-      "published": "2026-12-12T21:25:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "miocardiopatía hipertrófica",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "41003b17e1a1",
-      "title": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica",
-      "published": "2026-12-12T21:25:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "miocardiopatía hipertrófica",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "de65521acb9a",
       "title": "Gimnasia Concepción vs Sarm. Resistencia compositions - Torneo Federal 2025/26 - BeSoccer Livescore",
       "published": "2026-12-12T19:31:42+00:00",
@@ -1938,25 +3182,6 @@
               "url": "/drugs/flunitrazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2885f2bd7d03",
-      "title": "FDA APRUEBA ORFORGLIPRON ORAL PARA LA DIABETES TIPO 2 - Sociedad Chilena de Obesidad",
-      "published": "2026-12-12T22:20:32+00:00",
-      "sources": [
-        {
-          "name": "Sociedad Chilena de Obesidad",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekl5dGNOaXFKZ2gwYlhhMlVRZzYybHhOOTVTS1ExTXRveGRqcmkwSzR4N0t0eF9JWEY0R2Zyckp0YmQ2M1FpQjBEeTdtUDVFbElGeThxdW9TQWhXWGthX2JMMGRfQkcxQUZzcVJ4WTN2MGtNQmxRU0Y3UFBJYWlDQ1JBdmNabVlr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
         }
       ]
     },
@@ -2815,36 +4040,6 @@
       ]
     },
     {
-      "id": "e0458ce90165",
-      "title": "Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular",
-      "published": "2026-12-11T07:06:46+00:00",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "menopausia precoz",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "80b15c1e1921",
       "title": "Plan de choque en salud supera 632.000 atenciones, pero persisten trabas por deudas de las EPS",
       "published": "2026-12-11T06:32:00+00:00",
@@ -2950,36 +4145,6 @@
       ]
     },
     {
-      "id": "d140782f71ef",
-      "title": "Naomi Watts sufrió menopausia precoz y revela la dura advertencia que recibió sobre envejecer: “A los 40 te vuelves indeseable” - La Prensa Gráfica",
-      "published": "2026-12-10T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Prensa Gráfica",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUHZEMm4wcVUtd2xSeTdKbDgxSHpzS1BEZ044Ylp0bXp2V1BuZVJLM1Ezcnd4MUtQR25BYmVXR1FiNUFEWW9LdjVLNm1ucmhOSGlNSGxuV3JUSXQ2WHAzY1JZaWRHTjRudDI1REFTUmF6bG0teWxSYlZvRFIxUm9FTDNZSXA3M1N1YVV1M052Rm1CakV5eldrRmx2alg2WnNseExsV3RkSUNZQU9Zc0VHN1BCNy1FRVJwRmc2RzRsalpsTEZRVzdqNngwMHVReGRPeldSSXpsbmpRRTRvS0dOU05hdEJYX0lrdE81azBhQmJzajR6clE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "menopausia precoz",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7ead1c461eee",
       "title": "Anuncio de un nuevo tour europeo de Neurosis en junio de 2027",
       "published": "2026-12-10T13:05:20+00:00",
@@ -3017,156 +4182,6 @@
         {
           "name": "La Razón",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjg0TzlMTkhPTmE5SkRXaTNxVXU5NWRSclhiazMyRTBrbXdtUGdLdWVZZGJYMWFzUzNSVkdZeTEwWXFqMHJXcEduempLZ25XQU5yMDMyc3hJNG1qaUgyVU9LTEhIRzB5Rng4V2hGNFRydHNFb00tb0thanFFSEZmalREWV8zb3lBSjdEaHA2S0ltOU1fOHd0NWZKek1jMUlLQWZwNlhfc0dya0YwSlNBX2NTZlFrczZidUVrTkZtYlBPNk82VGRBSHo4S2RBVmVQUWo0OUdHZ0lETWs3YnM4cVdIMzVHTGpUSTVZUkEtc1Z2NHdMYXlrTdIB-AFBVV95cUxPZjg0TzlMTkhPTmE5SkRXaTNxVXU5NWRSclhiazMyRTBrbXdtUGdLdWVZZGJYMWFzUzNSVkdZeTEwWXFqMHJXcEduempLZ25XQU5yMDMyc3hJNG1qaUgyVU9LTEhIRzB5Rng4V2hGNFRydHNFb00tb0thanFFSEZmalREWV8zb3lBSjdEaHA2S0ltOU1fOHd0NWZKek1jMUlLQWZwNlhfc0dya0YwSlNBX2NTZlFrczZidUVrTkZtYlBPNk82VGRBSHo4S2RBVmVQUWo0OUdHZ0lETWs3YnM4cVdIMzVHTGpUSTVZUkEtc1Z2NHdMYXlrTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "34590c2979a9",
-      "title": "Le operan de un cáncer de páncreas que no tenía y reclama 245.000 euros al SAS por las graves secuelas",
-      "published": "2026-12-10T08:10:37+00:00",
-      "sources": [
-        {
-          "name": "lavozdelsur.es",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckdnazJ4LUNmRUJBeWlmLWJvRzJPUHJrVTNPTzBjckU2Sks3U2ZNVWVBVkh4aW81YjFCN2JWNUNQZ1h2aEI4dGN0Y2dKdnRlSXJFSVJMc0Z1THZYcTlNUUNVSkZQV1N5blh6VlhGTV9vNmVWcDMwb3Fwa05xWlJDMFcxMnc2XzFvSFRXNnlNZjh0azFrZ3FfdWNKSS16NWJHZDh1VF9oa2lTVnFsWE1HTHE0ckFvUHRDendDcExQOFJvNC1LWmFtS1lHYnBxeHgzcUhoNVBBUjF0azgxbmZTYVhlVVo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2415d7ab3921",
-      "title": "Señales que podrían advertir cáncer de piel infantil - - Perú Informa",
-      "published": "2026-12-10T01:56:25+00:00",
-      "sources": [
-        {
-          "name": "Perú Informa",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlE4OGlZQzE2WU9GbGpTYVpTLThMMjRJcTJrSGpRcFdocGowWTBrYU1HS3RTSzAwbS1iMHhWUk91Q3F1bDk4bkVWVjVVdTJzR0F6MjRGd29RNUJaM1dzcUZJR3NkTFZzX0NLYTNWdnpmUUVhQkt5QUVaU2xlb2NtUUt6WW5EeE11?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4cc3b33f45d3",
-      "title": "La actriz Naomi Watts recuerda la soledad que vivió tras recibir diagnóstico de Menopausia Precoz",
-      "published": "2026-12-09T17:24:25+00:00",
-      "sources": [
-        {
-          "name": "Romántica",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2ZrSXQ4Q3BsaFJydjBaT1ZCcmFpRUJEbVVLMmxXYmg3Z2VjdnNnWGl0dVk2RnBMSW1UbWJVRHg0QTBFS2prcFRDTG5IUk9ETE5zazB6UkVIcXVBVkV2UHNfbTlWZ2ZfakhWR1R1cTc4Zk4yNkZEX0lsV3hLUUxpazh4MmhlZ9IBjgFBVV95cUxPYzM4aWhHMklqaTBiM1JZd1VRV2stSUduc2preE9nRHVGTkpaMk1ZRjlrdlNMQ1prOXFNYnBadklhZ1VsVDgwRlFZekVZQnE0YldTZXFmQ1RHaTdSZWtJV2lEX3lmNDJxaDhiTDcyQVR1MEpFSU5SazdFWWJORGpqNG9RUlF5Q1RVMzhnMUtn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "menopausia precoz",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7d802ac80065",
-      "title": "Naomi Watts habla sin tabúes sobre la menopausia precoz y la sexualidad femenina: “Es el comienzo de algo más”",
-      "published": "2026-12-09T16:19:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR3lQNGxVOUhidktkc0VQMWpzYV94MERxZW0tMVNORVc2SmpqNGMtaHhZX2JxMkRnZ2NPa04tSVR4WVNsOHp5WlJ5X3ZhRzNObU8xNDBkTDR4b0F4TXpUa3djYzNUU0F3cGRGNEZ3aC1JMmRwQ054bW1tVE1kRHRIWG14M3RjRGdTbk5lVkZJU3kwSmdwV2VLdkEwUmVxYkp0TkVJUTFPaWthem5sOXFxNS1sczBWWjZyYTByeFNsTXlscGw3VVppZFVXOUlkMXBaMk9XdTZhR2ZLa2I2d3MzV09PV1N5Q3pQVHMyOU1yNG7SAYsCQVVfeXFMTjJxUGZrazN5VWZKZWVPa05jUUFXWnhWN19KaWZBMWlFRzNRWmotTzFvd0ctRk9nREU0VW5ucmZqY21IRVBxU0VpZ1pYbjhfSnJNRTJYVWt2RXJ2OXY3SHlLTlZyeWlGV3Nza0NGX2g1aGllWXBpN1REdDZBdVpIWGxZZ2tfMzA3cmZWQlk1c0pQVWVlQjhNMk9yUTNUYnRPSVd2encxeVlXemxNSkhKTFpXekw5MUNEVkNlaGdTVFpqTmh0R1hMWlU2N2ZKUXVtWklMVWJvUGhncDlXa0p4N21VM3NHQ2ZDeVY5cVBHMDJiN0pWNUkzTGxsVzQzOWpRa0dtTGVxUGJ3ZHNz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "menopausia precoz",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "10a6474acf51",
-      "title": "Sanidad aprueba un nuevo IPT para un cáncer de piel poco frecuente - Redacción Médica",
-      "published": "2026-12-09T13:17:38+00:00",
-      "sources": [
-        {
-          "name": "Redacción Médica",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORmU5b19SYXNJTWRpY1RaRmZPQkh3dU5LanpEYktEeU1ld3ZycHNRRmtFbFBieEFjSldfTUJ2czBBZkZFTHpaelE2aHNub0xsSkt2NXRBS1l5U2F5LUhRYXZHU21qUXlkXzN4elNVR1RoTl9NeUtWbV9nOUJieGVBSTE5NUVMRjR6eWdNVDBRdGIzaFpGMmZOQzFScDZUSWsySU9Xc2FCMU5pQXk2VU1SNDFoM293TFBsZkZOeG05UUozVFZLcmluWEgtZGV2cnJKZVZMdDFFQ2w5M3pkNVVVRkhKX1rSAeoBQVVfeXFMUGpvS0o0QkR3YS1kb0psdzFCalk1U0dTdGxDdmZWUkpvUXhnNjVzbjhaWE1ZLWd5VzhCcTBzNnRtZmJXUVFCYkNEWTNLRnRBTGJhRGg4cmRDTlg0QWUybnZGXzVyWlROWkNIeFNDM0pXVzZXVzVEa05VQVprNmFPY0pHTjJsUWQ1VU9keVN0cE1tcTZGOHNJbF9Vd0xLRXFveTZWS2pSU3JqNmN6eTVmTXVUQmhhM01WbGo5OHIwcXdHVW11c3VfQk53Qy1nN2l3YVhJNTZpYjMzZjdia1dEemM4V0RFOVdPNUVB?oc=5"
         }
       ],
       "keywords": [
@@ -4813,31 +5828,6 @@
               "slug": "biotina",
               "name": "Biotina",
               "url": "/drugs/biotina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c4721145bdc5",
-      "title": "Detectaron una obstrucción intestinal antes de su nacimiento y la operaron a las 4 horas de vida - Comodoro 24",
-      "published": "2026-12-09T17:46:09+00:00",
-      "sources": [
-        {
-          "name": "Comodoro 24",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXRxZnBpWVZQa3lndFQ4YjVsX0ZYVFlJeWZua2J0bXBjREdfWWdwMkNicUtQQ2Fxd0tGX3czM3E2RGJnWW1QZG5SY0dsbVB0YjV4TVB1S2Z6TWVET0VUUmdHSHlhWTczZU9UbzNnVW1PN3dLVk93eVlMRjZsaExtTllILUY2dVYxajBDa2pjZ0x2bTBFam1tWWItbkFHeEFuY0IwR3BwWEdCakgtNDctQW9JYkhrZW5OQ28tZWF2NVU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "obstrucción intestinal",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
             }
           ]
         }

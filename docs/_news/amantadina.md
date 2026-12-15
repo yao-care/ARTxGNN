@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amantadina. 4 indicaciones predichas."
 permalink: /news/amantadina/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Amantadina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amantadina?">
-<strong>Amantadina</strong> tiene actualmente <strong>37 noticias</strong> y 4 indicaciones predichas.
+<strong>Amantadina</strong> tiene actualmente <strong>41 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ Esta página combina las indicaciones predichas por IA para Amantadina con las �
 <p><a href="{{ '/drugs/amantadina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (41)
+
+### [Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5)
+
+---
+
+### [Censos de electrodependientes y reserva de fármacos: así es el plan de Sanidad ante apagones - Redacción Médica](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1dnTXJ0R1VrNEdnNmlQdWNZMTdGem1jQUNhSHEzUXc4V0pDNnlTTURwejZ6M0pzZXJTUXdWVUxZZk1rSXVicGlrUHRSYkpha21LWjdQcnkzV1RvS1R5dFdQa0VSZXVoMDNRY3Z3ejROSUdpdEIwWGlmTk9RWU9hRDJXckVhVGFaSUdZQTFEOTVaNEk3SVZMY3NIUzR5YktLVkMweXJCRlBoRWdyUmRQb29Ha3FHbDlHSWlkVWZVcmF5WDlhTkxlUVJhbzlKcGFYaUhpbGhxUkFXbHRmWnRjeDNkcTZ0alJ5VXo4ckgzOXF2d2hGTVM1RFNB0gH_AUFVX3lxTE1TRnRKaGg0WHQzV2h0b0N1YmFGdnc2NUNqdWdCS1h4T2tTVXRSekdJelB2RUNNZEFYYk1mU1kwSEsxbzlNdERZNExtQlBneDA0WDVZVkxKemJLQzVuYlBvLUMtNl9Vb1BXazZqUW5ibmw0SmMxM19KZVNYSEtkM0RZWnpoTTFKUkZFRVRUcXh5NGNQcTNqbTR2SnU0QVo5WW8zTE9pQnJRcFBzWnRwejJOYTNGRDF5dGFEbEhENEVQTUpNMFU5WTR3aWFlN2dhZmZyNzE0ODVkZG0wTXc5WVVDWklYTFJROWhqUVJ5ZlI5U19XYUFjT1E1NHlweE4wcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1dnTXJ0R1VrNEdnNmlQdWNZMTdGem1jQUNhSHEzUXc4V0pDNnlTTURwejZ6M0pzZXJTUXdWVUxZZk1rSXVicGlrUHRSYkpha21LWjdQcnkzV1RvS1R5dFdQa0VSZXVoMDNRY3Z3ejROSUdpdEIwWGlmTk9RWU9hRDJXckVhVGFaSUdZQTFEOTVaNEk3SVZMY3NIUzR5YktLVkMweXJCRlBoRWdyUmRQb29Ha3FHbDlHSWlkVWZVcmF5WDlhTkxlUVJhbzlKcGFYaUhpbGhxUkFXbHRmWnRjeDNkcTZ0alJ5VXo4ckgzOXF2d2hGTVM1RFNB0gH_AUFVX3lxTE1TRnRKaGg0WHQzV2h0b0N1YmFGdnc2NUNqdWdCS1h4T2tTVXRSekdJelB2RUNNZEFYYk1mU1kwSEsxbzlNdERZNExtQlBneDA0WDVZVkxKemJLQzVuYlBvLUMtNl9Vb1BXazZqUW5ibmw0SmMxM19KZVNYSEtkM0RZWnpoTTFKUkZFRVRUcXh5NGNQcTNqbTR2SnU0QVo5WW8zTE9pQnJRcFBzWnRwejJOYTNGRDF5dGFEbEhENEVQTUpNMFU5WTR3aWFlN2dhZmZyNzE0ODVkZG0wTXc5WVVDWklYTFJROWhqUVJ5ZlI5U19XYUFjT1E1NHlweE4wcw?oc=5)
+
+---
+
+### [Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmoxRGZkdEVqbjI2ajVkTlZoSFBiNFZ6X2NvOWk1eFlWT1dmUEdmeFBDV205MWpYdzVLeWc1YXQwb01RcFcyaUs0NmYzbXZvYnpBNnZRYnJFbTRLTDJ0OXlLVnQyOG05V1J0Q2QxY282VGZWRllzRWNsNE43bnhmWFI2WVREaFBtTEJrMThBRjJ3QmtndFNEQ3RZQnM0bFYwS1hoVGFfTkNHdk9UbzNoZXRYeE1BWmdUREh1Ml9ZTHZJSjhqRjRQdGRVSkhIRVZOTlVtekdIOW5KSWRYbmNXUDE2TzVHQjUzLVItSWFlamJkWDhMczlQQnpVNVJxUdIBmAJBVV95cUxPdS1YZXJldDNnLUwwSmE2Um1OVVRvdEpubV8xNUppYkd0RUU2SWxScUhZd09SeDNfYkc2WFgtYjExLTJ0bWlaQVhuZHE0cjJOZW1mR3FfZ2lhMVpRT0hUREVIdzdoMWJ2SGpEOXdueTNHRUlBcmM4ZXViWllXbFFLSWR3S1F4M0R6TDlpV3ZuUWhGOGQwZTNOdnNkQ3pvOUNINFoyejVDWGdDS2JGZUEzdlY2ei1JRnMteGtxaGdlV1lkREZyM1lXWmhaU3I3NG10X0RUeWlnTFRPOXRzVHVERTJhNVJyNjZYSTg5QVlnd3RsdXNIQmhIZTh1V0EzekVCZ0ttdDQxR2w3R2pQMlVJUHM3V3NEYlBP?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmoxRGZkdEVqbjI2ajVkTlZoSFBiNFZ6X2NvOWk1eFlWT1dmUEdmeFBDV205MWpYdzVLeWc1YXQwb01RcFcyaUs0NmYzbXZvYnpBNnZRYnJFbTRLTDJ0OXlLVnQyOG05V1J0Q2QxY282VGZWRllzRWNsNE43bnhmWFI2WVREaFBtTEJrMThBRjJ3QmtndFNEQ3RZQnM0bFYwS1hoVGFfTkNHdk9UbzNoZXRYeE1BWmdUREh1Ml9ZTHZJSjhqRjRQdGRVSkhIRVZOTlVtekdIOW5KSWRYbmNXUDE2TzVHQjUzLVItSWFlamJkWDhMczlQQnpVNVJxUdIBmAJBVV95cUxPdS1YZXJldDNnLUwwSmE2Um1OVVRvdEpubV8xNUppYkd0RUU2SWxScUhZd09SeDNfYkc2WFgtYjExLTJ0bWlaQVhuZHE0cjJOZW1mR3FfZ2lhMVpRT0hUREVIdzdoMWJ2SGpEOXdueTNHRUlBcmM4ZXViWllXbFFLSWR3S1F4M0R6TDlpV3ZuUWhGOGQwZTNOdnNkQ3pvOUNINFoyejVDWGdDS2JGZUEzdlY2ei1JRnMteGtxaGdlV1lkREZyM1lXWmhaU3I3NG10X0RUeWlnTFRPOXRzVHVERTJhNVJyNjZYSTg5QVlnd3RsdXNIQmhIZTh1V0EzekVCZ0ttdDQxR2w3R2pQMlVJUHM3V3NEYlBP?oc=5)
+
+---
+
+### [Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5)
+
+---
 
 ### [Incendios y bosque nativo. Córdoba avanza con un plan de prevención que abarca más de 200.000 hectáreas del noroeste provincial](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdnI5eUtYTXYyRGI3LUw5cC1kUVd6MXhfdm5qVzhJcW9qTzF4YUlCQUp1WUJNR0NXSmhGcGZadEJDTG9FcEtNaktlai1yeDhSMktWVWZHU0t0NllkYXJKM3MtVFJ2YU5fVzcxcThzc1hsRGhsUkxSLVN4WGJFQm5Tb1BabmRibl9TTE4zNE5Cam5PLTVnZy1mMzF0cVVyYmYxblhaM1lTbUg0UFFWTi0tT3lNa1ZDaS12cEFwWHlXMVh5ZndMYWFTaUVrSU5VNlhOLUFUMHJENF9QS3ExOHFlRnBqYzFoVkNIYk9iSHZycVExUQ?oc=5)
 

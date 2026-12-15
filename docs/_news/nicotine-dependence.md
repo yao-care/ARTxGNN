@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [El CACOF reivindica el papel de la farmacia comunitaria en la prevención del tabaquismo - El Globalfarma](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5)
+
+2026-12-15
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5)
+
+---
 
 ### [Así afecta la soledad no deseada al cerebro y al cuerpo: un riesgo para la salud comparable al tabaquismo - Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVVxS0pfOEFNOGNHWDdyRzdlUERGRWFLYlItalNqTEJmSTRZbU1UUGNxU0ZGd2pUUDU2ZTRMVzBTNGNVaDZvdkoxUF92RWFmS2tsR3BkODhaUDJGbWxUNDVtLWFpQU1MZGNCQzFXVy1SLXBwQ0poQlRjeldkaFpuaTdKR3d6OThTdjVET2YwMERlNlRzdTkzbWczRVQ3NDFYdEFVdkNacVFkTjdERDJqNElwdjgyaXJMZFFSbHJMWUVnaXpPd1g5dk5RQkVNR1pmWjN0YQ?oc=5)
 
