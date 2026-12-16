@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>8 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
+
+### [Silvia Quirós, experta en maquillaje: “Si tienes la piel sensible o tienes acné lo mejor es trabajar a toques” - Radio Mitre](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEYyWFVpT1JfLUw2aWtVS0pZNVoxMllUVkI2d2tWUTdLZm9HOXRITnoyRENwdkd1Y3N1VVRqUXdka3d6ZlFxUDFTV0ZKenVZOEdhbWFSWlpONzlScGl3dzJ0am82MFVRVDNjNGFhWE4wZXhRMU03UHNxRnFNbU1Pc3M0VFctWVFtb1B5enlMM0x3UXQ1LWpVMUxuS2dGRHBGQ2pmcGk4Xzc3aXBsUklxbVZ6TF96T200Q2g4U3QxYTM4TzFkYnFncVNReFlOZzl3N25pWnIxNkFXc0EtNXM1UG1SR1R5ZnNfNnc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEYyWFVpT1JfLUw2aWtVS0pZNVoxMllUVkI2d2tWUTdLZm9HOXRITnoyRENwdkd1Y3N1VVRqUXdka3d6ZlFxUDFTV0ZKenVZOEdhbWFSWlpONzlScGl3dzJ0am82MFVRVDNjNGFhWE4wZXhRMU03UHNxRnFNbU1Pc3M0VFctWVFtb1B5enlMM0x3UXQ1LWpVMUxuS2dGRHBGQ2pmcGk4Xzc3aXBsUklxbVZ6TF96T200Q2g4U3QxYTM4TzFkYnFncVNReFlOZzl3N25pWnIxNkFXc0EtNXM1UG1SR1R5ZnNfNnc?oc=5)
+
+---
+
+### [Eucerin y una veintena de dermatólogos forman a más de 500 médicos sobre impacto emocional del acné - Europa Press](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGpHYm9RcVRqMC1fZEJuVjBMYlNBNTZxNk5EWVg2aHVnTmE1YWFlRnJ6ZC0tM2JtSGFrVFFVWDNRZ2dXaDZVMnpkZFNZWFlvU0dXYUFRNXpmbVBZYVFqRzk2RFota2cwSmVpQlRRSms2U24yQmVtaFo1YjBnRy1yUXhpVjgtN1FiUGdUVXh2QV94YWlrRDJVb2JmdTJTaGZDakw0Y280ZkxtdzhCblVPLVFGd2JiRzNHOHdqaWdGOVBMOHZ6emtiTi10b0lKR1V4YUJIN0ZZbVFWTFc5cUNsekduLWI0cmVBSzcwanIwZndOX0NpTXgzRVYyb00?oc=5)
+
+2026-12-11 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGpHYm9RcVRqMC1fZEJuVjBMYlNBNTZxNk5EWVg2aHVnTmE1YWFlRnJ6ZC0tM2JtSGFrVFFVWDNRZ2dXaDZVMnpkZFNZWFlvU0dXYUFRNXpmbVBZYVFqRzk2RFota2cwSmVpQlRRSms2U24yQmVtaFo1YjBnRy1yUXhpVjgtN1FiUGdUVXh2QV94YWlrRDJVb2JmdTJTaGZDakw0Y280ZkxtdzhCblVPLVFGd2JiRzNHOHdqaWdGOVBMOHZ6emtiTi10b0lKR1V4YUJIN0ZZbVFWTFc5cUNsekduLWI0cmVBSzcwanIwZndOX0NpTXgzRVYyb00?oc=5)
+
+---
+
+### [Silvia Quirós, maquilladora: “Si tienes la piel sensible o tienes acné lo mejor es trabajar a toques”](https://news.google.com/rss/articles/CBMi_gFBVV95cUxON0E5QVZGQ0JubkdfRHZJbXVwZFVnTE9pUUhvLXJOdGp1b3RtcTI1OWhoV1QteHBGYXZZMFNFT2VIczJWRUNfOEdfYTVPaUJFVWhkemYwMnZtWllGTFRhTjBLYm85WXE5RXhiRmNlQlJVXzN5THRwZ1NmOXJuRnA2TkY4SWdwdEl3cEwwcnFGbWVHTjV3MnhXMTRNakl5UXZDdmdUMGUtd3RWN0M4UEVjeGJIeE94czhvZlUzOTA2ZGJzSkd4eEs3aVBKSTB5VVdpeTVWa2x2dHNRd3hxdmN6WFFQOE5KdkxJenNERTBudkg4T2VIOU9wRy1VT21sUdIBgwJBVV95cUxOTDVGYkxfeUxwMldoMWNqV1c0ek83NUg1Z2FnSjVwX25jNU5GRjlpeTJsT3JHTUhVR2hfTTJTbkNpeHg5ZUVoT0tlaUJZLUozeEEwcTBneHAtSHZTaEwzNlQtOXpDMlF5cURRVTZmbGd3SXJscXFzamVENHN0NzlFbGlJY0Y3bWVNNUROVnFxdWp0ejVONVNSZk5MNTZzYUUyNFptZ3hHYmtBbFlzV0NDNlRoT2NsNjZ6cVNiYzNTMkRoenhWaHZhR3JFUHpBUWhBN0pTLWRCSnFmTGFvNmMyel9qUUN4cEFHUWlPb2l3cG1WeVBhYWNoUWYxWmJNcWdSVjBr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [CuídatePlus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxON0E5QVZGQ0JubkdfRHZJbXVwZFVnTE9pUUhvLXJOdGp1b3RtcTI1OWhoV1QteHBGYXZZMFNFT2VIczJWRUNfOEdfYTVPaUJFVWhkemYwMnZtWllGTFRhTjBLYm85WXE5RXhiRmNlQlJVXzN5THRwZ1NmOXJuRnA2TkY4SWdwdEl3cEwwcnFGbWVHTjV3MnhXMTRNakl5UXZDdmdUMGUtd3RWN0M4UEVjeGJIeE94czhvZlUzOTA2ZGJzSkd4eEs3aVBKSTB5VVdpeTVWa2x2dHNRd3hxdmN6WFFQOE5KdkxJenNERTBudkg4T2VIOU9wRy1VT21sUdIBgwJBVV95cUxOTDVGYkxfeUxwMldoMWNqV1c0ek83NUg1Z2FnSjVwX25jNU5GRjlpeTJsT3JHTUhVR2hfTTJTbkNpeHg5ZUVoT0tlaUJZLUozeEEwcTBneHAtSHZTaEwzNlQtOXpDMlF5cURRVTZmbGd3SXJscXFzamVENHN0NzlFbGlJY0Y3bWVNNUROVnFxdWp0ejVONVNSZk5MNTZzYUUyNFptZ3hHYmtBbFlzV0NDNlRoT2NsNjZ6cVNiYzNTMkRoenhWaHZhR3JFUHpBUWhBN0pTLWRCSnFmTGFvNmMyel9qUUN4cEFHUWlPb2l3cG1WeVBhYWNoUWYxWmJNcWdSVjBr?oc=5)
+
+---
 
 ### ["Dejé de salir por vergüenza y no tenía autoestima": el testimonio de Lucía sobre el acné y cómo lo superó - Los Andes](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3AyNmFPeXByZXpJUmh4a09kQU9MenY0N1RicVl5Yldlb3loR1phZXhDUDZ0YmdrQkR0XzR0Tmg0Rl94SFd3UFdsTEZqcDFjVnVpX0tOZWFmYzZMcGtBNFlqd3V3RGNiRE9ab2JYbVZvczNRZU90Z2lUSmN5SFl2RWU4NUtselUtNzdlcUlCdFIzQVI5S1FrRmo0TURsaVJKTHQ1bjBpQ2I5TzNtV0dBempDZDFzb1o1WDh5NUwyaTR2WHBsbHZxSHBVTURHQQ?oc=5)
 

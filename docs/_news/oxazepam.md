@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxazepam. 1 indicaciones predichas."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Oxazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxazepam?">
-<strong>Oxazepam</strong> tiene actualmente <strong>44 noticias</strong> y 1 indicaciones predichas.
+<strong>Oxazepam</strong> tiene actualmente <strong>47 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Oxazepam con las úl
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (47)
+
+### [Crisis de salud mental en Colombia: atenciones por ansiedad se triplicaron y faltan psiquiatras en cuatro departamentos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPREQydUpaVEVQQi05a1QxbDFvU2dRNWFIYkpHTEFhdUtCZ1pnd2hyLUhnOUdQLXY5SEEtbzlVQWFjODl5ZG1FRWQteThSVktrWE05LWw1NnJxOU1DMGhsQ2V6UV9vOGRPcGJCZjctTUJkbHRTV0dPNGZ1dHU0Xzk4cF9CUlktamZYeEk5Q1hhWndQUDJBTUVLWFVLbVNUTXM0ZGxRdnJVZmhNNklDbVA0T244SHRteFdIYms4VlNNWmVXb2JJUmxxR0haNDR3MEE0dVBRd2M3SW44eTB3WUJiRjkybElFbXpvUTI1UDJHRjhXZ0VGalHSAZACQVVfeXFMUG9iZFZ6UTBReHFfSGFsRW4tNVE4bnlBLXBid1RZM01sMzFLYXZSV1pJdXNFWU1XeG1JQVBqaC0tdEZvckl4LV9xV3VQaWQtZTdVeGhFZjBuQlBJd3dMa0F6b3lTc1NOTUdMQ2ctUWRuTl9XUHJmejRIYjJMM0hoZDNrNG9uX1F3MjVKNEp5YmhjMUxPSnlPMXdBRFlsUVBQeVVfMmc1VzhMTHlvNjh2UkFKbmNrMWs2UkI4RDNMcG5odEw1ZzVndUtKY195bUVVZ2VPV3JsZVRKRlZzVlRuZFoteWUxcTJKMTcxU0tQRUtwb0VrQzhWWTdXMjNYem1RVlZZbnBHcmdHWFdkOEFhNWk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPREQydUpaVEVQQi05a1QxbDFvU2dRNWFIYkpHTEFhdUtCZ1pnd2hyLUhnOUdQLXY5SEEtbzlVQWFjODl5ZG1FRWQteThSVktrWE05LWw1NnJxOU1DMGhsQ2V6UV9vOGRPcGJCZjctTUJkbHRTV0dPNGZ1dHU0Xzk4cF9CUlktamZYeEk5Q1hhWndQUDJBTUVLWFVLbVNUTXM0ZGxRdnJVZmhNNklDbVA0T244SHRteFdIYms4VlNNWmVXb2JJUmxxR0haNDR3MEE0dVBRd2M3SW44eTB3WUJiRjkybElFbXpvUTI1UDJHRjhXZ0VGalHSAZACQVVfeXFMUG9iZFZ6UTBReHFfSGFsRW4tNVE4bnlBLXBid1RZM01sMzFLYXZSV1pJdXNFWU1XeG1JQVBqaC0tdEZvckl4LV9xV3VQaWQtZTdVeGhFZjBuQlBJd3dMa0F6b3lTc1NOTUdMQ2ctUWRuTl9XUHJmejRIYjJMM0hoZDNrNG9uX1F3MjVKNEp5YmhjMUxPSnlPMXdBRFlsUVBQeVVfMmc1VzhMTHlvNjh2UkFKbmNrMWs2UkI4RDNMcG5odEw1ZzVndUtKY195bUVVZ2VPV3JsZVRKRlZzVlRuZFoteWUxcTJKMTcxU0tQRUtwb0VrQzhWWTdXMjNYem1RVlZZbnBHcmdHWFdkOEFhNWk?oc=5)
+
+---
 
 ### [Crisis de salud mental en Colombia: atenciones por ansiedad se triplicaron y faltan psiquiatras en cuatro departamentos](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
 
@@ -42,6 +52,16 @@ Esta página combina las indicaciones predichas por IA para Oxazepam con las úl
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 
 ---
 
@@ -82,6 +102,16 @@ Fuente: [TN](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3cxZDdnTWVqTl
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGdfa0JVTEx3TURvX2I5cWZvU2hLY1ZHRmdVa1ZZRVdNTzgxejRuUTRhbHozWkpMMGUxLWJRWmFFNzJtZXhlMnRtelcxREpSTFNXX2VlQkZpR0dRLTdONXhrSUZXN0drbENyVjYyc29TaXEyb1ptTFJuVU5rZDVFOVdpM2h4cm96YkstcnRrVzlwRDVpRGhiT19wZ2Y3WEY5ems1bmUwaFFwTWpmcWc?oc=5)
+
+---
+
+### [Misofonía: qué es el trastorno que provoca irritación y ansiedad ante sonidos cotidianos como masticar o respirar](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWhQeFNVLWNicGl5dHQ4LVp4bkxqUmdOY2pVS0NxWVgxdEJseU83UUhrbWE1d3hXRkhnTV92MXQ0M0loY1NfbGJpYXVlc3JNeUtaTEFZMmsxSkg5NFVVVUhlQVg3WFVHamxzR29rWldUNzI2a0hWN3V5VnVrcXZhYnBpNTJBM21rY21HRTlwcXVCSkhLUTAzMDk0UERBN21nZUlobER2djh6cHBWNTNtOURCbDlZSFZVU3Y5aE93QzE1dmgyOE5oTWdqbkU1MUNWd2NicDRWVjdRNTAwcWhxOW5uT1E1Y1I1WHRXQTh30gHzAUFVX3lxTE1nazJtMnJZUE41X3R0eTlWOEZzZTgzcGdhaXhkSUFCZXU0R0NUNDJaN2E1Wlhsb3o3U1hVcmdCXzFBXzRNVWR3U0EwUWc3eTdiOUpjejZGb1lZZEV3aU1BemtCeEtueHN0V2JxcXV1SE8zTzh3YkhqWmY2eWRYYlFWV1FYQWg4ZC00ZWsyYW1DTDZFVlA4SFJ2R3FvRV9YblR4bTdyWm9RWktjaEdVblB4OHFkaFF6bjJSOXdnbDk4MkJLRkg2d0lIaTdHa1RLOWpCSXE4b2lvOVVadk4xU3F1ZkVORkY0QXl4YkRHZjRrbGJZQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Telenoche](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWhQeFNVLWNicGl5dHQ4LVp4bkxqUmdOY2pVS0NxWVgxdEJseU83UUhrbWE1d3hXRkhnTV92MXQ0M0loY1NfbGJpYXVlc3JNeUtaTEFZMmsxSkg5NFVVVUhlQVg3WFVHamxzR29rWldUNzI2a0hWN3V5VnVrcXZhYnBpNTJBM21rY21HRTlwcXVCSkhLUTAzMDk0UERBN21nZUlobER2djh6cHBWNTNtOURCbDlZSFZVU3Y5aE93QzE1dmgyOE5oTWdqbkU1MUNWd2NicDRWVjdRNTAwcWhxOW5uT1E1Y1I1WHRXQTh30gHzAUFVX3lxTE1nazJtMnJZUE41X3R0eTlWOEZzZTgzcGdhaXhkSUFCZXU0R0NUNDJaN2E1Wlhsb3o3U1hVcmdCXzFBXzRNVWR3U0EwUWc3eTdiOUpjejZGb1lZZEV3aU1BemtCeEtueHN0V2JxcXV1SE8zTzh3YkhqWmY2eWRYYlFWV1FYQWg4ZC00ZWsyYW1DTDZFVlA4SFJ2R3FvRV9YblR4bTdyWm9RWktjaEdVblB4OHFkaFF6bjJSOXdnbDk4MkJLRkg2d0lIaTdHa1RLOWpCSXE4b2lvOVVadk4xU3F1ZkVORkY0QXl4YkRHZjRrbGJZQQ?oc=5)
 
 ---
 

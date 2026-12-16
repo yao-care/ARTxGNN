@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>11 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>12 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [AstraZeneca se une al boom de medicamentos contra la obesidad y anuncia compra de Rhythm por US$ 11.200 millones - Diario Financiero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1R4c0hJMUkzMTB5MXI1c29nUHJ3MjVQbVA2c0JxUlB0WDVDTTYzSFJVd3pPVDJua1hZdHpuVnRseTRVdFpWSFlKWG03UTVaMVE0RFdnWnV6SVJTMGZvcHYzbW1HbVFNeU4zLUNvU21rME1lYzB3SmRWeFdSdUk1Y3hqN3pKRll2YlJvTHFSbjBNMWFCZW5RVEUyQXJja3dyZHUxVFdqSzVObWpSLU5YVG15cjFTMTE0RHhv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1R4c0hJMUkzMTB5MXI1c29nUHJ3MjVQbVA2c0JxUlB0WDVDTTYzSFJVd3pPVDJua1hZdHpuVnRseTRVdFpWSFlKWG03UTVaMVE0RFdnWnV6SVJTMGZvcHYzbW1HbVFNeU4zLUNvU21rME1lYzB3SmRWeFdSdUk1Y3hqN3pKRll2YlJvTHFSbjBNMWFCZW5RVEUyQXJja3dyZHUxVFdqSzVObWpSLU5YVG15cjFTMTE0RHhv?oc=5)
+
+---
 
 ### [Porciones más pequeñas y menús ajustados: cómo los medicamentos contra la obesidad están transformando la comida rápida en EEUU](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSllGQUtmaFE4cjQ4MS13TmZlSW1Zc2xKVG1QMjNzQ2lDYmU2VEFLTnowcTFOX1I3RjNQemRQRWN0RGUxTUhfODJ6aFlyTU9jdTRyQ05NeVUwa09SemhENFEtU0ZDenZCeXZyeWxMVjRPdWJrMVVIR0M5MDVITGR3SElUcDRZVjF0R3pYazYyTnBFd3lWVmVISG5fV3RMTU1oRlhaZzgwWmJGMnFNWWxqQzliVVJHRUFlMGI1eTZUeUl1dms?oc=5)
 

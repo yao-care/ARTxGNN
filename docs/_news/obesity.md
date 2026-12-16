@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre obesidad (obesity)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obesidad (obesity). 11 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre obesidad (obesity). 12 noticias, 1 medicamentos relacionados."
 permalink: /news/obesity/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre obesidad (obesity)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obesidad (obesity)?">
-<strong>obesidad (obesity)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
+<strong>obesidad (obesity)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «obesidad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [AstraZeneca se une al boom de medicamentos contra la obesidad y anuncia compra de Rhythm por US$ 11.200 millones - Diario Financiero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1R4c0hJMUkzMTB5MXI1c29nUHJ3MjVQbVA2c0JxUlB0WDVDTTYzSFJVd3pPVDJua1hZdHpuVnRseTRVdFpWSFlKWG03UTVaMVE0RFdnWnV6SVJTMGZvcHYzbW1HbVFNeU4zLUNvU21rME1lYzB3SmRWeFdSdUk1Y3hqN3pKRll2YlJvTHFSbjBNMWFCZW5RVEUyQXJja3dyZHUxVFdqSzVObWpSLU5YVG15cjFTMTE0RHhv?oc=5)
+
+2026-12-16
+
+Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1R4c0hJMUkzMTB5MXI1c29nUHJ3MjVQbVA2c0JxUlB0WDVDTTYzSFJVd3pPVDJua1hZdHpuVnRseTRVdFpWSFlKWG03UTVaMVE0RFdnWnV6SVJTMGZvcHYzbW1HbVFNeU4zLUNvU21rME1lYzB3SmRWeFdSdUk1Y3hqN3pKRll2YlJvTHFSbjBNMWFCZW5RVEUyQXJja3dyZHUxVFdqSzVObWpSLU5YVG15cjFTMTE0RHhv?oc=5)
+
+---
 
 ### [Porciones más pequeñas y menús ajustados: cómo los medicamentos contra la obesidad están transformando la comida rápida en EEUU](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSllGQUtmaFE4cjQ4MS13TmZlSW1Zc2xKVG1QMjNzQ2lDYmU2VEFLTnowcTFOX1I3RjNQemRQRWN0RGUxTUhfODJ6aFlyTU9jdTRyQ05NeVUwa09SemhENFEtU0ZDenZCeXZyeWxMVjRPdWJrMVVIR0M5MDVITGR3SElUcDRZVjF0R3pYazYyTnBFd3lWVmVISG5fV3RMTU1oRlhaZzgwWmJGMnFNWWxqQzliVVJHRUFlMGI1eTZUeUl1dms?oc=5)
 
