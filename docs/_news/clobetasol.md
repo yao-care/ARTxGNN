@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Estados Unidos aprueba un test de sangre que permite detectar varios tipos de cáncer - La Voz de Galicia](https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXU0UERPNU9zbU1sNF9NZW9KOEk4cW15a3kxMXBJR2xsbnAwd09QX20wVmN5dGIycnZTZE41dzhlR1g5cGEyOEwtUUN4YXlodGZndTd1NUM3RXptQUYyMndoN2lMMTF0bnl6Q2NTWktPMWZjaGJLRm5qZnFiMUtHTVZUR0FRUGVGUlJrMUVPVklpVXVTSjRaYlV1bDcyN0tLWGktOGpmbUx3QlhRdjA4eU15cjc0WlV1SWFqZTc5cXNmMlp0NzNqR2xUZDRISU9Ka3B6WmYtZUctZ2tRUWdwVUJfNjIzNnFTSXNlMkpuNkNnaENGOUpUY2lYSzZTM1FaWW5yMkg1MNIBjAJBVV95cUxQN0psY21JLVR3NFZhV3dGZVpqdWxVQmhNMUp4LUxCYXlBTnNKOVFENkszaGdqNkFEakd2VlJWUjJUUVhINjRYQ0prOElDRUJBTnBpd25vOWhPenoydUJsNnczaXVzS1JHV3BYdHRyUmxDY3RSMlZnNTZvdmdKQlZNV0U2UWF1c1VmVl9JQlZXZXd0OWhERURVd3BSY0ZOdjJMTWlRS00tZk9EMEltLWlUdnZlTWhIOHpMU3lMMFo3dFA4Yzlfb3ROeXlHc2F5elpCWjZLQzA1b09VeF9ZVG1GVmFhMl95cGF1ejZORFRlSkhTd0JSb0QtSVc1OEhhV3RKZ1o1dGVkcUVLYWFY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXU0UERPNU9zbU1sNF9NZW9KOEk4cW15a3kxMXBJR2xsbnAwd09QX20wVmN5dGIycnZTZE41dzhlR1g5cGEyOEwtUUN4YXlodGZndTd1NUM3RXptQUYyMndoN2lMMTF0bnl6Q2NTWktPMWZjaGJLRm5qZnFiMUtHTVZUR0FRUGVGUlJrMUVPVklpVXVTSjRaYlV1bDcyN0tLWGktOGpmbUx3QlhRdjA4eU15cjc0WlV1SWFqZTc5cXNmMlp0NzNqR2xUZDRISU9Ka3B6WmYtZUctZ2tRUWdwVUJfNjIzNnFTSXNlMkpuNkNnaENGOUpUY2lYSzZTM1FaWW5yMkg1MNIBjAJBVV95cUxQN0psY21JLVR3NFZhV3dGZVpqdWxVQmhNMUp4LUxCYXlBTnNKOVFENkszaGdqNkFEakd2VlJWUjJUUVhINjRYQ0prOElDRUJBTnBpd25vOWhPenoydUJsNnczaXVzS1JHV3BYdHRyUmxDY3RSMlZnNTZvdmdKQlZNV0U2UWF1c1VmVl9JQlZXZXd0OWhERURVd3BSY0ZOdjJMTWlRS00tZk9EMEltLWlUdnZlTWhIOHpMU3lMMFo3dFA4Yzlfb3ROeXlHc2F5elpCWjZLQzA1b09VeF9ZVG1GVmFhMl95cGF1ejZORFRlSkhTd0JSb0QtSVc1OEhhV3RKZ1o1dGVkcUVLYWFY?oc=5)
+
+---
+
 ### [La influencer Cristina Cerqueiras, tras anunciar que tiene cáncer meses después de dar a luz: "Tengo momentos en los que me gustaría escapar"](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTGZtVGstV3dZUjBlcWZtU05xNkZ5SUNLX0ZSbFlQT1JLMnlXWlF2ZGMtN3NVRzViSFU0YnhpVXhCNW01aVJudU1lbENXc3pScjhTZlBKNHM2Y1dKZWNOVFpIUkFDeGw3NmpDRHlvVXlUTEJiNHFpUjJNNmFEN1Y2RnZhQkhJcjhrSFdRRTZrdUVsU05YVjh5NTd3VnBTV0pVVDdndkFpVm9sc1NaY2tzU0RpcUE4bVJBY2hFb3FnWUdRa0tVTzNteG1ORVdJVkM3bThJcFZzd2FvRU45OVE2X0VJMHE3TlhwTElZ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cáncer</span>
@@ -522,16 +532,6 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXFDbnY4TnUzNkcwdmxBUHNGclRBcWQ0Ulh1akp0ZG9MNy0xVDZXcXp3b0pjYmNwX09SSUpCYkl5WkFzQVNjakxmM1ZPQ3lya1V1MGxiWVRJaTZzX1NuTEt4QmVZMXpNa3hGSnFtSHJzN3pBNVVpbXVHRHg4c0RXcWV2eXdodXNuTHhuNDRhNA?oc=5)
-
----
-
-### [La Aemps publica el IPT de retifanlimab para carcinoma de células de Merkel avanzado](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFM3NWg0bzY5QV9EckpMd1d4V3N0OXNCRTg5VDhBZVpFRW1iOHkxdWkxa2MxX3REd0RBOXFJcTIxYkN4Q1FIbXBlRHJlaTFtNGJyYnJkT2VPNXhNa3Z6eFlzRFRPRUxRT1Fqd1FfOHJQeGxpRlU5eTFFbnhDZzhjVUw5ajhjMkRraFdLUnl1d3dRbmYxV3ZZU1hJOFFyR1d2cjFjQklGbDNuQ3hwZTNKV0JnbXNIWnR6a2U0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Relación: “carcinoma” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFM3NWg0bzY5QV9EckpMd1d4V3N0OXNCRTg5VDhBZVpFRW1iOHkxdWkxa2MxX3REd0RBOXFJcTIxYkN4Q1FIbXBlRHJlaTFtNGJyYnJkT2VPNXhNa3Z6eFlzRFRPRUxRT1Fqd1FfOHJQeGxpRlU5eTFFbnhDZzhjVUw5ajhjMkRraFdLUnl1d3dRbmYxV3ZZU1hJOFFyR1d2cjFjQklGbDNuQ3hwZTNKV0JnbXNIWnR6a2U0?oc=5)
 
 ---
 

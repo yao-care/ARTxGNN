@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mianserin. 4 indicaciones predichas."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Mianserin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mianserin?">
-<strong>Mianserin</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
+<strong>Mianserin</strong> tiene actualmente <strong>4 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Mianserin con las ú
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Cornejo y la agorafobia de los gobernadores poderosos - Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">agorafobia</span>
+
+<span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+---
 
 ### [Neurosis en Chile: Venta de entradas](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
 

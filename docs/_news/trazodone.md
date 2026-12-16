@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trazodone. 9 indicaciones predichas."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Trazodone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trazodone?">
-<strong>Trazodone</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Trazodone</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Trazodone con las ú
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Cornejo y la agorafobia de los gobernadores poderosos - Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">agorafobia</span>
+
+<span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+---
 
 ### [Un camionero con fobia a conducir gana en el Supremo: la exclusión iba en mayúsculas como el resto](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
 

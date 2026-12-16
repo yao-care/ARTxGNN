@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre artritis (arthritis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre artritis (arthritis). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre artritis (arthritis). 3 noticias, 2 medicamentos relacionados."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre artritis (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre artritis (arthritis)?">
-<strong>artritis (arthritis)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>artritis (arthritis)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «artritis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Artritis reumatoide en Yucatán: ¿por qué hay tantos casos y qué factores la agravan? - Diario de Yucatán](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5)
+
+2026-12-15
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5)
+
+---
 
 ### [Upadacitinib muestra eficacia y seguridad a largo plazo en artritis idiopática juvenil poliarticular - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
 

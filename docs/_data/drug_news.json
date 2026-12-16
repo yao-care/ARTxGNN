@@ -37,24 +37,24 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/agomelatina/": [
     {
       "url": "/news/agomelatina/",
       "title": "Noticias sobre Agomelatina",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre agorafobia (agoraphobia)",
+      "count": 2
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
       "count": 2
-    },
-    {
-      "url": "/news/agoraphobia/",
-      "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
     }
   ],
   "/drugs/allopurinol/": [
@@ -172,12 +172,17 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Noticias sobre Bimatoprost",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
+      "count": 29
+    },
+    {
+      "url": "/news/genetic-alopecia/",
+      "title": "Noticias sobre alopecia androgenética (genetic alopecia)",
+      "count": 1
     }
   ],
   "/drugs/biotina/": [
@@ -285,17 +290,17 @@
     {
       "url": "/news/candesartán/",
       "title": "Noticias sobre Candesartán",
-      "count": 46
+      "count": 50
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 29
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 25
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -343,12 +348,12 @@
     {
       "url": "/news/celecoxib/",
       "title": "Noticias sobre Celecoxib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/chlorzoxazone/": [
@@ -384,12 +389,12 @@
     {
       "url": "/news/ciclosporina/",
       "title": "Noticias sobre Ciclosporina",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "Noticias sobre aneurisma cerebral (brain aneurysm)",
-      "count": 10
+      "count": 13
     }
   ],
   "/drugs/cilastatín/": [
@@ -488,7 +493,7 @@
     {
       "url": "/news/clomipramina/",
       "title": "Noticias sobre Clomipramina",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -503,7 +508,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clonazepam/": [
@@ -580,14 +585,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/desogestrel/",
@@ -604,12 +609,12 @@
     {
       "url": "/news/desvenlafaxina/",
       "title": "Noticias sobre Desvenlafaxina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -655,12 +660,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Noticias sobre Diazoxide",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
+      "count": 29
     }
   ],
   "/drugs/diclofenac/": [
@@ -691,12 +696,12 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 23
+      "count": 33
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/respiratory-failure/",
@@ -725,12 +730,12 @@
     {
       "url": "/news/duloxetina/",
       "title": "Noticias sobre Duloxetina",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/empagliflozina/": [
@@ -889,7 +894,7 @@
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -904,7 +909,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fluoxetina/": [
@@ -923,7 +928,7 @@
     {
       "url": "/news/fluvoxamina/",
       "title": "Noticias sobre Fluvoxamina",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -933,7 +938,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -952,7 +957,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/ginseng/",
@@ -984,14 +989,14 @@
       "count": 50
     },
     {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 29
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 25
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1100,17 +1105,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 16
+      "count": 22
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 12
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 10
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 6
     }
   ],
   "/drugs/indometacina/": [
@@ -1146,12 +1151,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/ketorolac/": [
@@ -1199,12 +1204,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/lornoxicam/": [
@@ -1233,12 +1238,12 @@
     {
       "url": "/news/loxoprofen/",
       "title": "Noticias sobre Loxoprofen",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Noticias sobre artritis (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mazindol/": [
@@ -1257,7 +1262,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/memantine/": [
@@ -1293,24 +1298,24 @@
     {
       "url": "/news/mianserin/",
       "title": "Noticias sobre Mianserin",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Noticias sobre agorafobia (agoraphobia)",
+      "count": 2
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
       "count": 2
-    },
-    {
-      "url": "/news/agoraphobia/",
-      "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
     }
   ],
   "/drugs/miconazol/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/midodrine/": [
@@ -1334,7 +1339,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -1370,12 +1375,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Noticias sobre Naphazoline",
-      "count": 20
+      "count": 30
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -1423,29 +1428,29 @@
     {
       "url": "/news/olanzapina/",
       "title": "Noticias sobre Olanzapina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/olmesartan/": [
     {
       "url": "/news/olmesartan/",
       "title": "Noticias sobre Olmesartan",
-      "count": 47
+      "count": 50
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 29
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 25
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1493,12 +1498,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Noticias sobre Oxazepam",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/oxcarbazepina/": [
@@ -1517,12 +1522,17 @@
     {
       "url": "/news/oxibutinina/",
       "title": "Noticias sobre Oxibutinina",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
       "count": 6
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
+      "count": 1
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -1681,7 +1691,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/rivastigmina/": [
@@ -1734,12 +1744,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 10
+      "count": 16
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 6
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 12
     },
     {
       "url": "/news/common-cold/",
@@ -1775,36 +1785,36 @@
     {
       "url": "/news/tamsulosina/",
       "title": "Noticias sobre Tamsulosina",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
+      "count": 29
     }
   ],
   "/drugs/terazosin/": [
     {
       "url": "/news/terazosin/",
       "title": "Noticias sobre Terazosin",
-      "count": 44
+      "count": 50
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 29
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 25
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
     }
   ],
   "/drugs/thioridazine/": [
     {
       "url": "/news/thioridazine/",
       "title": "Noticias sobre Thioridazine",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1813,8 +1823,8 @@
     },
     {
       "url": "/news/bipolar-disorder/",
-      "title": "Noticias sobre trastorno bipolar (bipolar disorder)",
-      "count": 10
+      "title": "Noticias sobre bipolaridad (bipolar disorder)",
+      "count": 12
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1874,7 +1884,7 @@
     {
       "url": "/news/trazodone/",
       "title": "Noticias sobre Trazodone",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/phobic-disorder/",
@@ -1884,7 +1894,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tropicamida/": [
@@ -1923,14 +1933,14 @@
       "count": 50
     },
     {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 29
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 25
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 19
     },
     {
       "url": "/news/headache-disorder/",
@@ -1976,12 +1986,12 @@
     {
       "url": "/news/zolpidem/",
       "title": "Noticias sobre Zolpidem",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Noticias sobre agorafobia (agoraphobia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/zonisamide/": [

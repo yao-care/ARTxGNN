@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxibutinina?">
-<strong>Oxibutinina</strong> tiene actualmente <strong>6 noticias</strong> y 3 indicaciones predichas.
+<strong>Oxibutinina</strong> tiene actualmente <strong>7 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,23 @@ Esta página combina las indicaciones predichas por IA para Oxibutinina con las 
 <li><strong>Indicaciones predichas (3)</strong>:<ul>
 <li>Síndrome de piernas inquietas (restless legs syndrome)</li>
 <li>gastroduodenitis</li>
-<li>peptic ulcer disease</li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 úlcera péptica</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/oxibutinina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5)
+
+2026-12-16 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5)
+
+---
 
 ### [La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
 

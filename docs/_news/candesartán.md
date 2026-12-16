@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Candesartán. 9 indicaciones predichas."
 permalink: /news/candesartán/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Candesartán
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Candesartán?">
-<strong>Candesartán</strong> tiene actualmente <strong>46 noticias</strong> y 9 indicaciones predichas.
+<strong>Candesartán</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Candesartán con las
 <p><a href="{{ '/drugs/candesartán/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (50)
+
+### [Qué factores se vinculan con una recaída de alopecia, según dermatólogos](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
+
+---
+
+### [Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+---
 
 ### [Cómo evitar las crisis de migraña durante las fiestas navideñas - La Razón](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUNJa1BXSVpmXzJmWlF4NWlPbG5nbERiblB0clJKSzNNZTFwRjNrSnplSDBUbEIwVlJQSGVpMG1NRWM3Q2R5T2p0YkdtbzI1d3dieFJmNmFCYzQ3UDd5Y1FVVjJEelNNUUREXzVaR2U2RGhhZFp3QnBOaEx4eHFWY1h6MERUMWwycDA2bWg3NDFXeEZwWEZTWUJXT0lDQmplSkVDS3dxRzZKcTlvaNIBxAFBVV95cUxPV25EMDJDVy1mbFhIa29tS01aTWN5cm4xZG1xamxaaU9lUWlQakYySUYyd0VkS0h1QXQtbVl3TW5MYWxBbVI2T1RiYXhhaXFkRWpRNVVaSDg1a1c5c1hiYVpQUUM2ZTdIMk9kc1EwQ0JKNWFlRzNmbTU1dXo0VDJ4YlVpTVpUMXJfLUNVTkRyZF9PMUtWckwxYW55cmp1MFBOZkxscDJHcjZObjl0cXJfdnRwbU81WlpicVYyNmppSE9fSDZk?oc=5)
 
@@ -83,6 +113,16 @@ Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmT
 
 ---
 
+### [Cómo funciona la tecnología del peine eléctrico que promete terminar con la calvicie - MDZ Online](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzY5UzZrM0pGVXR1eDFDY2xKS2xrUWkxUmtkUlNyYm51ZXJJXzQ0T3YwcmlvUHFpMFRkY09pM0plcTVVR1RHYTlFNU5kLVNMUjlpWVNWejNTMHh1M2dhZHZxY2FYc3VFLXRaZ04zVVJmT1N5VjhERDhURElkOW1TdFJ3NjRxQlNvUWliT1RzRTBPdjEtM1loZHhmYWg0WmVCT3JseHRlOGlJSU8xbzM0WUZVa3Jzc1JxNS1QVkRSTTNIMDNtSmhvSW4tb25xUVI2QVc3RTBsek0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzY5UzZrM0pGVXR1eDFDY2xKS2xrUWkxUmtkUlNyYm51ZXJJXzQ0T3YwcmlvUHFpMFRkY09pM0plcTVVR1RHYTlFNU5kLVNMUjlpWVNWejNTMHh1M2dhZHZxY2FYc3VFLXRaZ04zVVJmT1N5VjhERDhURElkOW1TdFJ3NjRxQlNvUWliT1RzRTBPdjEtM1loZHhmYWg0WmVCT3JseHRlOGlJSU8xbzM0WUZVa3Jzc1JxNS1QVkRSTTNIMDNtSmhvSW4tb25xUVI2QVc3RTBsek0?oc=5)
+
+---
+
 ### [¿Cómo actuar ante una migraña?](https://news.google.com/rss/articles/CBMidEFVX3lxTE1sV0hEblJaTHl0aGFoYkZudVMxeU1SV1l3UGxCa1N5VlY4Z3JuWEZzdHhjYXJOY0w4UzVOcUstSGhkX20tYUZjNFN0T2lCdENtbTEwVmdrN0drQ0N2dC1lN19YZkZWUW9ZSnA0V242RUJ5MFh40gF0QVVfeXFMTWxXSERuUlpMeXRoYWhiRm51UzF5TVJXWXdQbEJrU3lWVjhncm5YRnN0eGNhck5jTDhTNU5xSy1IaGRfbS1hRmM0U3RPaUJ0Q21tMTBWZ2s3R2tDQ3Z0LWU3X1hmRlZRb1lKcDRXbjZFQnkwWHg?oc=5)
 
 2026-12-13 <span class="news-indication-tag">migraña</span>
@@ -90,6 +130,26 @@ Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmT
 <span class="news-basis">Relación: “migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L2)</span>
 
 Fuente: [Trabajadores.cu](https://news.google.com/rss/articles/CBMidEFVX3lxTE1sV0hEblJaTHl0aGFoYkZudVMxeU1SV1l3UGxCa1N5VlY4Z3JuWEZzdHhjYXJOY0w4UzVOcUstSGhkX20tYUZjNFN0T2lCdENtbTEwVmdrN0drQ0N2dC1lN19YZkZWUW9ZSnA0V242RUJ5MFh40gF0QVVfeXFMTWxXSERuUlpMeXRoYWhiRm51UzF5TVJXWXdQbEJrU3lWVjhncm5YRnN0eGNhck5jTDhTNU5xSy1IaGRfbS1hRmM0U3RPaUJ0Q21tMTBWZ2s3R2tDQ3Z0LWU3X1hmRlZRb1lKcDRXbjZFQnkwWHg?oc=5)
+
+---
+
+### [Esta empresa de 5.000 millones de dólares quiere revolucionar el negocio contra la calvicie - Forbes España](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVA5d080dGRVSmhsZWlxeUtqRnhwcWhELXA1V0U0cUFhLUlVZ1BSajdzSlFMbTQ4MUxyRk9HNXhsYU1BQnFFdGxOeWtTanlfYURmV3VSMTRxdkRiY1laRi1EUTdlazJZWklfeU5GdDZuNGtBd1NuUUJlTFdiWXRzeU4wd3RMNE1lTmgyQTNR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes España](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVA5d080dGRVSmhsZWlxeUtqRnhwcWhELXA1V0U0cUFhLUlVZ1BSajdzSlFMbTQ4MUxyRk9HNXhsYU1BQnFFdGxOeWtTanlfYURmV3VSMTRxdkRiY1laRi1EUTdlazJZWklfeU5GdDZuNGtBd1NuUUJlTFdiWXRzeU4wd3RMNE1lTmgyQTNR?oc=5)
+
+---
+
+### [Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
+
+2026-12-12 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
 
 ---
 
@@ -203,6 +263,16 @@ Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYt
 
 ---
 
+### [Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la restauración capilar” - La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQV9Bb1k3aWVzZFA3NWtMYVF0MlgwVHhwcGFKczljYkJXM1h6TUtqZ0x5VGtoczRVM3M0NUpneFNxRVcyNEFMNlFrUzl2MHowSXJGaWhzMWNNVmQweXBhMWtGUmgwMUg3clc2dXQzeUlqa0w1R2xtRndpaHlVSUxHUTI1WmtPWEZ4N3c0N0VteVJnLUlWY2dwcTZMTEl1Z3A1ZWtDbGJUWUxqdWd1QndWMWstMFJwYmUyZVBXb2I4dEpoZG9KS0hFTzgyTnB2ODN0STJ4MmNpT0dJaWlGVDFzZ0k2TQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQV9Bb1k3aWVzZFA3NWtMYVF0MlgwVHhwcGFKczljYkJXM1h6TUtqZ0x5VGtoczRVM3M0NUpneFNxRVcyNEFMNlFrUzl2MHowSXJGaWhzMWNNVmQweXBhMWtGUmgwMUg3clc2dXQzeUlqa0w1R2xtRndpaHlVSUxHUTI1WmtPWEZ4N3c0N0VteVJnLUlWY2dwcTZMTEl1Z3A1ZWtDbGJUWUxqdWd1QndWMWstMFJwYmUyZVBXb2I4dEpoZG9KS0hFTzgyTnB2ODN0STJ4MmNpT0dJaWlGVDFzZ0k2TQ?oc=5)
+
+---
+
 ### [¿Es este Lee Yun-seok de 54 años? Impactante imagen por la calvicie: «Mi madre lloró», su actual estado conmovedor [Star Issue]](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">calvicie</span>
@@ -223,6 +293,16 @@ Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cU
 
 ---
 
+### [Más allá de la genética: cómo el diagnóstico médico y los hábitos diarios ayudan a frenar la alopecia masculina - El Economista](https://news.google.com/rss/articles/CBMipwJBVV95cUxPejcxOXQ3Xzl2ZWxrQ19MU2VwaTBlZXRpN2d0TlBJNnZQYllDU2ZRdi12dkt5TVdXbFNSRTJKYm1ieDNwZHdEUUJCVjAxMHRBSmZNZldQZWM3TVJwX09UelEwVlRTaXd5VEZZdXpHUGxXQkRBRXdHSWRDMDdsbDVxX0FnYW1ZRnM1MHJLWnJBbjdQTjFxUjR6cFVGcTRRVUpIdGU2aVNEZ2Y1Y2N2RW1FcFpibl9TT0Z5TFg4QkR3UkJ3djZtZEIyYUk5TGNIbGNXakVRYVZGcHhtd3FQXzVFMFIyb0t6c204b3Y0a0xoTFlsU0s2bTdGbnhfSFhOQWV0ZGdkV05vdGhocW4tb3pWdXRENXptX3N3NHF3SE1DbmdDUjQ2TFFN0gGSAkFVX3lxTFBHSDlyMngyMW94cF9wUzdtQUY5cnRTa3p0b2RtZjlDTjRLRWN2d24wTXJNUzBjM2lWZkUwcmhuM3B1LTFlM2piZTZQWFAzOGVXZmpoeHJrRTBYb3dVYTJlWUVCVXBsUnJJVjh6VUFrd2VISGNzdjI4Nk1Iams0NnZKNjREX0N2b1VaMFA3NTdNLXJOdV93b3d3MDJ5NlBoVl9MeVpuVm53UWhhQThQcEVvdGZRRHhkbkp5UHFUeDJ0UDlsbWllcmZZbUYyYUhiWUFueVYwb2RZdXducDJhZE1iOFdEeEpDOVoxRW9SM1AzSVVRYWducHZDZFBaVmZhT3R1M1NGZ3JrTG5HRHIya2pYbmc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMipwJBVV95cUxPejcxOXQ3Xzl2ZWxrQ19MU2VwaTBlZXRpN2d0TlBJNnZQYllDU2ZRdi12dkt5TVdXbFNSRTJKYm1ieDNwZHdEUUJCVjAxMHRBSmZNZldQZWM3TVJwX09UelEwVlRTaXd5VEZZdXpHUGxXQkRBRXdHSWRDMDdsbDVxX0FnYW1ZRnM1MHJLWnJBbjdQTjFxUjR6cFVGcTRRVUpIdGU2aVNEZ2Y1Y2N2RW1FcFpibl9TT0Z5TFg4QkR3UkJ3djZtZEIyYUk5TGNIbGNXakVRYVZGcHhtd3FQXzVFMFIyb0t6c204b3Y0a0xoTFlsU0s2bTdGbnhfSFhOQWV0ZGdkV05vdGhocW4tb3pWdXRENXptX3N3NHF3SE1DbmdDUjQ2TFFN0gGSAkFVX3lxTFBHSDlyMngyMW94cF9wUzdtQUY5cnRTa3p0b2RtZjlDTjRLRWN2d24wTXJNUzBjM2lWZkUwcmhuM3B1LTFlM2piZTZQWFAzOGVXZmpoeHJrRTBYb3dVYTJlWUVCVXBsUnJJVjh6VUFrd2VISGNzdjI4Nk1Iams0NnZKNjREX0N2b1VaMFA3NTdNLXJOdV93b3d3MDJ5NlBoVl9MeVpuVm53UWhhQThQcEVvdGZRRHhkbkp5UHFUeDJ0UDlsbWllcmZZbUYyYUhiWUFueVYwb2RZdXducDJhZE1iOFdEeEpDOVoxRW9SM1AzSVVRYWducHZDZFBaVmZhT3R1M1NGZ3JrTG5HRHIya2pYbmc?oc=5)
+
+---
+
 ### [Quedarse pelado, un miedo que se remonta a la Antigua Roma: la historia de Julio César y su obsesión por ocultar la calvicie](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ29RNHRNeUZEZnBWSE11Yy1UcWQzTFI2VGJ0a0g2a2Nua3l5dExieHNuMmZWR04yT0RuMTQ3Qjc0Y1JXeWtYSF9oNzhwVDBIeW82TWtVa3FlQ2V6bUE?oc=5)
 
 2026-12-10 <span class="news-indication-tag">calvicie</span>
@@ -233,6 +313,16 @@ Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxT
 
 ---
 
+### [Martina La Peligrosa relata su experiencia con alopecia androgenética y cuestiona estereotipos sobre el cabello](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcm5ZcVllb0Q5N3NEN0RjS0R6eUtZeENEWkg5U3Q3YXhOQXFZdk1uTEZKNFFpcHdMUzJHWFd6LUVNdXFsRVBIbVVJX3ZQYTB5VXE1NE04X2EtRlFHMzc3cTkyRmdvSFJ3TFdDZzlBNDhjVnBMeEtObmZNd0U3RURqOFA0aXdVQUpnY2pvY2pWcmZGSHBhTUZxTnJWLWlBbi1LTXhjcS1KU0VVS1dqTFFRSUFxS2JXZ1BOVFljTVkwYXp3UGFnbTBlQ3laVHgzcEpEc0hiUDN6YUxPNGNtOGd2cXZDdUJGVDU2QWVUMmx4RHlnNjdUTlloSnJCMNIBlgJBVV95cUxQMGE0VHZlcWtCNHJ2Y2tObG9ZTXl5QUpYTUg2bUhteXpOR2RLZVY2R2h5TzdUUFYxekNjd0dJTlNqaTV1b0JieTh5WFlFeXE4QmxjYWpKa1BYbmdEUkcxS0k0Z3RNRW9TMjVzbDZCRWRrbklMUk8tNTBSeFdMelBXYUJDN3Z4WlpmUWZzbm9tSUZHa3VGNlFob3lyQ0stajlMOUJRWERIN0w5SWxIanl4NW1GeFk3SFFsQUVqTzNUQjhjSnlSTWRrX3dNUHRzZGRDSVVKOGJrcHBZaFJUTXV5UGtGVEtpd2JIRTBxQkZOYm11T0haX0JXeGF4V3NfQzZtdlNqNGNncy1lOVhzM0JxTlBxSzhEZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia androgenética</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [ELHERALDO.CO](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcm5ZcVllb0Q5N3NEN0RjS0R6eUtZeENEWkg5U3Q3YXhOQXFZdk1uTEZKNFFpcHdMUzJHWFd6LUVNdXFsRVBIbVVJX3ZQYTB5VXE1NE04X2EtRlFHMzc3cTkyRmdvSFJ3TFdDZzlBNDhjVnBMeEtObmZNd0U3RURqOFA0aXdVQUpnY2pvY2pWcmZGSHBhTUZxTnJWLWlBbi1LTXhjcS1KU0VVS1dqTFFRSUFxS2JXZ1BOVFljTVkwYXp3UGFnbTBlQ3laVHgzcEpEc0hiUDN6YUxPNGNtOGd2cXZDdUJGVDU2QWVUMmx4RHlnNjdUTlloSnJCMNIBlgJBVV95cUxQMGE0VHZlcWtCNHJ2Y2tObG9ZTXl5QUpYTUg2bUhteXpOR2RLZVY2R2h5TzdUUFYxekNjd0dJTlNqaTV1b0JieTh5WFlFeXE4QmxjYWpKa1BYbmdEUkcxS0k0Z3RNRW9TMjVzbDZCRWRrbklMUk8tNTBSeFdMelBXYUJDN3Z4WlpmUWZzbm9tSUZHa3VGNlFob3lyQ0stajlMOUJRWERIN0w5SWxIanl4NW1GeFk3SFFsQUVqTzNUQjhjSnlSTWRrX3dNUHRzZGRDSVVKOGJrcHBZaFJUTXV5UGtGVEtpd2JIRTBxQkZOYm11T0haX0JXeGF4V3NfQzZtdlNqNGNncy1lOVhzM0JxTlBxSzhEZw?oc=5)
+
+---
+
 ### [«El sacrificio de la calvicie por el arte»: Lee Jung-hoo, ex actor infantil, fallece tras luchar contra el cáncer de estómago… Hoy (día 10) se cumplen 10 años de su muerte](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">calvicie</span>
@@ -240,6 +330,16 @@ Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxT
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rX1VMNWdhRkxGYk1zSFBDWkdkZHoyY2l2cFVIUjB1dTZIS1U2YUpDcmppaTJDYWd6aDJzTmZjdS02cnZLMzUtREV0ZHE4UW54cmoyVzhWbFBPdDZpOS1yUTBYMG1sR0JEeFQ2Nk1FdU4tcEVaYjRr?oc=5)
+
+---
+
+### [Martina La Peligrosa habló sin filtros de su alopecia y contó cómo los cambios de look afectaron su cabello - Publimetro Colombia](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRTlKVUk4RzFuWl9IVTFCT1ZSOFpTUlFCMWNqdWZ6TjJZVzNXWFRhODdZSC1McUhOeFRWem0zU2xfSHBuUUNxN0FxMW11TE9yRTVpakJudmJNck9sWl9fby1GTXVfT0RHd0plSkpRR1JOaWQ5SGs5UjROUTVyWFZoekZvWmVTclE3cm45VV9EZkViYkdrZTJ3NG9oa3h1N2J1WXRtSnQ5a1RsclBob1R4bEU0eVM4a0xLallQeWdQdEl6ZkREemVhSlNsUUo4eG5menVxRWNIekZNeF81ZUtZT3RTaFRyV0NkUUhqMGJBVG1HTlk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Publimetro Colombia](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRTlKVUk4RzFuWl9IVTFCT1ZSOFpTUlFCMWNqdWZ6TjJZVzNXWFRhODdZSC1McUhOeFRWem0zU2xfSHBuUUNxN0FxMW11TE9yRTVpakJudmJNck9sWl9fby1GTXVfT0RHd0plSkpRR1JOaWQ5SGs5UjROUTVyWFZoekZvWmVTclE3cm45VV9EZkViYkdrZTJ3NG9oa3h1N2J1WXRtSnQ5a1RsclBob1R4bEU0eVM4a0xLallQeWdQdEl6ZkREemVhSlNsUUo4eG5menVxRWNIekZNeF81ZUtZT3RTaFRyV0NkUUhqMGJBVG1HTlk?oc=5)
 
 ---
 
@@ -441,66 +541,6 @@ Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NH
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNndwdV9QNTgyS2xpazRUXy0xcWZTcFMxa0JvYWkxRVl1Vk1EZHNXMVlZZjBwU28zT1V0aGhGVXZnTHNjdDdrYkdheS1iVnJET0pBVkRnbmJ4Y2w2OEVhZExJWk5zMU0wTVdVSV9MNkctNml1RTJESzJHLUJxcVZIQ3VyZnRTR3lzeF8wN1ozakh5bC02N0N3WDBKdENadzRsY2dlLXNuaVNncjRhbm8xbXdZMGF5OEstdWRNRm5uSUFSTG5QNGpFNFJ2cVFMeVNlV2RXRk9IdmRQTVgwNVVIMUE4VzlBMmFhd3U5N2J5OGlEMlE0OUkyOGhIcw?oc=5)
-
----
-
-### [¿Por qué se te cae el pelo realmente? Un experto revela los 6 tipos de alopecia más comunes](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZxa2NWTUlRa201ZkZGdGNKcGFzY2N0XzVwVVJ0U2xtSjlnUjdSWFZZLUNZZVZiTjZWQm1iSDNOME9XV09xeURtaHZNSVg0LVVJN2pCOF9jSTZ3TkJ2RnE3YzUzTFZ0M3QweGlWQmx2TDVueXNXX3JwanFCeGpOb0YwdEtuUUpwWTQ3Z1NvSUhHekRTSV9lU0FnTFhmaHVVdkFreTJjakF4R1VGYU1zX2pRMUlpVTJmUUY5eFlJUEVCRVdYeVVMYVRRQXFLMXNz?oc=5)
-
----
-
-### [Pablo Chiapella celebra sus 50 años con una foto sin camiseta y bromea en televisión sobre su calvicie: “Tengo un helipuerto incipiente” - Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
----
-
-### [Peine eléctrico contra la calvicie: el innovador desarrollo científico que puede recuperar casi el 98% del pelo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1JtY2lIcEFISTlobzZxRG5aZURHdUFPREFpSm9yU0JhMS1tSnJFanR0Q2RsbFMzR2c4MjVQVnhHWmJsQnNJMjkxZG4xdVc4OUhNdDE0Q3E2QmpENHFtNF8zcThmakdmdVQ4dXlMMFBzRkpST2w3dDByVEgzMTRyaVU4a2pubjIxekpUa01VSE9vMU1CVHJxMkxnMEt1MXZOa3l3M0tXSDhXajI3V2dmd0NEWDRVUTc2SFBXV25adHpCaV9GWGtINFQ3SDdacUZnS0ZZdGNOM2xqc1drV3N0Z1ZXQS1mNDdlRC1Td2NsTTdVdjjSAfgBQVVfeXFMTngtWkV5cGJ4YmlJUjlveG9rcTF1bnd6cEpVWXJJVklNSTVua2p5RDI4RHZXM1R6SHd1RF8yQy1SbHVOVnhKZGFYLUZsbEtDVk9oYzNFUC13WU1saUVZcmlaaVRLVVQwajM0UW4tNHl1cEUyYm53Y29wSGM0Z1FFd3drZHNuclcxNlA3MUVHMGNsXzFXMGpEZjJORTNIZ0dfdUhUSnlwQUR6dERQNTdEa1cwYmVMNWtYM2ptUm9SbjBxczhmYVBVWTNaVjg0cTlOdkM4ZEs3d3loaDRtMExpX3U2azlZbjREN2VzS1ZVUWQ2LTV6VTlHblk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Ambito](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1JtY2lIcEFISTlobzZxRG5aZURHdUFPREFpSm9yU0JhMS1tSnJFanR0Q2RsbFMzR2c4MjVQVnhHWmJsQnNJMjkxZG4xdVc4OUhNdDE0Q3E2QmpENHFtNF8zcThmakdmdVQ4dXlMMFBzRkpST2w3dDByVEgzMTRyaVU4a2pubjIxekpUa01VSE9vMU1CVHJxMkxnMEt1MXZOa3l3M0tXSDhXajI3V2dmd0NEWDRVUTc2SFBXV25adHpCaV9GWGtINFQ3SDdacUZnS0ZZdGNOM2xqc1drV3N0Z1ZXQS1mNDdlRC1Td2NsTTdVdjjSAfgBQVVfeXFMTngtWkV5cGJ4YmlJUjlveG9rcTF1bnd6cEpVWXJJVklNSTVua2p5RDI4RHZXM1R6SHd1RF8yQy1SbHVOVnhKZGFYLUZsbEtDVk9oYzNFUC13WU1saUVZcmlaaVRLVVQwajM0UW4tNHl1cEUyYm53Y29wSGM0Z1FFd3drZHNuclcxNlA3MUVHMGNsXzFXMGpEZjJORTNIZ0dfdUhUSnlwQUR6dERQNTdEa1cwYmVMNWtYM2ptUm9SbjBxczhmYVBVWTNaVjg0cTlOdkM4ZEs3d3loaDRtMExpX3U2azlZbjREN2VzS1ZVUWQ2LTV6VTlHblk?oc=5)
-
----
-
-### [¿Un peine contra la calvicie?: científicos afirman haber creado uno que recupera el 97,85 % del cabello](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS0ZyMDF0c194UWNMeVlqdHlUMlJaQTB2d0hqclR5aURhU3JmRF83U3dNZkN6My15Zlk2QWxheHREdDI5R01HN01HQWNjOHc3X2NWSUFhd3pjYzF0QnJPU3BSNF9GOVFjd24xY0VIakJad1dwRG5HNC1hZGZ3cVR1cnRCOTNIMWJlS0pYUWo4Qk9RSzNtWGdiWmNxRGNXd0VvenVkVDFaeEQ2YmlaRV85VmlSaDU2SmdrZm1LdnJZZThSS0tEcDAtVk9sUFViRzN1X1o5a2piMlpLaEtOcFpIQdIBgAJBVV95cUxNeXNCMXdpSGVyNXRZblZ0SFJWZEp5VFB2NDhqRXF5MkdmNy1kRFZrVkg0U1BqQVZsMnFxWk1OZ1FQNk55WEZqTnAzZVRCZWlJVGdXOE9vMEZQdEo4LXY1NkY2U0dTcWlwZ2xrZm1WNlRmNTFGY05IcE1qWlNfamZsMU9wSHZtZmNFbWtFOF84ZzBjWF93bUZEcmk1dXV1V19jNG9fWVpMUjNTV1Zid3YxWk5od2xudHRVazVvTGdQODlldzZ0MHY4UThueHRxa1NQbDlGeEVaMF9TMS1obHA4WjZsanM3UUE4S0ZQZDV0dFBVMU9LbDhkLUx3SnU5bDM2?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L2)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
----
-
-### [¿Menos cabello tras los 50? Qué es la alopecia, por qué ocurre y trucos para disimularla - Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWVhcFRKanA1VWtULTVXczdTU1F3ekxScl9QLUFpWmdXSXIwN3FmTVdtelhfVWhoTkZDTnBOR01FZy00M1Mxc3FuTU9kZlJ4UWNBMzRyUHZwdl8wdUw2WWV2VXBrclctX2dra2NEWVdzTHYyNlpDVmNPaWxCWUJ0RmVvS1B4Q1VRZVdxYTlDaG1Cak1RYWZmT05fUHRQTndrR0d0VTNSaGZycmRwYzBvNWxMUU1kYlNWbUE2d0tFUTlMcFdKdTVmVjBhVF9sbUdMTVE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWVhcFRKanA1VWtULTVXczdTU1F3ekxScl9QLUFpWmdXSXIwN3FmTVdtelhfVWhoTkZDTnBOR01FZy00M1Mxc3FuTU9kZlJ4UWNBMzRyUHZwdl8wdUw2WWV2VXBrclctX2dra2NEWVdzTHYyNlpDVmNPaWxCWUJ0RmVvS1B4Q1VRZVdxYTlDaG1Cak1RYWZmT05fUHRQTndrR0d0VTNSaGZycmRwYzBvNWxMUU1kYlNWbUE2d0tFUTlMcFdKdTVmVjBhVF9sbUdMTVE?oc=5)
 
 ---
 

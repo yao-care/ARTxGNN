@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Amantadina con las �
 
 ## Noticias relacionadas (50)
 
+### [Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
+
+---
+
 ### ["Un año de lucha": La CGT defendió el plan de acción contra Milei y ratificó el paro de cuatro horas - Mundo Gremial](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRG90eTg3UlZpam54ZUUxby1YakhqTGppTlJPaDZ4ZXZ0X3Fva2VoSEs2TjdXRHliOWUyUklGNk5lZ2ZHSkdhbjR4R25iQzRtN0lSQXc4M3JYOGdheU9XYklOeVE4Y1JNN1NZZS1MSlM3M1FPeFhvQ3c1UTc5S19jLV94UVBHTENJNzh1RTNKUWtRaV9zbTZkVGNRSmN2SUptd3dRNzRjeUN1TG1vY3hiTnFxc1N2Q2ZkMEZYSS1Rd3g?oc=5)
 
 2026-12-16 <span class="news-indication-tag">PLAN</span>
@@ -525,16 +535,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMUV0RXVtc
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMimAJBVV95cUxQSHNDNVcyLXMySzFRdGxWMEplWWZocFNuaHdjU1FmVXBIS1lZN3FFMXV5ZWwta1UxTGh2Z1kzN0RZcC13Uk9zV2RSUGZET1NjZGJ0VXpNNjFTRDVHeTI2d2xUZE1YOTlfS3hwUGN2ZnhhVmwzNldWZjEzem1ONXEyOUdud1F1LUxTSENoVWxqOFQ3QWlCVWVyd1o3TVVGSmozNzJuUzRlRTViM3JiV2lndW5uWGtRS0l5N3FMVGZ4cVNhYlc1SURIanUyMGZfX0VuY29pbFIyWlFhdU5mS21TV3c2eGpVeWt5QXVrTkRUcWRxWVNvcXFCOFVsMHB0NlQ0ckVzTXZtLXZvQmRGYnVYZDVQTXJkMmdP0gGzAkFVX3lxTFA2SnZHOUdqbE0wc1NoNFdSd0JFbWJhWUtqR1dEX0g2NHBQTnluNi1pX0VTaXpkM2NBSUlhUDExZzdzSGd3QmtnVDBBTUpYX215TjBjLU43MTJnVkxRZmNZMmlydFNDXzdyM1dfOUltRlZ4UDYwUUkwem05bWRFbzBHaHFLSGZ4UFFZWm5OR1V6NEtLZWJaMGpQNlBLcTgzbFhqQTNrVERKTWlxLWE3NHpvM3JRUEROSVV0N05sa0hCTm9IaWxsMFZ0dU9IZHotYm13dXZkaDF5ci1PdFN2MzVVM2JVRHFmbHRSQWtCVUdzdXZMbmNiN1VFUm1iVU8zWTZSem9UNXJXbkRSZC10OFh6U2FYUFQ1cXhUYWpkMkdvRmJUODdWdzZnU2N1dHNqbTAzT3c?oc=5)
-
----
-
-### [Cómo avanza el plan de contingencia ambiental de PECOM en Comodoro Rivadavia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU1HNkVKenk2eHFKTllGTnVPMnNZSW1WUHV5UFhxekpfanlncF9fSm56RXNBc2dSdHdxUUdMcXl4R3c0VUd1cUEzOGdhaXVMWjN1NU5qeHg0Z0RqRV9yRHJwX3V2QnRGdzVRWkJSVXNIZ2txVHZwWXNuNkhmR0xVVHlYNjVReUcwRGhNRURrTnY1Mm1BU0JMYTlUTW5lM0lCYlkwNw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [eolomedia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU1HNkVKenk2eHFKTllGTnVPMnNZSW1WUHV5UFhxekpfanlncF9fSm56RXNBc2dSdHdxUUdMcXl4R3c0VUd1cUEzOGdhaXVMWjN1NU5qeHg0Z0RqRV9yRHJwX3V2QnRGdzVRWkJSVXNIZ2txVHZwWXNuNkhmR0xVVHlYNjVReUcwRGhNRURrTnY1Mm1BU0JMYTlUTW5lM0lCYlkwNw?oc=5)
 
 ---
 

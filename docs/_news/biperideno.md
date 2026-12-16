@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
+
+---
+
 ### ["Un año de lucha": La CGT defendió el plan de acción contra Milei y ratificó el paro de cuatro horas - Mundo Gremial](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRG90eTg3UlZpam54ZUUxby1YakhqTGppTlJPaDZ4ZXZ0X3Fva2VoSEs2TjdXRHliOWUyUklGNk5lZ2ZHSkdhbjR4R25iQzRtN0lSQXc4M3JYOGdheU9XYklOeVE4Y1JNN1NZZS1MSlM3M1FPeFhvQ3c1UTc5S19jLV94UVBHTENJNzh1RTNKUWtRaV9zbTZkVGNRSmN2SUptd3dRNzRjeUN1TG1vY3hiTnFxc1N2Q2ZkMEZYSS1Rd3g?oc=5)
 
 2026-12-16 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [OAS - Organization of American States](https://news.google.com/rss/arti
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Neuquen Informa](https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDJTcGFiXzBxaF9zLTlfU0x5QXpKRmxUeXpkWFFJcndUV0FrTjJZV2Z2VFdWc0FXSzZPVjFoUG1jXzJYTU52VjBkUWpzU1MwOFVaXzFOaG1sWXNJV3RXZjNaWjljWThzdDA2b1hxUnUzdFVHVmRkR29OUGUyNU4xTDhTeHJBM2x3OHBiUEtkSlZxUDZPankwRDFaT0J1RGcwcTFkZUlwU1R6MkVLOWN1R3dwTW9Vd1l6SHlSTlNvb9IBxAFBVV95cUxOcHdhQ3o3RFl5VTBvM3JVTmtvNTBEd2dMSDBqNmpUWlR1c2pOblpaTThxeUhtWlpmcEhqWjJSTmxzV2FPd0dPSC1ZOU1VS3JBS1JJT3FYWGNXcjBId1FiRGdTb0VIdFJKYVRVSkt0UlozcWhhQno4NTlKM2VaNE9jeTlDT2dsVWQ4Mi1scUpJaGhMc1NUVDdaemtXUnZLbnNpaXlkQUVrNkZheF9lcEZ3clM2NXB4WkJ2Z1dTdUtRWlpjNkN1?oc=5)
-
----
-
-### [Legisladores de EE.UU. se oponen al plan que refuerza cooperación con Israel, según medios](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYTBhSHRpRHUyWDhCNnBuYVVXZVlPVWJBLXp1ZGZOTkFBS1c2MjBmZV9uamxsSUtzSm1EZFZQd0J6WElSVkkwZTVyUk1tTC1GalpJSFVvd1JzWjlVcm03NjU4cGFCbno0ZktjTnZzSnhDcEstU2R0S2lJZVpJSzVfdGdncmhJMWNYTkkySngxdURORmdidDE0WnN0TkR6U1UtcmlBUDZUSHo1WkFELU9JNHFVR2JXR25sbWhKeFpjcTlNTkp6Nmp6SnVZOV8zd0hiVWh0bzE3czFUSGFQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYTBhSHRpRHUyWDhCNnBuYVVXZVlPVWJBLXp1ZGZOTkFBS1c2MjBmZV9uamxsSUtzSm1EZFZQd0J6WElSVkkwZTVyUk1tTC1GalpJSFVvd1JzWjlVcm03NjU4cGFCbno0ZktjTnZzSnhDcEstU2R0S2lJZVpJSzVfdGdncmhJMWNYTkkySngxdURORmdidDE0WnN0TkR6U1UtcmlBUDZUSHo1WkFELU9JNHFVR2JXR25sbWhKeFpjcTlNTkp6Nmp6SnVZOV8zd0hiVWh0bzE3czFUSGFQ?oc=5)
 
 ---
 

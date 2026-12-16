@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <li class="indication-matched">anxiety<span class="indication-tag">📰 ansiedad</span></li>
 <li class="indication-matched">anxiety disorder<span class="indication-tag">📰 trastorno de ansiedad</span></li>
 <li>alcohol withdrawal delirium</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agorafobia</span></li>
 <li>tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy)</li>
 <li>atrophoderma vermiculata</li>
 </ul></li>
@@ -41,6 +41,72 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [🔴🔵 ¡La Navidad también puede generar ansiedad! 🎄
+
+Este miércoles 16 de diciembre en Dr. Stream, acompaña a tus doctores de confianza para conversar sobre cómo manejar la ansiedad durante la Navidad. 🎁
+
+Conéctate desde las 5:00 p. m. por el canal de YouTube de Exitosa Noticias. 🎥
+
+#DRStream #ExitosaNoticias  #Navidad #Salud](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRWNGM0RUdEZfMGpWN0FMakhrMFloS3VQaHNzTkJvaHdFb3NTcjlFTkJrWmhUVG9mclRBeU1aUXFOWldYX2NoVXNhVHJYRUJpbjVac2twODBwbmM5NGZ6LXR5TUNBbFRHMzVDbDdsODZjSzBVc2VtNkRWdXpwbkFiY296UmVveURTQ2F0ZnJ6RFU3QU9HeEo2NU1WdGJwT2JwcUs3cjNTV2dqX0R6QTUtMWJsYjdqLXptZ1lBRnQ0cGlYWlJSYlRIU210N1FWMjJyTWZleUgxUTNBeDRrRnpYUl9JVzUzN1ZHM1hVLQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRWNGM0RUdEZfMGpWN0FMakhrMFloS3VQaHNzTkJvaHdFb3NTcjlFTkJrWmhUVG9mclRBeU1aUXFOWldYX2NoVXNhVHJYRUJpbjVac2twODBwbmM5NGZ6LXR5TUNBbFRHMzVDbDdsODZjSzBVc2VtNkRWdXpwbkFiY296UmVveURTQ2F0ZnJ6RFU3QU9HeEo2NU1WdGJwT2JwcUs3cjNTV2dqX0R6QTUtMWJsYjdqLXptZ1lBRnQ0cGlYWlJSYlRIU210N1FWMjJyTWZleUgxUTNBeDRrRnpYUl9JVzUzN1ZHM1hVLQ?oc=5)
+
+---
+
+### [El consumo de antidepresivos sube un 53% desde 2010: estas son las propuestas de la Justicia de Aragón contra la ansiedad - El Periódico de Aragón](https://news.google.com/rss/articles/CBMipwFBVV95cUxOLTAzTGR2S1ZsYjA4b0dRMjYxRFdYbnpKQXVNRlhobDJPVjk1RGdNY2JVM01Ual9XVUNBREJjalF2VWx5ajNWTUg0aGFvdHpISjNOakxNNGhrUEpwVzRHUEF6S01LMXZ0eW4ySTNGZGE5RWEyc1Ywbk1sbS1kZXlpbEd5eGZfeHY0UEdKcDMwS2xfMVhLa0VpZjlpUDNxMGFYR210WWZRa9IBrAFBVV95cUxQSXJwWXRfNlhreXhmbFZMREZMVHJHTnkxVnRqa1g2d0FWWHU4N3pXWHBRemN3REU3Y2ZCNUlpcEJ6bDg0VEhpUUxXZGJscGp2UGJySnFUMU1aa25lU0JHeWxVTHNteGxTTTR0WEg0bFo2eTkzbmI0R0tmQVJFSmVyYk5icUI4X3lrNHBoVVBkSFk3VTZQWWhUQ1lZQTBLSmNyMHlGUlRnR1BNSWt1?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Periódico de Aragón](https://news.google.com/rss/articles/CBMipwFBVV95cUxOLTAzTGR2S1ZsYjA4b0dRMjYxRFdYbnpKQXVNRlhobDJPVjk1RGdNY2JVM01Ual9XVUNBREJjalF2VWx5ajNWTUg0aGFvdHpISjNOakxNNGhrUEpwVzRHUEF6S01LMXZ0eW4ySTNGZGE5RWEyc1Ywbk1sbS1kZXlpbEd5eGZfeHY0UEdKcDMwS2xfMVhLa0VpZjlpUDNxMGFYR210WWZRa9IBrAFBVV95cUxQSXJwWXRfNlhreXhmbFZMREZMVHJHTnkxVnRqa1g2d0FWWHU4N3pXWHBRemN3REU3Y2ZCNUlpcEJ6bDg0VEhpUUxXZGJscGp2UGJySnFUMU1aa25lU0JHeWxVTHNteGxTTTR0WEg0bFo2eTkzbmI0R0tmQVJFSmVyYk5icUI4X3lrNHBoVVBkSFk3VTZQWWhUQ1lZQTBLSmNyMHlGUlRnR1BNSWt1?oc=5)
+
+---
+
+### [La ansiedad o la depresión han estado presentes en la mitad de los hogares de Aragón: estos son los detalles del informe del Justicia de Aragón - El Periódico de Aragón](https://news.google.com/rss/articles/CBMipgFBVV95cUxQclNaUUFoYXZjS1NVdGlWWWZ5RzJlRllYMUdfM2V5Ym94Q2hpU0lyZncydEtuZFRpXzFGMXE4N1E2b2wxd0JTWHVTb0JGaS1UaHpMV2d6WnQwMHNTNm1ZRVF2VDA1TVhjMWhMdVhGc3hWZW9WWkw1cGJNXzNDN0t3VlNUTkNpMEVBWGVfeW1MT29TYWI2Q01wSUtfSEhTUEliU2NsUkRB0gGrAUFVX3lxTE1YSXpCcF9FWnZ3dEtpSjBYTS1kSjZ3d2pmTWVBcGQwV0tqX1JIZjI3bHlyQWIyUWhLU1prcDRma05PNDlRd3pLNEY2NXh5a1FJQ2tMUzZpek0xQTNVc3Y3TUVGQ0lDWTVWakNCVDRBZy02V2RnQUtnbzhFTjF6bU5FTERhem1KdmJXSGJOUTNUbV9vMTRHRmFTVlJVVFNHYllyOTVfeWRrQ1RLMA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Periódico de Aragón](https://news.google.com/rss/articles/CBMipgFBVV95cUxQclNaUUFoYXZjS1NVdGlWWWZ5RzJlRllYMUdfM2V5Ym94Q2hpU0lyZncydEtuZFRpXzFGMXE4N1E2b2wxd0JTWHVTb0JGaS1UaHpMV2d6WnQwMHNTNm1ZRVF2VDA1TVhjMWhMdVhGc3hWZW9WWkw1cGJNXzNDN0t3VlNUTkNpMEVBWGVfeW1MT29TYWI2Q01wSUtfSEhTUEliU2NsUkRB0gGrAUFVX3lxTE1YSXpCcF9FWnZ3dEtpSjBYTS1kSjZ3d2pmTWVBcGQwV0tqX1JIZjI3bHlyQWIyUWhLU1prcDRma05PNDlRd3pLNEY2NXh5a1FJQ2tMUzZpek0xQTNVc3Y3TUVGQ0lDWTVWakNCVDRBZy02V2RnQUtnbzhFTjF6bU5FTERhem1KdmJXSGJOUTNUbV9vMTRHRmFTVlJVVFNHYllyOTVfeWRrQ1RLMA?oc=5)
+
+---
+
+### [Autoestima y ansiedad: Luis Gratch explica por qué todos tenemos una cuota de narcisismo y cómo reducirla puede cambiar la vida](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
+
+---
+
+### [Alberto Cormillot advirtió sobre los riesgos de los relojes inteligentes: pueden generar ansiedad y obsesión por la salud - Radio Mitre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFQyYm42d1c2UWR5LVNzR2VVZ01hbmRQZldBaWM5YzZtNXhJRVRVc1ZRekNuWDQzQkROX1pQb3NCV2pad1VtbThQam9LZEVxSmg4SVBOZGZ6TkhoaE9VNmZBcUtsSDdXT3NtMFJBRkx2NmF0VER6TGRHUUJXT0g0SU5oeE1jVFdVNTZSNGRQTmFyb052NEtjWW8ydlB5Z1dxUkwxMzdyUl9nZ1lZNks5dWZQYUU1MmhaS0ZpVGRTbXdUREtXMHNnZ05pOENuOUVXQ3hjdFdMdXRIQnJ6VFFVX1Q1WXdnNU5ETFRBZFVQYVpfcFZoZVZ2SU1HREtTYmNtVmhZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFQyYm42d1c2UWR5LVNzR2VVZ01hbmRQZldBaWM5YzZtNXhJRVRVc1ZRekNuWDQzQkROX1pQb3NCV2pad1VtbThQam9LZEVxSmg4SVBOZGZ6TkhoaE9VNmZBcUtsSDdXT3NtMFJBRkx2NmF0VER6TGRHUUJXT0g0SU5oeE1jVFdVNTZSNGRQTmFyb052NEtjWW8ydlB5Z1dxUkwxMzdyUl9nZ1lZNks5dWZQYUU1MmhaS0ZpVGRTbXdUREtXMHNnZ05pOENuOUVXQ3hjdFdMdXRIQnJ6VFFVX1Q1WXdnNU5ETFRBZFVQYVpfcFZoZVZ2SU1HREtTYmNtVmhZ?oc=5)
+
+---
+
+### [La ansiedad por la inteligencia artificial pasa del temor por el empleo al existencial](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESnBHa2FabUxwRDJZTno2V3RPbGh1RHFEdjRNRG1KQ0Z2cWtReHVrZlBvdXhJTTF1TTAyX011Z0NwSUtGdy1LU1lQOVBnOS1mcHFLb283WVNOV1A5cFVkcW9lVFpJNk5nQ3dtaDFjMWEwaWpQVW9z?oc=5)
+
+---
 
 ### [Cómo evitar las crisis de migraña durante las fiestas navideñas - La Razón](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUNJa1BXSVpmXzJmWlF4NWlPbG5nbERiblB0clJKSzNNZTFwRjNrSnplSDBUbEIwVlJQSGVpMG1NRWM3Q2R5T2p0YkdtbzI1d3dieFJmNmFCYzQ3UDd5Y1FVVjJEelNNUUREXzVaR2U2RGhhZFp3QnBOaEx4eHFWY1h6MERUMWwycDA2bWg3NDFXeEZwWEZTWUJXT0lDQmplSkVDS3dxRzZKcTlvaNIBxAFBVV95cUxPV25EMDJDVy1mbFhIa29tS01aTWN5cm4xZG1xamxaaU9lUWlQakYySUYyd0VkS0h1QXQtbVl3TW5MYWxBbVI2T1RiYXhhaXFkRWpRNVVaSDg1a1c5c1hiYVpQUUM2ZTdIMk9kc1EwQ0JKNWFlRzNmbTU1dXo0VDJ4YlVpTVpUMXJfLUNVTkRyZF9PMUtWckwxYW55cmp1MFBOZkxscDJHcjZObjl0cXJfdnRwbU81WlpicVYyNmppSE9fSDZk?oc=5)
 
@@ -69,6 +135,16 @@ Fuente: [Memo.com.ar](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXb
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclk1VE1WTS1nUlZsVFJOWVNabUhQOTM5eVJoWXJEbnhULWpmZUlmb2t5YXpuWHRvNUJzTU9sNG0wVWpzTC1Bc1ppWnFvbXVQcTJpY3VsNEdXZjVmTmdxdnlzTDJvR3VyaDNnd2drLU5oVGRoeTdiQ2haempFaXByQTZJMFdfLU5EVGlLZDE1VXNpMUs4US1jYmtIRkw2TGE4SjJOLUp2dmk4QzhJTndMLXNvck13Y1ZD0gGyAUFVX3lxTE9mcWdzXzlVWDdMUC13aW5abE1GQUVxeTdTWllNVGdzV3htLUhKUmpGS3lqWlFUc3FhVmJMa0ppUVhxTGkxZW8wbWRQWXVmcmZfWXZRNF9oLU5ObzV5Znl0V1dzWFhqSVY2TkJ0VlZ4Z28tLVFmSkFRZXJzOXBtSlpJa3dad05EVVVOMjhtdzZFUXROckFlbS1QN3IwN3ZEb0pmR1ptSjdiYXNWLXpLYmFDWFE?oc=5)
+
+---
+
+### [Cornejo y la agorafobia de los gobernadores poderosos - Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">agorafobia</span>
+
+<span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
 
 ---
 
@@ -469,77 +545,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLTZVM3NXb
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [El Mostrador](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenNUeklDbVFldXByVnV2WTVvY2RmYWpLSUg2cVpHV0hEc3p3OEpaRDhRN3prODA4SktCSGdQZVVRRm1OZzFFbTM4SkNhdFhmMlpkUVNObEpBVjl5N3hLa09jaVNiU0htVlZoT1NqTG5RQ1NKRXdCRUp1U3Q3UkVDUDF0Uzd3ZWlaX01yQlRIVFhVWDlWT2tPWHhzQnV5cE5fVVpjV0ZlekJPbE80Q2ZMOG0tWHJ5TGJ3OXZta09mVFlZNUliZFdfeGR5Wm8?oc=5)
-
----
-
-### [Conrado Estol explicó cuándo la ansiedad puede convertirse en una señal de alerta - La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkgxR2NpcUwyWERIY2ZVeGktbGtiV2ZVbHEteF90aGttRGJBaDJtOERxT21tUi1qLWlvcHVpTXVPdlBEZldVdjNXdDNSOGZpTkswV1pmcDF6c3JtRHBDRVNWNW5ZclFzYzVoalZ3VWNsRExtS2hIMnJRak4wX1dRYW5zTnp4WDBzTTF2emJQQmtaUlBuVkhKc3B0eWJWZlBzeno5XzRDYWkxRUtpbmd0M01oQV9Edm5RZmpVQ3o2X1pUNVRFSldSTHlMZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkgxR2NpcUwyWERIY2ZVeGktbGtiV2ZVbHEteF90aGttRGJBaDJtOERxT21tUi1qLWlvcHVpTXVPdlBEZldVdjNXdDNSOGZpTkswV1pmcDF6c3JtRHBDRVNWNW5ZclFzYzVoalZ3VWNsRExtS2hIMnJRak4wX1dRYW5zTnp4WDBzTTF2emJQQmtaUlBuVkhKc3B0eWJWZlBzeno5XzRDYWkxRUtpbmd0M01oQV9Edm5RZmpVQ3o2X1pUNVRFSldSTHlMZw?oc=5)
-
----
-
-### [Endurecimiento de medidas migratorias dispara ansiedad, pero 'círculos de sanación' ofrecen refugio en El Barrio - City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [City Limits](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUy13R0NrTlJsYW1vclhXa0NLWFl3ZzBBWk1qeVBLRzlxSGtrSXFDMmlGaWd1MGNOaFFhYUlqaFBRd21ySWNzYlBXNGlVZ3RmN2x6TDdwalJDTWNZMzNsS2ZWM0c0X0pZVEgzdV9oYmxrdDg0S1BrZHUwOFpveUFDSkNtWlcwZHFZT1pUUm9rYUx4Zi03d09qNkg0ME5YQ0xlUzRXNkdnZkhKZl8ybFNOYUJUX2JyMzNTb2RRUTUyV1BIRnhUVmQwM095YVVRUQ?oc=5)
-
----
-
-### [Alliana anticipa más cambios en el gabinete y dispara la ansiedad de los ministros - La Política Online](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT0FYZlZvN2hXSmtRTnVEeXJZaWZpQVUxTnl2ZWt4LWNqZWhUR0dCS3pEMGdPMlJlWEY5YWVxZFlUUTJlcU5aVnl4elhENFhtdVdscHVYT3l0WFVUbVVGbUZlVmRPVU05WHljZXU1VkduRm5qUlJMV2syblVMZ0hkTzdfWmJfazc4SldpV0NCRFVJWHBVZFB2eVdVTnRDRGpValI5NnBYWlQ1U3c3X0lBbTJYal9XamVWUUs1N2pNRXNFZ3VZUEJlWWhrSFNmRWNYVldB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [La Política Online](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT0FYZlZvN2hXSmtRTnVEeXJZaWZpQVUxTnl2ZWt4LWNqZWhUR0dCS3pEMGdPMlJlWEY5YWVxZFlUUTJlcU5aVnl4elhENFhtdVdscHVYT3l0WFVUbVVGbUZlVmRPVU05WHljZXU1VkduRm5qUlJMV2syblVMZ0hkTzdfWmJfazc4SldpV0NCRFVJWHBVZFB2eVdVTnRDRGpValI5NnBYWlQ1U3c3X0lBbTJYal9XamVWUUs1N2pNRXNFZ3VZUEJlWWhrSFNmRWNYVldB?oc=5)
-
----
-
-### [Consuegra acoge una conferencia sobre ansiedad y manejo del estrés - Ayuntamiento de Consuegra](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3RGZHR6eExyYUhNRjl4dGt3WGdWZEdkdlB3NUtzajBhc2pQdzd1cjMxbEpCUkRRSHVOM1Z4emN1aHY2SGgxcWZBSXU0LWNKRWVrZGNubHRUMUtsYWVFVGdZX1E4cTA2RnMwVEhFSU5ubmRmTVJZN29uRFdyRUNUeVV0OF83cGFZUnRHekdBTWVabEJjVWlv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Ayuntamiento de Consuegra](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3RGZHR6eExyYUhNRjl4dGt3WGdWZEdkdlB3NUtzajBhc2pQdzd1cjMxbEpCUkRRSHVOM1Z4emN1aHY2SGgxcWZBSXU0LWNKRWVrZGNubHRUMUtsYWVFVGdZX1E4cTA2RnMwVEhFSU5ubmRmTVJZN29uRFdyRUNUeVV0OF83cGFZUnRHekdBTWVabEJjVWlv?oc=5)
-
----
-
-### [Migraña en Colombia tuvo 5 veces más atendidos en contributivo](https://news.google.com/rss/articles/CBMie0FVX3lxTE9zcXU4YXhMdEY2bXJJeDM5M2dNQTFSR3RHYjJNTllDTzZjUTgtbzJxMUZjOVVJaFV0MjZIeUlWa0NUaVNvMmpLUE1mbzM4OGdSaHYxYVJsckllX1JqSEpzNWxURXVaVHBwRkdYYmROYm1nbFItSG5UWDJwOA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE9zcXU4YXhMdEY2bXJJeDM5M2dNQTFSR3RHYjJNTllDTzZjUTgtbzJxMUZjOVVJaFV0MjZIeUlWa0NUaVNvMmpLUE1mbzM4OGdSaHYxYVJsckllX1JqSEpzNWxURXVaVHBwRkdYYmROYm1nbFItSG5UWDJwOA?oc=5)
-
----
-
-### [Ansiedad y estrés laboral dominan las consultas psicológicas; jóvenes buscan apoyo en la IA - Portal Liberación](https://news.google.com/rss/articles/CBMivgFBVV95cUxObTNFbVJyR1I4djBRWnhhNGZoazVxTGVNcUpvMW5ycGNZVlNvdlB4azVhMndVOXNwQ3FmUnRDT2JFWGxBZXJ4SzBYVmhzOW5Vdmo3VUFIclZfdnBqbjd0LThibXlZX2lteTdKOEJ2UHM3VFdVdEczTklBbmNfOW93a0dyNjFxaXJUNGU1YW5pclF5RERJT0JVM2c2WmlJSnhTa1ZRNHgyTHU1M0phYTNiSDdtNVhOMmpiU2tfdmFn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Portal Liberación](https://news.google.com/rss/articles/CBMivgFBVV95cUxObTNFbVJyR1I4djBRWnhhNGZoazVxTGVNcUpvMW5ycGNZVlNvdlB4azVhMndVOXNwQ3FmUnRDT2JFWGxBZXJ4SzBYVmhzOW5Vdmo3VUFIclZfdnBqbjd0LThibXlZX2lteTdKOEJ2UHM3VFdVdEczTklBbmNfOW93a0dyNjFxaXJUNGU1YW5pclF5RERJT0JVM2c2WmlJSnhTa1ZRNHgyTHU1M0phYTNiSDdtNVhOMmpiU2tfdmFn?oc=5)
-
----
-
-### [El entrenamiento con
-biorretroalimentación puede ayudar a aliviar la migraña episódica - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjRDRGdxSV9qSlhlTUFhbmRhSTQtWjFqQ3JUbEd0RERrUlRJVHd0eEJXeUU3S0xsRE12YWFoLXF6bkVfZjY3UVcxMzRIQnpwVmoxb1BTS1FCaUJtS2ZTUnBaN19JRFlxZUd2MVZzby1nVTFZdVp1OEhsQVBveEJlX0RZdmR1THU3Umowb2xoalJtbnF6UjB1NGVhdXNVR3NiRlFyS2NxakNrSnkwSExJX2otTk41VHNpLW9jN1FIMNIBugFBVV95cUxORVhtdGJjRFVTNi11UXNrSl9YVDRVdjB4bEYwNGpPbUpkWE9qSTdzdjItWDBRMEJCVl9YV0FPcXMzMmJrWkpiOXVIRWhqM3hnejVocldaci1LbndCREVjbjk0YW8tby10bzh5eU5LRi0yaXR4cHNiSGpmVlU2N1pmV3ZOcFBOa3prU1BNbkJhcVBYbUw2UFZQR25hOTBJZWZ6TnU1TjRBWFVrSnNTZXFTdjhkWWpzSjZ4ZVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjRDRGdxSV9qSlhlTUFhbmRhSTQtWjFqQ3JUbEd0RERrUlRJVHd0eEJXeUU3S0xsRE12YWFoLXF6bkVfZjY3UVcxMzRIQnpwVmoxb1BTS1FCaUJtS2ZTUnBaN19JRFlxZUd2MVZzby1nVTFZdVp1OEhsQVBveEJlX0RZdmR1THU3Umowb2xoalJtbnF6UjB1NGVhdXNVR3NiRlFyS2NxakNrSnkwSExJX2otTk41VHNpLW9jN1FIMNIBugFBVV95cUxORVhtdGJjRFVTNi11UXNrSl9YVDRVdjB4bEYwNGpPbUpkWE9qSTdzdjItWDBRMEJCVl9YV0FPcXMzMmJrWkpiOXVIRWhqM3hnejVocldaci1LbndCREVjbjk0YW8tby10bzh5eU5LRi0yaXR4cHNiSGpmVlU2N1pmV3ZOcFBOa3prU1BNbkJhcVBYbUw2UFZQR25hOTBJZWZ6TnU1TjRBWFVrSnNTZXFTdjhkWWpzSjZ4ZVE?oc=5)
 
 ---
 

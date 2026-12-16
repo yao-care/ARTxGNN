@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Minoxidil. 10 indicaciones predichas."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Minoxidil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Minoxidil?">
-<strong>Minoxidil</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Minoxidil</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Minoxidil con las ú
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Veradermics: biotech del minoxidil oral sube 635% en Bolsa - El Ecosistema Startup](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDAxRU5FQUVCUVZ0amQtOC1pYVE0ejR1Ri04UG5CZUxsT3E0TUNYYmxnVmdINXNDTTRXU2JqUTdQUGtrM1c2Wmlzejc1X280el82NEZWWnprS0w1RGxURHpvLTVqcTFfMGF0Z1pmaDByZXFYMW5QOHFxZlZPWi1aSzMtVFU3RjhGMVlBWDNNZE4?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
+
+Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDAxRU5FQUVCUVZ0amQtOC1pYVE0ejR1Ri04UG5CZUxsT3E0TUNYYmxnVmdINXNDTTRXU2JqUTdQUGtrM1c2Wmlzejc1X280el82NEZWWnprS0w1RGxURHpvLTVqcTFfMGF0Z1pmaDByZXFYMW5QOHFxZlZPWi1aSzMtVFU3RjhGMVlBWDNNZE4?oc=5)
+
+---
 
 ### [ALG-801 de AliveGen es designado medicamento huérfano por la Comisión Europea para la hipertensión arterial pulmonar - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oOHh6Q1B1bHI2YnFNTWJ0WTQzNDBXT0dIZVo2dGtHTXFCazFya3JrMXVUSHIzaThBLTdEaElhSGRiRUxWN1RmLWVhVnU5WF85dlFHUEhfT1pCQlVrS3MyWGdqMDZQRTQ?oc=5)
 

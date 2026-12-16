@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thioridazine?">
-<strong>Thioridazine</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
+<strong>Thioridazine</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 <p><a href="{{ '/drugs/thioridazine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
 
 ### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
 
@@ -101,6 +101,26 @@ Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMirwFBVV95cUxPckU4
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbkxmRGlEMDg3MXVDbDVfN0E1bzhFcndEaVAzY3pSR1hocTNfSjBVMWhLc0VqbWJIQTJBOFdjbUQyMlVzRVFHbHV6LVZtYk1yYnliSjRsc1JRV3ItVWVIcmNsUEgtZWlGZm9yX3VKZFFSd0o2R0wwZ0wxU2VLbkRycm50NU5GbEExTU1tM1hLWXcyV09iNVZsek83ejVpck5uQk5qdVloZ29fYjVFTzhyeFdyVDBvT0o1cm9RRDdNbFNRbWlqVXA5c3JfMGZIalAzTWpjWGVGRXk0Yk93ekYzbTlmVU1iR2Fq0gHuAUFVX3lxTE93SVZzYlBkbVV2MlFWOU9FeUhoRkVUVEQ2NjI2aVVjWlQ4cWtwQnFEMlk0emdUNHNqYzZLN0t5b29DV2JPcTE5QjJYenFBT2tyMUxkbnJ0QVJpM2NyeGhIeDRlejg5V2VlV0g1WlVpSERfUzRNUnprU2VfTTZsOHd4cmk3Sjc3cHFUQ0VON0VXR2pYV1p3dnh4X3oyLWw1cXVzU2N0czN3MGlfYmRBQmRSU1Fzd0lvUkVZZGJ3VkVIZkF4QTQ5RmdSVnpSUzRJYlVCenNBMWowb1lRM2tYNTlvbTItRUVHcHhIM05XM3c?oc=5)
+
+---
+
+### [La bipolaridad que resta al Deportivo: rozaría Champions de haber sabido conservar sus ventajas - La Voz de Galicia](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolaridad</span>
+
+<span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5)
+
+---
+
+### [La bipolaridad de los payasos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolaridad</span>
+
+<span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5)
 
 ---
 
@@ -521,16 +541,6 @@ Fuente: [Página|12](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQU
 <span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0VLZ19Lc1ZGcTh5eGt6UmhQOVl5OEg0a0ltT0NGT0N6bFhIcm4zS3ZZV18tZmtuLWRMemNEQVBRelhqeUlvdGhkVzI1Zm5ZWWVZTlIxQTg2bXhaenNmU1ROTWQ1NTJPLTVPZW4xTjY1dk9pMW1QYndwaW9fQzkxU3RBUmR3d01CQmhLWEpPSXU0N1IwS1JQS2dYWko?oc=5)
-
----
-
-### [Tyson Fury clamó a Dios antes de los diagnósticos de esquizofrenia y bipolaridad](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">bipolaridad</span>
-
-<span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
-
-Fuente: [Movieguide](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
 
 ---
 
