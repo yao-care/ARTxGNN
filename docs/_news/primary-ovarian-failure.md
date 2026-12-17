@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre menopausia precoz (primary ovarian failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre menopausia precoz (primary ovarian failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre menopausia precoz (primary ovarian failure)?">
-<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «menopausia precoz» y
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [¿Cómo influye la menopausia precoz en el cerebro? Una nueva revisión apunta al papel clave del estrógeno](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN1g5aWJTa1htMWR0NWtQSGVBYmFhMkZDTTN6WnFSb2RtRVMyX2FmU2UzU2JwVHhDZnRxOXhKQjJ5MHI5MzVjLUp2c3BHVkhTUzdHRVh5VUtYUDR6SG1WdndDd2EwalhxdkhsMnNucG5mN3JMZWh2bmEweUc2aHg2ZktNSWhLSFV2d2NtUVNqWWNZVG9QZ1k1QTkxX3lpZ21kdDJ1cDJrQldpaWtaNS1MdU11QmI4RUIxTWtiSnFDTUtSeU42N09xb2FzZjZvZnhJUEdvU0k5Z2I?oc=5)
+
+2026-12-16
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN1g5aWJTa1htMWR0NWtQSGVBYmFhMkZDTTN6WnFSb2RtRVMyX2FmU2UzU2JwVHhDZnRxOXhKQjJ5MHI5MzVjLUp2c3BHVkhTUzdHRVh5VUtYUDR6SG1WdndDd2EwalhxdkhsMnNucG5mN3JMZWh2bmEweUc2aHg2ZktNSWhLSFV2d2NtUVNqWWNZVG9QZ1k1QTkxX3lpZ21kdDJ1cDJrQldpaWtaNS1MdU11QmI4RUIxTWtiSnFDTUtSeU42N09xb2FzZjZvZnhJUEdvU0k5Z2I?oc=5)
+
+---
 
 ### [Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNG4tdEhwREtWZUc2OGFwdy1tTUZSaGRNSGFRUjZSdGlVZ3dYMmlIWHE3ZkxaV1RpbFlEeGNkX2d4WVJzdFI3VW0tU010S0pyV25KYkJQckl1OTg1Q2xuRXNMSDBQQVV0S21yVnZzWm1XTG1Yd3NVVmFTelg1Z1JJcUs4a0RQR0hFYmhXNmNrM0RQS2VCdzJmNXBCeEtxRXM4VWd0X25EMlV1UjN5cng4NjQzMjJaZTlsYWozR25BVGhDTGM1NUpIeEd4MHB6WTdEOFEzVUJ6VFM4SnBxTGFzRmdHdjNyQzZpWDJLV21IY3JWVDFwQl9EbEVJLXI?oc=5)
 

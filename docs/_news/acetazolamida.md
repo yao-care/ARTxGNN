@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada](https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5)
+
+---
 
 ### [Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1VDN0gxSlNsU2Q4c3NzVDNGOWZuNFFFSjlHTWdpTDR5M01VQ3hXUmtBUHlTcUxwUEJQX0lLMnVmbldzQXJQcDNRRFN6NW9jSnlKY19vdWVtYldrNHRZUEZsVDBHa19XZEVpbWJoR0tWc3prejEyZmZZZTItR2hJYTA0bngzY2w4TVpYVmZmVnI3VHZEQnRJTXhRaElqdGNLY2FCUklPRDlZLVVyWllRSmxfUTdlV3Fqa0hXQnA4NXZMRlhmY3VwTXdnNi1uZ1BP?oc=5)
 

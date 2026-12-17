@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dolor de cabeza (headache disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dolor de cabeza (headache disorder). 10 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre dolor de cabeza (headache disorder). 11 noticias, 7 medicamentos relacionados."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre dolor de cabeza (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dolor de cabeza (headache disorder)?">
-<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>10 noticias</strong> y 7 medicamentos relacionados.
+<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>11 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Esta página reúne las últimas noticias de salud sobre «dolor de cabeza» y e
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+2026-12-16
+
+Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
 
 ### [“La migraña no se ve, pero discapacita”: las señales de alerta detrás de un dolor de cabeza que obliga a frenar](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkhJTWtmTWg2ZnRhUmhicTc5Zy14NzhvWVBXTWl2elNROE5WeXhVREZTSVVCVEVvT0NDbHVna0ZjV3p2d3UzekxhZDdILUZaLVUta01ZTm1tbEFWUFYtNDJkWHRVTll2eWJid1JycjFWT2FMZE9nYmR2MHRsN1k1RG5BTGZVTjROdEJPR3VJYTR4bFV0R1ZNS1JHRWVSZHA0REVKRDBscEZwS0Rhc2g3aXJLeVpRMU9kZFpJZHRYWHNnMWVpUC11dWYySFdOMnNDcU4wVUt0YkwtcnVLSEVNbGttZ9IB_gFBVV95cUxQLW1ZclZmc0hDZElUSElZVTlTMlgxWHFVelIyNFAzNjZHWFM4eTBTc01lYVROZXgwU0c3QkhhcWkwZmdmVThlMmkwbUxIcnJtU1lHakROV3RLOFFCSW9lZlFTaWlyQlRDcTVnYkE5cXoyMHNaTTRfeVdnTzVJdGZlczBPTlN3NUQ0cWlDWFo0eFpTQ1VrdUlkRkdIeDhHZjJfdzZFVnRBT1c3MFdoR2ZxTGxzYVpSQ2dsWDNkT3BjeEtocDdlVlpDaGZjbjBPcWhiRmdaa3lmYzhrRWtjcVpFZ0xVcmVJem5rQjVOb21PdmFJRGhtREdZelNvMVpXQQ?oc=5)
 
