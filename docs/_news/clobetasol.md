@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasol. 1 indicaciones predichas."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Clobetasol
@@ -34,6 +34,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Galleri: el nuevo test de sangre aprobado por la FDA que busca señales de decenas de tipos de cáncer con una sola muestra - Gaceta Médica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSi0yR3lCaWRZN21obmtySXVZXzl5dEpDbGpPdWtBTkkxY2lid1VhY1VVYzdwZnRCOXRfcEVMTDZ2bTFnbnhPd0YyQmJBZDFOa0pPMHhrdWJCN2NmX28xWFNYQ1IyUHJPcjFfVzJpTmo1YS1QZVR6Y2JjWldoQzlZd1M0Wm5zQnFrOXpoZnFoVHNKajRHUEZnYnRYMDFnRTdaaFBaVDRnNm1wV2s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSi0yR3lCaWRZN21obmtySXVZXzl5dEpDbGpPdWtBTkkxY2lid1VhY1VVYzdwZnRCOXRfcEVMTDZ2bTFnbnhPd0YyQmJBZDFOa0pPMHhrdWJCN2NmX28xWFNYQ1IyUHJPcjFfVzJpTmo1YS1QZVR6Y2JjWldoQzlZd1M0Wm5zQnFrOXpoZnFoVHNKajRHUEZnYnRYMDFnRTdaaFBaVDRnNm1wV2s?oc=5)
+
+---
 
 ### [Estados Unidos aprueba un test de sangre que permite detectar varios tipos de cáncer - La Voz de Galicia](https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXU0UERPNU9zbU1sNF9NZW9KOEk4cW15a3kxMXBJR2xsbnAwd09QX20wVmN5dGIycnZTZE41dzhlR1g5cGEyOEwtUUN4YXlodGZndTd1NUM3RXptQUYyMndoN2lMMTF0bnl6Q2NTWktPMWZjaGJLRm5qZnFiMUtHTVZUR0FRUGVGUlJrMUVPVklpVXVTSjRaYlV1bDcyN0tLWGktOGpmbUx3QlhRdjA4eU15cjc0WlV1SWFqZTc5cXNmMlp0NzNqR2xUZDRISU9Ka3B6WmYtZUctZ2tRUWdwVUJfNjIzNnFTSXNlMkpuNkNnaENGOUpUY2lYSzZTM1FaWW5yMkg1MNIBjAJBVV95cUxQN0psY21JLVR3NFZhV3dGZVpqdWxVQmhNMUp4LUxCYXlBTnNKOVFENkszaGdqNkFEakd2VlJWUjJUUVhINjRYQ0prOElDRUJBTnBpd25vOWhPenoydUJsNnczaXVzS1JHV3BYdHRyUmxDY3RSMlZnNTZvdmdKQlZNV0U2UWF1c1VmVl9JQlZXZXd0OWhERURVd3BSY0ZOdjJMTWlRS00tZk9EMEltLWlUdnZlTWhIOHpMU3lMMFo3dFA4Yzlfb3ROeXlHc2F5elpCWjZLQzA1b09VeF9ZVG1GVmFhMl95cGF1ejZORFRlSkhTd0JSb0QtSVc1OEhhV3RKZ1o1dGVkcUVLYWFY?oc=5)
 
@@ -522,16 +532,6 @@ Fuente: [El Litoral](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnlON3
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlFRQVFiTnlOVjM2QW0wUV94VHVQeDRxRERNZkNUVU1NTk9UeW1mT1VMWFgwYjE0Snp6TXItMGRoZGpwUV9YUEptMGdnWnNzeklGUHE0R3MzOFI1UTkzRF8zaWxLdDIwVmo4OGdzOFJhS0QyYTNtb0NjWkxmSEl2c1Vwb3UzYkJfc2cyeFE1SXRRZ0tlSmxXZGhaWmpRWlNKMXpGZzZDaU42QUJLUTJjZmFGNEtGdVI0T2VBejh6OUw2aUYzUVcyOUFGNHFleUpYWEg3UWdfazdnc2VFbWprSVBMMNIB6AFBVV95cUxPQUNMNGppTjd4eDc5WlhwN1BCU0VBRTNocFdnMzVRdXdmNHlHWERMRWxKTEFxZkJrSnMxWHN4dVdJemc1Q0tLRnEzX0o0TDNudjU2WFdMUXBYcldSRVZBN2Z4MFVBdjBpX2d2TXJMRDBpdDZUWkdlQWx4WFBuM19Nb2ZaRlVTVzA3dVg4bjNDQ1FTYmN3RUp5NjE5VG1VT0Y2TWFRalV5VV91R3QwWVhXZlBOSkVTRk5fbUdncmdVaEtjQmZyek1kb0x1RTA2Nnd0UW9STlRCZWhNdmttWU5zWFdEUEc5dHVo?oc=5)
-
----
-
-### [La voz de los pacientes, clave para transformar la atención oncológica - Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXFDbnY4TnUzNkcwdmxBUHNGclRBcWQ0Ulh1akp0ZG9MNy0xVDZXcXp3b0pjYmNwX09SSUpCYkl5WkFzQVNjakxmM1ZPQ3lya1V1MGxiWVRJaTZzX1NuTEt4QmVZMXpNa3hGSnFtSHJzN3pBNVVpbXVHRHg4c0RXcWV2eXdodXNuTHhuNDRhNA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXFDbnY4TnUzNkcwdmxBUHNGclRBcWQ0Ulh1akp0ZG9MNy0xVDZXcXp3b0pjYmNwX09SSUpCYkl5WkFzQVNjakxmM1ZPQ3lya1V1MGxiWVRJaTZzX1NuTEt4QmVZMXpNa3hGSnFtSHJzN3pBNVVpbXVHRHg4c0RXcWV2eXdodXNuTHhuNDRhNA?oc=5)
 
 ---
 

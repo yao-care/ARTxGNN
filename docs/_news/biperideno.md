@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Biperideno
@@ -61,6 +61,16 @@ Fuente: [Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rs
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Mundo Gremial](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRG90eTg3UlZpam54ZUUxby1YakhqTGppTlJPaDZ4ZXZ0X3Fva2VoSEs2TjdXRHliOWUyUklGNk5lZ2ZHSkdhbjR4R25iQzRtN0lSQXc4M3JYOGdheU9XYklOeVE4Y1JNN1NZZS1MSlM3M1FPeFhvQ3c1UTc5S19jLV94UVBHTENJNzh1RTNKUWtRaV9zbTZkVGNRSmN2SUptd3dRNzRjeUN1TG1vY3hiTnFxc1N2Q2ZkMEZYSS1Rd3g?oc=5)
+
+---
+
+### [Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [MinSalud](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcDFkQm1VT
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [OAS - Organization of American States](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHF5d2J6SGJpZ0RmNzZUdnlYNTZwTlZQLTlDQnJ4NDRtOVRtUkxGRzFxekl0a3FwZE12RTNtTmlWblJMeFdhTFZUM3c0cmMzTDBlbXlDRWtnZnhiaWhiaENabHJmdFVuQU5iMjZNbHp6aTVwZ2lMLWpTZ2hOMnZtekxqbDdOTm45NWhuTU10bTZkMDVxNVFkdVhoTkFFRTg?oc=5)
-
----
-
-### [Abre la inscripción a Plan FinEs para finalizar el Secundario - Neuquen Informa](https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDJTcGFiXzBxaF9zLTlfU0x5QXpKRmxUeXpkWFFJcndUV0FrTjJZV2Z2VFdWc0FXSzZPVjFoUG1jXzJYTU52VjBkUWpzU1MwOFVaXzFOaG1sWXNJV3RXZjNaWjljWThzdDA2b1hxUnUzdFVHVmRkR29OUGUyNU4xTDhTeHJBM2x3OHBiUEtkSlZxUDZPankwRDFaT0J1RGcwcTFkZUlwU1R6MkVLOWN1R3dwTW9Vd1l6SHlSTlNvb9IBxAFBVV95cUxOcHdhQ3o3RFl5VTBvM3JVTmtvNTBEd2dMSDBqNmpUWlR1c2pOblpaTThxeUhtWlpmcEhqWjJSTmxzV2FPd0dPSC1ZOU1VS3JBS1JJT3FYWGNXcjBId1FiRGdTb0VIdFJKYVRVSkt0UlozcWhhQno4NTlKM2VaNE9jeTlDT2dsVWQ4Mi1scUpJaGhMc1NUVDdaemtXUnZLbnNpaXlkQUVrNkZheF9lcEZ3clM2NXB4WkJ2Z1dTdUtRWlpjNkN1?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Neuquen Informa](https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDJTcGFiXzBxaF9zLTlfU0x5QXpKRmxUeXpkWFFJcndUV0FrTjJZV2Z2VFdWc0FXSzZPVjFoUG1jXzJYTU52VjBkUWpzU1MwOFVaXzFOaG1sWXNJV3RXZjNaWjljWThzdDA2b1hxUnUzdFVHVmRkR29OUGUyNU4xTDhTeHJBM2x3OHBiUEtkSlZxUDZPankwRDFaT0J1RGcwcTFkZUlwU1R6MkVLOWN1R3dwTW9Vd1l6SHlSTlNvb9IBxAFBVV95cUxOcHdhQ3o3RFl5VTBvM3JVTmtvNTBEd2dMSDBqNmpUWlR1c2pOblpaTThxeUhtWlpmcEhqWjJSTmxzV2FPd0dPSC1ZOU1VS3JBS1JJT3FYWGNXcjBId1FiRGdTb0VIdFJKYVRVSkt0UlozcWhhQno4NTlKM2VaNE9jeTlDT2dsVWQ4Mi1scUpJaGhMc1NUVDdaemtXUnZLbnNpaXlkQUVrNkZheF9lcEZ3clM2NXB4WkJ2Z1dTdUtRWlpjNkN1?oc=5)
 
 ---
 

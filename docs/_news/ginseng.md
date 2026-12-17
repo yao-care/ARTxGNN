@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ginseng. 10 indicaciones predichas."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Ginseng
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ginseng?">
-<strong>Ginseng</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Ginseng</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Ginseng con las últ
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Retinopatía diabética se asocia con más deterioro cognitivo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">retinopatía diabética</span>
+
+<span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
+
+---
 
 ### [Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
 
