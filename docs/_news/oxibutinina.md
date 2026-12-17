@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxibutinina. 3 indicaciones predichas."
 permalink: /news/oxibutinina/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Oxibutinina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxibutinina?">
-<strong>Oxibutinina</strong> tiene actualmente <strong>7 noticias</strong> y 3 indicaciones predichas.
+<strong>Oxibutinina</strong> tiene actualmente <strong>11 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Oxibutinina con las 
 <p><a href="{{ '/drugs/oxibutinina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (11)
+
+### [Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad - Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFFTMVVBb083cjZUdnFYT3djZURGQnFiUG9vbmp2OFpucHkwa2NWNVFlbnRnUk5WNXhpSFRIOHR1Zl9KVGdzOC12NmR4R3o2S3pXdVNZVjVMU0tlMFpDMzFtcV9feW1MX1ZvdkRzZjlxcm9pTWtoUFp1TlB4XzNHRlhKSlk2c2tfeXdKVVFRX1FxN1lLUmJ0a3NwMVFnQU0wM1lVUg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFFTMVVBb083cjZUdnFYT3djZURGQnFiUG9vbmp2OFpucHkwa2NWNVFlbnRnUk5WNXhpSFRIOHR1Zl9KVGdzOC12NmR4R3o2S3pXdVNZVjVMU0tlMFpDMzFtcV9feW1MX1ZvdkRzZjlxcm9pTWtoUFp1TlB4XzNHRlhKSlk2c2tfeXdKVVFRX1FxN1lLUmJ0a3NwMVFnQU0wM1lVUg?oc=5)
+
+---
 
 ### [Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5)
 
@@ -64,6 +74,36 @@ Fuente: [Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8
 <span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
 
 Fuente: [Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+---
+
+### [Kenny Avilés no tenía apendicitis: la operaron durante siete horas por una úlcera péptica perforada y pide más apoyo económico - Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
+
+---
+
+### [Kenny Avilés, de ‘La Granja VIP’, es hospitalizada de emergencia: ‘Tiene la úlcera péptica perforada’ - El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
+
+2026-12-12 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
+
+---
+
+### [Hospitalizan de emergencia a Kenny Avilés; fue operada por una úlcera péptica perforada - Tribuna de la Bahia](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlRWTVfY0ZPRkRtUHdjelpJdlhVcUktakYwYk5PME1iNV8wVi12OTVobTJqN2FvNTlWc0NpVURIOUtmVjJ1T281RWhWbHphczBGZHFENGxmRmJkb2hVSm1mWWdTbXpMR2pubHdiX1VlZ3dzRHVRR0ZZSjctSWhqamNhekYyLWlpYmpUTw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [Tribuna de la Bahia](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlRWTVfY0ZPRkRtUHdjelpJdlhVcUktakYwYk5PME1iNV8wVi12OTVobTJqN2FvNTlWc0NpVURIOUtmVjJ1T281RWhWbHphczBGZHFENGxmRmJkb2hVSm1mWWdTbXpMR2pubHdiX1VlZ3dzRHVRR0ZZSjctSWhqamNhekYyLWlpYmpUTw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketorolac?">
-<strong>Ketorolac</strong> tiene actualmente <strong>11 noticias</strong> y 3 indicaciones predichas.
+<strong>Ketorolac</strong> tiene actualmente <strong>13 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (13)
+
+### [EOT, la enfermedad que se confunde con una conjuntivitis y puede dejar secuelas irreversibles - El Mundo](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNjV2xmclJXU1ZhclNYajd0Wlp1V0x3TGItQUxGQW03MmNudUxuVzRWUElIMm5kSm1zYlJiTTltVTdnbGpsVFp3bVBMZnF5eEJDOGF2dndBc2FYQm1KcEpoTmpiMXhnVm9hQnF0MDJGSXJyMVEzX0XSAXxBVV95cUxQMjNKdHpkNktUNXNTYjlQQlRieUJaQmVja0xIcDYtaUdEMWQwcHBDd1BSelhTaWQySGFvSDYyUXRfVkNBbnd2d0N5RFpzYk11SGhwaTNmNEZDRmJNemxMclhNZ3B6ZU00aEMwMmo4VDA2X0JRMVZSRktlSWJo?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación original</span>
+
+Fuente: [El Mundo](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNjV2xmclJXU1ZhclNYajd0Wlp1V0x3TGItQUxGQW03MmNudUxuVzRWUElIMm5kSm1zYlJiTTltVTdnbGpsVFp3bVBMZnF5eEJDOGF2dndBc2FYQm1KcEpoTmpiMXhnVm9hQnF0MDJGSXJyMVEzX0XSAXxBVV95cUxQMjNKdHpkNktUNXNTYjlQQlRieUJaQmVja0xIcDYtaUdEMWQwcHBDd1BSelhTaWQySGFvSDYyUXRfVkNBbnd2d0N5RFpzYk11SGhwaTNmNEZDRmJNemxMclhNZ3B6ZU00aEMwMmo4VDA2X0JRMVZSRktlSWJo?oc=5)
+
+---
 
 ### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
 
@@ -44,6 +54,16 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
 
 Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
+### [El conductor que habría fingido una conjuntivitis tras recibir una bajada de línea: qué pasó en C5N - MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDNhVU1SRUNvbUlubTlFcXZnNEdGQzFzaU9NbG81WC1QRUJkUWxxRjBwZk91eVE2RW5yd0FDb2JaRW1CU3pnMjlKWllxcFlSRW5qRzJ4ZEdpS0JnZS1CSG4xZzlIT1lwX1JMQUltdnR0WnFRVnpFRVlMYkgwdUN4OWgzQlAxRUFYYnhmWDdHZGN6NFQxUGc2eEtUQ2psdU1HMjc3ZU5rQWNKWW5vUU1JTVktVmVoNmtOc084TGRVdWFDaE1XcWlsaTlVZEJVcTFkNUFyOV8zYmxUZTNERTFWb195dzB6LU9n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación original</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDNhVU1SRUNvbUlubTlFcXZnNEdGQzFzaU9NbG81WC1QRUJkUWxxRjBwZk91eVE2RW5yd0FDb2JaRW1CU3pnMjlKWllxcFlSRW5qRzJ4ZEdpS0JnZS1CSG4xZzlIT1lwX1JMQUltdnR0WnFRVnpFRVlMYkgwdUN4OWgzQlAxRUFYYnhmWDdHZGN6NFQxUGc2eEtUQ2psdU1HMjc3ZU5rQWNKWW5vUU1JTVktVmVoNmtOc084TGRVdWFDaE1XcWlsaTlVZEJVcTFkNUFyOV8zYmxUZTNERTFWb195dzB6LU9n?oc=5)
 
 ---
 

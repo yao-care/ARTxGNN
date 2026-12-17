@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ampicilina?">
-<strong>Ampicilina</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Ampicilina</strong> tiene actualmente <strong>3 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,34 @@ Esta página combina las indicaciones predichas por IA para Ampicilina con las �
 <li>gingivitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>bacterial arthritis</li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 Conjuntivitis</span></li>
 <li>pericoronitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ampicilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [EOT, la enfermedad que se confunde con una conjuntivitis y puede dejar secuelas irreversibles - El Mundo](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNjV2xmclJXU1ZhclNYajd0Wlp1V0x3TGItQUxGQW03MmNudUxuVzRWUElIMm5kSm1zYlJiTTltVTdnbGpsVFp3bVBMZnF5eEJDOGF2dndBc2FYQm1KcEpoTmpiMXhnVm9hQnF0MDJGSXJyMVEzX0XSAXxBVV95cUxQMjNKdHpkNktUNXNTYjlQQlRieUJaQmVja0xIcDYtaUdEMWQwcHBDd1BSelhTaWQySGFvSDYyUXRfVkNBbnd2d0N5RFpzYk11SGhwaTNmNEZDRmJNemxMclhNZ3B6ZU00aEMwMmo4VDA2X0JRMVZSRktlSWJo?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjunctivitis» (L5)</span>
+
+Fuente: [El Mundo](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNjV2xmclJXU1ZhclNYajd0Wlp1V0x3TGItQUxGQW03MmNudUxuVzRWUElIMm5kSm1zYlJiTTltVTdnbGpsVFp3bVBMZnF5eEJDOGF2dndBc2FYQm1KcEpoTmpiMXhnVm9hQnF0MDJGSXJyMVEzX0XSAXxBVV95cUxQMjNKdHpkNktUNXNTYjlQQlRieUJaQmVja0xIcDYtaUdEMWQwcHBDd1BSelhTaWQySGFvSDYyUXRfVkNBbnd2d0N5RFpzYk11SGhwaTNmNEZDRmJNemxMclhNZ3B6ZU00aEMwMmo4VDA2X0JRMVZSRktlSWJo?oc=5)
+
+---
+
+### [El conductor que habría fingido una conjuntivitis tras recibir una bajada de línea: qué pasó en C5N - MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDNhVU1SRUNvbUlubTlFcXZnNEdGQzFzaU9NbG81WC1QRUJkUWxxRjBwZk91eVE2RW5yd0FDb2JaRW1CU3pnMjlKWllxcFlSRW5qRzJ4ZEdpS0JnZS1CSG4xZzlIT1lwX1JMQUltdnR0WnFRVnpFRVlMYkgwdUN4OWgzQlAxRUFYYnhmWDdHZGN6NFQxUGc2eEtUQ2psdU1HMjc3ZU5rQWNKWW5vUU1JTVktVmVoNmtOc084TGRVdWFDaE1XcWlsaTlVZEJVcTFkNUFyOV8zYmxUZTNERTFWb195dzB6LU9n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjunctivitis» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDNhVU1SRUNvbUlubTlFcXZnNEdGQzFzaU9NbG81WC1QRUJkUWxxRjBwZk91eVE2RW5yd0FDb2JaRW1CU3pnMjlKWllxcFlSRW5qRzJ4ZEdpS0JnZS1CSG4xZzlIT1lwX1JMQUltdnR0WnFRVnpFRVlMYkgwdUN4OWgzQlAxRUFYYnhmWDdHZGN6NFQxUGc2eEtUQ2psdU1HMjc3ZU5rQWNKWW5vUU1JTVktVmVoNmtOc084TGRVdWFDaE1XcWlsaTlVZEJVcTFkNUFyOV8zYmxUZTNERTFWb195dzB6LU9n?oc=5)
+
+---
 
 ### [Experto destaca que la innovación terapéutica en asma y rinosinusitis crónica busca avanzar hacia una mayor eficiencia](https://news.google.com/rss/articles/CBMigAJBVV95cUxPSlBUdUdsc3Q1dEJSMzR0Yi05cFF1MTNkR2wwTXlpaWN5VXZCM2NtbDVaNkxvUWt3T1l3Q0UyalFkdG1WZU1VLU1DYUhmMFlyT01OaWQ3T1R1MWQteUd1Ym02N3ZqSFE3aWZaVUc4THRKQWU3d1pmeDRZOEtqdEdvMDBqUHhZZDNYSkp3ZUFWbTFJREJWMmpOTXotRXJBWU54Z3A2OWlIUEtKcTRvYVc1M1g0cWpRSHFEMmgtamVOejI3dU9iRG1QM3pWWi1uWGsxMWZLSHVRUmlSSVkxYzdkNTZXdnVsUlBnTnNIaXJ0TGVvbHd3U3Y3b0wxdjlubUo50gGbAkFVX3lxTE11YUN0Mk11bnlOS1B4OW10dW13T2VDd3dNcGZWVU0ta29TbGlIZy1SSW1sUl9UQkpZaGxVbzlQaWpaZlNTYU9oekN5aTZwbXJhNlJZSXRhbkNrY0tmalk1OXhuMy0xeFJqWkVjY0wxVXdZaXBxbGZrcHFQdTRaQVE3czBGZ28xZFl0TDlsTmVjMVhOdE9tclpyRW91TDRWb2JoT3Y5VVNEcEpSamlXWElDSHVSMHA5RlpjSHFRNGpaOFdteFp3dGpoZEZhNUQ3ZzlXOWItU2ZHcnJxNUh0cEhoTUJkbGgyN2RtV0RNUkM5SkRvdFVCZFBWbzNBZnhEcmtwZ0FXOUlxNUVtX2tnX0VLa2h2RUMwMGhFTWM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (21)
+
+### [José Mourinho fires warning message to Real Madrid squad - Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
+
+---
+
+### [Xanh fires a 65 to take a three-shot lead at LET Q-School](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXBnN3BaVV9KR1ZQbUhXN2xWUG55TFZkUnplNzRuX0hkN1ZLZHVjbDFNd1NjX3ZacHFzVm5ERW9xbHRndnI1bEpZVlAyS19BalZfQmdZZi1KLXFRQ0M0TTdDLXFPcWRGUXZ0RExkZ3c4QktjcTBxUVFxYkdoX0xVWTRGekR1UklzYmk1RjAzRnRPVFIwNXFMZmVNS29pRHMwRXlxajFtc19PU05QZHZxZUxid0cyS3pw0gHAAUFVX3lxTE1PckgzYUJWMFBVUE1PUzdDd0x2QlRBR3plcFFoWkplLVFicURCSEdwT3N6SDdhRHZyR0w4dmcza3hzeDZEUUR1LWdGdFc4TEJBb3lPbTB1VkVJWFIzMXZTclFqUDZta0k0WkR4MnhwWnRTajVJQ2RETEc3YmF0Z0tfRTVQdzIzV2VFZU5aR2tPUEZzcnRmMzMxVHNUWU9fblBPWDE1YTBicmc0aFN0NGtsYkozXzJTeHhWLWEyT2VhZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Tengolf](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXBnN3BaVV9KR1ZQbUhXN2xWUG55TFZkUnplNzRuX0hkN1ZLZHVjbDFNd1NjX3ZacHFzVm5ERW9xbHRndnI1bEpZVlAyS19BalZfQmdZZi1KLXFRQ0M0TTdDLXFPcWRGUXZ0RExkZ3c4QktjcTBxUVFxYkdoX0xVWTRGekR1UklzYmk1RjAzRnRPVFIwNXFMZmVNS29pRHMwRXlxajFtc19PU05QZHZxZUxid0cyS3pw0gHAAUFVX3lxTE1PckgzYUJWMFBVUE1PUzdDd0x2QlRBR3plcFFoWkplLVFicURCSEdwT3N6SDdhRHZyR0w4dmcza3hzeDZEUUR1LWdGdFc4TEJBb3lPbTB1VkVJWFIzMXZTclFqUDZta0k0WkR4MnhwWnRTajVJQ2RETEc3YmF0Z0tfRTVQdzIzV2VFZU5aR2tPUEZzcnRmMzMxVHNUWU9fblBPWDE1YTBicmc0aFN0NGtsYkozXzJTeHhWLWEyT2VhZw?oc=5)
+
+---
+
+### [‘Maybe he would play more’ – José Mourinho fires back at agent of Real Madrid star - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
+
+---
+
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Wmg1V1EzMzVCZUVFV1V1eHlELWZ5TlNGWW5PSXZmZzVKOGM4dmQyWnpqZGNHM1RFMnFLZU11czhva2RYVGhiZUNEZmQtOHdZcVdEQ2szRktBdDFnUHhUTm81Z3dLWl9oNHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Wmg1V1EzMzVCZUVFV1V1eHlELWZ5TlNGWW5PSXZmZzVKOGM4dmQyWnpqZGNHM1RFMnFLZU11czhva2RYVGhiZUNEZmQtOHdZcVdEQ2szRktBdDFnUHhUTm81Z3dLWl9oNHc?oc=5)
+
+---
+
+### [CNN’s Kaitlan Collins Fires Back After Trump’s Wild G20 Summit Attack on Her](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ3ZETFB6XzRHTlFYa3huZzdJUlRIWFR6dGNxV3hyTHhpUVAyVjg1SVdLT2REajhIc3kwY2tyMngtVVVoMmVPT0pLSV8zSExSaXhoaEZVcWZGSUV4SlZfLUc5Ymg2emFmUXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ3ZETFB6XzRHTlFYa3huZzdJUlRIWFR6dGNxV3hyTHhpUVAyVjg1SVdLT2REajhIc3kwY2tyMngtVVVoMmVPT0pLSV8zSExSaXhoaEZVcWZGSUV4SlZfLUc5Ymg2emFmUXc?oc=5)
+
+---
+
+### [US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRWhkUElfVHJGNU1rUDR6M1JnUU1CTHRydV9sdmNBMnVlQjZlRkp3a1VQMW9sT2ppRThGZEhTMXp1T3BGSzVuWDJmY0w1RWtRMXNxdnkySWlPX0N5SnNFZHE1Z3hwWU1RX21McFJIeHNUNUdSR2JZUkZTUUlLZHplc0FmZkVUZXZ0Snd3SHItSWhmVVRselZXVHBiQWp6R0lEM0JuSTJMRGFjem5ZckNWQVZ6S3NUVk9sUXBJbDZ0RzJ2Nk8tWW52QWt6LU9GbWJCWU43V0ZMS1UzLWV4c3RmNm42ay1kTFRWX1lPdXFZd1dGS2JxZ0piVGpTUFc0Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRWhkUElfVHJGNU1rUDR6M1JnUU1CTHRydV9sdmNBMnVlQjZlRkp3a1VQMW9sT2ppRThGZEhTMXp1T3BGSzVuWDJmY0w1RWtRMXNxdnkySWlPX0N5SnNFZHE1Z3hwWU1RX21McFJIeHNUNUdSR2JZUkZTUUlLZHplc0FmZkVUZXZ0Snd3SHItSWhmVVRselZXVHBiQWp6R0lEM0JuSTJMRGFjem5ZckNWQVZ6S3NUVk9sUXBJbDZ0RzJ2Nk8tWW52QWt6LU9GbWJCWU43V0ZMS1UzLWV4c3RmNm42ay1kTFRWX1lPdXFZd1dGS2JxZ0piVGpTUFc0Zw?oc=5)
+
+---
+
+### [Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb1pmTnl5VFQ1Z0lYa3RGc1R1RzFBdUJObFlWZmxyZzU0aTJMNzE1YUJNcXU5b0xNUDY3TVVMb1Nlc3l3SG9Kb2JNYzU0aElLUzB5UnY4eHZwQTMtMzBUdUdxWTZ4Rm1PTlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb1pmTnl5VFQ1Z0lYa3RGc1R1RzFBdUJObFlWZmxyZzU0aTJMNzE1YUJNcXU5b0xNUDY3TVVMb1Nlc3l3SG9Kb2JNYzU0aElLUzB5UnY4eHZwQTMtMzBUdUdxWTZ4Rm1PTlE?oc=5)
+
+---
 
 ### [La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
 

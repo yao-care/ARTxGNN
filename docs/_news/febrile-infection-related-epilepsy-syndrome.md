@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 15 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (15)
+
+### [José Mourinho fires warning message to Real Madrid squad - Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
+
+2026-12-17
+
+Fuente: [Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
+
+---
+
+### [Xanh fires a 65 to take a three-shot lead at LET Q-School](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXBnN3BaVV9KR1ZQbUhXN2xWUG55TFZkUnplNzRuX0hkN1ZLZHVjbDFNd1NjX3ZacHFzVm5ERW9xbHRndnI1bEpZVlAyS19BalZfQmdZZi1KLXFRQ0M0TTdDLXFPcWRGUXZ0RExkZ3c4QktjcTBxUVFxYkdoX0xVWTRGekR1UklzYmk1RjAzRnRPVFIwNXFMZmVNS29pRHMwRXlxajFtc19PU05QZHZxZUxid0cyS3pw0gHAAUFVX3lxTE1PckgzYUJWMFBVUE1PUzdDd0x2QlRBR3plcFFoWkplLVFicURCSEdwT3N6SDdhRHZyR0w4dmcza3hzeDZEUUR1LWdGdFc4TEJBb3lPbTB1VkVJWFIzMXZTclFqUDZta0k0WkR4MnhwWnRTajVJQ2RETEc3YmF0Z0tfRTVQdzIzV2VFZU5aR2tPUEZzcnRmMzMxVHNUWU9fblBPWDE1YTBicmc0aFN0NGtsYkozXzJTeHhWLWEyT2VhZw?oc=5)
+
+2026-12-17
+
+Fuente: [Tengolf](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXBnN3BaVV9KR1ZQbUhXN2xWUG55TFZkUnplNzRuX0hkN1ZLZHVjbDFNd1NjX3ZacHFzVm5ERW9xbHRndnI1bEpZVlAyS19BalZfQmdZZi1KLXFRQ0M0TTdDLXFPcWRGUXZ0RExkZ3c4QktjcTBxUVFxYkdoX0xVWTRGekR1UklzYmk1RjAzRnRPVFIwNXFMZmVNS29pRHMwRXlxajFtc19PU05QZHZxZUxid0cyS3pw0gHAAUFVX3lxTE1PckgzYUJWMFBVUE1PUzdDd0x2QlRBR3plcFFoWkplLVFicURCSEdwT3N6SDdhRHZyR0w4dmcza3hzeDZEUUR1LWdGdFc4TEJBb3lPbTB1VkVJWFIzMXZTclFqUDZta0k0WkR4MnhwWnRTajVJQ2RETEc3YmF0Z0tfRTVQdzIzV2VFZU5aR2tPUEZzcnRmMzMxVHNUWU9fblBPWDE1YTBicmc0aFN0NGtsYkozXzJTeHhWLWEyT2VhZw?oc=5)
+
+---
+
+### [‘Maybe he would play more’ – José Mourinho fires back at agent of Real Madrid star - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
+
+2026-12-16
+
+Fuente: [Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
+
+---
+
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Wmg1V1EzMzVCZUVFV1V1eHlELWZ5TlNGWW5PSXZmZzVKOGM4dmQyWnpqZGNHM1RFMnFLZU11czhva2RYVGhiZUNEZmQtOHdZcVdEQ2szRktBdDFnUHhUTm81Z3dLWl9oNHc?oc=5)
+
+2026-12-16
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Wmg1V1EzMzVCZUVFV1V1eHlELWZ5TlNGWW5PSXZmZzVKOGM4dmQyWnpqZGNHM1RFMnFLZU11czhva2RYVGhiZUNEZmQtOHdZcVdEQ2szRktBdDFnUHhUTm81Z3dLWl9oNHc?oc=5)
+
+---
+
+### [CNN’s Kaitlan Collins Fires Back After Trump’s Wild G20 Summit Attack on Her](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ3ZETFB6XzRHTlFYa3huZzdJUlRIWFR6dGNxV3hyTHhpUVAyVjg1SVdLT2REajhIc3kwY2tyMngtVVVoMmVPT0pLSV8zSExSaXhoaEZVcWZGSUV4SlZfLUc5Ymg2emFmUXc?oc=5)
+
+2026-12-16
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ3ZETFB6XzRHTlFYa3huZzdJUlRIWFR6dGNxV3hyTHhpUVAyVjg1SVdLT2REajhIc3kwY2tyMngtVVVoMmVPT0pLSV8zSExSaXhoaEZVcWZGSUV4SlZfLUc5Ymg2emFmUXc?oc=5)
+
+---
+
+### [US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRWhkUElfVHJGNU1rUDR6M1JnUU1CTHRydV9sdmNBMnVlQjZlRkp3a1VQMW9sT2ppRThGZEhTMXp1T3BGSzVuWDJmY0w1RWtRMXNxdnkySWlPX0N5SnNFZHE1Z3hwWU1RX21McFJIeHNUNUdSR2JZUkZTUUlLZHplc0FmZkVUZXZ0Snd3SHItSWhmVVRselZXVHBiQWp6R0lEM0JuSTJMRGFjem5ZckNWQVZ6S3NUVk9sUXBJbDZ0RzJ2Nk8tWW52QWt6LU9GbWJCWU43V0ZMS1UzLWV4c3RmNm42ay1kTFRWX1lPdXFZd1dGS2JxZ0piVGpTUFc0Zw?oc=5)
+
+2026-12-15
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRWhkUElfVHJGNU1rUDR6M1JnUU1CTHRydV9sdmNBMnVlQjZlRkp3a1VQMW9sT2ppRThGZEhTMXp1T3BGSzVuWDJmY0w1RWtRMXNxdnkySWlPX0N5SnNFZHE1Z3hwWU1RX21McFJIeHNUNUdSR2JZUkZTUUlLZHplc0FmZkVUZXZ0Snd3SHItSWhmVVRselZXVHBiQWp6R0lEM0JuSTJMRGFjem5ZckNWQVZ6S3NUVk9sUXBJbDZ0RzJ2Nk8tWW52QWt6LU9GbWJCWU43V0ZMS1UzLWV4c3RmNm42ay1kTFRWX1lPdXFZd1dGS2JxZ0piVGpTUFc0Zw?oc=5)
+
+---
+
+### [Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb1pmTnl5VFQ1Z0lYa3RGc1R1RzFBdUJObFlWZmxyZzU0aTJMNzE1YUJNcXU5b0xNUDY3TVVMb1Nlc3l3SG9Kb2JNYzU0aElLUzB5UnY4eHZwQTMtMzBUdUdxWTZ4Rm1PTlE?oc=5)
+
+2026-12-15
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb1pmTnl5VFQ1Z0lYa3RGc1R1RzFBdUJObFlWZmxyZzU0aTJMNzE1YUJNcXU5b0xNUDY3TVVMb1Nlc3l3SG9Kb2JNYzU0aElLUzB5UnY4eHZwQTMtMzBUdUdxWTZ4Rm1PTlE?oc=5)
+
+---
 
 ### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmI2LXdiRWtFUDJzOTJ5aDBnOEc4UWlUMG5nbktIU3RkTW9CWElsRjVUOG1VX2toNXVONkZOc2hFMS1Oa3dhOWtKNWxBUk1GS3ZqYmkyRnk5WV8xOV90RUVSLV9hUXpQVlFMS3RiWEVzRTk1dlJhMXVEUnlCWGtkOHkyVER4a0lJbXZ1Y2pzQ3hiX1ZnVUE?oc=5)
 

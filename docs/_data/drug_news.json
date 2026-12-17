@@ -126,7 +126,12 @@
     {
       "url": "/news/ampicilina/",
       "title": "Noticias sobre Ampicilina",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -481,12 +486,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 14
+      "count": 21
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 8
+      "count": 15
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -790,6 +795,11 @@
     {
       "url": "/news/estreptomicina/",
       "title": "Noticias sobre Estreptomicina",
+      "count": 4
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
       "count": 2
     },
     {
@@ -1169,6 +1179,18 @@
       "count": 1
     }
   ],
+  "/drugs/isoniazid/": [
+    {
+      "url": "/news/isoniazid/",
+      "title": "Noticias sobre Isoniazid",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 2
+    }
+  ],
   "/drugs/isoxsuprina/": [
     {
       "url": "/news/isoxsuprina/",
@@ -1202,12 +1224,17 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 11
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 2
     }
   ],
   "/drugs/lactulose/": [
@@ -1249,6 +1276,18 @@
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
       "count": 13
+    }
+  ],
+  "/drugs/loperamida/": [
+    {
+      "url": "/news/loperamida/",
+      "title": "Noticias sobre Loperamida",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 2
     }
   ],
   "/drugs/lornoxicam/": [
@@ -1318,6 +1357,18 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 2
+    }
+  ],
+  "/drugs/metoclopramida/": [
+    {
+      "url": "/news/metoclopramida/",
+      "title": "Noticias sobre Metoclopramida",
+      "count": 2
+    },
+    {
+      "url": "/news/peptic-ulcer-perforation/",
+      "title": "Noticias sobre úlcera perforada (peptic ulcer perforation)",
       "count": 2
     }
   ],
@@ -1566,7 +1617,7 @@
     {
       "url": "/news/oxibutinina/",
       "title": "Noticias sobre Oxibutinina",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1576,7 +1627,7 @@
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -1748,6 +1799,16 @@
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
       "count": 13
+    },
+    {
+      "url": "/news/rifampicin/",
+      "title": "Noticias sobre Rifampicin",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 2
     }
   ],
   "/drugs/rivastigmina/": [
@@ -2071,12 +2132,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Noticias sobre Zonisamide",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
       "count": 13
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 2
     },
     {
       "url": "/news/tourette-syndrome/",

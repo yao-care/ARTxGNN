@@ -75,6 +75,16 @@ Fuente: [CureCompass](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlhMR
 
 ---
 
+### [El COFT y el ICAT visibilizan las experiencias de mujeres con cáncer a través de la fotografía - El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
+
+---
+
 ### [Alfonso Gómez de Iturriaga Piña mejor médico de Oncología Radioterápica en España - El Mundo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEpnNG1YcVI5d1Brd1V5RWNrZUJKM202VmJvQ2NMN0dYTkNTaUF0TkpZNmEyeFJrYTd0emdxbVQzSzVFS2RlanlRVWdJVHUtTlVPTFJydE9FRnMxbzZlSUlFaElORmkycDlpLS10OFVqV2t5QVNtYTl6Qms4WnhXUHdidjRHbVhs?oc=5)
 
 2026-12-17 <span class="news-indication-tag">oncología</span>
@@ -235,6 +245,16 @@ Fuente: [INFOMED](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkpVTmVET
 
 ---
 
+### [Cáncer de cuello uterino por VPH en Costa Rica: 98 % de casos - Diario Extra](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yV0Z0QXpmRDFjd25Vb1k4RVZYTlpDbVN3cHN1WjljWWhKRy1FMlNDYzNyZ3JUbU1vVmQyQUU3c2ZCN2FyMHdla0JoUmI1RFd3QkFHT2JkR2N3OThUUkI4VVZqTkxuRFJOWFZud0VEenV1Mmh5MEkwN19OUFI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yV0Z0QXpmRDFjd25Vb1k4RVZYTlpDbVN3cHN1WjljWWhKRy1FMlNDYzNyZ3JUbU1vVmQyQUU3c2ZCN2FyMHdla0JoUmI1RFd3QkFHT2JkR2N3OThUUkI4VVZqTkxuRFJOWFZud0VEenV1Mmh5MEkwN19OUFI?oc=5)
+
+---
+
 ### [García considera una injusticia que Madrid rechace limitar el tabaco y solo promueva la detección temprana del cáncer - Uruguay Al Día](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV2Rjd1FRTGtLQXcyblVVV0QzaXloQlp2ZmdPRjVTT2Flb19TS1E2eVpSbzlzVXFMNGh0ck84NFBhN3QxeDRNajNfX2RpSDdlZ21xc2tRX3JlYmtObE5TMld4WlZ2dTQyNWExUm51NG53aGw2SXNkaWl5bzVEUUU3LS1uUHVHNWw3T1h5TTdlVk94emlvQjdCVTUzOG43NGpIc3NPTFNKcm83T2p3RGw5eW1seVUzQ2U4ZzQ0OUhNbDBkLWVWcWZUeFpiU3RKTThOeWFiekZ5SmxVTFZuU3E4?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cáncer</span>
@@ -252,6 +272,16 @@ Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [La Discusión](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBucVRTLXRvbmROaUthbGtYVm4wMnNWNmNOWG03ZHVEaExFcGkzM3lrcWhVUFJvLURNVExNcmhBTTlBQUVFV3J4VWdNZWJpSFdBdHVCZzlFWDJRSlBnbkE?oc=5)
+
+---
+
+### [Un fármaco contra la leucemia recupera en ratones la eficacia de la quimioterapia frente a un cáncer de hueso infantil](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclo1UGdaM1Itemh5S196VU5uOUxSa2hPZFhJSUs5MHBjOVR1REJGSHpTdndWVzRiRmlHc211STd1Vkp5WHQ1ZnFqLUswWGd3OUJ3RUt0LWpOQ3VBY29FbFBxQU5lWXpLMWhKS1J6NFMxWnM2cF90TjVNcVBJWE9fMFNla2IwYjJwTm9QaHo5WFJGZHdwUTFfalZHc0FuZnczd2huTGRBcUNWM3RlOWw2UW5WeUJybXdJT1R6b2owemxOSUs4cS03VEtLc2Z3Rl8zMUVyZzMtSklzMm9qNGRsOFVIajFoQW9mSEJMVVpKc0nSAfYBQVVfeXFMUFFwdG01ckVFWmx1Qm9XUFl2WE55MWpfMGRHa2UwclFuVGtndGVydldUNWpPdTVkM3pFalVTamF5bGdPdFlObUQ0d05IQ0ZwbGdXNUNhcUttX2x6X0VnSW1xVmtTd2RkTHU1RU9raEx5RUdhcUFOZUl0R01lREdjQWRhQ1NBeDVSWE5pV0F1SHl6TjQtajZseHhJdHZpMjNub253T2lyUjVjZFA1OW5BZkxIRXVUYmNvTm5kMXROWElLallOb1N3cmY0M2FOVjhFbW9WRWhvczZRVjhMa1FOMGdQcENyRGEzeEpjYmxVZFBwVlZ4djl3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclo1UGdaM1Itemh5S196VU5uOUxSa2hPZFhJSUs5MHBjOVR1REJGSHpTdndWVzRiRmlHc211STd1Vkp5WHQ1ZnFqLUswWGd3OUJ3RUt0LWpOQ3VBY29FbFBxQU5lWXpLMWhKS1J6NFMxWnM2cF90TjVNcVBJWE9fMFNla2IwYjJwTm9QaHo5WFJGZHdwUTFfalZHc0FuZnczd2huTGRBcUNWM3RlOWw2UW5WeUJybXdJT1R6b2owemxOSUs4cS03VEtLc2Z3Rl8zMUVyZzMtSklzMm9qNGRsOFVIajFoQW9mSEJMVVpKc0nSAfYBQVVfeXFMUFFwdG01ckVFWmx1Qm9XUFl2WE55MWpfMGRHa2UwclFuVGtndGVydldUNWpPdTVkM3pFalVTamF5bGdPdFlObUQ0d05IQ0ZwbGdXNUNhcUttX2x6X0VnSW1xVmtTd2RkTHU1RU9raEx5RUdhcUFOZUl0R01lREdjQWRhQ1NBeDVSWE5pV0F1SHl6TjQtajZseHhJdHZpMjNub253T2lyUjVjZFA1OW5BZkxIRXVUYmNvTm5kMXROWElLallOb1N3cmY0M2FOVjhFbW9WRWhvczZRVjhMa1FOMGdQcENyRGEzeEpjYmxVZFBwVlZ4djl3?oc=5)
 
 ---
 
@@ -375,6 +405,16 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMigwJBVV95cUxOdUE5TFF
 
 ---
 
+### [Un fármaco ya aprobado restablece en ratones el efecto de la quimioterapia frente a un cáncer de hueso infantil - Consejo Superior de Investigaciones Científicas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBjYzZaQVM4SlpCMnI4R2JaQkpvU05Xd3RSSDhlMHFnY0V1Y2l6VHE4WWhUcWlhLXd0SElDcmpvZnFtcUJadWlpZ1hRMU9ORDdSbFUyTTV3ekNkczBOMXluSWd2bFVudy1DNlpLSnNtbUxZc0JFRDFTYXhIU1NpcEptQkpxUVRuTFFxdFh1aWFmNktwMS14RXFvaXN1QXVoWVhaYmpLV0I2TVBxeGszdVdvWjROaldiVTdGSEgwRHBzaDBsRC1mV2JMNWozOFBJaHJ3TEN3Vl9LRHotUEM5Yi11VG5MeG8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Consejo Superior de Investigaciones Científicas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBjYzZaQVM4SlpCMnI4R2JaQkpvU05Xd3RSSDhlMHFnY0V1Y2l6VHE4WWhUcWlhLXd0SElDcmpvZnFtcUJadWlpZ1hRMU9ORDdSbFUyTTV3ekNkczBOMXluSWd2bFVudy1DNlpLSnNtbUxZc0JFRDFTYXhIU1NpcEptQkpxUVRuTFFxdFh1aWFmNktwMS14RXFvaXN1QXVoWVhaYmpLV0I2TVBxeGszdVdvWjROaldiVTdGSEgwRHBzaDBsRC1mV2JMNWozOFBJaHJ3TEN3Vl9LRHotUEM5Yi11VG5MeG8?oc=5)
+
+---
+
 ### [Un fármaco ya aprobado restablece en ratones el efecto de la quimioterapia frente a un cáncer de hueso infantil - Salud a Diario](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZEJTZ194MjRpSVJ1dHU5MDJhVjNpNnZXVlZSbFAzY2pHalZyNkFNYVVod0R3VWVqbThIMmhYMm5ia21kNkh3YVJOZjQ4R3hkVFZRTi1LYnRqVXFVS2FTZ0VPYk5ORnhtWHJUaHM4VFpvU1lMd2JncnY2Y3gtdldsQ19RTi1oeEZ2Ym1YZG1ESzM1X2FBNTgtNDNDSXl0RFJ2NDhkTEZEa0dNYVlJYUVFRU5SN0M3ZEJHbk9TYXpuWXBTd19aTlJSQlVzcDhUVTN2VG1DVlZHM2ZlR0RLQ1pBSEI5eVZiVkxEbHc?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cáncer</span>
@@ -492,46 +532,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmZ1ZG
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
-
----
-
-### [El análisis del ADN tumoral circulante puede ayudar a seleccionar el tratamiento en el cáncer colorrectal metastásico](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSU1KYmJ0Y1Zrd0VyTzBLRHV4OGQwZ09tUTJhcjlOTkFpZEhENkhydU5XRGF3czB4MGpjdnpEbERuZUt2WEJnV3lNank4Wk1ma0hiUlMzRl9JN3JaU3oyUlF2Rk1JOXVCLUlXV19kWHpLa0duREpFUWNGMlNISHZzTVVuOEQ4V3RTaGlHalM3WkJHazdkRFJSXzRhYmZnT2RRTXpnc2lMUUZ4TnhpMlRPUDRrWE1tNXpZQ1pqQ2ZtNzlBTS1OcWFQaW11cUtkejluQ01wWDM5NG1WcVFC?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSU1KYmJ0Y1Zrd0VyTzBLRHV4OGQwZ09tUTJhcjlOTkFpZEhENkhydU5XRGF3czB4MGpjdnpEbERuZUt2WEJnV3lNank4Wk1ma0hiUlMzRl9JN3JaU3oyUlF2Rk1JOXVCLUlXV19kWHpLa0duREpFUWNGMlNISHZzTVVuOEQ4V3RTaGlHalM3WkJHazdkRFJSXzRhYmZnT2RRTXpnc2lMUUZ4TnhpMlRPUDRrWE1tNXpZQ1pqQ2ZtNzlBTS1OcWFQaW11cUtkejluQ01wWDM5NG1WcVFC?oc=5)
-
----
-
-### [Cáncer gástrico en Nariño: un enigma para la salud pública - Udenar Periódico](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2ZWbFlCZ0ZLSk1ZTGRkU2tscWNXRzhnZVByWFBYdDR0cTJUUGNSZC1xVTZIUFdvc0FFclhHeFJNZF9TVldhdTlpelNKUGRZM0c4SURjdkNvcjlXaHNOc256bUFPcUlsQWZCWE9TQU04aVF0eGYtS0M3TGlnUE9LajVwSFJlYTVpb0NTTmxBYlN5WGh3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Udenar Periódico](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2ZWbFlCZ0ZLSk1ZTGRkU2tscWNXRzhnZVByWFBYdDR0cTJUUGNSZC1xVTZIUFdvc0FFclhHeFJNZF9TVldhdTlpelNKUGRZM0c4SURjdkNvcjlXaHNOc256bUFPcUlsQWZCWE9TQU04aVF0eGYtS0M3TGlnUE9LajVwSFJlYTVpb0NTTmxBYlN5WGh3?oc=5)
-
----
-
-### [Cáncer de cuello uterino: claves de prevención, mitos, y cuándo hacer los controles según una especialista](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTERFYnRYOVNhUDRGMEVCSkw4Yk1jN1hnT1cwclRsOTRnbjV3MnJ2a1J6XzQxVFJaVWRiQ3BaRmpPdVdhT3AwaXd5YkVGcXZxLXFVdUxYZEF1Tmh4M0VMRUJ6aEI1WmZYTkVGcTl3WGpKMXpaZjlaYkNod2FOcG5TX0ZhNUJuUXdmWm9kVFRjTmEtVk1xd2dqRXVQdnRpaDFubzBMMElqMnppdWN0UnRCRS15OEZUQ29NQXR6Wk1SN0hGX0VVaXhVT1hNTkFQaUJybkE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [DataChaco](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTERFYnRYOVNhUDRGMEVCSkw4Yk1jN1hnT1cwclRsOTRnbjV3MnJ2a1J6XzQxVFJaVWRiQ3BaRmpPdVdhT3AwaXd5YkVGcXZxLXFVdUxYZEF1Tmh4M0VMRUJ6aEI1WmZYTkVGcTl3WGpKMXpaZjlaYkNod2FOcG5TX0ZhNUJuUXdmWm9kVFRjTmEtVk1xd2dqRXVQdnRpaDFubzBMMElqMnppdWN0UnRCRS15OEZUQ29NQXR6Wk1SN0hGX0VVaXhVT1hNTkFQaUJybkE?oc=5)
-
----
-
-### [Europa abre la puerta a dos terapias chinas que amenazan el dominio de las grandes 'farma' en oncología - El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
 
 ---
 
