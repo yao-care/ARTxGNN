@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxazepam. 1 indicaciones predichas."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Oxazepam
@@ -98,6 +98,16 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFQyY
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESnBHa2FabUxwRDJZTno2V3RPbGh1RHFEdjRNRG1KQ0Z2cWtReHVrZlBvdXhJTTF1TTAyX011Z0NwSUtGdy1LU1lQOVBnOS1mcHFLb283WVNOV1A5cFVkcW9lVFpJNk5nQ3dtaDFjMWEwaWpQVW9z?oc=5)
+
+---
+
+### [Silvia Vidal, psicóloga, sobre la ansiedad social: "Está en los genes, porque somos seres sociales y siempre hemos vivido en grupo" - El Periódico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWpmMlNWMEJXc0trWDEzeHVsZzR6MTdHdVo3c21OeFVyOGFsd3VDdlA5bHhnb09sd19YQUx6NHExNUhmVzFsZHBuMHlFNUJhX0taN1c4TGpvelFFZm1yZ2lqdHZoV21ITEhzeW1PM3N2a2V5Nlo4bXpIS24wMlpCOTMybUtNcVQ3ck15SGQ3dVRrWTl0SWFUaGY1UVJjZXhZOE92cC1odUlSSHcxUjdHNW9iX0fSAbQBQVVfeXFMT0JrNG9LcWlqdURYYWIyNWN4WUpzWWxDQ01FWWZ2MnpWS2NsNWtNRzRHM0tLaTdwb3AxV0d1aUI0OVIwdG1DUzR1MmtPelpHZThvbmZsbEpmcnFZcWNKZk5tNlRRc1I4bTVpSjNQTWUxS2pQVWdPMDBmSHhtazN5VnppajI5SVBfQzNhTWRReS1tMDh1cDg2UU9HSm83MW00RXdxbXozeDdOSEVhS0I5RTc2WjhI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWpmMlNWMEJXc0trWDEzeHVsZzR6MTdHdVo3c21OeFVyOGFsd3VDdlA5bHhnb09sd19YQUx6NHExNUhmVzFsZHBuMHlFNUJhX0taN1c4TGpvelFFZm1yZ2lqdHZoV21ITEhzeW1PM3N2a2V5Nlo4bXpIS24wMlpCOTMybUtNcVQ3ck15SGQ3dVRrWTl0SWFUaGY1UVJjZXhZOE92cC1odUlSSHcxUjdHNW9iX0fSAbQBQVVfeXFMT0JrNG9LcWlqdURYYWIyNWN4WUpzWWxDQ01FWWZ2MnpWS2NsNWtNRzRHM0tLaTdwb3AxV0d1aUI0OVIwdG1DUzR1MmtPelpHZThvbmZsbEpmcnFZcWNKZk5tNlRRc1I4bTVpSjNQTWUxS2pQVWdPMDBmSHhtazN5VnppajI5SVBfQzNhTWRReS1tMDh1cDg2UU9HSm83MW00RXdxbXozeDdOSEVhS0I5RTc2WjhI?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cU
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
-
----
-
-### [Ansiedad en la adultez: experto advierte sobre señales que suelen confundirse con estrés - Diario Tiempo21](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTFJWjJwTDZLczFrZl9vMmtWQkVLSm9vZjhGdnRONHVSNzlEcHcwNF9ITjIzYk05S0hCWVZxb2hJTl9fdTRjc1YxRU9oMXBHRmNQX0RVZnRLOHdleFdjOHRGbnBvTm1wa1VUdGRMZmJDUE9YX0l5OHhrdnZ6M0J2c0FIRUYzSUZJckpUWlRLSy0zUDA0T202VTZYMHU3X2dISGRJRW05OFF4RVZHV0NXY05n?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Diario Tiempo21](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTFJWjJwTDZLczFrZl9vMmtWQkVLSm9vZjhGdnRONHVSNzlEcHcwNF9ITjIzYk05S0hCWVZxb2hJTl9fdTRjc1YxRU9oMXBHRmNQX0RVZnRLOHdleFdjOHRGbnBvTm1wa1VUdGRMZmJDUE9YX0l5OHhrdnZ6M0J2c0FIRUYzSUZJckpUWlRLSy0zUDA0T202VTZYMHU3X2dISGRJRW05OFF4RVZHV0NXY05n?oc=5)
 
 ---
 

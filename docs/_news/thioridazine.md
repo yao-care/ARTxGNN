@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thioridazine. 10 indicaciones predichas."
 permalink: /news/thioridazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Thioridazine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El tratamiento farmacológico se asocia con un menor riesgo de reingreso hospitalario en personas con trastorno bipolar y trastornos psicóticos - Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
+
+---
 
 ### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [El Tribuno](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1J4Um
 <span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [Página|12](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQUU1V1JtUElMaVZIZ1d2bFZBQ09LYWVsOWpuakwzZXJITHJJNFp2NDN6dm5fWmlyUEY3VGs0ZjJOUEkwY1Yzd2VuZVQzUWFXQ2REYVFKSFlmMy1YZnpubXNsbTZyNVZEQXU3MXBlc0xUbUpESFN6X3lCcWZlVEhBZzNGSWJXSFNUZ3FpWjdONy0wUDZ0S1ZLeXdseUt3UldJSXpEdG1lbWdzSkNyaFplMA?oc=5)
-
----
-
-### [Kalimba padece bipolaridad en segundo grado: ¿qué es? - TV Azteca](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0VLZ19Lc1ZGcTh5eGt6UmhQOVl5OEg0a0ltT0NGT0N6bFhIcm4zS3ZZV18tZmtuLWRMemNEQVBRelhqeUlvdGhkVzI1Zm5ZWWVZTlIxQTg2bXhaenNmU1ROTWQ1NTJPLTVPZW4xTjY1dk9pMW1QYndwaW9fQzkxU3RBUmR3d01CQmhLWEpPSXU0N1IwS1JQS2dYWko?oc=5)
-
-2026-11-28 <span class="news-indication-tag">bipolaridad</span>
-
-<span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
-
-Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0VLZ19Lc1ZGcTh5eGt6UmhQOVl5OEg0a0ltT0NGT0N6bFhIcm4zS3ZZV18tZmtuLWRMemNEQVBRelhqeUlvdGhkVzI1Zm5ZWWVZTlIxQTg2bXhaenNmU1ROTWQ1NTJPLTVPZW4xTjY1dk9pMW1QYndwaW9fQzkxU3RBUmR3d01CQmhLWEpPSXU0N1IwS1JQS2dYWko?oc=5)
 
 ---
 

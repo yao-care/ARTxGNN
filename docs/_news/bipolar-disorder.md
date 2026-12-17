@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre bipolaridad (bipolar disorder)"
+title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre bipolaridad (bipolar disorder). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# Noticias sobre bipolaridad (bipolar disorder)
+# Noticias sobre trastorno bipolar (bipolar disorder)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre bipolaridad (bipolar disorder)?">
-<strong>bipolaridad (bipolar disorder)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «bipolaridad» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «bipolaridad» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [El tratamiento farmacológico se asocia con un menor riesgo de reingreso hospitalario en personas con trastorno bipolar y trastornos psicóticos - Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
+
+2026-12-16
+
+Fuente: [Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
+
+---
 
 ### [La bipolaridad que resta al Deportivo: rozaría Champions de haber sabido conservar sus ventajas - La Voz de Galicia](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5)
 

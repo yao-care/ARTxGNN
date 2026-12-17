@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amlodipina. 9 indicaciones predichas."
 permalink: /news/amlodipina/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Amlodipina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amlodipina?">
-<strong>Amlodipina</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
+<strong>Amlodipina</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Amlodipina con las �
 <p><a href="{{ '/drugs/amlodipina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (12)
+
+### [Park Gyu-ri: "A los 34 años sufrí una hemorragia cerebral aguda... me quedaron secuelas de estrabismo divergente", su primera confesión](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5)
+
+---
+
+### [El TSJCyL condena a Sanidad a pagar 126.000€ por la muerte de un joven tras una hemorragia cerebral - Info Bierzo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNS04Qk90ZDFaTGtyNE5PV1JjZHJXRnFWWDVTUi1vLUJ5c3BMQlcydERzc00yT0k4ejNyaFRWR1RxdWdhaDI5TUxFNTI0eEJDUE91NWZtRDVpSTE0RklucG00QXRiaGVwQXRRY2ZwQmFyZXVVMkZmQ2hYYmxuUUh4b25ZT2tHNWt6RzZ2anExZFRYUGk1WTFobkZPZVp1M09NUDVjUTFHQkpzMkRUZ0JLMjlOLUJISWFQaHBzNmVLdVFUVG5XaVFpU9IBzgFBVV95cUxQYkoxTUdnSUVYR1ZCZE5WMndZcmNCdHV5a3lWTnhhVkpUTHZnN25BVUxtMk9hYkNGbWR1LV9jd1BhcWx6b1BEOXo2MU1TYTc0RTdrSG1XU1UxU0NXelc5UUlMV3hteGI5QWo2WkxUa0RXZVd5MlotdGtLMldHVkx0Y3FWRFhGZFRXMmJ1V1VEMGtuTG1PWUZTQnRvZm9YR0FVYS0wR25YSEZ1d1JXM3REaVQ5RHNhVHBERERhOUkxN2k0bmZxWXQ1UnVGbDhhZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Info Bierzo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNS04Qk90ZDFaTGtyNE5PV1JjZHJXRnFWWDVTUi1vLUJ5c3BMQlcydERzc00yT0k4ejNyaFRWR1RxdWdhaDI5TUxFNTI0eEJDUE91NWZtRDVpSTE0RklucG00QXRiaGVwQXRRY2ZwQmFyZXVVMkZmQ2hYYmxuUUh4b25ZT2tHNWt6RzZ2anExZFRYUGk1WTFobkZPZVp1M09NUDVjUTFHQkpzMkRUZ0JLMjlOLUJISWFQaHBzNmVLdVFUVG5XaVFpU9IBzgFBVV95cUxQYkoxTUdnSUVYR1ZCZE5WMndZcmNCdHV5a3lWTnhhVkpUTHZnN25BVUxtMk9hYkNGbWR1LV9jd1BhcWx6b1BEOXo2MU1TYTc0RTdrSG1XU1UxU0NXelc5UUlMV3hteGI5QWo2WkxUa0RXZVd5MlotdGtLMldHVkx0Y3FWRFhGZFRXMmJ1V1VEMGtuTG1PWUZTQnRvZm9YR0FVYS0wR25YSEZ1d1JXM3REaVQ5RHNhVHBERERhOUkxN2k0bmZxWXQ1UnVGbDhhZw?oc=5)
+
+---
 
 ### [Querida actriz mexicana sufrió una hemorragia cerebral que le quitó la vida a los 82 años; así la despidieron](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbl9BLTViZzNtaHgwa0tobkxSbU02clJDc1c1bFdjTFhFbHZwc0FKN0t4X01wY1NLNWdWZ0tCamlhT2FoalhnUjRMcWFCTGNHb3VvYVB0OGk1dkV0WkZ3dnR4Z0phd0p2TWFfVGtydkVfYVZ6RkxicWpzUmpiMXNOQ0hfNWVWWFlCbUE4LUZTYS1rRXAwWmFsUktWZTBETUhtdnYycDBtRFQxSVFaUmhfRThZWFNzWDdjN1FMZW5LSDlDREtmWThOQWI2X0FnT2wtWUZZNTVHbEFpMkhFaXBrODNONm9BNkhRZ2ZpcDJGSUk0aFQxYWJ6SNIB-AFBVV95cUxQbl9BLTViZzNtaHgwa0tobkxSbU02clJDc1c1bFdjTFhFbHZwc0FKN0t4X01wY1NLNWdWZ0tCamlhT2FoalhnUjRMcWFCTGNHb3VvYVB0OGk1dkV0WkZ3dnR4Z0phd0p2TWFfVGtydkVfYVZ6RkxicWpzUmpiMXNOQ0hfNWVWWFlCbUE4LUZTYS1rRXAwWmFsUktWZTBETUhtdnYycDBtRFQxSVFaUmhfRThZWFNzWDdjN1FMZW5LSDlDREtmWThOQWI2X0FnT2wtWUZZNTVHbEFpMkhFaXBrODNONm9BNkhRZ2ZpcDJGSUk0aFQxYWJ6SA?oc=5)
 

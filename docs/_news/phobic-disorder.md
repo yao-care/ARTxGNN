@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 8 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 11 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
+
+### [Paco del Amo, el mayor donante de Europa que supera las 550 donaciones pese a su fobia a las agujas: "Si tú tienes salud, te lo puedes permitir, ¿por qué no ayudar a alguien?"](https://news.google.com/rss/articles/CBMimAJBVV95cUxNWjZfNFNQODVHb0htZldVampJaldRaXllYkY1eVJaT0R3UlJDVVBFSWpldC1RMWlITGpRSjlnOWJLSGR5TldaNDRLeGlKWXZROGxPYXJFbVFBNzFxRGdpaDZwVGhaQmtwa0pwTk5hLWU3Q3ZHNzByUkN2Smx1YzExNmxlblhLWVRiUnFDQnNkWG1RSHg1RUFKd3FDcG5LeVFCZ2VPS3lvNnlsNmJnS2dPY3kwNXRwOFoyQ0c3blFHRHBSVHdnbnRRd0JPWmNFRThMaUZaa1hJczM1aDRydF8wdGpoYXNMY1pvbzI3ZVRCeUt3WGRXX1JnMWc1ZlMwbzNaaVliUHdjdUZwcG40SEdGcnRtOFpZZUVK0gGeAkFVX3lxTE5wdGwzVGtZa0MzTl9TT3dlTFpmVTFFdmJ3U3I5QnVnb0RkZkJ6bjU1c204NVVPUXAtZExScjNWZHB1OE9aeFlka2JrOHBwZHJKX1AteEZhVHhCbnE1ZDkwT2VKcGJFdmNiV2x0QTBrYkR2TEJlenFLbnNLMF9Fd21wbm43QkZxelZwTE42V19fLUFHeVVNczg1VWg1SWZOMnQyQ1ZuaG5qTFB5UHNlRFRZQ2hUUms1V1h0c3k2YWhrUlpqV2FQQ1FPNHhkWlVaZ3E1OWlDMzI1VWRDZEdjYm54dl9hVnh2SjVjSXJCaXh1bTY1Y1BncEJkdVE5MEdmakFzbmZVZ01tdUctSkJiVWJfLWY2SnJoSWxUb2lZeEE?oc=5)
+
+2026-12-15
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMimAJBVV95cUxNWjZfNFNQODVHb0htZldVampJaldRaXllYkY1eVJaT0R3UlJDVVBFSWpldC1RMWlITGpRSjlnOWJLSGR5TldaNDRLeGlKWXZROGxPYXJFbVFBNzFxRGdpaDZwVGhaQmtwa0pwTk5hLWU3Q3ZHNzByUkN2Smx1YzExNmxlblhLWVRiUnFDQnNkWG1RSHg1RUFKd3FDcG5LeVFCZ2VPS3lvNnlsNmJnS2dPY3kwNXRwOFoyQ0c3blFHRHBSVHdnbnRRd0JPWmNFRThMaUZaa1hJczM1aDRydF8wdGpoYXNMY1pvbzI3ZVRCeUt3WGRXX1JnMWc1ZlMwbzNaaVliUHdjdUZwcG40SEdGcnRtOFpZZUVK0gGeAkFVX3lxTE5wdGwzVGtZa0MzTl9TT3dlTFpmVTFFdmJ3U3I5QnVnb0RkZkJ6bjU1c204NVVPUXAtZExScjNWZHB1OE9aeFlka2JrOHBwZHJKX1AteEZhVHhCbnE1ZDkwT2VKcGJFdmNiV2x0QTBrYkR2TEJlenFLbnNLMF9Fd21wbm43QkZxelZwTE42V19fLUFHeVVNczg1VWg1SWZOMnQyQ1ZuaG5qTFB5UHNlRFRZQ2hUUms1V1h0c3k2YWhrUlpqV2FQQ1FPNHhkWlVaZ3E1OWlDMzI1VWRDZEdjYm54dl9hVnh2SjVjSXJCaXh1bTY1Y1BncEJkdVE5MEdmakFzbmZVZ01tdUctSkJiVWJfLWY2SnJoSWxUb2lZeEE?oc=5)
+
+---
+
+### [De su parentesco con Emily Dickinson a su fobia a los erizos de mar: las 13 curiosidades de Taylor Swift con las que celebramos su cumpleaños - Cadena 100](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXQzTjFyLWpwcmQ2dWdJY2VuRUU3MnVjaWZ5OEhaQ3M4UVhfd19EN3hNUHFQTWtLSTRnQ2ZQT241UGk0Ry1KTVRrOE9NX0tHWDdjTV9Wdm5hY3ZnN0J4bk5vcktQNDVfU21QUUdXX2JacXpDOEl5NkZ1ME5vdkpuRHhvT2hVOGdQTWJCNnpSVUpiUkFnbk90cmdRQXR4NW9yUWZpMVBfQ1Bmb2QyM2VaR2EwSzZYc3BCNXRNaEduU2Q0TTlsbDRhVjBxZHE5a0laMXhvSzZsdTlpanRvUUVLSmJVM1NpZVBMNGtVTdIB8gFBVV95cUxPVEM2alNmeEE4dV82eDd3dl92aEJ3dUk1ekZfclExcnkteHdaY3Y3UGF3bWg3X1c4dVQ0Rjdwb0Q0RXdLOTlxazN0NHNleWhfTWZvRW1VSUk2em00VFJ4VGt3ZEV6ckpjLXF3N05ZalN1bnNMeEp2ZVpDMEhrY1NxdFp0bE5UQXdySV9ScDRjbkZsZHR6cmNBdzQ4RUNwSWxtaEV5YW5TS2xGVWFJaV9JVkNNWkpwQ3lkdF9wcUs0bTZSSEVmSHZaZzdiSEdxWERoRlp4ZmVpZGMzWjdYNU1ja3JsLWE1OHp6dV8tdEdzMjkxUQ?oc=5)
+
+2026-12-13
+
+Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXQzTjFyLWpwcmQ2dWdJY2VuRUU3MnVjaWZ5OEhaQ3M4UVhfd19EN3hNUHFQTWtLSTRnQ2ZQT241UGk0Ry1KTVRrOE9NX0tHWDdjTV9Wdm5hY3ZnN0J4bk5vcktQNDVfU21QUUdXX2JacXpDOEl5NkZ1ME5vdkpuRHhvT2hVOGdQTWJCNnpSVUpiUkFnbk90cmdRQXR4NW9yUWZpMVBfQ1Bmb2QyM2VaR2EwSzZYc3BCNXRNaEduU2Q0TTlsbDRhVjBxZHE5a0laMXhvSzZsdTlpanRvUUVLSmJVM1NpZVBMNGtVTdIB8gFBVV95cUxPVEM2alNmeEE4dV82eDd3dl92aEJ3dUk1ekZfclExcnkteHdaY3Y3UGF3bWg3X1c4dVQ0Rjdwb0Q0RXdLOTlxazN0NHNleWhfTWZvRW1VSUk2em00VFJ4VGt3ZEV6ckpjLXF3N05ZalN1bnNMeEp2ZVpDMEhrY1NxdFp0bE5UQXdySV9ScDRjbkZsZHR6cmNBdzQ4RUNwSWxtaEV5YW5TS2xGVWFJaV9JVkNNWkpwQ3lkdF9wcUs0bTZSSEVmSHZaZzdiSEdxWERoRlp4ZmVpZGMzWjdYNU1ja3JsLWE1OHp6dV8tdEdzMjkxUQ?oc=5)
+
+---
+
+### [«Nunca vas a ganar»: las duras palabras que le provocaron fobia social… Kim Jin-a, que también se había puesto en duda a sí misma, logra una victoria aplastante tras «1636 días de paciencia»](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5)
+
+2026-12-12
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5)
+
+---
 
 ### [Un camionero con fobia a conducir gana en el Supremo: la exclusión iba en mayúsculas como el resto](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
 

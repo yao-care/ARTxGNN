@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amiodarona. 9 indicaciones predichas."
 permalink: /news/amiodarona/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Amiodarona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amiodarona?">
-<strong>Amiodarona</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Amiodarona</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,92 @@ Esta página combina las indicaciones predichas por IA para Amiodarona con las �
 <p><a href="{{ '/drugs/amiodarona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (13)
+
+### [La Gota de Leche y el San Juan de Dios no se venden - EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDF1SUEzeVlTYkpfeC1RUTVCMUo0SUloNk5WNFRWZXR2NG5PXzJwZGZvN0FfWDczVDg0RVZucngtYU8xVVBrY3BMcndlZHk1YWFWcldTMXRQRGZjT1ZFV0FzQXB4aFhlM1ppOTNNYWZTa0RxYTFDdElOSmdNZU5nMUp5ZmF0a3ZUR01nakpjcHRfZjJ6X2pDN2hCVmJWdWxsYXFwUTVKV09lSEx1UVB2XzZBSW1sdHJpQkVKN2dWMklTV2lLR25Dag?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDF1SUEzeVlTYkpfeC1RUTVCMUo0SUloNk5WNFRWZXR2NG5PXzJwZGZvN0FfWDczVDg0RVZucngtYU8xVVBrY3BMcndlZHk1YWFWcldTMXRQRGZjT1ZFV0FzQXB4aFhlM1ppOTNNYWZTa0RxYTFDdElOSmdNZU5nMUp5ZmF0a3ZUR01nakpjcHRfZjJ6X2pDN2hCVmJWdWxsYXFwUTVKV09lSEx1UVB2XzZBSW1sdHJpQkVKN2dWMklTV2lLR25Dag?oc=5)
+
+---
+
+### [Espinel atiza sobre el arbitraje: "El penal fue la gota que derrramó el vaso"](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0tOUlpRZGo2V2plWGhpSm9ZdFl3SVpkdnl5aU1HTDN5VzBTXy10X2h5Q2ppeXEtY1JQZ25mVUEzQVMtcnZ2UXBBZDBDcHNLTGxTQl95d3NlbV9hbGU0WUN3V2d1UzI4TUcxLS00WXNtMTVkRUY2NC1CY3Y4NkxURk5lT3BfdXctbm5PbWxyUDV5UVFRRlR4VnVsaUxtazhuOXBRS1lCblp1LW9iLS1EYW5VRkhJU1h5M1NkcGtB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [LaPrensa.hn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0tOUlpRZGo2V2plWGhpSm9ZdFl3SVpkdnl5aU1HTDN5VzBTXy10X2h5Q2ppeXEtY1JQZ25mVUEzQVMtcnZ2UXBBZDBDcHNLTGxTQl95d3NlbV9hbGU0WUN3V2d1UzI4TUcxLS00WXNtMTVkRUY2NC1CY3Y4NkxURk5lT3BfdXctbm5PbWxyUDV5UVFRRlR4VnVsaUxtazhuOXBRS1lCblp1LW9iLS1EYW5VRkhJU1h5M1NkcGtB?oc=5)
+
+---
+
+### [Exitosa Noticias. . 🔴🔵 #InformamosYOpinamos 🗯🗯 | Una dirigente perdió la vida en la puerta de un comedor popular en el distrito de San Martín de Porres. Sus vecinos indican que la víctima se habría pedido un préstamo tipo 'gota a gota'. Además, que la han estado persiguiendo, pero no logró salvaguardar su vida. Tras su fallecimiento alrededor de 100 años ya no recibirían alimento.
+
+📻 95.5 FM
+📡 6.1 señal digital abierta
+📺 Movistar: 34 SD - 734 HD
+🌐 http://exitosanoticias.pe](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNejdyaWx6NG9VU3NhcjRxVHZ4Q3pOd1VBWk1wTnFmUXI2dkhyV29XeExfOGlUekIxMXN0Q2xWVW1LNHB4NEtTVG1GTUtLcy1GWTZPTmZNYTlzSElBSnM4Y0ZkTGdQcy15T2NTN0JLcEZDVnBxMl9rZ2xISU44NTlPc1JSN0ZIUFdaVFBvNDFDcWJvSkR3cUxyUnVnTUJkWmdqYW5rWW5PZENzdXI2TGR4LUREVlVOQ2doSzlaUGxBQnpzcnpnUHVzWjRzLWpvcTFOazVVMW9xQzBSZ0R3NDlJOUlGLXdPZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNejdyaWx6NG9VU3NhcjRxVHZ4Q3pOd1VBWk1wTnFmUXI2dkhyV29XeExfOGlUekIxMXN0Q2xWVW1LNHB4NEtTVG1GTUtLcy1GWTZPTmZNYTlzSElBSnM4Y0ZkTGdQcy15T2NTN0JLcEZDVnBxMl9rZ2xISU44NTlPc1JSN0ZIUFdaVFBvNDFDcWJvSkR3cUxyUnVnTUJkWmdqYW5rWW5PZENzdXI2TGR4LUREVlVOQ2doSzlaUGxBQnpzcnpnUHVzWjRzLWpvcTFOazVVMW9xQzBSZ0R3NDlJOUlGLXdPZw?oc=5)
+
+---
+
+### [Bandas narco también disputan territorio para préstamos 'gota a gota'](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjBQQTZrU0tDLTU0Z3pvU0hGWWRDRVd2M0NQaDNxTUZNc0RsUTBsU3dVNkc4QzUtdy1LSnUtT1JZbnNRcnl2SjRqRkFVellSTVktcGVsTHhTc2dTZ2g5Vk9nWlVKTEY3OVFWMWhlZFl4aEtoVWttWmxRa1V4cnU1VDNEamJ1U3hoM0lFRno3T182bDItWGVOMW1TRU83Z294eC04Y1NoUTZWYVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Teletica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjBQQTZrU0tDLTU0Z3pvU0hGWWRDRVd2M0NQaDNxTUZNc0RsUTBsU3dVNkc4QzUtdy1LSnUtT1JZbnNRcnl2SjRqRkFVellSTVktcGVsTHhTc2dTZ2g5Vk9nWlVKTEY3OVFWMWhlZFl4aEtoVWttWmxRa1V4cnU1VDNEamJ1U3hoM0lFRno3T182bDItWGVOMW1TRU83Z294eC04Y1NoUTZWYVE?oc=5)
+
+---
+
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span> <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+---
+
+### [Un ‘gota a gota’ muerto y otro herido en Barranquilla: investigan guerra por las rutas de cobro - Revista Semana](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGlkcW1USnZzSjZhZkp5NlA2TGlXZ3FpNUJoX2FzZXpnYjR3R3lRNDBLUTZiZXlRTGp3ZTJvQkhYQ1Z0M1I4WExteTA4SVh0NF9oMmxFOVI1cTJDbER4S1JDT0ZZVHpxWWFpei1zRGY5R0t4UmcwYlhiUUZxbXl5NTdpdWZSVVd4N2NGWXF1a012bE9VYkJBZ2FuZGF3RmdMWWdmcFFkcHppNDdTZ3ZwS3poTmtQZV9qSFFkcW1MbU50VjIxYUVLaHlYdThqWGlOWjdVLU45bzN6NkRXX3NiNUtodjBDbG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGlkcW1USnZzSjZhZkp5NlA2TGlXZ3FpNUJoX2FzZXpnYjR3R3lRNDBLUTZiZXlRTGp3ZTJvQkhYQ1Z0M1I4WExteTA4SVh0NF9oMmxFOVI1cTJDbER4S1JDT0ZZVHpxWWFpei1zRGY5R0t4UmcwYlhiUUZxbXl5NTdpdWZSVVd4N2NGWXF1a012bE9VYkJBZ2FuZGF3RmdMWWdmcFFkcHppNDdTZ3ZwS3poTmtQZV9qSFFkcW1MbU50VjIxYUVLaHlYdThqWGlOWjdVLU45bzN6NkRXX3NiNUtodjBDbG8?oc=5)
+
+---
+
+### [Salario gota a gota](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQ2UzS0ZOSl9MdU9PMjFpTzNaLS1CWEZLMk9xdXlsanhXSzgtOFhQU3JEaUR2bGJycjRFdHhGbFNZbXdwMUlYRzFRcjU0SXVNSW5hV21UcUFvMkhjRHFj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [laopinion.co](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQ2UzS0ZOSl9MdU9PMjFpTzNaLS1CWEZLMk9xdXlsanhXSzgtOFhQU3JEaUR2bGJycjRFdHhGbFNZbXdwMUlYRzFRcjU0SXVNSW5hV21UcUFvMkhjRHFj?oc=5)
+
+---
+
+### [modalidades fraude navideño Paquete Fantasma Montaviajes Creditrampa Gota a Gota La Patrona IA - El Momento Nacional](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVBMUU9vTkRaVW42ODNRbjZsUXlYUXp1U0x4T0NaSklwZkhsWV85MWpjTjA5Ym8wZ09IZDNRS0tpV1lSeDZWcWE2V1RBTnFYZkEtUUJFVTRLT29tUk1ydUpVRmlHekkteElTcGJpMkpIMUVYckt2UVZuNnp3RlpJUktSX2x1LW5YOXI0eXN4NF81NzI4aFpjeW9IbkVZbk8yMXh1aTdybFNyUDNkQTRJcVJxT0tfaGU1WjAzcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVBMUU9vTkRaVW42ODNRbjZsUXlYUXp1U0x4T0NaSklwZkhsWV85MWpjTjA5Ym8wZ09IZDNRS0tpV1lSeDZWcWE2V1RBTnFYZkEtUUJFVTRLT29tUk1ydUpVRmlHekkteElTcGJpMkpIMUVYckt2UVZuNnp3RlpJUktSX2x1LW5YOXI0eXN4NF81NzI4aFpjeW9IbkVZbk8yMXh1aTdybFNyUDNkQTRJcVJxT0tfaGU1WjAzcA?oc=5)
+
+---
 
 ### [Cada gota cuenta: Por qué el mundo se reúne para hablar del agua - UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2QjBHd2VkZzV5eEJjSHVOXzlfZEg3ZUtacTVGM3lyVW54b2t1c3VUQ2w1NW9pWjJTeFhTVk1EVHcyclNnbXp6M296eFBwdXhVLUdYbUlQbw?oc=5)
 

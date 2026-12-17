@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flunitrazepam. 8 indicaciones predichas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Flunitrazepam
@@ -135,6 +135,16 @@ Fuente: [Memo.com.ar](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXb
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclk1VE1WTS1nUlZsVFJOWVNabUhQOTM5eVJoWXJEbnhULWpmZUlmb2t5YXpuWHRvNUJzTU9sNG0wVWpzTC1Bc1ppWnFvbXVQcTJpY3VsNEdXZjVmTmdxdnlzTDJvR3VyaDNnd2drLU5oVGRoeTdiQ2haempFaXByQTZJMFdfLU5EVGlLZDE1VXNpMUs4US1jYmtIRkw2TGE4SjJOLUp2dmk4QzhJTndMLXNvck13Y1ZD0gGyAUFVX3lxTE9mcWdzXzlVWDdMUC13aW5abE1GQUVxeTdTWllNVGdzV3htLUhKUmpGS3lqWlFUc3FhVmJMa0ppUVhxTGkxZW8wbWRQWXVmcmZfWXZRNF9oLU5ObzV5Znl0V1dzWFhqSVY2TkJ0VlZ4Z28tLVFmSkFRZXJzOXBtSlpJa3dad05EVVVOMjhtdzZFUXROckFlbS1QN3IwN3ZEb0pmR1ptSjdiYXNWLXpLYmFDWFE?oc=5)
+
+---
+
+### [Silvia Vidal, psicóloga, sobre la ansiedad social: "Está en los genes, porque somos seres sociales y siempre hemos vivido en grupo" - El Periódico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWpmMlNWMEJXc0trWDEzeHVsZzR6MTdHdVo3c21OeFVyOGFsd3VDdlA5bHhnb09sd19YQUx6NHExNUhmVzFsZHBuMHlFNUJhX0taN1c4TGpvelFFZm1yZ2lqdHZoV21ITEhzeW1PM3N2a2V5Nlo4bXpIS24wMlpCOTMybUtNcVQ3ck15SGQ3dVRrWTl0SWFUaGY1UVJjZXhZOE92cC1odUlSSHcxUjdHNW9iX0fSAbQBQVVfeXFMT0JrNG9LcWlqdURYYWIyNWN4WUpzWWxDQ01FWWZ2MnpWS2NsNWtNRzRHM0tLaTdwb3AxV0d1aUI0OVIwdG1DUzR1MmtPelpHZThvbmZsbEpmcnFZcWNKZk5tNlRRc1I4bTVpSjNQTWUxS2pQVWdPMDBmSHhtazN5VnppajI5SVBfQzNhTWRReS1tMDh1cDg2UU9HSm83MW00RXdxbXozeDdOSEVhS0I5RTc2WjhI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWpmMlNWMEJXc0trWDEzeHVsZzR6MTdHdVo3c21OeFVyOGFsd3VDdlA5bHhnb09sd19YQUx6NHExNUhmVzFsZHBuMHlFNUJhX0taN1c4TGpvelFFZm1yZ2lqdHZoV21ITEhzeW1PM3N2a2V5Nlo4bXpIS24wMlpCOTMybUtNcVQ3ck15SGQ3dVRrWTl0SWFUaGY1UVJjZXhZOE92cC1odUlSSHcxUjdHNW9iX0fSAbQBQVVfeXFMT0JrNG9LcWlqdURYYWIyNWN4WUpzWWxDQ01FWWZ2MnpWS2NsNWtNRzRHM0tLaTdwb3AxV0d1aUI0OVIwdG1DUzR1MmtPelpHZThvbmZsbEpmcnFZcWNKZk5tNlRRc1I4bTVpSjNQTWUxS2pQVWdPMDBmSHhtazN5VnppajI5SVBfQzNhTWRReS1tMDh1cDg2UU9HSm83MW00RXdxbXozeDdOSEVhS0I5RTc2WjhI?oc=5)
 
 ---
 
@@ -535,16 +545,6 @@ Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTd
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLTZVM3NXbzYzd3o0T1l1Vk10WThER0lwb1REOGE0RngwYnhJdG8wYlA3aEstdEdXWDg2d0licVZTVWZIZGVzWjlXNG5iaTVSakZnQnZJRVV1LXNhVHdZRHBMQjg5ODhwQ2Rsak0yM0xBcUNRczNsQzI5Z2FJOWJSb3ZyWENHaE9yamt3Z2QzbHdNS1JBMnJsOU0wTW0wcGZtU1lrRHdxNEpEdXRhdmJteFNRTWxIekVtUWtYZktjNmdmZ2lBNldrRGJzcFZBS04wd3h3a1pSTVhJT2hmQVNaUGpHbE9qRVB0LUw00gGGAkFVX3lxTFBySzNUSllnN2s1VXEzb3lTWF95Qmg5dEEwSW0tbUpuOVctVko0bWNiaE1yZG00dEVNYTdhYzRuOFBGQUJ5QjRWTjE0QTVpY21MQ3VfY2ZUaEF1VUZCVDczNHN1T1BXcmtNdDktQjlnT3hvUjkxcUFtSkJfRjZKV3FkOGthQmk1UEl0N2tDem4wdnhxa1pWUHlNWl91cmpPcVJWS0pobU5ac0d2bDRUbDFqSDloNTZkNlAxM0pQMXZ1LWlEeHBacmtya0hpZXF6enNaNE1lb0ktWW11dTZKUHNtbnVDSXFJaFRYZUxQUDYydkp4VzJoTV9JcEdiR1o1TnN5YVhwVVE?oc=5)
-
----
-
-### [Estrés, ansiedad y soledad: la otra cara de las fiestas de fin de año - El Mostrador](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenNUeklDbVFldXByVnV2WTVvY2RmYWpLSUg2cVpHV0hEc3p3OEpaRDhRN3prODA4SktCSGdQZVVRRm1OZzFFbTM4SkNhdFhmMlpkUVNObEpBVjl5N3hLa09jaVNiU0htVlZoT1NqTG5RQ1NKRXdCRUp1U3Q3UkVDUDF0Uzd3ZWlaX01yQlRIVFhVWDlWT2tPWHhzQnV5cE5fVVpjV0ZlekJPbE80Q2ZMOG0tWHJ5TGJ3OXZta09mVFlZNUliZFdfeGR5Wm8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [El Mostrador](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenNUeklDbVFldXByVnV2WTVvY2RmYWpLSUg2cVpHV0hEc3p3OEpaRDhRN3prODA4SktCSGdQZVVRRm1OZzFFbTM4SkNhdFhmMlpkUVNObEpBVjl5N3hLa09jaVNiU0htVlZoT1NqTG5RQ1NKRXdCRUp1U3Q3UkVDUDF0Uzd3ZWlaX01yQlRIVFhVWDlWT2tPWHhzQnV5cE5fVVpjV0ZlekJPbE80Q2ZMOG0tWHJ5TGJ3OXZta09mVFlZNUliZFdfeGR5Wm8?oc=5)
 
 ---
 

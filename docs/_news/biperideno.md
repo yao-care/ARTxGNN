@@ -284,6 +284,16 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDB
 
 ---
 
+### [Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas en la Escuela San José Obrero - Diario Regional Aysén](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkJ2TkRtai1PbElaTmJKWG5wYVp5RkZyM1ZYX3piY3gwZHBOQl85b1BNckRRa2g1U3pCOFNTWDlTeTRzVjlLREFJdzVYODZJWDI4U3c1WklnSDZYSFNVck1lVlE5aFBNYVNScEtMNTJiWF9lMTJXRko1WFdjbEVWM1oxNnlTWUZxODF6RDhTSjE5X1VGZE1oSElXbTZOSDhsRndwcXY4T2pZRTV0S3NlT2tHYnN1Rmp3NnBvTW5pM1JiWUVSX0JkQzdaTFhKeHJkR0VHd3ZLOWlnUjRNSHA2OEVWb2ZtX0VKVGRGVEZvWjFoU2JFOEVKV01ZbEdsQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Diario Regional Aysén](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkJ2TkRtai1PbElaTmJKWG5wYVp5RkZyM1ZYX3piY3gwZHBOQl85b1BNckRRa2g1U3pCOFNTWDlTeTRzVjlLREFJdzVYODZJWDI4U3c1WklnSDZYSFNVck1lVlE5aFBNYVNScEtMNTJiWF9lMTJXRko1WFdjbEVWM1oxNnlTWUZxODF6RDhTSjE5X1VGZE1oSElXbTZOSDhsRndwcXY4T2pZRTV0S3NlT2tHYnN1Rmp3NnBvTW5pM1JiWUVSX0JkQzdaTFhKeHJkR0VHd3ZLOWlnUjRNSHA2OEVWb2ZtX0VKVGRGVEZvWjFoU2JFOEVKV01ZbEdsQQ?oc=5)
+
+---
+
 ### [Incendios y bosque nativo. Córdoba avanza con un plan de prevención que abarca más de 200.000 hectáreas del noroeste provincial](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdnI5eUtYTXYyRGI3LUw5cC1kUVd6MXhfdm5qVzhJcW9qTzF4YUlCQUp1WUJNR0NXSmhGcGZadEJDTG9FcEtNaktlai1yeDhSMktWVWZHU0t0NllkYXJKM3MtVFJ2YU5fVzcxcThzc1hsRGhsUkxSLVN4WGJFQm5Tb1BabmRibl9TTE4zNE5Cam5PLTVnZy1mMzF0cVVyYmYxblhaM1lTbUg0UFFWTi0tT3lNa1ZDaS12cEFwWHlXMVh5ZndMYWFTaUVrSU5VNlhOLUFUMHJENF9QS3ExOHFlRnBqYzFoVkNIYk9iSHZycVExUQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcDFkQm1VTWxybEVydXRZVDZjNzIydTU2eEYtNC1GTTFlT1VJdlJwSndoNXZIRVQtZ1dyOV96Y3NuN3RxOXFfMDczNHRkTTh3ZEE5VmpqWWRva2hqSkZKb2tSVWhvRFg0OE1TXzN5S2UzX1hMdDhKMGNobXFLcUlIY3VmMkxaOEdhWHdGdFhha0JVSFNuM2dYb3FzTzkxQXZDemZtOUs0b1p6REJHcC1yWS05OXRKaDBSWTZVSlpLQ1JIVlE3aXhsMGNTaEpHbHNjYXlyZkVCR1ptQdIB9AFBVV95cUxQRGM2amkwMC1TYXlXVFZ3X0xzX2xSYjladE9sNlA0Z2l2OWF4T295eXZjNnNUZ1hYeUVzUmlFemYwc2plb3cwa0lDaXd6WElnbnVOSk5xUEFNVU5IOGdDcUxMUmNWRWxGSW1FQjZTdUVyUzFrTWplUF9iMFdLc1hLaG9NeEt4VjhTa2swbnZRWmFZTV9yOTd0NFVzZXVBak42a25zbmpuQURQS1VJS1FpaGpHUEM1akpwN1VMUElKMC0weEZmYWM2R1NGazM4a0lnT3laanFab09sdWRmZ1R4ajZLRGc5cEJacVlJUWpCbHNOSm5P?oc=5)
-
----
-
-### [REDESCA concluye el ciclo de consultas de su nuevo Plan de Trabajo con 11 instancias de diálogo, incluida por primera vez una consulta con el sector privado y las empresas - OAS - Organization of American States](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHF5d2J6SGJpZ0RmNzZUdnlYNTZwTlZQLTlDQnJ4NDRtOVRtUkxGRzFxekl0a3FwZE12RTNtTmlWblJMeFdhTFZUM3c0cmMzTDBlbXlDRWtnZnhiaWhiaENabHJmdFVuQU5iMjZNbHp6aTVwZ2lMLWpTZ2hOMnZtekxqbDdOTm45NWhuTU10bTZkMDVxNVFkdVhoTkFFRTg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [OAS - Organization of American States](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHF5d2J6SGJpZ0RmNzZUdnlYNTZwTlZQLTlDQnJ4NDRtOVRtUkxGRzFxekl0a3FwZE12RTNtTmlWblJMeFdhTFZUM3c0cmMzTDBlbXlDRWtnZnhiaWhiaENabHJmdFVuQU5iMjZNbHp6aTVwZ2lMLWpTZ2hOMnZtekxqbDdOTm45NWhuTU10bTZkMDVxNVFkdVhoTkFFRTg?oc=5)
 
 ---
 
