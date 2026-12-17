@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre acné (acne). 12 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre acné (acne). 13 noticias, 9 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre acné (acne)?">
-<strong>acné (acne)</strong> tiene actualmente <strong>12 noticias</strong> y 9 medicamentos relacionados.
+<strong>acné (acne)</strong> tiene actualmente <strong>13 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Creyendo en los anuncios de cremas para el acné de acción rápida, la mujer tuvo que acudir al médico.](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTVlQXJ4WFhENVZtbk5aTkpRaV8zc1JzRjdCbFh6UHNSd2hEQWEtZ1pxWjJLNEFkb0xqVEctb2hPUlNOR1luT1JTZlZGbi1LM09tajMyQXh2VG9mRDdLT21hclU0c1UtaWVkaE1xNUZfYlhuQVRRQTBJYTFNZ3VtX01pOS10eTVqalBGdk9pZW56aFhkMGZjdXhhVWZUdw?oc=5)
+
+2026-12-17
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTVlQXJ4WFhENVZtbk5aTkpRaV8zc1JzRjdCbFh6UHNSd2hEQWEtZ1pxWjJLNEFkb0xqVEctb2hPUlNOR1luT1JTZlZGbi1LM09tajMyQXh2VG9mRDdLT21hclU0c1UtaWVkaE1xNUZfYlhuQVRRQTBJYTFNZ3VtX01pOS10eTVqalBGdk9pZW56aFhkMGZjdXhhVWZUdw?oc=5)
+
+---
 
 ### [Sin acné por la vía clascoterona - EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>17 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>20 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (20)
+
+### [El daño en la capa protectora de los vasos sanguíneos abre vías frente a la anafilaxia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5)
+
+---
+
+### [Descubren un biomarcador para el diagnóstico y diana terapéutica en la anafilaxia](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZU5Bc2RxUmR1Z3FoNG9pd0NBTVc0MldHNjJXUTIwSUZsTF9aS0RtWXdjb1ZfaVRNYTA4RDE0NzhDT2hWci1IMHNDOU5TeUFzSmRZcVpTZ1lXVFR4QjFDOERYeVRBb0t2dnJ0VlZQbzdEU2xhSExaWVNMQXpDVFppSzdldFdaaU5kV1R3NC1kYzVjYU1sRzRMYnp4NDl2NUFaUUJqM0wtX2xtWGRBeUxMdmJDcjFnbnl3bEU1NHhmMlIyUlpFQlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZU5Bc2RxUmR1Z3FoNG9pd0NBTVc0MldHNjJXUTIwSUZsTF9aS0RtWXdjb1ZfaVRNYTA4RDE0NzhDT2hWci1IMHNDOU5TeUFzSmRZcVpTZ1lXVFR4QjFDOERYeVRBb0t2dnJ0VlZQbzdEU2xhSExaWVNMQXpDVFppSzdldFdaaU5kV1R3NC1kYzVjYU1sRzRMYnp4NDl2NUFaUUJqM0wtX2xtWGRBeUxMdmJDcjFnbnl3bEU1NHhmMlIyUlpFQlE?oc=5)
+
+---
+
+### [El deterioro de la capa protectora de los vasos sanguíneos (glicocálix) aparece como biomarcador para el diagnóstico y diana terapéutica en la anafilaxia](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLV9HZDRBaFJwRkRMZWdJXzRyNVQxZ0EzMWJwYXJneHZCbUdmYmNQeUVHX1NCQmRiR0l5bDVVSWZlWGVDWERMMkdYcjhUR1F6OVpnTUxfN29JRFltajQ3R0FNU1pSajZBR3g5RVJjcnljM2lsNU55aFlmQTZvTjNrMGdvcWhWVzBVWHd6X2Q0UnhCYkh3ZlMteFJZRTlJS0hsM1VfVWMySTBoWEUtdEIxcF9OcTI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLV9HZDRBaFJwRkRMZWdJXzRyNVQxZ0EzMWJwYXJneHZCbUdmYmNQeUVHX1NCQmRiR0l5bDVVSWZlWGVDWERMMkdYcjhUR1F6OVpnTUxfN29JRFltajQ3R0FNU1pSajZBR3g5RVJjcnljM2lsNU55aFlmQTZvTjNrMGdvcWhWVzBVWHd6X2Q0UnhCYkh3ZlMteFJZRTlJS0hsM1VfVWMySTBoWEUtdEIxcF9OcTI?oc=5)
+
+---
 
 ### [Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
 
