@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Etoricoxib. 9 indicaciones predichas."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Etoricoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Etoricoxib?">
-<strong>Etoricoxib</strong> tiene actualmente <strong>42 noticias</strong> y 9 indicaciones predichas.
+<strong>Etoricoxib</strong> tiene actualmente <strong>44 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Etoricoxib con las �
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (44)
+
+### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+---
 
 ### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
 
@@ -50,6 +60,16 @@ Esta página combina las indicaciones predichas por IA para Etoricoxib con las �
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+---
+
+### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
 
 ---
 

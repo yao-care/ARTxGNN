@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre miasis (myiasis). 8 noticias, 2 medicamentos relacionados."
 permalink: /news/myiasis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre miasis (myiasis)
@@ -45,7 +45,7 @@ Fuente: [El Espectador](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzN
 
 2026-12-16
 
-Fuente: [ElHeraldo.hn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGZMQUVBQmFZdVhVWVpOeTJNc1o1UWI2X0x6SUhMVFptWndtRkxiWjA4Y05LRlBnanBHREV0c0pxVTNtaExhRDFjSE5fd1NXcGVqMlVjV082Y256azRBd1VORUJKVmhXNkZoTFJvZm1KZDZpUzJ2OWRjRU9Jd3dMUktPZEMxTE8xckg0a1dKY0V5bVVzdjRpMDdhRmRyV1VpWUdWMlRlbzAxLXc2dzJaTXdGTk5CYUNRN2ZNQTlHallnTjA?oc=5)
+Fuente: [elheraldo.hn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGZMQUVBQmFZdVhVWVpOeTJNc1o1UWI2X0x6SUhMVFptWndtRkxiWjA4Y05LRlBnanBHREV0c0pxVTNtaExhRDFjSE5fd1NXcGVqMlVjV082Y256azRBd1VORUJKVmhXNkZoTFJvZm1KZDZpUzJ2OWRjRU9Jd3dMUktPZEMxTE8xckg0a1dKY0V5bVVzdjRpMDdhRmRyV1VpWUdWMlRlbzAxLXc2dzJaTXdGTk5CYUNRN2ZNQTlHallnTjA?oc=5)
 
 ---
 

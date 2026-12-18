@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasol. 1 indicaciones predichas."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Clobetasol
@@ -162,6 +162,16 @@ Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2FOMnQ1WkFJTXdtWUNZbWJ1ZXlmMzEyQU5YVWRPOEhoSWtheTZidFhRWnluOVk4SjJhZ1FVVVcxSmpOYU9Gay1WMjZjTllDVkpEQ0NROWM3dzFscWZSc2F0MTAyRVN3VHE5Y1drZERua0hJSUVCWGZLZVMtMXlMZTVvY2dZNERDRzhCRnZwLWEyN2RQZlpuTmp5VUltaV9ZSFE?oc=5)
+
+---
+
+### [Primera prueba de sangre para detectar diferentes tipos de cáncer es aprobada en Estados Unidos](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUZYd2J6REtBUklORTkyZDY4bkxhcVNfak1LSE9kYXExUVQwOU45X2g1Z2Z5R0dKQTRkN2FBM0JlMFo2S0JJZEV3Z2thTy1HeVJSc3pyZWpxUm1KX3BiTjhiY2FLNm5wVTBaSmJaZUdkMld2SjgyNm9HYVRmeGtVZmd5N0MzbUM3T0ZZU3hwa1Y1UndWc2J6RlJMV1VhMVMtaHVaNHlwM0ZORWM4SHJ1cFMxOG5RWFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [UnoTV](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUZYd2J6REtBUklORTkyZDY4bkxhcVNfak1LSE9kYXExUVQwOU45X2g1Z2Z5R0dKQTRkN2FBM0JlMFo2S0JJZEV3Z2thTy1HeVJSc3pyZWpxUm1KX3BiTjhiY2FLNm5wVTBaSmJaZUdkMld2SjgyNm9HYVRmeGtVZmd5N0MzbUM3T0ZZU3hwa1Y1UndWc2J6RlJMV1VhMVMtaHVaNHlwM0ZORWM4SHJ1cFMxOG5RWFE?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Fuente: [University of Colorado Anschutz](https://news.google.com/rss/articles/C
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmZ1ZGd4elRvSDZxaXBHZU1FNzJoRktCcmhYNERfQUo3WmxIc2Q4RTZqRkxGYlBZcVVnc0UyX29wbWxoLW9OeWk3UWFLVnVqM0p4aWs2YjBRSEV0TG1uYW9fcU9LT0V6enFhdnFNY3hxaF9yc3BGekZpbGl1T3lWV0Zpd0NlcGYySEU2Nk9lZFJzd1pGdnZKT0VCNVJxdm9tdXg2Ny1KWlZYVW5iVTBEc29pNU85bm10YU1hbTRXZXpLQdIBvAFBVV95cUxPRVBlcjlEQlFyc01JazlTYTF1OThWWUZjLVBtbTY1b1V6WHg0bXU5Z19uOGo2YUhNdXZIcy1Kc19hd3RZX2t2UmdoR3JtN01GNDJtMTUxWjB2anBoMl9wT1o2ZDdnMnk3SW1rb3hEclhYSWVnekVSUUJ1cWlEak1ncERxMDZkZjlpN3daQUtoeUVMMmI3aUpZczc1dVg1TlJBU1V6cF9KcU9vbVBKWDRfbEdoRG1QM1JtcXZobA?oc=5)
-
----
-
-### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">obesidad</span> <span class="news-indication-tag">tabaquismo</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 
 ---
 

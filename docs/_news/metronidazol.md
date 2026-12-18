@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metronidazol. 10 indicaciones predichas."
 permalink: /news/metronidazol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Metronidazol
@@ -60,7 +60,7 @@ Fuente: [El Espectador](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzN
 
 <span class="news-basis">Relación: “miasis” → indicación predicha «myiasis» (L5)</span>
 
-Fuente: [ElHeraldo.hn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGZMQUVBQmFZdVhVWVpOeTJNc1o1UWI2X0x6SUhMVFptWndtRkxiWjA4Y05LRlBnanBHREV0c0pxVTNtaExhRDFjSE5fd1NXcGVqMlVjV082Y256azRBd1VORUJKVmhXNkZoTFJvZm1KZDZpUzJ2OWRjRU9Jd3dMUktPZEMxTE8xckg0a1dKY0V5bVVzdjRpMDdhRmRyV1VpWUdWMlRlbzAxLXc2dzJaTXdGTk5CYUNRN2ZNQTlHallnTjA?oc=5)
+Fuente: [elheraldo.hn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGZMQUVBQmFZdVhVWVpOeTJNc1o1UWI2X0x6SUhMVFptWndtRkxiWjA4Y05LRlBnanBHREV0c0pxVTNtaExhRDFjSE5fd1NXcGVqMlVjV082Y256azRBd1VORUJKVmhXNkZoTFJvZm1KZDZpUzJ2OWRjRU9Jd3dMUktPZEMxTE8xckg0a1dKY0V5bVVzdjRpMDdhRmRyV1VpWUdWMlRlbzAxLXc2dzJaTXdGTk5CYUNRN2ZNQTlHallnTjA?oc=5)
 
 ---
 
