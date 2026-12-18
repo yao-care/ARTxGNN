@@ -1,7 +1,1907 @@
 {
-  "generated": "2026-12-18T05:02:16.319946+00:00",
-  "count": 751,
+  "generated": "2026-12-18T11:08:48.957620+00:00",
+  "count": 779,
   "news": [
+    {
+      "id": "6f4f24a34a0a",
+      "title": "Un estudio identifica nuevos efectos protectores de la cilastatina frente al daño neuronal causado por el glaucoma",
+      "published": "2026-12-18T11:02:57+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdy13aEJweDB5Qm5FTGZ0SnJ2STc0a3prbzNTSmJHdmt0b2taUWNGQ2U4LUNUX1R6aTdwSl92UGJvUWxiWTI0anZ0OENLX2Q2SmVNRE45cFB5Y0R3bkZ1WlZ4SlJrWmlyVWZBV3BCR040SWc4T0dkN1UyNUdJLVllenI2M00zeVRfS3Jja21NeWRCNkMzNnRuRm1MbXEtTnpJWjFLM0YwTkw0M2x4enBScWphNXNpNThTNUZvQTJPRWxpMTVmQlRORVdZSHVxWk1uZFlFTlZKN1ZvVTRoWWJDMHlyUFBjekVuRnNsc1FDNTV6RjJBNkhjZ1ZpUFRWdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "cabergolina",
+              "name": "Cabergolina",
+              "url": "/drugs/cabergolina/"
+            },
+            {
+              "slug": "rivastigmina",
+              "name": "Rivastigmina",
+              "url": "/drugs/rivastigmina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea527b950487",
+      "title": "“No es un catarro”: la llamada de atención de esta especialista ante el aumento de la gripe en Euskadi - Radio Nervión",
+      "published": "2026-12-18T10:37:22+00:00",
+      "sources": [
+        {
+          "name": "Radio Nervión",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4347fed5a46",
+      "title": "Sanidad investiga una web que prescribe fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS",
+      "published": "2026-12-18T09:35:56+00:00",
+      "sources": [
+        {
+          "name": "EL PAÍS",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e52481547826",
+      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
+      "published": "2026-12-18T09:10:33+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa2c50551447",
+      "title": "Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad - Diario Veterinario",
+      "published": "2026-12-18T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Veterinario",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a2db527a2cb",
+      "title": "Palpitaciones, desmayos y ansiedad: por qué las bebidas energéticas están llevando a más jóvenes a urgencias",
+      "published": "2026-12-18T07:30:01+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLV9HNklRNS1kNlM0UjNFUUN4dW4xZ3ZjWGdUN01ONHZoZEM4c05ndVYxczB6T2NsYnV2T1BDeTZMajNmYWxhN1NKYmdheHVXTUxtMHVGdjNvazY1WV84SHE0aUltMGhON0NSQmc0TzN5R2FJVndSQVhLVVoycGlKMGFtdkFnNzNRam9OY195a2tyWTZJUXVnYkR3SjlsUUVObTZJUkt5YU0wbVZkaXRHWEcxV2pSWHoybmgtSnB2N2RmUFljTXlQSnBDUnBRcHNtdHBKTkNONlJmc1VDOXdLRmhGLS1fdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21ae5c6bb1fa",
+      "title": "Cenas de empresa en navidades: ¿oportunidad para socializar o fuente de ansiedad laboral? - EFE Salud",
+      "published": "2026-12-18T06:14:23+00:00",
+      "sources": [
+        {
+          "name": "EFE Salud",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOMlhIa0NJQTYwVFJGOUN0NFJoWW1QNHNuUFdPTENHUEs3NnBlYXk5aWhGajg1YTlubms3c3ZLbjBnYXJJeG1YdThzdElkQXBuR01aUVhIQWh0VV9UZ21lRnFrV3VVVVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3683b981e010",
+      "title": "Fatiga, depresión y ansiedad: la otra cara de la esclerosis múltiple que afecta a miles de pacientes - El Debate",
+      "published": "2026-12-18T03:20:00+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzRmQUVFZXJCTlBIVGtCRDVrOVF2d240MmJROFY2TnJCWkFEb3lLUU90VS05U3Bpa3RUd1pEY2tfTmlCZjR5dU9FYmMwX2NKeWE2ZW1Hd3hwSkFuU0FGMzlUQzg5ekdzRm9oeDNNZ2gyNmZndkZldk82UHgyQzhnMzVoN2dOTi1QdDhjWW9KX0M3czg1N25fcFBJWVZoVi05SEtBZFNsaTdDOVNXN01BRTFZZzd6YXRLNzhqMTJ3VnZxTjRZQXBUc1RLWUhZTEpNTTVCX2tSRTdpZmRyc08tNnBn0gHnAUFVX3lxTFB5RGJiSnNxSEYwWG1KVkhRUXMtb19EemlPRGxiQXk5eW9haUdQTEtjX3lTOUZUOVZmSmUwLWh4LVZkUExxVC0yZ0Z5UEhPLWlPLWRXMXlKRlVGbmRrRkhFUjltR0JwdkJCd08yOUFYX3VQanJ4VmdsMXJFa1B4Yk5DUGtpMk8yS2xDTzJ5eUt1NlF2NS1mUkE0YW90N0lXVFVWVlRaQ3pXeWo2XzJuYWExV3dEbjNaNWtJVjl0ZWF6eUt4S1R1bW5ZalE5T3BQV2NvSS12bEhCX2k5elE5MjkxZ080S2ZWZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57ac721a1af5",
+      "title": "Michelle Barrass dice que las operaciones le han dejado con una ansiedad terrible y que sigue preocupada por el futuro 👉 https://bbc.in/4jU7lz2",
+      "published": "2026-12-17T22:40:06+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWmhsTkNEY0FGbjN5NFlsNE5WRUJiNG1HSkhpd245X2tRSi1vVWhjOHhSYVdWTnVvUzlOSm96OUhmck1lTndjV3lQU3BaaXotRmlmNWhxQVAyS3Q5aEJnNEJLTGZiWU14RUpNelRJVm0xTUYyaURCQThFTWlSejhtUVNxX2QxTTdSY1ZrVWZ0czI2SDl3Z1I3Zml2emtQd3B1VGJOZW1MZkVzZE9aTVBhUENjZlZsZWxSbVFVQVhNN1c4aWNxZTc2WDdTR1dwWWRqMTBmcXhraEREZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f39f8f162426",
+      "title": "¿Tu perro tiembla mucho? ¿Será ansiedad o podría ser algo más? Estas son las causas que debes conocer",
+      "published": "2026-12-17T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "Bunko.pet",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYTVsQndieTlZcEh4SWlrUzhtb1NpcElObFFQVWZjRXZ0eWx0LW92TDZ3RmZLd3JOOHVzLUtqOWpwUDJaWmViV0Y4MG5lQUMxc3ZWb0QxVUlhUi02bWwxdnhjNjdtOEhTT3Q1aVY1c3pHT2JRcWJJdlc3WnpydnJzTTBCOVBhdDYydVJvT1J1RG16aWhTQl9kbDhMZ29nZUptSGs0Mnd0ZTdhRGcxV24xUnZqNGFmU0dxX3NVbnMtSERKUHFYN29DUVg0ZHZCa2wwUVdvWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48e763859482",
+      "title": "Sofía Solá, la hija de Maru Botana, habló de sus ataques de ansiedad y reveló por qué no podía usar shorts",
+      "published": "2026-12-17T19:35:52+00:00",
+      "sources": [
+        {
+          "name": "eltrecetv",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2dGbXZCc0ZBV09UVWt6YWdfVVprenFQdkdNOUQtSWkyTHhKRF9VTjRNQVBlM3VsZlJtUEh3UHU3dEJhTUQ2N1hNaWg2ekZZdkVlRW50czN3dEVaZU4tZHc0Y2JtOVQtZE1VRll2RjJKZjVrRDhTdXI4VkpKUVJHMnVFREwzYXVRYkhOVGtILW5VNWhZd2k5X05lRG5hOEFkcDZHcGtWWGZqSm5qc05KVkZadmx4NHo1d3hpNGxSSGV0TzBSaUYyeTNOc1J0QWo2RFU5UzVvS2w3a2xzRHFtclU4RHYwUFlLVkHSAf4BQVVfeXFMUFk3VkVCNVQ4TkRrSF9MWkNfd2tOSF9jOS1RdlpJcUlwWXA5ZWhmaHlXcGhBNmp1U25GUE5ITUMzMUtla2h3bDM1MHkzX0lCdnRkWFNxYjRfY0k5Ukh5LUdIRE5FbkRQQXptbmp5NEJ1V0tTZnlnLWg1c3RKT3Q0OWl5OWtsSmswUkF6NkxQcUVxbFBNLWlNcXVsQnNDNnBWam5TMl9fNGJiTUtwaGt2Y2tyejB6a1F5Q3Y0cXNaSDFYTDNscjNoUGM3RC1lWHI4WlJDVGViXzhHaTU5YWZIY1hEVHplZWVZM3NZLXJ0bUpHcFc2c1ByR1U4a3RCb1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f239f44a7515",
+      "title": "Sofía Solá, la hija de Maru Botana, se sinceró sobre sus complejos físicos y cómo impactaron en su salud mental: \"Tuve ansiedad y ataques\"",
+      "published": "2026-12-17T19:24:46+00:00",
+      "sources": [
+        {
+          "name": "Clarin.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0UtS2xHYzIxQ1ZESWNrUWlwTnNLdlVBVDNUdmd0Z1l6Y0tzUTZJSV82VExzLVJtRG5NUC1QSzgyaDFaUnZPZDJVX1c5ejJWNVpvaTBhQ2h0aURSSC1MSzFpeU1vRU55RlZWZExoekRMMmJfd1hXXzJWQ3BMLW1ySmJvLXIxRkxWNWUxX0RVYmlVTEcyQXlNTExHNnIyRVdGRkRyLVRvU1phbzZZTzBudUNZNzQwNGVNb2RMS0JMY2xmWUhFT1BqNDJvZlF0bFgzc2xqS0thWdIB3AFBVV95cUxQRXRWTHFMVk5IOWVHSWNnWUpRV1hQYXMtV3dzUC1ITWYxSFZiQUtSWHVsdF82NGJRcWJzSnpiUzk5N2VrOU9DTVN3WkFUSjRMWnFpQnd3N3FlSnlINlpRajVVZWQ0cFRfN1Z0S0xsb2xwcF9kSUVwSDNfU29HYS1tN213eTRkdWJNa3VVaUJ2QmlSS3Jpbk0tRkJGeEFzZXZpenVHeUxjYmY2RXBZbW54T2R6YURHTEVMbGQ5RFhjN21hVE1kMU1OdDF4UEZ6STMxRWdTUkdUYnZYbFBx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e404256f59db",
+      "title": "Los psicólogos coinciden: la presión por ser feliz en Navidad puede generarnos más estrés y ansiedad",
+      "published": "2026-12-17T19:01:57+00:00",
+      "sources": [
+        {
+          "name": "Vitónica",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm45YVduWTl0ZmZTLTY5RWZWVk9tS28zb2hPOFpZODJLSlV3NnFhU1hPaWRyWUdUVU9weFFlUU91RjgtckNRT2dXcVBkOXpvcUxZbEpvV2xBYlAtQXo5V3BSQTB2ZUpDcUh1RnpoVTdSQ242V1FueG1nRDdxc25pcFc4UmYwT1lvUDdHS2thcHVmSlZTcHBzSmRwcFZSdnVYckUxM3NJd0RaZWZTOHB2UWNWZ9IBuAFBVV95cUxPQWdZeF9ncVNQZjdoaWp6ZHFVTlkwaXV5NVBQUDNkWTJPcDVQX2tZQl9LTDJvOGd0OFBzUE4zZVB4UHNMQjZ5WHAtajc1VnRvblJ2N0d0UE5fd1FZQ2thYi1YY2FHc0U4am9sUFdCTkM4TWFuQzFkRDNycHk2bDBYYmp6RURYX014aGpNbFlwOERNWWJtdFJCd1loazVqYUVfZ2VVMXRrazhoR3NVOGdENlY0UUJNMGY3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41d85b2a8a2e",
+      "title": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública",
+      "published": "2026-12-17T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5c9c3ff5aee",
+      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
+      "published": "2026-12-17T13:56:47+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8482c2046846",
+      "title": "La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña",
+      "published": "2026-12-17T12:53:46+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6878a4bf8f85",
+      "title": "Descubren un biomarcador para el diagnóstico y diana terapéutica en la anafilaxia",
+      "published": "2026-12-17T12:45:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMUFPNVRsU1kyX0lkUEY2NkNKbEMwQ3p6V1J4emJqX2lyWFlUZWd4S3BlOGViVGNNX25iSmRPYlFiMWlEQzBkSi1hbk5IdFRfSk5maUZKSXUwY3duNjg0U0d6QVdEVV8xR1ZCcWc2NnV5M05vbzg5WlB3WExselZ0N3RSWlVnNDVUMDlpeXZIclFrSFBfVjEyVmFmV1RHS0RpNmIya0czQUZncHlxckNsOW1uOVNoMnFoUE9vZHR6SzF0NXRCRkFKemkzZGRYdUHSAeoBQVVfeXFMT2MtUjloMTYtV3c1YmNzbjgzUUZpWmRVaWc1WENCUDE4VlFtaVlYNmd2dVVsa2ZsQzlRSzcyM3pGWWt6RjBaWjdKcU9XX0R1VzVqZmcyajF1SHhpSXFUMVZrV2wtTjNEVG40Q2wwd05IRkRhQy1WaFlnamxtN05sRk1WaUlRNmF3WWpFa0tOYXhCSmRKbEZESXl0R3RKVU9CLUNFN2J4c1A0M0FEdkFEQlFaYnRycnFXRVl5cFN6cHRpbkx4eG1xSlQ3VmpQVFJNMlJKdkN3LTdpb3ZJVE1jcjIyalBRVnZ6WlRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57998d883d6f",
+      "title": "Identifican biomarcador clave para diagnóstico y tratamiento en anafilaxia - Córdoba Buenas Noticias",
+      "published": "2026-12-17T12:36:53+00:00",
+      "sources": [
+        {
+          "name": "Córdoba Buenas Noticias",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2dobmJtYUJMMDVRb184RG1fYk5KQVFZTzBjSkR6STFob3NDQ2F0MkFrNUpodEQyUVlvZTZpZUJ6QXhKMVhTSWR1Y3l4V3hQSFp1VlVvQm42Y1F4QTJiM1pOMUdHbVd4aEwzUDhwMDFGdEJKSkltcjl5QnJQZVU4Wm1hYTF0SXdzdlltMk9sSWpZLXk2WUtlSjVnWVkyZWw2azlnN2piMjJOTFpjMWtUeDVnbWptMzd3NU9PRdIBwgFBVV95cUxOUzVxcDZGUk0tWnRGNlVsTk1rb09lRTlDa3Y5LTN0d05kcEl1X2VVZG1tOExBaDVvM2gyNk4wQkFyYzY2cmx3ZlZhWXN4V3h5TDdoUndobXlwT0dwWTlpWUhFTWhsQkhNazhOMGJMdE83Y2ctcmRjOHlSRWMtU056anIyRkl2WkhVd3NUSkJEWFVoMFo5QmdpaVZfb29YY2JNQ1RNN1ZKS29vRFhTQ2Vwd2ZfUGQtb05UbzV5V2VTOVlsZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d67423db337a",
+      "title": "El daño en la capa protectora de los vasos sanguíneos abre vías frente a la anafilaxia",
+      "published": "2026-12-17T12:26:39+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19da9fffe93b",
+      "title": "El deterioro de la capa protectora de los vasos sanguíneos (glicocálix) aparece como biomarcador para el diagnóstico y diana terapéutica en la anafilaxia",
+      "published": "2026-12-17T10:45:23+00:00",
+      "sources": [
+        {
+          "name": "Quirónsalud",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLV9HZDRBaFJwRkRMZWdJXzRyNVQxZ0EzMWJwYXJneHZCbUdmYmNQeUVHX1NCQmRiR0l5bDVVSWZlWGVDWERMMkdYcjhUR1F6OVpnTUxfN29JRFltajQ3R0FNU1pSajZBR3g5RVJjcnljM2lsNU55aFlmQTZvTjNrMGdvcWhWVzBVWHd6X2Q0UnhCYkh3ZlMteFJZRTlJS0hsM1VfVWMySTBoWEUtdEIxcF9OcTI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "881a66ca470d",
+      "title": "Felipe Orts, baja de última hora en Mol por culpa de un fuerte catarro",
+      "published": "2026-12-17T10:38:59+00:00",
+      "sources": [
+        {
+          "name": "Zikloland",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b27bc379781d",
+      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
+      "published": "2026-12-17T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "fcda097b38ac",
+      "title": "Oftalmólogo identifica dolor de cabeza y fatiga ocular como señales de hipermetropía - Córdoba Buenas Noticias",
+      "published": "2026-12-16T16:15:06+00:00",
+      "sources": [
+        {
+          "name": "Córdoba Buenas Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1935391c53f8",
+      "title": "Hito médico en Paraná: en el San Martín trataron un aneurisma cerebral con una técnica inédita",
+      "published": "2026-12-16T11:55:20+00:00",
+      "sources": [
+        {
+          "name": "Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVZJQXlUc0NCcEtvdVFPY2o2bGRIWDZ3UV81TTdSNC0zOG5tSkFVVjFNcVNOcHZ5dW1fdEhSdkI3LVlrMHJRZ2pvT0VKa3AzZUE5YVRQMThBWUtTVklzaG5pWDI4VzhzVUozaVloZDZRMjRHZF9RelZNakt0SWVKUUl5bkdlWVVibXhtSTl3dlNiRlduRDdNai1NMlBYN1Q50gGaAUFVX3lxTE5SVDNmR1pRYW83TVVqR0Z3amFuVFNSWTJ3WE5uVFRNTFl5ZExoOWoxbkozY1FrTUFwV3E3MHJuNFNxN19uV2FfampKeXJBX3gtMWNpMmFmMVRDNGNqZ3I0UGh1M2wxMUtWcmlXTzdNVm1TM0Z4UVFwci1sejBpYmxGakk1LWpqYUl2eHVQeVRYZmJvM1RSNUlSU3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f404893913d0",
+      "title": "Así es la cirugía de Mohs para el cáncer de piel que tiene una tasa de curación de 99% y que está disponible en Chile - El Conquistador FM",
+      "published": "2026-12-16T08:52:19+00:00",
+      "sources": [
+        {
+          "name": "El Conquistador FM",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRktEMEVvRWFRUG1pTnBjNVBEM2s4QzNSVjhadi1KZFg2VEgyVGV4NlptcVNybWV2S21GX2V1TlJiTjZndmhFdFB1ZWU5NWpfSG9NbnBybFFfRURtdEE5SDhFWEQ2VDdJUFZYOEt4RjQwMm80UlVPWGFKV2lFaUpqQnNlZ3lNTWZ5YXVncXZiNkhUVjNEQ1dUTGF6YkROM2NGNTYwb3JIbWxidE9HdTl0cTlEdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27f6e40af6fe",
+      "title": "Inédita cirugía en el Hospital San Martín por un aneurisma cerebral",
+      "published": "2026-12-16T00:51:19+00:00",
+      "sources": [
+        {
+          "name": "www.examedia.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tMDh2U0dURndiYnJGbnduUThIbUtjbi1naW90ODBRNnR4WWo1U3p5Y1pMa0NWMVFPMWlnLThrUV9IcFZBREx2TUJrV0Q1M0l1X21LTDhLbU1uVHRkUkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a9a8fb8df09",
+      "title": "Qué factores se vinculan con una recaída de alopecia, según dermatólogos",
+      "published": "2026-12-15T18:09:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "447ddcc5b862",
+      "title": "Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup",
+      "published": "2026-12-15T17:30:53+00:00",
+      "sources": [
+        {
+          "name": "El Ecosistema Startup",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb64680e1d75",
+      "title": "Veradermics: biotech del minoxidil oral sube 635% en Bolsa - El Ecosistema Startup",
+      "published": "2026-12-15T17:25:14+00:00",
+      "sources": [
+        {
+          "name": "El Ecosistema Startup",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDAxRU5FQUVCUVZ0amQtOC1pYVE0ejR1Ri04UG5CZUxsT3E0TUNYYmxnVmdINXNDTTRXU2JqUTdQUGtrM1c2Wmlzejc1X280el82NEZWWnprS0w1RGxURHpvLTVqcTFfMGF0Z1pmaDByZXFYMW5QOHFxZlZPWi1aSzMtVFU3RjhGMVlBWDNNZE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "99ad27576dbf",
+      "title": "Penélope Cruz revela que temió morir durante el rodaje de ‘La bola negra’ por posible aneurisma cerebral - El Universo",
+      "published": "2026-12-15T14:47:00+00:00",
+      "sources": [
+        {
+          "name": "El Universo",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMXpkU0cwMFFDaVFQa2hGR2JvTkV6NFR5U1pfaTZycFdtOXNfd1lKRFd4RXlBbEM4WkFLTU4tT0FOZi1RQU1OMHRwRnQ4QW1mcmtvdlIyNlBLWjh0QkJBVGZzVXV2UWNURHBxUERLeHd1cm5CVEQ5UlBsWTM1SE4wRTdtalVpdE02eXZyeGlCYnJRcUUydGZmc2FHSldLRTgxb0EyYkJ5NUoxX1RfazV6aHkyNHA1ckJNeFB1cnYzQ21mb3dBY2pDeHdMOUhTLUN0VkxVQTJNMV9kZlBrUFNuNy1fRXdmSGRCNkJCNldB0gGCAkFVX3lxTFBOVnk4bWoxVTNackVsUzVkNE5oUmhkLTRhU2NxTVQ0TEJuaUhsQ0kzaW1Ncm5zdUI2NktQV0U4NjZ1Wll3NGRlVzh6eU00QW9BSWFHc1B6YVZ3cVNJd3duLUtiUGlPYlgxNjNKajluZDhXVWFzblMwbUJjb2ZlRlBadVRkRFN4cGU2OF9YSE83VmlrYmFLVUFJSGZLalZjYThOSlpZSWNJYmNsZjNEQVFrSWI2MkEtMFpjUVJzbkE4eG1JZjRVYnZFMnBRTy0yNHkxc3d4QTJIR2RrQkFGRWF5UEVoVjJ2Wm9RMHJzZWF6MUJIM2tRMWRvWG5wNjZKWnN0UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d215205d0a92",
+      "title": "Cuándo un dolor de cabeza es señal de emergencia según experto - El Día",
+      "published": "2026-12-15T14:33:35+00:00",
+      "sources": [
+        {
+          "name": "El Día",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1J1TlYtUzlSRTI2dlZtcmdWNjRFazlkQnNBQkdvM1daUFZyVzRsVHljTEZFZWRqSVRLaFpQYVRmX3BnMGpxZk1KdFkwYXZLeFpTN2llSGgxLWJyN19zdm1tQ2dnY3J5UWJ2Sll6TTlIOVJNTXQxalFucGRPVkZ3UFVCY2lYaTZFLS05OXNORlc2aVlLbWc5bWFsZmZ1NVlfZlZyTVRRV1NmR3hGMHNHRGxZZWU3SHBkMXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84f6a304e5d",
+      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
+      "published": "2026-12-15T13:31:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46edc7f7b4b0",
+      "title": "Lucrecia Ruiz, oncóloga, sobre el cáncer de piel que ha sufrido Lindsey Vonn, Premio Princesa de Asturias: \"Habitualmente, no duele, por eso muchas personas tardan en consultar\"",
+      "published": "2026-12-15T12:02:00+00:00",
+      "sources": [
+        {
+          "name": "HOLA",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTUxLWR5V1BLeGpQYzExTGJmR01zS0RrNHd5UjJfZlUyQ3ZWM25FZjFoaVViM0NOQWZfcm1FR0x1RU1QZldPZjVHelYyMTU2ZVlPMjgyV2w1VlQ5SlRiSEhJLURaaDZFREVCVWJKYkNRQkhjdXBUaGJyMHFKU2F6MThtbVB0QmFZbzRDQ0FzVFhvaUFxUWcxSkx5Ty0ySjhDZnJIenh4VkVITEY3X0xmVUloMTZfdVpVV3FOSGNla2RpcHAzZFlZMWhoUG85WjJKWlF3eU5YbDBmREtjMDczWTQtbHhRc0FmYUpNWmhiSHNPVjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f18e5a252c59",
+      "title": "Artritis reumatoide en Yucatán: ¿por qué hay tantos casos y qué factores la agravan? - Diario de Yucatán",
+      "published": "2026-12-15T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Diario de Yucatán",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "672e8d613d7a",
+      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
+      "published": "2026-12-15T10:13:27+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a283db474c48",
+      "title": "Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina",
+      "published": "2026-12-15T10:06:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes Argentina",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cf67f0fd0d5",
+      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025",
+      "published": "2026-12-15T09:57:06+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDBYVS1IejNUaUNtaTRWWmlEYXk2dVpRdDNTcDVObTNBM19BQ1VnUG5pUi05dDU2TVhzbHR4WTJoRTVad1BUT2NYaEpndXNGeGNQZHJYUGRLTlhDQnNLTzJtQ3pmOEIxTzNnSWZocnJ0bkpYTFpncmhlVWE2emMtSXJfQXJsMWxEblBGNDE1TEU4V0pOTmpjMkxWRTA5Yk5IOC1FekFSbEVmWUMzYkhXTXVNaGhEUU1XcnIwWmVRSV9YbUFSbk9KaEJxWVItLWNPZWdwOGNSTGtibnVuR2pVWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89778884e5ba",
+      "title": "Penélope Cruz revela que temió morir durante el rodaje de 'La bola negra': \"Creía que tenía un aneurisma cerebral\" - Noticias de Gipuzkoa",
+      "published": "2026-12-15T08:45:39+00:00",
+      "sources": [
+        {
+          "name": "Noticias de Gipuzkoa",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFRpdTdsbzEwaU9KUm5tcjBwX0xTYUNaaW1tN3pwRmpoRkxjajdXcFlsRll6QmNyVDdmZFdXQXBlMVJOdm5VbmlVd0tyZTREQWJ3NzhEaXNGRFpZQWVLbkd6ZTl6V09QVWlSQ0QzNU5Gc2tJQzRrcWlSRkFTVkxfTlo3OGtvcG4xQzFTaTc0bTZ0TExUcnNVWFM2V18tTWhJa1BwamVxWjRoUzhaRmEybTZnWVRHNUFaTmQ4SDZZWS1rdDd3SVhxdDlGTjc1eDTSAdQBQVVfeXFMTlgwNHNlZkVDTklEelp5cmRHZmEtUnpxODljV0ItblI1Ql93d1h5dl9qc3Q4OEFZTmNpWkRWVXZaOHpOY1FkWE5rbl9nUDRUT1JJRXlKS1ZpZF94VjlReks0U0R0bFc4YmNjdXRNSzBraERyek1jOFg2QXdCSXNpUkkwd1AzQTdnNlNtbEhoNVFRWmRiaFlWSERGdngtc2E1cVh1NDJwT2huM2F0d0pUd2E4UmtZRjROVTFCb1JuZ0dYaWJ6NnVFaDlOZk9fMWtQbjZMOFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d98fd9c1e7a2",
+      "title": "Penélope Cruz cuenta cómo rodó el baile de La bola negra ante la sospecha de un aneurisma cerebral: \"Fui a la guerra\"",
+      "published": "2026-12-15T08:12:04+00:00",
+      "sources": [
+        {
+          "name": "Elplural.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmsxeTVlMUNGOTBfVVZnU3Q1X0pOaXUwWkJ1SkZDVUdRdHFDUG1zLUdpdmE3aHJJOHRsQU9ybkZ1bDZIYzZlQUt1b2U4T3pwQ3RQNjVTaHdaRDNFelRqcUtGdnlqNUhLblR3ak1GZnI4VXVsM2F5SFpwTkNlWnNGNHJiU3FxdWdHM0ZMUVUwdkJ5bXdjZXZEZC0xYmZETU1EcVVzZDg0LVRXdExUS295Vm5xc0dCNUUyeWFLYWVseVlLT2k0RzFoTVRBcUd3VDNzMTJvaWJ5NNIB3AFBVV95cUxNeVBmUGdyWldKRGtFNkdlZXBxSm9NVkhHYzAyc0tOaXVmZmlRNEh6NVdMaFZ4SXZZSzh0Z09YMUxjWUhHREN1ODFQMlAxMWNuLUdKUzlUSEpxRHlXN2hpVlM0SV9YcXp6T1htTHh3NG9qV3pkWVJyZmRYZXUzU1NrZ0RocFhoNlVMM2RiRWZ5YWxOUUxjWE1rZkJTdFZkYUJ4M3ZSQ2Ewbkd2aVpNRi1qVzRTX2tRTGE4MWVidWRrLU82YmFJOVFINXBPRjJWUUc5ZHhxUmc0QUN1Y2hK?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f7affed5ef1",
+      "title": "Lindsey Vonn sumó su décima operación del año tras la extirpación de un tumor",
+      "published": "2026-12-15T02:31:00+00:00",
+      "sources": [
+        {
+          "name": "Cba24n",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUNOR1Nsb0lKYm0ta0Q5cm04N2hLZ0NOYnplaUxRMmN1WW16blJvanBTY2pqSzdBeUFVVGc5SFlEcF9nNjU2LWVDR2M1VUdpWFl3OFhBbUItZEdsSW9hb3ZsUjBhdjRLc1VyN2RKTk51c2Y1NlBMa05jNDE3YTA4bFllVVl5eDNvNXY3OEp1TXUxMzhpaE9qeDBxNjlyR0lPYXQzT1VGMk1BQVVDcWgzN3dzQnR0OVd4Q3RoelpqZzNQTEhMcjRWX0xxMW1xX2N6Rnc0Sg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbc9f697b8ca",
+      "title": "Penélope Cruz relata susto que sufrió por un supuesto aneurisma cerebral mientras rodaba ‘La Bola Negra’ - Independent en Español",
+      "published": "2026-12-14T23:18:00+00:00",
+      "sources": [
+        {
+          "name": "Independent en Español",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGs0aEJIWlhORTNac2ZHMUJLZ1BJdjI4OEJpYktMZlJwb3lteDhnMWh5ZkZrSFBuWlRiSnN0VUNJZWxITW1xVEdLTlZxYXhDaW1YYVNZVjE3eEI0Vy1GdkVadWlxWVVkSnpGekdkeTVEbi1EaDA5clRCUEI4N3VLU1RheVo2SzlkSXRNaVpqMkhKd1QzVmE4Q0NZb0VKOVF2MzR1V2ZqbzMyc3dxS0hudTRoZXBHRFpfUkNWWUVfYW5qa0VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae5ad86b8103",
+      "title": "La bipolaridad que resta al Deportivo: rozaría Champions de haber sabido conservar sus ventajas - La Voz de Galicia",
+      "published": "2026-12-14T22:09:53+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolaridad",
+          "related_drugs": [
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2853d3ae80e",
+      "title": "El calvario sin fin de Lindsey Vonn: operada de cáncer en un párpado tras pasar nueve veces por el quirófano este año - El Debate",
+      "published": "2026-12-14T18:37:09+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSzhENmNXdHYwYmVkXzI1d3FHX2VneG5Gamp5dFFhYjE5enhQUmlvY2RRQ0RBaTg1N21DcVFtUm0xaWstanc0dHBVbnR1RTFXcERnRTJBSkRSN1NzT1oydGlQRHpxWFl1WFdOcEJ0bmMxRGNuMTlPNjlVUVI0X3M1SGVBeWxQVndvV2Y3Z1VXUTRnaThMT3RFeWY4eF8wYU5nenBlSTZ0ZHZlYzNXMS1hNm1naElxUlNtMy1aYUZZSDBZaFRGWXRPYlNFbnQySGRUeUVrTElNa9IB3AFBVV95cUxNZldpVkppbXpPV19ISGlENDZDRkJmaVNGVmVlcERYTWYwcUFUTzBfOTctdlVZQUhZd1VlX1NFUFpqUE8xY0JTT3Y1dmRFU2xsb1JLSnl2ZHZpc2w2T2lWcVFyUHhxNjZYS2FXeXF4SWZqOWZxWmcydU9UM21YTzRWYzhIMjZlX1ZoRWE5VFpma0pJUEx6ck9HZ1dxTkFaS3NyN3hQZ3V4akJ4bEtXbHF5VURYajNlMS1tbGpHZ0hXeTBXaWhzR2lWc0ZfVVdGeFlrUVZfM1BhT25CZ2Jp?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c304176c0f9",
+      "title": "Lindsey Vonn operada con éxito de cáncer de piel",
+      "published": "2026-12-14T18:13:02+00:00",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkhZUm1NNnNsdWNjU3pZWXJRUExwLVppMHczYXBWZERSanFRclZCczFtdmJEeGk3WnM1OHdRR3c1aDF6bUxmVEJJdWd2NnctRVVNOGE0UHFPXzZHRXAtTUdJTjNhTFNOa3Z4R0wtdjFicG5zSTc0ZjA5ckNJenpEQ3lPaF9oUGpPTExDTWhPSmp3NnRBMWVEQ2Q0RjVrdDJuN0lGOHBITVpoUGFsVXpST1B5bkdNNGtNUC00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec034e76ea64",
+      "title": "Lindsey Vonn, operada de un cáncer de piel en el párpado tras un año marcado por las lesiones - Lugares de Nieve.com",
+      "published": "2026-12-14T17:26:00+00:00",
+      "sources": [
+        {
+          "name": "Lugares de Nieve.com",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb200aTNoRjRVUmF5elpIUThGMWVxZmwzVzRnQWh0MmhER2Y5c1loV01zYXlFeDNNX29Pb3F0RDFQSlZUcGhlYXdtdzk3WlhqMUw0aDF6OFB3cVVIZU44RmRKanVKSUpkNnY2aFRFTVFCZEpfMUlDUWd6anFnbDhrenZCSmUySGVid3ZhQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2e77ff633cb",
+      "title": "Adriana Salgueiro habló del cáncer de piel que sufrió por tomar sol y cómo cambió su vida - Somos Famosos",
+      "published": "2026-12-14T16:34:25+00:00",
+      "sources": [
+        {
+          "name": "Somos Famosos",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMkRSY0dFdGFQLUJJRGJFZkVnb2RYTjNxMF9pSmRMa3ZxUlJKR2RhZ21Sb243aGt2cWRTQTZfSkI2eEN5OU01VldyeXdGdWxFMjQxYUMydFhyLXd1dy05ekhqTGF1UW1rckdWSXJubXhVSzJNYWhwNnpsalRlNXNlbkRGSmZyb203UW9IQ3hsQUMyblhsanVjMktUSlZ6QlFnVldOV2N2bldBZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bacc4017d59",
+      "title": "Cornejo y la agorafobia de los gobernadores poderosos - Los Andes",
+      "published": "2026-12-14T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "Los Andes",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "agorafobia",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "desvenlafaxina",
+              "name": "Desvenlafaxina",
+              "url": "/drugs/desvenlafaxina/"
+            },
+            {
+              "slug": "duloxetina",
+              "name": "Duloxetina",
+              "url": "/drugs/duloxetina/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamina",
+              "name": "Fluvoxamina",
+              "url": "/drugs/fluvoxamina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "olanzapina",
+              "name": "Olanzapina",
+              "url": "/drugs/olanzapina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            },
+            {
+              "slug": "zolpidem",
+              "name": "Zolpidem",
+              "url": "/drugs/zolpidem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e215b481acd7",
+      "title": "La bipolaridad de los payasos",
+      "published": "2026-12-14T03:17:28+00:00",
+      "sources": [
+        {
+          "name": "LaPrensa.hn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolaridad",
+          "related_drugs": [
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a00e1a9d6da",
+      "title": "Cómo funciona la tecnología del peine eléctrico que promete terminar con la calvicie - MDZ Online",
+      "published": "2026-12-13T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "MDZ Online",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzY5UzZrM0pGVXR1eDFDY2xKS2xrUWkxUmtkUlNyYm51ZXJJXzQ0T3YwcmlvUHFpMFRkY09pM0plcTVVR1RHYTlFNU5kLVNMUjlpWVNWejNTMHh1M2dhZHZxY2FYc3VFLXRaZ04zVVJmT1N5VjhERDhURElkOW1TdFJ3NjRxQlNvUWliT1RzRTBPdjEtM1loZHhmYWg0WmVCT3JseHRlOGlJSU8xbzM0WUZVa3Jzc1JxNS1QVkRSTTNIMDNtSmhvSW4tb25xUVI2QVc3RTBsek0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ba22d04c438",
+      "title": "Alergias alimentarias en Navidad: por qué no confundir una anafilaxia con un atracón",
+      "published": "2026-12-13T12:25:13+00:00",
+      "sources": [
+        {
+          "name": "Novamas",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c8bc6b32a1a",
+      "title": "Olga Lorena Tobar, (Hospital Universitario La Luz): \"La dificultad respiratoria nunca debe normalizarse como parte de un simple catarro\"",
+      "published": "2026-12-13T03:45:00+00:00",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObGtYakV4TEx4Z1lvTXozM2dRMml3NXpJRlZRT1M2ZG1qS2c3MmNVZ3lHdk53cTUzQjdiY3JSRm9OWFI1cXhDNHVSbHI2cjJqLXRhMGtKQnNOcUFmaXNBc09KUGd3eXREc2ZITHpCaXVnQVlfeWozWUtOcTI2VWwwWm8wbmYyc24xTDJDVzVtVUgwUE9waWw2ZHdfV1FadGt5dW1KMzExYmNHSjRnODltWUsyR0ZmTnVqTnJDTGxhbmdWSXBBX1hsQ1hSTVNkTFR0N1VBZ3BXcEdHaWQ0Y2hwS01UYXc2LWdHWmRxUlZXZmROellOWWd0RWNwelJMVU0t0gGGAkFVX3lxTE5WVlFvWmFSRHU5c3pXWDl5TE9ZUTdtSlRBNnphWUpVOGcwSTJzWTQ5ZkF0R01GYmF2UmE2N3N6R1VSRjhNREZRTkxFeGlQdUl1Q3BlVXpNMTJOdm9POU5malFIdUtmc3B3eW5wazJuQzFmMldMTzJndFJaY1lpYUM5OTJqUUR3RXpsWnZRTDdIY0pzSzZmek05c291SjFid1lldW1YNVZab2pHSDk1X1N6NVJDd185eVBKNm9zV0RjbmI4WG1QR2VDejlKNFc5R3d3QUE0Si1RdmJEN2cxb3JRNk1BZUtPOVpYYklPTEVOWkxQNTdDWGZBUEJiNlBnd2lsNmVvTGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "catarro",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6166fc5473cd",
+      "title": "La Municipalidad realizó capacitaciones para actuar ante casos de anafilaxia - Municipalidad de Paraná",
+      "published": "2026-12-12T15:43:15+00:00",
+      "sources": [
+        {
+          "name": "Municipalidad de Paraná",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVF2WlVfZm51d3NTOUMyTzdpSDJmdm5PTDlJOXhQbndrbWZGcnBSeS04MFNBYlVWTnl1a3U4dUU4MmhoZkpsRnZFSXlpSmlaRmUwZno0MlNyRnNkTUdDRWQyUkdCV2dLQnc3Y214ejVILUxPY0x6NVhncW94UndYLUVKb3NNRkRJY1d3MDAwaFliaEduM1l1SEdnNS1LTlY2VHpKRUZUUWFUb0g1TkJBUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "488b31210d4f",
+      "title": "Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”",
+      "published": "2026-12-12T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c63ab2bab6a2",
       "title": "«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia",
@@ -247,141 +2147,6 @@
               "slug": "metronidazol",
               "name": "Metronidazol",
               "url": "/drugs/metronidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d5c9c3ff5aee",
-      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
-      "published": "2026-12-17T13:56:47+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8482c2046846",
-      "title": "La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña",
-      "published": "2026-12-17T12:53:46+00:00",
-      "sources": [
-        {
-          "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migraña",
-          "related_drugs": [
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "clenbuterol",
-              "name": "Clenbuterol",
-              "url": "/drugs/clenbuterol/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -927,51 +2692,6 @@
       ]
     },
     {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a431a35c21e4",
       "title": "Cáncer medular de tiroides: Si se diagnostica a una persona, es necesaria una evaluación de riesgos para toda la familia.",
       "published": "2026-12-16T00:16:21+00:00",
@@ -1191,96 +2911,6 @@
               "slug": "metotrexato",
               "name": "Metotrexato",
               "url": "/drugs/metotrexato/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "672e8d613d7a",
-      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
-      "published": "2026-12-15T10:13:27+00:00",
-      "sources": [
-        {
-          "name": "El Globalfarma",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cf67f0fd0d5",
-      "title": "Sanidad publica un plan de contingencia ante episodios de falta de suministros esenciales como el del apagón de 2025",
-      "published": "2026-12-15T09:57:06+00:00",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUI2MDBYVS1IejNUaUNtaTRWWmlEYXk2dVpRdDNTcDVObTNBM19BQ1VnUG5pUi05dDU2TVhzbHR4WTJoRTVad1BUT2NYaEpndXNGeGNQZHJYUGRLTlhDQnNLTzJtQ3pmOEIxTzNnSWZocnJ0bkpYTFpncmhlVWE2emMtSXJfQXJsMWxEblBGNDE1TEU4V0pOTmpjMkxWRTA5Yk5IOC1FekFSbEVmWUMzYkhXTXVNaGhEUU1XcnIwWmVRSV9YbUFSbk9KaEJxWVItLWNPZWdwOGNSTGtibnVuR2pVWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
             }
           ]
         }
@@ -2501,26 +4131,6 @@
       ]
     },
     {
-      "id": "b27bc379781d",
-      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
-      "published": "2026-12-17T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
-        }
-      ]
-    },
-    {
       "id": "f1ef9d423818",
       "title": "Ojo seco en niños por el uso de pantallas: estos son los síntomas que debes reconocer - Imagen Radio",
       "published": "2026-12-16T19:27:56+00:00",
@@ -2786,36 +4396,6 @@
       ]
     },
     {
-      "id": "d67423db337a",
-      "title": "El daño en la capa protectora de los vasos sanguíneos abre vías frente a la anafilaxia",
-      "published": "2026-12-17T12:26:39+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f169f4c60d1d",
       "title": "Descubren un biomarcador para el diagnóstico y diana terapéutica en la anafilaxia",
       "published": "2026-12-17T12:26:11+00:00",
@@ -2960,36 +4540,6 @@
               "slug": "thioridazine",
               "name": "Thioridazine",
               "url": "/drugs/thioridazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "19da9fffe93b",
-      "title": "El deterioro de la capa protectora de los vasos sanguíneos (glicocálix) aparece como biomarcador para el diagnóstico y diana terapéutica en la anafilaxia",
-      "published": "2026-12-17T10:45:23+00:00",
-      "sources": [
-        {
-          "name": "Quirónsalud",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLV9HZDRBaFJwRkRMZWdJXzRyNVQxZ0EzMWJwYXJneHZCbUdmYmNQeUVHX1NCQmRiR0l5bDVVSWZlWGVDWERMMkdYcjhUR1F6OVpnTUxfN29JRFltajQ3R0FNU1pSajZBR3g5RVJjcnljM2lsNU55aFlmQTZvTjNrMGdvcWhWVzBVWHd6X2Q0UnhCYkh3ZlMteFJZRTlJS0hsM1VfVWMySTBoWEUtdEIxcF9OcTI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -3630,31 +5180,6 @@
       ]
     },
     {
-      "id": "1935391c53f8",
-      "title": "Hito médico en Paraná: en el San Martín trataron un aneurisma cerebral con una técnica inédita",
-      "published": "2026-12-16T11:55:20+00:00",
-      "sources": [
-        {
-          "name": "Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVZJQXlUc0NCcEtvdVFPY2o2bGRIWDZ3UV81TTdSNC0zOG5tSkFVVjFNcVNOcHZ5dW1fdEhSdkI3LVlrMHJRZ2pvT0VKa3AzZUE5YVRQMThBWUtTVklzaG5pWDI4VzhzVUozaVloZDZRMjRHZF9RelZNakt0SWVKUUl5bkdlWVVibXhtSTl3dlNiRlduRDdNai1NMlBYN1Q50gGaAUFVX3lxTE5SVDNmR1pRYW83TVVqR0Z3amFuVFNSWTJ3WE5uVFRNTFl5ZExoOWoxbkozY1FrTUFwV3E3MHJuNFNxN19uV2FfampKeXJBX3gtMWNpMmFmMVRDNGNqZ3I0UGh1M2wxMUtWcmlXTzdNVm1TM0Z4UVFwci1sejBpYmxGakk1LWpqYUl2eHVQeVRYZmJvM1RSNUlSU3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9c0b55ffded9",
       "title": "Sin acné por la vía clascoterona - EFE Salud",
       "published": "2026-12-16T09:09:08+00:00",
@@ -3685,31 +5210,6 @@
       ]
     },
     {
-      "id": "27f6e40af6fe",
-      "title": "Inédita cirugía en el Hospital San Martín por un aneurisma cerebral",
-      "published": "2026-12-16T00:51:19+00:00",
-      "sources": [
-        {
-          "name": "www.examedia.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tMDh2U0dURndiYnJGbnduUThIbUtjbi1naW90ODBRNnR4WWo1U3p5Y1pMa0NWMVFPMWlnLThrUV9IcFZBREx2TUJrV0Q1M0l1X21LTDhLbU1uVHRkUkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8e448e5a8dbd",
       "title": "La influencer Cristina Cerqueiras, tras anunciar que tiene cáncer meses después de dar a luz: \"Tengo momentos en los que me gustaría escapar\"",
       "published": "2026-12-15T14:49:38+00:00",
@@ -3734,61 +5234,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "99ad27576dbf",
-      "title": "Penélope Cruz revela que temió morir durante el rodaje de ‘La bola negra’ por posible aneurisma cerebral - El Universo",
-      "published": "2026-12-15T14:47:00+00:00",
-      "sources": [
-        {
-          "name": "El Universo",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMXpkU0cwMFFDaVFQa2hGR2JvTkV6NFR5U1pfaTZycFdtOXNfd1lKRFd4RXlBbEM4WkFLTU4tT0FOZi1RQU1OMHRwRnQ4QW1mcmtvdlIyNlBLWjh0QkJBVGZzVXV2UWNURHBxUERLeHd1cm5CVEQ5UlBsWTM1SE4wRTdtalVpdE02eXZyeGlCYnJRcUUydGZmc2FHSldLRTgxb0EyYkJ5NUoxX1RfazV6aHkyNHA1ckJNeFB1cnYzQ21mb3dBY2pDeHdMOUhTLUN0VkxVQTJNMV9kZlBrUFNuNy1fRXdmSGRCNkJCNldB0gGCAkFVX3lxTFBOVnk4bWoxVTNackVsUzVkNE5oUmhkLTRhU2NxTVQ0TEJuaUhsQ0kzaW1Ncm5zdUI2NktQV0U4NjZ1Wll3NGRlVzh6eU00QW9BSWFHc1B6YVZ3cVNJd3duLUtiUGlPYlgxNjNKajluZDhXVWFzblMwbUJjb2ZlRlBadVRkRFN4cGU2OF9YSE83VmlrYmFLVUFJSGZLalZjYThOSlpZSWNJYmNsZjNEQVFrSWI2MkEtMFpjUVJzbkE4eG1JZjRVYnZFMnBRTy0yNHkxc3d4QTJIR2RrQkFGRWF5UEVoVjJ2Wm9RMHJzZWF6MUJIM2tRMWRvWG5wNjZKWnN0UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a84f6a304e5d",
-      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
-      "published": "2026-12-15T13:31:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -3883,256 +5328,6 @@
               "slug": "oxibutinina",
               "name": "Oxibutinina",
               "url": "/drugs/oxibutinina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "89778884e5ba",
-      "title": "Penélope Cruz revela que temió morir durante el rodaje de 'La bola negra': \"Creía que tenía un aneurisma cerebral\" - Noticias de Gipuzkoa",
-      "published": "2026-12-15T08:45:39+00:00",
-      "sources": [
-        {
-          "name": "Noticias de Gipuzkoa",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFRpdTdsbzEwaU9KUm5tcjBwX0xTYUNaaW1tN3pwRmpoRkxjajdXcFlsRll6QmNyVDdmZFdXQXBlMVJOdm5VbmlVd0tyZTREQWJ3NzhEaXNGRFpZQWVLbkd6ZTl6V09QVWlSQ0QzNU5Gc2tJQzRrcWlSRkFTVkxfTlo3OGtvcG4xQzFTaTc0bTZ0TExUcnNVWFM2V18tTWhJa1BwamVxWjRoUzhaRmEybTZnWVRHNUFaTmQ4SDZZWS1rdDd3SVhxdDlGTjc1eDTSAdQBQVVfeXFMTlgwNHNlZkVDTklEelp5cmRHZmEtUnpxODljV0ItblI1Ql93d1h5dl9qc3Q4OEFZTmNpWkRWVXZaOHpOY1FkWE5rbl9nUDRUT1JJRXlKS1ZpZF94VjlReks0U0R0bFc4YmNjdXRNSzBraERyek1jOFg2QXdCSXNpUkkwd1AzQTdnNlNtbEhoNVFRWmRiaFlWSERGdngtc2E1cVh1NDJwT2huM2F0d0pUd2E4UmtZRjROVTFCb1JuZ0dYaWJ6NnVFaDlOZk9fMWtQbjZMOFU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d98fd9c1e7a2",
-      "title": "Penélope Cruz cuenta cómo rodó el baile de La bola negra ante la sospecha de un aneurisma cerebral: \"Fui a la guerra\"",
-      "published": "2026-12-15T08:12:04+00:00",
-      "sources": [
-        {
-          "name": "Elplural.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmsxeTVlMUNGOTBfVVZnU3Q1X0pOaXUwWkJ1SkZDVUdRdHFDUG1zLUdpdmE3aHJJOHRsQU9ybkZ1bDZIYzZlQUt1b2U4T3pwQ3RQNjVTaHdaRDNFelRqcUtGdnlqNUhLblR3ak1GZnI4VXVsM2F5SFpwTkNlWnNGNHJiU3FxdWdHM0ZMUVUwdkJ5bXdjZXZEZC0xYmZETU1EcVVzZDg0LVRXdExUS295Vm5xc0dCNUUyeWFLYWVseVlLT2k0RzFoTVRBcUd3VDNzMTJvaWJ5NNIB3AFBVV95cUxNeVBmUGdyWldKRGtFNkdlZXBxSm9NVkhHYzAyc0tOaXVmZmlRNEh6NVdMaFZ4SXZZSzh0Z09YMUxjWUhHREN1ODFQMlAxMWNuLUdKUzlUSEpxRHlXN2hpVlM0SV9YcXp6T1htTHh3NG9qV3pkWVJyZmRYZXUzU1NrZ0RocFhoNlVMM2RiRWZ5YWxOUUxjWE1rZkJTdFZkYUJ4M3ZSQ2Ewbkd2aVpNRi1qVzRTX2tRTGE4MWVidWRrLU82YmFJOVFINXBPRjJWUUc5ZHhxUmc0QUN1Y2hK?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2bacc4017d59",
-      "title": "Cornejo y la agorafobia de los gobernadores poderosos - Los Andes",
-      "published": "2026-12-14T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "Los Andes",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "agoraphobia",
-          "keyword": "agorafobia",
-          "related_drugs": [
-            {
-              "slug": "agomelatina",
-              "name": "Agomelatina",
-              "url": "/drugs/agomelatina/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "desvenlafaxina",
-              "name": "Desvenlafaxina",
-              "url": "/drugs/desvenlafaxina/"
-            },
-            {
-              "slug": "duloxetina",
-              "name": "Duloxetina",
-              "url": "/drugs/duloxetina/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "fluvoxamina",
-              "name": "Fluvoxamina",
-              "url": "/drugs/fluvoxamina/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            },
-            {
-              "slug": "olanzapina",
-              "name": "Olanzapina",
-              "url": "/drugs/olanzapina/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            },
-            {
-              "slug": "zolpidem",
-              "name": "Zolpidem",
-              "url": "/drugs/zolpidem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6ba22d04c438",
-      "title": "Alergias alimentarias en Navidad: por qué no confundir una anafilaxia con un atracón",
-      "published": "2026-12-13T12:25:13+00:00",
-      "sources": [
-        {
-          "name": "Novamas",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6166fc5473cd",
-      "title": "La Municipalidad realizó capacitaciones para actuar ante casos de anafilaxia - Municipalidad de Paraná",
-      "published": "2026-12-12T15:43:15+00:00",
-      "sources": [
-        {
-          "name": "Municipalidad de Paraná",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVF2WlVfZm51d3NTOUMyTzdpSDJmdm5PTDlJOXhQbndrbWZGcnBSeS04MFNBYlVWTnl1a3U4dUU4MmhoZkpsRnZFSXlpSmlaRmUwZno0MlNyRnNkTUdDRWQyUkdCV2dLQnc3Y214ejVILUxPY0x6NVhncW94UndYLUVKb3NNRkRJY1d3MDAwaFliaEduM1l1SEdnNS1LTlY2VHpKRUZUUWFUb0g1TkJBUA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "488b31210d4f",
-      "title": "Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”",
-      "published": "2026-12-12T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -6515,166 +7710,6 @@
       ]
     },
     {
-      "id": "9a9a8fb8df09",
-      "title": "Qué factores se vinculan con una recaída de alopecia, según dermatólogos",
-      "published": "2026-12-15T18:09:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "447ddcc5b862",
-      "title": "Veradermics, la biotech de la calvicie, vale US$5.300M - El Ecosistema Startup",
-      "published": "2026-12-15T17:30:53+00:00",
-      "sources": [
-        {
-          "name": "El Ecosistema Startup",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvicie",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bb64680e1d75",
-      "title": "Veradermics: biotech del minoxidil oral sube 635% en Bolsa - El Ecosistema Startup",
-      "published": "2026-12-15T17:25:14+00:00",
-      "sources": [
-        {
-          "name": "El Ecosistema Startup",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDAxRU5FQUVCUVZ0amQtOC1pYVE0ejR1Ri04UG5CZUxsT3E0TUNYYmxnVmdINXNDTTRXU2JqUTdQUGtrM1c2Wmlzejc1X280el82NEZWWnprS0w1RGxURHpvLTVqcTFfMGF0Z1pmaDByZXFYMW5QOHFxZlZPWi1aSzMtVFU3RjhGMVlBWDNNZE4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
-        }
-      ]
-    },
-    {
       "id": "5298129026f8",
       "title": "Plan de Choque en Salud alcanza el 65,94 % de solicitudes resueltas y supera el millón de pacientes atendidos",
       "published": "2026-12-15T16:48:53+00:00",
@@ -6739,215 +7774,6 @@
               "slug": "baclofeno",
               "name": "Baclofeno",
               "url": "/drugs/baclofeno/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f18e5a252c59",
-      "title": "Artritis reumatoide en Yucatán: ¿por qué hay tantos casos y qué factores la agravan? - Diario de Yucatán",
-      "published": "2026-12-15T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Diario de Yucatán",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a283db474c48",
-      "title": "Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina",
-      "published": "2026-12-15T10:06:00+00:00",
-      "sources": [
-        {
-          "name": "Forbes Argentina",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvicie",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae5ad86b8103",
-      "title": "La bipolaridad que resta al Deportivo: rozaría Champions de haber sabido conservar sus ventajas - La Voz de Galicia",
-      "published": "2026-12-14T22:09:53+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolaridad",
-          "related_drugs": [
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fcdbcff82770",
-      "title": "La bipolaridad de los payasos",
-      "published": "2026-12-14T03:13:00+00:00",
-      "sources": [
-        {
-          "name": "www.laprensa.hn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolaridad",
-          "related_drugs": [
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a00e1a9d6da",
-      "title": "Cómo funciona la tecnología del peine eléctrico que promete terminar con la calvicie - MDZ Online",
-      "published": "2026-12-13T23:01:00+00:00",
-      "sources": [
-        {
-          "name": "MDZ Online",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzY5UzZrM0pGVXR1eDFDY2xKS2xrUWkxUmtkUlNyYm51ZXJJXzQ0T3YwcmlvUHFpMFRkY09pM0plcTVVR1RHYTlFNU5kLVNMUjlpWVNWejNTMHh1M2dhZHZxY2FYc3VFLXRaZ04zVVJmT1N5VjhERDhURElkOW1TdFJ3NjRxQlNvUWliT1RzRTBPdjEtM1loZHhmYWg0WmVCT3JseHRlOGlJSU8xbzM0WUZVa3Jzc1JxNS1QVkRSTTNIMDNtSmhvSW4tb25xUVI2QVc3RTBsek0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvicie",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }

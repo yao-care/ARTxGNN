@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre aneurisma cerebral (brain aneurysm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 18 noticias, 1 medicamentos relacionados."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre aneurisma cerebral (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre aneurisma cerebral (brain aneurysm)?">
-<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «aneurisma cerebral» 
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
+
+### [Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+2026-12-17
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+---
 
 ### [Hito médico en Paraná: en el San Martín trataron un aneurisma cerebral con una técnica inédita](https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVZJQXlUc0NCcEtvdVFPY2o2bGRIWDZ3UV81TTdSNC0zOG5tSkFVVjFNcVNOcHZ5dW1fdEhSdkI3LVlrMHJRZ2pvT0VKa3AzZUE5YVRQMThBWUtTVklzaG5pWDI4VzhzVUozaVloZDZRMjRHZF9RelZNakt0SWVKUUl5bkdlWVVibXhtSTl3dlNiRlduRDdNai1NMlBYN1Q50gGaAUFVX3lxTE5SVDNmR1pRYW83TVVqR0Z3amFuVFNSWTJ3WE5uVFRNTFl5ZExoOWoxbkozY1FrTUFwV3E3MHJuNFNxN19uV2FfampKeXJBX3gtMWNpMmFmMVRDNGNqZ3I0UGh1M2wxMUtWcmlXTzdNVm1TM0Z4UVFwci1sejBpYmxGakk1LWpqYUl2eHVQeVRYZmJvM1RSNUlSU3c?oc=5)
 
@@ -77,6 +85,14 @@ Fuente: [Noticias de Gipuzkoa](https://news.google.com/rss/articles/CBMizwFBVV95
 2026-12-15
 
 Fuente: [Elplural.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmsxeTVlMUNGOTBfVVZnU3Q1X0pOaXUwWkJ1SkZDVUdRdHFDUG1zLUdpdmE3aHJJOHRsQU9ybkZ1bDZIYzZlQUt1b2U4T3pwQ3RQNjVTaHdaRDNFelRqcUtGdnlqNUhLblR3ak1GZnI4VXVsM2F5SFpwTkNlWnNGNHJiU3FxdWdHM0ZMUVUwdkJ5bXdjZXZEZC0xYmZETU1EcVVzZDg0LVRXdExUS295Vm5xc0dCNUUyeWFLYWVseVlLT2k0RzFoTVRBcUd3VDNzMTJvaWJ5NNIB3AFBVV95cUxNeVBmUGdyWldKRGtFNkdlZXBxSm9NVkhHYzAyc0tOaXVmZmlRNEh6NVdMaFZ4SXZZSzh0Z09YMUxjWUhHREN1ODFQMlAxMWNuLUdKUzlUSEpxRHlXN2hpVlM0SV9YcXp6T1htTHh3NG9qV3pkWVJyZmRYZXUzU1NrZ0RocFhoNlVMM2RiRWZ5YWxOUUxjWE1rZkJTdFZkYUJ4M3ZSQ2Ewbkd2aVpNRi1qVzRTX2tRTGE4MWVidWRrLU82YmFJOVFINXBPRjJWUUc5ZHhxUmc0QUN1Y2hK?oc=5)
+
+---
+
+### [Penélope Cruz relata susto que sufrió por un supuesto aneurisma cerebral mientras rodaba ‘La Bola Negra’ - Independent en Español](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGs0aEJIWlhORTNac2ZHMUJLZ1BJdjI4OEJpYktMZlJwb3lteDhnMWh5ZkZrSFBuWlRiSnN0VUNJZWxITW1xVEdLTlZxYXhDaW1YYVNZVjE3eEI0Vy1GdkVadWlxWVVkSnpGekdkeTVEbi1EaDA5clRCUEI4N3VLU1RheVo2SzlkSXRNaVpqMkhKd1QzVmE4Q0NZb0VKOVF2MzR1V2ZqbzMyc3dxS0hudTRoZXBHRFpfUkNWWUVfYW5qa0VB?oc=5)
+
+2026-12-14
+
+Fuente: [Independent en Español](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGs0aEJIWlhORTNac2ZHMUJLZ1BJdjI4OEJpYktMZlJwb3lteDhnMWh5ZkZrSFBuWlRiSnN0VUNJZWxITW1xVEdLTlZxYXhDaW1YYVNZVjE3eEI0Vy1GdkVadWlxWVVkSnpGekdkeTVEbi1EaDA5clRCUEI4N3VLU1RheVo2SzlkSXRNaVpqMkhKd1QzVmE4Q0NZb0VKOVF2MzR1V2ZqbzMyc3dxS0hudTRoZXBHRFpfUkNWWUVfYW5qa0VB?oc=5)
 
 ---
 
