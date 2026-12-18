@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre aneurisma cerebral (brain aneurysm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre aneurisma cerebral (brain aneurysm)?">
-<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «aneurisma cerebral» 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Primera vez en el NOA: médicos de Jujuy realizaron exitosa cirugía por aneurisma cerebral - Secretaría de Comunicación y Gobierno Abierto](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjlua3dJNWZJNllmMEh1NmlHZFk2N0xESGltY0ZoZVJOemJZRTQtSmRvVzduektOSlF3YUF6WnZ5bkNRajcxdmZuclh4dUs4UFpzcWp5UGN1eXpfWm1ncHU3YVlGRWtncVY0YTZZOUdmc3BveGdyWkhhM2VaS2NaT0Q5U051V3VyODUxcFZrd0pBYUhqekhjUjZaaTRvaHMyUnc2bkMxQUU4WmlLR1QwQl85N3BoaTZneXfSAboBQVVfeXFMUE45bmt3STVmSTZZZjBIdTZpR2RZNjdMREhpbWNGaGVSTnpiWUU0LUpkb1c3bnpLTkpRd2FBelp2eW5DUWo3MXZmbnJYeHVLOFBac3FqeVBjdXl6X1ptZ3B1N2FZRkVrZ3FWNGE2WTlHZnNwb3hnclpIYTNlWktjWk9EOVNOdVd1cjg1MXBWa3dKQWFIanpIY1I2Wmk0b2hzMlJ3Nm5DMUFFOFppS0dUMEJfOTdwaGk2Z3l3?oc=5)
+
+2026-12-18
+
+Fuente: [Secretaría de Comunicación y Gobierno Abierto](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjlua3dJNWZJNllmMEh1NmlHZFk2N0xESGltY0ZoZVJOemJZRTQtSmRvVzduektOSlF3YUF6WnZ5bkNRajcxdmZuclh4dUs4UFpzcWp5UGN1eXpfWm1ncHU3YVlGRWtncVY0YTZZOUdmc3BveGdyWkhhM2VaS2NaT0Q5U051V3VyODUxcFZrd0pBYUhqekhjUjZaaTRvaHMyUnc2bkMxQUU4WmlLR1QwQl85N3BoaTZneXfSAboBQVVfeXFMUE45bmt3STVmSTZZZjBIdTZpR2RZNjdMREhpbWNGaGVSTnpiWUU0LUpkb1c3bnpLTkpRd2FBelp2eW5DUWo3MXZmbnJYeHVLOFBac3FqeVBjdXl6X1ptZ3B1N2FZRkVrZ3FWNGE2WTlHZnNwb3hnclpIYTNlWktjWk9EOVNOdVd1cjg1MXBWa3dKQWFIanpIY1I2Wmk0b2hzMlJ3Nm5DMUFFOFppS0dUMEJfOTdwaGk2Z3l3?oc=5)
+
+---
 
 ### [Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>13 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>15 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (15)
+
+### [Los tratamientos que cada vez interesan a más hombres: entrecejo, ojeras y marcas de acné - El Economista](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQW9xLVdrRk95NlJrZ2FfMlN2QkZtWTBWSXBfeWZQNmFxOWp1V3kwU29DMEVvZXZzeG4tZFJoVDJHZ2JuQU1WaHJfdnV1TG40WUdEMVdDdmRWdjVvQ3NwaHdyVFNtTDVUUzVWZUlmT19WQ3V4V0lycDVrUHRKN0FIWUNiWkZKZk5mRUp1dVd5Wkw0c1p2V0ZWLVM5b3hIQ3JxS2p3WjBwNE8tTkZsbEtOdWtxNmhpdUc2dmVxZjBQQ3dGaUZXYTVhd0I2OUJpbWxIV1pPV3QyQUNwaThZaERuazhTYXh6TlZQQ3ROMFU2NXA1R0JSZFE0ZGVNQlYxTUZvWHJSV3BwQzPSAfMBQVVfeXFMTmw5azBrVFloUlBjbWRES0wwcXQ1WFM3RWpydmRQZWxqY0ZPTHNSSjBmay1yQk41d1JzOWRiUGRXQW84Rm94ODR2YVdTSWRfeXhJbWNZWjBlVklOT2lMMjFkMnU3ai01eGcxVy1rYUlJNWlrVWJwcklPVTc3QUItQTNBY0NWWUJQdTVsMFF3R0VWc2NaM1pLQmFpdjdPMS1JLWtEUnhneDBVdlJkTWxvS1FsSDYzUzZFdEVGdmt1NDlRVFp3Z0tFSlpZMG5mSGVqcmNZM3d2VG1NbXdvYWtPR2p5d2x6Mlo4VWE1TW1DSk5scm93?oc=5)
+
+2026-12-18 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQW9xLVdrRk95NlJrZ2FfMlN2QkZtWTBWSXBfeWZQNmFxOWp1V3kwU29DMEVvZXZzeG4tZFJoVDJHZ2JuQU1WaHJfdnV1TG40WUdEMVdDdmRWdjVvQ3NwaHdyVFNtTDVUUzVWZUlmT19WQ3V4V0lycDVrUHRKN0FIWUNiWkZKZk5mRUp1dVd5Wkw0c1p2V0ZWLVM5b3hIQ3JxS2p3WjBwNE8tTkZsbEtOdWtxNmhpdUc2dmVxZjBQQ3dGaUZXYTVhd0I2OUJpbWxIV1pPV3QyQUNwaThZaERuazhTYXh6TlZQQ3ROMFU2NXA1R0JSZFE0ZGVNQlYxTUZvWHJSV3BwQzPSAfMBQVVfeXFMTmw5azBrVFloUlBjbWRES0wwcXQ1WFM3RWpydmRQZWxqY0ZPTHNSSjBmay1yQk41d1JzOWRiUGRXQW84Rm94ODR2YVdTSWRfeXhJbWNZWjBlVklOT2lMMjFkMnU3ai01eGcxVy1rYUlJNWlrVWJwcklPVTc3QUItQTNBY0NWWUJQdTVsMFF3R0VWc2NaM1pLQmFpdjdPMS1JLWtEUnhneDBVdlJkTWxvS1FsSDYzUzZFdEVGdmt1NDlRVFp3Z0tFSlpZMG5mSGVqcmNZM3d2VG1NbXdvYWtPR2p5d2x6Mlo4VWE1TW1DSk5scm93?oc=5)
+
+---
+
+### [¿Te maquillas todos los días? 6 hábitos que tenemos normalizados y podrían estar provocándote acné](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWVqQWY1aDhlQmhvSHBjam95eEJ5SndaOVpjcVpoWlRKOXVRdDNocFpMMmFWblNHUDl6TzJvN0ZPWVE1RVpqbDlJZlRHUTJFcHBndEhRYS1QUUpqVXZKaHo2OERaTjR6MkFSM2ZIUGJ3V09PMi13azNtejVqTnlvbThtNlBKTFNFRlhrOEtaNkdoSWlVNFNQZ19mYnV3ZkFyZ1ZzM1ZJZ3hZTno4QzFHYWxJVkRaNWxCbGxmTDFLTWhMdDUtNEtpTzlYZDA3RjN2UVJEbk9zd1U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Glamstar](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWVqQWY1aDhlQmhvSHBjam95eEJ5SndaOVpjcVpoWlRKOXVRdDNocFpMMmFWblNHUDl6TzJvN0ZPWVE1RVpqbDlJZlRHUTJFcHBndEhRYS1QUUpqVXZKaHo2OERaTjR6MkFSM2ZIUGJ3V09PMi13azNtejVqTnlvbThtNlBKTFNFRlhrOEtaNkdoSWlVNFNQZ19mYnV3ZkFyZ1ZzM1ZJZ3hZTno4QzFHYWxJVkRaNWxCbGxmTDFLTWhMdDUtNEtpTzlYZDA3RjN2UVJEbk9zd1U?oc=5)
+
+---
 
 ### [Creyendo en los anuncios de cremas para el acné de acción rápida, la mujer tuvo que acudir al médico.](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTVlQXJ4WFhENVZtbk5aTkpRaV8zc1JzRjdCbFh6UHNSd2hEQWEtZ1pxWjJLNEFkb0xqVEctb2hPUlNOR1luT1JTZlZGbi1LM09tajMyQXh2VG9mRDdLT21hclU0c1UtaWVkaE1xNUZfYlhuQVRRQTBJYTFNZ3VtX01pOS10eTVqalBGdk9pZW56aFhkMGZjdXhhVWZUdw?oc=5)
 

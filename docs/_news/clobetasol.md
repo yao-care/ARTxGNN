@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Lindsey Vonn se somete a la extirpación de células cancerosas del párpado: «Se acabó el cáncer para mí - Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+---
+
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">anafilaxia</span>
@@ -325,6 +335,16 @@ Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkhZU
 
 ---
 
+### [Lindsey Vonn, operada de un cáncer de piel en el párpado tras un año marcado por las lesiones - Lugares de Nieve.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRU5rT0xhcC1HSWQzMDgwMDdKWFhreG9qckE1Y0RyUnJfcGpiNGNkbXFKV0FYMkpjVk8tZ1ZGX0ZxLVRQTEhRWko0R2Zkc3Y3Zk96WExTVEczZ25FYVQ3V2R5dUFjeFVvcmlRS3Q1VHBJTFRFcGhSVHMyVThoNDFnallNcHQ5WXBWU0Rva19MVGZfV04x?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Lugares de Nieve.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRU5rT0xhcC1HSWQzMDgwMDdKWFhreG9qckE1Y0RyUnJfcGpiNGNkbXFKV0FYMkpjVk8tZ1ZGX0ZxLVRQTEhRWko0R2Zkc3Y3Zk96WExTVEczZ25FYVQ3V2R5dUFjeFVvcmlRS3Q1VHBJTFRFcGhSVHMyVThoNDFnallNcHQ5WXBWU0Rva19MVGZfV04x?oc=5)
+
+---
+
 ### [Lindsey Vonn, operada de un cáncer de piel en el párpado tras un año marcado por las lesiones - Lugares de Nieve.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb200aTNoRjRVUmF5elpIUThGMWVxZmwzVzRnQWh0MmhER2Y5c1loV01zYXlFeDNNX29Pb3F0RDFQSlZUcGhlYXdtdzk3WlhqMUw0aDF6OFB3cVVIZU44RmRKanVKSUpkNnY2aFRFTVFCZEpfMUlDUWd6anFnbDhrenZCSmUySGVid3ZhQg?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cáncer</span>
@@ -512,26 +532,6 @@ Fuente: [Consejo Superior de Investigaciones Científicas](https://news.google.c
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZEJTZ194MjRpSVJ1dHU5MDJhVjNpNnZXVlZSbFAzY2pHalZyNkFNYVVod0R3VWVqbThIMmhYMm5ia21kNkh3YVJOZjQ4R3hkVFZRTi1LYnRqVXFVS2FTZ0VPYk5ORnhtWHJUaHM4VFpvU1lMd2JncnY2Y3gtdldsQ19RTi1oeEZ2Ym1YZG1ESzM1X2FBNTgtNDNDSXl0RFJ2NDhkTEZEa0dNYVlJYUVFRU5SN0M3ZEJHbk9TYXpuWXBTd19aTlJSQlVzcDhUVTN2VG1DVlZHM2ZlR0RLQ1pBSEI5eVZiVkxEbHc?oc=5)
-
----
-
-### [Matute aboga por cambio "radical" del plan de formación sanitaria para "crecer de forma ordenada" y no como "un tumor"](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYkQ4WjNnZEFLa0stZEZWRmo4Q1I1QzdjR1FKa1BDTWJqb2RZS25iY0t5MEVzU1FWMGgwMFAwUV8zc2x4SEFzLVFzRk81ejRMY3lhazRtVzNueGo2aVFnb2thdF9pMG84ekdrWHR4ank4UGZzWDZORXE0QnZuX0c0MVYtNksxaXYyT0hUMzUwdkRUby1PcGRzUG5weHJIMXVBSGxNNjRldHRQdUxfVW14TVhzLWVHenljYW1MODVuZEtIMDh2a2hlNnBPeTFaRmV6N0lFZW4zdEozQzd0dWRQc3FB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYkQ4WjNnZEFLa0stZEZWRmo4Q1I1QzdjR1FKa1BDTWJqb2RZS25iY0t5MEVzU1FWMGgwMFAwUV8zc2x4SEFzLVFzRk81ejRMY3lhazRtVzNueGo2aVFnb2thdF9pMG84ekdrWHR4ank4UGZzWDZORXE0QnZuX0c0MVYtNksxaXYyT0hUMzUwdkRUby1PcGRzUG5weHJIMXVBSGxNNjRldHRQdUxfVW14TVhzLWVHenljYW1MODVuZEtIMDh2a2hlNnBPeTFaRmV6N0lFZW4zdEozQzd0dWRQc3FB?oc=5)
-
----
-
-### [Primer consenso internacional para sentar las bases del abordaje del carcinoma ampular - Gaceta Médica](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1tY0p6NWRRMmhmTkE1TGVsZGZXdXNJSWluVTIyc1c1WjFFWkh3bV9Hd0RxVFBXaWhYSi0xQTc1NVJteVVIQlFVN0ZpdG15TkoxVVdPdmttOV90NWJMeG8xdWtlVWpUWDNZOGFRS0t3ekNuR1ZmZE5UUVY0T09STjlJTXk5ckt0bVZsNDNvUW00Y0JJZ3BTN01sS0gtaEV1b0k1WnVhNU5weDROb0E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Relación: “carcinoma” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYS1tY0p6NWRRMmhmTkE1TGVsZGZXdXNJSWluVTIyc1c1WjFFWkh3bV9Hd0RxVFBXaWhYSi0xQTc1NVJteVVIQlFVN0ZpdG15TkoxVVdPdmttOV90NWJMeG8xdWtlVWpUWDNZOGFRS0t3ekNuR1ZmZE5UUVY0T09STjlJTXk5ckt0bVZsNDNvUW00Y0JJZ3BTN01sS0gtaEV1b0k1WnVhNU5weDROb0E?oc=5)
 
 ---
 
