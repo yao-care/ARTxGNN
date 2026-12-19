@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Midodrine. 10 indicaciones predichas."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Midodrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Midodrine?">
-<strong>Midodrine</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
+<strong>Midodrine</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Midodrine con las ú
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
 
 ### ['Del tingo al chango': el libro infantil que busca abrir la conversación sobre el TDAH](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1B0Y043RWRWakZnMWg2SkxLWG9seEhzbVNVbzlVWDAwd1RXbWwyZ2dZX0dZM2lhejBzRFQwcTFHQ2hoZEN4b1E1c1FWRzl4a0tQVTdxY2x4OFpKNk82VmI4US0xWUFnUHZLcjFpcnJSenBUXzA1VFk5RWFCREZybVRIakk2S3pwTzJ6U0J0aHUxenZNeE1wNng3c9IBmwFBVV95cUxOeGZ6aHlLX2V4enBMbm9EZmxKSDJ2dll2Y3cxbXVjX0FyVGdwTGJQNzB2OThlclhhTE9BRlRuNF9BUUh0NUt6M2ZPVWhhLVRoYlNVM0ZEUlF4RjhpcWo0aURoTk9YSDdXSkZaQnJ4RWNFc0w2S0FQazB6NE5qYlpiaE5LcEZ3ZGhMVmFkMmd3WWRhMzMwNG1xLTJCQQ?oc=5)
 
@@ -121,6 +121,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRE92Y2lX
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
+
+---
+
+### [Hwang Jae-gyun, porcentaje de grasa corporal del 3,9%: asombro por la dieta... "Me dio hipotensión ortostática" [Radio Star]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hipotensión</span>
+
+<span class="news-basis">Relación: “hipotensión” → indicación predicha «hypotensive disorder» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amlodipina. 9 indicaciones predichas."
 permalink: /news/amlodipina/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Amlodipina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amlodipina?">
-<strong>Amlodipina</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
+<strong>Amlodipina</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Amlodipina con las �
 <p><a href="{{ '/drugs/amlodipina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (15)
+
+### [Consumir alcohol en exceso en reuniones navideñas aumenta el riesgo de hemorragia cerebral - Su Médico](https://news.google.com/rss/articles/CBMigAJBVV95cUxOazlxOW05bUEzdGNyZUc3YjhvOTJRVUR6eHJZc3ljbUtwOFB6SHpxcEVzQTRQb0FqT1Bhbm1sV2tkMFpMQWItNEd4MWZ5RmtEYkJqOXF1RHN5VU9qb0Rwd2htY0dFVF82dGVWd1hXUkdaeUl2V3BjNWROU05qYVpfdVVjOGV5dXdEQUFTbTVLcm5IQUZnYi1zNFk0VXBrRVlYbEhJZWFZN3FxZjFkVE9pQk9MRkxvZ2NkdXNkWFpIOGxEWDdiNWF1ZjhHVjVPY08yQWZxd09xck4xYmRkZWhrdlpuNGpDVG9KYWtRTFNOUThiYlF1dGFUZDZpQUU3X2ZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Su Médico](https://news.google.com/rss/articles/CBMigAJBVV95cUxOazlxOW05bUEzdGNyZUc3YjhvOTJRVUR6eHJZc3ljbUtwOFB6SHpxcEVzQTRQb0FqT1Bhbm1sV2tkMFpMQWItNEd4MWZ5RmtEYkJqOXF1RHN5VU9qb0Rwd2htY0dFVF82dGVWd1hXUkdaeUl2V3BjNWROU05qYVpfdVVjOGV5dXdEQUFTbTVLcm5IQUZnYi1zNFk0VXBrRVlYbEhJZWFZN3FxZjFkVE9pQk9MRkxvZ2NkdXNkWFpIOGxEWDdiNWF1ZjhHVjVPY08yQWZxd09xck4xYmRkZWhrdlpuNGpDVG9KYWtRTFNOUThiYlF1dGFUZDZpQUU3X2ZB?oc=5)
+
+---
+
+### [Consumo excesivo de alcohol puede aumentar el riesgo de hemorragia cerebral, advierte investigación de Mass General Brigham - El Nuevo Diario](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQek5IQW1rVzhwQ3JvQnhNYUhjeUZZSTh6X2hTcGdWRFN4eDhiQ05OUXQ2SHZnTEp4ZllncGdrWVQ0NGcyQVZZcy1TX0RXQkpCRlZIY0FHaXVlb0Q0ZXhDcnRjSUZBMFNSUnpESVlkeURsX1NZYUF0WG1IZDhDanFycERacDhnU1ZoZkplU0ZOR0RycWh5b2RpQklpZ0MwNWdHcTBzNFJnazBibWhPRzVweU5EWk5FS1pSaTVwYzNZbW5qdDF4NWFJS0FCSGZmNXVwdlNlZU5DQzE1YlY0QmZGM2RYZjdaSVk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQek5IQW1rVzhwQ3JvQnhNYUhjeUZZSTh6X2hTcGdWRFN4eDhiQ05OUXQ2SHZnTEp4ZllncGdrWVQ0NGcyQVZZcy1TX0RXQkpCRlZIY0FHaXVlb0Q0ZXhDcnRjSUZBMFNSUnpESVlkeURsX1NZYUF0WG1IZDhDanFycERacDhnU1ZoZkplU0ZOR0RycWh5b2RpQklpZ0MwNWdHcTBzNFJnazBibWhPRzVweU5EWk5FS1pSaTVwYzNZbW5qdDF4NWFJS0FCSGZmNXVwdlNlZU5DQzE1YlY0QmZGM2RYZjdaSVk?oc=5)
+
+---
 
 ### [Park Gyu-ri: "A los 34 años sufrí una hemorragia cerebral aguda... me quedaron secuelas de estrabismo divergente", su primera confesión](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5)
 
@@ -50,6 +70,16 @@ Esta página combina las indicaciones predichas por IA para Amlodipina con las �
 <span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
 
 Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5)
+
+---
+
+### [Autopsia de Sandoval: el policía murió por una hemorragia cerebral tras ser embestido](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVXloR0pLczdxcWkxM1hTaWlma3hoRjJLYTlDb0pOeThmM3ItM0h3eklqQWVrMXhmNU5qc1A5c2JqeFpUR0Zlb284YjZ3OW83V3JTaE9wMG9GdTNTUl9JUS1wMEtWMDdQVTZTNEJPeHRwN0lFdllGZnVicjlQUWNtNC1mOGdvSFFMT2xSOVM5R0xBVzViaEdDTFVrTlpqT0VVTlpnUlRFRkY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVXloR0pLczdxcWkxM1hTaWlma3hoRjJLYTlDb0pOeThmM3ItM0h3eklqQWVrMXhmNU5qc1A5c2JqeFpUR0Zlb284YjZ3OW83V3JTaE9wMG9GdTNTUl9JUS1wMEtWMDdQVTZTNEJPeHRwN0lFdllGZnVicjlQUWNtNC1mOGdvSFFMT2xSOVM5R0xBVzViaEdDTFVrTlpqT0VVTlpnUlRFRkY?oc=5)
 
 ---
 

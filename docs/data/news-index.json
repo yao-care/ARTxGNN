@@ -1,7 +1,1499 @@
 {
-  "generated": "2026-12-18T21:04:15.221519+00:00",
-  "count": 795,
+  "generated": "2026-12-19T00:19:00.600668+00:00",
+  "count": 823,
   "news": [
+    {
+      "id": "ff6adf6d4eb1",
+      "title": "Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d",
+      "published": "2026-12-19T00:01:52+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8983b4ffe1de",
+      "title": "Consumir alcohol en exceso en reuniones navideñas aumenta el riesgo de hemorragia cerebral - Su Médico",
+      "published": "2026-12-18T21:19:48+00:00",
+      "sources": [
+        {
+          "name": "Su Médico",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOazlxOW05bUEzdGNyZUc3YjhvOTJRVUR6eHJZc3ljbUtwOFB6SHpxcEVzQTRQb0FqT1Bhbm1sV2tkMFpMQWItNEd4MWZ5RmtEYkJqOXF1RHN5VU9qb0Rwd2htY0dFVF82dGVWd1hXUkdaeUl2V3BjNWROU05qYVpfdVVjOGV5dXdEQUFTbTVLcm5IQUZnYi1zNFk0VXBrRVlYbEhJZWFZN3FxZjFkVE9pQk9MRkxvZ2NkdXNkWFpIOGxEWDdiNWF1ZjhHVjVPY08yQWZxd09xck4xYmRkZWhrdlpuNGpDVG9KYWtRTFNOUThiYlF1dGFUZDZpQUU3X2ZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ae92ac4797e",
+      "title": "IX Festival contra la LGBTI+fobia en Taco el 18 de diciembre - Teneriffa News",
+      "published": "2026-12-18T19:17:53+00:00",
+      "sources": [
+        {
+          "name": "Teneriffa News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWS00c0I4am5WcnRva2hxSHVUeGx3SFl5ZndmOWd2Rl85cFc4Z29PVTB2b1lPLVQ1R3ZFT0VIcFNNRGRHRlMyZXUtYXFoa3F6Mm9kTkFURlN3c2ZxSFFiVTEwOU1WWFNhenloYVJoUEVHdElaSzJ1VzdsYjV2X01qMDQ3eldjMHdYckM1R1cyMW1uMWk1aVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f740d08c6db0",
+      "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México",
+      "published": "2026-12-18T17:06:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes México",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b1eee4ef61d9",
+      "title": "Consumo excesivo de alcohol puede aumentar el riesgo de hemorragia cerebral, advierte investigación de Mass General Brigham - El Nuevo Diario",
+      "published": "2026-12-18T16:56:30+00:00",
+      "sources": [
+        {
+          "name": "El Nuevo Diario",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQek5IQW1rVzhwQ3JvQnhNYUhjeUZZSTh6X2hTcGdWRFN4eDhiQ05OUXQ2SHZnTEp4ZllncGdrWVQ0NGcyQVZZcy1TX0RXQkpCRlZIY0FHaXVlb0Q0ZXhDcnRjSUZBMFNSUnpESVlkeURsX1NZYUF0WG1IZDhDanFycERacDhnU1ZoZkplU0ZOR0RycWh5b2RpQklpZ0MwNWdHcTBzNFJnazBibWhPRzVweU5EWk5FS1pSaTVwYzNZbW5qdDF4NWFJS0FCSGZmNXVwdlNlZU5DQzE1YlY0QmZGM2RYZjdaSVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3184c8eb98ef",
+      "title": "Asobancaria presenta Ruta de Rebancarización para combatir el gota a gota - Chica Noticias",
+      "published": "2026-12-18T15:29:33+00:00",
+      "sources": [
+        {
+          "name": "Chica Noticias",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8c211097266",
+      "title": "El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031",
+      "published": "2026-12-18T14:13:38+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6caaca4cf838",
+      "title": "IX Festival contra la LGBTI+Fobia de Taco",
+      "published": "2026-12-18T13:59:06+00:00",
+      "sources": [
+        {
+          "name": "Lagenda",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1pFbzhlTGtEM0FWVGhOTTdKMnJqNnVaZlVTY2tmU09SQW5qLWtiejVuamZJemdmREZQTlhocEt5dnd5czlJbk1HaXJQSWJ1MHVZMlZRZFJSazJVckh2VkVBQ2Q5MHhKbndiYU5FcDFVUXh5ME9aQi1QWW15bDhELUdJVlk1YTlUTWozMWN3R0xseXJCXzF5SXlHcnNMZ2dHUkVKc09n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eefcb1a84b48",
+      "title": "“Gota a gota” en Tarapoto: intentan secuestrar a hombre por no pagar deuda",
+      "published": "2026-12-18T13:00:13+00:00",
+      "sources": [
+        {
+          "name": "ATV.pe",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5"
+        },
+        {
+          "name": "ATV.pe",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUgxWVhYd1RZaWdjT3djaExPWkFzWjAwOWNVaFVjaldvd2g2bHZoVFNVYkw3U193UzF0MjVxNlZJQkZtajYxaHh2WEQzSEhwNjRYUXZwUWxuM2M2czVPblFxUUFHNjF4S2JDMEhvWGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b79c58c98dc1",
+      "title": "Las amistades peligrosas, la magia de Gota y los conciertos navideños toman los escenarios de Guadalajara",
+      "published": "2026-12-18T12:27:17+00:00",
+      "sources": [
+        {
+          "name": "CLMPress",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "242560802b5c",
+      "title": "Estiman que los medicamentos para la obesidad superarán los 100 mil millones de dólares en ventas en 2027 - Radio Mitre",
+      "published": "2026-12-18T12:22:42+00:00",
+      "sources": [
+        {
+          "name": "Radio Mitre",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVNTVkZ3WjY3eG0tSFlOa21oemcxZ19MbHJaVjhGSk5jdEw2ZlVjNE1ERHI3UU53UlFPVlI5YU1RQjRuRnNlNTFSeE1KOFlrT2k1QnduSUdha0xkZ2ZCTmJNR1U3Z2tseWg0SDdhaEV4Mndnekpmc1Z6UEMwWktTcUFFeHZOc21XN3owRERpNkYzRWxqejNaWE9PUVNzTXUzOGtocGRUUFBtcjU5RVE0VmNqbUg3TmtDVXplTFlwM2ltWEx6SGI2SjJjMHBXNGwySnZDT2I0bnBZRDd0ckk0ZXFhQnpIZFNZLTBWdkNXZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1698814473cc",
+      "title": "Teatro y magia con “Gota”",
+      "published": "2026-12-18T12:13:00+00:00",
+      "sources": [
+        {
+          "name": "GuadalajaraDiario.es",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGSXVoeURncktMaWRZRlVQOXVkTTl3RElKU3pmQkhHa0g3TWszdlpzUFZKcFRHWUJ1T2YtbG9TcFF2Y2pJWUYxQk5xRDNsRXRaOXZWdXYtZUgxejdnbFZoZnVxWU1xanE4OV8yU3NENjkyc0RHM0Z0ZEVJX0VfTkY5NmYtU2hBMG95YldqX25RS3ZEN2x3SFp6TTU4UlJKR2U0S1NfQ1NGMzF2aTJodkNPQTBBX2Q1QnFwdDlPVmlOamlN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "415eb3e42889",
+      "title": "La banca colombiana presenta un plan para rescatar del ‘gota a gota’ a cinco millones de personas - IFM Noticias",
+      "published": "2026-12-18T12:00:46+00:00",
+      "sources": [
+        {
+          "name": "IFM Noticias",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjFlNVlzSXluLW40Rm80NzdDY0xBdmxmNkFkM1dvRGE3UmlxZnZXT1RKSnNvUm5YYlFhOHFxV01DcjNzQ0t4UTB2X3JGMzBCcDg5XzR1YS1SMlBvNjdQazhEaGZuczljbzUzZUJGbDZoZDgzS3c3TGdKNlRpdEtRS2lnUFhqZWJWS3lDUzlzS2dIMF92VkRPSENtbTkzOHI5TjJ6eEhZTV96U1hXVWdFektUckRuUjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "226b5272c648",
+      "title": "Sanidad investiga una web que estaría prescribiendo fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS",
+      "published": "2026-12-18T09:35:56+00:00",
+      "sources": [
+        {
+          "name": "EL PAÍS",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e52481547826",
+      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
+      "published": "2026-12-18T09:15:19+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa2c50551447",
+      "title": "Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad - Diario Veterinario",
+      "published": "2026-12-18T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Veterinario",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3ac9caaf756",
+      "title": "FDA aprueba Glemway, medicamento inyectable contra la obesidad que combina dos principios activos",
+      "published": "2026-12-18T05:38:00+00:00",
+      "sources": [
+        {
+          "name": "Telemundo",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e03461687e12",
+      "title": "Caifanes, Fobia y Moenia encabezarán el Vive Latino España 2027",
+      "published": "2026-12-18T02:06:49+00:00",
+      "sources": [
+        {
+          "name": "renegado",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY3dnOHp6dU1SR1NvekJQTUZwTnBTTnZCd3YwTHNILTRtM1hYUEl6YXlGS2ZyR0ozdnI5bVBhRE11aHBLV2hUMW5pZml4OFJSUnFhekRBYVhMelFaWjBOOFhvUzR2U2ZZS0FFSENpZERaQjFNU3dnaUdGZkxrOUhYZWEwZ1ROOEZMUi1zX1B6SjFsWWczSzViMWRjUUFMSEsycVFOZU10X0RZSnlxZ29Fd1N5YXNub1I4eXNNYnVYT19RLThGNGowakRlZW5ldGZ2MlhMMUlfY3lMWDYtcmhxbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0202b96c1204",
+      "title": "Bancos lanzan plan para que colombianos “colgados” paguen deudas y vuelvan a créditos formales - Caracol Radio",
+      "published": "2026-12-18T00:20:22+00:00",
+      "sources": [
+        {
+          "name": "Caracol Radio",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpXdkwtal9TUkF6Zk05RzhhWU41aERSRUFIWnNNeXZ1NERRZ1B4S0dvc0ZiS0dGUk5sZDNQTjJuNUYyY3JUbFdxVFZjUUV6cTA2b2t5TXFkS3cxRFBTbUNpYUVwVEstU0lUQVNVbjJ4YU5RS3NEZmNpaEJqZ0FNWWdSMFpUZVZHT0x5X3paYWtwWVp5LTJDMjI5ZVpkRmN5b2dEcVl0N3c4Z2VwVXMxajliY2ZQMm9Cb19WVjZicWtSYVZMdHfSAdoBQVVfeXFMTVhHZGxJekhRZVRfdEc5NnFZeXRsS1Z4UzhPcTFrMTM2TVRqTE90emxnNHNGYVNnd3dEVEZyNkYyVFNWd0dVQ1ZkMFZqNVJOTTdjWENmVmExWmc0bTkwWjJ1S0w2ZERfSFpfb0lfaWkyeWRGRGVyQWRST3BoekJFOEx1SktlOWhXQzJWSkRfTXdZQ3pKdmhmRnBra3IzbjMxSGV4YmpxY3BOVm85UTZBenFrbnFMLUI1eENSVldUQkNnMzFzaTcxTGtzemVBUzJqLUVDQkduRlZZTkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91b9b2354840",
+      "title": "Reportados en centrales de riesgo tendrán salvavidas: Bancolombia, Davivienda y más bancos lanzan plan para que salgan de deudas - RED+ Noticias",
+      "published": "2026-12-17T22:56:00+00:00",
+      "sources": [
+        {
+          "name": "RED+ Noticias",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQX3JiYUgzbHVCMHI3M0JRUGs1RDd2Qks5aVBVampJNVFuenZPaVBTNGNLTXFHYmtTczZMZjJRSEM3LUppUnpTX2NXdDlGOGJpZ2ZuODg5QzExYUcxZVhFcklUOVczZVhZeHp0ZTcyMkZhLWZfUkY2dmNjOWJqQ1V4cWJfcDVxVDBWcDN1YTBXOGRoUks2bHhIakRKNm56UzRCdjhVa0Z4TkhFTXYzZlVoeDJHZjNLOTEtcFJ0X1M5b1ZDLWhHTU5WMFFXOHpLLTB6bjdOaE5Md0d2YmxMVXRPT2RSOWtfbnc1UGVyUkM3d01nUm5uR0llcllKQWlQTTlLcFRUQmc5dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f67c8d5dc554",
+      "title": "Los bancos en Colombia proponen sacar del ‘gota a gota’ a cinco millones de personas: así ofrecerán préstamos y soluciones en los próximos cuatro años",
+      "published": "2026-12-17T22:53:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZ2VxVG9rWE1wY1YwQXlla1YxMmNyZy1kalpkTEhGVkZGWTJWdmVEekZaRmYzcFQtbDdKWndkaUtyR1FYbWFYWkU3N2pqVFBhTFR2X19xSk05R1d6d0dIa0xQRGVYdmJUUnY1dk9QRW9HWFhIbWxNQWxkbVVFVzRETzhzdUVsZ1FGUVotYWFJLVQ1Y0p0Ujc1c1lJQnNiMXJTYkQxTVBJTjBQQlF3QkhpOTVsa2dadWZPdHNjSUdEc00zVGVaYm5KVmVuOThHZV94U3lDTEZLYmZXeUs1enhLSHZNTFgyLWRVMEFqblhHVEFBQ0VTaHhCMzJtblNnZnB3b3BHSFhpLXNuZXBqSXMtaDRMc2cxbENNQWc5bNIBtwJBVV95cUxNM215dm5DR3hRSEJQZ3hlS1QzSDNHLU5pd21YOVAzT1E3dUJ3TklGbGZ6UVlPVEtfeWdSNEJhSi1DenB0aktSZVg5V3prUGZKbnRsM1BTUjdOZXlKZDYyUW5qWFVQZlA4ejZ4cTZpZzcteHI5OWxZWHhvMHo3cVIwUmZCMHNDSHRzLXlTSEU2Q0lOWVRqeUhsdEtvVTkzeGZsXzF2U3YydVJURm1TMEdZRTZ0WFF5T01jNGoxUlpQemxZTEg4dnVrT2JDeFRYNk11Rm9NM2JqMWNwejJraWlCSWpLcTZ2VktCeUt5WmRDLVdxVF9fS1o2MmdraDluTTNSN1o3RVhNRlU1STNrT3RVMElQTnBYNVVTSDFRNzh0LW03U0VINWlNM3FIUnBwUGxfZ3ZuZ29HSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b51eaead951",
+      "title": "Hijo de “El Charro” Lomelí sufrió un infarto cerebral; está hospitalizado y requiere de apoyo - La Silla Rota",
+      "published": "2026-12-17T22:38:22+00:00",
+      "sources": [
+        {
+          "name": "La Silla Rota",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ce606f478ea",
+      "title": "La Laguna acoge este viernes el IX Festival contra la LGBTI+fobia de Taco - El Digital Sur",
+      "published": "2026-12-17T21:30:39+00:00",
+      "sources": [
+        {
+          "name": "El Digital Sur",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmY2U1V6NEw4UWJlR25vY1RiS2ZTUTZTcGZTWDZ5bHIyRnd1SXNpcV9NT1BJUUFwUWN4dXNrRHdIS01xNjZvZXRrdFdyU1F2VTd0a3F6d3pRcVFpWkRnem1neldWZlpaaUd3VDZIdHNRZW5DcndlcE9vbVp2YlMxVXNGcWZud1VhLUYwTUpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc0c027d3a65",
+      "title": "Taco celebra este viernes su festival contra la LGBTI+fobia con una marcha y actuaciones drag",
+      "published": "2026-12-17T20:00:58+00:00",
+      "sources": [
+        {
+          "name": "Eldía",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ee9372fa5a1",
+      "title": "Cartel del Vive Latino España 2027 con Caifanes, Fobia y más: Checa fechas, boletos y todo el dato",
+      "published": "2026-12-17T18:18:21+00:00",
+      "sources": [
+        {
+          "name": "Sopitas.com",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3RTbW9jeF9TZGlOSW1uU0JoMGNIWHEtNUYwRFBrTXFPbldrRnVTc21lUlg4aHpwVThjZ09xTnJKLWJ6NU5jbDZjNzRBdWZQY05feURYeHV6Ul8xMXVsbDhjNnFrM01jSm00VGo3T08wMmhsVmdXNGhmclIzNl91OEpyOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41d85b2a8a2e",
+      "title": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública",
+      "published": "2026-12-17T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38fe1fdd9c21",
+      "title": "La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco - La Voz Canaria",
+      "published": "2026-12-17T14:18:25+00:00",
+      "sources": [
+        {
+          "name": "La Voz Canaria",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5"
+        },
+        {
+          "name": "Ayuntamiento de San Cristóbal de La Laguna",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb3drN0V3UHNQOHNOdC1GN3VOajhDTEY1aWtVdXRRTWZiTzNVX2FSNGpwbXBfNVlUQ2F5Z0N5RG9qSEZiZkxHV0dnd2RJQlF6ZHJ0VG5hVk12UVNzRjlDeGRUZm9mNGlrc0JGT3Z0MTBtTGY5bzBLM3dKWk55ZzZQU1cyeWwxRG9HblVjTElFeXR5Z2ZOS19WaXZYZ0loWnRBaURUWUVfMVRsRWxKZnUwNFJJUjlvSWtiMHhqby0wYkJRbHg3SmRLbFQya3BUdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57e1b6a35bf7",
+      "title": "Festival contra la LGBTI+fobia de Taco: novena edición - Canarias en Pleno",
+      "published": "2026-12-17T14:46:17+00:00",
+      "sources": [
+        {
+          "name": "Canarias en Pleno",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3cXA3a3U2TGJ5RXFnUHl0SFVFalMwcjF1aXB0blhUdzBReHY1NjdpZWc3eHpvNDJYUVNhd21naENnODFEYjZJR1NqMUdyZDJkbFVPNWlxMVlHUmJLVG1HTkl1WEtOM1RyMzVPWVhQcmphZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5c9c3ff5aee",
+      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
+      "published": "2026-12-17T13:56:47+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7cbd1778f51",
+      "title": "Ronquera persistente: Un signo de alerta de cáncer de laringe.",
+      "published": "2026-12-17T09:56:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2d694c79032",
+      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color",
+      "published": "2026-12-16T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "ABC Color",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "herpetic vulvovaginitis",
+          "keyword": "herpes genital",
+          "related_drugs": [
+            {
+              "slug": "idoxuridina",
+              "name": "Idoxuridina",
+              "url": "/drugs/idoxuridina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3ff6dce4d1f",
+      "title": "Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina",
+      "published": "2026-12-16T16:40:52+00:00",
+      "sources": [
+        {
+          "name": "Fortuna/Perfil",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "hidatidosis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "579b6c93409b",
+      "title": "Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.",
+      "published": "2026-12-16T08:46:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8187af74a49",
+      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad",
+      "published": "2026-12-16T06:03:00+00:00",
+      "sources": [
+        {
+          "name": "Telemundo",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "úlcera péptica",
+          "related_drugs": [
+            {
+              "slug": "oxibutinina",
+              "name": "Oxibutinina",
+              "url": "/drugs/oxibutinina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c10d92a09af",
+      "title": "Hwang Jae-gyun, porcentaje de grasa corporal del 3,9%: asombro por la dieta... \"Me dio hipotensión ortostática\" [Radio Star]",
+      "published": "2026-12-16T04:52:41+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "hipotensión",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "085469c15a10",
+      "title": "Park Gyu-ri: \"A los 34 años sufrí una hemorragia cerebral aguda... me quedaron secuelas de estrabismo divergente\", su primera confesión",
+      "published": "2026-12-16T02:38:20+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c324a25e741",
+      "title": "Autopsia de Sandoval: el policía murió por una hemorragia cerebral tras ser embestido",
+      "published": "2026-12-15T21:38:07+00:00",
+      "sources": [
+        {
+          "name": "https://www.diarioya.ar/",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVXloR0pLczdxcWkxM1hTaWlma3hoRjJLYTlDb0pOeThmM3ItM0h3eklqQWVrMXhmNU5qc1A5c2JqeFpUR0Zlb284YjZ3OW83V3JTaE9wMG9GdTNTUl9JUS1wMEtWMDdQVTZTNEJPeHRwN0lFdllGZnVicjlQUWNtNC1mOGdvSFFMT2xSOVM5R0xBVzViaEdDTFVrTlpqT0VVTlpnUlRFRkY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84f6a304e5d",
+      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
+      "published": "2026-12-15T13:31:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72e4f95f7487",
+      "title": "El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia - Valladolid Plural",
+      "published": "2026-12-15T11:34:15+00:00",
+      "sources": [
+        {
+          "name": "Valladolid Plural",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f285cfa20006",
+      "title": "El TSJCyL condena a Sanidad a pagar 126.000€ por la muerte de un joven tras una hemorragia cerebral - Info Bierzo",
+      "published": "2026-12-15T11:31:49+00:00",
+      "sources": [
+        {
+          "name": "Info Bierzo",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNS04Qk90ZDFaTGtyNE5PV1JjZHJXRnFWWDVTUi1vLUJ5c3BMQlcydERzc00yT0k4ejNyaFRWR1RxdWdhaDI5TUxFNTI0eEJDUE91NWZtRDVpSTE0RklucG00QXRiaGVwQXRRY2ZwQmFyZXVVMkZmQ2hYYmxuUUh4b25ZT2tHNWt6RzZ2anExZFRYUGk1WTFobkZPZVp1M09NUDVjUTFHQkpzMkRUZ0JLMjlOLUJISWFQaHBzNmVLdVFUVG5XaVFpU9IBzgFBVV95cUxQYkoxTUdnSUVYR1ZCZE5WMndZcmNCdHV5a3lWTnhhVkpUTHZnN25BVUxtMk9hYkNGbWR1LV9jd1BhcWx6b1BEOXo2MU1TYTc0RTdrSG1XU1UxU0NXelc5UUlMV3hteGI5QWo2WkxUa0RXZVd5MlotdGtLMldHVkx0Y3FWRFhGZFRXMmJ1V1VEMGtuTG1PWUZTQnRvZm9YR0FVYS0wR25YSEZ1d1JXM3REaVQ5RHNhVHBERERhOUkxN2k0bmZxWXQ1UnVGbDhhZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "656e0227f6d3",
+      "title": "Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas en la Escuela San José Obrero - Diario Regional Aysén",
+      "published": "2026-12-14T20:08:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Regional Aysén",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkJ2TkRtai1PbElaTmJKWG5wYVp5RkZyM1ZYX3piY3gwZHBOQl85b1BNckRRa2g1U3pCOFNTWDlTeTRzVjlLREFJdzVYODZJWDI4U3c1WklnSDZYSFNVck1lVlE5aFBNYVNScEtMNTJiWF9lMTJXRko1WFdjbEVWM1oxNnlTWUZxODF6RDhTSjE5X1VGZE1oSElXbTZOSDhsRndwcXY4T2pZRTV0S3NlT2tHYnN1Rmp3NnBvTW5pM1JiWUVSX0JkQzdaTFhKeHJkR0VHd3ZLOWlnUjRNSHA2OEVWb2ZtX0VKVGRGVEZvWjFoU2JFOEVKV01ZbEdsQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf34dabe565e",
+      "title": "El príncipe de Japón Masahito de Hitachi, hospitalizado por un infarto cerebral",
+      "published": "2026-12-14T14:16:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdjBGX1RVMlNxVTR2ekY1QjU2ck94WnBvNUtkRVpEdDJaa2hld2ZKeEM1X1JyQmFrS2s2WWtGeFk5TUllQUlYMUdEMjBidGRvLUs2cGpVU0d2Nm5PQ2xuZVFweldpclRsbk83dFZJVVVkZFNoOHRLZ2YzYXJMZnlSWUFjb0dxX211X08zQlB4RWs0U1lCWkE5N21raVlDNWI3LVEybXNxOTRjTFYwb3NkSjMzVHBTMjU4QS03QXJmWi03SFF5ZXRGWURHY9IB5gFBVV95cUxObU90SE5JMVgtdUxQOHZjSEhQYndUNXUyZVM1dUpzakJFRU4tUjAzMlF5bTcybHN6WVF5bWxnUlNja2RDaTVDN3RmOUpHekJrUUkwSmg0cVkyTEVjSWJsTEVjcm1VTUlHWkFnVzV0eHFOZG1KTkhmVDd6SGhsYy15ZlM1MS1oRVZZMkNKSzMxM1BhU3g3eU5IWWNlM0VRV3lPZ3pXeGJYM2szLUtyUG1qOXkxVXVMSC1FNHcxc2NNVFpSU1IySjBNeGN1U1MwUnlWU0htYm5XQXY1WTBlSjhaNDFhTG8ydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d6702e91f01",
+      "title": "Masahito de Hitachi, tío del emperador de Japón, ingresa por un infarto cerebral",
+      "published": "2026-12-14T13:59:21+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUUyb3RNVDk3cmF2Vm4ycHFOa3FLOUNaWUpud3RiVEpaOHFaRjZ3WEhJVDRGMHduVUZfTHhJNVJhMlQzdkNBd0JvMlRlcHRYbXhpOWdfZWUzcDAxbTR6Zy1mR0o3elpENnQzODdYSS1BRXF3U2FuLUJVZk9lQVYydVRHZi1YVlFzV3ZTWG55a2d3a2dPOGpBTFMyRDRLbE9VTjBSaWp3ZTVxOWZxZXhvbmhaY0Q0N1hYb3fSAb8BQVVfeXFMTmdoWWdxVlo0cl9faVNuc3pMZ3dFem9ZamNmcXdkb3RiZF83TWJvS0dtUVNkZjFpM3VhQ0c4NWxXa3FSMmdDY0w4NjhidGFJWlBscGVESXBMUDJvNVlLQVBCT2pXekhRZU5tQXRRZEh4U2Zua3g3Q0gzN1BjdFdySXJDSjhUU3htY3dfTEpjRW5iY3lqR1pJQkJzaHUwMW8zOGR6UlhhQ3VCOWoxdG5RQTIzOUlsN1JNMnl1bUVEak0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bf68d3c1854",
+      "title": "Sufrió un infarto cerebral cuando era bebé, corre carreras de 10 kilómetros y su hermana empezó a entrenar para acompañarlo",
+      "published": "2026-12-13T08:27:00+00:00",
+      "sources": [
+        {
+          "name": "TN",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPR2hzM1JyV0hILUdTbUhleUlDMllnMFVNM0FlNUtvd3JGeVNGLXdVYmRCMUg4NUs2WVp5V1lya2k2M0w1dVJ4bVBFTGZqZHljUl9icmprRTNzUHhVaFJkRGlGcmJNTzdSQWtHYnRYQlh6aVk5WmpmenF3SjIwdE9ueGJiWHZzSTFMeFVuellpX0hDUG44Znp1b0pkU1B2OEh4OVZHaUJ0Mm1ha0UtLW9rTlFsR2lyVmRFNlZvek5yZHF5TXlscVQ0c1VCNk9jdTI2SXRxVzZxTnEtWnQ1azNqQWl1ajF0SUhlRDFDeGpjNy1aZ2PSAYcCQVVfeXFMTXF1bE9GclhOQ3hldTVCd2pvX0NvZGlMeUxkdm9CSDJkWW1fZEZab2VoaTdFUGxfaGV1a0hPTUlhTXhKTUlvckxBVVdCRTVFeHExZzY4NmZmOHk2TFg4TjVHb014ZU81cjdNSU8wOEN1YU9vVGhGMlpBcmpsTUNGVDU3el9IcGlsSXBBbVl0ekJHRER2SllrdUJPSXRTLVVqbk9GY0sxaS1KcGh0ZnlBWF96MERvRXo1dWhTaE41UjB1ODZxTWtDOWwzRUpSU2xHc2R1Mks3b2FzS1RPTG8wUmdvQUx6ZHlwbHgxa01sc21zTzhuQWlFWERZeXJaczRwdTFZcjBKWHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08bac5d6e230",
+      "title": "Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI",
+      "published": "2026-12-12T21:25:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41003b17e1a1",
+      "title": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica",
+      "published": "2026-12-12T21:25:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "miocardiopatía hipertrófica",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e5882201db75",
       "title": "Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el temor de John-John Kennedy - La Nación",
@@ -24,25 +1516,6 @@
               "url": "/drugs/flunitrazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f740d08c6db0",
-      "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México",
-      "published": "2026-12-18T17:06:00+00:00",
-      "sources": [
-        {
-          "name": "Forbes México",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
         }
       ]
     },
@@ -312,141 +1785,6 @@
       ]
     },
     {
-      "id": "242560802b5c",
-      "title": "Estiman que los medicamentos para la obesidad superarán los 100 mil millones de dólares en ventas en 2027 - Radio Mitre",
-      "published": "2026-12-18T12:22:42+00:00",
-      "sources": [
-        {
-          "name": "Radio Mitre",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVNTVkZ3WjY3eG0tSFlOa21oemcxZ19MbHJaVjhGSk5jdEw2ZlVjNE1ERHI3UU53UlFPVlI5YU1RQjRuRnNlNTFSeE1KOFlrT2k1QnduSUdha0xkZ2ZCTmJNR1U3Z2tseWg0SDdhaEV4Mndnekpmc1Z6UEMwWktTcUFFeHZOc21XN3owRERpNkYzRWxqejNaWE9PUVNzTXUzOGtocGRUUFBtcjU5RVE0VmNqbUg3TmtDVXplTFlwM2ltWEx6SGI2SjJjMHBXNGwySnZDT2I0bnBZRDd0ckk0ZXFhQnpIZFNZLTBWdkNXZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "226b5272c648",
-      "title": "Sanidad investiga una web que estaría prescribiendo fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS",
-      "published": "2026-12-18T09:35:56+00:00",
-      "sources": [
-        {
-          "name": "EL PAÍS",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e52481547826",
-      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
-      "published": "2026-12-18T09:15:19+00:00",
-      "sources": [
-        {
-          "name": "iSanidad",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aa2c50551447",
-      "title": "Herramientas para el abordaje veterinario del miedo y la ansiedad en perros ante la llegada de la Navidad - Diario Veterinario",
-      "published": "2026-12-18T08:30:00+00:00",
-      "sources": [
-        {
-          "name": "Diario Veterinario",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3plVV9EVEtpcFc3eWhHWVpxcHdZb25BeW9OWW4weVVCRWRSVG13U21SYi1vWGJzdjltdV9HN2hOSzcyR1loYVptdHNPc1hhZVpER0JKWlFXTGU0UmxEc2xsYkpaSWM1M2NWcFdYVlFtYWFxZTdPRzRRODByZUJUa0ZxT21ibmFUWTA3dkdZOEdFdzI0cUFpY3lPTzhkUVUwbEwxTUhzbmxhY1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "41d85b2a8a2e",
-      "title": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública",
-      "published": "2026-12-17T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bc9efc952318",
       "title": "¿Te maquillas todos los días? 6 hábitos que tenemos normalizados y podrían estar provocándote acné",
       "published": "2026-12-17T15:27:46+00:00",
@@ -471,31 +1809,6 @@
               "slug": "levonorgestrel",
               "name": "Levonorgestrel",
               "url": "/drugs/levonorgestrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d5c9c3ff5aee",
-      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
-      "published": "2026-12-17T13:56:47+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
             }
           ]
         }
@@ -727,76 +2040,6 @@
       ]
     },
     {
-      "id": "a8187af74a49",
-      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad",
-      "published": "2026-12-16T06:03:00+00:00",
-      "sources": [
-        {
-          "name": "Telemundo",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "úlcera péptica",
-          "related_drugs": [
-            {
-              "slug": "oxibutinina",
-              "name": "Oxibutinina",
-              "url": "/drugs/oxibutinina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "27f6e40af6fe",
       "title": "Inédita cirugía en el Hospital San Martín por un aneurisma cerebral",
       "published": "2026-12-16T00:51:19+00:00",
@@ -1001,36 +2244,6 @@
               "slug": "ciclosporina",
               "name": "Ciclosporina",
               "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a84f6a304e5d",
-      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
-      "published": "2026-12-15T13:31:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -3656,80 +4869,6 @@
       ]
     },
     {
-      "id": "08bac5d6e230",
-      "title": "Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI",
-      "published": "2026-12-12T21:25:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "miocardiopatía hipertrófica",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "41003b17e1a1",
-      "title": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica",
-      "published": "2026-12-12T21:25:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "miocardiopatía hipertrófica",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e0458ce90165",
       "title": "Preeclampsia, menopausia precoz o disfunción eréctil: las señales que pueden alertar de un riesgo cardiovascular",
       "published": "2026-12-11T07:06:46+00:00",
@@ -6286,31 +7425,6 @@
       ]
     },
     {
-      "id": "8621ea7535dc",
-      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - ABC Color",
-      "published": "2026-12-16T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "ABC Color",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "herpetic vulvovaginitis",
-          "keyword": "herpes genital",
-          "related_drugs": [
-            {
-              "slug": "idoxuridina",
-              "name": "Idoxuridina",
-              "url": "/drugs/idoxuridina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "33dde520b667",
       "title": "Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar - Palencia en la Red",
       "published": "2026-12-16T17:44:53+00:00",
@@ -6380,31 +7494,6 @@
               "slug": "selegilina",
               "name": "Selegilina",
               "url": "/drugs/selegilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b3ff6dce4d1f",
-      "title": "Hidatidosis: la vacuna ganadera que Chile prueba y que es clave en Argentina",
-      "published": "2026-12-16T16:40:52+00:00",
-      "sources": [
-        {
-          "name": "Fortuna/Perfil",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEVtYzBqa21MdXlaM0xwNjktdE1zUnE1QWVTYVNIWmcxclptNWsyMUVhaTFwS0RCRUtyN3RMamItQTIxWEx0dUpaNkIyaXlxZjUyQ0FERnRNaXlNRHd6Ql9OVmR0TzY1S1dRTkJvcElsVmpvNE9rU2J1NjF1aWhYX2tXZ0p4SU9EaEtFWWVqVG5PMERuNDYxTHpoSVFLblVrdmY3WDI1RVlpMUQtNHExWnJGZHU3bWFod1RhVFRac1LSAcYBQVVfeXFMTVZEUnNMeUxBR0RIY001RVVidUxiSmotVGlIc0c2dHVNcjdKSlVxODdJaUd2TF9nREdLRkFnZUJUVWFsTTJTa1lfMDBPdjVDX3ZwWDVQMURrbFYxREJQTEo0UEF4UnMzcWM5Ujh5T3pzNGVTVVBMRGtMdEZOSVpYYkNwR0JaN1dNeUxqR1pKT0NNSllKM1UzSk9DWTRPaDZpaGMtLWlqVnYyel8wMFRUMnBsekhUdXhoMFZjVXI2dmxIQ2hNalpR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "echinococcus granulosus infectious disease",
-          "keyword": "hidatidosis",
-          "related_drugs": [
-            {
-              "slug": "griseofulvina",
-              "name": "Griseofulvina",
-              "url": "/drugs/griseofulvina/"
             }
           ]
         }
@@ -6625,36 +7714,6 @@
               "slug": "selegilina",
               "name": "Selegilina",
               "url": "/drugs/selegilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "085469c15a10",
-      "title": "Park Gyu-ri: \"A los 34 años sufrí una hemorragia cerebral aguda... me quedaron secuelas de estrabismo divergente\", su primera confesión",
-      "published": "2026-12-16T02:38:20+00:00",
-      "sources": [
-        {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gb20zT1dPRXAwSlM4a0g3dUNIeF9SYTdKYVgtdmtLdUdHQ1lfZ3lsOVhtcWVKdTM5ckVDTlVfbzNMV25mUWpSYUN5SW53cUxpYXdBUi1xRXhYWE4tVkRPemtNN2J5dlJRdDY0YTF0RmpTLWJ3RndF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
             }
           ]
         }
@@ -6910,66 +7969,6 @@
       ]
     },
     {
-      "id": "72e4f95f7487",
-      "title": "El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia - Valladolid Plural",
-      "published": "2026-12-15T11:34:15+00:00",
-      "sources": [
-        {
-          "name": "Valladolid Plural",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f285cfa20006",
-      "title": "El TSJCyL condena a Sanidad a pagar 126.000€ por la muerte de un joven tras una hemorragia cerebral - Info Bierzo",
-      "published": "2026-12-15T11:31:49+00:00",
-      "sources": [
-        {
-          "name": "Info Bierzo",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNS04Qk90ZDFaTGtyNE5PV1JjZHJXRnFWWDVTUi1vLUJ5c3BMQlcydERzc00yT0k4ejNyaFRWR1RxdWdhaDI5TUxFNTI0eEJDUE91NWZtRDVpSTE0RklucG00QXRiaGVwQXRRY2ZwQmFyZXVVMkZmQ2hYYmxuUUh4b25ZT2tHNWt6RzZ2anExZFRYUGk1WTFobkZPZVp1M09NUDVjUTFHQkpzMkRUZ0JLMjlOLUJISWFQaHBzNmVLdVFUVG5XaVFpU9IBzgFBVV95cUxQYkoxTUdnSUVYR1ZCZE5WMndZcmNCdHV5a3lWTnhhVkpUTHZnN25BVUxtMk9hYkNGbWR1LV9jd1BhcWx6b1BEOXo2MU1TYTc0RTdrSG1XU1UxU0NXelc5UUlMV3hteGI5QWo2WkxUa0RXZVd5MlotdGtLMldHVkx0Y3FWRFhGZFRXMmJ1V1VEMGtuTG1PWUZTQnRvZm9YR0FVYS0wR25YSEZ1d1JXM3REaVQ5RHNhVHBERERhOUkxN2k0bmZxWXQ1UnVGbDhhZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2193d1579eea",
       "title": "El TSJCyL condena a Sacyl a indemnizar con 126.676 euros a la familia de un joven fallecido tras no detectarle un tumor cerebral - El Bierzo Digital",
       "published": "2026-12-15T10:25:03+00:00",
@@ -7045,51 +8044,6 @@
           "name": "obesity",
           "keyword": "obesidad",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "656e0227f6d3",
-      "title": "Con éxito culmina plan piloto educativo sobre tenencia responsable de mascotas en la Escuela San José Obrero - Diario Regional Aysén",
-      "published": "2026-12-14T20:08:00+00:00",
-      "sources": [
-        {
-          "name": "Diario Regional Aysén",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkJ2TkRtai1PbElaTmJKWG5wYVp5RkZyM1ZYX3piY3gwZHBOQl85b1BNckRRa2g1U3pCOFNTWDlTeTRzVjlLREFJdzVYODZJWDI4U3c1WklnSDZYSFNVck1lVlE5aFBNYVNScEtMNTJiWF9lMTJXRko1WFdjbEVWM1oxNnlTWUZxODF6RDhTSjE5X1VGZE1oSElXbTZOSDhsRndwcXY4T2pZRTV0S3NlT2tHYnN1Rmp3NnBvTW5pM1JiWUVSX0JkQzdaTFhKeHJkR0VHd3ZLOWlnUjRNSHA2OEVWb2ZtX0VKVGRGVEZvWjFoU2JFOEVKV01ZbEdsQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            }
-          ]
         }
       ]
     },
@@ -7553,36 +8507,6 @@
               "slug": "vancomicina",
               "name": "Vancomicina",
               "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "579b6c93409b",
-      "title": "Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.",
-      "published": "2026-12-16T08:46:37+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

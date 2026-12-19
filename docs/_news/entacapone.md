@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entacapone. 10 indicaciones predichas."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Entacapone
@@ -43,6 +43,56 @@ Esta página combina las indicaciones predichas por IA para Entacapone con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
+### [El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5)
+
+---
+
+### [La banca colombiana presenta un plan para rescatar del ‘gota a gota’ a cinco millones de personas - IFM Noticias](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjFlNVlzSXluLW40Rm80NzdDY0xBdmxmNkFkM1dvRGE3UmlxZnZXT1RKSnNvUm5YYlFhOHFxV01DcjNzQ0t4UTB2X3JGMzBCcDg5XzR1YS1SMlBvNjdQazhEaGZuczljbzUzZUJGbDZoZDgzS3c3TGdKNlRpdEtRS2lnUFhqZWJWS3lDUzlzS2dIMF92VkRPSENtbTkzOHI5TjJ6eEhZTV96U1hXVWdFektUckRuUjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjFlNVlzSXluLW40Rm80NzdDY0xBdmxmNkFkM1dvRGE3UmlxZnZXT1RKSnNvUm5YYlFhOHFxV01DcjNzQ0t4UTB2X3JGMzBCcDg5XzR1YS1SMlBvNjdQazhEaGZuczljbzUzZUJGbDZoZDgzS3c3TGdKNlRpdEtRS2lnUFhqZWJWS3lDUzlzS2dIMF92VkRPSENtbTkzOHI5TjJ6eEhZTV96U1hXVWdFektUckRuUjA?oc=5)
+
+---
+
+### [Bancos lanzan plan para que colombianos “colgados” paguen deudas y vuelvan a créditos formales - Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpXdkwtal9TUkF6Zk05RzhhWU41aERSRUFIWnNNeXZ1NERRZ1B4S0dvc0ZiS0dGUk5sZDNQTjJuNUYyY3JUbFdxVFZjUUV6cTA2b2t5TXFkS3cxRFBTbUNpYUVwVEstU0lUQVNVbjJ4YU5RS3NEZmNpaEJqZ0FNWWdSMFpUZVZHT0x5X3paYWtwWVp5LTJDMjI5ZVpkRmN5b2dEcVl0N3c4Z2VwVXMxajliY2ZQMm9Cb19WVjZicWtSYVZMdHfSAdoBQVVfeXFMTVhHZGxJekhRZVRfdEc5NnFZeXRsS1Z4UzhPcTFrMTM2TVRqTE90emxnNHNGYVNnd3dEVEZyNkYyVFNWd0dVQ1ZkMFZqNVJOTTdjWENmVmExWmc0bTkwWjJ1S0w2ZERfSFpfb0lfaWkyeWRGRGVyQWRST3BoekJFOEx1SktlOWhXQzJWSkRfTXdZQ3pKdmhmRnBra3IzbjMxSGV4YmpxY3BOVm85UTZBenFrbnFMLUI1eENSVldUQkNnMzFzaTcxTGtzemVBUzJqLUVDQkduRlZZTkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpXdkwtal9TUkF6Zk05RzhhWU41aERSRUFIWnNNeXZ1NERRZ1B4S0dvc0ZiS0dGUk5sZDNQTjJuNUYyY3JUbFdxVFZjUUV6cTA2b2t5TXFkS3cxRFBTbUNpYUVwVEstU0lUQVNVbjJ4YU5RS3NEZmNpaEJqZ0FNWWdSMFpUZVZHT0x5X3paYWtwWVp5LTJDMjI5ZVpkRmN5b2dEcVl0N3c4Z2VwVXMxajliY2ZQMm9Cb19WVjZicWtSYVZMdHfSAdoBQVVfeXFMTVhHZGxJekhRZVRfdEc5NnFZeXRsS1Z4UzhPcTFrMTM2TVRqTE90emxnNHNGYVNnd3dEVEZyNkYyVFNWd0dVQ1ZkMFZqNVJOTTdjWENmVmExWmc0bTkwWjJ1S0w2ZERfSFpfb0lfaWkyeWRGRGVyQWRST3BoekJFOEx1SktlOWhXQzJWSkRfTXdZQ3pKdmhmRnBra3IzbjMxSGV4YmpxY3BOVm85UTZBenFrbnFMLUI1eENSVldUQkNnMzFzaTcxTGtzemVBUzJqLUVDQkduRlZZTkE?oc=5)
+
+---
+
+### [Reportados en centrales de riesgo tendrán salvavidas: Bancolombia, Davivienda y más bancos lanzan plan para que salgan de deudas - RED+ Noticias](https://news.google.com/rss/articles/CBMihwJBVV95cUxQX3JiYUgzbHVCMHI3M0JRUGs1RDd2Qks5aVBVampJNVFuenZPaVBTNGNLTXFHYmtTczZMZjJRSEM3LUppUnpTX2NXdDlGOGJpZ2ZuODg5QzExYUcxZVhFcklUOVczZVhZeHp0ZTcyMkZhLWZfUkY2dmNjOWJqQ1V4cWJfcDVxVDBWcDN1YTBXOGRoUks2bHhIakRKNm56UzRCdjhVa0Z4TkhFTXYzZlVoeDJHZjNLOTEtcFJ0X1M5b1ZDLWhHTU5WMFFXOHpLLTB6bjdOaE5Md0d2YmxMVXRPT2RSOWtfbnc1UGVyUkM3d01nUm5uR0llcllKQWlQTTlLcFRUQmc5dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [RED+ Noticias](https://news.google.com/rss/articles/CBMihwJBVV95cUxQX3JiYUgzbHVCMHI3M0JRUGs1RDd2Qks5aVBVampJNVFuenZPaVBTNGNLTXFHYmtTczZMZjJRSEM3LUppUnpTX2NXdDlGOGJpZ2ZuODg5QzExYUcxZVhFcklUOVczZVhZeHp0ZTcyMkZhLWZfUkY2dmNjOWJqQ1V4cWJfcDVxVDBWcDN1YTBXOGRoUks2bHhIakRKNm56UzRCdjhVa0Z4TkhFTXYzZlVoeDJHZjNLOTEtcFJ0X1M5b1ZDLWhHTU5WMFFXOHpLLTB6bjdOaE5Md0d2YmxMVXRPT2RSOWtfbnc1UGVyUkM3d01nUm5uR0llcllKQWlQTTlLcFRUQmc5dw?oc=5)
+
+---
 
 ### [Consolidar al farmacéutico y la red de farmacias como recurso estructural del sistema sanitario, eje del nuevo Plan Estratégico del COFM - Colegio Oficial de Farmacéuticos de Madrid](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY19ieFNidHU0X3N1SW93aXExY1ZiMm9jZmpUVDFIUjhIOS0zZGhSakFyQlJmNG1mVFdKRjZvLXNORl9zd0cxc2JIVGV5NnFYNUtxa05Tcm9zdnJQaXpzSU1SdzQwZUl1S1BtcXBTdnk5TnVnNGlpOWVNTWN3UmExWXdzdTdSSEc1X0NqUDVfYldiNm9LeXd2TDZwdFJoUGpMbXhQMUktLXpkcWxEbHhNYXI1Wm9OMWxQaFJIblRMbDcyNXdCZklTX1k0MU4wVTBfcF9RQzJFNzBtcmdXM21xSmZvejdZWmVTekQyYnExOG5sWFJFLWRGWHNZS3g?oc=5)
 
@@ -491,56 +541,6 @@ Fuente: [Lmneuquen.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcE8
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Plan B Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0hSX09udUswUEZfU25Xclk5UGtDSDBjVThReWRnM3l5dW1udUFfM0MtS1c3SmdfM3l6akNNUU1XT3RBUnM3SlRFY2JNQ2tIb1NrN2ZyaGVmRVFmaWhBLTFaeXRnbXNRVUFqb0xOQmktVkMwUUYxdmRrelU1WDRsRTBGQ2ZNZ1Q4dlZ6djI2MWxLVTczZU50bE9PdndyVzB3c2J2TVlZaGdJVDRXZ0owWGcyOFlLRUlIUmdUdQ?oc=5)
-
----
-
-### [Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
-
----
-
-### [Presentaron un plan provincial de cobertura sanitaria para los perros de los Bomberos Voluntarios - Vet Market](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSW9qeVN3SHV0bFpXTDdkLXp1b2RNM0tpNkJyQ2p1RzNDWjJPZlVFcmxlQWdtWWpfRDlaU2NOYW5UWXIza0tvcDdqTllUQkhRcGd4aDVvTkh1dkxWVW81N0JVRm05TUdLT09yTVMxbUJ2OFJMLVN6Q3VWSzRRZkN3LWNVdS1yUXlWbC0xaXpwWnp5YWtoWTduREdNYWhKdHdETEdYeE1EUUd5ZUJrdG1yTHljeV9VZlpqeGpvaVBZdF9BWE1nQUMtazBVci1OUlBmRE9mN3dR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Vet Market](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSW9qeVN3SHV0bFpXTDdkLXp1b2RNM0tpNkJyQ2p1RzNDWjJPZlVFcmxlQWdtWWpfRDlaU2NOYW5UWXIza0tvcDdqTllUQkhRcGd4aDVvTkh1dkxWVW81N0JVRm05TUdLT09yTVMxbUJ2OFJMLVN6Q3VWSzRRZkN3LWNVdS1yUXlWbC0xaXpwWnp5YWtoWTduREdNYWhKdHdETEdYeE1EUUd5ZUJrdG1yTHljeV9VZlpqeGpvaVBZdF9BWE1nQUMtazBVci1OUlBmRE9mN3dR?oc=5)
-
----
-
-### [El Plan de 100 Cuadras de pavimento ya supera el 90%](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUW5KMzVJalh0UVNVUEVKQW9lQUxzakJTTlgwUVExaEFGQXVkUzFkYl9Fa1VoZ0dCdnpkQW9zSVl4ckNEN1VxeUF2bFRmYm9idXJwR0dPeE9kQ19QSk5oTjdMMVE1Tk5VTHd0ck1yY2xHMzRXR3BsS1pFODNhUkp4SFN1Um44c3ctckxNSXh0Um15YzQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [puntal.com.ar](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUW5KMzVJalh0UVNVUEVKQW9lQUxzakJTTlgwUVExaEFGQXVkUzFkYl9Fa1VoZ0dCdnpkQW9zSVl4ckNEN1VxeUF2bFRmYm9idXJwR0dPeE9kQ19QSk5oTjdMMVE1Tk5VTHd0ck1yY2xHMzRXR3BsS1pFODNhUkp4SFN1Um44c3ctckxNSXh0Um15YzQ?oc=5)
-
----
-
-### [Los CDC presentan un plan en cinco pasos para recuperar el estatus de eliminación del sarampión en Estados Unidos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUlpzM1A0dl9MdUhTbWpzczRzaHM4ckcyS1BzcXNGaXJtWjM0aVZxQWE5N1pVX05hZ0sydGRaczVGcXMtWnE2TzJYaW51SUR4X1ROUDlKZGRiektKR3VtNzRoVlFSR0pmc2RYdmtkQlR1aHphNXlOZ3F0Ml9CX1NTZ3pBN01CRGt4bXNvSHNTTGxmbl9jSTc0N0tBeEdiaGFWWVRLWFJXc1Nod194SE5uY3c3bVpEVlhLSW9BUVhtaVB6MEwzS2FiMXFlVEZNYzFvb1B4S25nVHBTZjdWQXZWamtPaDNadU9XUjVmMWI0ZmMxei1ocm8w0gGSAkFVX3lxTE5zb1Q4TGpuNTM4WlNVUmxZMzIyUlp6Y2JETnZXTzgzaVRfUWZXdG9CY2E3UmhsdWdZT00zLWJLRldhRS1vRkNKVVRKQXF0SlQ0UUlzS1ZTRzBkVXhVVXgzRjRlTHlESENBSHFVUENYYlBLSFFEZ3VZT0lnbXRGZWxqX0ItOHE5TmpIRWVtVzZvSlMyblVienJrcnBuTndzWE5EQVllMmtidjdwbjJPTXZBRUpKeVc5c0IwaUYtcm0xbW1kR1BZX3h0ZG1WWTYtb2xoRjRQdG4wNER2cjVDUGYyd2xCaXZJR2lCNWItVjh6QXpXNUpRaHRVem5wSnZtOU94Y1RMcGtxYW5sYmVnMHAySVE?oc=5)
-
-2026-12-06 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUlpzM1A0dl9MdUhTbWpzczRzaHM4ckcyS1BzcXNGaXJtWjM0aVZxQWE5N1pVX05hZ0sydGRaczVGcXMtWnE2TzJYaW51SUR4X1ROUDlKZGRiektKR3VtNzRoVlFSR0pmc2RYdmtkQlR1aHphNXlOZ3F0Ml9CX1NTZ3pBN01CRGt4bXNvSHNTTGxmbl9jSTc0N0tBeEdiaGFWWVRLWFJXc1Nod194SE5uY3c3bVpEVlhLSW9BUVhtaVB6MEwzS2FiMXFlVEZNYzFvb1B4S25nVHBTZjdWQXZWamtPaDNadU9XUjVmMWI0ZmMxei1ocm8w0gGSAkFVX3lxTE5zb1Q4TGpuNTM4WlNVUmxZMzIyUlp6Y2JETnZXTzgzaVRfUWZXdG9CY2E3UmhsdWdZT00zLWJLRldhRS1vRkNKVVRKQXF0SlQ0UUlzS1ZTRzBkVXhVVXgzRjRlTHlESENBSHFVUENYYlBLSFFEZ3VZT0lnbXRGZWxqX0ItOHE5TmpIRWVtVzZvSlMyblVienJrcnBuTndzWE5EQVllMmtidjdwbjJPTXZBRUpKeVc5c0IwaUYtcm0xbW1kR1BZX3h0ZG1WWTYtb2xoRjRQdG4wNER2cjVDUGYyd2xCaXZJR2lCNWItVjh6QXpXNUpRaHRVem5wSnZtOU94Y1RMcGtxYW5sYmVnMHAySVE?oc=5)
-
----
-
-### [Cuatro sectores y 65 cuadras: cómo será el nuevo plan de repavimentación - La Nueva Provincia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTdBeTRXMkNseTF6SUpoQmVXSGZyWmJGQVdSQ2ZlODhDcnBHMG9SMU5UcV9fbnFfWGludWh0RmV0MDQyZlg5cVR6RlB2WFZFTWJUMUlqNktiQUw5ZGhETEdjbGVmRndRWlR5R0dwaFVfN0RQMWVJTkVRUnFlLUY1OTY2cUt3YjEyNFFJT01DQ1FaX3Z4aUN1UlhabHA4V3RBT05PSnFETGl5T0xOSU9Mc1FZYWZWZU9G?oc=5)
-
-2026-12-06 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTdBeTRXMkNseTF6SUpoQmVXSGZyWmJGQVdSQ2ZlODhDcnBHMG9SMU5UcV9fbnFfWGludWh0RmV0MDQyZlg5cVR6RlB2WFZFTWJUMUlqNktiQUw5ZGhETEdjbGVmRndRWlR5R0dwaFVfN0RQMWVJTkVRUnFlLUY1OTY2cUt3YjEyNFFJT01DQ1FaX3Z4aUN1UlhabHA4V3RBT05PSnFETGl5T0xOSU9Mc1FZYWZWZU9G?oc=5)
 
 ---
 

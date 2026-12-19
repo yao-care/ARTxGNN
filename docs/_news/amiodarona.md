@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amiodarona. 9 indicaciones predichas."
 permalink: /news/amiodarona/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Amiodarona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amiodarona?">
-<strong>Amiodarona</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Amiodarona</strong> tiene actualmente <strong>19 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina las indicaciones predichas por IA para Amiodarona con las �
 <p><a href="{{ '/drugs/amiodarona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (19)
+
+### [Asobancaria presenta Ruta de Rebancarización para combatir el gota a gota - Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
+
+---
+
+### [“Gota a gota” en Tarapoto: intentan secuestrar a hombre por no pagar deuda](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5) · [ATV.pe](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUgxWVhYd1RZaWdjT3djaExPWkFzWjAwOWNVaFVjaldvd2g2bHZoVFNVYkw3U193UzF0MjVxNlZJQkZtajYxaHh2WEQzSEhwNjRYUXZwUWxuM2M2czVPblFxUUFHNjF4S2JDMEhvWGs?oc=5)
+
+---
+
+### [Las amistades peligrosas, la magia de Gota y los conciertos navideños toman los escenarios de Guadalajara](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [CLMPress](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
+
+---
+
+### [Teatro y magia con “Gota”](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGSXVoeURncktMaWRZRlVQOXVkTTl3RElKU3pmQkhHa0g3TWszdlpzUFZKcFRHWUJ1T2YtbG9TcFF2Y2pJWUYxQk5xRDNsRXRaOXZWdXYtZUgxejdnbFZoZnVxWU1xanE4OV8yU3NENjkyc0RHM0Z0ZEVJX0VfTkY5NmYtU2hBMG95YldqX25RS3ZEN2x3SFp6TTU4UlJKR2U0S1NfQ1NGMzF2aTJodkNPQTBBX2Q1QnFwdDlPVmlOamlN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [GuadalajaraDiario.es](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGSXVoeURncktMaWRZRlVQOXVkTTl3RElKU3pmQkhHa0g3TWszdlpzUFZKcFRHWUJ1T2YtbG9TcFF2Y2pJWUYxQk5xRDNsRXRaOXZWdXYtZUgxejdnbFZoZnVxWU1xanE4OV8yU3NENjkyc0RHM0Z0ZEVJX0VfTkY5NmYtU2hBMG95YldqX25RS3ZEN2x3SFp6TTU4UlJKR2U0S1NfQ1NGMzF2aTJodkNPQTBBX2Q1QnFwdDlPVmlOamlN?oc=5)
+
+---
+
+### [La banca colombiana presenta un plan para rescatar del ‘gota a gota’ a cinco millones de personas - IFM Noticias](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjFlNVlzSXluLW40Rm80NzdDY0xBdmxmNkFkM1dvRGE3UmlxZnZXT1RKSnNvUm5YYlFhOHFxV01DcjNzQ0t4UTB2X3JGMzBCcDg5XzR1YS1SMlBvNjdQazhEaGZuczljbzUzZUJGbDZoZDgzS3c3TGdKNlRpdEtRS2lnUFhqZWJWS3lDUzlzS2dIMF92VkRPSENtbTkzOHI5TjJ6eEhZTV96U1hXVWdFektUckRuUjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjFlNVlzSXluLW40Rm80NzdDY0xBdmxmNkFkM1dvRGE3UmlxZnZXT1RKSnNvUm5YYlFhOHFxV01DcjNzQ0t4UTB2X3JGMzBCcDg5XzR1YS1SMlBvNjdQazhEaGZuczljbzUzZUJGbDZoZDgzS3c3TGdKNlRpdEtRS2lnUFhqZWJWS3lDUzlzS2dIMF92VkRPSENtbTkzOHI5TjJ6eEhZTV96U1hXVWdFektUckRuUjA?oc=5)
+
+---
+
+### [Los bancos en Colombia proponen sacar del ‘gota a gota’ a cinco millones de personas: así ofrecerán préstamos y soluciones en los próximos cuatro años](https://news.google.com/rss/articles/CBMinAJBVV95cUxOZ2VxVG9rWE1wY1YwQXlla1YxMmNyZy1kalpkTEhGVkZGWTJWdmVEekZaRmYzcFQtbDdKWndkaUtyR1FYbWFYWkU3N2pqVFBhTFR2X19xSk05R1d6d0dIa0xQRGVYdmJUUnY1dk9QRW9HWFhIbWxNQWxkbVVFVzRETzhzdUVsZ1FGUVotYWFJLVQ1Y0p0Ujc1c1lJQnNiMXJTYkQxTVBJTjBQQlF3QkhpOTVsa2dadWZPdHNjSUdEc00zVGVaYm5KVmVuOThHZV94U3lDTEZLYmZXeUs1enhLSHZNTFgyLWRVMEFqblhHVEFBQ0VTaHhCMzJtblNnZnB3b3BHSFhpLXNuZXBqSXMtaDRMc2cxbENNQWc5bNIBtwJBVV95cUxNM215dm5DR3hRSEJQZ3hlS1QzSDNHLU5pd21YOVAzT1E3dUJ3TklGbGZ6UVlPVEtfeWdSNEJhSi1DenB0aktSZVg5V3prUGZKbnRsM1BTUjdOZXlKZDYyUW5qWFVQZlA4ejZ4cTZpZzcteHI5OWxZWHhvMHo3cVIwUmZCMHNDSHRzLXlTSEU2Q0lOWVRqeUhsdEtvVTkzeGZsXzF2U3YydVJURm1TMEdZRTZ0WFF5T01jNGoxUlpQemxZTEg4dnVrT2JDeFRYNk11Rm9NM2JqMWNwejJraWlCSWpLcTZ2VktCeUt5WmRDLVdxVF9fS1o2MmdraDluTTNSN1o3RVhNRlU1STNrT3RVMElQTnBYNVVTSDFRNzh0LW03U0VINWlNM3FIUnBwUGxfZ3ZuZ29HSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMinAJBVV95cUxOZ2VxVG9rWE1wY1YwQXlla1YxMmNyZy1kalpkTEhGVkZGWTJWdmVEekZaRmYzcFQtbDdKWndkaUtyR1FYbWFYWkU3N2pqVFBhTFR2X19xSk05R1d6d0dIa0xQRGVYdmJUUnY1dk9QRW9HWFhIbWxNQWxkbVVFVzRETzhzdUVsZ1FGUVotYWFJLVQ1Y0p0Ujc1c1lJQnNiMXJTYkQxTVBJTjBQQlF3QkhpOTVsa2dadWZPdHNjSUdEc00zVGVaYm5KVmVuOThHZV94U3lDTEZLYmZXeUs1enhLSHZNTFgyLWRVMEFqblhHVEFBQ0VTaHhCMzJtblNnZnB3b3BHSFhpLXNuZXBqSXMtaDRMc2cxbENNQWc5bNIBtwJBVV95cUxNM215dm5DR3hRSEJQZ3hlS1QzSDNHLU5pd21YOVAzT1E3dUJ3TklGbGZ6UVlPVEtfeWdSNEJhSi1DenB0aktSZVg5V3prUGZKbnRsM1BTUjdOZXlKZDYyUW5qWFVQZlA4ejZ4cTZpZzcteHI5OWxZWHhvMHo3cVIwUmZCMHNDSHRzLXlTSEU2Q0lOWVRqeUhsdEtvVTkzeGZsXzF2U3YydVJURm1TMEdZRTZ0WFF5T01jNGoxUlpQemxZTEg4dnVrT2JDeFRYNk11Rm9NM2JqMWNwejJraWlCSWpLcTZ2VktCeUt5WmRDLVdxVF9fS1o2MmdraDluTTNSN1o3RVhNRlU1STNrT3RVMElQTnBYNVVTSDFRNzh0LW03U0VINWlNM3FIUnBwUGxfZ3ZuZ29HSQ?oc=5)
+
+---
 
 ### [La Gota de Leche y el San Juan de Dios no se venden - EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDF1SUEzeVlTYkpfeC1RUTVCMUo0SUloNk5WNFRWZXR2NG5PXzJwZGZvN0FfWDczVDg0RVZucngtYU8xVVBrY3BMcndlZHk1YWFWcldTMXRQRGZjT1ZFV0FzQXB4aFhlM1ppOTNNYWZTa0RxYTFDdElOSmdNZU5nMUp5ZmF0a3ZUR01nakpjcHRfZjJ6X2pDN2hCVmJWdWxsYXFwUTVKV09lSEx1UVB2XzZBSW1sdHJpQkVKN2dWMklTV2lLR25Dag?oc=5)
 

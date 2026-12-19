@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbamazepina. 3 indicaciones predichas."
 permalink: /news/carbamazepina/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Carbamazepina
@@ -124,6 +124,16 @@ Fuente: [El Mundo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEpnNG1Y
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGZYeFlsU1dVX0JyV1ljNWEwZ2N1ejBpTE03ZC1KZ2xOdmF3S08zdDRzWnBhVVpmSXBpNENNZFpVckp5Z3ZNLU1xdENpdFAwbjFzZG1hSjFrbllXdVkwbllMbTNOSk54WUJiLThNYjhGY0xGYU5NQU1HOXppeERyWjd5MGFSelFOVGRPTUl2ZEVUZkRLTTUtdzZvWdIBlgFBVV95cUxQWGRXTzQ3SnlFeVB4YzhFTk4wbWZKTzlJN2UzZl8xRjFnem1IR3JzMTlraHBSRE15b1JPT2pQT1lCYzN2VEJWYVFGbzNaczFFOV9FT3hodGlGMWlydVZMc3lxMFNFTUxROGxlSUs5b0dJNllCNmZQSDF3allKUVliaXhfQWF5bXBwc3lZLUgya0FLNHBjWmc?oc=5)
+
+---
+
+### [Ronquera persistente: Un signo de alerta de cáncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMigwJBVV95cUxOdUE5TFF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Consejo Superior de Investigaciones Científicas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBjYzZaQVM4SlpCMnI4R2JaQkpvU05Xd3RSSDhlMHFnY0V1Y2l6VHE4WWhUcWlhLXd0SElDcmpvZnFtcUJadWlpZ1hRMU9ORDdSbFUyTTV3ekNkczBOMXluSWd2bFVudy1DNlpLSnNtbUxZc0JFRDFTYXhIU1NpcEptQkpxUVRuTFFxdFh1aWFmNktwMS14RXFvaXN1QXVoWVhaYmpLV0I2TVBxeGszdVdvWjROaldiVTdGSEgwRHBzaDBsRC1mV2JMNWozOFBJaHJ3TEN3Vl9LRHotUEM5Yi11VG5MeG8?oc=5)
-
----
-
-### [Un fármaco ya aprobado restablece en ratones el efecto de la quimioterapia frente a un cáncer de hueso infantil - Salud a Diario](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZEJTZ194MjRpSVJ1dHU5MDJhVjNpNnZXVlZSbFAzY2pHalZyNkFNYVVod0R3VWVqbThIMmhYMm5ia21kNkh3YVJOZjQ4R3hkVFZRTi1LYnRqVXFVS2FTZ0VPYk5ORnhtWHJUaHM4VFpvU1lMd2JncnY2Y3gtdldsQ19RTi1oeEZ2Ym1YZG1ESzM1X2FBNTgtNDNDSXl0RFJ2NDhkTEZEa0dNYVlJYUVFRU5SN0M3ZEJHbk9TYXpuWXBTd19aTlJSQlVzcDhUVTN2VG1DVlZHM2ZlR0RLQ1pBSEI5eVZiVkxEbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZEJTZ194MjRpSVJ1dHU5MDJhVjNpNnZXVlZSbFAzY2pHalZyNkFNYVVod0R3VWVqbThIMmhYMm5ia21kNkh3YVJOZjQ4R3hkVFZRTi1LYnRqVXFVS2FTZ0VPYk5ORnhtWHJUaHM4VFpvU1lMd2JncnY2Y3gtdldsQ19RTi1oeEZ2Ym1YZG1ESzM1X2FBNTgtNDNDSXl0RFJ2NDhkTEZEa0dNYVlJYUVFRU5SN0M3ZEJHbk9TYXpuWXBTd19aTlJSQlVzcDhUVTN2VG1DVlZHM2ZlR0RLQ1pBSEI5eVZiVkxEbHc?oc=5)
 
 ---
 
