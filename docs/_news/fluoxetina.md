@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluoxetina?">
-<strong>Fluoxetina</strong> tiene actualmente <strong>19 noticias</strong> y 8 indicaciones predichas.
+<strong>Fluoxetina</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Fluoxetina con las �
 <p><a href="{{ '/drugs/fluoxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (21)
+
+### [«Fobia y Zalamería» (por Jesús Antonio Fernández Olmedo)](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVvM3RPR2JlVHJvcTAzZ1NtYkdlWDJTWk0yR0pIY0N0MEdmcmxrX3dqWndBVTZRMjhWWTNjNU1CSFVhSlhDMDZuQlJqSExxYmluSGdaV0M3d0E2SWNzTWNHUW9jY0V0SFl4VWdMUTN3WDFCbTNvOE12eERjU2RMYkkyamF6OW5rZ0tIWnJZNXhNTlFL?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Infoprovincia](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVvM3RPR2JlVHJvcTAzZ1NtYkdlWDJTWk0yR0pIY0N0MEdmcmxrX3dqWndBVTZRMjhWWTNjNU1CSFVhSlhDMDZuQlJqSExxYmluSGdaV0M3d0E2SWNzTWNHUW9jY0V0SFl4VWdMUTN3WDFCbTNvOE12eERjU2RMYkkyamF6OW5rZ0tIWnJZNXhNTlFL?oc=5)
+
+---
+
+### [Ansola: Fobia - El Diario Montañés](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2FlNmtISXpDYlhoX0t3TFRvdXNvb3czQmVOUzlFZmc0ajNJU1ptU09ibVZEZUVPdHBTVlF2dGFWZm8zdnBERjV4dFliaVZDWmJZNHJESmppTTZvTXNDY0FDUWh1ZjdaUEx3MkpCZm03d1NjYm1BMzRoeTUtbHFFaA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [El Diario Montañés](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2FlNmtISXpDYlhoX0t3TFRvdXNvb3czQmVOUzlFZmc0ajNJU1ptU09ibVZEZUVPdHBTVlF2dGFWZm8zdnBERjV4dFliaVZDWmJZNHJESmppTTZvTXNDY0FDUWh1ZjdaUEx3MkpCZm03d1NjYm1BMzRoeTUtbHFFaA?oc=5)
+
+---
 
 ### [IX Festival contra la LGBTI+fobia en Taco el 18 de diciembre - Teneriffa News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWS00c0I4am5WcnRva2hxSHVUeGx3SFl5ZndmOWd2Rl85cFc4Z29PVTB2b1lPLVQ1R3ZFT0VIcFNNRGRHRlMyZXUtYXFoa3F6Mm9kTkFURlN3c2ZxSFFiVTEwOU1WWFNhenloYVJoUEVHdElaSzJ1VzdsYjV2X01qMDQ3eldjMHdYckM1R1cyMW1uMWk1aVE?oc=5)
 
@@ -82,13 +102,13 @@ Fuente: [El Digital Sur](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm
 
 ---
 
-### [Taco celebra este viernes su festival contra la LGBTI+fobia con una marcha y actuaciones drag](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5)
+### [Taco celebra este viernes su festival contra la LGBTI+fobia con una marcha y actuaciones drag - El Día](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">fobia</span>
 
 <span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
 
-Fuente: [Eldía](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5)
+Fuente: [El Día](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5)
 
 ---
 
@@ -102,6 +122,16 @@ Fuente: [Sopitas.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3RTb
 
 ---
 
+### [La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco - La Voz Canaria](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [La Voz Canaria](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5)
+
+---
+
 ### [Festival contra la LGBTI+fobia de Taco: novena edición - Canarias en Pleno](https://news.google.com/rss/articles/CBMickFVX3lxTFB3cXA3a3U2TGJ5RXFnUHl0SFVFalMwcjF1aXB0blhUdzBReHY1NjdpZWc3eHpvNDJYUVNhd21naENnODFEYjZJR1NqMUdyZDJkbFVPNWlxMVlHUmJLVG1HTkl1WEtOM1RyMzVPWVhQcmphZw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">fobia</span>
@@ -109,16 +139,6 @@ Fuente: [Sopitas.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3RTb
 <span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
 
 Fuente: [Canarias en Pleno](https://news.google.com/rss/articles/CBMickFVX3lxTFB3cXA3a3U2TGJ5RXFnUHl0SFVFalMwcjF1aXB0blhUdzBReHY1NjdpZWc3eHpvNDJYUVNhd21naENnODFEYjZJR1NqMUdyZDJkbFVPNWlxMVlHUmJLVG1HTkl1WEtOM1RyMzVPWVhQcmphZw?oc=5)
-
----
-
-### [La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco - La Voz Canaria](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">fobia</span>
-
-<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
-
-Fuente: [La Voz Canaria](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5) · [Ayuntamiento de San Cristóbal de La Laguna](https://news.google.com/rss/articles/CBMizgFBVV95cUxPb3drN0V3UHNQOHNOdC1GN3VOajhDTEY1aWtVdXRRTWZiTzNVX2FSNGpwbXBfNVlUQ2F5Z0N5RG9qSEZiZkxHV0dnd2RJQlF6ZHJ0VG5hVk12UVNzRjlDeGRUZm9mNGlrc0JGT3Z0MTBtTGY5bzBLM3dKWk55ZzZQU1cyeWwxRG9HblVjTElFeXR5Z2ZOS19WaXZYZ0loWnRBaURUWUVfMVRsRWxKZnUwNFJJUjlvSWtiMHhqby0wYkJRbHg3SmRLbFQya3BUdw?oc=5)
 
 ---
 

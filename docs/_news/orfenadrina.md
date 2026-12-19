@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orfenadrina. 7 indicaciones predichas."
 permalink: /news/orfenadrina/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Orfenadrina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orfenadrina?">
-<strong>Orfenadrina</strong> tiene actualmente <strong>17 noticias</strong> y 7 indicaciones predichas.
+<strong>Orfenadrina</strong> tiene actualmente <strong>20 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Esta página combina las indicaciones predichas por IA para Orfenadrina con las 
 <p><a href="{{ '/drugs/orfenadrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (20)
+
+### [Cercado de Lima: familia pide ayuda para buscar a mujer que padece de esquizofrenia](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVlQYndZYW1VV3BONmhxcS1XYXoyenVkdDc1MGdTMnlIcmFQcmVCeERBbjRrWmN4aTlfLVNDR2pYTms5ZHNWeUlkYW1fWDNuNEJldEZrdVYwNGFUSVpYdlZBa2lzaE92OExhS2NyaFVrQ1E1T0ZBcmVlbDg5RlUyX1o2di1saU5DV1dIRXNUZEc5MHgtV3FlMWZtMkdHdXMyVm0zZmlWeUhwSTA1NnhXVVNyZWs0QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [https://geniostv.pe/](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVlQYndZYW1VV3BONmhxcS1XYXoyenVkdDc1MGdTMnlIcmFQcmVCeERBbjRrWmN4aTlfLVNDR2pYTms5ZHNWeUlkYW1fWDNuNEJldEZrdVYwNGFUSVpYdlZBa2lzaE92OExhS2NyaFVrQ1E1T0ZBcmVlbDg5RlUyX1o2di1saU5DV1dIRXNUZEc5MHgtV3FlMWZtMkdHdXMyVm0zZmlWeUhwSTA1NnhXVVNyZWs0QQ?oc=5)
+
+---
+
+### [Debate sobre el concepto de esquizofrenia - Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
+
+---
+
+### [Ordenan la internación compulsiva de un hombre con esquizofrenia que hirió a su hermano - Revista Quórum](https://news.google.com/rss/articles/CBMixwFBVV95cUxONDEtWTVfbTNCNEMxMFFJREVLcjlGZ1N0ZEtxcmpHS29Ca3pqcjZ0WFZfcmNveDAwdEMxWXdqNWtSTW5ENW43QVRydy1ObzJFdGxkVWxGUDlORHZPTUM5ZG5xUjRpbFVBVzlWNVI4VUlCUk9GeXBIU3ZVaEQ3ME5HbTRNc0pXRTI3Q1ZCZ19Wa3dtSDNLRm5ndDRoOG91aGdOMUh3WE5nQmFnWFdrcWtlcG0zQldNT2NuWDIxQjdiZ0VzWmhuN2Nj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Revista Quórum](https://news.google.com/rss/articles/CBMixwFBVV95cUxONDEtWTVfbTNCNEMxMFFJREVLcjlGZ1N0ZEtxcmpHS29Ca3pqcjZ0WFZfcmNveDAwdEMxWXdqNWtSTW5ENW43QVRydy1ObzJFdGxkVWxGUDlORHZPTUM5ZG5xUjRpbFVBVzlWNVI4VUlCUk9GeXBIU3ZVaEQ3ME5HbTRNc0pXRTI3Q1ZCZ19Wa3dtSDNLRm5ndDRoOG91aGdOMUh3WE5nQmFnWFdrcWtlcG0zQldNT2NuWDIxQjdiZ0VzWmhuN2Nj?oc=5)
+
+---
 
 ### [Estudio FONIS busca generar recomendaciones con perspectiva de género en el tratamiento de la esquizofrenia - Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
 

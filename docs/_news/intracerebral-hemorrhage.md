@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 15 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 17 noticias, 2 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
+<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>17 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «hemorragia cerebral»
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (17)
+
+### [Hemorragia cerebral a menor edad, asociada con beber alcohol en exceso](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2x4NnBtOFNGellMQXhPVVUzSGZvNEprNE1VQ0VBakVCa21wTmlrM00zVldDdzMwZ2g3Qm04NWRjbmpmZkhiamQ4STBGLUJEMTJyNEFPRmZETlFPTGRMb0RpOXBfQlVhN0VFbXdYRWpiUVc5YkF3MEx5RllQRTZvS1ctWTVKWHhYX2tsUmZOQmhxd3JMVF9WamlUUlVYZ9IBowFBVV95cUxORDh2SENSMmJnbk9NcWppczFITzVLS2p2cEJSNnVKVXUzY0htQjZnd2tQbXhuQ05NRWRBWjhPTjRCTlhuS1FrYjdfT0FnZk9fRGloZjZ0a0Nlc1pnQ01ETTlyWVdtNEVDaEU4NDd1LWYyX1EydEFIWDhzYnZtLXVTNXFzWTc1X3hnOHV5NGJCcExyeTVWaTQ2WE5DNnBRNnlVWTU4?oc=5)
+
+2026-12-19
+
+Fuente: [MiMorelia.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2x4NnBtOFNGellMQXhPVVUzSGZvNEprNE1VQ0VBakVCa21wTmlrM00zVldDdzMwZ2g3Qm04NWRjbmpmZkhiamQ4STBGLUJEMTJyNEFPRmZETlFPTGRMb0RpOXBfQlVhN0VFbXdYRWpiUVc5YkF3MEx5RllQRTZvS1ctWTVKWHhYX2tsUmZOQmhxd3JMVF9WamlUUlVYZ9IBowFBVV95cUxORDh2SENSMmJnbk9NcWppczFITzVLS2p2cEJSNnVKVXUzY0htQjZnd2tQbXhuQ05NRWRBWjhPTjRCTlhuS1FrYjdfT0FnZk9fRGloZjZ0a0Nlc1pnQ01ETTlyWVdtNEVDaEU4NDd1LWYyX1EydEFIWDhzYnZtLXVTNXFzWTc1X3hnOHV5NGJCcExyeTVWaTQ2WE5DNnBRNnlVWTU4?oc=5)
+
+---
 
 ### [Consumir alcohol en exceso en reuniones navideñas aumenta el riesgo de hemorragia cerebral - Su Médico](https://news.google.com/rss/articles/CBMigAJBVV95cUxOazlxOW05bUEzdGNyZUc3YjhvOTJRVUR6eHJZc3ljbUtwOFB6SHpxcEVzQTRQb0FqT1Bhbm1sV2tkMFpMQWItNEd4MWZ5RmtEYkJqOXF1RHN5VU9qb0Rwd2htY0dFVF82dGVWd1hXUkdaeUl2V3BjNWROU05qYVpfdVVjOGV5dXdEQUFTbTVLcm5IQUZnYi1zNFk0VXBrRVlYbEhJZWFZN3FxZjFkVE9pQk9MRkxvZ2NkdXNkWFpIOGxEWDdiNWF1ZjhHVjVPY08yQWZxd09xck4xYmRkZWhrdlpuNGpDVG9KYWtRTFNOUThiYlF1dGFUZDZpQUU3X2ZB?oc=5)
 
@@ -46,6 +54,14 @@ Fuente: [Su Médico](https://news.google.com/rss/articles/CBMigAJBVV95cUxOazlxOW
 2026-12-18
 
 Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQek5IQW1rVzhwQ3JvQnhNYUhjeUZZSTh6X2hTcGdWRFN4eDhiQ05OUXQ2SHZnTEp4ZllncGdrWVQ0NGcyQVZZcy1TX0RXQkpCRlZIY0FHaXVlb0Q0ZXhDcnRjSUZBMFNSUnpESVlkeURsX1NZYUF0WG1IZDhDanFycERacDhnU1ZoZkplU0ZOR0RycWh5b2RpQklpZ0MwNWdHcTBzNFJnazBibWhPRzVweU5EWk5FS1pSaTVwYzNZbW5qdDF4NWFJS0FCSGZmNXVwdlNlZU5DQzE1YlY0QmZGM2RYZjdaSVk?oc=5)
+
+---
+
+### [Consumo excesivo de alcohol puede aumentar el riesgo de hemorragia cerebral, advierte investigación de Mass General Brigham - RCC Media](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkVoZ1pZdlFjMllEOV9NMlRiZG1YdEE0c2hEWkdZUVFNX1R0eUI5VlRua3QzV1I4emx1ODNkaHJkTHVrYXZoWmg4MGVnTW1ybEFLNnlfZ04zT19YbHc3cEZLNjhuVHNOOGVUblNBbGVva1lXcEsxc2dkZVNtS1VUTmNWdWFsX29MR2JqNXZCbm44TFFXb3YwRE9n0gGiAUFVX3lxTFBYYUIzVm5PNTVvTXJuVjUxcjFvM2Y1YnlpOGxzcDFqY2h1bHpGUktSTUduMkdINzd4MjdkYk8ta3d5WXhJbTJMWnNOLWthRjVPSVl6bUpGNWlscTF4TTRVR3VWeVktZWFBVWprYXBWeTFuS2l1ZTU5MW1UYWZzcWJmR3VHd2lWZUQyQ2NCQnllZ2piaVk2TmM1aUNPQm9mS25jUQ?oc=5)
+
+2026-12-18
+
+Fuente: [RCC Media](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkVoZ1pZdlFjMllEOV9NMlRiZG1YdEE0c2hEWkdZUVFNX1R0eUI5VlRua3QzV1I4emx1ODNkaHJkTHVrYXZoWmg4MGVnTW1ybEFLNnlfZ04zT19YbHc3cEZLNjhuVHNOOGVUblNBbGVva1lXcEsxc2dkZVNtS1VUTmNWdWFsX29MR2JqNXZCbm44TFFXb3YwRE9n0gGiAUFVX3lxTFBYYUIzVm5PNTVvTXJuVjUxcjFvM2Y1YnlpOGxzcDFqY2h1bHpGUktSTUduMkdINzd4MjdkYk8ta3d5WXhJbTJMWnNOLWthRjVPSVl6bUpGNWlscTF4TTRVR3VWeVktZWFBVWprYXBWeTFuS2l1ZTU5MW1UYWZzcWJmR3VHd2lWZUQyQ2NCQnllZ2piaVk2TmM1aUNPQm9mS25jUQ?oc=5)
 
 ---
 

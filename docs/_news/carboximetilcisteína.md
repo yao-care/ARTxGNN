@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carboximetilcisteína?">
-<strong>Carboximetilcisteína</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
+<strong>Carboximetilcisteína</strong> tiene actualmente <strong>24 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ Esta página combina las indicaciones predichas por IA para Carboximetilcisteín
 <p><a href="{{ '/drugs/carboximetilcisteína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (24)
+
+### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gota (gout)» (L5)</span>
+
+Fuente: [infoCLM](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
+
+---
+
+### [Cae colombiano por operar préstamos gota a gota en Xicotepec - Diario Cambio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVEOTVlb2xXcXptZHRJVkpuc0VZM0cwQTk3amljaGx4WEVIRTVpQmVxblR5Si1UbndHQnFaSkE0Y1FDelMyZlQwS1J6Z3VuT01SRE0wZm1KTEx6NjJnTjJVZXk0TVBZTDZjeXAzU3dMaWptTExGZldIOThWUG9uWFNzOUNhb2p1VjhTdzg5ZEZRT0JPN3ZiQW1FVEIyUGkyR3JfcDZGVV9WenJN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gota (gout)» (L5)</span>
+
+Fuente: [Diario Cambio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVEOTVlb2xXcXptZHRJVkpuc0VZM0cwQTk3amljaGx4WEVIRTVpQmVxblR5Si1UbndHQnFaSkE0Y1FDelMyZlQwS1J6Z3VuT01SRE0wZm1KTEx6NjJnTjJVZXk0TVBZTDZjeXAzU3dMaWptTExGZldIOThWUG9uWFNzOUNhb2p1VjhTdzg5ZEZRT0JPN3ZiQW1FVEIyUGkyR3JfcDZGVV9WenJN?oc=5)
+
+---
+
+### [Gastronomía y talleres creativos en La Gota de Leche por Navidad - Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUUEtSHRybVVEM2VTaWJ6clpjNDROQl9DS1JVWDd6VHVhT1RxeW9CMG9JVnNnV2FJV1hDeXlVSHlfMnFUU3VIM1hyQXhVUl9xRTFPc2pDUmY1elJMdTg3UVBCbzQ0MF9Zb1RRajQwWDhOOVlwdXZfMG91OWs3ZmNBcWxXbTNZNllCVWVILUxaVjdnMHk3dVZqMkk1bTh6bU13Njg4WEx1TDZsSVdNYTQzaUdvSjjSAcsBQVVfeXFMT0hVZjRXTEphOU4tQUQ0c0NQNFpOcDIxUTc4eDk3a0lhZVhOVmswMExuS21WaHlEaDFvcVhicWUwLVJyci1wRmVhTHNiOUxMNldXMWdGN1FiV0hQNjc4QV9paF9Ib1J2djNUbjVaMXRGWFRGbTZLc1NlVjVYUmY2WndndzRrZUhpbnlJd2xkSG95UW42OGhiTWtNNlFZRlJGcHFSamVaaWxPOGQ1bk1NcnFPODE1Wm5CQ3A0c3FRbFp4R2Y5enhKVFpaa00?oc=5)
+
+2026-12-19 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gota (gout)» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMitwFBVV95cUxQY21jUUEtSHRybVVEM2VTaWJ6clpjNDROQl9DS1JVWDd6VHVhT1RxeW9CMG9JVnNnV2FJV1hDeXlVSHlfMnFUU3VIM1hyQXhVUl9xRTFPc2pDUmY1elJMdTg3UVBCbzQ0MF9Zb1RRajQwWDhOOVlwdXZfMG91OWs3ZmNBcWxXbTNZNllCVWVILUxaVjdnMHk3dVZqMkk1bTh6bU13Njg4WEx1TDZsSVdNYTQzaUdvSjjSAcsBQVVfeXFMT0hVZjRXTEphOU4tQUQ0c0NQNFpOcDIxUTc4eDk3a0lhZVhOVmswMExuS21WaHlEaDFvcVhicWUwLVJyci1wRmVhTHNiOUxMNldXMWdGN1FiV0hQNjc4QV9paF9Ib1J2djNUbjVaMXRGWFRGbTZLc1NlVjVYUmY2WndndzRrZUhpbnlJd2xkSG95UW42OGhiTWtNNlFZRlJGcHFSamVaaWxPOGQ1bk1NcnFPODE1Wm5CQ3A0c3FRbFp4R2Y5enhKVFpaa00?oc=5)
+
+---
+
+### [Gota a gota - Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gota (gout)» (L5)</span>
+
+Fuente: [Crónica del Quindio](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZEZ2dmcwM19CUTdvSGVhd1BWQW1kZUNnQ3RqZWtpajl1eGM4bjZnQ3JYLVFwNy02THNzMTdYZktISVk2dWFCRW9VNnBtWnJKR3l5RGNtSGtYb3pUMUhjQWgtT0VpT213NS1hWA?oc=5)
+
+---
+
+### [El premio Gota d’Oli 2026 reconoce a la Fundación Esment - Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gota (gout)» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWdfTjBnT010WGgzTVJEdmEtNE9jV1RVTVBGRmI3YmJkNDhPcU91c3ZYOXVzNFJZZkpUNUpOaTh4dnpkU2M2WUlTSFVyQmgtTnUxbEd4LWlRX1FsUUxsWHFUUTAtdWtUY0VyTlEzcWRJMHRURWdEak9Gai1Rd0M1ZlQ5TXF1ZGJmZWs3djEzNEhhUXV6Q3R3bjZRNnpndXBOeTJ6WEN1elNwRG05QmZJ0gGvAUFVX3lxTE93ZjZXdEVYZ0RVWVVCcXhmNDNFVkI2Rm5uRFNCaXFQeTM1WkFvRlBOakRfWmEzSjk5akRUVlY1QVRiZURLOHotSXBHQjJHbEpoSzZvWl9YTndGdWkzd1BaYzNBN3ZEUUdabGNmMXhkNVN6SnI2eEduZ1JxSmZEZXpBTjFuLU1hbk4zMjB1ZGtEN0ZmUVBacW81RnV6SWNZcmFzbHhsSkRaRXhRdmlEamM?oc=5)
+
+---
 
 ### [Asobancaria presenta Ruta de Rebancarización para combatir el gota a gota - Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTXgyX1BmNm82QjY3YUQyaHZQbFh6NG91am95azQ1VldzLWx2WnZOSHVQYUZidlo1N29JZ01XbFBENHpIa3V6TzBpVFhVTDY4TVYzbHVZRF9tY3RSNV95OEFfMWVHMkFVTFp4dHNJYWE1QWpoR1JZVXUzcF9HRjA?oc=5)
 
