@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>27 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>28 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
 
 ### [Anafilaxia: la grave reacción alérgica que puede provocar la muerte en cuestión de minutos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+---
+
+### [Los médicos advierten sobre los riesgos preocupantes que conllevan los síntomas similares a los del resfriado común.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">resfriado común</span>
+
+<span class="news-basis">Relación: “resfriado común” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5)
 
 ---
 

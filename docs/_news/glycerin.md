@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Glycerin. 10 indicaciones predichas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Glycerin
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Glycerin con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Uso de antibióticos en la infancia eleva el riesgo de colon irritable - Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
+
+---
 
 ### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
 
@@ -111,6 +121,16 @@ Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRm
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1B1ZXduQlRmeGZyQS12NkZqbmg1WXdzUGJ5LUJqSkJhRFdQRUVKcnlfVlRJWEFQdDFrUmtIUlFTX0RINWJlUUNjbEpoUmlnLWNSbENJSjh4a2FEdHAwVHNmTm9sTDJ4Tnh1Z0g2cHZ6TDl2ekpjNENBNHR6SWtYVnJETnRMX3ZCT1RNODBCNTB5SnBRamNEZktrdFRRNVlaUktIVC1tSXR2T2x2RGJsbVNRYVpYYXRkTUFLdjFpM2HSAbsBQVVfeXFMT3pjaGFhSmxpT0F0YmpqUHFlNFdsYjlDYzhDVEI1VVJHdzFmRmNoOTVnUzlKT0xaLXgteGZEZ21LS0EzMkxwRUtWVHhkS3BYV0hpSjd2OGlZOE10c2FubFZFZFc2LVdvSmlwbkozcUxqeXNuSkRoc3BIVUx0dldFOVJqTWlQdWxsci1HUkp5Njg3R2JkRFJSNnVRcFhZZkFYUC1hcXAwTk8xc0pPYjdMMTlnNmhxcDd6akNsSQ?oc=5)
+
+---
+
+### [Colon irritable y microbiota: la advertencia de una especialista sobre cómo comemos y el estrés diario - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3Nn
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5)
-
----
-
-### [Detangle, el peine eléctrico que promete acabar con la calvicie: investigadores chinos aseguran que recupera el 98% del pelo - El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGthUERxZGpGZmxOcjhWOS11SUdSTGxhYzEwRXhMTFZXeGQwejdBUUs0RGJYZURQRFJNQWJ0cHJuN1UzT1NzVHFXSVM0aVFVd2paU1Zicy1oRWZyeVJ2S1hNUXVOb0xJOGNDUHRsdzg2TnItdkpUbGFOS0QyNVNqa2p4cVVIX1hvLWNwMTlpbjBzaUw2dE01YXVfNFJXZl9RRW53OTZHWFFxd3Vocm1DWWxYRjkxSlhBbmhtVjdnZlpzV200RzU3YVprcTZMa2tCanpHeWpGVFlxZUJDb0NEMmtrdWhRZWtQZEozcTVRSFl4Sl85bW9SZWxucGR5UdIBgwJBVV95cUxPYUgtWm9Da21WSzhIdUhOV25vcEhEaUdyQ1VMck53VnM0aHRqbXFEcm1zOGRjeVdVWGRNN1pkUFc4cC1GWjRoS3RiRTI0N2RpeFVVbGRhSDBfdFdKdWVMV2I5b3ZSdGExOTZ3bktHYlRfMlFJSk1IUkJsN1Rqa29LQURQc25sS1NHeEw3czA1VXVJTzh2MG56WFhjTFRxX003ZVQ2dnlsTjZpQU53dlZUcUhYd3NNNnVrenZzbnZ3Y1BTeEduRkQ5dXV1d01MV2o0aFJ0TEoycGJZeS1VQkJrQThTVmUtbGRaQzZjT2g0ZF9ULVRDSENFa1pIdnNEclAydVEw?oc=5)
-
----
-
-### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
 
 ---
 

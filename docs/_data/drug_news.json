@@ -221,13 +221,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
       "count": 50
     },
     {
-      "url": "/news/pla2g6-associated-neurodegeneration/",
-      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 50
     }
   ],
@@ -1013,12 +1013,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/glycerin/": [
@@ -1040,7 +1040,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -1052,12 +1052,12 @@
     {
       "url": "/news/griseofulvina/",
       "title": "Noticias sobre Griseofulvina",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre miasis (myiasis)",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
@@ -1241,16 +1241,16 @@
     {
       "url": "/news/lactulose/",
       "title": "Noticias sobre Lactulose",
+      "count": 3
+    },
+    {
+      "url": "/news/nephrolithiasis/",
+      "title": "Noticias sobre cálculos renales (nephrolithiasis)",
       "count": 2
     },
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
-      "count": 1
-    },
-    {
-      "url": "/news/nephrolithiasis/",
-      "title": "Noticias sobre piedras en el riñón (nephrolithiasis)",
       "count": 1
     }
   ],
@@ -1388,12 +1388,12 @@
     {
       "url": "/news/metronidazol/",
       "title": "Noticias sobre Metronidazol",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre miasis (myiasis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/mianserin/": [
@@ -1593,12 +1593,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/oxazepam/": [
@@ -1723,7 +1723,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1733,7 +1733,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre lepra (leprosy)",
-      "count": 10
+      "count": 17
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1873,7 +1873,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1882,8 +1882,8 @@
     },
     {
       "url": "/news/common-cold/",
-      "title": "Noticias sobre catarro (common cold)",
-      "count": 7
+      "title": "Noticias sobre resfriado común (common cold)",
+      "count": 8
     }
   ],
   "/drugs/selegilina/": [
@@ -2047,12 +2047,12 @@
     {
       "url": "/news/tropicamida/",
       "title": "Noticias sobre Tropicamida",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/vancomicina/": [

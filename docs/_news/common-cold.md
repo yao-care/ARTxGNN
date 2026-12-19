@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre catarro (common cold)"
+title: "Noticias sobre resfriado común (common cold)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre catarro (common cold). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre resfriado común (common cold). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# Noticias sobre catarro (common cold)
+# Noticias sobre resfriado común (common cold)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre catarro (common cold)?">
-<strong>catarro (common cold)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre resfriado común (common cold)?">
+<strong>resfriado común (common cold)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «catarro» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «resfriado común» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «catarro» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Los médicos advierten sobre los riesgos preocupantes que conllevan los síntomas similares a los del resfriado común.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5)
+
+2026-12-18
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5)
+
+---
 
 ### [“No es un catarro”: la llamada de atención de esta especialista ante el aumento de la gripe en Euskadi - Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
 

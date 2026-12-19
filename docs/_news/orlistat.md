@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>16 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>18 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
 
 ### [FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5)
 
@@ -72,6 +72,26 @@ Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3
 <span class="news-basis">Relación: “obesidad” → indicación original</span>
 
 Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5)
+
+---
+
+### [¿Qué es Glemway, medicamento que aprobó FDA y que potencia la semaglutida para tratar la obesidad?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGdodzJIX1g2akY5S0dtRHNqZ3UyV1hEOElha19rd0toMFhETjdlTlI5MUtjNjBPZFdWQ2F4ZlNHX241cnJZME9DMjdNcXRxR3NOQ0JmR056bDFOemRtVGxRRnR0U1ZTYVIwVE14c3FxbFo5LUpnQmxDSWVhOXpuYVV0QkZvaWxpU195eTdZN3pfWlp3YTdpUi0tT2xPNjNYazl2UFpGWXFLUmliSkQ4QWNuemxSRjJmNHVDeEs2bzZuZ9IBxwFBVV95cUxPM0U0bVg3MWd3M040M3BqVHpjd3FIMG9uM3hWQ29CN3MyMkc3azZRRk9GRUM1cXJlWnJJYUpvM3pJT29HdUZia3pMRExvcVdJQ3VqOGg5bDVDRmIzZ2FCSzRPeUJnZElTck1NWW5WNTNqMDRpbnBWYV96YTdLbTJBMDBOTklJYlR3NmxrejFoQldlTy1uaGxUTGxud29Db1dKdWdvdlZoRnhyOVgtX25hYjRDZktGQ1U3bEJidXo0NkNDNXppNm1r?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGdodzJIX1g2akY5S0dtRHNqZ3UyV1hEOElha19rd0toMFhETjdlTlI5MUtjNjBPZFdWQ2F4ZlNHX241cnJZME9DMjdNcXRxR3NOQ0JmR056bDFOemRtVGxRRnR0U1ZTYVIwVE14c3FxbFo5LUpnQmxDSWVhOXpuYVV0QkZvaWxpU195eTdZN3pfWlp3YTdpUi0tT2xPNjNYazl2UFpGWXFLUmliSkQ4QWNuemxSRjJmNHVDeEs2bzZuZ9IBxwFBVV95cUxPM0U0bVg3MWd3M040M3BqVHpjd3FIMG9uM3hWQ29CN3MyMkc3azZRRk9GRUM1cXJlWnJJYUpvM3pJT29HdUZia3pMRExvcVdJQ3VqOGg5bDVDRmIzZ2FCSzRPeUJnZElTck1NWW5WNTNqMDRpbnBWYV96YTdLbTJBMDBOTklJYlR3NmxrejFoQldlTy1uaGxUTGxud29Db1dKdWdvdlZoRnhyOVgtX25hYjRDZktGQ1U3bEJidXo0NkNDNXppNm1r?oc=5)
+
+---
+
+### [Cómo saber si tu perro tiene obesidad y cómo tratarla, según un veterinario - El Conquistador FM](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalJ3dXNsWVJyRUtkaXplTnlMekR1OXRETkhNZDhYSnV0dldIVGtEUDQ5R2J0TkU1YmFjWU1RRDZocjc0bVZTTURDeFEtR0RjSHBMMS10Vlh2Vi1QYVZldGlOUms3MFB1SXk1dURkWjhiUFM4Yjh3anpybEhEeU54STRhUjhhOUE2OGo3alZQWWVnTWxjZ1J0THJ0ZFZyLUl1d2szZ0c3eFJrM2ZiMjA5OGhkVnY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [El Conquistador FM](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalJ3dXNsWVJyRUtkaXplTnlMekR1OXRETkhNZDhYSnV0dldIVGtEUDQ5R2J0TkU1YmFjWU1RRDZocjc0bVZTTURDeFEtR0RjSHBMMS10Vlh2Vi1QYVZldGlOUms3MFB1SXk1dURkWjhiUFM4Yjh3anpybEhEeU54STRhUjhhOUE2OGo3alZQWWVnTWxjZ1J0THJ0ZFZyLUl1d2szZ0c3eFJrM2ZiMjA5OGhkVnY?oc=5)
 
 ---
 
