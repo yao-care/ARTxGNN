@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mazindol?">
-<strong>Mazindol</strong> tiene actualmente <strong>5 noticias</strong> y 7 indicaciones predichas.
+<strong>Mazindol</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Mazindol con las úl
 <p><a href="{{ '/drugs/mazindol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [El Món](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5)
+
+---
 
 ### [Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVEZUNDZSUkdIUnJkeTY3bGd0X2h6aGpCYW5ncjg1SUJuSkN2VWJQenp0ak5lSUVwQmlONnhUcUR0SDlPc0VxMWFHRUdUNUV6UzBkalhBU2lrb0pHNVNYaUt4dkZSUEVyc2xPdE9vUkR3T2Q5YmFXZ1pmaklUWHhmZnNTakNER2tXVjE0UzJsT2Q4TGljNFkxY096QkVmOVIyTHRYSjE5RTFnQkVzY0xlSG9BWkxUaTdFQTg0VEpuV2d1OWc?oc=5)
 
