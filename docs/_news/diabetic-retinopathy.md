@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre retinopatía diabética (diabetic retinopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre retinopatía diabética (diabetic retinopathy). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre retinopatía diabética (diabetic retinopathy). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre retinopatía diabética (diabetic retinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre retinopatía diabética (diabetic retinopathy)?">
-<strong>retinopatía diabética (diabetic retinopathy)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>retinopatía diabética (diabetic retinopathy)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «retinopatía diabéti
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Retinopatía diabética se asocia con más deterioro cognitivo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
 
 2026-12-16
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
+
+---
+
+### [Retinar y el Hospital Julieta Lanteri recibieron el Premio SAD por una investigación clínica sobre retinopatía diabética - Plan de Noticias Tandil](https://news.google.com/rss/articles/CBMigAJBVV95cUxNSHp3UFM4NmZnaFJiWWZINTVsLXhiWjN2cW0wYl9UcUhsamZ3ODNYRTV0ZlVSblBQaFQ1dzJZazloczFlQ1QwYnJLdURDOHNVODZvYXBMOHVOaTZORmZnYmwzSzUtSmFGNFJsajgyVnZPaGpLQkRDOVZ1RFRWVjJqWmYzNlZIdUhpU2U0YnFCN2xzN1JiX2RJSzUydVh0ZkpOQWhOZ0ctcFMxRFlOVl91dFFPMkprMWRFM1lUTVRGeDNpVnpDcEZYenhNMWxUQzNHeEVkTTd5Q0JubklicERnNnhabmRNd3NQc1JfeVRZWTFJRDN5dmh6dngyaDFCRlVT?oc=5)
+
+2026-12-13
+
+Fuente: [Plan de Noticias Tandil](https://news.google.com/rss/articles/CBMigAJBVV95cUxNSHp3UFM4NmZnaFJiWWZINTVsLXhiWjN2cW0wYl9UcUhsamZ3ODNYRTV0ZlVSblBQaFQ1dzJZazloczFlQ1QwYnJLdURDOHNVODZvYXBMOHVOaTZORmZnYmwzSzUtSmFGNFJsajgyVnZPaGpLQkRDOVZ1RFRWVjJqWmYzNlZIdUhpU2U0YnFCN2xzN1JiX2RJSzUydVh0ZkpOQWhOZ0ctcFMxRFlOVl91dFFPMkprMWRFM1lUTVRGeDNpVnpDcEZYenhNMWxUQzNHeEVkTTd5Q0JubklicERnNnhabmRNd3NQc1JfeVRZWTFJRDN5dmh6dngyaDFCRlVT?oc=5)
 
 ---
 

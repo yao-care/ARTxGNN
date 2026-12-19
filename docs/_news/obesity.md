@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre obesidad (obesity)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obesidad (obesity). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre obesidad (obesity). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/obesity/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obesidad (obesity)?">
-<strong>obesidad (obesity)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>obesidad (obesity)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «obesidad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [El nuevo medicamento semanal contra la obesidad que promete bajar hasta un 22,7% del peso - El Liberal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5)
+
+2026-12-19
+
+Fuente: [El Liberal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5)
+
+---
 
 ### [FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5)
 
