@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fenoterol. 8 indicaciones predichas."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fenoterol?">
-<strong>Fenoterol</strong> tiene actualmente <strong>4 noticias</strong> y 8 indicaciones predichas.
+<strong>Fenoterol</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Fenoterol con las ú
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVEZUNDZSUkdIUnJkeTY3bGd0X2h6aGpCYW5ncjg1SUJuSkN2VWJQenp0ak5lSUVwQmlONnhUcUR0SDlPc0VxMWFHRUdUNUV6UzBkalhBU2lrb0pHNVNYaUt4dkZSUEVyc2xPdE9vUkR3T2Q5YmFXZ1pmaklUWHhmZnNTakNER2tXVjE0UzJsT2Q4TGljNFkxY096QkVmOVIyTHRYSjE5RTFnQkVzY0xlSG9BWkxUaTdFQTg0VEpuV2d1OWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [El Món](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVEZUNDZSUkdIUnJkeTY3bGd0X2h6aGpCYW5ncjg1SUJuSkN2VWJQenp0ak5lSUVwQmlONnhUcUR0SDlPc0VxMWFHRUdUNUV6UzBkalhBU2lrb0pHNVNYaUt4dkZSUEVyc2xPdE9vUkR3T2Q5YmFXZ1pmaklUWHhmZnNTakNER2tXVjE0UzJsT2Q4TGljNFkxY096QkVmOVIyTHRYSjE5RTFnQkVzY0xlSG9BWkxUaTdFQTg0VEpuV2d1OWc?oc=5)
+
+---
+
+### [Copa del Rey draw today: schedule, pots and possible rivals for Madrid and Barça](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE5DNTcybGRId3JMQUxEazVaSVpKQ19URmkxa0twZFFST19aMS1qTk1RcGYzVTdMQXFyTVgzclRqWVI5QkE1RVVWbTd0UFZuNHROenk0dGs1Xy0zNExxYnNzamROcGpjazBwb3N2YXNmYzFVZUxzaXRUY0diV242Sk1GU000alI3NVh5X1ZyZmdXejlzUWxDNS14b1dpa0VOeXRmMlM5T3FXY0hGR3pVYXNpdVjSAboBQVVfeXFMUFktWUZJSU1yOVE1d1NfTW9UMXFCZ2NPV2Q2cTFKZFdDeXhYOWxZU3AxQ2VySXVheHJVTllseFd0dWNFLXZIdkRGTkNGdVpkZGhPWW5DOVcySjBJOEt1M1ZWOFBvLUs3VkVjX2tMcW84aEZyTUt5Um5zNkpIcktoLW9MbWlxcFVQby1zMWowSlJjTzFJandvVkQwS09YdDQ1am95THlYdzF5aS1wRmNReVpLeHBXaGdTcXVB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE5DNTcybGRId3JMQUxEazVaSVpKQ19URmkxa0twZFFST19aMS1qTk1RcGYzVTdMQXFyTVgzclRqWVI5QkE1RVVWbTd0UFZuNHROenk0dGs1Xy0zNExxYnNzamROcGpjazBwb3N2YXNmYzFVZUxzaXRUY0diV242Sk1GU000alI3NVh5X1ZyZmdXejlzUWxDNS14b1dpa0VOeXRmMlM5T3FXY0hGR3pVYXNpdVjSAboBQVVfeXFMUFktWUZJSU1yOVE1d1NfTW9UMXFCZ2NPV2Q2cTFKZFdDeXhYOWxZU3AxQ2VySXVheHJVTllseFd0dWNFLXZIdkRGTkNGdVpkZGhPWW5DOVcySjBJOEt1M1ZWOFBvLUs3VkVjX2tMcW84aEZyTUt5Um5zNkpIcktoLW9MbWlxcFVQby1zMWowSlJjTzFJandvVkQwS09YdDQ1am95THlYdzF5aS1wRmNReVpLeHBXaGdTcXVB?oc=5)
+
+---
 
 ### [Un estudio relaciona las estatinas con un menor riesgo de glaucoma de ángulo abierto](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNCWmE1V3ZCQ2RXamVvQ3ZjemZwVTdha3dEcVRXTDFWS3BLcEF6SXB6Z2E3ckJMWG56eU9VdkNxdEgzSV9qNV9aNzdYRW44RHhQMlQ0dENSZkxPaXMzMkhhaWhsZkE5NFRUMHcwaEFudzZ4RTBUR1czakplZDlNRnFaOGtVeGFuVjhESG5PLVA5cDRsa3VqSk9CUUpXT2E0ZjlqaUhMWnc2RWRZcUFSQ01DRWFTdw?oc=5)
 

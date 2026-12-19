@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bromfenac. 10 indicaciones predichas."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Bromfenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bromfenac?">
-<strong>Bromfenac</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Bromfenac</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Bromfenac con las ú
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### ["Se tropieza una y nos caemos todas": Una enfermedad ocular amenaza con dejar ciegas a varias mujeres de una misma familia](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Enfermedad ocular</span>
+
+<span class="news-basis">Relación: “Enfermedad ocular” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
+
+---
 
 ### [La SEO pide revisiones oftalmológicas para detectar enfermedades oculares sin síntomas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXFNZXd4SjdCdEpwZlRweFpTaDBHdzJhLXNoajRJZllkR1Vua1hLVkVPSzJYLUFWT1ppdExJWDlxX29HbjhQeVQ1cHdqbFRfdDlfMTlyVG9ZRkQzQUluLXYwN3E5d0dTQ1JGaGQ5MDJYUlRKZnpYSjhpeWpTTzRXd3pvN1NaRUp6dm94MUVEZkhxejRnNWpoWDVINGZkS0I4aGFRT0pJbmtPcjI0alVEcm1TNjRGa0pyNVFBTNIBwgFBVV95cUxPMlNWaVRlVklNRy1jUDNBVktsbVB2Z1lnN05Pb3NaYWpGLVJUYl9kUENWZkdweDZkRE5ZLTJOLVl0SWRZN0dtX1QxVXJwM0tVR0tWQjZuT0NBN3BscjBrLXJ2ZTlBZ0dwWDRfZE91R2s3UExjbmNMYW5BaXRfNzZEWHRveldwVVplSmI0X3hmTWEzQ3lGbm1fallrTklfeGZDdEliaHRNRlZ0Tm1ZZ0ltSGZ0Qzd0ei1LTU84azB0OUpHZw?oc=5)
 

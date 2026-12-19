@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre enfermedades oculares (eye disease)"
+title: "Noticias sobre Enfermedad ocular (eye disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedades oculares (eye disease). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Enfermedad ocular (eye disease). 7 noticias, 3 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
-# Noticias sobre enfermedades oculares (eye disease)
+# Noticias sobre Enfermedad ocular (eye disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedades oculares (eye disease)?">
-<strong>enfermedades oculares (eye disease)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre Enfermedad ocular (eye disease)?">
+<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «enfermedades oculares» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «Enfermedad ocular» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedades oculares
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### ["Se tropieza una y nos caemos todas": Una enfermedad ocular amenaza con dejar ciegas a varias mujeres de una misma familia](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
+
+2026-12-18
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
+
+---
 
 ### [La SEO pide revisiones oftalmológicas para detectar enfermedades oculares sin síntomas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXFNZXd4SjdCdEpwZlRweFpTaDBHdzJhLXNoajRJZllkR1Vua1hLVkVPSzJYLUFWT1ppdExJWDlxX29HbjhQeVQ1cHdqbFRfdDlfMTlyVG9ZRkQzQUluLXYwN3E5d0dTQ1JGaGQ5MDJYUlRKZnpYSjhpeWpTTzRXd3pvN1NaRUp6dm94MUVEZkhxejRnNWpoWDVINGZkS0I4aGFRT0pJbmtPcjI0alVEcm1TNjRGa0pyNVFBTNIBwgFBVV95cUxPMlNWaVRlVklNRy1jUDNBVktsbVB2Z1lnN05Pb3NaYWpGLVJUYl9kUENWZkdweDZkRE5ZLTJOLVl0SWRZN0dtX1QxVXJwM0tVR0tWQjZuT0NBN3BscjBrLXJ2ZTlBZ0dwWDRfZE91R2s3UExjbmNMYW5BaXRfNzZEWHRveldwVVplSmI0X3hmTWEzQ3lGbm1fallrTklfeGZDdEliaHRNRlZ0Tm1ZZ0ltSGZ0Qzd0ei1LTU84azB0OUpHZw?oc=5)
 

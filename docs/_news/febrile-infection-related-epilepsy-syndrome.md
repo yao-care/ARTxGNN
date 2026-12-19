@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 15 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 16 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTJTUG1xZG9Cdmt4dWQ2YWxpbENzQXFfSTFSUnU0RkVPODZ2T3dlWjFUT25hQ2dfejg4V2lsV2tDWmRzY3VITDhJYm9iUkhBYW1IeE5yYkN5SzczRzluS1VPcm0zb3ZnRHR6b08xRjJCOVJrdDcyWXdBcm95QjNVYzZwYm9hMkE4eHp2ZjhrSU5YeHV5WE1nWjNpVXJVRkcyLWF2aEU2MG02WGF2NHNBeGxjWFVZeWZyaG1N?oc=5)
+
+2026-12-18
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTJTUG1xZG9Cdmt4dWQ2YWxpbENzQXFfSTFSUnU0RkVPODZ2T3dlWjFUT25hQ2dfejg4V2lsV2tDWmRzY3VITDhJYm9iUkhBYW1IeE5yYkN5SzczRzluS1VPcm0zb3ZnRHR6b08xRjJCOVJrdDcyWXdBcm95QjNVYzZwYm9hMkE4eHp2ZjhrSU5YeHV5WE1nWjNpVXJVRkcyLWF2aEU2MG02WGF2NHNBeGxjWFVZeWZyaG1N?oc=5)
+
+---
 
 ### [José Mourinho fires warning message to Real Madrid squad - Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
 
