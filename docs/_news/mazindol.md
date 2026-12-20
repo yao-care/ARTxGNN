@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mazindol. 7 indicaciones predichas."
 permalink: /news/mazindol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Mazindol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mazindol?">
-<strong>Mazindol</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
+<strong>Mazindol</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Mazindol con las úl
 <p><a href="{{ '/drugs/mazindol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5)
+
+---
 
 ### [Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5)
 

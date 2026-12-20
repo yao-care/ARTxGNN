@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre acné (acne). 15 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre acné (acne). 16 noticias, 9 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre acné (acne)?">
-<strong>acné (acne)</strong> tiene actualmente <strong>15 noticias</strong> y 9 medicamentos relacionados.
+<strong>acné (acne)</strong> tiene actualmente <strong>16 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Rostro hinchado, acné y piel seca: cómo cuidar tu rostro durante las fiestas de Navidad](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQklrUHJ4dURaamJOMElJNW50b3BuUzNhNFRtSkVzejI2U0ZyMEEtRlpqcnlYN1dLYW9LTFBMM0EyZ1I5a1FXbjJ3ZFdoS0hHcDh0WFhfbHpTRmpJZ1hhUkJ4WFQwVDFNTGhySFdQQjY4V3FjOFJWNS1LOTYyX0FUZWRYaXEyTDZvREVlMFhJTkZkYkFsT1dacno3X05XTmRZVzZXWHB0OWVocWtpSUZpTjVTNnZ3eDVPd21GSA?oc=5)
+
+2026-12-19
+
+Fuente: [Ellas.pa](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQklrUHJ4dURaamJOMElJNW50b3BuUzNhNFRtSkVzejI2U0ZyMEEtRlpqcnlYN1dLYW9LTFBMM0EyZ1I5a1FXbjJ3ZFdoS0hHcDh0WFhfbHpTRmpJZ1hhUkJ4WFQwVDFNTGhySFdQQjY4V3FjOFJWNS1LOTYyX0FUZWRYaXEyTDZvREVlMFhJTkZkYkFsT1dacno3X05XTmRZVzZXWHB0OWVocWtpSUZpTjVTNnZ3eDVPd21GSA?oc=5)
+
+---
 
 ### [Los tratamientos que cada vez interesan a más hombres: entrecejo, ojeras y marcas de acné - El Economista](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQW9xLVdrRk95NlJrZ2FfMlN2QkZtWTBWSXBfeWZQNmFxOWp1V3kwU29DMEVvZXZzeG4tZFJoVDJHZ2JuQU1WaHJfdnV1TG40WUdEMVdDdmRWdjVvQ3NwaHdyVFNtTDVUUzVWZUlmT19WQ3V4V0lycDVrUHRKN0FIWUNiWkZKZk5mRUp1dVd5Wkw0c1p2V0ZWLVM5b3hIQ3JxS2p3WjBwNE8tTkZsbEtOdWtxNmhpdUc2dmVxZjBQQ3dGaUZXYTVhd0I2OUJpbWxIV1pPV3QyQUNwaThZaERuazhTYXh6TlZQQ3ROMFU2NXA1R0JSZFE0ZGVNQlYxTUZvWHJSV3BwQzPSAfMBQVVfeXFMTmw5azBrVFloUlBjbWRES0wwcXQ1WFM3RWpydmRQZWxqY0ZPTHNSSjBmay1yQk41d1JzOWRiUGRXQW84Rm94ODR2YVdTSWRfeXhJbWNZWjBlVklOT2lMMjFkMnU3ai01eGcxVy1rYUlJNWlrVWJwcklPVTc3QUItQTNBY0NWWUJQdTVsMFF3R0VWc2NaM1pLQmFpdjdPMS1JLWtEUnhneDBVdlJkTWxvS1FsSDYzUzZFdEVGdmt1NDlRVFp3Z0tFSlpZMG5mSGVqcmNZM3d2VG1NbXdvYWtPR2p5d2x6Mlo4VWE1TW1DSk5scm93?oc=5)
 

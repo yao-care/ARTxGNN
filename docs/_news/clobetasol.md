@@ -35,6 +35,26 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Envían desde México medicamentos para niños enfermos de cáncer - Radio Reloj](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTm84V1QxMGxESEtXSmk3WDRwd0g1aEVUVmZrOUZrMW9QM05SdkVRM2VfcHdDRWF4QjZnLUFseVQ0RDJ1czBId3RrbmdFSzYyUVp4Unkxd2JmVERxcm1mc09HTzhWc1lxb0FNWUMteXFzdDlfdVNhM2pwbjM5b0dseE1uQVRyekhfUnh3M2V2c0g2aGt2RUIwRlVDVFg5QW9sakhVMkJhQldCTmZuTlhpWGpkZmdsVzA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Radio Reloj](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTm84V1QxMGxESEtXSmk3WDRwd0g1aEVUVmZrOUZrMW9QM05SdkVRM2VfcHdDRWF4QjZnLUFseVQ0RDJ1czBId3RrbmdFSzYyUVp4Unkxd2JmVERxcm1mc09HTzhWc1lxb0FNWUMteXFzdDlfdVNhM2pwbjM5b0dseE1uQVRyekhfUnh3M2V2c0g2aGt2RUIwRlVDVFg5QW9sakhVMkJhQldCTmZuTlhpWGpkZmdsVzA?oc=5)
+
+---
+
+### [Francia rechaza frenar la deportación de un cubano con cáncer y VIH que teme por la falta de medicamentos...](https://news.google.com/rss/articles/CBMixAFBVV95cUxOckl2NUY3TWQ4R0ktZW5wNzQtdHBMRjFveW9qTDFfQmFQVWRlZDBmOG5yOUN5WExjQ056ZUR5OEs2d1hNVDRvR2ptdVJEVEwtOEpWbklBSlE4dGtldThRQWNJSEFnTTBpQzFucTJhVEdOVTg3bjRlcjVmQU95ZWpxdGhtMEVKWUhwdldYY2hrXzBqZTlyRmhMRFY2dUFjenl6WWJ1UXR5T3NWN2daNkY1amRqbUpob2lxd0NsM0p4b2JBdTd00gHEAUFVX3lxTE5ySXY1RjdNZDhHSS1lbnA3NC10cExGMW95b2pMMV9CYVBVZGVkMGY4bnI5Q3lYTGNDTnplRHk4SzZ3WE1UNG9Ham11UkRUTC04SlZuSUFKUTh0a2V1OFFBY0lIQWdNMGlDMW5xMmFUR05VODduNGVyNWZBT3llanF0aG0wRUpZSHB2V1hjaGtfMGplOXJGaExEVjZ1QWN6eXpZYnVRdHlPc1Y3Z1o2RjVqZGptSmhvaXF3Q2wzSnhvYkF1N3Q?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [CiberCuba](https://news.google.com/rss/articles/CBMixAFBVV95cUxOckl2NUY3TWQ4R0ktZW5wNzQtdHBMRjFveW9qTDFfQmFQVWRlZDBmOG5yOUN5WExjQ056ZUR5OEs2d1hNVDRvR2ptdVJEVEwtOEpWbklBSlE4dGtldThRQWNJSEFnTTBpQzFucTJhVEdOVTg3bjRlcjVmQU95ZWpxdGhtMEVKWUhwdldYY2hrXzBqZTlyRmhMRFY2dUFjenl6WWJ1UXR5T3NWN2daNkY1amRqbUpob2lxd0NsM0p4b2JBdTd00gHEAUFVX3lxTE5ySXY1RjdNZDhHSS1lbnA3NC10cExGMW95b2pMMV9CYVBVZGVkMGY4bnI5Q3lYTGNDTnplRHk4SzZ3WE1UNG9Ham11UkRUTC04SlZuSUFKUTh0a2V1OFFBY0lIQWdNMGlDMW5xMmFUR05VODduNGVyNWZBT3llanF0aG0wRUpZSHB2V1hjaGtfMGplOXJGaExEVjZ1QWN6eXpZYnVRdHlPc1Y3Z1o2RjVqZGptSmhvaXF3Q2wzSnhvYkF1N3Q?oc=5)
+
+---
+
 ### [Danone y ARTIS usan IA para detectar desnutrición en cáncer - El Ecosistema Startup](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmpkSW5WODBUZEJhZ2lOSXlkend0X2FHZU9vR2p0SjU4cGJwMW4yNG9MVF81ckt1OHowTm5CNXZ4Vl9XaERXSUxIX2FwQlh3bHNWUi1iMTNqcmo4SE5qaGZRQk43UHBLbDRUOUVSLUxhU0dLZUY4dVlIcHB2d0dHVGZDcHNyczRQWDFQZy1sRndVaVZG?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -512,26 +532,6 @@ Fuente: [Antena 3 Noticias](https://news.google.com/rss/articles/CBMi3gFBVV95cUx
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [HOLA](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTUxLWR5V1BLeGpQYzExTGJmR01zS0RrNHd5UjJfZlUyQ3ZWM25FZjFoaVViM0NOQWZfcm1FR0x1RU1QZldPZjVHelYyMTU2ZVlPMjgyV2w1VlQ5SlRiSEhJLURaaDZFREVCVWJKYkNRQkhjdXBUaGJyMHFKU2F6MThtbVB0QmFZbzRDQ0FzVFhvaUFxUWcxSkx5Ty0ySjhDZnJIenh4VkVITEY3X0xmVUloMTZfdVpVV3FOSGNla2RpcHAzZFlZMWhoUG85WjJKWlF3eU5YbDBmREtjMDczWTQtbHhRc0FmYUpNWmhiSHNPVjg?oc=5)
-
----
-
-### [El estremecedor caso de un joven vallisoletano que murió por un tumor cerebral sin diagnosticar y obliga a indemnizar a su familia - Valladolid Plural](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Valladolid Plural](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQtTGM4SlhJZUFHUmZNN3pRVTFuaWhZOVVBZnJqaWFlRXRTU1dqLTlRSGVrU3FMN0Z3aHQxN0hPRjZpbHowTmdoZnJydmlRajBYNlNnV0FBak9ZaWpNVlRmclJPRE1MV212eDFuYWhmLWF0Z1FHQlQ2clZKSkYzZHhLX3lfWWR0T2VVX250NkIyc1dXcWVrM0pVNWVMZEVleHBvMko3aDlaX0RyQWtIbWdna0taNGFDYjBlME12eHdXSldvRnppOGtMQTF1Wk90LWxZQ1hSaXltYlhya3JOeDhHMVN0TDF2Q3RhM3lUdzY2R2loWWtvUy11ZTfSAYICQVVfeXFMTzdUSUhaTS1SNm9VeUZ2WWpkdXc5N3Y3U1plcVFPd0dnTGdJeHQyanM2bXlvYWJlY1QwVGZFRkUzejIyNldHdEJPbFcyS2xCSGVfZTNyRkhfRFlmd0dUTGFnRFVOSlhzbWtkbFhUWHRvOTVfVDRFcE9JN2hkd212OWsxMnNQLVpXOXQ4UklhalR2Nl9PR3cxWkJSTW85ekxCQWRJQlJxQUNwbzZLSUtpcmJJU2k4OW10ZFJuelZ5SGZaRFo5SlVRMmJRUFVKTXhzTEhlQjBFYW5wT3c0TU9NTDdoYzhJWndmaGk3T0FxSXlpclFuRUY4WDNzTkIxZzkwZWV3?oc=5)
-
----
-
-### [El TSJCyL condena a Sacyl a indemnizar con 126.676 euros a la familia de un joven fallecido tras no detectarle un tumor cerebral - El Bierzo Digital](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNay1HZmw4S2tuQlZmOWhpUFFHTHJTR2NoajVKZ2JCbllicUdSNmdVTVpxc0x6UmpXbjNHUjFJc1I5bDIxVzZTVWFxUmUwVHNYcnVEWXVCeFFVUXJFVU02aHc1cWVZVjVJZVVDOXVwc1VjT25LRlotNkEyZ2tFU3o2anNWYVVzdm5YMTVrTC1COUViLVZodjFTRDJBaENHY3FRRmd5ZHdvenZaNGp4ek9pMmtEZ25PR2o5eXNndzhBYlR1bXVxREdBYXppU1FtbXBCWTh3aHBSX1pPX1pPV2ZybjhCVi1FV2h4MUxUOXhLb3k1SVk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [El Bierzo Digital](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNay1HZmw4S2tuQlZmOWhpUFFHTHJTR2NoajVKZ2JCbllicUdSNmdVTVpxc0x6UmpXbjNHUjFJc1I5bDIxVzZTVWFxUmUwVHNYcnVEWXVCeFFVUXJFVU02aHc1cWVZVjVJZVVDOXVwc1VjT25LRlotNkEyZ2tFU3o2anNWYVVzdm5YMTVrTC1COUViLVZodjFTRDJBaENHY3FRRmd5ZHdvenZaNGp4ek9pMmtEZ25PR2o5eXNndzhBYlR1bXVxREdBYXppU1FtbXBCWTh3aHBSX1pPX1pPV2ZybjhCVi1FV2h4MUxUOXhLb3k1SVk?oc=5)
 
 ---
 
