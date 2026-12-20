@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre colon irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 8 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 9 noticias, 3 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre colon irritable (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
-<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>8 noticias</strong> y 3 medicamentos relacionados.
+<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «colon irritable» y e
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
+
+2026-12-20
+
+Fuente: [TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
+
+---
 
 ### [Uso de antibióticos en la infancia eleva el riesgo de colon irritable - Panorama Ecuador](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5)
 

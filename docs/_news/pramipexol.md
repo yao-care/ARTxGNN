@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pramipexol. 10 indicaciones predichas."
 permalink: /news/pramipexol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Pramipexol
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Pramipexol con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Debate sobre el concepto de esquizofrenia - Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
+
+---
 
 ### [Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
 
@@ -114,6 +124,16 @@ Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlZWNFAybV
 
 ---
 
+### [Un mapa de 25.5 millones de células cerebrales encuentra una neurona ligada a la esquizofrenia - Cúspide México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjNKWEdsSTFjekF1XzBpN0wtT2JtLWdLd3dISVhFS3dMdEFZV3NsVGF2RE5oblVYVG15ZlhzbV8tNXdid2NRRTBUNDhibTJpb2JFNGlMX05LQkc4MkhfWjZERlJ3S05kbllwZ19mcW5TMEFueWpHRWtvWFNxSG5aekp1MHJHWF96MDBLOEhaQUtTc1dKZE9sWVU5Y0tDYWo3RWMycW9hNkhqeTZDR2k1OU5mdW05ai1XVEVEZVlGU25ZRkFjOVZZckQzcWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Cúspide México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjNKWEdsSTFjekF1XzBpN0wtT2JtLWdLd3dISVhFS3dMdEFZV3NsVGF2RE5oblVYVG15ZlhzbV8tNXdid2NRRTBUNDhibTJpb2JFNGlMX05LQkc4MkhfWjZERlJ3S05kbllwZ19mcW5TMEFueWpHRWtvWFNxSG5aekp1MHJHWF96MDBLOEhaQUtTc1dKZE9sWVU5Y0tDYWo3RWMycW9hNkhqeTZDR2k1OU5mdW05ai1XVEVEZVlGU25ZRkFjOVZZckQzcWo?oc=5)
+
+---
+
 ### [DRELP desarrolla la estrategias para atender a escolares con TDAH Y TEA - AP Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG5aMldJTEFHb1dUb3V4TlZ2Ql9tem9KT3djNkRBaHV1eGFWcVlkZndQQTlEMEo1ZGtESExsNF9kejViZmZZLVEzMFc5RGkwU2JqeU5SMnk0Z1BYRld4eXdlTnlGRW84czZfdlE2cDhiSXR0bkdLQjlqeE9QQWFwNVFRcVdzU0trR253Q3RncWl5SnhRWktQbUpsZHBLQ3FabVAta3BCWS0?oc=5)
 
 2026-12-18 <span class="news-indication-tag">TDAH</span>
@@ -121,16 +141,6 @@ Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlZWNFAybV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [AP Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG5aMldJTEFHb1dUb3V4TlZ2Ql9tem9KT3djNkRBaHV1eGFWcVlkZndQQTlEMEo1ZGtESExsNF9kejViZmZZLVEzMFc5RGkwU2JqeU5SMnk0Z1BYRld4eXdlTnlGRW84czZfdlE2cDhiSXR0bkdLQjlqeE9QQWFwNVFRcVdzU0trR253Q3RncWl5SnhRWktQbUpsZHBLQ3FabVAta3BCWS0?oc=5)
-
----
-
-### [Debate sobre el concepto de esquizofrenia - Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDBaSElvU1dKOGZNZ3lHRmtPM0lXSGF2M1FMWDRkMGJLU1VESFVCQ2NuMDRxTzlRN0JZaUpmZ2QzdG9LMjhlem44cXlNSVpYbUs0Rk1RTlQzTHdHWEVyUGZvYUQ5NFRoUUxxZEVIUVdoVHVQQU5yOG9DSmgwbTlLQnBpVVN4UDhwUkNxUnB1U0VwdkVSSXBpQkV4d0lvdi1VZnptb1ltTlNkSFFBM3EtMkhYT09LbHZDZF9r0gG7AUFVX3lxTFBQUEdKRDRLZmNfWWVZdzdGOFpLWEdqOFo0S2tpUDFzZkZJTXZ0TEFmT3ZMUEtyTWNEcktrdjF5ZE1Xb1J4SHByLW5IN2RGVEd2RGY1aHVRS0Z6dUxObkxXLTRBZGFNcG9wLWM0cUd5MlFQdEdCMURJTUtFWEpybHFzQ1Z1UDN0aTV5ZVJDeVd3eGVVbnd1RWJqTzE3YmgxTUZubzdRd1VnRmVjMEpHMnYzellha1l3NTdwYzQ?oc=5)
-
----
-
-### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">trastorno bipolar</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5); “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
 
 ---
 

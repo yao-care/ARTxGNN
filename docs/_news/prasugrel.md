@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Prasugrel
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Sorokdo y la historia de la lepra](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+---
 
 ### [Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjRDRG
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd19STkMxTUFTdVAwV2poajA5MkhGZ0VJY0RqVV9oYlU3U3BaLTdXUGZfcUd1RVZhajNYeU1WQXA0aEtaLXZVSkw4bVZIMTRwYWd4dWRLYTN1M2UwM2psRUdZRTRsSHExZXFOV3M1SEFENVR4cmNjZHhhRm5mUGFBR0IxU3JacjRyUE14ZDFweHRyR2dBX2hFRG9McUVZM0djV01NUDJUZE9PM3hWdVlVaVFfWE9zMTY1VHlqd3VScXNJSmd0c1BXRA?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
 
 ---
 

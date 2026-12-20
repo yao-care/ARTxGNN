@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 17 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 18 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Sorokdo y la historia de la lepra](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+2026-12-20
+
+Fuente: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+---
 
 ### [Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
 

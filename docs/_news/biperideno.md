@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Biperideno
@@ -74,6 +74,16 @@ Fuente: [Letra P](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhRQllEN
 
 ---
 
+### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
 ### [Afirman que el plan económico de Milei todavía no logró moneda, confianza ni reservas](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlhTQ0NfYUpJR2Nfdnc4bG5mMmg5TE1zUTR0b1draW5ESW5TSHBlcnBFeERVbVhVS0lDT1hCYnBiUDFHVFowX2pzQWcxaUhhV3VuRkp5anF6VDBaQXpKT2lOUmtKdllNZmJrX2tKMzRVU0hReERQdXkxNFcyTGpYdGlkcXBoM1oxRWExeUcxZE0xb3IyLVBRZVVGRW9nbnFUanBXR3hNNlVQNVhuSldFbENaUGhWQTktWHc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">PLAN</span>
@@ -131,16 +141,6 @@ Fuente: [Medios Unne](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tazZTZ
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Diario Resumen](https://news.google.com/rss/articles/CBMiugFBVV95cUxPc0VaMWJ2UmNXYm04dmdfYUF4YmFYMENXaC0wcFlDX0NRWlU4N0tRbG9MQXRSYWlQemVPYXZVWng3UVIzQk9LY1dDQkFXQVRrMzJuSW8zaS1fMzlGWko2aUF3UkNKaHZ1OGZvMFhGRm9uNlJjcF93bWtDUEpkU19HaVFKT1Y3UnZ4NTA4d0RTanZmWG9remFxUTlMRnhsVnVpcmVTTGdHMHVWaDYtUjVjZUlyZDZWR01iX2fSAbMBQVVfeXFMTW9oYVlyaXFWejFVcmFQNEl0TDB6NGVtdmJQMm1VaEJ3eEdyTFlZSG9LMUJOV2J5TDU1RFhmMEY5Zk5rejllUjFKVnZyaTUyc0xDSC1hbi05dXpHNmhwWjdBVm9hNndzUGl4WGJlYzhmSmI1dzBKUnlSMmh3bTJCLW5yaDVRNUpERlh3R2lsLTV4NUZ2NC1CX2JiWGNRcHF5WGIybkdrOXFDMDZWaC10Nng3VFU?oc=5)
-
----
-
-### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 
 ---
 

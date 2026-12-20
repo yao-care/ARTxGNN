@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 50 noticias, 5 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -60,6 +60,14 @@ Fuente: [Letra P](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhRQllEN
 
 ---
 
+### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+2026-12-19
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
 ### [Afirman que el plan económico de Milei todavía no logró moneda, confianza ni reservas](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlhTQ0NfYUpJR2Nfdnc4bG5mMmg5TE1zUTR0b1draW5ESW5TSHBlcnBFeERVbVhVS0lDT1hCYnBiUDFHVFowX2pzQWcxaUhhV3VuRkp5anF6VDBaQXpKT2lOUmtKdllNZmJrX2tKMzRVU0hReERQdXkxNFcyTGpYdGlkcXBoM1oxRWExeUcxZE0xb3IyLVBRZVVGRW9nbnFUanBXR3hNNlVQNVhuSldFbENaUGhWQTktWHc?oc=5)
 
 2026-12-19
@@ -97,14 +105,6 @@ Fuente: [Medios Unne](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tazZTZ
 2026-12-19
 
 Fuente: [Diario Resumen](https://news.google.com/rss/articles/CBMiugFBVV95cUxPc0VaMWJ2UmNXYm04dmdfYUF4YmFYMENXaC0wcFlDX0NRWlU4N0tRbG9MQXRSYWlQemVPYXZVWng3UVIzQk9LY1dDQkFXQVRrMzJuSW8zaS1fMzlGWko2aUF3UkNKaHZ1OGZvMFhGRm9uNlJjcF93bWtDUEpkU19HaVFKT1Y3UnZ4NTA4d0RTanZmWG9remFxUTlMRnhsVnVpcmVTTGdHMHVWaDYtUjVjZUlyZDZWR01iX2fSAbMBQVVfeXFMTW9oYVlyaXFWejFVcmFQNEl0TDB6NGVtdmJQMm1VaEJ3eEdyTFlZSG9LMUJOV2J5TDU1RFhmMEY5Zk5rejllUjFKVnZyaTUyc0xDSC1hbi05dXpHNmhwWjdBVm9hNndzUGl4WGJlYzhmSmI1dzBKUnlSMmh3bTJCLW5yaDVRNUpERlh3R2lsLTV4NUZ2NC1CX2JiWGNRcHF5WGIybkdrOXFDMDZWaC10Nng3VFU?oc=5)
-
----
-
-### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
-
-2026-12-19
-
-Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 
 ---
 
@@ -364,6 +364,14 @@ Fuente: [Diario Regional Aysén](https://news.google.com/rss/articles/CBMi_gFBVV
 
 ---
 
+### [Resumen semanal: Plan de adquisición de Insmed y revisión del gasto en I+D](https://news.google.com/rss/articles/CBMibkFVX3lxTFAxeWV5UWx4bzlVYThyNU1rV3ZlZ3I3SVEwRlZoN2ZnU2xkQlNCd00yTmpBU2stckhFdHNTMEhxMW40Mkl4N0ZvM0d2OEpYT05XbjhpQ216SGZuRE9XVHRXMUNiRjFMek9Kbk9WeEJ3?oc=5)
+
+2026-12-14
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFAxeWV5UWx4bzlVYThyNU1rV3ZlZ3I3SVEwRlZoN2ZnU2xkQlNCd00yTmpBU2stckhFdHNTMEhxMW40Mkl4N0ZvM0d2OEpYT05XbjhpQ216SGZuRE9XVHRXMUNiRjFMek9Kbk9WeEJ3?oc=5)
+
+---
+
 ### [Incendios y bosque nativo. Córdoba avanza con un plan de prevención que abarca más de 200.000 hectáreas del noroeste provincial](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdnI5eUtYTXYyRGI3LUw5cC1kUVd6MXhfdm5qVzhJcW9qTzF4YUlCQUp1WUJNR0NXSmhGcGZadEJDTG9FcEtNaktlai1yeDhSMktWVWZHU0t0NllkYXJKM3MtVFJ2YU5fVzcxcThzc1hsRGhsUkxSLVN4WGJFQm5Tb1BabmRibl9TTE4zNE5Cam5PLTVnZy1mMzF0cVVyYmYxblhaM1lTbUg0UFFWTi0tT3lNa1ZDaS12cEFwWHlXMVh5ZndMYWFTaUVrSU5VNlhOLUFUMHJENF9QS3ExOHFlRnBqYzFoVkNIYk9iSHZycVExUQ?oc=5)
 
 2026-12-14
@@ -425,14 +433,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQTk2aGNoV
 2026-12-13
 
 Fuente: [La Política Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2pESkZEbUlVX2U5LTJhWGV6amo2b1BTMDNydTlPWUdQUkJicC1rcGUwdkVpdGtBZkNid1RFaGN1eUZQSXJJSUQ0R3ZfdkZqTFRYWFpPV0ptOVZYbW9JbEwwNENybHZBOURWSnBCRGRpY1BOQkN6T1hnckZxRVJHZkRJandzbVNnWDJ0bXJZTFBhdjdSS1I3TFFubjdhaERTTnRJYUwyYWRNY255ZU5Xb05GQ2F6Nkw4Tkd2MEhpd2FEeDF6NXkzU2lfd9IBywFBVV95cUxOc2pESkZEbUlVX2U5LTJhWGV6amo2b1BTMDNydTlPWUdQUkJicC1rcGUwdkVpdGtBZkNid1RFaGN1eUZQSXJJSUQ0R3ZfdkZqTFRYWFpPV0ptOVZYbW9JbEwwNENybHZBOURWSnBCRGRpY1BOQkN6T1hnckZxRVJHZkRJandzbVNnWDJ0bXJZTFBhdjdSS1I3TFFubjdhaERTTnRJYUwyYWRNY255ZU5Xb05GQ2F6Nkw4Tkd2MEhpd2FEeDF6NXkzU2lfdw?oc=5)
-
----
-
-### [Crónica del plan de Milei para destruir el Mercosur - La Política Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJkMHFXMHhFR1VzVVBKRHljMldiNWpMXzNrMm1yaW42ZVJlTWRPbnk1RTVPb1BoN25KWTJJTFlOa2xmQkpDSXNPUEJMYkhBR1dMRHFrNzVaVXUtXzRpRUVtMFRNemx4ZTlaMEtUcmNreXRiaGQyOXp6bGY5TzBQdGMwcHAwNXBldHNmaV9B0gGcAUFVX3lxTE9CSkpLaW9vdlY1UDRESDluc3A1UFRBWkREVXpkUTdQNFIwRmxPVE42ck1xNUxYTFpCS191eTNBTDYzT0tTUzM5Zlh2WjF1bHJXTkkxb01kam9HLUdYN0FGNURzYWF0M2pyQ29ENExBaVdHMWpVVDNCX1NpMVJuNG1jYjhUYWpiWWc3di1QRTZBQkFaVXFSRGw2LVJuag?oc=5)
-
-2026-12-13
-
-Fuente: [La Política Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJkMHFXMHhFR1VzVVBKRHljMldiNWpMXzNrMm1yaW42ZVJlTWRPbnk1RTVPb1BoN25KWTJJTFlOa2xmQkpDSXNPUEJMYkhBR1dMRHFrNzVaVXUtXzRpRUVtMFRNemx4ZTlaMEtUcmNreXRiaGQyOXp6bGY5TzBQdGMwcHAwNXBldHNmaV9B0gGcAUFVX3lxTE9CSkpLaW9vdlY1UDRESDluc3A1UFRBWkREVXpkUTdQNFIwRmxPVE42ck1xNUxYTFpCS191eTNBTDYzT0tTUzM5Zlh2WjF1bHJXTkkxb01kam9HLUdYN0FGNURzYWF0M2pyQ29ENExBaVdHMWpVVDNCX1NpMVJuNG1jYjhUYWpiWWc3di1QRTZBQkFaVXFSRGw2LVJuag?oc=5)
 
 ---
 
