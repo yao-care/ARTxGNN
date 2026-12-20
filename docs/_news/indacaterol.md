@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (35)
+
+### [Dolor de cabeza: cuándo preocuparse y por qué evitar la automedicación - Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
+
+---
 
 ### [Anafilaxia: la grave reacción alérgica que puede provocar la muerte en cuestión de minutos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
 
@@ -51,6 +61,16 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+---
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
 
 ---
 

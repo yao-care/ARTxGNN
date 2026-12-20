@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anafilaxia (anaphylaxis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anafilaxia (anaphylaxis). 20 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre anafilaxia (anaphylaxis). 21 noticias, 2 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre anafilaxia (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anafilaxia (anaphylaxis)?">
-<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>20 noticias</strong> y 2 medicamentos relacionados.
+<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>21 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne las últimas noticias de salud sobre «anafilaxia» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
 
 ### [Anafilaxia: la grave reacción alérgica que puede provocar la muerte en cuestión de minutos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
 
 2026-12-18
 
 Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+---
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
 
 ---
 

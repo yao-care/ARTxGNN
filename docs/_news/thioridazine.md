@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thioridazine. 10 indicaciones predichas."
 permalink: /news/thioridazine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Thioridazine
@@ -280,7 +280,7 @@ Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 
 <span class="news-basis">Relación: “bipolaridad” → indicación predicha «bipolar disorder» (L5)</span>
 
-Fuente: [LaPrensa.hn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5)
+Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5)
 
 ---
 
