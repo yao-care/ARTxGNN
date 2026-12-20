@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lactulose. 8 indicaciones predichas."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lactulose?">
-<strong>Lactulose</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
+<strong>Lactulose</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Lactulose con las ú
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Dietas altas en proteína y riesgo de cálculos renales](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMzNmppX1VKbGdrTlpuM0FvRzdvZm51dk1qNVRpTGhnYjFBeGt2bnI4Rkd1YUxZaG94WFF3MXRwZ2lubTNrZkpPZHVIRlJtZDR4dXUzUkpKSkdoMUk0N0VSaWo0Z2NSQUF0c2hHNkw1WkVQZk56STk4SzlSTW1jZEk0SEp2eWJfMTFocThTVUF6dzdHRV9SeV9tcGJDRHM3SXVObXpwT2psWXA2eg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cálculos renales</span>
+
+<span class="news-basis">Relación: “cálculos renales” → indicación predicha «nephrolithiasis» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMzNmppX1VKbGdrTlpuM0FvRzdvZm51dk1qNVRpTGhnYjFBeGt2bnI4Rkd1YUxZaG94WFF3MXRwZ2lubTNrZkpPZHVIRlJtZDR4dXUzUkpKSkdoMUk0N0VSaWo0Z2NSQUF0c2hHNkw1WkVQZk56STk4SzlSTW1jZEk0SEp2eWJfMTFocThTVUF6dzdHRV9SeV9tcGJDRHM3SXVObXpwT2psWXA2eg?oc=5)
+
+---
 
 ### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN - Consenso Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTFqbnZqbUVENzRqTmpJbVZzWUlobWdSU0RwcGt6dU9VZk9YcE5na2txanplNTRDTkdzX25DcmlIRzQ5QU1CYjByTEx5cnhDdWFzS1B1UWJlUVRYcGJhcjZjdGFkRHE2WW94WHpxVjJGQ3RiMnZVMjlUWmd5YjIteUdqTHlxZXR4WmNxRVFxLWRUZEhhZUc5dmZLQ1p1eXZLN0VONi13RjE5UUNUbE5na0EtdEtZZkdPZlpMclZvTjRLVV90eWJDSjBFOGJOek92YlB3dg?oc=5)
 

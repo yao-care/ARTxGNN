@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Idoxuridina. 10 indicaciones predichas."
 permalink: /news/idoxuridina/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Idoxuridina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Idoxuridina?">
-<strong>Idoxuridina</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Idoxuridina</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página combina las indicaciones predichas por IA para Idoxuridina con las 
 <li>vaginitis (disease)</li>
 <li class="indication-matched">trichomonal vulvovaginitis<span class="indication-tag">📰 tricomoniasis</span></li>
 <li>vulvitis</li>
-<li>herpetic vulvovaginitis</li>
+<li class="indication-matched">herpetic vulvovaginitis<span class="indication-tag">📰 herpes genital</span></li>
 <li>vaginal discharge</li>
 <li>bacterial vaginosis</li>
 <li>leukoplakia of vagina</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Idoxuridina con las 
 <p><a href="{{ '/drugs/idoxuridina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color](https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">herpes genital</span>
+
+<span class="news-basis">Relación: “herpes genital” → indicación predicha «herpetic vulvovaginitis» (L5)</span>
+
+Fuente: [ABC Color](https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5)
+
+---
 
 ### [Detectan a menor con tricomoniasis, enfermedad vinculada a la transmisión sexual - El Siglo de Torreón](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiMFhDYjd2NjlWaVc1ZGh3MVMzU0ZpVG9GNVdvbFJsZjJQS19mRUhpVkxjNjJqMWpHYzJPUFlWZ1pwclN1YVBqSkwwVzExMmlFSWI0cTBFN2l1VG9YMVNwY0RWYlh4RFJ0Q2NyMjNKUlI?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre acné (acne). 8 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre acné (acne). 15 noticias, 9 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre acné (acne)?">
-<strong>acné (acne)</strong> tiene actualmente <strong>8 noticias</strong> y 9 medicamentos relacionados.
+<strong>acné (acne)</strong> tiene actualmente <strong>15 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,63 @@ Esta página reúne las últimas noticias de salud sobre «acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (15)
+
+### [Los tratamientos que cada vez interesan a más hombres: entrecejo, ojeras y marcas de acné - El Economista](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQW9xLVdrRk95NlJrZ2FfMlN2QkZtWTBWSXBfeWZQNmFxOWp1V3kwU29DMEVvZXZzeG4tZFJoVDJHZ2JuQU1WaHJfdnV1TG40WUdEMVdDdmRWdjVvQ3NwaHdyVFNtTDVUUzVWZUlmT19WQ3V4V0lycDVrUHRKN0FIWUNiWkZKZk5mRUp1dVd5Wkw0c1p2V0ZWLVM5b3hIQ3JxS2p3WjBwNE8tTkZsbEtOdWtxNmhpdUc2dmVxZjBQQ3dGaUZXYTVhd0I2OUJpbWxIV1pPV3QyQUNwaThZaERuazhTYXh6TlZQQ3ROMFU2NXA1R0JSZFE0ZGVNQlYxTUZvWHJSV3BwQzPSAfMBQVVfeXFMTmw5azBrVFloUlBjbWRES0wwcXQ1WFM3RWpydmRQZWxqY0ZPTHNSSjBmay1yQk41d1JzOWRiUGRXQW84Rm94ODR2YVdTSWRfeXhJbWNZWjBlVklOT2lMMjFkMnU3ai01eGcxVy1rYUlJNWlrVWJwcklPVTc3QUItQTNBY0NWWUJQdTVsMFF3R0VWc2NaM1pLQmFpdjdPMS1JLWtEUnhneDBVdlJkTWxvS1FsSDYzUzZFdEVGdmt1NDlRVFp3Z0tFSlpZMG5mSGVqcmNZM3d2VG1NbXdvYWtPR2p5d2x6Mlo4VWE1TW1DSk5scm93?oc=5)
+
+2026-12-18
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQW9xLVdrRk95NlJrZ2FfMlN2QkZtWTBWSXBfeWZQNmFxOWp1V3kwU29DMEVvZXZzeG4tZFJoVDJHZ2JuQU1WaHJfdnV1TG40WUdEMVdDdmRWdjVvQ3NwaHdyVFNtTDVUUzVWZUlmT19WQ3V4V0lycDVrUHRKN0FIWUNiWkZKZk5mRUp1dVd5Wkw0c1p2V0ZWLVM5b3hIQ3JxS2p3WjBwNE8tTkZsbEtOdWtxNmhpdUc2dmVxZjBQQ3dGaUZXYTVhd0I2OUJpbWxIV1pPV3QyQUNwaThZaERuazhTYXh6TlZQQ3ROMFU2NXA1R0JSZFE0ZGVNQlYxTUZvWHJSV3BwQzPSAfMBQVVfeXFMTmw5azBrVFloUlBjbWRES0wwcXQ1WFM3RWpydmRQZWxqY0ZPTHNSSjBmay1yQk41d1JzOWRiUGRXQW84Rm94ODR2YVdTSWRfeXhJbWNZWjBlVklOT2lMMjFkMnU3ai01eGcxVy1rYUlJNWlrVWJwcklPVTc3QUItQTNBY0NWWUJQdTVsMFF3R0VWc2NaM1pLQmFpdjdPMS1JLWtEUnhneDBVdlJkTWxvS1FsSDYzUzZFdEVGdmt1NDlRVFp3Z0tFSlpZMG5mSGVqcmNZM3d2VG1NbXdvYWtPR2p5d2x6Mlo4VWE1TW1DSk5scm93?oc=5)
+
+---
+
+### [¿Te maquillas todos los días? 6 hábitos que tenemos normalizados y podrían estar provocándote acné](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWVqQWY1aDhlQmhvSHBjam95eEJ5SndaOVpjcVpoWlRKOXVRdDNocFpMMmFWblNHUDl6TzJvN0ZPWVE1RVpqbDlJZlRHUTJFcHBndEhRYS1QUUpqVXZKaHo2OERaTjR6MkFSM2ZIUGJ3V09PMi13azNtejVqTnlvbThtNlBKTFNFRlhrOEtaNkdoSWlVNFNQZ19mYnV3ZkFyZ1ZzM1ZJZ3hZTno4QzFHYWxJVkRaNWxCbGxmTDFLTWhMdDUtNEtpTzlYZDA3RjN2UVJEbk9zd1U?oc=5)
+
+2026-12-17
+
+Fuente: [Glamstar](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWVqQWY1aDhlQmhvSHBjam95eEJ5SndaOVpjcVpoWlRKOXVRdDNocFpMMmFWblNHUDl6TzJvN0ZPWVE1RVpqbDlJZlRHUTJFcHBndEhRYS1QUUpqVXZKaHo2OERaTjR6MkFSM2ZIUGJ3V09PMi13azNtejVqTnlvbThtNlBKTFNFRlhrOEtaNkdoSWlVNFNQZ19mYnV3ZkFyZ1ZzM1ZJZ3hZTno4QzFHYWxJVkRaNWxCbGxmTDFLTWhMdDUtNEtpTzlYZDA3RjN2UVJEbk9zd1U?oc=5)
+
+---
+
+### [Creyendo en los anuncios de cremas para el acné de acción rápida, la mujer tuvo que acudir al médico.](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTVlQXJ4WFhENVZtbk5aTkpRaV8zc1JzRjdCbFh6UHNSd2hEQWEtZ1pxWjJLNEFkb0xqVEctb2hPUlNOR1luT1JTZlZGbi1LM09tajMyQXh2VG9mRDdLT21hclU0c1UtaWVkaE1xNUZfYlhuQVRRQTBJYTFNZ3VtX01pOS10eTVqalBGdk9pZW56aFhkMGZjdXhhVWZUdw?oc=5)
+
+2026-12-17
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTVlQXJ4WFhENVZtbk5aTkpRaV8zc1JzRjdCbFh6UHNSd2hEQWEtZ1pxWjJLNEFkb0xqVEctb2hPUlNOR1luT1JTZlZGbi1LM09tajMyQXh2VG9mRDdLT21hclU0c1UtaWVkaE1xNUZfYlhuQVRRQTBJYTFNZ3VtX01pOS10eTVqalBGdk9pZW56aFhkMGZjdXhhVWZUdw?oc=5)
+
+---
+
+### [Sin acné por la vía clascoterona - EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
+
+2026-12-16
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
+
+---
+
+### [Silvia Quirós, experta en maquillaje: “Si tienes la piel sensible o tienes acné lo mejor es trabajar a toques” - Radio Mitre](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEYyWFVpT1JfLUw2aWtVS0pZNVoxMllUVkI2d2tWUTdLZm9HOXRITnoyRENwdkd1Y3N1VVRqUXdka3d6ZlFxUDFTV0ZKenVZOEdhbWFSWlpONzlScGl3dzJ0am82MFVRVDNjNGFhWE4wZXhRMU03UHNxRnFNbU1Pc3M0VFctWVFtb1B5enlMM0x3UXQ1LWpVMUxuS2dGRHBGQ2pmcGk4Xzc3aXBsUklxbVZ6TF96T200Q2g4U3QxYTM4TzFkYnFncVNReFlOZzl3N25pWnIxNkFXc0EtNXM1UG1SR1R5ZnNfNnc?oc=5)
+
+2026-12-12
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEYyWFVpT1JfLUw2aWtVS0pZNVoxMllUVkI2d2tWUTdLZm9HOXRITnoyRENwdkd1Y3N1VVRqUXdka3d6ZlFxUDFTV0ZKenVZOEdhbWFSWlpONzlScGl3dzJ0am82MFVRVDNjNGFhWE4wZXhRMU03UHNxRnFNbU1Pc3M0VFctWVFtb1B5enlMM0x3UXQ1LWpVMUxuS2dGRHBGQ2pmcGk4Xzc3aXBsUklxbVZ6TF96T200Q2g4U3QxYTM4TzFkYnFncVNReFlOZzl3N25pWnIxNkFXc0EtNXM1UG1SR1R5ZnNfNnc?oc=5)
+
+---
+
+### [Eucerin y una veintena de dermatólogos forman a más de 500 médicos sobre impacto emocional del acné - Europa Press](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGpHYm9RcVRqMC1fZEJuVjBMYlNBNTZxNk5EWVg2aHVnTmE1YWFlRnJ6ZC0tM2JtSGFrVFFVWDNRZ2dXaDZVMnpkZFNZWFlvU0dXYUFRNXpmbVBZYVFqRzk2RFota2cwSmVpQlRRSms2U24yQmVtaFo1YjBnRy1yUXhpVjgtN1FiUGdUVXh2QV94YWlrRDJVb2JmdTJTaGZDakw0Y280ZkxtdzhCblVPLVFGd2JiRzNHOHdqaWdGOVBMOHZ6emtiTi10b0lKR1V4YUJIN0ZZbVFWTFc5cUNsekduLWI0cmVBSzcwanIwZndOX0NpTXgzRVYyb00?oc=5)
+
+2026-12-11
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGpHYm9RcVRqMC1fZEJuVjBMYlNBNTZxNk5EWVg2aHVnTmE1YWFlRnJ6ZC0tM2JtSGFrVFFVWDNRZ2dXaDZVMnpkZFNZWFlvU0dXYUFRNXpmbVBZYVFqRzk2RFota2cwSmVpQlRRSms2U24yQmVtaFo1YjBnRy1yUXhpVjgtN1FiUGdUVXh2QV94YWlrRDJVb2JmdTJTaGZDakw0Y280ZkxtdzhCblVPLVFGd2JiRzNHOHdqaWdGOVBMOHZ6emtiTi10b0lKR1V4YUJIN0ZZbVFWTFc5cUNsekduLWI0cmVBSzcwanIwZndOX0NpTXgzRVYyb00?oc=5)
+
+---
+
+### [Silvia Quirós, maquilladora: “Si tienes la piel sensible o tienes acné lo mejor es trabajar a toques”](https://news.google.com/rss/articles/CBMi_gFBVV95cUxON0E5QVZGQ0JubkdfRHZJbXVwZFVnTE9pUUhvLXJOdGp1b3RtcTI1OWhoV1QteHBGYXZZMFNFT2VIczJWRUNfOEdfYTVPaUJFVWhkemYwMnZtWllGTFRhTjBLYm85WXE5RXhiRmNlQlJVXzN5THRwZ1NmOXJuRnA2TkY4SWdwdEl3cEwwcnFGbWVHTjV3MnhXMTRNakl5UXZDdmdUMGUtd3RWN0M4UEVjeGJIeE94czhvZlUzOTA2ZGJzSkd4eEs3aVBKSTB5VVdpeTVWa2x2dHNRd3hxdmN6WFFQOE5KdkxJenNERTBudkg4T2VIOU9wRy1VT21sUdIBgwJBVV95cUxOTDVGYkxfeUxwMldoMWNqV1c0ek83NUg1Z2FnSjVwX25jNU5GRjlpeTJsT3JHTUhVR2hfTTJTbkNpeHg5ZUVoT0tlaUJZLUozeEEwcTBneHAtSHZTaEwzNlQtOXpDMlF5cURRVTZmbGd3SXJscXFzamVENHN0NzlFbGlJY0Y3bWVNNUROVnFxdWp0ejVONVNSZk5MNTZzYUUyNFptZ3hHYmtBbFlzV0NDNlRoT2NsNjZ6cVNiYzNTMkRoenhWaHZhR3JFUHpBUWhBN0pTLWRCSnFmTGFvNmMyel9qUUN4cEFHUWlPb2l3cG1WeVBhYWNoUWYxWmJNcWdSVjBr?oc=5)
+
+2026-12-11
+
+Fuente: [CuídatePlus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxON0E5QVZGQ0JubkdfRHZJbXVwZFVnTE9pUUhvLXJOdGp1b3RtcTI1OWhoV1QteHBGYXZZMFNFT2VIczJWRUNfOEdfYTVPaUJFVWhkemYwMnZtWllGTFRhTjBLYm85WXE5RXhiRmNlQlJVXzN5THRwZ1NmOXJuRnA2TkY4SWdwdEl3cEwwcnFGbWVHTjV3MnhXMTRNakl5UXZDdmdUMGUtd3RWN0M4UEVjeGJIeE94czhvZlUzOTA2ZGJzSkd4eEs3aVBKSTB5VVdpeTVWa2x2dHNRd3hxdmN6WFFQOE5KdkxJenNERTBudkg4T2VIOU9wRy1VT21sUdIBgwJBVV95cUxOTDVGYkxfeUxwMldoMWNqV1c0ek83NUg1Z2FnSjVwX25jNU5GRjlpeTJsT3JHTUhVR2hfTTJTbkNpeHg5ZUVoT0tlaUJZLUozeEEwcTBneHAtSHZTaEwzNlQtOXpDMlF5cURRVTZmbGd3SXJscXFzamVENHN0NzlFbGlJY0Y3bWVNNUROVnFxdWp0ejVONVNSZk5MNTZzYUUyNFptZ3hHYmtBbFlzV0NDNlRoT2NsNjZ6cVNiYzNTMkRoenhWaHZhR3JFUHpBUWhBN0pTLWRCSnFmTGFvNmMyel9qUUN4cEFHUWlPb2l3cG1WeVBhYWNoUWYxWmJNcWdSVjBr?oc=5)
+
+---
 
 ### ["Dejé de salir por vergüenza y no tenía autoestima": el testimonio de Lucía sobre el acné y cómo lo superó - Los Andes](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3AyNmFPeXByZXpJUmh4a09kQU9MenY0N1RicVl5Yldlb3loR1phZXhDUDZ0YmdrQkR0XzR0Tmg0Rl94SFd3UFdsTEZqcDFjVnVpX0tOZWFmYzZMcGtBNFlqd3V3RGNiRE9ab2JYbVZvczNRZU90Z2lUSmN5SFl2RWU4NUtselUtNzdlcUlCdFIzQVI5S1FrRmo0TURsaVJKTHQ1bjBpQ2I5TzNtV0dBempDZDFzb1o1WDh5NUwyaTR2WHBsbHZxSHBVTURHQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trazodone. 9 indicaciones predichas."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Trazodone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trazodone?">
-<strong>Trazodone</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Trazodone</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,147 @@ Esta página combina las indicaciones predichas por IA para Trazodone con las ú
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (23)
+
+### [«Fobia y Zalamería» (por Jesús Antonio Fernández Olmedo)](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVvM3RPR2JlVHJvcTAzZ1NtYkdlWDJTWk0yR0pIY0N0MEdmcmxrX3dqWndBVTZRMjhWWTNjNU1CSFVhSlhDMDZuQlJqSExxYmluSGdaV0M3d0E2SWNzTWNHUW9jY0V0SFl4VWdMUTN3WDFCbTNvOE12eERjU2RMYkkyamF6OW5rZ0tIWnJZNXhNTlFL?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Infoprovincia](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVvM3RPR2JlVHJvcTAzZ1NtYkdlWDJTWk0yR0pIY0N0MEdmcmxrX3dqWndBVTZRMjhWWTNjNU1CSFVhSlhDMDZuQlJqSExxYmluSGdaV0M3d0E2SWNzTWNHUW9jY0V0SFl4VWdMUTN3WDFCbTNvOE12eERjU2RMYkkyamF6OW5rZ0tIWnJZNXhNTlFL?oc=5)
+
+---
+
+### [Ansola: Fobia - El Diario Montañés](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2FlNmtISXpDYlhoX0t3TFRvdXNvb3czQmVOUzlFZmc0ajNJU1ptU09ibVZEZUVPdHBTVlF2dGFWZm8zdnBERjV4dFliaVZDWmJZNHJESmppTTZvTXNDY0FDUWh1ZjdaUEx3MkpCZm03d1NjYm1BMzRoeTUtbHFFaA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [El Diario Montañés](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2FlNmtISXpDYlhoX0t3TFRvdXNvb3czQmVOUzlFZmc0ajNJU1ptU09ibVZEZUVPdHBTVlF2dGFWZm8zdnBERjV4dFliaVZDWmJZNHJESmppTTZvTXNDY0FDUWh1ZjdaUEx3MkpCZm03d1NjYm1BMzRoeTUtbHFFaA?oc=5)
+
+---
+
+### [IX Festival contra la LGBTI+fobia en Taco el 18 de diciembre - Teneriffa News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWS00c0I4am5WcnRva2hxSHVUeGx3SFl5ZndmOWd2Rl85cFc4Z29PVTB2b1lPLVQ1R3ZFT0VIcFNNRGRHRlMyZXUtYXFoa3F6Mm9kTkFURlN3c2ZxSFFiVTEwOU1WWFNhenloYVJoUEVHdElaSzJ1VzdsYjV2X01qMDQ3eldjMHdYckM1R1cyMW1uMWk1aVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Teneriffa News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWS00c0I4am5WcnRva2hxSHVUeGx3SFl5ZndmOWd2Rl85cFc4Z29PVTB2b1lPLVQ1R3ZFT0VIcFNNRGRHRlMyZXUtYXFoa3F6Mm9kTkFURlN3c2ZxSFFiVTEwOU1WWFNhenloYVJoUEVHdElaSzJ1VzdsYjV2X01qMDQ3eldjMHdYckM1R1cyMW1uMWk1aVE?oc=5)
+
+---
+
+### [IX Festival contra la LGBTI+Fobia de Taco](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1pFbzhlTGtEM0FWVGhOTTdKMnJqNnVaZlVTY2tmU09SQW5qLWtiejVuamZJemdmREZQTlhocEt5dnd5czlJbk1HaXJQSWJ1MHVZMlZRZFJSazJVckh2VkVBQ2Q5MHhKbndiYU5FcDFVUXh5ME9aQi1QWW15bDhELUdJVlk1YTlUTWozMWN3R0xseXJCXzF5SXlHcnNMZ2dHUkVKc09n?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Lagenda](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1pFbzhlTGtEM0FWVGhOTTdKMnJqNnVaZlVTY2tmU09SQW5qLWtiejVuamZJemdmREZQTlhocEt5dnd5czlJbk1HaXJQSWJ1MHVZMlZRZFJSazJVckh2VkVBQ2Q5MHhKbndiYU5FcDFVUXh5ME9aQi1QWW15bDhELUdJVlk1YTlUTWozMWN3R0xseXJCXzF5SXlHcnNMZ2dHUkVKc09n?oc=5)
+
+---
+
+### [Caifanes, Fobia y Moenia encabezarán el Vive Latino España 2027](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY3dnOHp6dU1SR1NvekJQTUZwTnBTTnZCd3YwTHNILTRtM1hYUEl6YXlGS2ZyR0ozdnI5bVBhRE11aHBLV2hUMW5pZml4OFJSUnFhekRBYVhMelFaWjBOOFhvUzR2U2ZZS0FFSENpZERaQjFNU3dnaUdGZkxrOUhYZWEwZ1ROOEZMUi1zX1B6SjFsWWczSzViMWRjUUFMSEsycVFOZU10X0RZSnlxZ29Fd1N5YXNub1I4eXNNYnVYT19RLThGNGowakRlZW5ldGZ2MlhMMUlfY3lMWDYtcmhxbA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [renegado](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY3dnOHp6dU1SR1NvekJQTUZwTnBTTnZCd3YwTHNILTRtM1hYUEl6YXlGS2ZyR0ozdnI5bVBhRE11aHBLV2hUMW5pZml4OFJSUnFhekRBYVhMelFaWjBOOFhvUzR2U2ZZS0FFSENpZERaQjFNU3dnaUdGZkxrOUhYZWEwZ1ROOEZMUi1zX1B6SjFsWWczSzViMWRjUUFMSEsycVFOZU10X0RZSnlxZ29Fd1N5YXNub1I4eXNNYnVYT19RLThGNGowakRlZW5ldGZ2MlhMMUlfY3lMWDYtcmhxbA?oc=5)
+
+---
+
+### [La Laguna acoge este viernes el IX Festival contra la LGBTI+fobia de Taco - El Digital Sur](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmY2U1V6NEw4UWJlR25vY1RiS2ZTUTZTcGZTWDZ5bHIyRnd1SXNpcV9NT1BJUUFwUWN4dXNrRHdIS01xNjZvZXRrdFdyU1F2VTd0a3F6d3pRcVFpWkRnem1neldWZlpaaUd3VDZIdHNRZW5DcndlcE9vbVp2YlMxVXNGcWZud1VhLUYwTUpB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [El Digital Sur](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmY2U1V6NEw4UWJlR25vY1RiS2ZTUTZTcGZTWDZ5bHIyRnd1SXNpcV9NT1BJUUFwUWN4dXNrRHdIS01xNjZvZXRrdFdyU1F2VTd0a3F6d3pRcVFpWkRnem1neldWZlpaaUd3VDZIdHNRZW5DcndlcE9vbVp2YlMxVXNGcWZud1VhLUYwTUpB?oc=5)
+
+---
+
+### [Taco celebra este viernes su festival contra la LGBTI+fobia con una marcha y actuaciones drag - El Día](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [El Día](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjN6LTRVS01UaEQtbzBObWFseTVUM1dDWXpNQnB0OWZmdktFRHlOeTdvWkZ1YXp4MFp3RHFRMm5zcy1faDNubHEtajVUREdFM2stNUtoSnBMamcxemlLelpnM1lpNEdDSHJkZlBXVzlNQklFTjlxMk1jdGY2d3ItTDZDMkZmbWJva3FaX0hTdnpkeEUyalk00gGcAUFVX3lxTE9DZkg5a0RZTkFiZUVBcVMwaWQ5MGNHY1JXV2J4cHBJWmNqUktVN3ZrUHg3Qmw1aGhYeGFhLWFaMTRUUEM1NnUtMF9TWnI5RVV2TmZVazNvN2JSY1R6RjV0Vk12UDl0emJJX2pvemphemdydFhaQUViOUJYbGQwV002WEZ2R3VmVXRoVGhzUTB0dXNTYkVZSVRjMzdGcw?oc=5)
+
+---
+
+### [Cartel del Vive Latino España 2027 con Caifanes, Fobia y más: Checa fechas, boletos y todo el dato](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3RTbW9jeF9TZGlOSW1uU0JoMGNIWHEtNUYwRFBrTXFPbldrRnVTc21lUlg4aHpwVThjZ09xTnJKLWJ6NU5jbDZjNzRBdWZQY05feURYeHV6Ul8xMXVsbDhjNnFrM01jSm00VGo3T08wMmhsVmdXNGhmclIzNl91OEpyOA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Sopitas.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3RTbW9jeF9TZGlOSW1uU0JoMGNIWHEtNUYwRFBrTXFPbldrRnVTc21lUlg4aHpwVThjZ09xTnJKLWJ6NU5jbDZjNzRBdWZQY05feURYeHV6Ul8xMXVsbDhjNnFrM01jSm00VGo3T08wMmhsVmdXNGhmclIzNl91OEpyOA?oc=5)
+
+---
+
+### [La Laguna celebra mañana la novena edición del Festival contra la LGBTI+fobia de Taco - La Voz Canaria](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [La Voz Canaria](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0w3OFo3dEZidGpld3hDS0dqTjRrM1o1dFpaaktWV1dfTjUwWHByUzJ5VWs3UlZMeEk4MjNCdEFtamFPd3I2WXRMdk5CcUVBb3NQUTdzaHp6a01FTndFc2w1bUhHVTRfR04xVHo0RkpSNkV2cVBLdmhYSnZCc290VnloN3dIazBHc1ZLYWpOandJcTRGdkc5Qk5LNTBxRzN2eThIbnNGZGdyZDloY0JBZHN2ZnVmNTloZEpFS1dBemxhSWNNRE5Oel83MDdLUEhQMGRJLXYwalNCbVdyakE?oc=5)
+
+---
+
+### [Festival contra la LGBTI+fobia de Taco: novena edición - Canarias en Pleno](https://news.google.com/rss/articles/CBMickFVX3lxTFB3cXA3a3U2TGJ5RXFnUHl0SFVFalMwcjF1aXB0blhUdzBReHY1NjdpZWc3eHpvNDJYUVNhd21naENnODFEYjZJR1NqMUdyZDJkbFVPNWlxMVlHUmJLVG1HTkl1WEtOM1RyMzVPWVhQcmphZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Canarias en Pleno](https://news.google.com/rss/articles/CBMickFVX3lxTFB3cXA3a3U2TGJ5RXFnUHl0SFVFalMwcjF1aXB0blhUdzBReHY1NjdpZWc3eHpvNDJYUVNhd21naENnODFEYjZJR1NqMUdyZDJkbFVPNWlxMVlHUmJLVG1HTkl1WEtOM1RyMzVPWVhQcmphZw?oc=5)
+
+---
+
+### [Paco del Amo, el mayor donante de Europa que supera las 550 donaciones pese a su fobia a las agujas: "Si tú tienes salud, te lo puedes permitir, ¿por qué no ayudar a alguien?"](https://news.google.com/rss/articles/CBMimAJBVV95cUxNWjZfNFNQODVHb0htZldVampJaldRaXllYkY1eVJaT0R3UlJDVVBFSWpldC1RMWlITGpRSjlnOWJLSGR5TldaNDRLeGlKWXZROGxPYXJFbVFBNzFxRGdpaDZwVGhaQmtwa0pwTk5hLWU3Q3ZHNzByUkN2Smx1YzExNmxlblhLWVRiUnFDQnNkWG1RSHg1RUFKd3FDcG5LeVFCZ2VPS3lvNnlsNmJnS2dPY3kwNXRwOFoyQ0c3blFHRHBSVHdnbnRRd0JPWmNFRThMaUZaa1hJczM1aDRydF8wdGpoYXNMY1pvbzI3ZVRCeUt3WGRXX1JnMWc1ZlMwbzNaaVliUHdjdUZwcG40SEdGcnRtOFpZZUVK0gGeAkFVX3lxTE5wdGwzVGtZa0MzTl9TT3dlTFpmVTFFdmJ3U3I5QnVnb0RkZkJ6bjU1c204NVVPUXAtZExScjNWZHB1OE9aeFlka2JrOHBwZHJKX1AteEZhVHhCbnE1ZDkwT2VKcGJFdmNiV2x0QTBrYkR2TEJlenFLbnNLMF9Fd21wbm43QkZxelZwTE42V19fLUFHeVVNczg1VWg1SWZOMnQyQ1ZuaG5qTFB5UHNlRFRZQ2hUUms1V1h0c3k2YWhrUlpqV2FQQ1FPNHhkWlVaZ3E1OWlDMzI1VWRDZEdjYm54dl9hVnh2SjVjSXJCaXh1bTY1Y1BncEJkdVE5MEdmakFzbmZVZ01tdUctSkJiVWJfLWY2SnJoSWxUb2lZeEE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMimAJBVV95cUxNWjZfNFNQODVHb0htZldVampJaldRaXllYkY1eVJaT0R3UlJDVVBFSWpldC1RMWlITGpRSjlnOWJLSGR5TldaNDRLeGlKWXZROGxPYXJFbVFBNzFxRGdpaDZwVGhaQmtwa0pwTk5hLWU3Q3ZHNzByUkN2Smx1YzExNmxlblhLWVRiUnFDQnNkWG1RSHg1RUFKd3FDcG5LeVFCZ2VPS3lvNnlsNmJnS2dPY3kwNXRwOFoyQ0c3blFHRHBSVHdnbnRRd0JPWmNFRThMaUZaa1hJczM1aDRydF8wdGpoYXNMY1pvbzI3ZVRCeUt3WGRXX1JnMWc1ZlMwbzNaaVliUHdjdUZwcG40SEdGcnRtOFpZZUVK0gGeAkFVX3lxTE5wdGwzVGtZa0MzTl9TT3dlTFpmVTFFdmJ3U3I5QnVnb0RkZkJ6bjU1c204NVVPUXAtZExScjNWZHB1OE9aeFlka2JrOHBwZHJKX1AteEZhVHhCbnE1ZDkwT2VKcGJFdmNiV2x0QTBrYkR2TEJlenFLbnNLMF9Fd21wbm43QkZxelZwTE42V19fLUFHeVVNczg1VWg1SWZOMnQyQ1ZuaG5qTFB5UHNlRFRZQ2hUUms1V1h0c3k2YWhrUlpqV2FQQ1FPNHhkWlVaZ3E1OWlDMzI1VWRDZEdjYm54dl9hVnh2SjVjSXJCaXh1bTY1Y1BncEJkdVE5MEdmakFzbmZVZ01tdUctSkJiVWJfLWY2SnJoSWxUb2lZeEE?oc=5)
+
+---
+
+### [Cornejo y la agorafobia de los gobernadores poderosos - Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">agorafobia</span>
+
+<span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+---
+
+### [De su parentesco con Emily Dickinson a su fobia a los erizos de mar: las 13 curiosidades de Taylor Swift con las que celebramos su cumpleaños - Cadena 100](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXQzTjFyLWpwcmQ2dWdJY2VuRUU3MnVjaWZ5OEhaQ3M4UVhfd19EN3hNUHFQTWtLSTRnQ2ZQT241UGk0Ry1KTVRrOE9NX0tHWDdjTV9Wdm5hY3ZnN0J4bk5vcktQNDVfU21QUUdXX2JacXpDOEl5NkZ1ME5vdkpuRHhvT2hVOGdQTWJCNnpSVUpiUkFnbk90cmdRQXR4NW9yUWZpMVBfQ1Bmb2QyM2VaR2EwSzZYc3BCNXRNaEduU2Q0TTlsbDRhVjBxZHE5a0laMXhvSzZsdTlpanRvUUVLSmJVM1NpZVBMNGtVTdIB8gFBVV95cUxPVEM2alNmeEE4dV82eDd3dl92aEJ3dUk1ekZfclExcnkteHdaY3Y3UGF3bWg3X1c4dVQ0Rjdwb0Q0RXdLOTlxazN0NHNleWhfTWZvRW1VSUk2em00VFJ4VGt3ZEV6ckpjLXF3N05ZalN1bnNMeEp2ZVpDMEhrY1NxdFp0bE5UQXdySV9ScDRjbkZsZHR6cmNBdzQ4RUNwSWxtaEV5YW5TS2xGVWFJaV9JVkNNWkpwQ3lkdF9wcUs0bTZSSEVmSHZaZzdiSEdxWERoRlp4ZmVpZGMzWjdYNU1ja3JsLWE1OHp6dV8tdEdzMjkxUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXQzTjFyLWpwcmQ2dWdJY2VuRUU3MnVjaWZ5OEhaQ3M4UVhfd19EN3hNUHFQTWtLSTRnQ2ZQT241UGk0Ry1KTVRrOE9NX0tHWDdjTV9Wdm5hY3ZnN0J4bk5vcktQNDVfU21QUUdXX2JacXpDOEl5NkZ1ME5vdkpuRHhvT2hVOGdQTWJCNnpSVUpiUkFnbk90cmdRQXR4NW9yUWZpMVBfQ1Bmb2QyM2VaR2EwSzZYc3BCNXRNaEduU2Q0TTlsbDRhVjBxZHE5a0laMXhvSzZsdTlpanRvUUVLSmJVM1NpZVBMNGtVTdIB8gFBVV95cUxPVEM2alNmeEE4dV82eDd3dl92aEJ3dUk1ekZfclExcnkteHdaY3Y3UGF3bWg3X1c4dVQ0Rjdwb0Q0RXdLOTlxazN0NHNleWhfTWZvRW1VSUk2em00VFJ4VGt3ZEV6ckpjLXF3N05ZalN1bnNMeEp2ZVpDMEhrY1NxdFp0bE5UQXdySV9ScDRjbkZsZHR6cmNBdzQ4RUNwSWxtaEV5YW5TS2xGVWFJaV9JVkNNWkpwQ3lkdF9wcUs0bTZSSEVmSHZaZzdiSEdxWERoRlp4ZmVpZGMzWjdYNU1ja3JsLWE1OHp6dV8tdEdzMjkxUQ?oc=5)
+
+---
+
+### [«Nunca vas a ganar»: las duras palabras que le provocaron fobia social… Kim Jin-a, que también se había puesto en duda a sí misma, logra una victoria aplastante tras «1636 días de paciencia»](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5)
+
+2026-12-12 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TazZlcC15dEIzRzZ1RDlleVlTc1E2NHkwWHBwcVJwRlJqb3Z4UzNic1NjaEZWQllzSzM4WUk1b3ZDeElkZ0s5c3dOYUdVREVBNENZZnlrUE1oZUwwTUdCMkpDZGtGU3l1blhnLWdiSzVBSjVtaUpVVHln?oc=5)
+
+---
 
 ### [Un camionero con fobia a conducir gana en el Supremo: la exclusión iba en mayúsculas como el resto](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdCV1FrY2d4LVE1YTI3dVg0RmZ0dXAyTmNNZnExWHpXb2ZzYWwycFJRX0tsUVhLaU5jZmZCZy1WVWdmMm5FbDZlaDBNR3hBbnVBNWtYek9QYzZybzc5UlczN2RRR1pBUVpJMThpc0lZdTVWQnNSR2dpNnVpNWdMQ3FMX3BnbTJ3c3Zob2YzM0dnZmtPNWNETmhqZ1RGOWFv?oc=5)
 

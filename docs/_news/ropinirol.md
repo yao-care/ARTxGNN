@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ropinirol. 10 indicaciones predichas."
 permalink: /news/ropinirol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Ropinirol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ropinirol?">
-<strong>Ropinirol</strong> tiene actualmente <strong>46 noticias</strong> y 10 indicaciones predichas.
+<strong>Ropinirol</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,277 @@ Esta página combina las indicaciones predichas por IA para Ropinirol con las ú
 <p><a href="{{ '/drugs/ropinirol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (50)
+
+### [Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
+
+---
+
+### [Cercado de Lima: familia pide ayuda para buscar a mujer que padece de esquizofrenia](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVlQYndZYW1VV3BONmhxcS1XYXoyenVkdDc1MGdTMnlIcmFQcmVCeERBbjRrWmN4aTlfLVNDR2pYTms5ZHNWeUlkYW1fWDNuNEJldEZrdVYwNGFUSVpYdlZBa2lzaE92OExhS2NyaFVrQ1E1T0ZBcmVlbDg5RlUyX1o2di1saU5DV1dIRXNUZEc5MHgtV3FlMWZtMkdHdXMyVm0zZmlWeUhwSTA1NnhXVVNyZWs0QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [https://geniostv.pe/](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVlQYndZYW1VV3BONmhxcS1XYXoyenVkdDc1MGdTMnlIcmFQcmVCeERBbjRrWmN4aTlfLVNDR2pYTms5ZHNWeUlkYW1fWDNuNEJldEZrdVYwNGFUSVpYdlZBa2lzaE92OExhS2NyaFVrQ1E1T0ZBcmVlbDg5RlUyX1o2di1saU5DV1dIRXNUZEc5MHgtV3FlMWZtMkdHdXMyVm0zZmlWeUhwSTA1NnhXVVNyZWs0QQ?oc=5)
+
+---
+
+### [TDAH en adultos: las señales que pueden pasar inadvertidas y cómo se llega al diagnóstico - Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
+
+---
+
+### [Una terapia digital con evidencia clínica amplía las opciones de entrenamiento parental en niños con TDAH - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
+
+---
+
+### [Santi Millán descubre su TDAH gracias a la terapia de sus dos hijos: “Muchas veces no es una hiperactividad física, es mental” - Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
+
+---
+
+### [CREDENCIAL DE ATENCIÓN PRIORITARIA PARA PERSONAS CON TEA, TDAH Y TOD](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEpoeVVxQkZIeGZjeFhpWGJ0OFZ3MmlRalotZHVtOUNtVy12ZlgxRG5ZM25ld3RlQ3QwR1RDYVRnbkE5SlhPczJCN2VpV0RaZ3had2lCQnQzMnJmLXhxY21JZlNLanNMVFM0TmV2M1JFQzBJTjZyN2xFV3I4SGxXSm9pdjNrcHNsdndtMzVvckJkNzdHb3pHSGhvQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [DataTrenque](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEpoeVVxQkZIeGZjeFhpWGJ0OFZ3MmlRalotZHVtOUNtVy12ZlgxRG5ZM25ld3RlQ3QwR1RDYVRnbkE5SlhPczJCN2VpV0RaZ3had2lCQnQzMnJmLXhxY21JZlNLanNMVFM0TmV2M1JFQzBJTjZyN2xFV3I4SGxXSm9pdjNrcHNsdndtMzVvckJkNzdHb3pHSGhvQQ?oc=5)
+
+---
+
+### [Una prenda inteligente mide síntomas de TDAH en niños a partir de su movimiento diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlZWNFAybVh6ZG0xdjNmdGp1MGwwM05oWWNQWXh6MFEtLXF3anE3XzdWSHlDa3lLSTNyM0E0WHk4S1FEWUh2bm93djNmM1RIS19hWmtpT1lDSHpTYUhuTjVfSjRfWC1SV3hwSEhUZUI0Um9DVlp2RURGTkhya0MzRlV0bFJnTVFLazhLSjYyODE5aW02ZmRVZU9FNUU4QnR6Y2ttMDJtX24yM1FTZFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlZWNFAybVh6ZG0xdjNmdGp1MGwwM05oWWNQWXh6MFEtLXF3anE3XzdWSHlDa3lLSTNyM0E0WHk4S1FEWUh2bm93djNmM1RIS19hWmtpT1lDSHpTYUhuTjVfSjRfWC1SV3hwSEhUZUI0Um9DVlp2RURGTkhya0MzRlV0bFJnTVFLazhLSjYyODE5aW02ZmRVZU9FNUU4QnR6Y2ttMDJtX24yM1FTZFE?oc=5)
+
+---
+
+### [DRELP desarrolla la estrategias para atender a escolares con TDAH Y TEA - AP Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG5aMldJTEFHb1dUb3V4TlZ2Ql9tem9KT3djNkRBaHV1eGFWcVlkZndQQTlEMEo1ZGtESExsNF9kejViZmZZLVEzMFc5RGkwU2JqeU5SMnk0Z1BYRld4eXdlTnlGRW84czZfdlE2cDhiSXR0bkdLQjlqeE9QQWFwNVFRcVdzU0trR253Q3RncWl5SnhRWktQbUpsZHBLQ3FabVAta3BCWS0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [AP Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG5aMldJTEFHb1dUb3V4TlZ2Ql9tem9KT3djNkRBaHV1eGFWcVlkZndQQTlEMEo1ZGtESExsNF9kejViZmZZLVEzMFc5RGkwU2JqeU5SMnk0Z1BYRld4eXdlTnlGRW84czZfdlE2cDhiSXR0bkdLQjlqeE9QQWFwNVFRcVdzU0trR253Q3RncWl5SnhRWktQbUpsZHBLQ3FabVAta3BCWS0?oc=5)
+
+---
+
+### [Debate sobre el concepto de esquizofrenia - Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Enfoque Digital TV](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRnNDBENzVfU085OThoQzJ6em44WnVFbWRCcE9OQVpvOXFkRklMVG91R3ZrclJqMll4Q0RodHduM2tpbEZOU2pGWV9WUGs0MXlWQkVLZkxEQk1aMXZ2SG1LdmgzV3l0MHREeXJsN0lTelBONjdWenNnb1VhMThyZ3pnV3FGcWxzX0VGeHRpQTAtU1VPSzhvdWZucl9zOWc?oc=5)
+
+---
+
+### [Ordenan la internación compulsiva de un hombre con esquizofrenia que hirió a su hermano - Revista Quórum](https://news.google.com/rss/articles/CBMixwFBVV95cUxONDEtWTVfbTNCNEMxMFFJREVLcjlGZ1N0ZEtxcmpHS29Ca3pqcjZ0WFZfcmNveDAwdEMxWXdqNWtSTW5ENW43QVRydy1ObzJFdGxkVWxGUDlORHZPTUM5ZG5xUjRpbFVBVzlWNVI4VUlCUk9GeXBIU3ZVaEQ3ME5HbTRNc0pXRTI3Q1ZCZ19Wa3dtSDNLRm5ndDRoOG91aGdOMUh3WE5nQmFnWFdrcWtlcG0zQldNT2NuWDIxQjdiZ0VzWmhuN2Nj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Revista Quórum](https://news.google.com/rss/articles/CBMixwFBVV95cUxONDEtWTVfbTNCNEMxMFFJREVLcjlGZ1N0ZEtxcmpHS29Ca3pqcjZ0WFZfcmNveDAwdEMxWXdqNWtSTW5ENW43QVRydy1ObzJFdGxkVWxGUDlORHZPTUM5ZG5xUjRpbFVBVzlWNVI4VUlCUk9GeXBIU3ZVaEQ3ME5HbTRNc0pXRTI3Q1ZCZ19Wa3dtSDNLRm5ndDRoOG91aGdOMUh3WE5nQmFnWFdrcWtlcG0zQldNT2NuWDIxQjdiZ0VzWmhuN2Nj?oc=5)
+
+---
+
+### ['Del tingo al chango': el libro infantil que busca abrir la conversación sobre el TDAH](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1B0Y043RWRWakZnMWg2SkxLWG9seEhzbVNVbzlVWDAwd1RXbWwyZ2dZX0dZM2lhejBzRFQwcTFHQ2hoZEN4b1E1c1FWRzl4a0tQVTdxY2x4OFpKNk82VmI4US0xWUFnUHZLcjFpcnJSenBUXzA1VFk5RWFCREZybVRIakk2S3pwTzJ6U0J0aHUxenZNeE1wNng3c9IBmwFBVV95cUxOeGZ6aHlLX2V4enBMbm9EZmxKSDJ2dll2Y3cxbXVjX0FyVGdwTGJQNzB2OThlclhhTE9BRlRuNF9BUUh0NUt6M2ZPVWhhLVRoYlNVM0ZEUlF4RjhpcWo0aURoTk9YSDdXSkZaQnJ4RWNFc0w2S0FQazB6NE5qYlpiaE5LcEZ3ZGhMVmFkMmd3WWRhMzMwNG1xLTJCQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Telediario](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1B0Y043RWRWakZnMWg2SkxLWG9seEhzbVNVbzlVWDAwd1RXbWwyZ2dZX0dZM2lhejBzRFQwcTFHQ2hoZEN4b1E1c1FWRzl4a0tQVTdxY2x4OFpKNk82VmI4US0xWUFnUHZLcjFpcnJSenBUXzA1VFk5RWFCREZybVRIakk2S3pwTzJ6U0J0aHUxenZNeE1wNng3c9IBmwFBVV95cUxOeGZ6aHlLX2V4enBMbm9EZmxKSDJ2dll2Y3cxbXVjX0FyVGdwTGJQNzB2OThlclhhTE9BRlRuNF9BUUh0NUt6M2ZPVWhhLVRoYlNVM0ZEUlF4RjhpcWo0aURoTk9YSDdXSkZaQnJ4RWNFc0w2S0FQazB6NE5qYlpiaE5LcEZ3ZGhMVmFkMmd3WWRhMzMwNG1xLTJCQQ?oc=5)
+
+---
+
+### [¿Puede un videojuego de realidad virtual ayudar a reducir la medicación en niños con TDAH? - El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
+
+---
+
+### [La asociación TDAH organiza desayunos solidarios para suplir las ayudas de la Junta - Radio Comarca de Barros](https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1BiV1BaY1k1Q0dFQWllZUVUaFRPNW5qZEJ5alRmVlhhaFVmMVQxQ3A1ZjBYcnJIbllkLW9yemtPUXdjUUtuOHJYQTZ4UEtPamJGNTM5WmlrMWlURmRNUU1kMU0xVTdqeVBTYkF4NDJoSzB3WDJhX29LOTZBc1J2OTJNSjlTOU1pMW8wdkdTWGJRWlRPcGhHLXB4MGx1cWxMbWI2T1dWVVlwS3hiRDdpOA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1BiV1BaY1k1Q0dFQWllZUVUaFRPNW5qZEJ5alRmVlhhaFVmMVQxQ3A1ZjBYcnJIbllkLW9yemtPUXdjUUtuOHJYQTZ4UEtPamJGNTM5WmlrMWlURmRNUU1kMU0xVTdqeVBTYkF4NDJoSzB3WDJhX29LOTZBc1J2OTJNSjlTOU1pMW8wdkdTWGJRWlRPcGhHLXB4MGx1cWxMbWI2T1dWVVlwS3hiRDdpOA?oc=5)
+
+---
+
+### [MEDICE lanza en España hiToco®, un dispositivo médico digital para el entrenamiento parental en TDAH - Revista Pharma Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREY3bGY5cGlTOFN3U0tONlBGQlMzXzFqdXlPSTlBU1E1a2lJOXIteUFCakctb0FSN2FvSjgwRG5jRDBVSUZHei1WSHRGUjItMTU0aTBXOHgyOVhqWDdIQ1NzbUg4TXFCOUI5eUpzNTRfTHdJMVZfRmhXOFZRUm9jaWFzcEkwS1VUX2xWYlh3cEdrdVBINEhKaXRUUEJvR29pNmU1RzlTLVVTcWxESW10eGRWRnd3YmZjX1M1clRwNGlvd2RwUGtGaQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREY3bGY5cGlTOFN3U0tONlBGQlMzXzFqdXlPSTlBU1E1a2lJOXIteUFCakctb0FSN2FvSjgwRG5jRDBVSUZHei1WSHRGUjItMTU0aTBXOHgyOVhqWDdIQ1NzbUg4TXFCOUI5eUpzNTRfTHdJMVZfRmhXOFZRUm9jaWFzcEkwS1VUX2xWYlh3cEdrdVBINEhKaXRUUEJvR29pNmU1RzlTLVVTcWxESW10eGRWRnd3YmZjX1M1clRwNGlvd2RwUGtGaQ?oc=5)
+
+---
+
+### [Mujeres con TDAH y diciembre - El Reportero de Iquique](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtVFZwSVdaTnhIYTZveFMtSmdHTTN0Z1poY2diTmFCdUFPQ1ltZDFiLThVajBHaFpWbklHelVEZ095WHFSRkVMWDF0MXZYa19qRVVTLVpzYnRnU2wza0FNOFpNQTFoWWk2YUhnclNtSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [El Reportero de Iquique](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtVFZwSVdaTnhIYTZveFMtSmdHTTN0Z1poY2diTmFCdUFPQ1ltZDFiLThVajBHaFpWbklHelVEZ095WHFSRkVMWDF0MXZYa19qRVVTLVpzYnRnU2wza0FNOFpNQTFoWWk2YUhnclNtSQ?oc=5)
+
+---
+
+### [Denuncian desabasto de medicamentos para atender el TDAH - López-Dóriga Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEw5ZWtLS3ZpWmo5RVJKWklvOVJSaGliTm5ZUXZRUzlIaXQ2VEUwZnpCM2JMRkktM2djSnZlYUR3c2FQR3U5SHlzc1JRN0drMVFFVElJMGtWc1k0dDhFajBmV0JzQWU3NjdfWWRldmhJaUJzX2dxaE01MXlRbkVpdjBlOHVVakpzLXBIR2hNaEdadmsyQWlUWUg4T3p5Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [López-Dóriga Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEw5ZWtLS3ZpWmo5RVJKWklvOVJSaGliTm5ZUXZRUzlIaXQ2VEUwZnpCM2JMRkktM2djSnZlYUR3c2FQR3U5SHlzc1JRN0drMVFFVElJMGtWc1k0dDhFajBmV0JzQWU3NjdfWWRldmhJaUJzX2dxaE01MXlRbkVpdjBlOHVVakpzLXBIR2hNaEdadmsyQWlUWUg4T3p5Zw?oc=5)
+
+---
+
+### [Las aguas residuales revelan cambios en el consumo de medicamentos para el TDAH durante los desabastecimientos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRE92Y2lXMVRnZjlMbHJlbE5hNXA1dnc1NlJzbVh1X3BmVC1Ucl9lT1R5LTFqY3o0dnVMbmVlWTVfTTJ6dDJvSXlPOU0yOHlJNWttcTdQWTFQMDJYbG9PaG42SExaSVdXekxIQXB0VDVKNzVGbHpvdkxPMVBFcEM3bHVPSTNDSlRWSHp2SU50QnVqRE5ZeXF6U1FmMTVUanR6eHlZY3hZcTQ5OVRpRTNNV0ZPdFZCQmVqbDRiVHAyUU1kZHA3UDhNNl9QNXlnZDhKMlZNMk1RX2JsalJHcVJYbWNNQUt0eTFjVHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRE92Y2lXMVRnZjlMbHJlbE5hNXA1dnc1NlJzbVh1X3BmVC1Ucl9lT1R5LTFqY3o0dnVMbmVlWTVfTTJ6dDJvSXlPOU0yOHlJNWttcTdQWTFQMDJYbG9PaG42SExaSVdXekxIQXB0VDVKNzVGbHpvdkxPMVBFcEM3bHVPSTNDSlRWSHp2SU50QnVqRE5ZeXF6U1FmMTVUanR6eHlZY3hZcTQ5OVRpRTNNV0ZPdFZCQmVqbDRiVHAyUU1kZHA3UDhNNl9QNXlnZDhKMlZNMk1RX2JsalJHcVJYbWNNQUt0eTFjVHc?oc=5)
+
+---
+
+### [Estudio FONIS busca generar recomendaciones con perspectiva de género en el tratamiento de la esquizofrenia - Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjZjamJNVGdTWDNWSF9pZW1GS0h0YWFoTG92MlZnNGozdGlXa2lSOUZoYlc0RDJZSkdsNzN1TDVnU3VpM3htbjFVWmI2N0t1anVqck5weXlzWFhobnBWTXdxTnRpRHpQOTBRYjY1ejA3RmxtdUlwWFlXeGptSF9yemhFTTlRUjNWZURadElTYXFhYzlrV1FGUjk0ZWpzc2JNOWgteWJJNkRwZFp4VDlYczRKYzd0ZzJZNDRtRF9FUVpjOEtyTFVjYjVuYVRFUV9nelN1dzhsNGlfcE14Qm1lNWtuV0pMUQ?oc=5)
+
+---
+
+### [El hallazgo de una variante genética neandertal revela una «sorprendente señal» de protección contra la esquizofrenia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [tvsantiago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
+
+---
+
+### [Impulsan una Tarjeta Azul en la Provincia para garantizar atención prioritaria a personas con autismo, TDAH y TOD - Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
+
+---
+
+### [Un conductor con esquizofrenia logra en Palencia la incapacidad absoluta que le negaba la Seguridad Social - Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
+
+---
+
+### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
+
+---
+
+### [Autismo y TDAH: especialistas de Coatzacoalcos detectan rezago de hasta siete años en el diagnóstico infantil - Diario del Istmo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVjVrbU1saHJGM1hEWVhxc2xpT09hR1dyOVgxSXBSSEFiY2dhaEVRSHA0Q2U5Ym1XcnE3UHplZEFndHlDVlk4QVltUlQ0a1JCTllwdko2SWt4T19CMV9VX1hOVkdCaEExOU5LRUdiZzBVLTBVWlNSRC1IVzdhSGdYbkhwUXVBOURycWVyMUxYUHZQQUY5VE9YTG9ibWt3d2h3TzN5c0ZkUG1UU1VEekFHMGotcmIwVXp4cnB2bWFvTWFrYzFsVHEzVDJzdGhWYUtsaDlnVUY0YVM2ak1VWnlYMDE4dUh3ZW5oSTk1MFIzRTlwRWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Diario del Istmo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVjVrbU1saHJGM1hEWVhxc2xpT09hR1dyOVgxSXBSSEFiY2dhaEVRSHA0Q2U5Ym1XcnE3UHplZEFndHlDVlk4QVltUlQ0a1JCTllwdko2SWt4T19CMV9VX1hOVkdCaEExOU5LRUdiZzBVLTBVWlNSRC1IVzdhSGdYbkhwUXVBOURycWVyMUxYUHZQQUY5VE9YTG9ibWt3d2h3TzN5c0ZkUG1UU1VEekFHMGotcmIwVXp4cnB2bWFvTWFrYzFsVHEzVDJzdGhWYUtsaDlnVUY0YVM2ak1VWnlYMDE4dUh3ZW5oSTk1MFIzRTlwRWc?oc=5) · [Diario del Istmo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTDcxWENpVnhnbXBMSmpGRk1peVNSYnRZa0pBd2pEaDVrVHVnZmZBSU1vd3Z1ZU5YSEFoRktZNEM2RHM0eWVaSzFGQXAxTW1JN0tWcXV0ZDBFQzBZRzBwX3JHV2htZXJ1RnhzejFsR0pHWHplbENkQmdCV3lYYTJ4TUpLR1V2Tm0xaTc2M3VGNUFhMXVrM25sLVg4QjZ5TUVWWkM4MkRuV205Mkp3MmkzQXphSER4clhfTS05ZkpVQ3NFOF9fZWh1RkYzbUlVUW5wOXI5VG5ZanhkR1d4YVlQeDFZTVlXSE9tNF8tcXlhOW5SdEZiaGU3NUhUVHo?oc=5)
+
+---
+
+### [Neurodiversidad: el cambio de paradigma que está transformando la manera de entender el autismo y el TDAH - Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPREJNQXNVa3R0Z3BDaUpPSlRLeWR6U1ZnNUlUN3lxUnd1UFFzMGVSLU9YT00xaVlhdFRXY3E1TXdwOWJlRjhwSFJVaG9rc2JycENxMi1HTzZXaGhuR19iejlxV0lnMmNxVlFOMzc5T2tFM3ppVlgyN0hPWjdtLVl6cGEtbkd3aWdnNDBub0M2UHhjc2hCUTRTSkh4UkNKNF9kbWRWYURHNnA0aHBqMWozT244SjhyYmp4dWFOZGhTZ2RfemdQSUZhWXk5b1JOY0ZCNnJxNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPREJNQXNVa3R0Z3BDaUpPSlRLeWR6U1ZnNUlUN3lxUnd1UFFzMGVSLU9YT00xaVlhdFRXY3E1TXdwOWJlRjhwSFJVaG9rc2JycENxMi1HTzZXaGhuR19iejlxV0lnMmNxVlFOMzc5T2tFM3ppVlgyN0hPWjdtLVl6cGEtbkd3aWdnNDBub0M2UHhjc2hCUTRTSkh4UkNKNF9kbWRWYURHNnA0aHBqMWozT244SjhyYmp4dWFOZGhTZ2RfemdQSUZhWXk5b1JOY0ZCNnJxNA?oc=5)
+
+---
+
+### [Dos años de cárcel para un agresor sexual reincidente en Logroño al apreciarse la atenuante de TDAH](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXJJRkFOMkw1SUU1Sks3cllzU0owa3JkRjZmUnNtUTR4UWgxU2s4dzhTZFRRd1hMbTlIWGdaUnlaZ0R0ZWVBRm02SFB1LXROY3g1T0twbTRsOGVtdjdfaVJoUGtJYW9IcWFnV2VmckZVc3pReVFFSWU0N1ZDUVRyanQ4OXR3eXJlWU5HVjN0LWJYYlVHblBreWtrWFpsQWh6c1BrQ1pQaEZ5U2k0Uk40SXY4QXZIVEpTdXhmYnln0gHDAUFVX3lxTE1jSTdPQ3pvOU1UTmZ4NjdaODFTUlF0SldGRGRsbGlscHhBdlVXbUUtTnJmNTFKOGdLVjFRd0JDMTJJejRTQXNsd0haaTZnRnk2YXcwZzBYUlZ6cUVmSmhPNGNPeHZEcElvMC0tM3Badjl1Rk1zRExMTnVrWE5yaVl1LWVyMXZtMmZIYmlEbjVqdVFnYTlRWGx2T093OWg2RU1XOF9PZW50V0Q4RkF0M0Rpdko1cW5OVGR1UjBLaHpNb3Zjcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXJJRkFOMkw1SUU1Sks3cllzU0owa3JkRjZmUnNtUTR4UWgxU2s4dzhTZFRRd1hMbTlIWGdaUnlaZ0R0ZWVBRm02SFB1LXROY3g1T0twbTRsOGVtdjdfaVJoUGtJYW9IcWFnV2VmckZVc3pReVFFSWU0N1ZDUVRyanQ4OXR3eXJlWU5HVjN0LWJYYlVHblBreWtrWFpsQWh6c1BrQ1pQaEZ5U2k0Uk40SXY4QXZIVEpTdXhmYnln0gHDAUFVX3lxTE1jSTdPQ3pvOU1UTmZ4NjdaODFTUlF0SldGRGRsbGlscHhBdlVXbUUtTnJmNTFKOGdLVjFRd0JDMTJJejRTQXNsd0haaTZnRnk2YXcwZzBYUlZ6cUVmSmhPNGNPeHZEcElvMC0tM3Badjl1Rk1zRExMTnVrWE5yaVl1LWVyMXZtMmZIYmlEbjVqdVFnYTlRWGx2T093OWg2RU1XOF9PZW50V0Q4RkF0M0Rpdko1cW5OVGR1UjBLaHpNb3Zjcw?oc=5)
+
+---
+
+### [Resonancias apagadas, píldoras aparentemente inútiles y neurofeedback: los sorprendentes efectos de la sugestión en el TDAH (parte II)](https://news.google.com/rss/articles/CBMirwFBVV95cUxPckU4RWwwVlVXaHdyV0hlZ1A4UEw3WXcyeWJQTUlvYmg2R0Y1QnFacDR1WHdnMC05LWNsOUhaUU1ST3dzR2VwWXlOX0djaWd3NFZJNWp6MXdUNTBOb2xjbU9PQ2t2blJLS2lvR01wWUZVMHVVWUt4dlprem5ocU16YWZVRjV1bEJ1Ul9ybW9MMXRsNnE5R3N3ZkZJNTJJWmczd0VBNEdNNmRpWmdLV1pv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMirwFBVV95cUxPckU4RWwwVlVXaHdyV0hlZ1A4UEw3WXcyeWJQTUlvYmg2R0Y1QnFacDR1WHdnMC05LWNsOUhaUU1ST3dzR2VwWXlOX0djaWd3NFZJNWp6MXdUNTBOb2xjbU9PQ2t2blJLS2lvR01wWUZVMHVVWUt4dlprem5ocU16YWZVRjV1bEJ1Ul9ybW9MMXRsNnE5R3N3ZkZJNTJJWmczd0VBNEdNNmRpWmdLV1pv?oc=5)
+
+---
+
+### [Rafa Guerrero, psicólogo: "Los niños nacidos en diciembre tienen un 39% más de probabilidad de ser diagnosticados con TDAH que aquellos nacidos en enero" - Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbkxmRGlEMDg3MXVDbDVfN0E1bzhFcndEaVAzY3pSR1hocTNfSjBVMWhLc0VqbWJIQTJBOFdjbUQyMlVzRVFHbHV6LVZtYk1yYnliSjRsc1JRV3ItVWVIcmNsUEgtZWlGZm9yX3VKZFFSd0o2R0wwZ0wxU2VLbkRycm50NU5GbEExTU1tM1hLWXcyV09iNVZsek83ejVpck5uQk5qdVloZ29fYjVFTzhyeFdyVDBvT0o1cm9RRDdNbFNRbWlqVXA5c3JfMGZIalAzTWpjWGVGRXk0Yk93ekYzbTlmVU1iR2Fq0gHuAUFVX3lxTE93SVZzYlBkbVV2MlFWOU9FeUhoRkVUVEQ2NjI2aVVjWlQ4cWtwQnFEMlk0emdUNHNqYzZLN0t5b29DV2JPcTE5QjJYenFBT2tyMUxkbnJ0QVJpM2NyeGhIeDRlejg5V2VlV0g1WlVpSERfUzRNUnprU2VfTTZsOHd4cmk3Sjc3cHFUQ0VON0VXR2pYV1p3dnh4X3oyLWw1cXVzU2N0czN3MGlfYmRBQmRSU1Fzd0lvUkVZZGJ3VkVIZkF4QTQ5RmdSVnpSUzRJYlVCenNBMWowb1lRM2tYNTlvbTItRUVHcHhIM05XM3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbkxmRGlEMDg3MXVDbDVfN0E1bzhFcndEaVAzY3pSR1hocTNfSjBVMWhLc0VqbWJIQTJBOFdjbUQyMlVzRVFHbHV6LVZtYk1yYnliSjRsc1JRV3ItVWVIcmNsUEgtZWlGZm9yX3VKZFFSd0o2R0wwZ0wxU2VLbkRycm50NU5GbEExTU1tM1hLWXcyV09iNVZsek83ejVpck5uQk5qdVloZ29fYjVFTzhyeFdyVDBvT0o1cm9RRDdNbFNRbWlqVXA5c3JfMGZIalAzTWpjWGVGRXk0Yk93ekYzbTlmVU1iR2Fq0gHuAUFVX3lxTE93SVZzYlBkbVV2MlFWOU9FeUhoRkVUVEQ2NjI2aVVjWlQ4cWtwQnFEMlk0emdUNHNqYzZLN0t5b29DV2JPcTE5QjJYenFBT2tyMUxkbnJ0QVJpM2NyeGhIeDRlejg5V2VlV0g1WlVpSERfUzRNUnprU2VfTTZsOHd4cmk3Sjc3cHFUQ0VON0VXR2pYV1p3dnh4X3oyLWw1cXVzU2N0czN3MGlfYmRBQmRSU1Fzd0lvUkVZZGJ3VkVIZkF4QTQ5RmdSVnpSUzRJYlVCenNBMWowb1lRM2tYNTlvbTItRUVHcHhIM05XM3c?oc=5)
+
+---
 
 ### [Una joven con TDAH narra su historia en un cuento: "Me aprendí en Wikipedia de qué país era cada princesa Disney; que si la Blancanieves era alemana, la Bella Durmiente y la Cenicienta eran francesas..."](https://news.google.com/rss/articles/CBMiswJBVV95cUxNN1VGU0ZzdlNTcHJMdEJsazM4RVZVVERVdEdUNWNqT05MWnl3Nnpsemh0SlVfWVFlbEV0MGd3ZTlfWGx2MDIwZXVJUmlha2phOVRNUjVtWUdIbW5hVDFtUVdrV0tHbjZEWkdDMFRiTEFROGdmaUZ1b1BnNmFoSXcycDdxcktTakNrMm9XTmlYd1RHaFVScmlkRVo5Uk1Kczg2UjFjUWc1Z3RfT1ZxM0s0UlNNT1Q4R1AwZDY2Qkc0d180dWJJcGhRcGZ5MTRmOHBEdG1Ma0ZGZElRNHJhZWlYcndCTFdpMTZmeE9pRFpVaHZMVXVtZGdabG12NXByMk1pbUdNby1NcXRWalZ2Y29mQkprcTdYYi1vNDFVTG5CRXRxVlJqdU0zaUhBaEdpYm8tU1Fj0gGzAkFVX3lxTE03VUZTRnN2U1Nwckx0QmxrMzhFVlVURFV0R1Q1Y2pPTkxaeXc2emx6aHRKVV9ZUWVsRXQwZ3dlOV9YbHYwMjBldUlSaWFramE5VE1SNW1ZR0htbmFUMW1RV2tXS0duNkRaR0MwVGJMQVE4Z2ZpRnVvUGc2YWhJdzJwN3FyS1NqQ2syb1dOaVh3VEdoVVJyaWRFWjlSTUpzODZSMWNRZzVndF9PVnEzSzRSU01PVDhHUDBkNjZCRzR3XzR1YklwaFFwZnkxNGY4cER0bUxrRkZkSVE0cmFlaVhyd0JMV2kxNmZ4T2lEWlVodkxVdW1kZ1psbXY1cHIyTWltR01vLU1xdFZqVnZjb2ZCSmtxN1hiLW80MVVMbkJFdHFWUmp1TTNpSEFoR2liby1TUWM?oc=5)
 
@@ -271,236 +541,6 @@ Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDB
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2); “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
-
----
-
-### [Especialista alerta sobre aumento de diabetes en niños con TEA y TDAH en Monagas](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [diarioeloriental.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
-
----
-
-### [Muskizko 3 Miliak visibilizará el TDAH en su segunda edición](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa285ZlhTSS1iRU9vMFREWnQ3VjZxZEt2Z3ExR1dXTkdjWHFVeHhEZVQwUm5lWHcxVnR1RHhobGNCSy1ObHJFU09xTUVOaVNYRE9tWWZsejRySzV1UVItMGZuVnNUMUFTREVtSjlvcXNmV2dkRmZqSG9XV2Zmdm8yNGQzSFU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [tele7.tv](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa285ZlhTSS1iRU9vMFREWnQ3VjZxZEt2Z3ExR1dXTkdjWHFVeHhEZVQwUm5lWHcxVnR1RHhobGNCSy1ObHJFU09xTUVOaVNYRE9tWWZsejRySzV1UVItMGZuVnNUMUFTREVtSjlvcXNmV2dkRmZqSG9XV2Zmdm8yNGQzSFU?oc=5)
-
----
-
-### [La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVJaV0NTejdpMGZ5S1doV2pQOE9Qd2h2dllrRGdLZFhaWGp1c2hsNDdSMWxyaGtKVTV2eDBvOENWeXRHQ2FHZndWVWhMQ2pSVVdoOE1uU1ZkeTZER1d5YXBBaG9yWXN5Y3UtNTktSUNZT3ZucVVwcjE4VWp2Z3BZVHN4ck9OMENlZmw1OGRPc0FnN0NKZHY1VGh1ckMwWmY4alBGR1Z2TmwyeHJQV0VCVnhhRUM1Y3V5eWlPOHJqTEs1UER1dmowNFFhelJGcDl2VkcwRnZCSVJIbkpFM2phVmhB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVJaV0NTejdpMGZ5S1doV2pQOE9Qd2h2dllrRGdLZFhaWGp1c2hsNDdSMWxyaGtKVTV2eDBvOENWeXRHQ2FHZndWVWhMQ2pSVVdoOE1uU1ZkeTZER1d5YXBBaG9yWXN5Y3UtNTktSUNZT3ZucVVwcjE4VWp2Z3BZVHN4ck9OMENlZmw1OGRPc0FnN0NKZHY1VGh1ckMwWmY4alBGR1Z2TmwyeHJQV0VCVnhhRUM1Y3V5eWlPOHJqTEs1UER1dmowNFFhelJGcDl2VkcwRnZCSVJIbkpFM2phVmhB?oc=5)
-
----
-
-### [Los futuros parques inundables de Valencia integrarán espacios terapéuticos para niños con TDAH, una apuesta por la inclusión nacida de la tragedia de la DANA - València Extra](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [València Extra](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5)
-
----
-
-### [Desayunos solidarios para apoyar a la Asociación TDAH - Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5)
-
----
-
-### [La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables - Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWVNZE5DMFhNcTNCLWlFdjBjUVBfVGY0dGlDZEQ4WTd0QlJBaHpMbngyS3J3a1JRYXktUEhKdm5HdUh5TDFfNDNmS2t0Y1A4OU1qMTc5ajN4eVR0RzdBR1ZSRmZJZ1Z4WTdvaExKQm5aa09IMVBvX3Y4WFFkSEpYTHN4el8xUC1tVmEtcUg3bGpUa1JDcENOb1FQUzhPRWRRZTdmUDYwbFNCaVYxMVNNLVcyYmJQM1NjNWFkM1dwMlFENktZYmloaE9JZUNPNlNmdFhvWG1NTWRiWFBwRHRSa1pIa1c3em0tS05TMDF3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWVNZE5DMFhNcTNCLWlFdjBjUVBfVGY0dGlDZEQ4WTd0QlJBaHpMbngyS3J3a1JRYXktUEhKdm5HdUh5TDFfNDNmS2t0Y1A4OU1qMTc5ajN4eVR0RzdBR1ZSRmZJZ1Z4WTdvaExKQm5aa09IMVBvX3Y4WFFkSEpYTHN4el8xUC1tVmEtcUg3bGpUa1JDcENOb1FQUzhPRWRRZTdmUDYwbFNCaVYxMVNNLVcyYmJQM1NjNWFkM1dwMlFENktZYmloaE9JZUNPNlNmdFhvWG1NTWRiWFBwRHRSa1pIa1c3em0tS05TMDF3?oc=5)
-
----
-
-### [Un trabajador al que el INSS y el juzgado negaron la incapacidad acaba logrando la gran incapacidad por esquizofrenia: "Necesitaba supervisión para asearse, cuidarse y tomar la medicación"](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Expansión](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5)
-
----
-
-### [Los futuros parques inundables de Valencia tendrán espacios terapéuticos para niños y personas con TDAH - Actualidad Valencia](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvcTZSVDN6N0xjenQyODl5ekY3ZE5YTVY5T1Bha2JjZHNXWjljMEVpZmJYdWZZZFpFaVlaNWxsQm5PNVFNaEl1NnVpVU1tbzgzbVYwcTQ4SmdXOEdzalNHYkFaZjB0OHYyQ3ZuLWdEUC0tYTR1LWZ6b0VfcnlVdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Actualidad Valencia](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvcTZSVDN6N0xjenQyODl5ekY3ZE5YTVY5T1Bha2JjZHNXWjljMEVpZmJYdWZZZFpFaVlaNWxsQm5PNVFNaEl1NnVpVU1tbzgzbVYwcTQ4SmdXOEdzalNHYkFaZjB0OHYyQ3ZuLWdEUC0tYTR1LWZ6b0VfcnlVdw?oc=5)
-
----
-
-### [La Generalitat ha previsto espacios adaptados para terapias y actividades de TDAH en los futuros parques inundables metropolitanos - Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
----
-
-### [DIF Estatal de Aguascalientes ofrece terapia de rehabilitación para niños con TEA y TDAH](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQXJTczlkMGxDYjdUTWhBWlM5VmNROXp0MkZoWXg2X2dPakY0YUVMQW9BRm9yUm9ia0JBVUVJbnNhNVVGQkJWOFhfUS1IaDZoYlNhYlY0eXVac0otcVh4TFhXcThfWURPcjFMMEpIUHJGSEhRNGtQZ3JGbkpUbWQ5WTBhY1l3NGNhSkE3ckpKQ3NGX0xiTmJSTkZCM3hiTW83aHFpX1ltR1YwT1ctVEVEN0ZwWkpWNjA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [LJA.MX](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQXJTczlkMGxDYjdUTWhBWlM5VmNROXp0MkZoWXg2X2dPakY0YUVMQW9BRm9yUm9ia0JBVUVJbnNhNVVGQkJWOFhfUS1IaDZoYlNhYlY0eXVac0otcVh4TFhXcThfWURPcjFMMEpIUHJGSEhRNGtQZ3JGbkpUbWQ5WTBhY1l3NGNhSkE3ckpKQ3NGX0xiTmJSTkZCM3hiTW83aHFpX1ltR1YwT1ctVEVEN0ZwWkpWNjA?oc=5)
-
----
-
-### [TDAH en adultos: las señales que suelen pasar inadvertidas y por qué cada vez más personas buscan un diagnóstico - El Ciudadano](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjZ4b3VJTldkWmtHdXJaY204QWt0RVNpR1pZY1YwWlF6N3ZXNDdnSWQ4SVE5aG1GMUtBN0RKVHRTZ21fZTlSWDRhMWJ4cFRDel9KUnM3SF9jM3BkTXpXLUdKM3BBM0tFUXh3TGRNdnJ3VERqSXpxaW1ncllnT3BweE93ZW5UM2pJVG5zNWl2UXZvQkJMRlpUUzRvOWRZTWotdmctaVJINEhwS1ViU2ZVRHV4S1VEZ1MyUTROUFMyMmRqeVVBdFRrM1h5Q3VScjlXRDlqWld30gHbAUFVX3lxTE42RElfSDU4c2d5YzUteU4zQ0x1MlVEVnIxMzNvOTQ0cmUtV2hfY3RhMzA2SGx0MkZFYkhtbnlDN1hBblN5Y3JESi1HYmNuVmlXT2I4TlpHT1lBcWFjSWFvV1NYVEdkcEFvOGJzM2xVdFN5Z2NiamVGd1RRTGduM3dlb3R0SmI4c3l4b0tWb1NKczdfYkJoZjRJVnhsNnpad003NElhU1R1SF9QM0N5cTkyQ282a0R6M2laVjB6U1ltZXFKRVduQkh3ZFc1MWY5NHliVkhVcW5PUUI0dw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [El Ciudadano](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjZ4b3VJTldkWmtHdXJaY204QWt0RVNpR1pZY1YwWlF6N3ZXNDdnSWQ4SVE5aG1GMUtBN0RKVHRTZ21fZTlSWDRhMWJ4cFRDel9KUnM3SF9jM3BkTXpXLUdKM3BBM0tFUXh3TGRNdnJ3VERqSXpxaW1ncllnT3BweE93ZW5UM2pJVG5zNWl2UXZvQkJMRlpUUzRvOWRZTWotdmctaVJINEhwS1ViU2ZVRHV4S1VEZ1MyUTROUFMyMmRqeVVBdFRrM1h5Q3VScjlXRDlqWld30gHbAUFVX3lxTE42RElfSDU4c2d5YzUteU4zQ0x1MlVEVnIxMzNvOTQ0cmUtV2hfY3RhMzA2SGx0MkZFYkhtbnlDN1hBblN5Y3JESi1HYmNuVmlXT2I4TlpHT1lBcWFjSWFvV1NYVEdkcEFvOGJzM2xVdFN5Z2NiamVGd1RRTGduM3dlb3R0SmI4c3l4b0tWb1NKczdfYkJoZjRJVnhsNnpad003NElhU1R1SF9QM0N5cTkyQ282a0R6M2laVjB6U1ltZXFKRVduQkh3ZFc1MWY5NHliVkhVcW5PUUI0dw?oc=5)
-
----
-
-### [James Acaster habla de sus diagnósticos de autismo y TDAH y de cómo aprende a comprenderse mejor con el tiempo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQemNYaGluYnZWdlBsTzk2Q09xbm1RcTZpc2I2aVlGa2V0ZnB5VWhteDY3R3BjMm9LcGdjenFoczJJM0xSYkY3Q1NhT2pXaDVKUFNFTHFPSkZYSndPRnZhaUY2M19sUzdGbnc4NjlzVEZvVjh4QjFRZi14Vy1EZlFkeUpUQWFObWhlUjQwS2NSRFE4c0NUYnpUQ3V0MVBKRWY2VjNNTGE2SlF5QzFLNkhQbDVlYjV3RS0xYXNmcTJlUHZZNzJ4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMixAFBVV95cUxQemNYaGluYnZWdlBsTzk2Q09xbm1RcTZpc2I2aVlGa2V0ZnB5VWhteDY3R3BjMm9LcGdjenFoczJJM0xSYkY3Q1NhT2pXaDVKUFNFTHFPSkZYSndPRnZhaUY2M19sUzdGbnc4NjlzVEZvVjh4QjFRZi14Vy1EZlFkeUpUQWFObWhlUjQwS2NSRFE4c0NUYnpUQ3V0MVBKRWY2VjNNTGE2SlF5QzFLNkhQbDVlYjV3RS0xYXNmcTJlUHZZNzJ4?oc=5)
-
----
-
-### [Prueba de albúmina en LCR podría ayudar a identificar esquizofrenia resistente al tratamiento - Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRFdkTUE2cW5nZWR2bHd0dzltUTRTcVpCa19LUkdfUEZtczFkVl85U0dVZzVYS19oY0t6X2JtSmpJeXdwODRKMDBEblQyZkRvbjNiZjF0a0ZUclRqNjFqLWF3ZlJRdEp0cDJ2U2Y2YXpFVkpfRmY0c1ZIMDBlNWFCMFFnNENpblBYT1paTVFjSnhXTmk2em1Odm1NRm15Q2I0ZGlMSlhWQjA1R2RhZjZlblNTSWRNVEdNVlFkTVFHa2c0ZV9hYjJscTl0T05lVEp6SE82dmRabzJpWHk1Xy1wX3MtRWxoUkVkOWNndHFLVdIB-AFBVV95cUxQVmtsbGRXdzNiQ09wbjFoSjVNclVwcTZ5ZVZkSmkzejBfMmZ6b0l4NjVCbDJJUnpZaTQ4TVYzVjhPcjAwN1JyNUFNczJwUXo1SmlPMjFyeXBJZndoc0ZVUFN2LW0zS2pjMUplWFozVFVZWmlzS0lyb2lkcDVDSzhZeWpqMlcyd2t5Q1d1WHdSenI0VHJKMHNEZnpZYjFmMzBiaHJCa2lWSG15RURtNmdKcWRyclkxd2lpaTdvYVVxeTVDQXIzUE1MNWN3azZ1TW8yOTczTHEtSnZMWDV0cy1kVU1YUW0yU19kTlVSankyQV9UdVpDMDZKSA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRFdkTUE2cW5nZWR2bHd0dzltUTRTcVpCa19LUkdfUEZtczFkVl85U0dVZzVYS19oY0t6X2JtSmpJeXdwODRKMDBEblQyZkRvbjNiZjF0a0ZUclRqNjFqLWF3ZlJRdEp0cDJ2U2Y2YXpFVkpfRmY0c1ZIMDBlNWFCMFFnNENpblBYT1paTVFjSnhXTmk2em1Odm1NRm15Q2I0ZGlMSlhWQjA1R2RhZjZlblNTSWRNVEdNVlFkTVFHa2c0ZV9hYjJscTl0T05lVEp6SE82dmRabzJpWHk1Xy1wX3MtRWxoUkVkOWNndHFLVdIB-AFBVV95cUxQVmtsbGRXdzNiQ09wbjFoSjVNclVwcTZ5ZVZkSmkzejBfMmZ6b0l4NjVCbDJJUnpZaTQ4TVYzVjhPcjAwN1JyNUFNczJwUXo1SmlPMjFyeXBJZndoc0ZVUFN2LW0zS2pjMUplWFozVFVZWmlzS0lyb2lkcDVDSzhZeWpqMlcyd2t5Q1d1WHdSenI0VHJKMHNEZnpZYjFmMzBiaHJCa2lWSG15RURtNmdKcWRyclkxd2lpaTdvYVVxeTVDQXIzUE1MNWN3azZ1TW8yOTczTHEtSnZMWDV0cy1kVU1YUW0yU19kTlVSankyQV9UdVpDMDZKSA?oc=5)
-
----
-
-### [GRAN NOTICIA, inmigrantes legales e indocumentados en EE. UU.: ICE LIBERÓ a una haitiana con esquizofrenia que murió de hipotermia días después - Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
-
----
-
-### [Reportan como desaparecidas a madre e hija con esquizofrenia en Capotillo - El Nuevo Diario](https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFHSUp0OGZ4cUlSNFItQjNhYVpPZVVHRVFjcFhoSUVfcEc2SDFyVmF4bXpjeEpwczRSZnQ2QXFyX3R2ZUNKa2w2SklWalNSMklpNldRMl94c2RwdDRfQkJaeEw1UUR0WF9RQ0k4cW9aampHSlVQSFZmSUdndFlwMTN0RjJrQkVOWjEzMUVNSkpZRVhuWXNKOGFOVzd2ZV9GNmNxZ1BB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFHSUp0OGZ4cUlSNFItQjNhYVpPZVVHRVFjcFhoSUVfcEc2SDFyVmF4bXpjeEpwczRSZnQ2QXFyX3R2ZUNKa2w2SklWalNSMklpNldRMl94c2RwdDRfQkJaeEw1UUR0WF9RQ0k4cW9aampHSlVQSFZmSUdndFlwMTN0RjJrQkVOWjEzMUVNSkpZRVhuWXNKOGFOVzd2ZV9GNmNxZ1BB?oc=5)
-
----
-
-### [La esperanza de vida de personas con esquizofrenia es 15 años menor a la general - Médicos y Pacientes](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU4tVURJaWgyNmVuZzFwYm5pWFVqUFhYaENWczdxbkg1enJLbVJscUp2c1RfbU9zQTk4MDZnWGp5NDBSYWt6dU5lM1l2a2NOeGNKUE1udTZxakx3VXRRY0RxVGllRmVKQUw2a3k5eU1rTDl0WEZuUmxMTk1DSGJ1aEg1TGxaRWZzMUpHZ0t4WUQ5c2duZlpURUZDZ0FXTnliQVNwemRQM09GOV9CNGFmOEd4QldsX1R3ZUR2NVNKbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Médicos y Pacientes](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU4tVURJaWgyNmVuZzFwYm5pWFVqUFhYaENWczdxbkg1enJLbVJscUp2c1RfbU9zQTk4MDZnWGp5NDBSYWt6dU5lM1l2a2NOeGNKUE1udTZxakx3VXRRY0RxVGllRmVKQUw2a3k5eU1rTDl0WEZuUmxMTk1DSGJ1aEg1TGxaRWZzMUpHZ0t4WUQ5c2duZlpURUZDZ0FXTnliQVNwemRQM09GOV9CNGFmOEd4QldsX1R3ZUR2NVNKbw?oc=5)
-
----
-
-### [Tres perfiles cerebrales distintos en niños con TDAH](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYndrd2pJbm4wSTk2SEJ5bVRvQkhEb0I1VnZqS3ljdjU1Y0tHMXp2dERLTjE2TF9RYXR4MmptVV8wUVdfMnRaSHVBMndjaFhYcDFFT2plX1dvWUM4Q2dORHllVkZ2eWhJWlJ6aGxIWmFtUkJ6TGpwRTQwelJpZVFJSDZmQ2ZPbXNGbjJ0Vm1nY0ZKa2lUdEpR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYndrd2pJbm4wSTk2SEJ5bVRvQkhEb0I1VnZqS3ljdjU1Y0tHMXp2dERLTjE2TF9RYXR4MmptVV8wUVdfMnRaSHVBMndjaFhYcDFFT2plX1dvWUM4Q2dORHllVkZ2eWhJWlJ6aGxIWmFtUkJ6TGpwRTQwelJpZVFJSDZmQ2ZPbXNGbjJ0Vm1nY0ZKa2lUdEpR?oc=5)
-
----
-
-### [¿Te vuelve el TDAH más creativo? - Twist - Ver la emisión completa](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
----
-
-### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
-
----
-
-### [Crean un modelo de mini cerebro capaz de distinguir la esquizofrenia y bipolaridad con un 92% de precisión](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0QmY3MGRtOVNtWGduazNHNVlaeVVEOTZUUjM1M1JPbzQxZWNTZkE5VzdfcWUtdUJTeVZ6QW9icUVNWFBXR0tpWml2MXRjU2QyQ3hUbl84WjNxMTBXRjJ3Xzdmc0otZ1BmT3ItbEVGNXk4c3pET2RQVW5JY3p0TTN6QWwtek5XSEphX3JGM3pPUlVOUjVRT1h0N2h3QjJBcVJjb3BHbTBUM3M4RGFLdkpuTTNm0gG-AUFVX3lxTE54dXhwZEFCUHNHcEdYM202VUpUQ012TDJUaUdRTUlDazhUZ3JzU1VVZlI0bnJmVVMzTmU5ei11dUJqdEk4aU1uenoyV21haXJKV0RZeVFKa2lmX290SmQ5cElfZTdRTFB3czN6X19SYm5zMlktT0FsTnBlVi1tRzFJNjJzbjBValNWc1dHWDkzQ0pqUEVndG5DTEpoZ0QwZmkwNkFVNEdwaGxXLXNibm9TUXZ2YlpwV3VzZjJONnc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">bipolaridad</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0QmY3MGRtOVNtWGduazNHNVlaeVVEOTZUUjM1M1JPbzQxZWNTZkE5VzdfcWUtdUJTeVZ6QW9icUVNWFBXR0tpWml2MXRjU2QyQ3hUbl84WjNxMTBXRjJ3Xzdmc0otZ1BmT3ItbEVGNXk4c3pET2RQVW5JY3p0TTN6QWwtek5XSEphX3JGM3pPUlVOUjVRT1h0N2h3QjJBcVJjb3BHbTBUM3M4RGFLdkpuTTNm0gG-AUFVX3lxTE54dXhwZEFCUHNHcEdYM202VUpUQ012TDJUaUdRTUlDazhUZ3JzU1VVZlI0bnJmVVMzTmU5ei11dUJqdEk4aU1uenoyV21haXJKV0RZeVFKa2lmX290SmQ5cElfZTdRTFB3czN6X19SYm5zMlktT0FsTnBlVi1tRzFJNjJzbjBValNWc1dHWDkzQ0pqUEVndG5DTEpoZ0QwZmkwNkFVNEdwaGxXLXNibm9TUXZ2YlpwV3VzZjJONnc?oc=5)
-
----
-
-### ["Tengo esquizofrenia y sigo conduciendo". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Motorpasión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
-
----
-
-### [Tyson Fury clamó a Dios antes de los diagnósticos de esquizofrenia y bipolaridad](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">bipolaridad</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Movieguide](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
-
----
-
-### [Tyson Fury revela que tiene esquizofrenia: "La muerte era, en realidad, una opción fácil; pero yo creía que acabaría con una camisa de fuerza. Eso me aterrorizaba" - Heraldo de Aragón](https://news.google.com/rss/articles/CBMigwJBVV95cUxNdXh3a1JxbjIzMUNUV2k3dkV5eWtvZVJ2NUhiZl9KSVBpdWQ5TVh6VllWNzRzVnp2OXkyM1djT2xLcUFZaFIwd09hRzFRYTZOUU1BT2k0SWhVTjUyR0dPdDNvVDhUV0t5RXlVdlVDcjdncWFVaHhIRHhRQzZhR0dZUUxEVUxXdlV4SEpUYTJneWxJbEdWQ0pWY2RRblpPNlQxQllHVWxvTFRmS2VGdmw4SXM0ODJ6a2R2ODRCb3RBSnYyZm9XTy0wSzFjWWxGREJyMlQxN2xkM3pqc2wwQXctZnNuMTVUbTQyRjlpNlg2Q2N2OUZjTE9CbWdYSU5FeHV3NlBZ0gGIAkFVX3lxTFA4R0I2OWQybE1QazREWXRsWEx6QlN2TmVyNnAxenlqR2Q2SzdZenJDUGNjMmJTUmdZTTdSYlZ4TWZEWE1sVTdQVDVjVURydWh3eU93TmJSLXUxRE15cUtuTk9EOVAxZ0JlaEdhbi1ZUjR2M2VOSGk0bGlPNkpoTThRbExqVmpIVUt6dlBoTnQyQkpaYzR3ZmtfVVdkVVFxdVdtaWR0NEtsd3ZpempTRFV0eGhLdGx2ZjJlTURoNG5iSVJUOEdlbFo3X1NOeEZQSllYLTJiUGFGZVdJVlA2bWtEeDhzOVlyVU9BT003V1hpeXlUVWJxeGhxb29ycnBtb2VOdHZXTFhVNQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Heraldo de Aragón](https://news.google.com/rss/articles/CBMigwJBVV95cUxNdXh3a1JxbjIzMUNUV2k3dkV5eWtvZVJ2NUhiZl9KSVBpdWQ5TVh6VllWNzRzVnp2OXkyM1djT2xLcUFZaFIwd09hRzFRYTZOUU1BT2k0SWhVTjUyR0dPdDNvVDhUV0t5RXlVdlVDcjdncWFVaHhIRHhRQzZhR0dZUUxEVUxXdlV4SEpUYTJneWxJbEdWQ0pWY2RRblpPNlQxQllHVWxvTFRmS2VGdmw4SXM0ODJ6a2R2ODRCb3RBSnYyZm9XTy0wSzFjWWxGREJyMlQxN2xkM3pqc2wwQXctZnNuMTVUbTQyRjlpNlg2Q2N2OUZjTE9CbWdYSU5FeHV3NlBZ0gGIAkFVX3lxTFA4R0I2OWQybE1QazREWXRsWEx6QlN2TmVyNnAxenlqR2Q2SzdZenJDUGNjMmJTUmdZTTdSYlZ4TWZEWE1sVTdQVDVjVURydWh3eU93TmJSLXUxRE15cUtuTk9EOVAxZ0JlaEdhbi1ZUjR2M2VOSGk0bGlPNkpoTThRbExqVmpIVUt6dlBoTnQyQkpaYzR3ZmtfVVdkVVFxdVdtaWR0NEtsd3ZpempTRFV0eGhLdGx2ZjJlTURoNG5iSVJUOEdlbFo3X1NOeEZQSllYLTJiUGFGZVdJVlA2bWtEeDhzOVlyVU9BT003V1hpeXlUVWJxeGhxb29ycnBtb2VOdHZXTFhVNQ?oc=5)
 
 ---
 

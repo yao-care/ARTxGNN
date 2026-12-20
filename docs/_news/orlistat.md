@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>10 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,97 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (19)
+
+### [El nuevo medicamento semanal contra la obesidad que promete bajar hasta un 22,7% del peso - El Liberal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [El Liberal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5)
+
+---
+
+### [FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk - Forbes México](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Forbes México](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5)
+
+---
+
+### [Estiman que los medicamentos para la obesidad superarán los 100 mil millones de dólares en ventas en 2027 - Radio Mitre](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVNTVkZ3WjY3eG0tSFlOa21oemcxZ19MbHJaVjhGSk5jdEw2ZlVjNE1ERHI3UU53UlFPVlI5YU1RQjRuRnNlNTFSeE1KOFlrT2k1QnduSUdha0xkZ2ZCTmJNR1U3Z2tseWg0SDdhaEV4Mndnekpmc1Z6UEMwWktTcUFFeHZOc21XN3owRERpNkYzRWxqejNaWE9PUVNzTXUzOGtocGRUUFBtcjU5RVE0VmNqbUg3TmtDVXplTFlwM2ltWEx6SGI2SjJjMHBXNGwySnZDT2I0bnBZRDd0ckk0ZXFhQnpIZFNZLTBWdkNXZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVNTVkZ3WjY3eG0tSFlOa21oemcxZ19MbHJaVjhGSk5jdEw2ZlVjNE1ERHI3UU53UlFPVlI5YU1RQjRuRnNlNTFSeE1KOFlrT2k1QnduSUdha0xkZ2ZCTmJNR1U3Z2tseWg0SDdhaEV4Mndnekpmc1Z6UEMwWktTcUFFeHZOc21XN3owRERpNkYzRWxqejNaWE9PUVNzTXUzOGtocGRUUFBtcjU5RVE0VmNqbUg3TmtDVXplTFlwM2ltWEx6SGI2SjJjMHBXNGwySnZDT2I0bnBZRDd0ckk0ZXFhQnpIZFNZLTBWdkNXZw?oc=5)
+
+---
+
+### [Sanidad investiga una web que estaría prescribiendo fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5)
+
+---
+
+### [FDA aprueba Glemway, medicamento inyectable contra la obesidad que combina dos principios activos](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5)
+
+---
+
+### [¿Qué es Glemway, medicamento que aprobó FDA y que potencia la semaglutida para tratar la obesidad?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGdodzJIX1g2akY5S0dtRHNqZ3UyV1hEOElha19rd0toMFhETjdlTlI5MUtjNjBPZFdWQ2F4ZlNHX241cnJZME9DMjdNcXRxR3NOQ0JmR056bDFOemRtVGxRRnR0U1ZTYVIwVE14c3FxbFo5LUpnQmxDSWVhOXpuYVV0QkZvaWxpU195eTdZN3pfWlp3YTdpUi0tT2xPNjNYazl2UFpGWXFLUmliSkQ4QWNuemxSRjJmNHVDeEs2bzZuZ9IBxwFBVV95cUxPM0U0bVg3MWd3M040M3BqVHpjd3FIMG9uM3hWQ29CN3MyMkc3azZRRk9GRUM1cXJlWnJJYUpvM3pJT29HdUZia3pMRExvcVdJQ3VqOGg5bDVDRmIzZ2FCSzRPeUJnZElTck1NWW5WNTNqMDRpbnBWYV96YTdLbTJBMDBOTklJYlR3NmxrejFoQldlTy1uaGxUTGxud29Db1dKdWdvdlZoRnhyOVgtX25hYjRDZktGQ1U3bEJidXo0NkNDNXppNm1r?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGdodzJIX1g2akY5S0dtRHNqZ3UyV1hEOElha19rd0toMFhETjdlTlI5MUtjNjBPZFdWQ2F4ZlNHX241cnJZME9DMjdNcXRxR3NOQ0JmR056bDFOemRtVGxRRnR0U1ZTYVIwVE14c3FxbFo5LUpnQmxDSWVhOXpuYVV0QkZvaWxpU195eTdZN3pfWlp3YTdpUi0tT2xPNjNYazl2UFpGWXFLUmliSkQ4QWNuemxSRjJmNHVDeEs2bzZuZ9IBxwFBVV95cUxPM0U0bVg3MWd3M040M3BqVHpjd3FIMG9uM3hWQ29CN3MyMkc3azZRRk9GRUM1cXJlWnJJYUpvM3pJT29HdUZia3pMRExvcVdJQ3VqOGg5bDVDRmIzZ2FCSzRPeUJnZElTck1NWW5WNTNqMDRpbnBWYV96YTdLbTJBMDBOTklJYlR3NmxrejFoQldlTy1uaGxUTGxud29Db1dKdWdvdlZoRnhyOVgtX25hYjRDZktGQ1U3bEJidXo0NkNDNXppNm1r?oc=5)
+
+---
+
+### [Cómo saber si tu perro tiene obesidad y cómo tratarla, según un veterinario - El Conquistador FM](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalJ3dXNsWVJyRUtkaXplTnlMekR1OXRETkhNZDhYSnV0dldIVGtEUDQ5R2J0TkU1YmFjWU1RRDZocjc0bVZTTURDeFEtR0RjSHBMMS10Vlh2Vi1QYVZldGlOUms3MFB1SXk1dURkWjhiUFM4Yjh3anpybEhEeU54STRhUjhhOUE2OGo3alZQWWVnTWxjZ1J0THJ0ZFZyLUl1d2szZ0c3eFJrM2ZiMjA5OGhkVnY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [El Conquistador FM](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalJ3dXNsWVJyRUtkaXplTnlMekR1OXRETkhNZDhYSnV0dldIVGtEUDQ5R2J0TkU1YmFjWU1RRDZocjc0bVZTTURDeFEtR0RjSHBMMS10Vlh2Vi1QYVZldGlOUms3MFB1SXk1dURkWjhiUFM4Yjh3anpybEhEeU54STRhUjhhOUE2OGo3alZQWWVnTWxjZ1J0THJ0ZFZyLUl1d2szZ0c3eFJrM2ZiMjA5OGhkVnY?oc=5)
+
+---
+
+### [AstraZeneca se une al boom de medicamentos contra la obesidad y anuncia compra de Rhythm por US$ 11.200 millones - Diario Financiero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1R4c0hJMUkzMTB5MXI1c29nUHJ3MjVQbVA2c0JxUlB0WDVDTTYzSFJVd3pPVDJua1hZdHpuVnRseTRVdFpWSFlKWG03UTVaMVE0RFdnWnV6SVJTMGZvcHYzbW1HbVFNeU4zLUNvU21rME1lYzB3SmRWeFdSdUk1Y3hqN3pKRll2YlJvTHFSbjBNMWFCZW5RVEUyQXJja3dyZHUxVFdqSzVObWpSLU5YVG15cjFTMTE0RHhv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1R4c0hJMUkzMTB5MXI1c29nUHJ3MjVQbVA2c0JxUlB0WDVDTTYzSFJVd3pPVDJua1hZdHpuVnRseTRVdFpWSFlKWG03UTVaMVE0RFdnWnV6SVJTMGZvcHYzbW1HbVFNeU4zLUNvU21rME1lYzB3SmRWeFdSdUk1Y3hqN3pKRll2YlJvTHFSbjBNMWFCZW5RVEUyQXJja3dyZHUxVFdqSzVObWpSLU5YVG15cjFTMTE0RHhv?oc=5)
+
+---
+
+### [Porciones más pequeñas y menús ajustados: cómo los medicamentos contra la obesidad están transformando la comida rápida en EEUU](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSllGQUtmaFE4cjQ4MS13TmZlSW1Zc2xKVG1QMjNzQ2lDYmU2VEFLTnowcTFOX1I3RjNQemRQRWN0RGUxTUhfODJ6aFlyTU9jdTRyQ05NeVUwa09SemhENFEtU0ZDenZCeXZyeWxMVjRPdWJrMVVIR0M5MDVITGR3SElUcDRZVjF0R3pYazYyTnBFd3lWVmVISG5fV3RMTU1oRlhaZzgwWmJGMnFNWWxqQzliVVJHRUFlMGI1eTZUeUl1dms?oc=5)
+
+2026-12-15 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSllGQUtmaFE4cjQ4MS13TmZlSW1Zc2xKVG1QMjNzQ2lDYmU2VEFLTnowcTFOX1I3RjNQemRQRWN0RGUxTUhfODJ6aFlyTU9jdTRyQ05NeVUwa09SemhENFEtU0ZDenZCeXZyeWxMVjRPdWJrMVVIR0M5MDVITGR3SElUcDRZVjF0R3pYazYyTnBFd3lWVmVISG5fV3RMTU1oRlhaZzgwWmJGMnFNWWxqQzliVVJHRUFlMGI1eTZUeUl1dms?oc=5)
+
+---
 
 ### [Alliana propone aplicar IVA del 5% a medicamentos contra la diabetes y la obesidad – Agenda Paraguay](https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tXzZDNUNQcTdTd0loRjFyRUZKbGtiMzlFZXl6OUltdzRPWHJJdk5renV3d1gyRzZmcXBN?oc=5)
 

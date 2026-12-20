@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>22 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (22)
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTJTUG1xZG9Cdmt4dWQ2YWxpbENzQXFfSTFSUnU0RkVPODZ2T3dlWjFUT25hQ2dfejg4V2lsV2tDWmRzY3VITDhJYm9iUkhBYW1IeE5yYkN5SzczRzluS1VPcm0zb3ZnRHR6b08xRjJCOVJrdDcyWXdBcm95QjNVYzZwYm9hMkE4eHp2ZjhrSU5YeHV5WE1nWjNpVXJVRkcyLWF2aEU2MG02WGF2NHNBeGxjWFVZeWZyaG1N?oc=5)
+
+2026-12-18 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTJTUG1xZG9Cdmt4dWQ2YWxpbENzQXFfSTFSUnU0RkVPODZ2T3dlWjFUT25hQ2dfejg4V2lsV2tDWmRzY3VITDhJYm9iUkhBYW1IeE5yYkN5SzczRzluS1VPcm0zb3ZnRHR6b08xRjJCOVJrdDcyWXdBcm95QjNVYzZwYm9hMkE4eHp2ZjhrSU5YeHV5WE1nWjNpVXJVRkcyLWF2aEU2MG02WGF2NHNBeGxjWFVZeWZyaG1N?oc=5)
+
+---
+
+### [José Mourinho fires warning message to Real Madrid squad - Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Yahoo Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVucDNDSTBJSWhFN0JRTlo5M1o4X2pLTlBaWGJ5Z0xKU1NKYkktclNIMXlDLTBJLTNTbHRubVBLaVdINDBURXNydG5KcU1XTjhzUnB1N2p3LXltYXdmaVlrYXFmYXMtY0szeUxleko4RGUtMXU3RHU5TktPaXVmQVRhX1E3bHNPazZSS0otSnA4bEQt?oc=5)
+
+---
+
+### [Xanh fires a 65 to take a three-shot lead at LET Q-School](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXBnN3BaVV9KR1ZQbUhXN2xWUG55TFZkUnplNzRuX0hkN1ZLZHVjbDFNd1NjX3ZacHFzVm5ERW9xbHRndnI1bEpZVlAyS19BalZfQmdZZi1KLXFRQ0M0TTdDLXFPcWRGUXZ0RExkZ3c4QktjcTBxUVFxYkdoX0xVWTRGekR1UklzYmk1RjAzRnRPVFIwNXFMZmVNS29pRHMwRXlxajFtc19PU05QZHZxZUxid0cyS3pw0gHAAUFVX3lxTE1PckgzYUJWMFBVUE1PUzdDd0x2QlRBR3plcFFoWkplLVFicURCSEdwT3N6SDdhRHZyR0w4dmcza3hzeDZEUUR1LWdGdFc4TEJBb3lPbTB1VkVJWFIzMXZTclFqUDZta0k0WkR4MnhwWnRTajVJQ2RETEc3YmF0Z0tfRTVQdzIzV2VFZU5aR2tPUEZzcnRmMzMxVHNUWU9fblBPWDE1YTBicmc0aFN0NGtsYkozXzJTeHhWLWEyT2VhZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Tengolf](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXBnN3BaVV9KR1ZQbUhXN2xWUG55TFZkUnplNzRuX0hkN1ZLZHVjbDFNd1NjX3ZacHFzVm5ERW9xbHRndnI1bEpZVlAyS19BalZfQmdZZi1KLXFRQ0M0TTdDLXFPcWRGUXZ0RExkZ3c4QktjcTBxUVFxYkdoX0xVWTRGekR1UklzYmk1RjAzRnRPVFIwNXFMZmVNS29pRHMwRXlxajFtc19PU05QZHZxZUxid0cyS3pw0gHAAUFVX3lxTE1PckgzYUJWMFBVUE1PUzdDd0x2QlRBR3plcFFoWkplLVFicURCSEdwT3N6SDdhRHZyR0w4dmcza3hzeDZEUUR1LWdGdFc4TEJBb3lPbTB1VkVJWFIzMXZTclFqUDZta0k0WkR4MnhwWnRTajVJQ2RETEc3YmF0Z0tfRTVQdzIzV2VFZU5aR2tPUEZzcnRmMzMxVHNUWU9fblBPWDE1YTBicmc0aFN0NGtsYkozXzJTeHhWLWEyT2VhZw?oc=5)
+
+---
+
+### [‘Maybe he would play more’ – José Mourinho fires back at agent of Real Madrid star - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjlxb3hXYlRZYmdNbHhNS2FCQ2szYnBaTlNFYXZwcTQzVzFEcnIzZ3Vvcm9CQXRrdjR0NGJIM25NVGJyX2lWZU50dmV1SkVIY2dJSzBZV1pfbDVFSkRIYm5MNFJoTGdpYmZqR18ydnd2U01DSE1mUTN4TlN0ck5wV2hpWnpsU2p3M2Fhbg?oc=5)
+
+---
+
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Wmg1V1EzMzVCZUVFV1V1eHlELWZ5TlNGWW5PSXZmZzVKOGM4dmQyWnpqZGNHM1RFMnFLZU11czhva2RYVGhiZUNEZmQtOHdZcVdEQ2szRktBdDFnUHhUTm81Z3dLWl9oNHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Wmg1V1EzMzVCZUVFV1V1eHlELWZ5TlNGWW5PSXZmZzVKOGM4dmQyWnpqZGNHM1RFMnFLZU11czhva2RYVGhiZUNEZmQtOHdZcVdEQ2szRktBdDFnUHhUTm81Z3dLWl9oNHc?oc=5)
+
+---
+
+### [CNN’s Kaitlan Collins Fires Back After Trump’s Wild G20 Summit Attack on Her](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ3ZETFB6XzRHTlFYa3huZzdJUlRIWFR6dGNxV3hyTHhpUVAyVjg1SVdLT2REajhIc3kwY2tyMngtVVVoMmVPT0pLSV8zSExSaXhoaEZVcWZGSUV4SlZfLUc5Ymg2emFmUXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ3ZETFB6XzRHTlFYa3huZzdJUlRIWFR6dGNxV3hyTHhpUVAyVjg1SVdLT2REajhIc3kwY2tyMngtVVVoMmVPT0pLSV8zSExSaXhoaEZVcWZGSUV4SlZfLUc5Ymg2emFmUXc?oc=5)
+
+---
+
+### [US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRWhkUElfVHJGNU1rUDR6M1JnUU1CTHRydV9sdmNBMnVlQjZlRkp3a1VQMW9sT2ppRThGZEhTMXp1T3BGSzVuWDJmY0w1RWtRMXNxdnkySWlPX0N5SnNFZHE1Z3hwWU1RX21McFJIeHNUNUdSR2JZUkZTUUlLZHplc0FmZkVUZXZ0Snd3SHItSWhmVVRselZXVHBiQWp6R0lEM0JuSTJMRGFjem5ZckNWQVZ6S3NUVk9sUXBJbDZ0RzJ2Nk8tWW52QWt6LU9GbWJCWU43V0ZMS1UzLWV4c3RmNm42ay1kTFRWX1lPdXFZd1dGS2JxZ0piVGpTUFc0Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRWhkUElfVHJGNU1rUDR6M1JnUU1CTHRydV9sdmNBMnVlQjZlRkp3a1VQMW9sT2ppRThGZEhTMXp1T3BGSzVuWDJmY0w1RWtRMXNxdnkySWlPX0N5SnNFZHE1Z3hwWU1RX21McFJIeHNUNUdSR2JZUkZTUUlLZHplc0FmZkVUZXZ0Snd3SHItSWhmVVRselZXVHBiQWp6R0lEM0JuSTJMRGFjem5ZckNWQVZ6S3NUVk9sUXBJbDZ0RzJ2Nk8tWW52QWt6LU9GbWJCWU43V0ZMS1UzLWV4c3RmNm42ay1kTFRWX1lPdXFZd1dGS2JxZ0piVGpTUFc0Zw?oc=5)
+
+---
+
+### [Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb1pmTnl5VFQ1Z0lYa3RGc1R1RzFBdUJObFlWZmxyZzU0aTJMNzE1YUJNcXU5b0xNUDY3TVVMb1Nlc3l3SG9Kb2JNYzU0aElLUzB5UnY4eHZwQTMtMzBUdUdxWTZ4Rm1PTlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb1pmTnl5VFQ1Z0lYa3RGc1R1RzFBdUJObFlWZmxyZzU0aTJMNzE1YUJNcXU5b0xNUDY3TVVMb1Nlc3l3SG9Kb2JNYzU0aElLUzB5UnY4eHZwQTMtMzBUdUdxWTZ4Rm1PTlE?oc=5)
+
+---
+
+### [La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5) · [Universidad de Granada](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTFlTT0hhZG10bmMwMDRyMWRwdElYYVJqTDJ6LUxVQzV0TEsxaUJDLVAxWFNpVHctREVWNXNSc0NfMi1XTzB4d09ndzM2NUliSzRGejlzRWxWb1BJZWFQckQzc1BhY2xWc0JCZVg3cnFjLXJUZGdlMFFIajVoQ1NGdjZINmRKNC1mTlE?oc=5)
+
+---
+
+### [La UGR presenta el proyecto REGISPI para mejorar la investigación y la atención del síndrome de piernas inquietas - Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+---
 
 ### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmI2LXdiRWtFUDJzOTJ5aDBnOEc4UWlUMG5nbktIU3RkTW9CWElsRjVUOG1VX2toNXVONkZOc2hFMS1Oa3dhOWtKNWxBUk1GS3ZqYmkyRnk5WV8xOV90RUVSLV9hUXpQVlFMS3RiWEVzRTk1dlJhMXVEUnlCWGtkOHkyVER4a0lJbXZ1Y2pzQ3hiX1ZnVUE?oc=5)
 
@@ -81,6 +181,16 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWRJVW
 <span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
 
 Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEdzTjZLUVRRSG0yOHQ4UUNTYkNHZGRuMnBBN05ucm9XOVEtdmY5dnVfY3Vjb2k2ZXB0bXVfanBreUIzNGZpak5XVkxiTjJ0WHBSdEZxMG1ISXY1akxBZ1cxVzRCQlVETG9aUTQ5ejdJeU1KLUJ3TUowV0dFaUxxWGhWVUU2OVBrUXlmOURzZ2puNlN2aUhldjh4anhhRDJTTmdwNmFsNGc2M0JGeUE?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre neurosis (neurotic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre neurosis (neurotic disorder). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre neurosis (neurotic disorder). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre neurosis (neurotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «neurosis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Neurosis en Chile: Venta de entradas](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
+
+2026-12-11
+
+Fuente: [iRock.CL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
+
+---
 
 ### [Anuncio de un nuevo tour europeo de Neurosis en junio de 2027](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFA3UDlXMEJjVWhZbG85WXZoTG91RjhYZ0pVRFVKQjFUam1LbFRPRkN1UHVabHU4Wk12OVJ0RldSTGgwWGR0d2xXczZEZ2tXd2M2d2duYnNodUZXdmdpWWpOeWQ4TmxKaFdHN2dXQ2JFN05sUWJRWGhwUDF2b3ZyMkIxa3dWbWFnb2R2Nw?oc=5)
 

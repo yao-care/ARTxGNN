@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 17 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (17)
+
+### [Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
+
+2026-12-19
+
+Fuente: [Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
+
+---
+
+### [Días y horarios para el duelo Lepra-The Strongest por Copa Libertadores - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVY4WGRwTlpONGwzUF94NjMyZTQwd2g3MFZTbU80S3NpVWx4czljd1c0LTA3aDM0VDV5QXBDUFNJYmg3S0JEMWUtUnpZdU1RdllMRVN2WXBmbHB0U3hlQVpkTDdqSlV4ckdmNE83NVJvU0lsclNxa3VaSFZvSGhLU3hVQy1ieFIwT0diZUxadUZSU2dQdGVFN2FvaDJ5XzBTWVFwYVh4bw?oc=5)
+
+2026-12-19
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVY4WGRwTlpONGwzUF94NjMyZTQwd2g3MFZTbU80S3NpVWx4czljd1c0LTA3aDM0VDV5QXBDUFNJYmg3S0JEMWUtUnpZdU1RdllMRVN2WXBmbHB0U3hlQVpkTDdqSlV4ckdmNE83NVJvU0lsclNxa3VaSFZvSGhLU3hVQy1ieFIwT0diZUxadUZSU2dQdGVFN2FvaDJ5XzBTWVFwYVh4bw?oc=5)
+
+---
+
+### [La altura, el gran aliado de The Strongest: por qué la Lepra se juega tanto en Mendoza - MDZ Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeS1vWWJHYU5aaGtkanhHY09FeXdaS2NFRHRHZ09sVXlzcWlraEZjbEU1NlB5dWJVQ0dwZFZNTk0tV19GQVA1emdxU0RtbVk3UjRGWXRZYmZVYnZNWEtvSW1CbVItRkQtajJCa0pQSzBKY1h5YmpSNVRndUViTE54RTNreTE4c2xXMlhXbTBlZUpSa0JUWEl5OFlBc3RsSzBSZURmVnVyTkZzeDd5X2VRZ2Y0VDVkMkhBekRST3pFb1hvc2tBTTRVTGVvUXFFWWZNOGR4SXhn?oc=5)
+
+2026-12-18
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeS1vWWJHYU5aaGtkanhHY09FeXdaS2NFRHRHZ09sVXlzcWlraEZjbEU1NlB5dWJVQ0dwZFZNTk0tV19GQVA1emdxU0RtbVk3UjRGWXRZYmZVYnZNWEtvSW1CbVItRkQtajJCa0pQSzBKY1h5YmpSNVRndUViTE54RTNreTE4c2xXMlhXbTBlZUpSa0JUWEl5OFlBc3RsSzBSZURmVnVyTkZzeDd5X2VRZ2Y0VDVkMkhBekRST3pFb1hvc2tBTTRVTGVvUXFFWWZNOGR4SXhn?oc=5)
+
+---
+
+### [Baja en Newell’s: Matías Cóccaro no continuaría en la Lepra - El Ciudadano](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzJFRlk2Z2VDZmVkc09XTVFLVWlNZDUxc2dwZ0J3SkdsSDFVUjV4bkVEdy1nTXU0QmdDUUFramRTbHZnNGozRmJieXlNa2VVOW9ydFMwNjFYdnJMMUhYXzNYdno0VTdpM1BYSjNxUnU1WlZQeUNyUktROFBUVk9heEZ1Rkx1Z1ZXOHNUV2pn0gGTAUFVX3lxTE5kZmJnYUZ3Tm9MWWVlQjJsN2ZtOElpQjlLN2w1TG1iTFc3Z3pxbmhxb3l5c2doRm8wR0FlRzNrcFZpOVI5TVp2SHFabmpybnJFY2pnRlplanVlS3g3Z29MZmd2bmhKbU1CSWEyVVBfMnpYTlJ6N04wRHREd3FwSVdzeDFYak5Qc1lLYVZXbXQxdlJmOA?oc=5)
+
+2026-12-18
+
+Fuente: [El Ciudadano](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzJFRlk2Z2VDZmVkc09XTVFLVWlNZDUxc2dwZ0J3SkdsSDFVUjV4bkVEdy1nTXU0QmdDUUFramRTbHZnNGozRmJieXlNa2VVOW9ydFMwNjFYdnJMMUhYXzNYdno0VTdpM1BYSjNxUnU1WlZQeUNyUktROFBUVk9heEZ1Rkx1Z1ZXOHNUV2pn0gGTAUFVX3lxTE5kZmJnYUZ3Tm9MWWVlQjJsN2ZtOElpQjlLN2w1TG1iTFc3Z3pxbmhxb3l5c2doRm8wR0FlRzNrcFZpOVI5TVp2SHFabmpybnJFY2pnRlplanVlS3g3Z29MZmd2bmhKbU1CSWEyVVBfMnpYTlJ6N04wRHREd3FwSVdzeDFYak5Qc1lLYVZXbXQxdlJmOA?oc=5)
+
+---
+
+### [Así está el ranking de clubes de la Conmebol: qué equipos argentinos integran el top 5 y qué puesto ocupa la Lepra - Diario UNO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTF1NVhBa2VEY1IyaE5lWmdQc2JwZnJRaDktYzdBYWNZeVp0YVVsdkZJNkF6VExYX0w2SGJpZnhSY1AxSTdlbldZU3pZUDZqekxCUVVfV2RTY2cwczRYV1NvWHF6bTBfdlpDTzlQb3loSmZfNnFmWDluSFFkeUZMdWY1OXJ1MzRQRmF4VGZFVmZ2SnZOTEpCbWYxTmMyQm5oX1hVWlprQ2h4X1BnekRZR2xycmYtU2Z1VTN6Q0N2dnRrN1dZY3dGVTFXbHRjWEpMNTBEeGJ4QlVUUnhwdmhVNEpmVm9WZlp2R2VvSUt2bEh5d9IB9wFBVV95cUxNNkJKX05idFpfVkNpSWdacVQ0UHpfODl1WURETUlZV2FweFowRDNLQm5jRkNfcTlTWWM5aHVaRFlUa1RVZHhPZVpRSS1FTjNEdzhFVFNwVFRlOUc4TzdldXdLZEtleU80RWlfZGhhY3Rvd1NhU1Q5eFAtR2tRNGdUUGJ4RWRwT2dhU29wVHNPVF9XZ3J6ZFhuV0Itdi0yai1jdmZnR09KR3N6TVdkaG1LYnVpeDVrb0MydlZXQXNrcGRmQnB3UE9US28xMk5zOUFEV0NtdUlVcDJfU3FxNXh0eWtnSUREanN1Mi1nY2VwUjBaTDVtd2Jv?oc=5)
+
+2026-12-18
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTF1NVhBa2VEY1IyaE5lWmdQc2JwZnJRaDktYzdBYWNZeVp0YVVsdkZJNkF6VExYX0w2SGJpZnhSY1AxSTdlbldZU3pZUDZqekxCUVVfV2RTY2cwczRYV1NvWHF6bTBfdlpDTzlQb3loSmZfNnFmWDluSFFkeUZMdWY1OXJ1MzRQRmF4VGZFVmZ2SnZOTEpCbWYxTmMyQm5oX1hVWlprQ2h4X1BnekRZR2xycmYtU2Z1VTN6Q0N2dnRrN1dZY3dGVTFXbHRjWEpMNTBEeGJ4QlVUUnhwdmhVNEpmVm9WZlp2R2VvSUt2bEh5d9IB9wFBVV95cUxNNkJKX05idFpfVkNpSWdacVQ0UHpfODl1WURETUlZV2FweFowRDNLQm5jRkNfcTlTWWM5aHVaRFlUa1RVZHhPZVpRSS1FTjNEdzhFVFNwVFRlOUc4TzdldXdLZEtleU80RWlfZGhhY3Rvd1NhU1Q5eFAtR2tRNGdUUGJ4RWRwT2dhU29wVHNPVF9XZ3J6ZFhuV0Itdi0yai1jdmZnR09KR3N6TVdkaG1LYnVpeDVrb0MydlZXQXNrcGRmQnB3UE9US28xMk5zOUFEV0NtdUlVcDJfU3FxNXh0eWtnSUREanN1Mi1nY2VwUjBaTDVtd2Jv?oc=5)
+
+---
+
+### [¿Cóccaro se va de Lepra? El Zorro publicó una historia con las valijas hechas](https://news.google.com/rss/articles/CBMingFBVV95cUxOaFNIaEYyVG1tWXpmbWU5WjFXY1lOdzJ1QVkyZXZRTUUyNVRpVUNkeHRDVk9RcklGdm56bVhWY1pUcDVraG5pczMtZ2FjR3hRV2RiSmpJeWZRbDRXdlZsLTl0dXhZa2tnbzRxNjdoWENRYWRZclNVRFdEd3N1blBBcDhsYWdfekJIWVpRMTljVmFPYWNaU0xYTlN3T0dPQQ?oc=5)
+
+2026-12-18
+
+Fuente: [RedBoing](https://news.google.com/rss/articles/CBMingFBVV95cUxOaFNIaEYyVG1tWXpmbWU5WjFXY1lOdzJ1QVkyZXZRTUUyNVRpVUNkeHRDVk9RcklGdm56bVhWY1pUcDVraG5pczMtZ2FjR3hRV2RiSmpJeWZRbDRXdlZsLTl0dXhZa2tnbzRxNjdoWENRYWRZclNVRFdEd3N1blBBcDhsYWdfekJIWVpRMTljVmFPYWNaU0xYTlN3T0dPQQ?oc=5)
+
+---
+
+### [La Lepra enfrentará a The Strongest de Bolivia en la Fase 2 de la Copa Libertadores (mobile) - Mendoza 24](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmczdUl0bzdHeE5NYy13Q01zaGpHc1phSkRvVmdCeEh6VWVmT2lKSDVNU2xTRWFsSHJyODBiMUdnOTJKekdaZDFnWFBVX3hlWXV0dUpuVDltMDRVUXlRdHZxNk95dHo3UXI0eDNMeEZ5XzNpUkZLM2JudzYxX3Z5UDBqbXM1QlJzd25oLWo3T3ZqT1lOLVJWSlYtUXMzSmVBcTJHOXh0Sl9TUWkyMTZGdFJhbTNqV29kSHhsX191NHB5Wm5ZclA2MC1Gdw?oc=5)
+
+2026-12-18
+
+Fuente: [Mendoza 24](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmczdUl0bzdHeE5NYy13Q01zaGpHc1phSkRvVmdCeEh6VWVmT2lKSDVNU2xTRWFsSHJyODBiMUdnOTJKekdaZDFnWFBVX3hlWXV0dUpuVDltMDRVUXlRdHZxNk95dHo3UXI0eDNMeEZ5XzNpUkZLM2JudzYxX3Z5UDBqbXM1QlJzd25oLWo3T3ZqT1lOLVJWSlYtUXMzSmVBcTJHOXh0Sl9TUWkyMTZGdFJhbTNqV29kSHhsX191NHB5Wm5ZclA2MC1Gdw?oc=5)
+
+---
 
 ### [El Tomba, el Lobo y la Lepra ya saben cuándo comienza el Apertura 2027 - Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
 

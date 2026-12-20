@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre catarro (common cold)"
+title: "Noticias sobre resfriado común (common cold)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre catarro (common cold). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre resfriado común (common cold). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# Noticias sobre catarro (common cold)
+# Noticias sobre resfriado común (common cold)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre catarro (common cold)?">
-<strong>catarro (common cold)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre resfriado común (common cold)?">
+<strong>resfriado común (common cold)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «catarro» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «resfriado común» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ Esta página reúne las últimas noticias de salud sobre «catarro» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (8)
+
+### [Los médicos advierten sobre los riesgos preocupantes que conllevan los síntomas similares a los del resfriado común.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5)
+
+2026-12-18
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5)
+
+---
+
+### [“No es un catarro”: la llamada de atención de esta especialista ante el aumento de la gripe en Euskadi - Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
+
+2026-12-18
+
+Fuente: [Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
+
+---
+
+### [Felipe Orts, baja de última hora en Mol por culpa de un fuerte catarro](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5)
+
+2026-12-17
+
+Fuente: [Zikloland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5)
+
+---
+
+### [Olga Lorena Tobar, (Hospital Universitario La Luz): "La dificultad respiratoria nunca debe normalizarse como parte de un simple catarro"](https://news.google.com/rss/articles/CBMigAJBVV95cUxObGtYakV4TEx4Z1lvTXozM2dRMml3NXpJRlZRT1M2ZG1qS2c3MmNVZ3lHdk53cTUzQjdiY3JSRm9OWFI1cXhDNHVSbHI2cjJqLXRhMGtKQnNOcUFmaXNBc09KUGd3eXREc2ZITHpCaXVnQVlfeWozWUtOcTI2VWwwWm8wbmYyc24xTDJDVzVtVUgwUE9waWw2ZHdfV1FadGt5dW1KMzExYmNHSjRnODltWUsyR0ZmTnVqTnJDTGxhbmdWSXBBX1hsQ1hSTVNkTFR0N1VBZ3BXcEdHaWQ0Y2hwS01UYXc2LWdHWmRxUlZXZmROellOWWd0RWNwelJMVU0t0gGGAkFVX3lxTE5WVlFvWmFSRHU5c3pXWDl5TE9ZUTdtSlRBNnphWUpVOGcwSTJzWTQ5ZkF0R01GYmF2UmE2N3N6R1VSRjhNREZRTkxFeGlQdUl1Q3BlVXpNMTJOdm9POU5malFIdUtmc3B3eW5wazJuQzFmMldMTzJndFJaY1lpYUM5OTJqUUR3RXpsWnZRTDdIY0pzSzZmek05c291SjFid1lldW1YNVZab2pHSDk1X1N6NVJDd185eVBKNm9zV0RjbmI4WG1QR2VDejlKNFc5R3d3QUE0Si1RdmJEN2cxb3JRNk1BZUtPOVpYYklPTEVOWkxQNTdDWGZBUEJiNlBnd2lsNmVvTGc?oc=5)
+
+2026-12-13
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMigAJBVV95cUxObGtYakV4TEx4Z1lvTXozM2dRMml3NXpJRlZRT1M2ZG1qS2c3MmNVZ3lHdk53cTUzQjdiY3JSRm9OWFI1cXhDNHVSbHI2cjJqLXRhMGtKQnNOcUFmaXNBc09KUGd3eXREc2ZITHpCaXVnQVlfeWozWUtOcTI2VWwwWm8wbmYyc24xTDJDVzVtVUgwUE9waWw2ZHdfV1FadGt5dW1KMzExYmNHSjRnODltWUsyR0ZmTnVqTnJDTGxhbmdWSXBBX1hsQ1hSTVNkTFR0N1VBZ3BXcEdHaWQ0Y2hwS01UYXc2LWdHWmRxUlZXZmROellOWWd0RWNwelJMVU0t0gGGAkFVX3lxTE5WVlFvWmFSRHU5c3pXWDl5TE9ZUTdtSlRBNnphWUpVOGcwSTJzWTQ5ZkF0R01GYmF2UmE2N3N6R1VSRjhNREZRTkxFeGlQdUl1Q3BlVXpNMTJOdm9POU5malFIdUtmc3B3eW5wazJuQzFmMldMTzJndFJaY1lpYUM5OTJqUUR3RXpsWnZRTDdIY0pzSzZmek05c291SjFid1lldW1YNVZab2pHSDk1X1N6NVJDd185eVBKNm9zV0RjbmI4WG1QR2VDejlKNFc5R3d3QUE0Si1RdmJEN2cxb3JRNk1BZUtPOVpYYklPTEVOWkxQNTdDWGZBUEJiNlBnd2lsNmVvTGc?oc=5)
+
+---
 
 ### [Cuando el catarro se va... pero la tos se queda - Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
 

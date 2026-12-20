@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre trastorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (13)
+
+### [El tratamiento farmacológico se asocia con un menor riesgo de reingreso hospitalario en personas con trastorno bipolar y trastornos psicóticos - Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
+
+2026-12-16
+
+Fuente: [Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
+
+---
+
+### [La bipolaridad que resta al Deportivo: rozaría Champions de haber sabido conservar sus ventajas - La Voz de Galicia](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5)
+
+2026-12-14
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT25ZQmZwZWtZaDRkVlBSRVpoVFFtdWEtM2JPTkFaZ09YM2s5UGtTd2lHQWlTV0t6UnZEWVZyQWFvanVGQzVFZTNsOEMxVmEyZ3hmdl9PWkxqZGMzOFVBWkFYUjMyUmxKQ2Jib01kcUNQU1pxZTB0eVgzNTVRX1VUSUVUV1EwWlRwdjZUZVliako3UG5RcEJQVk54b252TXFrZ0k2WnZNYXQyb2FUdk5QVlBxS0ptMWJVUS1UTml2ajllSnJMYjdMV0dpS01MQ3NPeEZEcFhVdUhBVkQxeG1kSFF0dDVJN3Nqal84TXFTcVNrdmR4S1IxOGZkbXY?oc=5)
+
+---
+
+### [La bipolaridad de los payasos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5)
+
+2026-12-14
+
+Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmY1amJfU0lKLXF3akdmUVJBQmk1dEJEWnQtT2dXV2Mtc2dha2tSaDc4OEk3V2FJTXktcTdkcDdkSjBFSS04akg4SFQ3Q25TTV83STFPLTA4QXRudVotbEN2Q3BfemswTEN6ZE5pQzduVWlZM0NOcTBIandITHJyTGVyLUxneDhRUVZN?oc=5)
+
+---
 
 ### [Un estudio alerta de la posible relación entre la creatina y el trastorno bipolar - Crónica Balear](https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2l2LWxsZk53cHoteWFXak9NaHFySjdQZE8wTmNCMGRmZjEzT1U4MGlkWTRUR3lKTUJhRWhxdUJ5VmhPb3hzc3BzWlc3ZklpMUN0TVhmRmxOc0dQQ1FkS0Q1NEhIR2JxV3ltcW9YQkc3UmlILXhxMUUtSVVkdjhJQ1paOXB2bjJNVmxZenB4RjBPdVBxMW9Dc05sSklUcWx6WGtsZ2dHVFRwOGlHYTBGSzlHb0xQRzhOV0ctYTliRDFwc3pIem9kUF9UQQ?oc=5)
 
