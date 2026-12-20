@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ginseng. 10 indicaciones predichas."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Ginseng
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ginseng?">
-<strong>Ginseng</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Ginseng</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Ginseng con las últ
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Retinopatía diabética se asocia con más deterioro cognitivo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Ginseng con las últ
 <span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
+
+---
+
+### [Retinar y el Hospital Lanteri recibieron el Premio SAD por una investigación clínica sobre retinopatía diabética - El diario de Tandil](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWRJWUNtd3U0YWh3d0gxcGljb2VlQUtUcjFYbWgwdXpudXY0aXBSYXVXc0RTOWY0VTdETU1NSG5TODZDUGpvR0JDR3hEVVVMbW10NVhzUlBfTlpLYUpsT1FTZWJXOXZWc0VMaEYyQndsbHhiY21DVzVlOHI3VFh1RXdsbkhtOGNWSGNpRkJSMThuazhXdkx4U2lYVlNGbjVNZEJ3d2U2clNjTmtIWWxrazRkcncycmJGMHMyTFRRSENSbDgxb2FfSHM1ekYwM01zS2plTDVSbS1ad1Q3bVlFQWs4YklSMjFFMmRyeF9n?oc=5)
+
+2026-12-13 <span class="news-indication-tag">retinopatía diabética</span>
+
+<span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
+
+Fuente: [El diario de Tandil](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWRJWUNtd3U0YWh3d0gxcGljb2VlQUtUcjFYbWgwdXpudXY0aXBSYXVXc0RTOWY0VTdETU1NSG5TODZDUGpvR0JDR3hEVVVMbW10NVhzUlBfTlpLYUpsT1FTZWJXOXZWc0VMaEYyQndsbHhiY21DVzVlOHI3VFh1RXdsbkhtOGNWSGNpRkJSMThuazhXdkx4U2lYVlNGbjVNZEJ3d2U2clNjTmtIWWxrazRkcncycmJGMHMyTFRRSENSbDgxb2FfSHM1ekYwM01zS2plTDVSbS1ad1Q3bVlFQWs4YklSMjFFMmRyeF9n?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amikacina. 10 indicaciones predichas."
 permalink: /news/amikacina/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Amikacina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amikacina?">
-<strong>Amikacina</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
+<strong>Amikacina</strong> tiene actualmente <strong>41 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ Esta página combina las indicaciones predichas por IA para Amikacina con las ú
 <p><a href="{{ '/drugs/amikacina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (41)
+
+### [Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
+
+---
+
+### [Sheinbaum pide cambiar la comida chatarra en la UNAM; ¿desaparecerá el Pasillo de la Salmonela en CU? - Eje Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTYtTnRHakplRFh6RnRLRXJfMkNlTHNHWkVNajdpQ1FydTg4Um90bmZNTFo2N2dRNE9PRkgyendnUml6ZUY5WkgwTXR1azBxUnp5dEZkbVQxY0lreXpuczZvQkg3MlM1SnpXMmdyYk9Uc1AyYUo3VXlXdmJncGJRaGpDalNhMFFncjQ1SnB5MnZFUnJGMmFHV3dNSktTODhjTFhUS282OXhBc3RVS3JyVUppYzNBczRQalMxRkhuT0xlOVpHNlFxTGJjMDZBX3ZCNTRFWVFHTQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Eje Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTYtTnRHakplRFh6RnRLRXJfMkNlTHNHWkVNajdpQ1FydTg4Um90bmZNTFo2N2dRNE9PRkgyendnUml6ZUY5WkgwTXR1azBxUnp5dEZkbVQxY0lreXpuczZvQkg3MlM1SnpXMmdyYk9Uc1AyYUo3VXlXdmJncGJRaGpDalNhMFFncjQ1SnB5MnZFUnJGMmFHV3dNSktTODhjTFhUS282OXhBc3RVS3JyVUppYzNBczRQalMxRkhuT0xlOVpHNlFxTGJjMDZBX3ZCNTRFWVFHTQ?oc=5)
+
+---
+
+### [Euskadi supera los 1.000 casos de salmonelosis en 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XaFVLNm1QNllzUGRKYlRjMkhMQ3F3dlZlOGpmUnV1LWw4VmtFeGh1VmlsVmhzeGxTTF8xNG11cVlCaFlGWHpEMm5KM05FYTA4Y1BwOWJKZ0wtTzNnZVpRanhwUG1nS3B2ZWktYjdEZnpNaElsV1JWZXNnWnU3dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [GasteizBerri.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XaFVLNm1QNllzUGRKYlRjMkhMQ3F3dlZlOGpmUnV1LWw4VmtFeGh1VmlsVmhzeGxTTF8xNG11cVlCaFlGWHpEMm5KM05FYTA4Y1BwOWJKZ0wtTzNnZVpRanhwUG1nS3B2ZWktYjdEZnpNaElsV1JWZXNnWnU3dw?oc=5)
+
+---
+
+### [Euskadi intensificará controles ante el repunte de casos de salmonelosis - Onda Cero](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSktlTW1XX3paaWk2eU5MdUFWMGd0Q2YtVlpYeldXU1gxUWwycG5HX1o4R2E4T1MwX2VqU0JFRnNMMkU1TUhBeGxyYUNKY1JxN3ZtMFYzeXYwbUJNaUJOZ29qbnduQnVpV0hFQWxxRVN1OGFHM01ZYnpSTkVZei0tcExBeEZFMWlUVm8xSlhhVEFoN3NmMm95ajhPOEdjT2VpSWpiUUxUTDhOT0lxMV9tVzJyclRQNDF1ZTFoOFVzRVc4SWVGa25fc3JMdFlaMXpGalM4bEhfVkhaQUZJb3pMaTVfMNIB4wFBVV95cUxPbzdhTkVzdXdLM1QzUW1HQnFtWnMwTU5aeUZoM2ljYk5YaHQ5eDlWZTRrRG92U1YyR3lNaUhUamtNNW1MYmNrVGdfanItWkVPMm1QQkVXOGtrN0Z1Wi1rY1ZkVl9nVEI5NjVibDFuX1B0b0hCUzVXaVNUZ0QtbW02RDU3MC1VbEF0YkVsYjM0TGxXWnpWWnFNdHAzSFhXOXUyS2R1Q1NCUWN0RmhzQlFMUHJmcXh0aVVNTTVOVDZoa25GcEhnR3JhbnkzMktTQUtxeGxTRldoWlV1cElYQlJPb0gybw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSktlTW1XX3paaWk2eU5MdUFWMGd0Q2YtVlpYeldXU1gxUWwycG5HX1o4R2E4T1MwX2VqU0JFRnNMMkU1TUhBeGxyYUNKY1JxN3ZtMFYzeXYwbUJNaUJOZ29qbnduQnVpV0hFQWxxRVN1OGFHM01ZYnpSTkVZei0tcExBeEZFMWlUVm8xSlhhVEFoN3NmMm95ajhPOEdjT2VpSWpiUUxUTDhOT0lxMV9tVzJyclRQNDF1ZTFoOFVzRVc4SWVGa25fc3JMdFlaMXpGalM4bEhfVkhaQUZJb3pMaTVfMNIB4wFBVV95cUxPbzdhTkVzdXdLM1QzUW1HQnFtWnMwTU5aeUZoM2ljYk5YaHQ5eDlWZTRrRG92U1YyR3lNaUhUamtNNW1MYmNrVGdfanItWkVPMm1QQkVXOGtrN0Z1Wi1rY1ZkVl9nVEI5NjVibDFuX1B0b0hCUzVXaVNUZ0QtbW02RDU3MC1VbEF0YkVsYjM0TGxXWnpWWnFNdHAzSFhXOXUyS2R1Q1NCUWN0RmhzQlFMUHJmcXh0aVVNTTVOVDZoa25GcEhnR3JhbnkzMktTQUtxeGxTRldoWlV1cElYQlJPb0gybw?oc=5)
+
+---
+
+### [Euskadi supera los 1.000 casos de salmonelosis en 2026 y refuerza los controles sobre las tortillas de patata - Cadena SER](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObE12MDA1T0hybWFMUlRiZEdBZWRTamowZHNTb19iUjF1bHVUaHhpYi05YTJENm95T2dmOVBzZEJNa1hfNzJzVU8yQ1hsaHNBWU9UcHYyVXMtRG5tS2tVbXRiYllTZmhPNmNyYWdPQzQyVHpRbFRnQlRWbEQwY2RpaTNBSkhJeE5IdGhDOGptcmVYQ20wRHJxNTQ1VEVrR0k2bXFNYjlvSy1qQ1ViWTV0M2dmQVZPTVlLdHdlQkptb2w1NXlOc0pnNFhzczVYX2JCZ25POTF4cHl5VW55cHh3TVpDSW1yN0hFY2xqZ3IyNlg0clQ0c3fSAYoCQVVfeXFMTW4xQ2o4WFp4U1pTdWE3V2lWVTNqMFJRd3JqQUJrR2ViT2k0S1lTOTgzdXhaQ29qSFVFWFJ5SElkdVNGUmJaS3Y2VDNSUExSbkhHSDQ1LUx0cWdINkx4X3JpbF8zTFhYb0pDa05mUTJxRHBlN0VPRlM3Z0FpUjRQcWp2dXlJQ05XSHh4Y3NPRkUzc0gyMUZfd3d4RzBLbWI5TUlwV0lLWTdKdjJpMlFvN3M5Z2FpWXRyR2ozV3ZLdVdLRDVYdlpsRXRuU1RXdXZaM2NxLUtRdnhwNEFlZEE5Z1MybGRmX1VtWktUZ3A4MVRHellQRUlGV2N4amJLTjBRY3M2STdEbHFIaUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObE12MDA1T0hybWFMUlRiZEdBZWRTamowZHNTb19iUjF1bHVUaHhpYi05YTJENm95T2dmOVBzZEJNa1hfNzJzVU8yQ1hsaHNBWU9UcHYyVXMtRG5tS2tVbXRiYllTZmhPNmNyYWdPQzQyVHpRbFRnQlRWbEQwY2RpaTNBSkhJeE5IdGhDOGptcmVYQ20wRHJxNTQ1VEVrR0k2bXFNYjlvSy1qQ1ViWTV0M2dmQVZPTVlLdHdlQkptb2w1NXlOc0pnNFhzczVYX2JCZ25POTF4cHl5VW55cHh3TVpDSW1yN0hFY2xqZ3IyNlg0clQ0c3fSAYoCQVVfeXFMTW4xQ2o4WFp4U1pTdWE3V2lWVTNqMFJRd3JqQUJrR2ViT2k0S1lTOTgzdXhaQ29qSFVFWFJ5SElkdVNGUmJaS3Y2VDNSUExSbkhHSDQ1LUx0cWdINkx4X3JpbF8zTFhYb0pDa05mUTJxRHBlN0VPRlM3Z0FpUjRQcWp2dXlJQ05XSHh4Y3NPRkUzc0gyMUZfd3d4RzBLbWI5TUlwV0lLWTdKdjJpMlFvN3M5Z2FpWXRyR2ozV3ZLdVdLRDVYdlpsRXRuU1RXdXZaM2NxLUtRdnhwNEFlZEE5Z1MybGRmX1VtWktUZ3A4MVRHellQRUlGV2N4amJLTjBRY3M2STdEbHFIaUE?oc=5)
+
+---
+
+### [Salud alerta de un repunte de casos de salmonela y refuerza la vigilancia en hostelería](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVBNa3Z5SmM5ZHpRNkRkSHZONG9OTUVXWFp6YUpuNERCN25lX1ZxV2xGVkZVS1JJRl9uLWNNcUtsUTJhVzNoYnFCNWd2QXZWWDdLekp5RzYxdnk3SUVHYktHQ2MtR0d4amd0aVNSWTlHZHIzMkQ4cHJVRjBJN0N5NHdnYXBmMnNIeVBLb0IyV3lYMmJhQjNSSXVwaVB1NWQ5SmN4dFBISmsyLU81R3RoYUJjNU03V2dMbkpvOXl1MGY5MFM3eVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [BizkaiaGaur](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVBNa3Z5SmM5ZHpRNkRkSHZONG9OTUVXWFp6YUpuNERCN25lX1ZxV2xGVkZVS1JJRl9uLWNNcUtsUTJhVzNoYnFCNWd2QXZWWDdLekp5RzYxdnk3SUVHYktHQ2MtR0d4amd0aVNSWTlHZHIzMkQ4cHJVRjBJN0N5NHdnYXBmMnNIeVBLb0IyV3lYMmJhQjNSSXVwaVB1NWQ5SmN4dFBISmsyLU81R3RoYUJjNU03V2dMbkpvOXl1MGY5MFM3eVE?oc=5)
+
+---
+
+### [Euskadi refuerza las inspecciones en bares y distribuidores ante el aumento de casos de salmonela](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTdrNllsLWR1dU9XdVNZT3VzV0NGS213X3NzSEdYb3pVYWR5WjcwZG1sZUJaNmFlY014SERMZHdDNFVKOV9sMy1LSndGdy01WVMyUzBXQ3p5VVRQbzloUDBPM3N5R3I3Qm53akhSeTBlUkxQOXJ3WjhBQUlIU0RNd0FxUHVhWWE5SUt0em0wd3ZXc0lsZS1LV09WOGN0bEhBckFneNIBqgFBVV95cUxPdVRxTXE0RDNLRXY1NFlCcGFLcFUtbXB2RWR5THl5OGMybGM0UHRkWjJRaE9ZckhtYmw5R3ZhNGxYb2Fjcy1RUmJNR1ZYeGQtYkFhQ0VHc25VbXB4XzB6eE5wUWExRC1GbWFzSEpteXRjbEtlSU1razZtZ3J6dWFfTHVoQzVyc1F3WUdMVVR1a2FDMkxoanJTYUxjalZnYjZwQ1RaSl9VdndkZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Deia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTdrNllsLWR1dU9XdVNZT3VzV0NGS213X3NzSEdYb3pVYWR5WjcwZG1sZUJaNmFlY014SERMZHdDNFVKOV9sMy1LSndGdy01WVMyUzBXQ3p5VVRQbzloUDBPM3N5R3I3Qm53akhSeTBlUkxQOXJ3WjhBQUlIU0RNd0FxUHVhWWE5SUt0em0wd3ZXc0lsZS1LV09WOGN0bEhBckFneNIBqgFBVV95cUxPdVRxTXE0RDNLRXY1NFlCcGFLcFUtbXB2RWR5THl5OGMybGM0UHRkWjJRaE9ZckhtYmw5R3ZhNGxYb2Fjcy1RUmJNR1ZYeGQtYkFhQ0VHc25VbXB4XzB6eE5wUWExRC1GbWFzSEpteXRjbEtlSU1razZtZ3J6dWFfTHVoQzVyc1F3WUdMVVR1a2FDMkxoanJTYUxjalZnYjZwQ1RaSl9VdndkZw?oc=5)
+
+---
+
+### [Aumento de casos de salmonela en Euskadi - Norte Exprés](https://news.google.com/rss/articles/CBMickFVX3lxTE9acE9jUGlvc2FxWlY1MTdBMTdnZWQ3YlF0elJUSTByWUNPUEloaGhncUJCa1VIMDhZMmpWelF5VlA1dk85RzJuR0FlbzFKNUlYSTJJQlBhQmY3T0prWjd4VzJKandDUUsxMmFuZWlVZ1pDUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Norte Exprés](https://news.google.com/rss/articles/CBMickFVX3lxTE9acE9jUGlvc2FxWlY1MTdBMTdnZWQ3YlF0elJUSTByWUNPUEloaGhncUJCa1VIMDhZMmpWelF5VlA1dk85RzJuR0FlbzFKNUlYSTJJQlBhQmY3T0prWjd4VzJKandDUUsxMmFuZWlVZ1pDUQ?oc=5)
+
+---
+
+### [El Departamento de Salud del Gobierno Vasco recuerda a la ciudadanía cómo prevenir la salmonelosis al cocinar con huevo - Gobierno Vasco](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkM0LTJySHh6cTNfT2ZUakc1NG9MNXl1bzRIdUU2TVhxOWNPWUwta25aalA4WERCUE1INVgyUi03d2tJOUFON21kdGZQcU4wQ01xMlN0enkycXNEWjFCX2ZNUk5mRmNSMEFQMFRVWkpJUnBWNm9oYXB6RDI5RkpZanlSUGhxVmlqNGFHMnZaWGd4LXo4eUo2SFlxUWEtSW9OSE1VaFlSMUtKOThwWjF4QkhhREVGa1I1b3l0RGVvT1dCY0tVOTBTQzJWdE1yVVFmYXo2Rl9NRllVVk9pdHFKTWZ3UUVMQUlrSzB2QXcyZGI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Euskadi.eus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkM0LTJySHh6cTNfT2ZUakc1NG9MNXl1bzRIdUU2TVhxOWNPWUwta25aalA4WERCUE1INVgyUi03d2tJOUFON21kdGZQcU4wQ01xMlN0enkycXNEWjFCX2ZNUk5mRmNSMEFQMFRVWkpJUnBWNm9oYXB6RDI5RkpZanlSUGhxVmlqNGFHMnZaWGd4LXo4eUo2SFlxUWEtSW9OSE1VaFlSMUtKOThwWjF4QkhhREVGa1I1b3l0RGVvT1dCY0tVOTBTQzJWdE1yVVFmYXo2Rl9NRllVVk9pdHFKTWZ3UUVMQUlrSzB2QXcyZGI?oc=5)
+
+---
+
+### [Salud refuerza los controles de salmonela en hostelería y da recomendaciones a la ciudadanía tras detectar un repunte de casos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONDJCeHFVRkVOTDlZMkttTUNOTlZNclBuOVhfMFZiZFlUNDktdU5YenVpVllGdGdzSHVHTDhxTnhUay1HRjlMSndEUjBfU282MTlCSkpHZ2JhRmdSenN2MFNlbWtyQ2xINnVJdWQ3Mll6dml4VzNMZEpUUS1TaENzbEpKczFtbWVnWVh6M1QtQVZTYmNPVjJNR0x4eUt6alAtV2RYcjBudFp6U1NGWTA3cG9BV1BIU0s1MWc5OXZyY0k4eC03eEo3dGdCVkMyU2pwc0lQenZWcEszbG0zNFUtbC1fRFhCXzVneklmMExWbW1laDhoWTRkUTMyUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [GipuzkoaGaur](https://news.google.com/rss/articles/CBMi-wFBVV95cUxONDJCeHFVRkVOTDlZMkttTUNOTlZNclBuOVhfMFZiZFlUNDktdU5YenVpVllGdGdzSHVHTDhxTnhUay1HRjlMSndEUjBfU282MTlCSkpHZ2JhRmdSenN2MFNlbWtyQ2xINnVJdWQ3Mll6dml4VzNMZEpUUS1TaENzbEpKczFtbWVnWVh6M1QtQVZTYmNPVjJNR0x4eUt6alAtV2RYcjBudFp6U1NGWTA3cG9BV1BIU0s1MWc5OXZyY0k4eC03eEo3dGdCVkMyU2pwc0lQenZWcEszbG0zNFUtbC1fRFhCXzVneklmMExWbW1laDhoWTRkUTMyUQ?oc=5)
+
+---
 
 ### [¿El alcohol del rompope casero mata la salmonela del huevo crudo? Ben Chapman, experto en inocuidad alimentaria de la Universidad Estatal de Carolina del Norte, explica por qué no basta](https://news.google.com/rss/articles/CBMizwJBVV95cUxQQk1yY2V4STRwQVpxdWdsemJMdmtDMzhPel93VlpERENGeV9jQldtRS1MTGpZNWtmZGRLSjVrY2M2amtqZ2drY2JLejhIdDF3VUdQYVNucGFzRUY0UnBXdXdwNjVLZklQdnRoV25WTnJOXzZ2Z0Zsbkc1U1JDN0h6ZkxNM3BWNVZlNTVyYldtamxycVlINURCNzBxSElGX2o2aEVSbk84anczRTVDcjhEYzJsRDN0bUx4MkFHbEpfN1hveGZHanRWNjh1alR1WUQ3OXZVb1ZCRkN2Unhaa2VEdmhZLVZyVkFuamdJdFE1RXdtNFU0c0cwZW1Fck1TQ1h2d1E5czMtcXJSNXpLOTZ4dzBURHdZU25sSTZGZXNxcXljQjlLdDVPTEg1cGRsZ3hqVEl6aUx6cGpTNmVUM20zcEtjOU1SN0tvamZxVngzTQ?oc=5)
 

@@ -25,12 +25,24 @@
     {
       "url": "/news/acetilcisteína/",
       "title": "Noticias sobre Acetilcisteína",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 8
+      "count": 11
+    }
+  ],
+  "/drugs/aciclovir/": [
+    {
+      "url": "/news/aciclovir/",
+      "title": "Noticias sobre Aciclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Noticias sobre secuelas de la covid (sequela of covid-19)",
+      "count": 1
     }
   ],
   "/drugs/acitretina/": [
@@ -85,12 +97,12 @@
     {
       "url": "/news/amikacina/",
       "title": "Noticias sobre Amikacina",
-      "count": 31
+      "count": 41
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 29
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 39
     },
     {
       "url": "/news/typhoid-fever/",
@@ -126,7 +138,7 @@
     {
       "url": "/news/ampicilina/",
       "title": "Noticias sobre Ampicilina",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -135,7 +147,19 @@
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre rinosinusitis crónica (chronic rhinosinusitis)",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
+      "count": 2
+    }
+  ],
+  "/drugs/aripiprazol/": [
+    {
+      "url": "/news/aripiprazol/",
+      "title": "Noticias sobre Aripiprazol",
+      "count": 1
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)",
       "count": 1
     }
   ],
@@ -430,12 +454,12 @@
     {
       "url": "/news/cilastatín/",
       "title": "Noticias sobre Cilastatín",
-      "count": 38
+      "count": 49
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 29
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 39
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -443,19 +467,19 @@
       "count": 4
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 2
-    },
-    {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre rinosinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
+      "count": 2
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 2
     }
   ],
   "/drugs/cinchocaine/": [
@@ -1001,12 +1025,12 @@
     {
       "url": "/news/ginseng/",
       "title": "Noticias sobre Ginseng",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/glucagon/": [
@@ -1115,27 +1139,27 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 34
+      "count": 45
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 29
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 39
     },
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 2
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "Noticias sobre fiebre tifoidea (typhoid fever)",
       "count": 2
-    },
-    {
-      "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre rinosinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
     }
   ],
   "/drugs/imiquimod/": [
@@ -1658,12 +1682,12 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Noticias sobre Oxytetracycline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre rinosinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
+      "count": 2
     }
   ],
   "/drugs/phenazopyridine/": [
@@ -1823,6 +1847,18 @@
       "count": 4
     }
   ],
+  "/drugs/risperidona/": [
+    {
+      "url": "/news/risperidona/",
+      "title": "Noticias sobre Risperidona",
+      "count": 1
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/rivastigmina/": [
     {
       "url": "/news/rivastigmina/",
@@ -1943,12 +1979,12 @@
     {
       "url": "/news/tetracycline/",
       "title": "Noticias sobre Tetracycline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre rinosinusitis crónica (chronic rhinosinusitis)",
-      "count": 1
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
+      "count": 2
     }
   ],
   "/drugs/thioridazine/": [
@@ -2059,12 +2095,12 @@
     {
       "url": "/news/vancomicina/",
       "title": "Noticias sobre Vancomicina",
-      "count": 31
+      "count": 41
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 29
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 39
     },
     {
       "url": "/news/typhoid-fever/",
