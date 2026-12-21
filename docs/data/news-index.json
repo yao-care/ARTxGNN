@@ -1,32 +1,82 @@
 {
-  "generated": "2026-12-20T23:22:07.938937+00:00",
-  "count": 982,
+  "generated": "2026-12-21T05:16:38.953037+00:00",
+  "count": 995,
   "news": [
     {
-      "id": "f5cf1c2043f5",
-      "title": "El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias",
-      "published": "2026-12-20T22:24:47+00:00",
+      "id": "519e759d49b3",
+      "title": "Cáncer infantil: cuidar la salud mental también forma parte del tratamiento",
+      "published": "2026-12-21T05:02:32+00:00",
       "sources": [
         {
-          "name": "Las Provincias",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5"
+          "name": "www.infocop.es",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdk9pRVVlN1FheVdETktwUDlPOUZ2VDlod2RfN1JJMFdXdmY1TlhBTlRlRUJvckwwOS1fSlJHVVFOOU5GR0xSbm9fak9IMHh6eFRTMk40M3BCMFdETTlLcXZ0Wjd2UU9QUWNBRXE5SHhqWmlaMWZKNERXVGgtcnNtaThrcXNjeUFaUFVwYXY4bGd6M25KQWtBaWVjeWs1RmM?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
+          "name": "cancer",
+          "keyword": "cáncer",
           "related_drugs": [
             {
-              "slug": "fenoterol",
-              "name": "Fenoterol",
-              "url": "/drugs/fenoterol/"
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
             },
             {
-              "slug": "mazindol",
-              "name": "Mazindol",
-              "url": "/drugs/mazindol/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fc339835c44",
+      "title": "Ibuprofeno y naproxeno: cuál tiene mayor efecto, cuánto dura y qué riesgos debes conocer - El Debate",
+      "published": "2026-12-21T03:25:00+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2pwWEVsdWJyaF9mT3ZaeU8wX3Nhek8xa2JlQTZVWWtHOEdBMmhXWTNkd1ZwcUZTRW5IdEtVd3lpeF9ESHZYd0lHNlVvVmRsQmJiV0VZZFFabXFveTJjMEZROWwyODVISTJSbUhzT18xbGdTSTRiaWZBUGJBMXl0bW90TUFnVHR4NG5ObWs4SmxmSmwtN3NETEVZR0M4UFBLWHg5aDlPZW52WXkwV1JCRzQtWWpKRDZrTWtqUDRHUVZoak5Odl9DSlhEVlM5RjV0RDBqQllyeHNseGgwNnVoUEpn0gHnAUFVX3lxTFA2YlpwQkhKMTJUdHIzYVdBdXBsaDZRTFN2ckNzOUtobS1HNFZvLW5tZk1kUkl6X2xHX0ZNczlZSFhBQlpDZjRBdnBXOU5ZbWcxczVxc1ZWek9TLVpWckk3alFSWDJXcmotdkhfcUtzZXZsQjU5aktyV0NMUTFkMEJiUlYyTkFsSk1aM1VJN09wam9pYjZxNXJvbUhIellfOWhoTUJRdmNIakM3WU1JR3Q4bFF3cmVHdG9sMFFVR3c4X2NZazFMZ2VQWm1wSEZQQ2xXNjZUOFhfc1BRcEVwODB3bEd5RjNhVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "naproxeno",
+          "name": "Naproxeno",
+          "slug": "naproxeno",
+          "url": "/drugs/naproxeno/"
+        }
+      ]
+    },
+    {
+      "id": "54fe79598533",
+      "title": "La terapia bimodal, en estudio como nueva estrategia para preservar la vejiga en cáncer vesical",
+      "published": "2026-12-21T00:00:49+00:00",
+      "sources": [
+        {
+          "name": "Farmacosalud",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnZGRE16OXdVaTlPc0hyOVhkd0tCQk1tRnVEN2FMNVctQkN0c2hXQmcxV29RM2Vxb1dNS2JHRmdGUzdqZkRVeC1VZTd0b25NUFpjOU83dUlyNENzWXZ3X0d6b0UtVzBGSjZmenlDUGl2VUNxTHdubUxNWGFJejNRMzZIazJ0czR2cjE3el9EWVZHYmRfZVJMX1ljQTBnWTBfRWJOUUh5UjdiZUtUaVkzeHIxM29Ma29PX0xPVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
             }
           ]
         }
@@ -87,6 +137,1196 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "102ba92d262a",
+      "title": "Danone y ARTIS usan IA para detectar desnutrición en cáncer - El Ecosistema Startup",
+      "published": "2026-12-20T18:21:24+00:00",
+      "sources": [
+        {
+          "name": "El Ecosistema Startup",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmpkSW5WODBUZEJhZ2lOSXlkend0X2FHZU9vR2p0SjU4cGJwMW4yNG9MVF81ckt1OHowTm5CNXZ4Vl9XaERXSUxIX2FwQlh3bHNWUi1iMTNqcmo4SE5qaGZRQk43UHBLbDRUOUVSLUxhU0dLZUY4dVlIcHB2d0dHVGZDcHNyczRQWDFQZy1sRndVaVZG?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9affbfe72c1",
+      "title": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes",
+      "published": "2026-12-20T18:01:10+00:00",
+      "sources": [
+        {
+          "name": "Xataka",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON0FocnowMnZzQmxLZERwV1o0N2FiQThld2VVUnJMTm9pMEdBRW1JcDdXMVAyT2VEZEpodHVDSVVKRm5XQjdMV25oQXpDOEtwUUo0WmlLdEFzaFdxUXZrXzBIeHFyUkY3ZVAzTFZYSmk1UXJJa3hWVUZRdlFaV1FzN0ExRTBZcnR0NllpS3ZaTVpkWndDRURtUURkVk1NMjlpTkRmTHZEcFg2NFRIQ1dDdENPaEZTaVVVR2NDb3ZKTWVZakVKWnBqOXhYenZJa3Z3TGlmdnBzOErSAd4BQVVfeXFMTWNESEkycm9UNjc1dlJ1TkwybS14bDk4ZzdkSEZOaFFDVFZEa3dMem12RU1sV3FINTBVZUszM1JabEJxc0dlZy01SXlNTVJHT21KUDVxaGloMVZETmNxa3FncVBHMWdRTGV2ajhKVmNKWWZPcTllT2lHaXkwcVNYTHRlbTl0R0FYNmdUVTRFcUlvMkpwbE55a1lsQi1mWFJTVEV5SEsyR0xLZ1NpaF9xX1QxYThnakY2dEJRSGcwV19xdVpPbzZUbGRmTVhJOFVSU3FIMDJWbXdDRXZybFhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "487bf97f159a",
+      "title": "Le Muguet - Fashion Week - Desfiles - Mujer - Primavera/Verano 2016 - Buenos Aires - FashionNetwork España",
+      "published": "2026-12-20T03:32:45+00:00",
+      "sources": [
+        {
+          "name": "FashionNetwork España",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNkI2M0s4WjVfaGJfT2pxaEhTV1JvcHdRR1lQT0lWOF9LaFdMcTNUX0lZcllzOWo3dXQyNmtYeDVlREZkRnlEVXg5SHdCNGZZR2tMSHhjTURhY1dQRmlIMU1jVWZoQmRod1VoQzA0NmdfbTZnMmhmTHlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "oral candidiasis",
+          "keyword": "muguet",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d67ca20eabc",
+      "title": "Salteña tiene cáncer y necesita una medicación carísima que no puede comprar - Qué Pasa Salta",
+      "published": "2026-12-19T20:16:26+00:00",
+      "sources": [
+        {
+          "name": "Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmxhaHNnQXNHLWVWS1ZlRUtYYVRqbW5GRlpHRk8yajF3YmpqWTBSS0N1LVNhamc4Q1Q3ME1LVVo4ZHpNTkVPVEM5djF3WmhLRkJ5UUpDeDNpTmJGaWd4YnkzSVBXTGRsYjNDRmUwRXh1cjY5M1lHZkF1S21Qb0hCM3N2Q1FGNHkxWEdhRFVMREpOZjNabzF3RTZtd2NPV2M5ek5RenhfUlFmUVB6M2I3RDZvU0NuajdvZkU0VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6afa62b8671a",
+      "title": "La radioterapia se afianza como herramienta contra el cáncer en Aragón: ha tratado a 4.200 pacientes este año. Un balance que refleja el peso de la innovación y la atención oncológica en la comunidad. #Aragón #Salud #Oncología #Radioterapia",
+      "published": "2026-12-19T17:03:01+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcXJ1Q25tY05yeGlhVDkyX3dyVlRLNFdKdHZBNlRyeWp6MDUzZkhQY1oyOE41RDBpMUZ5cWM3RUFpX3lLRGRrVjNoeXI1UExtYjNJbGNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c69954ab04e9",
+      "title": "FDA aprueba nueva inyección semanal contra la obesidad que combina dos medicamentos - Noticias SIN",
+      "published": "2026-12-19T15:40:31+00:00",
+      "sources": [
+        {
+          "name": "Noticias SIN",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEV6YVhuYnZ0YkJSeGQxUk1raFoxc1BYcDZ6X3VJbTJtYzhvWE1jNDhIQktCREc0LXBfRWpPUVFXbkdWVUFvSDYtWm1RaF9aVlNySGVWY2NYUmtNUnZWbmhkQjlkRFdFUmxtZmg0VkotWmRCTWpoWTRuVExmTEE2YlNMRGFZRl93OGwwQ1lrblhTRHV6cjRaZDNJSTR5ckZfbFBjbzduMGEtaXlMX2FVTW1R0gG6AUFVX3lxTFBUaDF6djVpMDEyS1FkVjhRUHgwS284YzRWZWJNZG9fOVJpOEVkUFpLWEhSSFFtb3NBOUtWUnk3czhiU2xWS3VlMFBlMmMzTWlhTW5GbUN3RkI1N25MaWgyZ3pWSFVjNkIwaFEyRVhsd0ZQbWRnSEZDbkVvelVhdU9zMnpzMWlUNldTa2N4dTJNalM1X2RqNEtZeUJDcW5zLVBwTE5WbVpyZHMycjZkdjFKMG53ZUdsZ1RFQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "52c23a2977d0",
+      "title": "¡Cuidado con el celular! Así afecta el ojo seco a los niños por el uso de pantallas y las señales de alerta - Cadena Politica",
+      "published": "2026-12-19T13:21:04+00:00",
+      "sources": [
+        {
+          "name": "Cadena Politica",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQTdfbE5oNnI4bDJRUXBTVm9MdV9MY3dfd3BvdTdSM0plemVGcVV3aXJvQ2JLSlNsVVdLLUN2ZzhKNXd4NnV5alAtVkVjcFlZeFBPRlRDTFRGSENJZ3o1YmpCSWg1TzNTbURHdVlCZE16Q0pWWHFibGNKSjkydXpfZVl5QlE0SUFLRkpKV2ZZUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "badfb941d876",
+      "title": "La FDA aprobó Glemway para la obesidad: qué mostró el ensayo de 68 semanas - El Argentino Diario",
+      "published": "2026-12-19T12:41:57+00:00",
+      "sources": [
+        {
+          "name": "El Argentino Diario",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHhJTTlyUW5nTkhMdUJ3YTJZajdBSWhxZnVpRHEyNlE3UDZ0aEZQTTdQdWtWaVQtQ0ExN1c4SWdwTWtXMlA2YktHR0tCWmVLT2YzRTZ3YVBPdFlJbzlna3BEMGpYNXB2a1ZhRW45NTJaeGhBQTItT2Z3dVVQTFVfU2x0eUtkeTRvdFpZSG9WZ0VyLVl2THgzWjg3UGpyWDBBbkktZmthY1VWcDd0cWMxZlUtS0hZN2RzbjBBVkdwbmhDSzNLZHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7edb0eec6775",
+      "title": "El nuevo medicamento semanal contra la obesidad que promete bajar hasta un 22,7% del peso - El Liberal",
+      "published": "2026-12-19T12:13:00+00:00",
+      "sources": [
+        {
+          "name": "El Liberal",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b516decc2c09",
+      "title": "Día de la Oncología Radioterápica: Aragón prevé tratar con radioterapia a más de 4.200 personas en este año - Heraldo de Aragón",
+      "published": "2026-12-19T10:54:32+00:00",
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdUJBRmN0Q3RyaHF3LXU4U3hTNWt1R05Lc29BcVJmSjBBYVpwdjZKX2d5X3U4NWdtdi16ZlNSbmRnYV9icUcwWWVMT050ZXFqM2JSZkJ1azJVckxSeFVqbVVMd191SGZ5Um52V2RmNk5kdUt6ZnNDcGVVNWF2V2Z3aWVtVzktQjd0aEFNYTVDdzFsc3plNGY3cVM0T2E5dDBhTjd1azk2WGN4Y3lBR2NZVWdCRTdpNkg1Tlg3UWVvY1VvVEI1X1d6eVdKdGZHOUF1bzhweEdHMEpibTk0eVhTSk1aLTVMRThVenMxMlNKaTRudE5EVlHSAfsBQVVfeXFMUFVqeUxHejJnMVhVQ3ljUHJkVl9sQ1hRdURoZWM2N0xfeDhuTzNSdlJwWVhaV3NSdjZ2VG9pWWppVTlLZk5CbGN5M1V5Q0RLV2xSZHV1a3J2SkhJY1YxSGhVd3Z2ZWpNTm1GUWgxZVR4Nkwzc09HcHRjYjZUSzJIbTZMeHJQMk1BblFhODZGTFB3aWRnV1VvVXAzRENpNUdZbVBfN3BHc256c2tWZENIYmRHRWxrVEtrcllBbjJhbmhoNUxwYzh4TF9vZFJqenV1c21pQ0Y4YUU1c2V3MS1vQUg1cE5hSHFNRDJOQWtTWUJWb0RSV1ZPRk9UUzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncología",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb239cb598c6",
+      "title": "La advertencia de los oncólogos sobre el nuevo test que detecta más de 50 tipos de cáncer - Diario Médico",
+      "published": "2026-12-19T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Médico",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG10OHRxSFpGOW9XR2FOd0l2Z0JtWkFnQ1dSUjNKamk0Q19IdnZ2ajJIZlhuM2hLLWVzNTdWRVpkeUkzbTc3Y3hjWnBLZkZLU1Y2MXNUM2RNLURXRk5Na3pPYXRXZ3gyZVZsREpjc3FKaVdRUVowbVlmbTlPSVN2MnJ2TlNwRDZ6R2xYb0NUeEJXSFl4bEJ5SFJrOFFReWVkMk5GengxMkZablNKTUpYT184aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feca383d6090",
+      "title": "FDA aprueba nueva inyección semanal para tratar la obesidad",
+      "published": "2026-12-19T00:50:09+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTVBWUtIQmxYVkh2WkdmZ21sZ2taLTVjQXpsS1F1bndWRFY5Vld6SmgyUWhWNlVxTnhWY0NTNnBPaHZaRVlGWld0bldmcWNrOVRJSG1NellDZXpOWlZLSUZHVGRENUVvdW5rUVZDb000aTkxamRzUEFnajBLVFhuS1huLXhTd2tCai1NVjJxR0tESkt1Y2JTb0g4dUl6RWM2X0HSAZYBQVVfeXFMTWM1N1FKYloyVkdTVE5SZTFOLWh2SVZXd3BfakdsX0VZQTdJcll4eTlValR6di1LM1l3aUFfcWVWTE9XdjZzSlF3NzRwWWlvT01UUjlYS1NPS2VTVDc5QnE2V2hnYmJOQ0w0SW5nbE5vYzlnd0dnNnFMb0ZEdE4zVlJJRHc1aHY0NllkVVlVOUs5dTdUc0dn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "92fce8c1be56",
+      "title": "Dra en Viedma obtuvo título de especialista en Oncología Clínica. Primera graduada - Más Río Negro – Noticias de la Provincia de Río Negro",
+      "published": "2026-12-18T23:39:21+00:00",
+      "sources": [
+        {
+          "name": "Más Río Negro – Noticias de la Provincia de Río Negro",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDlXeTUzSnJXTG5wNHJCcG5oeTNoUFF3MDhBckhRY1NHdDV0bmtxeXhCY2o3c3lPY2FnVS1fQTVhNGlIRWxkbmtVc2toVlcwTHh5cEpTMm4zcWJwaGd0M1E5X3NDblR2eVpTX1pCVnp4RHdocm5EUFZLalpKaEdaZHR5N0pkQUt3eGNCRTBmR1ZCZUtxcWxCVzI0WndaTkduV0s0Z0dWVnVSdmJmV2xPUmROM1FYNnZyQmkzUGhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncología",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc7c31f5a7e9",
+      "title": "Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal",
+      "published": "2026-12-18T21:42:03+00:00",
+      "sources": [
+        {
+          "name": "El Cuartel del Metal",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ba51ca9bfec",
+      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
+      "published": "2026-12-18T20:51:21+00:00",
+      "sources": [
+        {
+          "name": "Uno Entre Rios",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0587734ac45",
+      "title": "Congreso binacional Brasil–Uruguay sobre innovación y teragnosis en oncología - Sindicato Médico del Uruguay (SMU)",
+      "published": "2026-12-18T19:36:12+00:00",
+      "sources": [
+        {
+          "name": "Sindicato Médico del Uruguay (SMU)",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTF0Q0U1ZmVNRzRScWxNMUVBVEJ6M3RkSkNSR2NEMExSZGhUb0ViSkM4TGNtMjQ5NlRlWFhyRTRCemN0bGdmM0dtXzVLeklHS2tSUEpKUmE2Y3BJeXJfYXAweXIyU1I4Y0RBU2tRSXpXbmtSbEZGSFI4bkM3SjZ2bFQ2Vkhic0U0TEI3bWJfMERMTTg2cTg0bUxWdmwwdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncología",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6778ff2c34b",
+      "title": "Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía - Antena 3 Noticias",
+      "published": "2026-12-18T18:57:54+00:00",
+      "sources": [
+        {
+          "name": "Antena 3 Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOTBkUmdzYkYyMHdHNlNENVl6ZlV0b1ZGLWViczRjLUxBZG1XOW1FVUdobFJBZVllampad1NQbFhzVlpzQ1pISGtYZWFZd0NUQS0waHdLUHVFbTZ3UXJsMERvVVhUeDl6MjN6bnhJd1BJalVwbEdnd2NlLVlub2ZmX1ZvWE9yek1DdHpNTWF1dWVuNXZBUkhySm1yM1cwbkx0eTdwcTExdW11eU03LTgzVEtDcGdscVM4OTBfS29SdnRBVmdiX1dfeWJkalBNLXFSSjh3d1FjTVNYNjFUeUQ3enBKY0t2Y3dVdFNNS9IB7AFBVV95cUxPMmVOR1dYSVBHeTNDY01pSlhpSGNtei1ybEZ2SzBpckRMRkVOVnUzaHBmMjc4ZGwyU2swSXNqeWdXemIxMEx4YTdWSDZSR2NxMGtGSW5jdV8wb3Mwb09Gc2NGSzlGV2NvRS1ncmR5QmVlTVpYZXRlYVczaHRuMnFHYVFWYVY1dkFIdFV1d1NISFp4blJWcTdwbHhlM1pDTFRpZHdMUG1QalhTclRQcGRZdk5QMkVzUkJKdXZqVkEzZU9EZXhkQkR3VzM1SnowdExsenhfQ282dzh4TlhmWDRONXQ2NGMwUXZ5bV9yXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12284300f3c2",
+      "title": "Hospital Carlos van Buren y UV actualizaron en diagnóstico precoz de cáncer a personal de Atención Primaria de Salud - Universidad de Valparaíso",
+      "published": "2026-12-18T18:51:27+00:00",
+      "sources": [
+        {
+          "name": "Universidad de Valparaíso",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaTMwN2JOdzZ0cHN5WlFpaWVleER5Mlh2Z2R5TDJ0aGo3OENWRDNPcnJvck41aVprTXgzVjFFcHF3MjZhSzhIUE9SWlh1V1BsRWpQRGpJVENCOENQNDRvakczV1VzRkpzVnJkUUNaVWdFRWRpZU5ZVUN6OFZDMWY3VUYxbzRWLXJmUk9qVXYyZEVVMkFYSk9sT1pvS1Y1U0dRYS1VVUFxZmpraTQtaFBoZmg3RXRSMjFJeU1RN01vWTRjSWM4UlJuRGhtZDVvZ1QyeUVhaV9RTkIzUEYyc2xrNTl2UlhWVk0zbm9VTzlxTUo3OG9wempEeHlCUWJNaUtJM0JZbXA2alg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9fd1007307d",
+      "title": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy",
+      "published": "2026-12-18T18:50:35+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69416f945c2c",
+      "title": "La FDA avala nueva inyección contra la obesidad con doble acción sobre el apetito - La Tribuna (México)",
+      "published": "2026-12-18T18:44:08+00:00",
+      "sources": [
+        {
+          "name": "La Tribuna (México)",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQnM3QlVnNDEwU2s0OHpWQVFQbVd0U3N6ODE5VWQ2MmM5Z2ZrYjYzNzM5VU9pMXJtZldMb0V1Z0gzTnEtc2FXcHkzaDZ5em5sc1d3WDhyX2NLVlRoWXBSbTMzTHdPc2M3azF3VTdzV1QtTWlxQ2IzTm9BMFkxc1Qya3M4ekRZM3BBQnNxYmdONTE0QTFody1XR2lVV3BVQVQyMVJTYnNMeWdBWEFseFVrbWpFcEV0RmxaR29QS09lNFpDdF9OQjhzeWJhREtldHpTZWVQNlNjSHNXMHp5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bfbb2b23a70b",
+      "title": "FDA aprueba Glemway: adultos con obesidad pierden hasta 22.7% de peso en 68 semanas - Columna Digital",
+      "published": "2026-12-18T18:00:40+00:00",
+      "sources": [
+        {
+          "name": "Columna Digital",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGVrTEd5S1pranE4R2N0SjB0dDJLSGhCR2kxVmxQelVIRXBGd0VKNmFKZzJYMFdOaTRlSnlmODFOVnJuZmlHTG1pTlhNSHptb3NBSElmbXVBaWVuMFAyVzF4Qno4YThsRXAycXdMN0dnd0g3dGZUOGZyTTU1eEx6OXBXTXQxMjUxTmhZYW1ERUJkbzNueTJKNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "90707d8006c3",
+      "title": "Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras - Diario La Tribuna",
+      "published": "2026-12-18T17:15:28+00:00",
+      "sources": [
+        {
+          "name": "Diario La Tribuna",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWNCV2QyLU5DY3F2RS1XZDhjTG4xSHhjUGVkMTJFWWoyZlQ2VVR4MmFJQWVoYWg1SWdxRDRHamE5Z25DV3RtalUwZm9FODNRbUpmOEpZUUJIOHpjS1R3VjlsbGhDQ0F4ZTI3WGRhaWxLcFZsd1E3bEplaWczTHMyMFo0b2FiLWtpNUw2TnpRLW9XbzNvWkItbENVczBLX21yZ3RfNkNHaHZTbjdNS2lucmVja0lnM080Z0tScWpXNjdBamZPQnBrUDA3TkFSaWFfNVV3UkFvcjdNYURLdWc4dmo4LTVPYnRxSHctbnRrczF1U2pV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8add90e7eaa",
+      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
+      "published": "2026-12-18T14:46:07+00:00",
+      "sources": [
+        {
+          "name": "Primera Edición",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "242560802b5c",
+      "title": "Estiman que los medicamentos para la obesidad superarán los 100 mil millones de dólares en ventas en 2027 - Radio Mitre",
+      "published": "2026-12-18T12:22:42+00:00",
+      "sources": [
+        {
+          "name": "Radio Mitre",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVNTVkZ3WjY3eG0tSFlOa21oemcxZ19MbHJaVjhGSk5jdEw2ZlVjNE1ERHI3UU53UlFPVlI5YU1RQjRuRnNlNTFSeE1KOFlrT2k1QnduSUdha0xkZ2ZCTmJNR1U3Z2tseWg0SDdhaEV4Mndnekpmc1Z6UEMwWktTcUFFeHZOc21XN3owRERpNkYzRWxqejNaWE9PUVNzTXUzOGtocGRUUFBtcjU5RVE0VmNqbUg3TmtDVXplTFlwM2ltWEx6SGI2SjJjMHBXNGwySnZDT2I0bnBZRDd0ckk0ZXFhQnpIZFNZLTBWdkNXZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "30691da44437",
+      "title": "Neurosis nuestra de cada día / ¿Estás cansado o estás quemado? - El Sol de México",
+      "published": "2026-12-18T11:10:55+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "226b5272c648",
+      "title": "Sanidad investiga una web que estaría prescribiendo fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS",
+      "published": "2026-12-18T09:35:56+00:00",
+      "sources": [
+        {
+          "name": "EL PAÍS",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e52481547826",
+      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
+      "published": "2026-12-18T09:15:19+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38938abe4f70",
+      "title": "Unión Europea registró 40 mil casos de cáncer ocupacional - Prensa Latina",
+      "published": "2026-12-18T07:16:00+00:00",
+      "sources": [
+        {
+          "name": "Prensa Latina",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2U5UzV6VHExb3JmSm1feFd4RkNULWc3aXNFclNuT21kYTgzZDBqU3VHQ1Y4TUpaVHduaUVtWnJCZHlnaEZYYVltRjl1b3R0bUstOHlyWHJNaEJGU2EyeHpYeXQ3cFdMVU0xdVdtbHRxbm00aG9qNEFTSFdySlNHbU9LekhicGlpWnFud2ZOTW1aTGdjMGxxNzl2T3ExQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90fc1a75c63f",
+      "title": "Cáncer de sangre: Reconocer las anomalías y prevenirlo a través del estilo de vida.",
+      "published": "2026-12-18T06:35:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMThXeG5fcW56UDVzYThkNDJLSnBodEZ4aWhwaVpkeHl4SEhfaFNTeUhweFhtTXZhZDQtdkh3QzZJRjVOX0lKRUtucXZmd1ZRZ1F0ZUZ0Y2tiZk5HbE9FcGlwWWRBYW45Yzhad0gzNm92T0thQjRwTlVCVmFyajJUeThsSWNYZElsN2ZWUERjWHFMc2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3ac9caaf756",
+      "title": "FDA aprueba Glemway, medicamento inyectable contra la obesidad que combina dos principios activos",
+      "published": "2026-12-18T05:38:00+00:00",
+      "sources": [
+        {
+          "name": "Telemundo",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "888697348585",
+      "title": "Eficacia del ácido hialurónico sin conservantes en el síndrome de ojo seco",
+      "published": "2026-12-18T03:04:45+00:00",
+      "sources": [
+        {
+          "name": "SAVALnet",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3RTWk9hMGtTbVB0MWdYbDF2amRUOFZFeTR6R3NsOGxGRmxxc2N1bmhRVXJaa1NwV0NLbkxhVlRhd1lYejl0eS15THF4bVRaS2tCRElXSldZZlhCU2NodDlpd3NiT0h0QkZFZXg1dDVrOV96NFRjRENWX0M0V3MwOFJFV2lydFNDaDhmcUpXQ2FCZjVMb256UDI2TEhELTR1YXdkTElGVXlkM2NsMldLWGdUQkx3R1ZNNU1uOHJmTzNneVRWM3BaaG9HNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e3e933a15d6",
+      "title": "ATROP3LL4N a un adulto mayor a la altura de Ojo Seco y lo dejan abandonado en la carretera - Azteca Bajío",
+      "published": "2026-12-17T23:19:18+00:00",
+      "sources": [
+        {
+          "name": "Azteca Bajío",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmROa1B6RS02UTUxZFc5WXBQV3U5TDZ1dmk0RzVLZmJvZ3ZoZXc5VkJjb1hxQlduUzlWRHJfZHg0ZTRBSnUzbjBrMld6c1FVYjJiMkNqaW9samkzTGJWVHk5ck01N013WG5yX3VmOVhGMjFMM1J2NTFrUmdLWF82SEg0ZEV3UHgxU1laUWNVR0Z1V2VpOHNaVlA1Y1ptc3V2b0k3VVF5U3RVV3dqWm9DNDNXYmRhQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0aab6ff202ae",
+      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
+      "published": "2026-12-17T21:45:00+00:00",
+      "sources": [
+        {
+          "name": "Radio Rafaela",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b00c3bc1fdd",
+      "title": "Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista - Columna Digital",
+      "published": "2026-12-17T16:40:08+00:00",
+      "sources": [
+        {
+          "name": "Columna Digital",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a57ec6d78d9",
+      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
+      "published": "2026-12-17T11:04:35+00:00",
+      "sources": [
+        {
+          "name": "Diario El Día de La Plata",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8cca7cea6a9",
+      "title": "Datos histológicos abiertos permiten predecir mediante IA el estado de receptores en cáncer de mama - Lab Medica en Español",
+      "published": "2026-12-17T01:54:19+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeDJMSy03aGdBb0pvWDFJZVVfeU5faXRqY3F1Z3VDdGIweldFLU40Z1NlMko2b1NRRVdBRTlDS3FJZlBta0VWY3RZV040ZGw2OVIyQXhQTUpHc3NEQ3dQemF2OHBQNDdYclpiS3l6dnRhWWhpOXpaMjJ6UkxwWmJWREhxTDhMMHhpcWRWLUtHdjJ0QmRKNnNnZ0U4Tmx3WE0xeElnOUgtLVdVWHZfRUtMTHN1RjVQWnNEaFMzZkhHLUpPWDRJdTZCMjRacDRUaWk4SVhId1hrdFNkWV9Rb0lZWmthSG1LNzhsakU2a0RtZ9IB-AFBVV95cUxQOHFNS0RRdU8tdklXZVREd2JYVUlMVUlaQWx3MkM1ckhUQU10ZDBMczQ3NktwRzVXT21Qd09zQXBabzNsLVYtdlYxdENTaTdFaEZTRTZpUm0tTmp5QUdnZmdhSl9QdkRwT1Vhem5vcjQtVTU0dE5ES0tjWGEtbXpQdVRibmRCS01ILVpjVTZ5ZWtoRXNLQm9VYVA0bFl5U3FSVVlxT0JjVkk1Y2NVelJ3bkpoQUlyQ2dOaW95RGxZV1hyc0Z2S1NMQ0IxQUszbXZmZy1pbWFzMWhtLVZETG1KbzF1aU5XVERhVkpPVEpEY3BEVi1wdGZxRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2546bd847f95",
+      "title": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español",
+      "published": "2026-12-16T06:13:56+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "cáncer de vulva",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            },
+            {
+              "slug": "natamycin",
+              "name": "Natamycin",
+              "url": "/drugs/natamycin/"
+            },
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccf993b9d828",
+      "title": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos?",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "INFOMED",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkpVTmVET3pyRmpXS2ZqNzBab2loN18wZS1QMHFLak1WLWIzak55NDJTQ1pHcFNhLUY0TEJwQVhmM21ZRmw4alpPbHd6bmJ5dDRjbjlRVHE3TUVybVBmZE5DSHpvUkkwLWptc2dSVXNqb3hSSUdORndzalZTQnd0MldJc0NDS3VLTjgzMTViNm1kTXRUcTBhMTJ1Uk1kWUViYW4tQTBzSG9Yb1RkWFd2aEhuS3oyckxWLVpoZHZDb3lOMGhtNGVJQlBCUE1aU2h4Snc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f155fecaf5a",
+      "title": "Ladrones dejaron casi “pelada” una barbería de Villa Krause - Tiempo de San Juan",
+      "published": "2026-12-14T23:59:00+00:00",
+      "sources": [
+        {
+          "name": "Tiempo de San Juan",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWR6WEZKbk9ic1VyeVFMYUU5MXV5dE42WVRqWmI5NVlHSWplcTJHdkNQS2wwWWJQX3JmU0RpNEdqOWxtenZkclJQR09XMXA3T1I2QURhX0prNEstWHNicTVKclZUUS1WdHpFdkVhdzIwczdOUGdpYUhwcEVFSkM5S0h3a3RrbU1ERlNRbE1vX2owYmRwMF9WTTlhV0hnMFM4QTl1T2Vnazc4ckM4eWhzeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "pelada",
+          "related_drugs": [
+            {
+              "slug": "flumethasone",
+              "name": "Flumethasone",
+              "url": "/drugs/flumethasone/"
+            },
+            {
+              "slug": "hidrocortisona",
+              "name": "Hidrocortisona",
+              "url": "/drugs/hidrocortisona/"
+            },
+            {
+              "slug": "prednisolona",
+              "name": "Prednisolona",
+              "url": "/drugs/prednisolona/"
+            },
+            {
+              "slug": "prednisona",
+              "name": "Prednisona",
+              "url": "/drugs/prednisona/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "563b9e43d277",
+      "title": "El particular festejo copero de Poblete y Vargas: Emularon la \"pelada\" de Díaz",
+      "published": "2026-12-14T13:58:00+00:00",
+      "sources": [
+        {
+          "name": "Cooperativa",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVS1zVVVVbUxRQVdIUm1yb09JdDhKVDBWdXFVbTdLaHhDLW9CaUhsY1RaLVl0TlR6TWwwX1lyODM5bGhjTVgzN1NfMlVsUERJeHdjRHd6MEtfMGo5ZEllOVJONFZTcXJORlFERzdqNEc1VVRvbnRDa2xRclhBdFB3dVUtZ1dyaW5kcW50ZFp6V3FkbzFiSUN3MVpLcjhkRzhiZWRWSThERzJIYjhhZ3dtQVVtR0tSUzNkU0lqRU9qek1QalR4OEtEQV9GVFgxQW9IV0RheVNFcWVMbVdneDJ5YVBzVWY4ektTSS05c2JIanNqT2NLOHfSAYwBQVVfeXFMT3RPQkVQcC1jWUpBS1ROWFJ1ZlFJZDdBZWRJRENZYzBJQWtSOHE3UzJNX3Jid1Y0Zk04dTBBY3BsVnpTVWMwcy1oVC1WQjBGX2NiUkdUdE9MWGdzVnh2emZNWFFCQXU2R2tDLXRmRVFtSDV1T2RXYVY4TW9fTjV2cTZOT0RtN1hTaVVPbnE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "pelada",
+          "related_drugs": [
+            {
+              "slug": "flumethasone",
+              "name": "Flumethasone",
+              "url": "/drugs/flumethasone/"
+            },
+            {
+              "slug": "hidrocortisona",
+              "name": "Hidrocortisona",
+              "url": "/drugs/hidrocortisona/"
+            },
+            {
+              "slug": "prednisolona",
+              "name": "Prednisolona",
+              "url": "/drugs/prednisolona/"
+            },
+            {
+              "slug": "prednisona",
+              "name": "Prednisona",
+              "url": "/drugs/prednisona/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5cf1c2043f5",
+      "title": "El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias",
+      "published": "2026-12-20T22:24:47+00:00",
+      "sources": [
+        {
+          "name": "Las Provincias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "mazindol",
+              "name": "Mazindol",
+              "url": "/drugs/mazindol/"
             }
           ]
         }
@@ -793,25 +2033,6 @@
       ]
     },
     {
-      "id": "7edb0eec6775",
-      "title": "El nuevo medicamento semanal contra la obesidad que promete bajar hasta un 22,7% del peso - El Liberal",
-      "published": "2026-12-19T12:13:00+00:00",
-      "sources": [
-        {
-          "name": "El Liberal",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "cc8b77454331",
       "title": "Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora",
       "published": "2026-12-19T06:00:00+00:00",
@@ -1172,25 +2393,6 @@
       ]
     },
     {
-      "id": "242560802b5c",
-      "title": "Estiman que los medicamentos para la obesidad superarán los 100 mil millones de dólares en ventas en 2027 - Radio Mitre",
-      "published": "2026-12-18T12:22:42+00:00",
-      "sources": [
-        {
-          "name": "Radio Mitre",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVNTVkZ3WjY3eG0tSFlOa21oemcxZ19MbHJaVjhGSk5jdEw2ZlVjNE1ERHI3UU53UlFPVlI5YU1RQjRuRnNlNTFSeE1KOFlrT2k1QnduSUdha0xkZ2ZCTmJNR1U3Z2tseWg0SDdhaEV4Mndnekpmc1Z6UEMwWktTcUFFeHZOc21XN3owRERpNkYzRWxqejNaWE9PUVNzTXUzOGtocGRUUFBtcjU5RVE0VmNqbUg3TmtDVXplTFlwM2ltWEx6SGI2SjJjMHBXNGwySnZDT2I0bnBZRDd0ckk0ZXFhQnpIZFNZLTBWdkNXZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "8975f55da3a7",
       "title": "Una prenda inteligente mide síntomas de TDAH en niños a partir de su movimiento diario",
       "published": "2026-12-18T10:00:00+00:00",
@@ -1266,25 +2468,6 @@
       ]
     },
     {
-      "id": "226b5272c648",
-      "title": "Sanidad investiga una web que estaría prescribiendo fármacos contra la obesidad a personas que no los tienen indicados - EL PAÍS",
-      "published": "2026-12-18T09:35:56+00:00",
-      "sources": [
-        {
-          "name": "EL PAÍS",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhVLVI3R2FSYWlyc3NFRVdpNV9LNHc3c3IydExpeC1iTURxZU5lM1FrVkpsei1hSEJBWS1JVlNnZl9SUXJINUVTcTZvbjhSbEY0bFA4N2g1cnVCb3RwMW5NcURnMnpSLUdtWU5SbFBKWnFZeW42MWZPSGF0TUVPbDJLZWF3dnQzZ2lZUUphbnhnRUVrVERXNXN3QjBHOTNyWDg1eDB0aDA3YV9KczhyY01SQVNmYlozbTYwM0VwckFUMWJweDgwRjJkUUNqbzhKckpBMXoweHc3TUtHVzBOanBSRnHSAfgBQVVfeXFMUC1IcnVNRm5xNmlDV2pSc0J0d0pwd3lvODBYT0Y0bDRXcjVMY0luNHFzTFBVMXZjMkFkYWJrVHVZZWZwM1o3RXB1UDFha1Boa3k5RUMwRWNMa2FLWF8tN2JnQXp1TUlhdEc0Vzh3WURyMjNPOXhhWDJKall4RUkydF81NWY0Z0dFSlJTYUM2N2xuNUNiMjI3MWR3QUVibHlJOEVTTUF5NmtXeTNQakJsdTU3WE1ZZ2VjOXgwWWpxYkZQNE91WFdpd3hNQzFYZTBmS3gtX3oyaHJiN2dNSUZheHRFMFJXalhMaWVHRFlORU10RTV1Q2tLdzE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "fd63fe816098",
       "title": "Copa del Rey draw today: schedule, pots and possible rivals for Madrid and Barça",
       "published": "2026-12-18T09:32:38+00:00",
@@ -1309,53 +2492,6 @@
               "slug": "mazindol",
               "name": "Mazindol",
               "url": "/drugs/mazindol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e52481547826",
-      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
-      "published": "2026-12-18T09:15:19+00:00",
-      "sources": [
-        {
-          "name": "iSanidad",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -1433,25 +2569,6 @@
               "url": "/drugs/thioridazine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f3ac9caaf756",
-      "title": "FDA aprueba Glemway, medicamento inyectable contra la obesidad que combina dos principios activos",
-      "published": "2026-12-18T05:38:00+00:00",
-      "sources": [
-        {
-          "name": "Telemundo",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlMOXFOR0tuSGwzVk42QW1wcUsxeXRUdll3bXJhZjF0OE5WZWlmSTNSVGxoSUtsdWlpbExOcWNYLTNwejhFcHRiMzdlOXB5Ny1Tb040TVV1eUtHUXFlcVdPWXF3SV91VDY5T2VjaXU2NHV0YWt4dEMwcjc3eVEwOXpONjJqSk5nZ01CN0o3d3FaQ1B1bU5md2hVWEgydEl3eVllWkdxd1JraVpySjVaYUtEdW9HWVgwckNaMW0zSlBYYlQyT0JqTVJCVkxHV2tPRklDQi1TWUJ2YWRBa0dpUXZTQzdhYnQ2VXVxbG1LQnVDZllLS1dsQ2FB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
         }
       ]
     },
@@ -1631,51 +2748,6 @@
       ]
     },
     {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f18ab1d221ce",
       "title": "La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR",
       "published": "2026-12-15T11:55:00+00:00",
@@ -1795,66 +2867,6 @@
       ]
     },
     {
-      "id": "102ba92d262a",
-      "title": "Danone y ARTIS usan IA para detectar desnutrición en cáncer - El Ecosistema Startup",
-      "published": "2026-12-20T18:21:24+00:00",
-      "sources": [
-        {
-          "name": "El Ecosistema Startup",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmpkSW5WODBUZEJhZ2lOSXlkend0X2FHZU9vR2p0SjU4cGJwMW4yNG9MVF81ckt1OHowTm5CNXZ4Vl9XaERXSUxIX2FwQlh3bHNWUi1iMTNqcmo4SE5qaGZRQk43UHBLbDRUOUVSLUxhU0dLZUY4dVlIcHB2d0dHVGZDcHNyczRQWDFQZy1sRndVaVZG?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a9affbfe72c1",
-      "title": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes",
-      "published": "2026-12-20T18:01:10+00:00",
-      "sources": [
-        {
-          "name": "Xataka",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON0FocnowMnZzQmxLZERwV1o0N2FiQThld2VVUnJMTm9pMEdBRW1JcDdXMVAyT2VEZEpodHVDSVVKRm5XQjdMV25oQXpDOEtwUUo0WmlLdEFzaFdxUXZrXzBIeHFyUkY3ZVAzTFZYSmk1UXJJa3hWVUZRdlFaV1FzN0ExRTBZcnR0NllpS3ZaTVpkWndDRURtUURkVk1NMjlpTkRmTHZEcFg2NFRIQ1dDdENPaEZTaVVVR2NDb3ZKTWVZakVKWnBqOXhYenZJa3Z3TGlmdnBzOErSAd4BQVVfeXFMTWNESEkycm9UNjc1dlJ1TkwybS14bDk4ZzdkSEZOaFFDVFZEa3dMem12RU1sV3FINTBVZUszM1JabEJxc0dlZy01SXlNTVJHT21KUDVxaGloMVZETmNxa3FncVBHMWdRTGV2ajhKVmNKWWZPcTllT2lHaXkwcVNYTHRlbTl0R0FYNmdUVTRFcUlvMkpwbE55a1lsQi1mWFJTVEV5SEsyR0xLZ1NpaF9xX1QxYThnakY2dEJRSGcwV19xdVpPbzZUbGRmTVhJOFVSU3FIMDJWbXdDRXZybFhn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5f0e2119ffe5",
       "title": "Más de mil pacientes con cáncer están en riesgo por falta de medicamentos y servicios de radioterapia - Proceso Digital",
       "published": "2026-12-20T17:47:33+00:00",
@@ -1879,91 +2891,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9d67ca20eabc",
-      "title": "Salteña tiene cáncer y necesita una medicación carísima que no puede comprar - Qué Pasa Salta",
-      "published": "2026-12-19T20:16:26+00:00",
-      "sources": [
-        {
-          "name": "Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmxhaHNnQXNHLWVWS1ZlRUtYYVRqbW5GRlpHRk8yajF3YmpqWTBSS0N1LVNhamc4Q1Q3ME1LVVo4ZHpNTkVPVEM5djF3WmhLRkJ5UUpDeDNpTmJGaWd4YnkzSVBXTGRsYjNDRmUwRXh1cjY5M1lHZkF1S21Qb0hCM3N2Q1FGNHkxWEdhRFVMREpOZjNabzF3RTZtd2NPV2M5ek5RenhfUlFmUVB6M2I3RDZvU0NuajdvZkU0VQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6afa62b8671a",
-      "title": "La radioterapia se afianza como herramienta contra el cáncer en Aragón: ha tratado a 4.200 pacientes este año. Un balance que refleja el peso de la innovación y la atención oncológica en la comunidad. #Aragón #Salud #Oncología #Radioterapia",
-      "published": "2026-12-19T17:03:01+00:00",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcXJ1Q25tY05yeGlhVDkyX3dyVlRLNFdKdHZBNlRyeWp6MDUzZkhQY1oyOE41RDBpMUZ5cWM3RUFpX3lLRGRrVjNoeXI1UExtYjNJbGNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "52c23a2977d0",
-      "title": "¡Cuidado con el celular! Así afecta el ojo seco a los niños por el uso de pantallas y las señales de alerta - Cadena Politica",
-      "published": "2026-12-19T13:21:04+00:00",
-      "sources": [
-        {
-          "name": "Cadena Politica",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQTdfbE5oNnI4bDJRUXBTVm9MdV9MY3dfd3BvdTdSM0plemVGcVV3aXJvQ2JLSlNsVVdLLUN2ZzhKNXd4NnV5alAtVkVjcFlZeFBPRlRDTFRGSENJZ3o1YmpCSWg1TzNTbURHdVlCZE16Q0pWWHFibGNKSjkydXpfZVl5QlE0SUFLRkpKV2ZZUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
             }
           ]
         }
@@ -2015,121 +2942,6 @@
       ]
     },
     {
-      "id": "b516decc2c09",
-      "title": "Día de la Oncología Radioterápica: Aragón prevé tratar con radioterapia a más de 4.200 personas en este año - Heraldo de Aragón",
-      "published": "2026-12-19T10:54:32+00:00",
-      "sources": [
-        {
-          "name": "Heraldo de Aragón",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdUJBRmN0Q3RyaHF3LXU4U3hTNWt1R05Lc29BcVJmSjBBYVpwdjZKX2d5X3U4NWdtdi16ZlNSbmRnYV9icUcwWWVMT050ZXFqM2JSZkJ1azJVckxSeFVqbVVMd191SGZ5Um52V2RmNk5kdUt6ZnNDcGVVNWF2V2Z3aWVtVzktQjd0aEFNYTVDdzFsc3plNGY3cVM0T2E5dDBhTjd1azk2WGN4Y3lBR2NZVWdCRTdpNkg1Tlg3UWVvY1VvVEI1X1d6eVdKdGZHOUF1bzhweEdHMEpibTk0eVhTSk1aLTVMRThVenMxMlNKaTRudE5EVlHSAfsBQVVfeXFMUFVqeUxHejJnMVhVQ3ljUHJkVl9sQ1hRdURoZWM2N0xfeDhuTzNSdlJwWVhaV3NSdjZ2VG9pWWppVTlLZk5CbGN5M1V5Q0RLV2xSZHV1a3J2SkhJY1YxSGhVd3Z2ZWpNTm1GUWgxZVR4Nkwzc09HcHRjYjZUSzJIbTZMeHJQMk1BblFhODZGTFB3aWRnV1VvVXAzRENpNUdZbVBfN3BHc256c2tWZENIYmRHRWxrVEtrcllBbjJhbmhoNUxwYzh4TF9vZFJqenV1c21pQ0Y4YUU1c2V3MS1vQUg1cE5hSHFNRDJOQWtTWUJWb0RSV1ZPRk9UUzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncología",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "92fce8c1be56",
-      "title": "Dra en Viedma obtuvo título de especialista en Oncología Clínica. Primera graduada - Más Río Negro – Noticias de la Provincia de Río Negro",
-      "published": "2026-12-18T23:39:21+00:00",
-      "sources": [
-        {
-          "name": "Más Río Negro – Noticias de la Provincia de Río Negro",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDlXeTUzSnJXTG5wNHJCcG5oeTNoUFF3MDhBckhRY1NHdDV0bmtxeXhCY2o3c3lPY2FnVS1fQTVhNGlIRWxkbmtVc2toVlcwTHh5cEpTMm4zcWJwaGd0M1E5X3NDblR2eVpTX1pCVnp4RHdocm5EUFZLalpKaEdaZHR5N0pkQUt3eGNCRTBmR1ZCZUtxcWxCVzI0WndaTkduV0s0Z0dWVnVSdmJmV2xPUmROM1FYNnZyQmkzUGhB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncología",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bc7c31f5a7e9",
-      "title": "Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal",
-      "published": "2026-12-18T21:42:03+00:00",
-      "sources": [
-        {
-          "name": "El Cuartel del Metal",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis",
-          "related_drugs": [
-            {
-              "slug": "agomelatina",
-              "name": "Agomelatina",
-              "url": "/drugs/agomelatina/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1ba51ca9bfec",
-      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
-      "published": "2026-12-18T20:51:21+00:00",
-      "sources": [
-        {
-          "name": "Uno Entre Rios",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4232b5a2e7b2",
       "title": "El presidente de oncología de Corcept Therapeutics vende acciones por 507.000 dólares - Investing.com España",
       "published": "2026-12-18T20:47:00+00:00",
@@ -2144,126 +2956,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "oncología",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d0587734ac45",
-      "title": "Congreso binacional Brasil–Uruguay sobre innovación y teragnosis en oncología - Sindicato Médico del Uruguay (SMU)",
-      "published": "2026-12-18T19:36:12+00:00",
-      "sources": [
-        {
-          "name": "Sindicato Médico del Uruguay (SMU)",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTF0Q0U1ZmVNRzRScWxNMUVBVEJ6M3RkSkNSR2NEMExSZGhUb0ViSkM4TGNtMjQ5NlRlWFhyRTRCemN0bGdmM0dtXzVLeklHS2tSUEpKUmE2Y3BJeXJfYXAweXIyU1I4Y0RBU2tRSXpXbmtSbEZGSFI4bkM3SjZ2bFQ2Vkhic0U0TEI3bWJfMERMTTg2cTg0bUxWdmwwdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncología",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "12284300f3c2",
-      "title": "Hospital Carlos van Buren y UV actualizaron en diagnóstico precoz de cáncer a personal de Atención Primaria de Salud - Universidad de Valparaíso",
-      "published": "2026-12-18T18:51:27+00:00",
-      "sources": [
-        {
-          "name": "Universidad de Valparaíso",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaTMwN2JOdzZ0cHN5WlFpaWVleER5Mlh2Z2R5TDJ0aGo3OENWRDNPcnJvck41aVprTXgzVjFFcHF3MjZhSzhIUE9SWlh1V1BsRWpQRGpJVENCOENQNDRvakczV1VzRkpzVnJkUUNaVWdFRWRpZU5ZVUN6OFZDMWY3VUYxbzRWLXJmUk9qVXYyZEVVMkFYSk9sT1pvS1Y1U0dRYS1VVUFxZmpraTQtaFBoZmg3RXRSMjFJeU1RN01vWTRjSWM4UlJuRGhtZDVvZ1QyeUVhaV9RTkIzUEYyc2xrNTl2UlhWVk0zbm9VTzlxTUo3OG9wempEeHlCUWJNaUtJM0JZbXA2alg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f9fd1007307d",
-      "title": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy",
-      "published": "2026-12-18T18:50:35+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis",
-          "related_drugs": [
-            {
-              "slug": "agomelatina",
-              "name": "Agomelatina",
-              "url": "/drugs/agomelatina/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "90707d8006c3",
-      "title": "Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras - Diario La Tribuna",
-      "published": "2026-12-18T17:15:28+00:00",
-      "sources": [
-        {
-          "name": "Diario La Tribuna",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWNCV2QyLU5DY3F2RS1XZDhjTG4xSHhjUGVkMTJFWWoyZlQ2VVR4MmFJQWVoYWg1SWdxRDRHamE5Z25DV3RtalUwZm9FODNRbUpmOEpZUUJIOHpjS1R3VjlsbGhDQ0F4ZTI3WGRhaWxLcFZsd1E3bEplaWczTHMyMFo0b2FiLWtpNUw2TnpRLW9XbzNvWkItbENVczBLX21yZ3RfNkNHaHZTbjdNS2lucmVja0lnM080Z0tScWpXNjdBamZPQnBrUDA3TkFSaWFfNVV3UkFvcjdNYURLdWc4dmo4LTVPYnRxSHctbnRrczF1U2pV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
           "related_drugs": [
             {
               "slug": "carbamazepina",
@@ -2304,266 +2996,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f8add90e7eaa",
-      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
-      "published": "2026-12-18T14:46:07+00:00",
-      "sources": [
-        {
-          "name": "Primera Edición",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "30691da44437",
-      "title": "Neurosis nuestra de cada día / ¿Estás cansado o estás quemado? - El Sol de México",
-      "published": "2026-12-18T11:10:55+00:00",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis",
-          "related_drugs": [
-            {
-              "slug": "agomelatina",
-              "name": "Agomelatina",
-              "url": "/drugs/agomelatina/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "888697348585",
-      "title": "Eficacia del ácido hialurónico sin conservantes en el síndrome de ojo seco",
-      "published": "2026-12-18T03:04:45+00:00",
-      "sources": [
-        {
-          "name": "SAVALnet",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3RTWk9hMGtTbVB0MWdYbDF2amRUOFZFeTR6R3NsOGxGRmxxc2N1bmhRVXJaa1NwV0NLbkxhVlRhd1lYejl0eS15THF4bVRaS2tCRElXSldZZlhCU2NodDlpd3NiT0h0QkZFZXg1dDVrOV96NFRjRENWX0M0V3MwOFJFV2lydFNDaDhmcUpXQ2FCZjVMb256UDI2TEhELTR1YXdkTElGVXlkM2NsMldLWGdUQkx3R1ZNNU1uOHJmTzNneVRWM3BaaG9HNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5e3e933a15d6",
-      "title": "ATROP3LL4N a un adulto mayor a la altura de Ojo Seco y lo dejan abandonado en la carretera - Azteca Bajío",
-      "published": "2026-12-17T23:19:18+00:00",
-      "sources": [
-        {
-          "name": "Azteca Bajío",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmROa1B6RS02UTUxZFc5WXBQV3U5TDZ1dmk0RzVLZmJvZ3ZoZXc5VkJjb1hxQlduUzlWRHJfZHg0ZTRBSnUzbjBrMld6c1FVYjJiMkNqaW9samkzTGJWVHk5ck01N013WG5yX3VmOVhGMjFMM1J2NTFrUmdLWF82SEg0ZEV3UHgxU1laUWNVR0Z1V2VpOHNaVlA1Y1ptc3V2b0k3VVF5U3RVV3dqWm9DNDNXYmRhQkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0aab6ff202ae",
-      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
-      "published": "2026-12-17T21:45:00+00:00",
-      "sources": [
-        {
-          "name": "Radio Rafaela",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6b00c3bc1fdd",
-      "title": "Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista - Columna Digital",
-      "published": "2026-12-17T16:40:08+00:00",
-      "sources": [
-        {
-          "name": "Columna Digital",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2a57ec6d78d9",
-      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
-      "published": "2026-12-17T11:04:35+00:00",
-      "sources": [
-        {
-          "name": "Diario El Día de La Plata",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2f155fecaf5a",
-      "title": "Ladrones dejaron casi “pelada” una barbería de Villa Krause - Tiempo de San Juan",
-      "published": "2026-12-14T23:59:00+00:00",
-      "sources": [
-        {
-          "name": "Tiempo de San Juan",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWR6WEZKbk9ic1VyeVFMYUU5MXV5dE42WVRqWmI5NVlHSWplcTJHdkNQS2wwWWJQX3JmU0RpNEdqOWxtenZkclJQR09XMXA3T1I2QURhX0prNEstWHNicTVKclZUUS1WdHpFdkVhdzIwczdOUGdpYUhwcEVFSkM5S0h3a3RrbU1ERlNRbE1vX2owYmRwMF9WTTlhV0hnMFM4QTl1T2Vnazc4ckM4eWhzeA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "pelada",
-          "related_drugs": [
-            {
-              "slug": "flumethasone",
-              "name": "Flumethasone",
-              "url": "/drugs/flumethasone/"
-            },
-            {
-              "slug": "hidrocortisona",
-              "name": "Hidrocortisona",
-              "url": "/drugs/hidrocortisona/"
-            },
-            {
-              "slug": "prednisolona",
-              "name": "Prednisolona",
-              "url": "/drugs/prednisolona/"
-            },
-            {
-              "slug": "prednisona",
-              "name": "Prednisona",
-              "url": "/drugs/prednisona/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "563b9e43d277",
-      "title": "El particular festejo copero de Poblete y Vargas: Emularon la \"pelada\" de Díaz",
-      "published": "2026-12-14T13:58:00+00:00",
-      "sources": [
-        {
-          "name": "Cooperativa",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVS1zVVVVbUxRQVdIUm1yb09JdDhKVDBWdXFVbTdLaHhDLW9CaUhsY1RaLVl0TlR6TWwwX1lyODM5bGhjTVgzN1NfMlVsUERJeHdjRHd6MEtfMGo5ZEllOVJONFZTcXJORlFERzdqNEc1VVRvbnRDa2xRclhBdFB3dVUtZ1dyaW5kcW50ZFp6V3FkbzFiSUN3MVpLcjhkRzhiZWRWSThERzJIYjhhZ3dtQVVtR0tSUzNkU0lqRU9qek1QalR4OEtEQV9GVFgxQW9IV0RheVNFcWVMbVdneDJ5YVBzVWY4ektTSS05c2JIanNqT2NLOHfSAYwBQVVfeXFMT3RPQkVQcC1jWUpBS1ROWFJ1ZlFJZDdBZWRJRENZYzBJQWtSOHE3UzJNX3Jid1Y0Zk04dTBBY3BsVnpTVWMwcy1oVC1WQjBGX2NiUkdUdE9MWGdzVnh2emZNWFFCQXU2R2tDLXRmRVFtSDV1T2RXYVY4TW9fTjV2cTZOT0RtN1hTaVVPbnE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "pelada",
-          "related_drugs": [
-            {
-              "slug": "flumethasone",
-              "name": "Flumethasone",
-              "url": "/drugs/flumethasone/"
-            },
-            {
-              "slug": "hidrocortisona",
-              "name": "Hidrocortisona",
-              "url": "/drugs/hidrocortisona/"
-            },
-            {
-              "slug": "prednisolona",
-              "name": "Prednisolona",
-              "url": "/drugs/prednisolona/"
-            },
-            {
-              "slug": "prednisona",
-              "name": "Prednisona",
-              "url": "/drugs/prednisona/"
             }
           ]
         }
@@ -10694,36 +11126,6 @@
       ]
     },
     {
-      "id": "e8cca7cea6a9",
-      "title": "Datos histológicos abiertos permiten predecir mediante IA el estado de receptores en cáncer de mama - Lab Medica en Español",
-      "published": "2026-12-17T01:54:19+00:00",
-      "sources": [
-        {
-          "name": "Lab Medica en Español",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeDJMSy03aGdBb0pvWDFJZVVfeU5faXRqY3F1Z3VDdGIweldFLU40Z1NlMko2b1NRRVdBRTlDS3FJZlBta0VWY3RZV040ZGw2OVIyQXhQTUpHc3NEQ3dQemF2OHBQNDdYclpiS3l6dnRhWWhpOXpaMjJ6UkxwWmJWREhxTDhMMHhpcWRWLUtHdjJ0QmRKNnNnZ0U4Tmx3WE0xeElnOUgtLVdVWHZfRUtMTHN1RjVQWnNEaFMzZkhHLUpPWDRJdTZCMjRacDRUaWk4SVhId1hrdFNkWV9Rb0lZWmthSG1LNzhsakU2a0RtZ9IB-AFBVV95cUxQOHFNS0RRdU8tdklXZVREd2JYVUlMVUlaQWx3MkM1ckhUQU10ZDBMczQ3NktwRzVXT21Qd09zQXBabzNsLVYtdlYxdENTaTdFaEZTRTZpUm0tTmp5QUdnZmdhSl9QdkRwT1Vhem5vcjQtVTU0dE5ES0tjWGEtbXpQdVRibmRCS01ILVpjVTZ5ZWtoRXNLQm9VYVA0bFl5U3FSVVlxT0JjVkk1Y2NVelJ3bkpoQUlyQ2dOaW95RGxZV1hyc0Z2S1NMQ0IxQUszbXZmZy1pbWFzMWhtLVZETG1KbzF1aU5XVERhVkpPVEpEY3BEVi1wdGZxRA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0e0ca1862a46",
       "title": "¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo",
       "published": "2026-12-16T21:21:00+00:00",
@@ -11126,58 +11528,6 @@
       ]
     },
     {
-      "id": "2546bd847f95",
-      "title": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español",
-      "published": "2026-12-16T06:13:56+00:00",
-      "sources": [
-        {
-          "name": "Lab Medica en Español",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "cáncer de vulva",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "natamycin",
-              "name": "Natamycin",
-              "url": "/drugs/natamycin/"
-            },
-            {
-              "slug": "tinidazol",
-              "name": "Tinidazol",
-              "url": "/drugs/tinidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a431a35c21e4",
       "title": "Cáncer medular de tiroides: Si se diagnostica a una persona, es necesaria una evaluación de riesgos para toda la familia.",
       "published": "2026-12-16T00:16:21+00:00",
@@ -11342,36 +11692,6 @@
               "slug": "metronidazol",
               "name": "Metronidazol",
               "url": "/drugs/metronidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ccf993b9d828",
-      "title": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos?",
-      "published": "2026-12-15T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "INFOMED",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkpVTmVET3pyRmpXS2ZqNzBab2loN18wZS1QMHFLak1WLWIzak55NDJTQ1pHcFNhLUY0TEJwQVhmM21ZRmw4alpPbHd6bmJ5dDRjbjlRVHE3TUVybVBmZE5DSHpvUkkwLWptc2dSVXNqb3hSSUdORndzalZTQnd0MldJc0NDS3VLTjgzMTViNm1kTXRUcTBhMTJ1Uk1kWUViYW4tQTBzSG9Yb1RkWFd2aEhuS3oyckxWLVpoZHZDb3lOMGhtNGVJQlBCUE1aU2h4Snc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
             }
           ]
         }

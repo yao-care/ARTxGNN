@@ -1514,6 +1514,13 @@
       "count": 1
     }
   ],
+  "/drugs/naproxeno/": [
+    {
+      "url": "/news/naproxeno/",
+      "title": "Noticias sobre Naproxeno",
+      "count": 1
+    }
+  ],
   "/drugs/natamycin/": [
     {
       "url": "/news/natamycin/",
@@ -1617,12 +1624,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 19
+      "count": 24
     }
   ],
   "/drugs/oxazepam/": [
@@ -1845,6 +1852,18 @@
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
       "count": 4
+    }
+  ],
+  "/drugs/rifaximin/": [
+    {
+      "url": "/news/rifaximin/",
+      "title": "Noticias sobre Rifaximin",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
     }
   ],
   "/drugs/risperidona/": [
