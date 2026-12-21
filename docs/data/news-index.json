@@ -1,7 +1,1878 @@
 {
-  "generated": "2026-12-21T05:16:38.953037+00:00",
-  "count": 995,
+  "generated": "2026-12-21T14:56:18.347688+00:00",
+  "count": 1014,
   "news": [
+    {
+      "id": "8b7d9a5c9564",
+      "title": "Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo",
+      "published": "2026-12-21T13:42:50+00:00",
+      "sources": [
+        {
+          "name": "CONICET",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4f45aa29612",
+      "title": "La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma",
+      "published": "2026-12-21T12:39:00+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c94f9651ce5",
+      "title": "La Lepra, el Lobo y el Tomba, ante un martes clave: los sorteos de la AFA que marcarán su camino en 2027 - Sitio Andino",
+      "published": "2026-12-21T10:38:00+00:00",
+      "sources": [
+        {
+          "name": "Sitio Andino",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdUWEswb1dJV1NqdnJkLWgxbHV1LUtSTVhsTzBJaUI5Y3BhREo3TkREcHQ3N3hadE1DTFhxclRVbkFWcFE2NjI3RlQ3bmpXNXJkMFZjeWNoZ0JNSGZUNzFzd3E2NUpndWNtRDUxM3pUYnppcU85V0FqdlAySjZiaVhjMGkwSzN4YWRaQktjVG1NWDRiQWswdGhhRHh5a2Z3YTIyam1jVDhKLTVFcUk5R193OVlmVTQyeTRNWG5XUEhRdDdzM3E1c3I2aVpidkhtaEIxbjdHZVE5RUV30gHiAUFVX3lxTFBxemxubEREMEdiajA4OWZuQXFDby1neGtrcjN3UFUtRGpuN3haRzR4LXRKaUxHUlExd0RRN3AxVG9Ya21OU0d3T1pfRzRqbWhFOXhPcXE5S1A0N2owUy1zT3dFaWJmbWpRa2wzQnFid1ZhX18tNVFRUW1RZm9FenNDZC1pV2FvSmRfRmktYXhUempiVXBBVHRETHFNd09wUlBNb3FHOWR6emRwYWF3aVczaldWQ0owaDI4RTdJTTZlRWliTHZlMl8zcWxOUHEzTm1zQkdISTgzWFRmOHYyWmt4cnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a111ba4f5068",
+      "title": "Isquemia mesentérica aguda 2027: jornada en Barcelona - Noticias Endovasculares",
+      "published": "2026-12-21T06:13:18+00:00",
+      "sources": [
+        {
+          "name": "Noticias Endovasculares",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXRpWXJzRnRRb1hKM05sOTB0cm5jLUd0b0R2SENkZTZ6aXh1Ny1IdlRYaG1UUWRILUVyOWNyUTFwSk5mZjNZYkg5QWJMb2RtTW9uWVNzZGJzTThEczVGY01ra3FFVldodFRJcERoMXU0Q0h6MDF5bG4yUlVfeDJoUDlURGNKSE1iYmh5Qnk0RmlUUU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "isquemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f3b7e8600e1",
+      "title": "Un neurólogo y un paciente desmontan los mitos de la migraña: \"Considerarla un dolor de cabeza es como decir que una neumonía es un ataque de tos\"",
+      "published": "2026-12-21T03:45:00+00:00",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fc339835c44",
+      "title": "Ibuprofeno y naproxeno: cuál tiene mayor efecto, cuánto dura y qué riesgos debes conocer - El Debate",
+      "published": "2026-12-21T03:25:00+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2pwWEVsdWJyaF9mT3ZaeU8wX3Nhek8xa2JlQTZVWWtHOEdBMmhXWTNkd1ZwcUZTRW5IdEtVd3lpeF9ESHZYd0lHNlVvVmRsQmJiV0VZZFFabXFveTJjMEZROWwyODVISTJSbUhzT18xbGdTSTRiaWZBUGJBMXl0bW90TUFnVHR4NG5ObWs4SmxmSmwtN3NETEVZR0M4UFBLWHg5aDlPZW52WXkwV1JCRzQtWWpKRDZrTWtqUDRHUVZoak5Odl9DSlhEVlM5RjV0RDBqQllyeHNseGgwNnVoUEpn0gHnAUFVX3lxTFA2YlpwQkhKMTJUdHIzYVdBdXBsaDZRTFN2ckNzOUtobS1HNFZvLW5tZk1kUkl6X2xHX0ZNczlZSFhBQlpDZjRBdnBXOU5ZbWcxczVxc1ZWek9TLVpWckk3alFSWDJXcmotdkhfcUtzZXZsQjU5aktyV0NMUTFkMEJiUlYyTkFsSk1aM1VJN09wam9pYjZxNXJvbUhIellfOWhoTUJRdmNIakM3WU1JR3Q4bFF3cmVHdG9sMFFVR3c4X2NZazFMZ2VQWm1wSEZQQ2xXNjZUOFhfc1BRcEVwODB3bEd5RjNhVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "naproxeno",
+          "name": "Naproxeno",
+          "slug": "naproxeno",
+          "url": "/drugs/naproxeno/"
+        }
+      ]
+    },
+    {
+      "id": "8f8186b8f2c2",
+      "title": "Madre teme perder a su hija con cáncer por falta de medicamento que Senasa no cubre",
+      "published": "2026-12-20T23:33:39+00:00",
+      "sources": [
+        {
+          "name": "CDN",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWZ6Y1FyWDN3anduYzltX1NpV2htWFpfb0ljSndDN21CMlVtUGx2d3dqZXpsSXNvVC0waEhJV1kyRTFFeEtZOTJUQ2pBNlUwWlllVEtwMUd3R3FNclFlYkFwN1lyTExaZHhpMVdkTTRYdTF1WHpsN2piWnhUT0Iyd3dvajRIeEVvZGpkUFlTZjE2NW94NThUT0EwbknSAaQBQVVfeXFMTk5SUGNVd2s3aGJURXBGdFFOYktLSWVmVXlPOVZQUDhEZVBfeUVCNm1NZklCaWJEWU41QlJWZXZZNXI1QVg0VThoUmZZMlBiSFZUUkRDNFZ2VGs3Qk5NdE9tSFlVd0Z6LVdGU3FZMG9SX2xuUEVhbjM5cVoxdnJ3ZlFQZWZoN2NZbmx0UVZQWnVJeUR5dU42WXk4M1VGYUZZcEJNZGY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0711166320e0",
+      "title": "Gusano barrenador: se disparan los casos de miasis humana en México; Veracruz concentra las infecciones - Alcanzando el Conocimiento",
+      "published": "2026-12-20T19:19:33+00:00",
+      "sources": [
+        {
+          "name": "Alcanzando el Conocimiento",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWRCZjhXUWFGUDRBb1Bvb1JhRUVGeDVtMzFaX1QzbUFjTVB6TllaNlNISEZScU9WWTMwV1ViMGJ5MHhXek00SDJQelhFWFYzdGVkcEktNm9nWGJxLWZkSHVhWkZtRVdtY2pOeFlzMW05Vi1TVV90UThxeVFudHF3eXNPb2tCSE5qUG4tMTFHXzZWdGdGU01FcnYzQXR1bmw2MHpmMzA0ODVOWmMwV3NhTE42R2hpSVdKbFNuMjdLYzBpTkxYUVFnbGRlQWZWNFZfTkxkLThuUTNGcENBOVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "miasis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            },
+            {
+              "slug": "metronidazol",
+              "name": "Metronidazol",
+              "url": "/drugs/metronidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5cdf99635311",
+      "title": "Con la voz quebrada, joven con cáncer suplica ayuda para continuar su tratamiento - Noticias Telemicro",
+      "published": "2026-12-20T13:34:51+00:00",
+      "sources": [
+        {
+          "name": "Noticias Telemicro",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXhJREtxWTd3RkYwSUttVlU5c2V1dUtTMTEycDlJZm5sZVVPWTlxM09mbDhIMGNSOFU3RDNmb05NY18tVF9DUUJ2TTJsdmN2Mk1lOVRfelBfc1oybW1mYmw2b2VKMU12b1lMZkN3dmc5WThtQmNzTnlockRDeDlZSzhXYzh5a0FJaVNOd21kSEdtVG14cFF1eWU2cDRiZVF1aWxIQ1Bncw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1b354fbf650",
+      "title": "Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario",
+      "published": "2026-12-20T11:15:46+00:00",
+      "sources": [
+        {
+          "name": "TeleSol Diario",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8709bca6e843",
+      "title": "Christiane Endler se pierde el Fleury por una migraña - Tu Futbolero",
+      "published": "2026-12-20T10:11:59+00:00",
+      "sources": [
+        {
+          "name": "Tu Futbolero",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGlDZ3Nkd1p6R3VJaHhhMFpTOHlVSzNhZE14UG5yd0t2V0FrOFRiaXlVLWtqOGZ2dHpKbGhjWHZTNlVLOU9tV1hWS1h1SDVzbUc0ZHJBWDFaUW16bkJMaUhlWXVwM0RJdlNMX192YTFEWVpHMDlXU3lleVlWOEZmLXlEajBhU2N0cmxmTFVrZWtxZUtuT21ZYV9lR1lLVmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd4e67e18f7b",
+      "title": "Tiene 21 años y le diagnosticaron un cáncer incurable en el intestino - La Nación",
+      "published": "2026-12-20T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUlZlWDI1RERUeXhoTGs3X1d1WjhpMXZNNkZsZWtMV1doYUtlYWFsNkZ4MFZKaks1THBhTklkMVphWU9wX2lEc3RlM3Bqb3RPS0o2OGhndzBiZnpYTW10U2hBcnVfNWZmXzJjUVA5OGJNZlJWQV9tNkVBSjVxRlNZc2RCUjFfOW5hVVR5U1p2Y3FPTENTSEpMejgyWV9jWkNpdm9pQmtDOHY0cmV5Z25LRWVjZENGclJ3VnRV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b2b3960683d",
+      "title": "Advertencia: El virus sincitial respiratorio (VSR) puede causar neumonía e insuficiencia respiratoria grave.",
+      "published": "2026-12-19T23:59:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVllwUjZPZjJvakJkdlRwMFNLNEhMZHczRXNEZFhyMlVib3dEZThrTUxfbGdOMHdmUXI1NXk4UW0ycGp4U29JOFpRUUdmaGdmOVVMZXd1Z3lZczhBX1g1dGltbGFmUkdaLVpqbmtFS0xHOWtfLVRxSDVkd0dlOE0?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlVtcXJtVU9kMlBWdVc3QXhVR0tOeU02SlJMMEdiaWdBS1NUNms2S2Q5ckxYekNYQXoyYnZSTU1nOFIzY2dhQ3hNUDNramhBek5ya3p3Sm9Ed2ZFak83Y3B4MTZCY0tnZUNfbUtLdE93OHcxRUhoS3hkZXJkZVphMmJFUXBpSVlISC16Sm9RbVRYN1FNdmVz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insuficiencia respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0a29a0a1e27",
+      "title": "Los expertos afirman que el cáncer gastrointestinal en etapa temprana se puede curar por completo.",
+      "published": "2026-12-20T03:16:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFzbXdzMWl4em1DdDhfZVBCY3d6a1d5QUktdWtabks2STQyQ0M5dTZJRjJseVJ1bUJ3T1hRTnlLVmM0QkNnRjhFaWUwdnpfUzUya2R6R2R0LXNicjhkMEQyeHB6VVpGeldBR00yVFJHWWx3dXUzSGROVFVlQkdUcy1UT0p3NWxTSVFheXByY0x0Q09NWVRrM1BnZmtJbVZRTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e0937fe8a65",
+      "title": "Más de 2.000 mujeres de escasos recursos recibieron exámenes de detección de cáncer gratuitos.",
+      "published": "2026-12-20T03:15:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWo4V1ZhZXpkUHJtVm0yOXI0WWVQeW9LSjZDWkpFdVZIcVdud1R5RHB4RHVBbkkzRlBxR3lWZGFYaXhTTDBDMzdJQk02MGxpem1GdENCdHpkNjQxZjB0NTU2bjdtaUFDRGk2SHVSSXAxMndRbW9ud0dOYnFEcVRQRTVtM0l6VTRSVEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7ff1a5d72e5",
+      "title": "Insuficiencia suprarrenal debida al abuso de analgésicos.",
+      "published": "2026-12-20T00:25:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "insuficiencia suprarrenal",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "326f7440f312",
+      "title": "Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense",
+      "published": "2026-12-19T19:01:33+00:00",
+      "sources": [
+        {
+          "name": "El Marplatense",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a9fc8094aae",
+      "title": "River se movió por el goleador de la Libertadores y habló con la Lepra: \"Buen puerto\" - Soy del Millo",
+      "published": "2026-12-19T16:49:00+00:00",
+      "sources": [
+        {
+          "name": "Soy del Millo",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a82f02dafd81",
+      "title": "El éxito de los 300 bidones solidarios contra el cáncer de María Gómez: \"Tu vida se para y entras en un paréntesis\"",
+      "published": "2026-12-19T05:00:07+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3eb86191764",
+      "title": "Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña",
+      "published": "2026-12-19T04:40:15+00:00",
+      "sources": [
+        {
+          "name": "OkDiario",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f8214fc3cd9",
+      "title": "Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza",
+      "published": "2026-12-19T00:34:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Mendoza",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8071caaf8fe4",
+      "title": "Días y horarios para el duelo Lepra-The Strongest por Copa Libertadores - Diario El Sol Mendoza",
+      "published": "2026-12-19T00:05:26+00:00",
+      "sources": [
+        {
+          "name": "Diario El Sol Mendoza",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVY4WGRwTlpONGwzUF94NjMyZTQwd2g3MFZTbU80S3NpVWx4czljd1c0LTA3aDM0VDV5QXBDUFNJYmg3S0JEMWUtUnpZdU1RdllMRVN2WXBmbHB0U3hlQVpkTDdqSlV4ckdmNE83NVJvU0lsclNxa3VaSFZvSGhLU3hVQy1ieFIwT0diZUxadUZSU2dQdGVFN2FvaDJ5XzBTWVFwYVh4bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78efb22efe8f",
+      "title": "Dietas altas en proteína y riesgo de cálculos renales",
+      "published": "2026-12-18T21:57:47+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMzNmppX1VKbGdrTlpuM0FvRzdvZm51dk1qNVRpTGhnYjFBeGt2bnI4Rkd1YUxZaG94WFF3MXRwZ2lubTNrZkpPZHVIRlJtZDR4dXUzUkpKSkdoMUk0N0VSaWo0Z2NSQUF0c2hHNkw1WkVQZk56STk4SzlSTW1jZEk0SEp2eWJfMTFocThTVUF6dzdHRV9SeV9tcGJDRHM3SXVObXpwT2psWXA2eg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "cálculos renales",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5afa3d152a55",
+      "title": "La altura, el gran aliado de The Strongest: por qué la Lepra se juega tanto en Mendoza - MDZ Online",
+      "published": "2026-12-18T21:22:36+00:00",
+      "sources": [
+        {
+          "name": "MDZ Online",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeS1vWWJHYU5aaGtkanhHY09FeXdaS2NFRHRHZ09sVXlzcWlraEZjbEU1NlB5dWJVQ0dwZFZNTk0tV19GQVA1emdxU0RtbVk3UjRGWXRZYmZVYnZNWEtvSW1CbVItRkQtajJCa0pQSzBKY1h5YmpSNVRndUViTE54RTNreTE4c2xXMlhXbTBlZUpSa0JUWEl5OFlBc3RsSzBSZURmVnVyTkZzeDd5X2VRZ2Y0VDVkMkhBekRST3pFb1hvc2tBTTRVTGVvUXFFWWZNOGR4SXhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0acf75b61370",
+      "title": "Baja en Newell’s: Matías Cóccaro no continuaría en la Lepra - El Ciudadano",
+      "published": "2026-12-18T17:52:55+00:00",
+      "sources": [
+        {
+          "name": "El Ciudadano",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzJFRlk2Z2VDZmVkc09XTVFLVWlNZDUxc2dwZ0J3SkdsSDFVUjV4bkVEdy1nTXU0QmdDUUFramRTbHZnNGozRmJieXlNa2VVOW9ydFMwNjFYdnJMMUhYXzNYdno0VTdpM1BYSjNxUnU1WlZQeUNyUktROFBUVk9heEZ1Rkx1Z1ZXOHNUV2pn0gGTAUFVX3lxTE5kZmJnYUZ3Tm9MWWVlQjJsN2ZtOElpQjlLN2w1TG1iTFc3Z3pxbmhxb3l5c2doRm8wR0FlRzNrcFZpOVI5TVp2SHFabmpybnJFY2pnRlplanVlS3g3Z29MZmd2bmhKbU1CSWEyVVBfMnpYTlJ6N04wRHREd3FwSVdzeDFYak5Qc1lLYVZXbXQxdlJmOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "500f363a6a80",
+      "title": "El Principado avanza en su plan integral contra el cáncer y el refuerzo de la prevención - La Voz de Asturias",
+      "published": "2026-12-18T17:27:35+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Asturias",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMlM5OU1mSEtJY00xMWxzbHdpd095SUJzdGtGSTB0SXI2Y0hjR0J5a25BWkdTQXRUbTVZZGNZQWZ5SVhnXzB5XzZwYk1tUGc1Y1JSSk00a3BIRVdWeXJMUldRLTh6Sl9NZjk2WmttXzJGNE02SDV4SXpPdnVSUjZ2Z0hjSkQ2X1NwU2VYRFRXTFVBVERkUlBwMElFdzB2UkQ2TkNLWUFWNWxfa0VPbDZfZy1qSTV2aGp2OE56MHZ1cDdIeFFoZmI4a2Eta21FdzE0QnpWMV81SEFwdVJpTFlsMzkyM1N4bm_SAYMCQVVfeXFMUE1vYWFVeUc0Um14YzFWRERMekozOElUakFjcVZmQkNZLXJmQnh6ZTd4ek5iaXo0V1JBcE05NE9sOUVQWkJHeng0TzZSTUtBUFF0S0VBbk00Y0ROa3FldVJhUDVMbzl5d0lFLUFGcWZDSi1kOEFBX1lsWHdaaTRCcVNXRl9yWFFNd21jam5hOF9zczQ3NWI1T3FpWWZFd2E3b0RJdERFT21xX1Z1RmRPaFB2YWpTNlh2YlI5UzZ6dl9oZUhTc0dOWi1tTXBReHlDWE1MLTVvN2tKM0hDRmFwZDNkdFE3Z19wYU5kekMwcldFajRlYzlVdFVPMXlzeGo2dHMzMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fd970e9ad2e",
+      "title": "Comité de Salud en Sinaloa de Leyva revisa 50 casos de dengue, vacunación invernal y miasis",
+      "published": "2026-12-18T16:03:56+00:00",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOUZoYklHNnBUOWVMeUdiQ3VzU21CSV9uYkptT2oyMy0wdnVLaHgycGh5eXlvWkItcmI5QzN4YVdZT05WemtvX3RJV1JISXRFeV93UzExdW1VY0Y0YUNRNklTMXhlMTA1SVppMWVvU05xVXZuZ1c1NG1HSGRsMnN0SjRsYVlYVUREOTJuZHhScmRJa1dVUTlTTnMyNXRuWkRiMTVieFNOQlRkVnFGOW5VU2hDWHdXQUNOX1B0cWIwRS1GZ0pfLXVlVlhPdGFmYlo0ajIwQ0ZJM1Q2YWFXZjZRYVJBSENkUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "miasis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            },
+            {
+              "slug": "metronidazol",
+              "name": "Metronidazol",
+              "url": "/drugs/metronidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a82993dd1bb",
+      "title": "Así está el ranking de clubes de la Conmebol: qué equipos argentinos integran el top 5 y qué puesto ocupa la Lepra - Diario UNO",
+      "published": "2026-12-18T15:51:00+00:00",
+      "sources": [
+        {
+          "name": "Diario UNO",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTF1NVhBa2VEY1IyaE5lWmdQc2JwZnJRaDktYzdBYWNZeVp0YVVsdkZJNkF6VExYX0w2SGJpZnhSY1AxSTdlbldZU3pZUDZqekxCUVVfV2RTY2cwczRYV1NvWHF6bTBfdlpDTzlQb3loSmZfNnFmWDluSFFkeUZMdWY1OXJ1MzRQRmF4VGZFVmZ2SnZOTEpCbWYxTmMyQm5oX1hVWlprQ2h4X1BnekRZR2xycmYtU2Z1VTN6Q0N2dnRrN1dZY3dGVTFXbHRjWEpMNTBEeGJ4QlVUUnhwdmhVNEpmVm9WZlp2R2VvSUt2bEh5d9IB9wFBVV95cUxNNkJKX05idFpfVkNpSWdacVQ0UHpfODl1WURETUlZV2FweFowRDNLQm5jRkNfcTlTWWM5aHVaRFlUa1RVZHhPZVpRSS1FTjNEdzhFVFNwVFRlOUc4TzdldXdLZEtleU80RWlfZGhhY3Rvd1NhU1Q5eFAtR2tRNGdUUGJ4RWRwT2dhU29wVHNPVF9XZ3J6ZFhuV0Itdi0yai1jdmZnR09KR3N6TVdkaG1LYnVpeDVrb0MydlZXQXNrcGRmQnB3UE9US28xMk5zOUFEV0NtdUlVcDJfU3FxNXh0eWtnSUREanN1Mi1nY2VwUjBaTDVtd2Jv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4c5a71e610c",
+      "title": "Los médicos advierten sobre los riesgos preocupantes que conllevan los síntomas similares a los del resfriado común.",
+      "published": "2026-12-18T14:21:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado común",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e52481547826",
+      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
+      "published": "2026-12-18T09:15:19+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "618621fb2313",
+      "title": "Casos de miasis por gusano barrenador en humanos llegan a 950 en México - El Mundo de Córdoba",
+      "published": "2026-12-18T06:12:56+00:00",
+      "sources": [
+        {
+          "name": "El Mundo de Córdoba",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUdtclE0R3dCTGwyUjJzUnUwLVJhXzFVWWlTQy1FSzdmNFlUR2ZwT0s0NEFaVzFhR0JGdXkwb0pSMTkta2hOZG83QlBWaTJlYWtjbXl6WDZCeUpZZ0NfeTJaZ2RmZHQ5U1NRRzBjZmhONUNzdGFvYWs2OHNWV2RGamNnR29zN2JVcHp1VkYySzNhaUZHZ1dzOEtZZHM0cDM3a1psZDZfWk5UR3FhRXFpM21NOTdJTVh6YVlsczNSZ3BpdklNZE5pblhNQzdDLV9wMlZJQURHR1I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "miasis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            },
+            {
+              "slug": "metronidazol",
+              "name": "Metronidazol",
+              "url": "/drugs/metronidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c63ab2bab6a2",
+      "title": "«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia",
+      "published": "2026-12-18T04:00:58+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalina",
+              "name": "Pregabalina",
+              "url": "/drugs/pregabalina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4043d4b21c5",
+      "title": "Colonoscopia: a qué edad hacerla según existan o no antecedentes familiares de cáncer de colon - 65 y más",
+      "published": "2026-12-18T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "65 y más",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLWNzX00zdFZncl9yQnlfc1hBeHRyZzRfV1R4dlFsLVQ1Ukw2MW84XzZhcE1fME9XTUJjNW5MOUNaX2d6emxPU2ZtUjM4R0pzMVk0N001YUFDcWVvNzZ5dFFYSnJpTF92dzFHQmJiY1hjZmFaYVZTbm9ZLUs3OEcwYk5ySnpHT1NYTEo4elQzWDNpMDJxeVhkdzBzT0ZITVRRQXNRMi02NG5sMWh6dUNwM2c1Q09UazZJaHIyaGlpQ29CZ25Cb3Z3Tk5JRFVRWTI2S0JHNXMyeDd0bURVVERtaENDZXE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b51eaead951",
+      "title": "Hijo de “El Charro” Lomelí sufrió un infarto cerebral; está hospitalizado y requiere de apoyo - La Silla Rota",
+      "published": "2026-12-17T22:38:22+00:00",
+      "sources": [
+        {
+          "name": "La Silla Rota",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3bfaa7eb5cb",
+      "title": "Cómo saber si tu perro tiene obesidad y cómo tratarla, según un veterinario - El Conquistador FM",
+      "published": "2026-12-17T22:26:07+00:00",
+      "sources": [
+        {
+          "name": "El Conquistador FM",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalJ3dXNsWVJyRUtkaXplTnlMekR1OXRETkhNZDhYSnV0dldIVGtEUDQ5R2J0TkU1YmFjWU1RRDZocjc0bVZTTURDeFEtR0RjSHBMMS10Vlh2Vi1QYVZldGlOUms3MFB1SXk1dURkWjhiUFM4Yjh3anpybEhEeU54STRhUjhhOUE2OGo3alZQWWVnTWxjZ1J0THJ0ZFZyLUl1d2szZ0c3eFJrM2ZiMjA5OGhkVnY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cccd53613f58",
+      "title": "La Fundación contra el Cáncer de Piel ofrece cerca de 2,700 exámenes de detección en 2026. - The Skin Cancer Foundation",
+      "published": "2026-12-17T20:41:46+00:00",
+      "sources": [
+        {
+          "name": "The Skin Cancer Foundation",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDdVNExLUFpCMTVTVlRITjZwQ250RjVWUWNXY28wYWdrbTlpVVlhdndCQklWYnItcDg0SHBWWnBjQ2Q4UlRyTGE1Q1JITzVhU0dtNWtRVFdXVkRBemFxOVVpdzJuMDMtLW5pVmhkNW01Q09VZ2tqRTc5dTZmdllmbG0yd1pRX3RQelozUU5fUkpRb1NDbDVOOTVzc0lDMlNodUVYbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41d85b2a8a2e",
+      "title": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública",
+      "published": "2026-12-17T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "799e911fe2fc",
+      "title": "Flaco necesita ayuda para continuar su tratamiento contra la miasis en Atlántico - El Espectador",
+      "published": "2026-12-17T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Espectador",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzNtWU5NR1pmaTd0V3BsTG94UEZWc1QxRG40TWc2UFhodHVkc0Z1bXlmMTlVdHZmclZwTWhnY014MGhkNXZLQWZqVW1weHZDTDBVWkhLVnJhX2ptblFtM1F2RkxyOWJHWGE3NHUwc3pqVVNWbGZMM1FmWm00NXo3TDk2NVQxUjJIbHpmNkJQX3dzZURqVHJ5TXNKM0U2cm1LRjByaDJuNlFSRWZmNjNBd1o5RFNqLWpKRmZmMGZfdi1yc0lGYXJ0VV84MTfSAeABQVVfeXFMUFp3QlFodkNmUG5wSXNIY2tYbFZUZE9WQU90amgxZkZ3MXowSjNuWnZ1SXUyWDc0dkMzSk54SHBaa2NJV2FydkRzWllleWRlOFNSTmJiQ05VTHBUNGxqQ2pMLU9Cc2hPanFIWWp2MkhDcnhCSDk0eTMwbXBSUTdzQ3B1RnItd1piOW1heHlMUmRUeVFUckRYNGZTY05kYXY4LXpwR1JLZnpCVElhdlBLSVN5MENYb0Z3TkpDT0E1bWxIYllHa29DUFVBTFo4UF9CZ3g1SUVuUGhQa1JYT21YS3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "miasis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            },
+            {
+              "slug": "metronidazol",
+              "name": "Metronidazol",
+              "url": "/drugs/metronidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7cbd1778f51",
+      "title": "Ronquera persistente: Un signo de alerta de cáncer de laringe.",
+      "published": "2026-12-17T09:56:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ca8d05b5c07",
+      "title": "Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.",
+      "published": "2026-12-17T01:27:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "insuficiencia suprarrenal",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93da7763af87",
+      "title": "Cáncer bucal: cómo prevenirlo y detectarlo a tiempo - Canal 9 Televida",
+      "published": "2026-12-17T01:23:14+00:00",
+      "sources": [
+        {
+          "name": "Canal 9 Televida",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTm43VXoxT3RBNWtmREhpbjc1QVBqN1prM2tWTWxZNUt2dUtNN2x1ZzY0Yy1TNlJlTV9saERLTVVPLTFzbDN5Q0VMeEdrMklvekczLWY0TFFrVFFxNEUwaEQxUnJBZHktU1RmRXRua2lONEVlemJGN0JYbklOcXpBMkQ4bW5iTkVDQ2hwR0NibklFQU5GalE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7d9ff97c68e",
+      "title": "Primera prueba de sangre para detectar diferentes tipos de cáncer es aprobada en Estados Unidos",
+      "published": "2026-12-15T23:42:17+00:00",
+      "sources": [
+        {
+          "name": "UnoTV",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUZYd2J6REtBUklORTkyZDY4bkxhcVNfak1LSE9kYXExUVQwOU45X2g1Z2Z5R0dKQTRkN2FBM0JlMFo2S0JJZEV3Z2thTy1HeVJSc3pyZWpxUm1KX3BiTjhiY2FLNm5wVTBaSmJaZUdkMld2SjgyNm9HYVRmeGtVZmd5N0MzbUM3T0ZZU3hwa1Y1UndWc2J6RlJMV1VhMVMtaHVaNHlwM0ZORWM4SHJ1cFMxOG5RWFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c82d76ac3a16",
+      "title": "¿Cuándo omitir radioterapia en infancias y adolescentes con linfoma de Hodgkin?",
+      "published": "2026-12-15T15:47:41+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVhjRWpzNVEwRkJvMEh1V0t6SVEyVWpPZVNfS2lLUFpxdGFyWmNlTnMtM3EtMTJIVXUwWmVLdXFEeGgtODdvVDVndW15cVI4dEpxRnVvaVYydFY2LUNjcGV1TFhmekkxazEzZ3o5bHRtMjBSNEl6Qi1LaXlkY0ZIaUk2Q2E3OGtERHQ0U0x5VmFZay1xTllVR1lTeUtBRzZnSlBHQ0VsN2RBNXEzQ2hB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "linfoma de Hodgkin",
+          "related_drugs": [
+            {
+              "slug": "metotrexato",
+              "name": "Metotrexato",
+              "url": "/drugs/metotrexato/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55753ecad775",
+      "title": "​El príncipe de Japón Masahito de Hitachi, hospitalizado por un infarto cerebral - Diario Estrategia",
+      "published": "2026-12-14T21:53:57+00:00",
+      "sources": [
+        {
+          "name": "Diario Estrategia",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1NLenNFVU5rUzdqQ0hIQllJM3VfTHlWNVJITnBBb0xHcldIVXlfbFpXa0YtWlUybERGUkRGQjJpTWUzRkRyWUVQSkNHUEhXRkR5NjhEVkNhUXlsNVowaWd0XzF4S0tIOWtQa25aWG9SUE1mOHhWZEV0ckl4M3cweFRhU1lKMGVLb1NWY3pfWVpBUUwxOElEZ3RaWTZfRXd5ZmJlTDJvUTRjejBTakhHc2paZVpKczAyYWttb082OEc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke disorder",
+          "keyword": "infarto cerebral",
+          "related_drugs": [
+            {
+              "slug": "flecainida",
+              "name": "Flecainida",
+              "url": "/drugs/flecainida/"
+            },
+            {
+              "slug": "sotalol",
+              "name": "Sotalol",
+              "url": "/drugs/sotalol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "519e759d49b3",
       "title": "Cáncer infantil: cuidar la salud mental también forma parte del tratamiento",
@@ -29,26 +1900,6 @@
               "url": "/drugs/clobetasol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6fc339835c44",
-      "title": "Ibuprofeno y naproxeno: cuál tiene mayor efecto, cuánto dura y qué riesgos debes conocer - El Debate",
-      "published": "2026-12-21T03:25:00+00:00",
-      "sources": [
-        {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2pwWEVsdWJyaF9mT3ZaeU8wX3Nhek8xa2JlQTZVWWtHOEdBMmhXWTNkd1ZwcUZTRW5IdEtVd3lpeF9ESHZYd0lHNlVvVmRsQmJiV0VZZFFabXFveTJjMEZROWwyODVISTJSbUhzT18xbGdTSTRiaWZBUGJBMXl0bW90TUFnVHR4NG5ObWs4SmxmSmwtN3NETEVZR0M4UFBLWHg5aDlPZW52WXkwV1JCRzQtWWpKRDZrTWtqUDRHUVZoak5Odl9DSlhEVlM5RjV0RDBqQllyeHNseGgwNnVoUEpn0gHnAUFVX3lxTFA2YlpwQkhKMTJUdHIzYVdBdXBsaDZRTFN2ckNzOUtobS1HNFZvLW5tZk1kUkl6X2xHX0ZNczlZSFhBQlpDZjRBdnBXOU5ZbWcxczVxc1ZWek9TLVpWckk3alFSWDJXcmotdkhfcUtzZXZsQjU5aktyV0NMUTFkMEJiUlYyTkFsSk1aM1VJN09wam9pYjZxNXJvbUhIellfOWhoTUJRdmNIakM3WU1JR3Q4bFF3cmVHdG9sMFFVR3c4X2NZazFMZ2VQWm1wSEZQQ2xXNjZUOFhfc1BRcEVwODB3bEd5RjNhVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "naproxeno",
-          "name": "Naproxeno",
-          "slug": "naproxeno",
-          "url": "/drugs/naproxeno/"
         }
       ]
     },
@@ -815,53 +2666,6 @@
       ]
     },
     {
-      "id": "e52481547826",
-      "title": "El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS",
-      "published": "2026-12-18T09:15:19+00:00",
-      "sources": [
-        {
-          "name": "iSanidad",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "38938abe4f70",
       "title": "Unión Europea registró 40 mil casos de cáncer ocupacional - Prensa Latina",
       "published": "2026-12-18T07:16:00+00:00",
@@ -1142,51 +2946,6 @@
               "slug": "tinidazol",
               "name": "Tinidazol",
               "url": "/drugs/tinidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
             }
           ]
         }
@@ -3002,41 +4761,6 @@
       ]
     },
     {
-      "id": "f1b354fbf650",
-      "title": "Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario",
-      "published": "2026-12-20T11:15:46+00:00",
-      "sources": [
-        {
-          "name": "TeleSol Diario",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "colon irritable",
-          "related_drugs": [
-            {
-              "slug": "glucagon",
-              "name": "Glucagon",
-              "url": "/drugs/glucagon/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "tropicamida",
-              "name": "Tropicamida",
-              "url": "/drugs/tropicamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a962953e671c",
       "title": "Sorokdo y la historia de la lepra",
       "published": "2026-12-20T01:13:02+00:00",
@@ -3766,36 +5490,6 @@
               "slug": "trazodone",
               "name": "Trazodone",
               "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7cbd1778f51",
-      "title": "Ronquera persistente: Un signo de alerta de cáncer de laringe.",
-      "published": "2026-12-17T09:56:24+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
             }
           ]
         }
@@ -6579,31 +8273,6 @@
       ]
     },
     {
-      "id": "41d85b2a8a2e",
-      "title": "Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública",
-      "published": "2026-12-17T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3132f2ac9822",
       "title": "Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad - Libertad Digital",
       "published": "2026-12-17T03:00:12+00:00",
@@ -7778,36 +9447,6 @@
       ]
     },
     {
-      "id": "107655b1d153",
-      "title": "El éxito de los 300 bidones solidarios contra el cáncer de Maria Gómez: \"Tu vida se para y entras en un paréntesis\"",
-      "published": "2026-12-19T05:00:07+00:00",
-      "sources": [
-        {
-          "name": "Telecinco",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6b6013c2660b",
       "title": "Señales de alerta que pueden relacionarse con el cáncer de colon",
       "published": "2026-12-19T00:50:09+00:00",
@@ -7832,248 +9471,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f8214fc3cd9",
-      "title": "Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza",
-      "published": "2026-12-19T00:34:00+00:00",
-      "sources": [
-        {
-          "name": "Diario Mendoza",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "lepra",
-          "related_drugs": [
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8071caaf8fe4",
-      "title": "Días y horarios para el duelo Lepra-The Strongest por Copa Libertadores - Diario El Sol Mendoza",
-      "published": "2026-12-19T00:05:26+00:00",
-      "sources": [
-        {
-          "name": "Diario El Sol Mendoza",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVY4WGRwTlpONGwzUF94NjMyZTQwd2g3MFZTbU80S3NpVWx4czljd1c0LTA3aDM0VDV5QXBDUFNJYmg3S0JEMWUtUnpZdU1RdllMRVN2WXBmbHB0U3hlQVpkTDdqSlV4ckdmNE83NVJvU0lsclNxa3VaSFZvSGhLU3hVQy1ieFIwT0diZUxadUZSU2dQdGVFN2FvaDJ5XzBTWVFwYVh4bw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "lepra",
-          "related_drugs": [
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "78efb22efe8f",
-      "title": "Dietas altas en proteína y riesgo de cálculos renales",
-      "published": "2026-12-18T21:57:47+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMzNmppX1VKbGdrTlpuM0FvRzdvZm51dk1qNVRpTGhnYjFBeGt2bnI4Rkd1YUxZaG94WFF3MXRwZ2lubTNrZkpPZHVIRlJtZDR4dXUzUkpKSkdoMUk0N0VSaWo0Z2NSQUF0c2hHNkw1WkVQZk56STk4SzlSTW1jZEk0SEp2eWJfMTFocThTVUF6dzdHRV9SeV9tcGJDRHM3SXVObXpwT2psWXA2eg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "cálculos renales",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5afa3d152a55",
-      "title": "La altura, el gran aliado de The Strongest: por qué la Lepra se juega tanto en Mendoza - MDZ Online",
-      "published": "2026-12-18T21:22:36+00:00",
-      "sources": [
-        {
-          "name": "MDZ Online",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeS1vWWJHYU5aaGtkanhHY09FeXdaS2NFRHRHZ09sVXlzcWlraEZjbEU1NlB5dWJVQ0dwZFZNTk0tV19GQVA1emdxU0RtbVk3UjRGWXRZYmZVYnZNWEtvSW1CbVItRkQtajJCa0pQSzBKY1h5YmpSNVRndUViTE54RTNreTE4c2xXMlhXbTBlZUpSa0JUWEl5OFlBc3RsSzBSZURmVnVyTkZzeDd5X2VRZ2Y0VDVkMkhBekRST3pFb1hvc2tBTTRVTGVvUXFFWWZNOGR4SXhn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "lepra",
-          "related_drugs": [
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0acf75b61370",
-      "title": "Baja en Newell’s: Matías Cóccaro no continuaría en la Lepra - El Ciudadano",
-      "published": "2026-12-18T17:52:55+00:00",
-      "sources": [
-        {
-          "name": "El Ciudadano",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzJFRlk2Z2VDZmVkc09XTVFLVWlNZDUxc2dwZ0J3SkdsSDFVUjV4bkVEdy1nTXU0QmdDUUFramRTbHZnNGozRmJieXlNa2VVOW9ydFMwNjFYdnJMMUhYXzNYdno0VTdpM1BYSjNxUnU1WlZQeUNyUktROFBUVk9heEZ1Rkx1Z1ZXOHNUV2pn0gGTAUFVX3lxTE5kZmJnYUZ3Tm9MWWVlQjJsN2ZtOElpQjlLN2w1TG1iTFc3Z3pxbmhxb3l5c2doRm8wR0FlRzNrcFZpOVI5TVp2SHFabmpybnJFY2pnRlplanVlS3g3Z29MZmd2bmhKbU1CSWEyVVBfMnpYTlJ6N04wRHREd3FwSVdzeDFYak5Qc1lLYVZXbXQxdlJmOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "lepra",
-          "related_drugs": [
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "500f363a6a80",
-      "title": "El Principado avanza en su plan integral contra el cáncer y el refuerzo de la prevención - La Voz de Asturias",
-      "published": "2026-12-18T17:27:35+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Asturias",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMlM5OU1mSEtJY00xMWxzbHdpd095SUJzdGtGSTB0SXI2Y0hjR0J5a25BWkdTQXRUbTVZZGNZQWZ5SVhnXzB5XzZwYk1tUGc1Y1JSSk00a3BIRVdWeXJMUldRLTh6Sl9NZjk2WmttXzJGNE02SDV4SXpPdnVSUjZ2Z0hjSkQ2X1NwU2VYRFRXTFVBVERkUlBwMElFdzB2UkQ2TkNLWUFWNWxfa0VPbDZfZy1qSTV2aGp2OE56MHZ1cDdIeFFoZmI4a2Eta21FdzE0QnpWMV81SEFwdVJpTFlsMzkyM1N4bm_SAYMCQVVfeXFMUE1vYWFVeUc0Um14YzFWRERMekozOElUakFjcVZmQkNZLXJmQnh6ZTd4ek5iaXo0V1JBcE05NE9sOUVQWkJHeng0TzZSTUtBUFF0S0VBbk00Y0ROa3FldVJhUDVMbzl5d0lFLUFGcWZDSi1kOEFBX1lsWHdaaTRCcVNXRl9yWFFNd21jam5hOF9zczQ3NWI1T3FpWWZFd2E3b0RJdERFT21xX1Z1RmRPaFB2YWpTNlh2YlI5UzZ6dl9oZUhTc0dOWi1tTXBReHlDWE1MLTVvN2tKM0hDRmFwZDNkdFE3Z19wYU5kekMwcldFajRlYzlVdFVPMXlzeGo2dHMzMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6fd970e9ad2e",
-      "title": "Comité de Salud en Sinaloa de Leyva revisa 50 casos de dengue, vacunación invernal y miasis",
-      "published": "2026-12-18T16:03:56+00:00",
-      "sources": [
-        {
-          "name": "Debate",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOUZoYklHNnBUOWVMeUdiQ3VzU21CSV9uYkptT2oyMy0wdnVLaHgycGh5eXlvWkItcmI5QzN4YVdZT05WemtvX3RJV1JISXRFeV93UzExdW1VY0Y0YUNRNklTMXhlMTA1SVppMWVvU05xVXZuZ1c1NG1HSGRsMnN0SjRsYVlYVUREOTJuZHhScmRJa1dVUTlTTnMyNXRuWkRiMTVieFNOQlRkVnFGOW5VU2hDWHdXQUNOX1B0cWIwRS1GZ0pfLXVlVlhPdGFmYlo0ajIwQ0ZJM1Q2YWFXZjZRYVJBSENkUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myiasis",
-          "keyword": "miasis",
-          "related_drugs": [
-            {
-              "slug": "griseofulvina",
-              "name": "Griseofulvina",
-              "url": "/drugs/griseofulvina/"
-            },
-            {
-              "slug": "metronidazol",
-              "name": "Metronidazol",
-              "url": "/drugs/metronidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a82993dd1bb",
-      "title": "Así está el ranking de clubes de la Conmebol: qué equipos argentinos integran el top 5 y qué puesto ocupa la Lepra - Diario UNO",
-      "published": "2026-12-18T15:51:00+00:00",
-      "sources": [
-        {
-          "name": "Diario UNO",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTF1NVhBa2VEY1IyaE5lWmdQc2JwZnJRaDktYzdBYWNZeVp0YVVsdkZJNkF6VExYX0w2SGJpZnhSY1AxSTdlbldZU3pZUDZqekxCUVVfV2RTY2cwczRYV1NvWHF6bTBfdlpDTzlQb3loSmZfNnFmWDluSFFkeUZMdWY1OXJ1MzRQRmF4VGZFVmZ2SnZOTEpCbWYxTmMyQm5oX1hVWlprQ2h4X1BnekRZR2xycmYtU2Z1VTN6Q0N2dnRrN1dZY3dGVTFXbHRjWEpMNTBEeGJ4QlVUUnhwdmhVNEpmVm9WZlp2R2VvSUt2bEh5d9IB9wFBVV95cUxNNkJKX05idFpfVkNpSWdacVQ0UHpfODl1WURETUlZV2FweFowRDNLQm5jRkNfcTlTWWM5aHVaRFlUa1RVZHhPZVpRSS1FTjNEdzhFVFNwVFRlOUc4TzdldXdLZEtleU80RWlfZGhhY3Rvd1NhU1Q5eFAtR2tRNGdUUGJ4RWRwT2dhU29wVHNPVF9XZ3J6ZFhuV0Itdi0yai1jdmZnR09KR3N6TVdkaG1LYnVpeDVrb0MydlZXQXNrcGRmQnB3UE9US28xMk5zOUFEV0NtdUlVcDJfU3FxNXh0eWtnSUREanN1Mi1nY2VwUjBaTDVtd2Jv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "lepra",
-          "related_drugs": [
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
             }
           ]
         }
@@ -8105,31 +9502,6 @@
       ]
     },
     {
-      "id": "f4c5a71e610c",
-      "title": "Los médicos advierten sobre los riesgos preocupantes que conllevan los síntomas similares a los del resfriado común.",
-      "published": "2026-12-18T14:21:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUQ2SG9zZU5mUUV6OTJmMWxMNElvdnhjSDV1ZGd0bHpOa0dNXzN5U1FFWHdSS1ViSjhteG5fejE4bzJTTUtkeldDSFdNaHRMN0ZRdlNZbG5Qc2VoNG1fQTh3Y0xXbDdDSW1faUptZ1BNQ3NmMVpMbWtJTlRpenhPYTd2WXRENEM4T2phYzRvS2JfcFZneFhGWDFKNnVoTWY1WmdNQ2Z3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "resfriado común",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8469955157c7",
       "title": "La Lepra enfrentará a The Strongest de Bolivia en la Fase 2 de la Copa Libertadores (mobile) - Mendoza 24",
       "published": "2026-12-18T11:26:35+00:00",
@@ -8155,66 +9527,6 @@
       ]
     },
     {
-      "id": "618621fb2313",
-      "title": "Casos de miasis por gusano barrenador en humanos llegan a 950 en México - El Mundo de Córdoba",
-      "published": "2026-12-18T06:12:56+00:00",
-      "sources": [
-        {
-          "name": "El Mundo de Córdoba",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUdtclE0R3dCTGwyUjJzUnUwLVJhXzFVWWlTQy1FSzdmNFlUR2ZwT0s0NEFaVzFhR0JGdXkwb0pSMTkta2hOZG83QlBWaTJlYWtjbXl6WDZCeUpZZ0NfeTJaZ2RmZHQ5U1NRRzBjZmhONUNzdGFvYWs2OHNWV2RGamNnR29zN2JVcHp1VkYySzNhaUZHZ1dzOEtZZHM0cDM3a1psZDZfWk5UR3FhRXFpM21NOTdJTVh6YVlsczNSZ3BpdklNZE5pblhNQzdDLV9wMlZJQURHR1I?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myiasis",
-          "keyword": "miasis",
-          "related_drugs": [
-            {
-              "slug": "griseofulvina",
-              "name": "Griseofulvina",
-              "url": "/drugs/griseofulvina/"
-            },
-            {
-              "slug": "metronidazol",
-              "name": "Metronidazol",
-              "url": "/drugs/metronidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f4043d4b21c5",
-      "title": "Colonoscopia: a qué edad hacerla según existan o no antecedentes familiares de cáncer de colon - 65 y más",
-      "published": "2026-12-18T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "65 y más",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLWNzX00zdFZncl9yQnlfc1hBeHRyZzRfV1R4dlFsLVQ1Ukw2MW84XzZhcE1fME9XTUJjNW5MOUNaX2d6emxPU2ZtUjM4R0pzMVk0N001YUFDcWVvNzZ5dFFYSnJpTF92dzFHQmJiY1hjZmFaYVZTbm9ZLUs3OEcwYk5ySnpHT1NYTEo4elQzWDNpMDJxeVhkdzBzT0ZITVRRQXNRMi02NG5sMWh6dUNwM2c1Q09UazZJaHIyaGlpQ29CZ25Cb3Z3Tk5JRFVRWTI2S0JHNXMyeDd0bURVVERtaENDZXE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "08cf80896cf5",
       "title": "¿Qué es Glemway, medicamento que aprobó FDA y que potencia la semaglutida para tratar la obesidad?",
       "published": "2026-12-18T02:50:31+00:00",
@@ -8230,157 +9542,6 @@
           "name": "obesity",
           "keyword": "obesidad",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7b51eaead951",
-      "title": "Hijo de “El Charro” Lomelí sufrió un infarto cerebral; está hospitalizado y requiere de apoyo - La Silla Rota",
-      "published": "2026-12-17T22:38:22+00:00",
-      "sources": [
-        {
-          "name": "La Silla Rota",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke disorder",
-          "keyword": "infarto cerebral",
-          "related_drugs": [
-            {
-              "slug": "flecainida",
-              "name": "Flecainida",
-              "url": "/drugs/flecainida/"
-            },
-            {
-              "slug": "sotalol",
-              "name": "Sotalol",
-              "url": "/drugs/sotalol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b3bfaa7eb5cb",
-      "title": "Cómo saber si tu perro tiene obesidad y cómo tratarla, según un veterinario - El Conquistador FM",
-      "published": "2026-12-17T22:26:07+00:00",
-      "sources": [
-        {
-          "name": "El Conquistador FM",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalJ3dXNsWVJyRUtkaXplTnlMekR1OXRETkhNZDhYSnV0dldIVGtEUDQ5R2J0TkU1YmFjWU1RRDZocjc0bVZTTURDeFEtR0RjSHBMMS10Vlh2Vi1QYVZldGlOUms3MFB1SXk1dURkWjhiUFM4Yjh3anpybEhEeU54STRhUjhhOUE2OGo3alZQWWVnTWxjZ1J0THJ0ZFZyLUl1d2szZ0c3eFJrM2ZiMjA5OGhkVnY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "cccd53613f58",
-      "title": "La Fundación contra el Cáncer de Piel ofrece cerca de 2,700 exámenes de detección en 2026. - The Skin Cancer Foundation",
-      "published": "2026-12-17T20:41:46+00:00",
-      "sources": [
-        {
-          "name": "The Skin Cancer Foundation",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDdVNExLUFpCMTVTVlRITjZwQ250RjVWUWNXY28wYWdrbTlpVVlhdndCQklWYnItcDg0SHBWWnBjQ2Q4UlRyTGE1Q1JITzVhU0dtNWtRVFdXVkRBemFxOVVpdzJuMDMtLW5pVmhkNW01Q09VZ2tqRTc5dTZmdllmbG0yd1pRX3RQelozUU5fUkpRb1NDbDVOOTVzc0lDMlNodUVYbQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "799e911fe2fc",
-      "title": "Flaco necesita ayuda para continuar su tratamiento contra la miasis en Atlántico - El Espectador",
-      "published": "2026-12-17T16:30:00+00:00",
-      "sources": [
-        {
-          "name": "El Espectador",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzNtWU5NR1pmaTd0V3BsTG94UEZWc1QxRG40TWc2UFhodHVkc0Z1bXlmMTlVdHZmclZwTWhnY014MGhkNXZLQWZqVW1weHZDTDBVWkhLVnJhX2ptblFtM1F2RkxyOWJHWGE3NHUwc3pqVVNWbGZMM1FmWm00NXo3TDk2NVQxUjJIbHpmNkJQX3dzZURqVHJ5TXNKM0U2cm1LRjByaDJuNlFSRWZmNjNBd1o5RFNqLWpKRmZmMGZfdi1yc0lGYXJ0VV84MTfSAeABQVVfeXFMUFp3QlFodkNmUG5wSXNIY2tYbFZUZE9WQU90amgxZkZ3MXowSjNuWnZ1SXUyWDc0dkMzSk54SHBaa2NJV2FydkRzWllleWRlOFNSTmJiQ05VTHBUNGxqQ2pMLU9Cc2hPanFIWWp2MkhDcnhCSDk0eTMwbXBSUTdzQ3B1RnItd1piOW1heHlMUmRUeVFUckRYNGZTY05kYXY4LXpwR1JLZnpCVElhdlBLSVN5MENYb0Z3TkpDT0E1bWxIYllHa29DUFVBTFo4UF9CZ3g1SUVuUGhQa1JYT21YS3A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myiasis",
-          "keyword": "miasis",
-          "related_drugs": [
-            {
-              "slug": "griseofulvina",
-              "name": "Griseofulvina",
-              "url": "/drugs/griseofulvina/"
-            },
-            {
-              "slug": "metronidazol",
-              "name": "Metronidazol",
-              "url": "/drugs/metronidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8ca8d05b5c07",
-      "title": "Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.",
-      "published": "2026-12-17T01:27:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "gota",
-          "related_drugs": [
-            {
-              "slug": "amiodarona",
-              "name": "Amiodarona",
-              "url": "/drugs/amiodarona/"
-            },
-            {
-              "slug": "carboximetilcisteína",
-              "name": "Carboximetilcisteína",
-              "url": "/drugs/carboximetilcisteína/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "adrenocortical insufficiency",
-          "keyword": "insuficiencia suprarrenal",
-          "related_drugs": [
-            {
-              "slug": "clobetasone",
-              "name": "Clobetasone",
-              "url": "/drugs/clobetasone/"
-            }
-          ]
         }
       ]
     },
@@ -8464,61 +9625,6 @@
               "slug": "midodrine",
               "name": "Midodrine",
               "url": "/drugs/midodrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e7d9ff97c68e",
-      "title": "Primera prueba de sangre para detectar diferentes tipos de cáncer es aprobada en Estados Unidos",
-      "published": "2026-12-15T23:42:17+00:00",
-      "sources": [
-        {
-          "name": "UnoTV",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUZYd2J6REtBUklORTkyZDY4bkxhcVNfak1LSE9kYXExUVQwOU45X2g1Z2Z5R0dKQTRkN2FBM0JlMFo2S0JJZEV3Z2thTy1HeVJSc3pyZWpxUm1KX3BiTjhiY2FLNm5wVTBaSmJaZUdkMld2SjgyNm9HYVRmeGtVZmd5N0MzbUM3T0ZZU3hwa1Y1UndWc2J6RlJMV1VhMVMtaHVaNHlwM0ZORWM4SHJ1cFMxOG5RWFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c82d76ac3a16",
-      "title": "¿Cuándo omitir radioterapia en infancias y adolescentes con linfoma de Hodgkin?",
-      "published": "2026-12-15T15:47:41+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVhjRWpzNVEwRkJvMEh1V0t6SVEyVWpPZVNfS2lLUFpxdGFyWmNlTnMtM3EtMTJIVXUwWmVLdXFEeGgtODdvVDVndW15cVI4dEpxRnVvaVYydFY2LUNjcGV1TFhmekkxazEzZ3o5bHRtMjBSNEl6Qi1LaXlkY0ZIaUk2Q2E3OGtERHQ0U0x5VmFZay1xTllVR1lTeUtBRzZnSlBHQ0VsN2RBNXEzQ2hB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hodgkins lymphoma",
-          "keyword": "linfoma de Hodgkin",
-          "related_drugs": [
-            {
-              "slug": "metotrexato",
-              "name": "Metotrexato",
-              "url": "/drugs/metotrexato/"
             }
           ]
         }
@@ -10900,116 +12006,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c63ab2bab6a2",
-      "title": "«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia",
-      "published": "2026-12-18T04:00:58+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migraña",
-          "related_drugs": [
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "clenbuterol",
-              "name": "Clenbuterol",
-              "url": "/drugs/clenbuterol/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalina",
-              "name": "Pregabalina",
-              "url": "/drugs/pregabalina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }

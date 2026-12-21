@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sotalol. 6 indicaciones predichas."
 permalink: /news/sotalol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Sotalol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sotalol?">
-<strong>Sotalol</strong> tiene actualmente <strong>9 noticias</strong> y 6 indicaciones predichas.
+<strong>Sotalol</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Sotalol con las últ
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
 
 ### [Hijo de “El Charro” Lomelí sufrió un infarto cerebral; está hospitalizado y requiere de apoyo - La Silla Rota](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5)
 
@@ -47,6 +47,16 @@ Esta página combina las indicaciones predichas por IA para Sotalol con las últ
 <span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
 
 Fuente: [La Silla Rota](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5)
+
+---
+
+### [​El príncipe de Japón Masahito de Hitachi, hospitalizado por un infarto cerebral - Diario Estrategia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1NLenNFVU5rUzdqQ0hIQllJM3VfTHlWNVJITnBBb0xHcldIVXlfbFpXa0YtWlUybERGUkRGQjJpTWUzRkRyWUVQSkNHUEhXRkR5NjhEVkNhUXlsNVowaWd0XzF4S0tIOWtQa25aWG9SUE1mOHhWZEV0ckl4M3cweFRhU1lKMGVLb1NWY3pfWVpBUUwxOElEZ3RaWTZfRXd5ZmJlTDJvUTRjejBTakhHc2paZVpKczAyYWttb082OEc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">infarto cerebral</span>
+
+<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
+
+Fuente: [Diario Estrategia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1NLenNFVU5rUzdqQ0hIQllJM3VfTHlWNVJITnBBb0xHcldIVXlfbFpXa0YtWlUybERGUkRGQjJpTWUzRkRyWUVQSkNHUEhXRkR5NjhEVkNhUXlsNVowaWd0XzF4S0tIOWtQa25aWG9SUE1mOHhWZEV0ckl4M3cweFRhU1lKMGVLb1NWY3pfWVpBUUwxOElEZ3RaWTZfRXd5ZmJlTDJvUTRjejBTakhHc2paZVpKczAyYWttb082OEc?oc=5)
 
 ---
 

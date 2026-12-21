@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasone. 10 indicaciones predichas."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobetasone?">
-<strong>Clobetasone</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobetasone</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobetasone con las 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Insuficiencia suprarrenal debida al abuso de analgésicos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
+
+---
 
 ### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
 

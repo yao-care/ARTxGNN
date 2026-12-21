@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Isoxsuprina. 10 indicaciones predichas."
 permalink: /news/isoxsuprina/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Isoxsuprina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Isoxsuprina?">
-<strong>Isoxsuprina</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Isoxsuprina</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Isoxsuprina con las 
 <p><a href="{{ '/drugs/isoxsuprina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Advertencia: El virus sincitial respiratorio (VSR) puede causar neumonía e insuficiencia respiratoria grave.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVllwUjZPZjJvakJkdlRwMFNLNEhMZHczRXNEZFhyMlVib3dEZThrTUxfbGdOMHdmUXI1NXk4UW0ycGp4U29JOFpRUUdmaGdmOVVMZXd1Z3lZczhBX1g1dGltbGFmUkdaLVpqbmtFS0xHOWtfLVRxSDVkd0dlOE0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">insuficiencia respiratoria</span>
+
+<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVllwUjZPZjJvakJkdlRwMFNLNEhMZHczRXNEZFhyMlVib3dEZThrTUxfbGdOMHdmUXI1NXk4UW0ycGp4U29JOFpRUUdmaGdmOVVMZXd1Z3lZczhBX1g1dGltbGFmUkdaLVpqbmtFS0xHOWtfLVRxSDVkd0dlOE0?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlVtcXJtVU9kMlBWdVc3QXhVR0tOeU02SlJMMEdiaWdBS1NUNms2S2Q5ckxYekNYQXoyYnZSTU1nOFIzY2dhQ3hNUDNramhBek5ya3p3Sm9Ed2ZFak83Y3B4MTZCY0tnZUNfbUtLdE93OHcxRUhoS3hkZXJkZVphMmJFUXBpSVlISC16Sm9RbVRYN1FNdmVz?oc=5)
+
+---
 
 ### [Bebé recién nacida es trasladada de emergencia a Durango por insuficiencia respiratoria](https://news.google.com/rss/articles/CBMihgFBVV95cUxONm1vRENpLVVNbVppSVg3bkJIU0hXNFkyb0VGMS0yLWZpNE9WbzVUYjl4TkNxZWxLSVFkSVNWd1ljNldPbEdKUUdmalh0YjJodWFXQXFwR0k1Y1RlTVNnQmExYnF3cmV1d3ZzNzJNTjNJSFpNSlQxcDNwVTh0cHJIV2JnNVdUZ9IBhgFBVV95cUxNN3M2Rzk2bGRXamZ4Q2tqYkhmN191RVYteFdUN04yVGJSY053QnNka2N2eEpwN0hUQVlya3lzcE9vTFNBRk1aQUNDdDlTQ0FHazJCbW5jSzFiMURNWl9CaDlOUHQ1d1JCWjlzOThWT3UtYWRkdENLLXRBRUZ2TmxYVHhnbUNYdw?oc=5)
 
