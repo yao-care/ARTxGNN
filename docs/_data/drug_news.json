@@ -694,7 +694,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/tendinitis/",
@@ -863,7 +863,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -968,6 +968,11 @@
       "url": "/news/anxiety-disorder/",
       "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/alcohol-withdrawal-delirium/",
+      "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
@@ -1178,7 +1183,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1188,7 +1193,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     }
   ],
   "/drugs/indometacina/": [
@@ -1232,6 +1237,13 @@
       "count": 1
     }
   ],
+  "/drugs/ivermectina/": [
+    {
+      "url": "/news/ivermectina/",
+      "title": "Noticias sobre Ivermectina",
+      "count": 1
+    }
+  ],
   "/drugs/ketoconazole/": [
     {
       "url": "/news/ketoconazole/",
@@ -1248,12 +1260,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1328,7 +1340,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/tendinitis/",
@@ -1365,6 +1377,11 @@
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
       "count": 16
+    },
+    {
+      "url": "/news/mebendazol/",
+      "title": "Noticias sobre MEBENDAZOL",
+      "count": 1
     }
   ],
   "/drugs/memantine/": [
@@ -1489,12 +1506,12 @@
     {
       "url": "/news/moxifloxacina/",
       "title": "Noticias sobre Moxifloxacina",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/naphazoline/": [
@@ -1624,12 +1641,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/oxazepam/": [
@@ -1677,12 +1694,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "Noticias sobre Oxymetazoline",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     }
   ],
   "/drugs/oxytetracycline/": [
@@ -2006,6 +2023,18 @@
       "count": 2
     }
   ],
+  "/drugs/thiocolchicoside/": [
+    {
+      "url": "/news/thiocolchicoside/",
+      "title": "Noticias sobre Thiocolchicoside",
+      "count": 2
+    },
+    {
+      "url": "/news/alcohol-withdrawal-delirium/",
+      "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
+      "count": 2
+    }
+  ],
   "/drugs/thioridazine/": [
     {
       "url": "/news/thioridazine/",
@@ -2146,7 +2175,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/pulmonary-hypertension/",

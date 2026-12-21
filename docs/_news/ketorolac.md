@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketorolac?">
-<strong>Ketorolac</strong> tiene actualmente <strong>19 noticias</strong> y 3 indicaciones predichas.
+<strong>Ketorolac</strong> tiene actualmente <strong>22 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (22)
+
+### [México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
+
+Fuente: [MARCA](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5)
+
+---
+
+### [¡Baches, el dolor de cabeza de los tabasqueños! - Tabasco HOY](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5VmZSUUNhY0JkWGZXZDZFY0VVTndxMTY4OWxCbHotY01wZkVDeWc2YllvVFhlaEJQOWZEYjJWSnhpWWpDcmwtbEJlZGw5RENsRDA3a2o4dnQ4ak1tU3dreVRUTzJtS2lzY1ctZkJyVFh1ZUtRWmc2eXI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
+
+Fuente: [Tabasco HOY](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5VmZSUUNhY0JkWGZXZDZFY0VVTndxMTY4OWxCbHotY01wZkVDeWc2YllvVFhlaEJQOWZEYjJWSnhpWWpDcmwtbEJlZGw5RENsRDA3a2o4dnQ4ak1tU3dreVRUTzJtS2lzY1ctZkJyVFh1ZUtRWmc2eXI?oc=5)
+
+---
+
+### [El dolor de cabeza de los contenedores en Príncipe Benavides: vecinos y comerciantes denuncian deficiencias - La Ciutat](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUNkQzdvZF9BTG5uZHhNUTVIazd3OGlWbWt2LXVCWnJMVmUwYzgxOExHcDU1bkY0QWNhTTE0U0VuT1oyb05fVjdac1lOWkFXS2Rlb3BsWjZrNU9PR29oYXlqYmJ1S0IybDNZalBoZVJ4dms5Q3R2TG41RkhfYk5SeDRWOUY0cmxDcUd6MFVwRDlBbUsxSTBnRjhWWjV1cnhjWmo2UFRPWUVyQU4weENoaWhqUUIxbFhFY2JtU29OeHBFRG1STTFhYmdjQUpkb2ZrR1RTMlQyY09DRVRWN29xUNIB5gFBVV95cUxNeWZLY2ZCeDBpTl9zcXFSVDVTWER5aUlpZEdfVURUNTBwOXdGeG1fQ2NfLWJEVWFxUXFvcUNuYXdGVGZvalp3Vkt3T3BiTVZJVzNXOUFYSjExeFFWUWNsai1FMlpGMUVPYmhZWkpNVWhYRUlIR1NJVkJ2NEF1bW1yTUYxbklaRXZja1AwNWpESER6eWFiUGtwU1BZZGphZzdhaklOMEwzckxnY1pXX0owcmJsdjVyTU1QZzViRzJCZW04Q2VPc2tiU3RiSmNYbUwzODRmSDc1VTE0b1VFcFVTMXhTb19rUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
+
+Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUNkQzdvZF9BTG5uZHhNUTVIazd3OGlWbWt2LXVCWnJMVmUwYzgxOExHcDU1bkY0QWNhTTE0U0VuT1oyb05fVjdac1lOWkFXS2Rlb3BsWjZrNU9PR29oYXlqYmJ1S0IybDNZalBoZVJ4dms5Q3R2TG41RkhfYk5SeDRWOUY0cmxDcUd6MFVwRDlBbUsxSTBnRjhWWjV1cnhjWmo2UFRPWUVyQU4weENoaWhqUUIxbFhFY2JtU29OeHBFRG1STTFhYmdjQUpkb2ZrR1RTMlQyY09DRVRWN29xUNIB5gFBVV95cUxNeWZLY2ZCeDBpTl9zcXFSVDVTWER5aUlpZEdfVURUNTBwOXdGeG1fQ2NfLWJEVWFxUXFvcUNuYXdGVGZvalp3Vkt3T3BiTVZJVzNXOUFYSjExeFFWUWNsai1FMlpGMUVPYmhZWkpNVWhYRUlIR1NJVkJ2NEF1bW1yTUYxbklaRXZja1AwNWpESER6eWFiUGtwU1BZZGphZzdhaklOMEwzckxnY1pXX0owcmJsdjVyTU1QZzViRzJCZW04Q2VPc2tiU3RiSmNYbUwzODRmSDc1VTE0b1VFcFVTMXhTb19rUQ?oc=5)
+
+---
 
 ### [Un neurólogo y un paciente desmontan los mitos de la migraña: "Considerarla un dolor de cabeza es como decir que una neumonía es un ataque de tos"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
 

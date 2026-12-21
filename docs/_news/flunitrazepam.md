@@ -31,7 +31,7 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <li>migraña con aura de tronco encefálico (migraine with brainstem aura)</li>
 <li class="indication-matched">anxiety<span class="indication-tag">📰 ansiedad</span></li>
 <li>anxiety disorder</li>
-<li>alcohol withdrawal delirium</li>
+<li class="indication-matched">alcohol withdrawal delirium<span class="indication-tag">📰 delirium tremens</span></li>
 <li>agoraphobia</li>
 <li>tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy)</li>
 <li>atrophoderma vermiculata</li>
@@ -59,6 +59,16 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
+
+---
+
+### [La lucidez del delirio en Delirium tremens, de Javier Vásquez](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Relación: “delirium tremens” → indicación predicha «alcohol withdrawal delirium» (L5)</span>
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
 
 ---
 
@@ -362,6 +372,16 @@ Fuente: [Vitónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm45YVd
 
 ---
 
+### [JAVIER VÁSQUEZ PRESENTA HOY SU SEGUNDO POEMARIO, “DELIRIUM TREMENS”](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlBEVFJPU2gwenZ5bktOR3VpT1d5QmRNMVdvdUJLWFJpVTJFMnpXY1ktNUxiekEwS3lsa1ViVzlNZGVGR2Z6WjFwTnNya0RieGNJaWNWS0J0eGxuTUVYODdKRGcyQzlWVU03azJ4aTJFWjFic2l5RzVDWEpqb1RSMWZOcE13MjdsTmN3TWM1V25Ta05oYTEwcUZnRTM1cTFDMWJmX3Bn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Relación: “delirium tremens” → indicación predicha «alcohol withdrawal delirium» (L5)</span>
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlBEVFJPU2gwenZ5bktOR3VpT1d5QmRNMVdvdUJLWFJpVTJFMnpXY1ktNUxiekEwS3lsa1ViVzlNZGVGR2Z6WjFwTnNya0RieGNJaWNWS0J0eGxuTUVYODdKRGcyQzlWVU03azJ4aTJFWjFic2l5RzVDWEpqb1RSMWZOcE13MjdsTmN3TWM1V25Ta05oYTEwcUZnRTM1cTFDMWJmX3Bn?oc=5)
+
+---
+
 ### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
 
 2026-12-17 <span class="news-indication-tag">migraña</span>
@@ -525,26 +545,6 @@ Fuente: [El Periódico de Aragón](https://news.google.com/rss/articles/CBMipgFB
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
-
----
-
-### [Alberto Cormillot advirtió sobre los riesgos de los relojes inteligentes: pueden generar ansiedad y obsesión por la salud - Radio Mitre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFQyYm42d1c2UWR5LVNzR2VVZ01hbmRQZldBaWM5YzZtNXhJRVRVc1ZRekNuWDQzQkROX1pQb3NCV2pad1VtbThQam9LZEVxSmg4SVBOZGZ6TkhoaE9VNmZBcUtsSDdXT3NtMFJBRkx2NmF0VER6TGRHUUJXT0g0SU5oeE1jVFdVNTZSNGRQTmFyb052NEtjWW8ydlB5Z1dxUkwxMzdyUl9nZ1lZNks5dWZQYUU1MmhaS0ZpVGRTbXdUREtXMHNnZ05pOENuOUVXQ3hjdFdMdXRIQnJ6VFFVX1Q1WXdnNU5ETFRBZFVQYVpfcFZoZVZ2SU1HREtTYmNtVmhZ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFQyYm42d1c2UWR5LVNzR2VVZ01hbmRQZldBaWM5YzZtNXhJRVRVc1ZRekNuWDQzQkROX1pQb3NCV2pad1VtbThQam9LZEVxSmg4SVBOZGZ6TkhoaE9VNmZBcUtsSDdXT3NtMFJBRkx2NmF0VER6TGRHUUJXT0g0SU5oeE1jVFdVNTZSNGRQTmFyb052NEtjWW8ydlB5Z1dxUkwxMzdyUl9nZ1lZNks5dWZQYUU1MmhaS0ZpVGRTbXdUREtXMHNnZ05pOENuOUVXQ3hjdFdMdXRIQnJ6VFFVX1Q1WXdnNU5ETFRBZFVQYVpfcFZoZVZ2SU1HREtTYmNtVmhZ?oc=5)
-
----
-
-### [La ansiedad por la inteligencia artificial pasa del temor por el empleo al existencial](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESnBHa2FabUxwRDJZTno2V3RPbGh1RHFEdjRNRG1KQ0Z2cWtReHVrZlBvdXhJTTF1TTAyX011Z0NwSUtGdy1LU1lQOVBnOS1mcHFLb283WVNOV1A5cFVkcW9lVFpJNk5nQ3dtaDFjMWEwaWpQVW9z?oc=5)
 
 ---
 

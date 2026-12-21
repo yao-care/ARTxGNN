@@ -1,7 +1,81 @@
 {
-  "generated": "2026-12-21T14:56:18.347688+00:00",
-  "count": 1014,
+  "generated": "2026-12-21T22:32:03.964001+00:00",
+  "count": 1027,
   "news": [
+    {
+      "id": "fc1254ad71a3",
+      "title": "Medicamentos falsificados para diabetes y obesidad: un riesgo que puede agravar la enfermedad - El Sol de México",
+      "published": "2026-12-21T20:26:12+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3319ed1b705e",
+      "title": "México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana",
+      "published": "2026-12-21T20:01:40+00:00",
+      "sources": [
+        {
+          "name": "MARCA",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8b7d9a5c9564",
       "title": "Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo",
@@ -27,6 +101,106 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ede322142ca6",
+      "title": "¡Baches, el dolor de cabeza de los tabasqueños! - Tabasco HOY",
+      "published": "2026-12-21T13:11:52+00:00",
+      "sources": [
+        {
+          "name": "Tabasco HOY",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5VmZSUUNhY0JkWGZXZDZFY0VVTndxMTY4OWxCbHotY01wZkVDeWc2YllvVFhlaEJQOWZEYjJWSnhpWWpDcmwtbEJlZGw5RENsRDA3a2o4dnQ4ak1tU3dreVRUTzJtS2lzY1ctZkJyVFh1ZUtRWmc2eXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3178cbf09d8e",
+      "title": "El Gobierno reorganiza la ANMAT: cambio de nombre, nuevas funciones y un plan de modernización",
+      "published": "2026-12-21T13:02:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHFhZEY1U2dmcHJ1c3dlT05XWW1Qb3k4WWhTSWhVM0hCS2hSUGJUOVBCSXdQUlQ1MkJGN0JOX1VtdEd5WTdhNE1ta0hIb1pkaUtIMGxMSEI0WFZRREJtNHlOMHRfZkhLWFF0RWVoeE1ONGtTbTBWendkbzdtczctejlHSC1PMWUtNVoyQ1VZTkJVS2t2Tkx5dEhkOGIwd3YyY0Qzc051RkNoU2phc3YtVkszeHBLa0FhY0lpSHRoUXQ1bEJKbm5tdWZyS0tLaWPSAeoBQVVfeXFMT25PWGxVU3FhX2p6YkZfRXhIUEc5UWtxakdrRjFkYlIyRks4dU5fekR2ZDNCc1FyOEdSQWJHUjFiOGFUZGNhNXlVLVRWNDJjS1N0SXdGLWJkejBiNUtKcHpmUmc1bnJfQWJUMW44TUEtVm41WnItX3BwblpJNnNlN2ItY3diV1BNY01uRzgzeWozNmo1RE1HZ3RmR0JyQVdQTkVyTkk5aXNTRnJYR3pTX2U1OUNtbkdMSWg4NEVYakNoblJsaXQ1NW45MzNhYTdaNnVNNFd0b2xsSEY0ZnQxSnhjaG5pQ2M5WkZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
             }
           ]
         }
@@ -143,50 +317,85 @@
       ]
     },
     {
-      "id": "8c94f9651ce5",
-      "title": "La Lepra, el Lobo y el Tomba, ante un martes clave: los sorteos de la AFA que marcarán su camino en 2027 - Sitio Andino",
-      "published": "2026-12-21T10:38:00+00:00",
+      "id": "9738f6cc3f9f",
+      "title": "El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales - Gaceta Médica",
+      "published": "2026-12-21T10:12:26+00:00",
       "sources": [
         {
-          "name": "Sitio Andino",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdUWEswb1dJV1NqdnJkLWgxbHV1LUtSTVhsTzBJaUI5Y3BhREo3TkREcHQ3N3hadE1DTFhxclRVbkFWcFE2NjI3RlQ3bmpXNXJkMFZjeWNoZ0JNSGZUNzFzd3E2NUpndWNtRDUxM3pUYnppcU85V0FqdlAySjZiaVhjMGkwSzN4YWRaQktjVG1NWDRiQWswdGhhRHh5a2Z3YTIyam1jVDhKLTVFcUk5R193OVlmVTQyeTRNWG5XUEhRdDdzM3E1c3I2aVpidkhtaEIxbjdHZVE5RUV30gHiAUFVX3lxTFBxemxubEREMEdiajA4OWZuQXFDby1neGtrcjN3UFUtRGpuN3haRzR4LXRKaUxHUlExd0RRN3AxVG9Ya21OU0d3T1pfRzRqbWhFOXhPcXE5S1A0N2owUy1zT3dFaWJmbWpRa2wzQnFid1ZhX18tNVFRUW1RZm9FenNDZC1pV2FvSmRfRmktYXhUempiVXBBVHRETHFNd09wUlBNb3FHOWR6emRwYWF3aVczaldWQ0owaDI4RTdJTTZlRWliTHZlMl8zcWxOUHEzTm1zQkdISTgzWFRmOHYyWmt4cnc?oc=5"
+          "name": "Gaceta Médica",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "leprosy",
-          "keyword": "lepra",
+          "name": "cancer",
+          "keyword": "cáncer",
           "related_drugs": [
             {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
             }
           ]
         }
       ]
     },
     {
-      "id": "a111ba4f5068",
-      "title": "Isquemia mesentérica aguda 2027: jornada en Barcelona - Noticias Endovasculares",
-      "published": "2026-12-21T06:13:18+00:00",
+      "id": "e4fae499c716",
+      "title": "El dolor de cabeza de los contenedores en Príncipe Benavides: vecinos y comerciantes denuncian deficiencias - La Ciutat",
+      "published": "2026-12-21T08:37:00+00:00",
       "sources": [
         {
-          "name": "Noticias Endovasculares",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXRpWXJzRnRRb1hKM05sOTB0cm5jLUd0b0R2SENkZTZ6aXh1Ny1IdlRYaG1UUWRILUVyOWNyUTFwSk5mZjNZYkg5QWJMb2RtTW9uWVNzZGJzTThEczVGY01ra3FFVldodFRJcERoMXU0Q0h6MDF5bG4yUlVfeDJoUDlURGNKSE1iYmh5Qnk0RmlUUU0?oc=5"
+          "name": "La Ciutat",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUNkQzdvZF9BTG5uZHhNUTVIazd3OGlWbWt2LXVCWnJMVmUwYzgxOExHcDU1bkY0QWNhTTE0U0VuT1oyb05fVjdac1lOWkFXS2Rlb3BsWjZrNU9PR29oYXlqYmJ1S0IybDNZalBoZVJ4dms5Q3R2TG41RkhfYk5SeDRWOUY0cmxDcUd6MFVwRDlBbUsxSTBnRjhWWjV1cnhjWmo2UFRPWUVyQU4weENoaWhqUUIxbFhFY2JtU29OeHBFRG1STTFhYmdjQUpkb2ZrR1RTMlQyY09DRVRWN29xUNIB5gFBVV95cUxNeWZLY2ZCeDBpTl9zcXFSVDVTWER5aUlpZEdfVURUNTBwOXdGeG1fQ2NfLWJEVWFxUXFvcUNuYXdGVGZvalp3Vkt3T3BiTVZJVzNXOUFYSjExeFFWUWNsai1FMlpGMUVPYmhZWkpNVWhYRUlIR1NJVkJ2NEF1bW1yTUYxbklaRXZja1AwNWpESER6eWFiUGtwU1BZZGphZzdhaklOMEwzckxnY1pXX0owcmJsdjVyTU1QZzViRzJCZW04Q2VPc2tiU3RiSmNYbUwzODRmSDc1VTE0b1VFcFVTMXhTb19rUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "ischemic disease",
-          "keyword": "isquemia",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
           "related_drugs": [
             {
-              "slug": "ticagrelor",
-              "name": "Ticagrelor",
-              "url": "/drugs/ticagrelor/"
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -339,6 +548,381 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffbaf8152832",
+      "title": "La lucidez del delirio en Delirium tremens, de Javier Vásquez",
+      "published": "2026-12-20T19:13:00+00:00",
+      "sources": [
+        {
+          "name": "ProyContra",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alcohol withdrawal delirium",
+          "keyword": "delirium tremens",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "thiocolchicoside",
+              "name": "Thiocolchicoside",
+              "url": "/drugs/thiocolchicoside/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7e4309c1954",
+      "title": "La Ivermectina y el Mebendazol exhiben actividad anticancerígena en 25 tipos de cáncer humano",
+      "published": "2026-12-19T11:01:55+00:00",
+      "sources": [
+        {
+          "name": "CienciaySaludNatural.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWpBY2hJMU8yU0NXQWJWaHJrczU2STJDeWJhZE9kcGNwbm1SZ2tWNi1XQzRSWnNxalAyeHdybGRZLXRfQ2diVWJacmJyU05yVUpUSzMydVFzV0EzZmtDQ3pHakcxMGlGOFBpM2R5d2FWSkFEejFONWNRTzd2TW5oc1lkdXVrai1kOGRCSzR5TGVHYlBuZ3N0U3cyc0I2MVEtR3g4UUZvTmxTZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ivermectina",
+          "name": "Ivermectina",
+          "slug": "ivermectina",
+          "url": "/drugs/ivermectina/"
+        },
+        {
+          "type": "drug",
+          "keyword": "mebendazol",
+          "name": "MEBENDAZOL",
+          "slug": "mebendazol",
+          "url": "/drugs/mebendazol/"
+        },
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aabfd46b3350",
+      "title": "JAVIER VÁSQUEZ PRESENTA HOY SU SEGUNDO POEMARIO, “DELIRIUM TREMENS”",
+      "published": "2026-12-17T18:39:00+00:00",
+      "sources": [
+        {
+          "name": "ProyContra",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlBEVFJPU2gwenZ5bktOR3VpT1d5QmRNMVdvdUJLWFJpVTJFMnpXY1ktNUxiekEwS3lsa1ViVzlNZGVGR2Z6WjFwTnNya0RieGNJaWNWS0J0eGxuTUVYODdKRGcyQzlWVU03azJ4aTJFWjFic2l5RzVDWEpqb1RSMWZOcE13MjdsTmN3TWM1V25Ta05oYTEwcUZnRTM1cTFDMWJmX3Bn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alcohol withdrawal delirium",
+          "keyword": "delirium tremens",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "thiocolchicoside",
+              "name": "Thiocolchicoside",
+              "url": "/drugs/thiocolchicoside/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7125ebeaef1d",
+      "title": "La asociación gallega Asotrame reparte postales de Navidad a los pacientes con cáncer hematológico ingresados en el Hospital de A Coruña - La Opinión A Coruña",
+      "published": "2026-12-17T18:04:00+00:00",
+      "sources": [
+        {
+          "name": "La Opinión A Coruña",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0RQVXQ2ZGNqU3FRY0RlMkRhZHBYNndIb0lJMm9yMmJUbEJOSE93R1VUZVhmUXlsdmlHMkJ0LXprRXp2blE0R2FyQ3VMak82Ri15TF8wbHVLd0R1OVhsd2U2M0F1eGhjbUVva2FnS0Jxd2lNeGJtRVZqV1pTNWgwbjNCd0VEYkR1SXV0X2ctLUk2NjV2Uk5UQjQ0TVl1OTFPV1ZrSzZjdmVRNXFR0gGyAUFVX3lxTE9xcURwc3hHZUhJUGlqa3g4M2oxaEx5bVBCVWZ5MzVvQ09rZWxlMUNHYW5lUFBRV1A4NWNhNWZHd2pZRVlCSGdXYWwzbERabWF4TkZabFoyRE9USjRCdjlkVFlrYmJYMVZxZ0UzbFA0WVAzRmRYcDZhUkdoWTRqeV9CcUlyQ0l2d0FNZkVYMWszSEJuZmRIc3R3RXhhUzlWN1NQQ0hSLUw4NDhuLVhEVnB6SHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "cáncer hematológico",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacina",
+              "name": "Moxifloxacina",
+              "url": "/drugs/moxifloxacina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6b852570050",
+      "title": "Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: \"Me han estafado\" - Antena 3",
+      "published": "2026-12-17T17:14:56+00:00",
+      "sources": [
+        {
+          "name": "Antena 3",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "328a675da4a4",
+      "title": "Los trasplantados de médula reparten postales solidarias en el Chuac entre los pacientes de cáncer - La Voz de Galicia",
+      "published": "2026-12-17T09:25:09+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmxJYTNyUmw0TnhZLWZIdTFtSFZwdTNqeGozYVB3ZWJ0YjcyZFNJZ3hHTmJPVXZOZkM0TDZnOGZfUG5DdENyWm9hOXd5bUhPbFhzVVJ1Ynhxd3NneHdzQy1vWFE4VXRJSmlDNUJaZEVmOFZaX3poUjBsVnBPU3NLaVNQZ0RrNmFxSVZLcXJiemhveUc3OXFDWTZxUlpySHRhNkk4MzJPTl9BaFlXM0pLTTluNUtxTDBMX05ETERSc08wODgxREQ5WlZNZkM4OXFxeFBHOGlRTmxHRDVMRlpnLWVWU3JEcndTcGpMcVkyNHdFQTNldmfSAZICQVVfeXFMUGRmN1JNalVtcmJUUTludGVUREJZZDZGXzNtUTBiSEEyMjNIY2VVWXZHNWJYZXRhWUtoa2pkYWVzWjJaS05QSjUzbXhJaUlsVUtJS01RVGVXblZBSWV5b0NwNFlncHQybDgyN2tKVlQ3b0hYZmpxUjJLYjBZaHJCVE93bTJjWEZ0dU5hZzgxaU8wVVBBWFBtOVp5eDZsWTI0Qk9PaHlzcHJxVkxLZ3hNRUpPZjU4TldfUy1zUkc0akpkTVBmYzRPeV9EZlJXVlZwTS1KV0g0WUtlbnVuNEd3eE5VNkhpWEJMbFNWcEF0ZXlJSmpENzNyckowdGlSNVFsb1JJSXROS1NQWXZMSkM4N2RzUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2546bd847f95",
+      "title": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español",
+      "published": "2026-12-16T06:13:56+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "cáncer de vulva",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            },
+            {
+              "slug": "natamycin",
+              "name": "Natamycin",
+              "url": "/drugs/natamycin/"
+            },
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7041584f1b1d",
+      "title": "Tres familias usaron el piso para cáncer hematológico en Vigo",
+      "published": "2026-12-16T05:40:00+00:00",
+      "sources": [
+        {
+          "name": "Atlántico",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkh1aE52bnhaajRLc0J6MVNOZEN1aVlYNHpzMUxHMWhMLTRxcHNoTVlSX19kbkdMWWdTa3h4WFJSSDhxU29Na19xQkpVdVhHNWFpeTlUaGRxV2xDRnQwRWtQVjdncE1PSXVyemtVV2NvdW9OU2prQ3QxWXA0Y19tRDRNUWd2WE9LQXp2M2ZBcm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "cáncer hematológico",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacina",
+              "name": "Moxifloxacina",
+              "url": "/drugs/moxifloxacina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7fae21321f4",
+      "title": "UChicago Medicine investiga cómo aprovechar las células inmunitarias contra el cáncer - Mi Punto de Vista",
+      "published": "2026-12-16T03:27:52+00:00",
+      "sources": [
+        {
+          "name": "Mi Punto de Vista",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3k4dmVoOWFiVGl1UkwyOGN1RFpSVmhQdmVSQ2xwZjMtakoxUzhzN3ZYRS1jMFFRNTVPSXdCN2k1Z2hZSEdOLWx0NmJ3MmtPbXl0c2tKcW93SzNFamNKLWZ5eF80TTlQY0dwVW5zSVkwaHg1elVsSGxWWkQ4TUxHQl8wNlgtWjJwY0ZELWxRRWx3VFcwNTZ4bXpSUjNLMzJTMzdWajJTUUt3ZC1LMkZ5NS1VOHVLMVpXbUsyMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c94f9651ce5",
+      "title": "La Lepra, el Lobo y el Tomba, ante un martes clave: los sorteos de la AFA que marcarán su camino en 2027 - Sitio Andino",
+      "published": "2026-12-21T10:38:00+00:00",
+      "sources": [
+        {
+          "name": "Sitio Andino",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdUWEswb1dJV1NqdnJkLWgxbHV1LUtSTVhsTzBJaUI5Y3BhREo3TkREcHQ3N3hadE1DTFhxclRVbkFWcFE2NjI3RlQ3bmpXNXJkMFZjeWNoZ0JNSGZUNzFzd3E2NUpndWNtRDUxM3pUYnppcU85V0FqdlAySjZiaVhjMGkwSzN4YWRaQktjVG1NWDRiQWswdGhhRHh5a2Z3YTIyam1jVDhKLTVFcUk5R193OVlmVTQyeTRNWG5XUEhRdDdzM3E1c3I2aVpidkhtaEIxbjdHZVE5RUV30gHiAUFVX3lxTFBxemxubEREMEdiajA4OWZuQXFDby1neGtrcjN3UFUtRGpuN3haRzR4LXRKaUxHUlExd0RRN3AxVG9Ya21OU0d3T1pfRzRqbWhFOXhPcXE5S1A0N2owUy1zT3dFaWJmbWpRa2wzQnFid1ZhX18tNVFRUW1RZm9FenNDZC1pV2FvSmRfRmktYXhUempiVXBBVHRETHFNd09wUlBNb3FHOWR6emRwYWF3aVczaldWQ0owaDI4RTdJTTZlRWliTHZlMl8zcWxOUHEzTm1zQkdISTgzWFRmOHYyWmt4cnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a111ba4f5068",
+      "title": "Isquemia mesentérica aguda 2027: jornada en Barcelona - Noticias Endovasculares",
+      "published": "2026-12-21T06:13:18+00:00",
+      "sources": [
+        {
+          "name": "Noticias Endovasculares",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXRpWXJzRnRRb1hKM05sOTB0cm5jLUd0b0R2SENkZTZ6aXh1Ny1IdlRYaG1UUWRILUVyOWNyUTFwSk5mZjNZYkg5QWJMb2RtTW9uWVNzZGJzTThEczVGY01ra3FFVldodFRJcERoMXU0Q0h6MDF5bG4yUlVfeDJoUDlURGNKSE1iYmh5Qnk0RmlUUU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "isquemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
             }
           ]
         }
@@ -2900,58 +3484,6 @@
       ]
     },
     {
-      "id": "2546bd847f95",
-      "title": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español",
-      "published": "2026-12-16T06:13:56+00:00",
-      "sources": [
-        {
-          "name": "Lab Medica en Español",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "cáncer de vulva",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "natamycin",
-              "name": "Natamycin",
-              "url": "/drugs/natamycin/"
-            },
-            {
-              "slug": "tinidazol",
-              "name": "Tinidazol",
-              "url": "/drugs/tinidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ccf993b9d828",
       "title": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos?",
       "published": "2026-12-15T08:00:00+00:00",
@@ -5390,31 +5922,6 @@
               "slug": "trazodone",
               "name": "Trazodone",
               "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d6b852570050",
-      "title": "Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: \"Me han estafado\" - Antena 3",
-      "published": "2026-12-17T17:14:56+00:00",
-      "sources": [
-        {
-          "name": "Antena 3",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "enfermedad de Lyme",
-          "related_drugs": [
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
             }
           ]
         }
