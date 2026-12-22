@@ -5,6 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 124
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB00586
 monitor_inn: "DICLOFENAC"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
 last_modified_at: 2026-11-24

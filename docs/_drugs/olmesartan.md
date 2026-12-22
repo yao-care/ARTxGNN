@@ -3,6 +3,7 @@ layout: default
 title: Olmesartan
 parent: Solo Predicción del Modelo (L5)
 nav_order: 204
+drugbank_id: DB00275
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

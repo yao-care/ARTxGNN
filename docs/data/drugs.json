@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 361,
+  "total_count": 359,
   "source": "ARTxGNN",
   "drugs": [
     {
@@ -1012,16 +1012,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/diclofenac/"
-    },
-    {
-      "slug": "diclofenac-sódico",
-      "name": "Diclofenac Sódico",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/diclofenac-sódico/"
     },
     {
       "slug": "dienogest",
@@ -2662,16 +2652,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/olmesartan/"
-    },
-    {
-      "slug": "olmesartán",
-      "name": "Olmesartán",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/olmesartán/"
     },
     {
       "slug": "olopatadine",

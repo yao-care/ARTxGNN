@@ -573,14 +573,14 @@
   }
  },
  "low": {
-  "count": 309,
+  "count": 307,
   "by_level": {
-   "L5": 309
+   "L5": 307
   },
-  "with_current": 307,
+  "with_current": 305,
   "none_current": 2,
-  "without_data": 82,
-  "with_reviews": 272,
+  "without_data": 81,
+  "with_reviews": 270,
   "rows": [
    {
     "t": "Aciclovir",
@@ -812,17 +812,6 @@
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
-   },
-   {
-    "t": "Diclofenac Sódico",
-    "u": "/drugs/diclofenac-sódico/",
-    "l": "L5",
-    "i": "Hipotricosis simple del cuero cabelludo",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
    },
    {
     "t": "Diosmin",
@@ -2374,17 +2363,6 @@
     "r": 2,
     "rs": "«7 vigentes; las otras dos» → OLMETEC D también en los datos; cifras en el resumen rápido y la tabla",
     "x": 0
-   },
-   {
-    "t": "Olmesartán",
-    "u": "/drugs/olmesartán/",
-    "l": "L5",
-    "i": "Angina de Prinzmetal",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
    },
    {
     "t": "Biperideno",

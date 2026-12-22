@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 361,
+  "drug_count": 359,
   "drugs": [
     {
       "slug": "acenocumarol",
@@ -1112,17 +1112,6 @@
         "es": []
       },
       "url": "/drugs/diclofenac/"
-    },
-    {
-      "slug": "diclofenac-sódico",
-      "name": "Diclofenac Sódico",
-      "keywords": {
-        "en": [
-          "diclofenac sódico"
-        ],
-        "es": []
-      },
-      "url": "/drugs/diclofenac-sódico/"
     },
     {
       "slug": "dienogest",
@@ -2927,17 +2916,6 @@
         "es": []
       },
       "url": "/drugs/olmesartan/"
-    },
-    {
-      "slug": "olmesartán",
-      "name": "Olmesartán",
-      "keywords": {
-        "en": [
-          "olmesartán"
-        ],
-        "es": []
-      },
-      "url": "/drugs/olmesartán/"
     },
     {
       "slug": "olopatadine",
@@ -6515,7 +6493,6 @@
         "bimatoprost",
         "diazoxide",
         "diclofenac",
-        "diclofenac-sódico",
         "dorzolamida",
         "dutasteride",
         "espironolactona",
@@ -6526,7 +6503,6 @@
         "naphazoline",
         "nepafenac",
         "olmesartan",
-        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -6551,12 +6527,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)",
             "level": "L5"
@@ -6622,12 +6592,6 @@
             "level": "L5"
           }
         ],
-        "olmesartán": [
-          {
-            "name": "hypotrichosis simplex of the scalp",
-            "level": "L5"
-          }
-        ],
         "tamsulosina": [
           {
             "name": "hypotrichosis simplex of the scalp",
@@ -6664,7 +6628,6 @@
         "dexketoprofen",
         "diazoxide",
         "diclofenac",
-        "diclofenac-sódico",
         "dorzolamida",
         "dutasteride",
         "espironolactona",
@@ -6675,7 +6638,6 @@
         "nepafenac",
         "nitroglicerina",
         "olmesartan",
-        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -6712,12 +6674,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "congenital hypotrichosis milia",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -6778,12 +6734,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "congenital hypotrichosis milia",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -11565,7 +11515,6 @@
         "morfina-clorhidrato",
         "nicergolina",
         "olmesartan",
-        "olmesartán",
         "prasugrel",
         "pregabalina",
         "terazosin",
@@ -11689,12 +11638,6 @@
             "level": "L5"
           }
         ],
-        "olmesartán": [
-          {
-            "name": "migraine disorder",
-            "level": "L5"
-          }
-        ],
         "prasugrel": [
           {
             "name": "Trastorno de migraña (migraine disorder)",
@@ -11775,7 +11718,6 @@
         "memantine",
         "morfina-clorhidrato",
         "olmesartan",
-        "olmesartán",
         "prasugrel",
         "pregabalina",
         "tadalafil",
@@ -11886,12 +11828,6 @@
         "olmesartan": [
           {
             "name": "migraña con aura de tronco encefálico (migraine with brainstem aura)",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
-          {
-            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ],
@@ -12770,14 +12706,12 @@
         "bimatoprost",
         "diazoxide",
         "diclofenac",
-        "diclofenac-sódico",
         "dorzolamida",
         "dutasteride",
         "glycerin",
         "minoxidil",
         "naphazoline",
         "olmesartan",
-        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -12796,12 +12730,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "diffuse alopecia areata",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "diffuse alopecia areata",
             "level": "L5"
@@ -12838,12 +12766,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "diffuse alopecia areata",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
           {
             "name": "diffuse alopecia areata",
             "level": "L5"
@@ -12891,7 +12813,6 @@
         "glycerin",
         "naphazoline",
         "olmesartan",
-        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -12934,12 +12855,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "alopecia",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
           {
             "name": "alopecia",
             "level": "L5"
@@ -14861,7 +14776,6 @@
         "memantine",
         "nitroglicerina",
         "olmesartan",
-        "olmesartán",
         "prasugrel",
         "varenicline"
       ],
@@ -14899,12 +14813,6 @@
         "olmesartan": [
           {
             "name": "Hipertensión pulmonar (pulmonary hypertension)",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
-          {
-            "name": "pulmonary hypertension",
             "level": "L5"
           }
         ],
@@ -14946,7 +14854,6 @@
         "fluticasona",
         "losartán",
         "olmesartan",
-        "olmesartán",
         "propafenona",
         "ramipril",
         "telmisartán",
@@ -14979,12 +14886,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "Angina de Prinzmetal (Prinzmetal angina)",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
           {
             "name": "Angina de Prinzmetal (Prinzmetal angina)",
             "level": "L5"
@@ -15038,7 +14939,6 @@
         "memantine",
         "nitroglicerina",
         "olmesartan",
-        "olmesartán",
         "prasugrel",
         "tadalafil",
         "terazosin"
@@ -15075,12 +14975,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "kyphoscoliotic heart disease",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
           {
             "name": "kyphoscoliotic heart disease",
             "level": "L5"
@@ -15696,7 +15590,6 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
-        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
@@ -15719,12 +15612,6 @@
         "diclofenac": [
           {
             "name": "displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
-          {
-            "name": "acromesomelic dysplasia, Hunter-Thompson type",
             "level": "L5"
           }
         ],
@@ -15808,7 +15695,6 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
-        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
@@ -15828,12 +15714,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "brachyolmia-amelogenesis imperfecta syndrome",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "brachyolmia-amelogenesis imperfecta syndrome",
             "level": "L5"
@@ -15913,7 +15793,6 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
-        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
@@ -15932,12 +15811,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "myosclerosis",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "myosclerosis",
             "level": "L5"
@@ -16051,7 +15924,6 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
-        "diclofenac-sódico",
         "flurbiprofen",
         "ibuprofen",
         "ibuprofeno",
@@ -16068,12 +15940,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "brachyolmia",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "brachyolmia",
             "level": "L5"
@@ -16208,7 +16074,6 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
-        "diclofenac-sódico",
         "indometacina",
         "meloxicam",
         "piroxicam",
@@ -16222,12 +16087,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "WHIM syndrome",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "WHIM syndrome",
             "level": "L5"
@@ -18571,7 +18430,6 @@
       "related_drugs": [
         "cloroquina",
         "diclofenac",
-        "diclofenac-sódico",
         "indometacina",
         "piroxicam",
         "tramadol",
@@ -18585,12 +18443,6 @@
           }
         ],
         "diclofenac": [
-          {
-            "name": "juvenile idiopathic arthritis",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "juvenile idiopathic arthritis",
             "level": "L5"
@@ -18719,7 +18571,6 @@
         "glycerin",
         "naphazoline",
         "olmesartan",
-        "olmesartán",
         "varenicline",
         "yohimbina"
       ],
@@ -18749,12 +18600,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "open-angle glaucoma",
-            "level": "L5"
-          }
-        ],
-        "olmesartán": [
           {
             "name": "open-angle glaucoma",
             "level": "L5"
@@ -20024,7 +19869,6 @@
       ],
       "related_drugs": [
         "diclofenac",
-        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
@@ -20037,12 +19881,6 @@
       ],
       "related_basis": {
         "diclofenac": [
-          {
-            "name": "pseudoachondroplasia",
-            "level": "L5"
-          }
-        ],
-        "diclofenac-sódico": [
           {
             "name": "pseudoachondroplasia",
             "level": "L5"

@@ -289,7 +289,7 @@
       "how": "drugbank_id"
     },
     "db00275": {
-      "page": "olmesartán",
+      "page": "olmesartan",
       "how": "drugbank_id"
     },
     "db00279": {
@@ -1018,7 +1018,7 @@
       ]
     },
     "db00586": {
-      "page": "diclofenac_sódico",
+      "page": "diclofenac",
       "how": "drugbank_id"
     },
     "db00590": {
@@ -2875,6 +2875,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },

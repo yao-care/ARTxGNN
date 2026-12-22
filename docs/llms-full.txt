@@ -14,7 +14,7 @@ Los niveles de evidencia van de L1 (evidencia clínica más sólida) a L5 (solo 
 ## Datos del sitio
 
 - Conjunto de datos de medicamentos: PAMI, Medicamentos para entidades (listado de precios de medicamentos, CSV; no es el registro sanitario de ANMAT) — https://datos.pami.org.ar/dataset/medicamentos-para-entidades
-- Niveles de evidencia de los 361 informes de medicamentos: L1 7 · L2 11 · L3 18 · L4 12 · L5 309 · N/A 4 (N/A = Solo usos conocidos (sin nuevas predicciones))
+- Niveles de evidencia de los 359 informes de medicamentos: L1 7 · L2 11 · L3 18 · L4 12 · L5 307 · N/A 4 (N/A = Solo usos conocidos (sin nuevas predicciones))
 <!-- site-data:end -->
 
 ## Contenido principal
@@ -24,7 +24,7 @@ Los niveles de evidencia van de L1 (evidencia clínica más sólida) a L5 (solo 
 - `/evidence-high/` Evidencia Alta (L1-L2) — 18 medicamentos con nivel de evidencia L1–L2 en este sitio (Argentina), p. ej. Bromfenac, Bupropión, Dapsona, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno.
 - `/clinical-trial-evidence/` Medicamentos en Argentina con ensayos para nueva indicación — Medicamentos del listado PAMI cuya nueva indicación predicha por TxGNN tiene evidencia de ensayos clínicos (L1-L2): indicación, nivel y ensayos.
 - `/evidence-medium/` Evidencia Moderada (L3-L4) — 30 medicamentos con nivel de evidencia L3–L4 en este sitio (Argentina), p. ej. Alprazolam, Beclometasona, Calcipotriol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno.
-- `/evidence-low/` Solo Predicción del Modelo (L5) — 309 medicamentos con nivel de evidencia L5 en este sitio (Argentina), p. ej. Aciclovir, Allopurinol, Ambroxol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno.
+- `/evidence-low/` Solo Predicción del Modelo (L5) — 307 medicamentos con nivel de evidencia L5 en este sitio (Argentina), p. ej. Aciclovir, Allopurinol, Ambroxol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno.
 - `/methodology/` Metodología — Cómo ARTxGNN genera y valida sus predicciones: predicción con el modelo TxGNN (aprendizaje profundo), recolección de evidencia, gradación L1-L5 y recomendaciones de decisión.
 - `/guide/` Guía de Usuario — Guía de usuario de ARTxGNN: cómo buscar medicamentos, leer los niveles de evidencia e interpretar las recomendaciones.
 - `/sources/` Fuentes de Datos — Fuentes de datos detrás de ARTxGNN: listado de medicamentos de PAMI, TxGNN, ClinicalTrials.gov, PubMed y DrugBank.

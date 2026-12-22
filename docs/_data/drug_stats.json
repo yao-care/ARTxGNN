@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 361,
+  "total_drugs": 359,
   "level_counts": {
     "L1": 7,
     "L2": 11,
     "L3": 18,
     "L4": 12,
-    "L5": 309
+    "L5": 307
   },
   "all_drugs": [
     {
@@ -612,12 +612,6 @@
     {
       "name": "Diclofenac",
       "slug": "diclofenac",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Diclofenac Sódico",
-      "slug": "diclofenac_sódico",
       "level": "L5",
       "indication_count": 10
     },
@@ -1602,12 +1596,6 @@
     {
       "name": "Olmesartan",
       "slug": "olmesartan",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Olmesartán",
-      "slug": "olmesartán",
       "level": "L5",
       "indication_count": 10
     },
