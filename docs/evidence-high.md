@@ -3,7 +3,7 @@ layout: default
 title: Evidencia Alta (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "16 medicamentos con nivel de evidencia L1–L2 en este sitio (Argentina), p. ej. Bromfenac, Bupropión, Dapsona, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno."
+description: "18 medicamentos con nivel de evidencia L1–L2 en este sitio (Argentina), p. ej. Bromfenac, Bupropión, Dapsona, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno."
 ---
 
 # Evidencia Alta (L1-L2)

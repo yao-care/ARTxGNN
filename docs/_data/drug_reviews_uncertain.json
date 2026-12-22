@@ -590,6 +590,58 @@
     "ar-moa-20261201-trifluoperazina-1"
    ],
    "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+  },
+  {
+   "file": "hexetidina.md",
+   "drug": "hexetidina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'hexetidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL144673 has no mechanism entry"
+  },
+  {
+   "file": "nicergolina.md",
+   "drug": "nicergolina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'nicergoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1372950 has no mechanism entry"
+  },
+  {
+   "file": "trimebutina.md",
+   "drug": "trimebutina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'trimebutine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'trimebutine'"
+  },
+  {
+   "file": "yohimbina.md",
+   "drug": "yohimbina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'yohimbine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'yohimbine'"
   }
  ]
 }

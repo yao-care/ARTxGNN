@@ -12961,6 +12961,999 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-diclofenac_sódico-1",
+   "drug": "diclofenac_sódico",
+   "file": "diclofenac_sódico.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Diclofenac Sódico (traducción no oficial): «El diclofenaco tiene propiedades analgésicas, antiinflamatorias y antipiréticas. El mecanismo de acción del diclofenaco, al igual que el de otros AINE, no se comprende por completo, pero implica la inhibición de la ciclooxigenasa (COX-1 y COX-2).» Texto original en inglés: \"Diclofenac has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of diclofenac, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2).\" ([DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10991fe6-fafd-49af-9684-83b447c19c67), versión del 2026-06-29; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10991fe6-fafd-49af-9684-83b447c19c67",
+     "accessed": "2026-12-21",
+     "excerpt": "Diclofenac has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of diclofenac, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2).",
+     "label_version": "2026-06-29",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "10991fe6-fafd-49af-9684-83b447c19c67",
+     "translation": "El diclofenaco tiene propiedades analgésicas, antiinflamatorias y antipiréticas. El mecanismo de acción del diclofenaco, al igual que el de otros AINE, no se comprende por completo, pero implica la inhibición de la ciclooxigenasa (COX-1 y COX-2).",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-irbesartán-1",
+   "drug": "irbesartán",
+   "file": "irbesartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Irbesartán (traducción no oficial): «La angiotensina II es un potente vasoconstrictor que se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es la principal hormona vasoactiva del sistema renina-angiotensina y un componente importante de la fisiopatología de la hipertensión. […] El irbesartán bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al unirse selectivamente al receptor AT 1 de la angiotensina II, presente en muchos tejidos (p. ej., músculo liso vascular, glándula suprarrenal).» Texto original en inglés: \"Angiotensin II is a potent vasoconstrictor formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the primary vasoactive hormone of the renin-angiotensin system, and an important component in the pathophysiology of hypertension. […] Irbesartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively binding to the AT 1 angiotensin II receptor found in many tissues (e.g., vascular smooth muscle, adrenal gland).\" ([DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98), versión del 2026-08-24; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is a potent vasoconstrictor formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the primary vasoactive hormone of the renin-angiotensin system, and an important component in the pathophysiology of hypertension. […] Irbesartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively binding to the AT 1 angiotensin II receptor found in many tissues (e.g., vascular smooth muscle, adrenal gland).",
+     "label_version": "2026-08-24",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "7885b2a8-be4e-48ab-8113-4e6ab791eb98",
+     "translation": "La angiotensina II es un potente vasoconstrictor que se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es la principal hormona vasoactiva del sistema renina-angiotensina y un componente importante de la fisiopatología de la hipertensión. […] El irbesartán bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al unirse selectivamente al receptor AT 1 de la angiotensina II, presente en muchos tejidos (p. ej., músculo liso vascular, glándula suprarrenal).",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-isotretinoína-1",
+   "drug": "isotretinoína",
+   "file": "isotretinoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Isotretinoína (traducción no oficial): «Se desconoce el mecanismo de acción exacto de Zenatane en el tratamiento del acné nodular grave y resistente en pacientes no embarazadas de 12 años de edad o más con múltiples nódulos inflamatorios de un diámetro de 5 mm o más que no responden al tratamiento convencional, incluidos los antibióticos sistémicos. La isotretinoína, un retinoide, inhibe la función de las glándulas sebáceas y la queratinización.» Texto original en inglés: \"The exact mechanism of action of Zenatane in the treatment of severe recalcitrant nodular acne in nonpregnant patients 12 years of age and older with multiple inflammatory nodules with a diameter of 5 mm or greater who are unresponsive to conventional therapy, including systemic antibiotics is unknown. Isotretinoin, a retinoid, inhibits sebaceous gland function and keratinization.\" ([DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee), versión del 2026-09-20; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee",
+     "accessed": "2026-12-21",
+     "excerpt": "The exact mechanism of action of Zenatane in the treatment of severe recalcitrant nodular acne in nonpregnant patients 12 years of age and older with multiple inflammatory nodules with a diameter of 5 mm or greater who are unresponsive to conventional therapy, including systemic antibiotics is unknown. Isotretinoin, a retinoid, inhibits sebaceous gland function and keratinization.",
+     "label_version": "2026-09-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "27b3cf26-f22e-5b70-1c24-009933b7c6ee",
+     "translation": "Se desconoce el mecanismo de acción exacto de Zenatane en el tratamiento del acné nodular grave y resistente en pacientes no embarazadas de 12 años de edad o más con múltiples nódulos inflamatorios de un diámetro de 5 mm o más que no responden al tratamiento convencional, incluidos los antibióticos sistémicos. La isotretinoína, un retinoide, inhibe la función de las glándulas sebáceas y la queratinización.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-meperidina-1",
+   "drug": "meperidina",
+   "file": "meperidina.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción de la meperidina en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Meperidina (traducción no oficial): «El clorhidrato de meperidina es un agonista opioide con múltiples acciones cualitativamente similares a las de la morfina; las más destacadas de ellas afectan al sistema nervioso central y a los órganos compuestos de músculo liso. Las principales acciones de valor terapéutico son la analgesia y la sedación.» Texto original en inglés: \"Meperidine hydrochloride is an opioid agonist with multiple actions qualitatively similar to those of morphine; the most prominent of these involve the central nervous system and organs composed of smooth muscle. The principal actions of therapeutic value are analgesia and sedation.\" ([DailyMed: Demerol (meperidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975), versión del 2026-07-20; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Demerol (meperidine hydrochloride) prescribing information, Hospira, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975",
+     "accessed": "2026-12-21",
+     "excerpt": "Meperidine hydrochloride is an opioid agonist with multiple actions qualitatively similar to those of morphine; the most prominent of these involve the central nervous system and organs composed of smooth muscle. The principal actions of therapeutic value are analgesia and sedation.",
+     "label_version": "2026-07-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b31d1308-28c3-43f4-e0a6-2f3ed76b8975",
+     "translation": "El clorhidrato de meperidina es un agonista opioide con múltiples acciones cualitativamente similares a las de la morfina; las más destacadas de ellas afectan al sistema nervioso central y a los órganos compuestos de músculo liso. Las principales acciones de valor terapéutico son la analgesia y la sedación.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-mometasona-1",
+   "drug": "mometasona",
+   "file": "mometasona.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Mometasona (traducción no oficial): «El furoato de mometasona es un corticosteroide que demuestra una potente actividad antiinflamatoria. Se desconoce el mecanismo preciso de la acción de los corticosteroides sobre el asma. La inflamación es un componente importante de la patogénesis del asma.» Texto original en inglés: \"Mometasone furoate is a corticosteroid demonstrating potent anti-inflammatory activity. The precise mechanism of corticosteroid action on asthma is not known. Inflammation is an important component in the pathogenesis of asthma.\" ([DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac), versión del 2026-07-07; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac",
+     "accessed": "2026-12-21",
+     "excerpt": "Mometasone furoate is a corticosteroid demonstrating potent anti-inflammatory activity. The precise mechanism of corticosteroid action on asthma is not known. Inflammation is an important component in the pathogenesis of asthma.",
+     "label_version": "2026-07-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0c6d63da-41bc-4894-bead-198e66c848ac",
+     "translation": "El furoato de mometasona es un corticosteroide que demuestra una potente actividad antiinflamatoria. Se desconoce el mecanismo preciso de la acción de los corticosteroides sobre el asma. La inflamación es un componente importante de la patogénesis del asma.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-mometasona-2",
+   "drug": "mometasona",
+   "file": "mometasona.md",
+   "action": "mechanism",
+   "claim": "No se dispone de datos clínicos específicos de mometasona en esta enfermedad, y la falta de datos sobre mecanismo de acción limita la validación mecanística.",
+   "replacement": "El mecanismo de acción se cita más arriba, con su fuente ([DailyMed](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac)).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac",
+     "accessed": "2026-12-21",
+     "excerpt": "Mometasone furoate is a corticosteroid demonstrating potent anti-inflammatory activity. The precise mechanism of corticosteroid action on asthma is not known. Inflammation is an important component in the pathogenesis of asthma.",
+     "label_version": "2026-07-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0c6d63da-41bc-4894-bead-198e66c848ac",
+     "translation": "El furoato de mometasona es un corticosteroide que demuestra una potente actividad antiinflamatoria. Se desconoce el mecanismo preciso de la acción de los corticosteroides sobre el asma. La inflamación es un componente importante de la patogénesis del asma.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-olmesartán-1",
+   "drug": "olmesartán",
+   "file": "olmesartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Olmesartán (traducción no oficial): «La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] El olmesartán bloquea los efectos vasoconstrictores de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en el músculo liso vascular.» Texto original en inglés: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.\" ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646), versión del 2023-07-12; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.",
+     "label_version": "2023-07-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5b6f8a18-8f8a-4521-81c3-3a39c73c6646",
+     "translation": "La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] El olmesartán bloquea los efectos vasoconstrictores de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en el músculo liso vascular.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-rivaroxabán-1",
+   "drug": "rivaroxabán",
+   "file": "rivaroxabán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Rivaroxabán (traducción no oficial): «XARELTO es un inhibidor selectivo del FXa. No requiere un cofactor (como la antitrombina III) para su actividad. El rivaroxabán inhibe el FXa libre y la actividad de la protrombinasa. El rivaroxabán no tiene un efecto directo sobre la agregación plaquetaria, pero inhibe indirectamente la agregación plaquetaria inducida por la trombina.» Texto original en inglés: \"XARELTO is a selective inhibitor of FXa. It does not require a cofactor (such as Anti-thrombin III) for activity. Rivaroxaban inhibits free FXa and prothrombinase activity. Rivaroxaban has no direct effect on platelet aggregation, but indirectly inhibits platelet aggregation induced by thrombin.\" ([DailyMed: Xarelto (rivaroxaban) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b), versión del 2026-12-04; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Xarelto (rivaroxaban) prescribing information, Cardinal Health 107, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b",
+     "accessed": "2026-12-21",
+     "excerpt": "XARELTO is a selective inhibitor of FXa. It does not require a cofactor (such as Anti-thrombin III) for activity. Rivaroxaban inhibits free FXa and prothrombinase activity. Rivaroxaban has no direct effect on platelet aggregation, but indirectly inhibits platelet aggregation induced by thrombin.",
+     "label_version": "2026-12-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "d0e105f6-28f3-45ee-83bd-7d458835242b",
+     "translation": "XARELTO es un inhibidor selectivo del FXa. No requiere un cofactor (como la antitrombina III) para su actividad. El rivaroxabán inhibe el FXa libre y la actividad de la protrombinasa. El rivaroxabán no tiene un efecto directo sobre la agregación plaquetaria, pero inhibe indirectamente la agregación plaquetaria inducida por la trombina.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-tretinoína-1",
+   "drug": "tretinoína",
+   "file": "tretinoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Tretinoína (traducción no oficial): «La tretinoína induce la citodiferenciación y la disminución de la proliferación de las células de LPA en cultivo e in vivo. En los pacientes con LPA, el tratamiento con tretinoína produce una maduración inicial de los promielocitos primitivos derivados del clon leucémico, seguida de una repoblación de la médula ósea y de la sangre periférica por células hematopoyéticas normales y policlonales en los pacientes que alcanzan la remisión completa (RC).» Texto original en inglés: \"Tretinoin induces cytodifferentiation and decreased proliferation of APL cells in culture and in vivo. In APL patients, tretinoin treatment produces an initial maturation of the primitive promyelocytes derived from the leukemic clone, followed by a repopulation of the bone marrow and peripheral blood by normal, polyclonal hematopoietic cells in patients achieving complete remission (CR).\" ([DailyMed: tretinoin prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5), versión del 2026-11-16; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: tretinoin prescribing information, American Health Packaging",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5",
+     "accessed": "2026-12-21",
+     "excerpt": "Tretinoin induces cytodifferentiation and decreased proliferation of APL cells in culture and in vivo. In APL patients, tretinoin treatment produces an initial maturation of the primitive promyelocytes derived from the leukemic clone, followed by a repopulation of the bone marrow and peripheral blood by normal, polyclonal hematopoietic cells in patients achieving complete remission (CR).",
+     "label_version": "2026-11-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b22d5a07-623a-4645-b87d-a151b86da8d5",
+     "translation": "La tretinoína induce la citodiferenciación y la disminución de la proliferación de las células de LPA en cultivo e in vivo. En los pacientes con LPA, el tratamiento con tretinoína produce una maduración inicial de los promielocitos primitivos derivados del clon leucémico, seguida de una repoblación de la médula ósea y de la sangre periférica por células hematopoyéticas normales y policlonales en los pacientes que alcanzan la remisión completa (RC).",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-valsartán-1",
+   "drug": "valsartán",
+   "file": "valsartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Valsartán (traducción no oficial): «La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] Diovan (valsartán) bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en muchos tejidos, como el músculo liso vascular y la glándula suprarrenal.» Texto original en inglés: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation, and renal reabsorption of sodium. […] Diovan (valsartan) blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.\" ([DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213), versión del 2026-08-11; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation, and renal reabsorption of sodium. […] Diovan (valsartan) blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.",
+     "label_version": "2026-08-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "translation": "La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] Diovan (valsartán) bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en muchos tejidos, como el músculo liso vascular y la glándula suprarrenal.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-vincamina-1",
+   "drug": "vincamina",
+   "file": "vincamina.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción de la vincamina en los datos compilados para este informe.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Vincamina es (traducción no oficial): «Desconocido». Texto original en inglés: \"Unknown\" ([ChEMBL CHEMBL1165342 (vincamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1165342), CC BY-SA 3.0; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1165342 (vincamine): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1165342",
+     "accessed": "2026-12-21",
+     "excerpt": "Unknown",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1165342",
+     "translation": "Desconocido",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-diclofenac_sódico-2",
+   "drug": "diclofenac_sódico",
+   "file": "diclofenac_sódico.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Diclofenac Sódico (traducción no oficial): «El diclofenaco tiene propiedades analgésicas, antiinflamatorias y antipiréticas. El mecanismo de acción del diclofenaco, al igual que el de otros AINE, no se comprende por completo, pero implica la inhibición de la ciclooxigenasa (COX-1 y COX-2).» Texto original en inglés: \"Diclofenac has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of diclofenac, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2).\" ([DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10991fe6-fafd-49af-9684-83b447c19c67), versión del 2026-06-29; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10991fe6-fafd-49af-9684-83b447c19c67",
+     "accessed": "2026-12-21",
+     "excerpt": "Diclofenac has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of diclofenac, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2).",
+     "label_version": "2026-06-29",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "10991fe6-fafd-49af-9684-83b447c19c67",
+     "translation": "El diclofenaco tiene propiedades analgésicas, antiinflamatorias y antipiréticas. El mecanismo de acción del diclofenaco, al igual que el de otros AINE, no se comprende por completo, pero implica la inhibición de la ciclooxigenasa (COX-1 y COX-2).",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-difluprednato-1",
+   "drug": "difluprednato",
+   "file": "difluprednato.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Difluprednato (traducción no oficial): «Los corticosteroides inhiben la respuesta inflamatoria a diversos agentes desencadenantes y pueden retrasar o ralentizar la cicatrización. Inhiben el edema, el depósito de fibrina, la dilatación capilar, la migración de leucocitos, la proliferación capilar, la proliferación de fibroblastos, el depósito de colágeno y la formación de cicatrices asociados con la inflamación. […] El difluprednato es estructuralmente similar a otros corticosteroides.» Texto original en inglés: \"Corticosteroids inhibit the inflammatory response to a variety of inciting agents and may delay or slow healing. They inhibit edema, fibrin deposition, capillary dilation, leukocyte migration, capillary proliferation, fibroblast proliferation, deposition of collagen, and scar formation associated with inflammation. […] Difluprednate is structurally similar to other corticosteroids.\" ([DailyMed: Durezol (difluprednate) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ea520a27-f569-4b31-8bad-a25ad54b2caa), versión del 2026-08-18; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Durezol (difluprednate) prescribing information, Sandoz Inc",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ea520a27-f569-4b31-8bad-a25ad54b2caa",
+     "accessed": "2026-12-21",
+     "excerpt": "Corticosteroids inhibit the inflammatory response to a variety of inciting agents and may delay or slow healing. They inhibit edema, fibrin deposition, capillary dilation, leukocyte migration, capillary proliferation, fibroblast proliferation, deposition of collagen, and scar formation associated with inflammation. […] Difluprednate is structurally similar to other corticosteroids.",
+     "label_version": "2026-08-18",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "ea520a27-f569-4b31-8bad-a25ad54b2caa",
+     "translation": "Los corticosteroides inhiben la respuesta inflamatoria a diversos agentes desencadenantes y pueden retrasar o ralentizar la cicatrización. Inhiben el edema, el depósito de fibrina, la dilatación capilar, la migración de leucocitos, la proliferación capilar, la proliferación de fibroblastos, el depósito de colágeno y la formación de cicatrices asociados con la inflamación. […] El difluprednato es estructuralmente similar a otros corticosteroides.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-fluticasona-1",
+   "drug": "fluticasona",
+   "file": "fluticasona.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Fluticasona (traducción no oficial): «El propionato de fluticasona es un corticosteroide trifluorado sintético con actividad antiinflamatoria. Se ha demostrado in vitro que el propionato de fluticasona presenta una afinidad de unión por el receptor de glucocorticoides humano que es 18 veces la de la dexametasona, casi el doble de la del 17-monopropionato de beclometasona (BMP), el metabolito activo del dipropionato de beclometasona, y más de 3 veces la de la budesonida.» Texto original en inglés: \"Fluticasone propionate is a synthetic trifluorinated corticosteroid with anti-inflammatory activity. Fluticasone propionate has been shown in vitro to exhibit a binding affinity for the human glucocorticoid receptor that is 18 times that of dexamethasone, almost twice that of beclomethasone-17-monopropionate (BMP), the active metabolite of beclomethasone dipropionate, and over 3 times that of budesonide.\" ([DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2), versión del 2026-10-23; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2",
+     "accessed": "2026-12-21",
+     "excerpt": "Fluticasone propionate is a synthetic trifluorinated corticosteroid with anti-inflammatory activity. Fluticasone propionate has been shown in vitro to exhibit a binding affinity for the human glucocorticoid receptor that is 18 times that of dexamethasone, almost twice that of beclomethasone-17-monopropionate (BMP), the active metabolite of beclomethasone dipropionate, and over 3 times that of budesonide.",
+     "label_version": "2026-10-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "44fcea33-8cfa-3a5c-e063-6394a90aafb2",
+     "translation": "El propionato de fluticasona es un corticosteroide trifluorado sintético con actividad antiinflamatoria. Se ha demostrado in vitro que el propionato de fluticasona presenta una afinidad de unión por el receptor de glucocorticoides humano que es 18 veces la de la dexametasona, casi el doble de la del 17-monopropionato de beclometasona (BMP), el metabolito activo del dipropionato de beclometasona, y más de 3 veces la de la budesonida.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-ibuprofeno-1",
+   "drug": "ibuprofeno",
+   "file": "ibuprofeno.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados.",
+   "replacement": "Según la sección «Clinical Pharmacology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Ibuprofeno (traducción no oficial): «El ibuprofeno es un fármaco antiinflamatorio no esteroideo (AINE) que posee actividad antiinflamatoria, analgésica y antipirética. Su modo de acción, como el de otros AINE, no se comprende por completo, pero puede estar relacionado con la inhibición de la prostaglandina sintetasa.» Texto original en inglés: \"Ibuprofen is a nonsteroidal anti-inflammatory drug (NSAID) that possesses anti-inflammatory, analgesic and antipyretic activity. Its mode of action, like that of other NSAIDs, is not completely understood, but may be related to prostaglandin synthetase inhibition.\" ([DailyMed: ibuprofen prescribing information, NuCare Pharmaceuticals,Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=141b7964-cce6-74e4-e063-6294a90af746), versión del 2024-03-20; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: ibuprofen prescribing information, NuCare Pharmaceuticals,Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=141b7964-cce6-74e4-e063-6294a90af746",
+     "accessed": "2026-12-21",
+     "excerpt": "Ibuprofen is a nonsteroidal anti-inflammatory drug (NSAID) that possesses anti-inflammatory, analgesic and antipyretic activity. Its mode of action, like that of other NSAIDs, is not completely understood, but may be related to prostaglandin synthetase inhibition.",
+     "label_version": "2024-03-20",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "141b7964-cce6-74e4-e063-6294a90af746",
+     "translation": "El ibuprofeno es un fármaco antiinflamatorio no esteroideo (AINE) que posee actividad antiinflamatoria, analgésica y antipirética. Su modo de acción, como el de otros AINE, no se comprende por completo, pero puede estar relacionado con la inhibición de la prostaglandina sintetasa.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-irbesartán-2",
+   "drug": "irbesartán",
+   "file": "irbesartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Irbesartán (traducción no oficial): «La angiotensina II es un potente vasoconstrictor que se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es la principal hormona vasoactiva del sistema renina-angiotensina y un componente importante de la fisiopatología de la hipertensión. […] El irbesartán bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al unirse selectivamente al receptor AT 1 de la angiotensina II, presente en muchos tejidos (p. ej., músculo liso vascular, glándula suprarrenal).» Texto original en inglés: \"Angiotensin II is a potent vasoconstrictor formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the primary vasoactive hormone of the renin-angiotensin system, and an important component in the pathophysiology of hypertension. […] Irbesartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively binding to the AT 1 angiotensin II receptor found in many tissues (e.g., vascular smooth muscle, adrenal gland).\" ([DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98), versión del 2026-08-24; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is a potent vasoconstrictor formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the primary vasoactive hormone of the renin-angiotensin system, and an important component in the pathophysiology of hypertension. […] Irbesartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively binding to the AT 1 angiotensin II receptor found in many tissues (e.g., vascular smooth muscle, adrenal gland).",
+     "label_version": "2026-08-24",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "7885b2a8-be4e-48ab-8113-4e6ab791eb98",
+     "translation": "La angiotensina II es un potente vasoconstrictor que se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es la principal hormona vasoactiva del sistema renina-angiotensina y un componente importante de la fisiopatología de la hipertensión. […] El irbesartán bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al unirse selectivamente al receptor AT 1 de la angiotensina II, presente en muchos tejidos (p. ej., músculo liso vascular, glándula suprarrenal).",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-isotretinoína-2",
+   "drug": "isotretinoína",
+   "file": "isotretinoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Isotretinoína (traducción no oficial): «Se desconoce el mecanismo de acción exacto de Zenatane en el tratamiento del acné nodular grave y resistente en pacientes no embarazadas de 12 años de edad o más con múltiples nódulos inflamatorios de un diámetro de 5 mm o más que no responden al tratamiento convencional, incluidos los antibióticos sistémicos. La isotretinoína, un retinoide, inhibe la función de las glándulas sebáceas y la queratinización.» Texto original en inglés: \"The exact mechanism of action of Zenatane in the treatment of severe recalcitrant nodular acne in nonpregnant patients 12 years of age and older with multiple inflammatory nodules with a diameter of 5 mm or greater who are unresponsive to conventional therapy, including systemic antibiotics is unknown. Isotretinoin, a retinoid, inhibits sebaceous gland function and keratinization.\" ([DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee), versión del 2026-09-20; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee",
+     "accessed": "2026-12-21",
+     "excerpt": "The exact mechanism of action of Zenatane in the treatment of severe recalcitrant nodular acne in nonpregnant patients 12 years of age and older with multiple inflammatory nodules with a diameter of 5 mm or greater who are unresponsive to conventional therapy, including systemic antibiotics is unknown. Isotretinoin, a retinoid, inhibits sebaceous gland function and keratinization.",
+     "label_version": "2026-09-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "27b3cf26-f22e-5b70-1c24-009933b7c6ee",
+     "translation": "Se desconoce el mecanismo de acción exacto de Zenatane en el tratamiento del acné nodular grave y resistente en pacientes no embarazadas de 12 años de edad o más con múltiples nódulos inflamatorios de un diámetro de 5 mm o más que no responden al tratamiento convencional, incluidos los antibióticos sistémicos. La isotretinoína, un retinoide, inhibe la función de las glándulas sebáceas y la queratinización.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-lacosamida-1",
+   "drug": "lacosamida",
+   "file": "lacosamida.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Lacosamida (traducción no oficial): «El mecanismo preciso por el cual VIMPAT ejerce sus efectos antiepilépticos en los seres humanos aún no se ha dilucidado por completo. Los estudios electrofisiológicos in vitro han demostrado que la lacosamida potencia selectivamente la inactivación lenta de los canales de sodio dependientes de voltaje, lo que da lugar a la estabilización de las membranas neuronales hiperexcitables y a la inhibición de la descarga neuronal repetitiva.» Texto original en inglés: \"The precise mechanism by which VIMPAT exerts its antiepileptic effects in humans remains to be fully elucidated. In vitro electrophysiological studies have shown that lacosamide selectively enhances slow inactivation of voltage-gated sodium channels, resulting in stabilization of hyperexcitable neuronal membranes and inhibition of repetitive neuronal firing.\" ([DailyMed: Vimpat (lacosamide) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e79b42c-38a3-4b2c-a196-a5a1948250e2), versión del 2026-11-23; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Vimpat (lacosamide) prescribing information, UCB, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e79b42c-38a3-4b2c-a196-a5a1948250e2",
+     "accessed": "2026-12-21",
+     "excerpt": "The precise mechanism by which VIMPAT exerts its antiepileptic effects in humans remains to be fully elucidated. In vitro electrophysiological studies have shown that lacosamide selectively enhances slow inactivation of voltage-gated sodium channels, resulting in stabilization of hyperexcitable neuronal membranes and inhibition of repetitive neuronal firing.",
+     "label_version": "2026-11-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "9e79b42c-38a3-4b2c-a196-a5a1948250e2",
+     "translation": "El mecanismo preciso por el cual VIMPAT ejerce sus efectos antiepilépticos en los seres humanos aún no se ha dilucidado por completo. Los estudios electrofisiológicos in vitro han demostrado que la lacosamida potencia selectivamente la inactivación lenta de los canales de sodio dependientes de voltaje, lo que da lugar a la estabilización de las membranas neuronales hiperexcitables y a la inhibición de la descarga neuronal repetitiva.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-meperidina-2",
+   "drug": "meperidina",
+   "file": "meperidina.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción de la meperidina en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Meperidina (traducción no oficial): «El clorhidrato de meperidina es un agonista opioide con múltiples acciones cualitativamente similares a las de la morfina; las más destacadas de ellas afectan al sistema nervioso central y a los órganos compuestos de músculo liso. Las principales acciones de valor terapéutico son la analgesia y la sedación.» Texto original en inglés: \"Meperidine hydrochloride is an opioid agonist with multiple actions qualitatively similar to those of morphine; the most prominent of these involve the central nervous system and organs composed of smooth muscle. The principal actions of therapeutic value are analgesia and sedation.\" ([DailyMed: Demerol (meperidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975), versión del 2026-07-20; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Demerol (meperidine hydrochloride) prescribing information, Hospira, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975",
+     "accessed": "2026-12-21",
+     "excerpt": "Meperidine hydrochloride is an opioid agonist with multiple actions qualitatively similar to those of morphine; the most prominent of these involve the central nervous system and organs composed of smooth muscle. The principal actions of therapeutic value are analgesia and sedation.",
+     "label_version": "2026-07-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b31d1308-28c3-43f4-e0a6-2f3ed76b8975",
+     "translation": "El clorhidrato de meperidina es un agonista opioide con múltiples acciones cualitativamente similares a las de la morfina; las más destacadas de ellas afectan al sistema nervioso central y a los órganos compuestos de músculo liso. Las principales acciones de valor terapéutico son la analgesia y la sedación.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-mometasona-3",
+   "drug": "mometasona",
+   "file": "mometasona.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Mometasona (traducción no oficial): «El furoato de mometasona es un corticosteroide que demuestra una potente actividad antiinflamatoria. Se desconoce el mecanismo preciso de la acción de los corticosteroides sobre el asma. La inflamación es un componente importante de la patogénesis del asma.» Texto original en inglés: \"Mometasone furoate is a corticosteroid demonstrating potent anti-inflammatory activity. The precise mechanism of corticosteroid action on asthma is not known. Inflammation is an important component in the pathogenesis of asthma.\" ([DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac), versión del 2026-07-07; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac",
+     "accessed": "2026-12-21",
+     "excerpt": "Mometasone furoate is a corticosteroid demonstrating potent anti-inflammatory activity. The precise mechanism of corticosteroid action on asthma is not known. Inflammation is an important component in the pathogenesis of asthma.",
+     "label_version": "2026-07-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0c6d63da-41bc-4894-bead-198e66c848ac",
+     "translation": "El furoato de mometasona es un corticosteroide que demuestra una potente actividad antiinflamatoria. Se desconoce el mecanismo preciso de la acción de los corticosteroides sobre el asma. La inflamación es un componente importante de la patogénesis del asma.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-mometasona-4",
+   "drug": "mometasona",
+   "file": "mometasona.md",
+   "action": "mechanism",
+   "claim": "No se dispone de datos clínicos específicos de mometasona en esta enfermedad, y la falta de datos sobre mecanismo de acción limita la validación mecanística.",
+   "replacement": "El mecanismo de acción se cita más arriba, con su fuente ([DailyMed](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac)).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac",
+     "accessed": "2026-12-21",
+     "excerpt": "Mometasone furoate is a corticosteroid demonstrating potent anti-inflammatory activity. The precise mechanism of corticosteroid action on asthma is not known. Inflammation is an important component in the pathogenesis of asthma.",
+     "label_version": "2026-07-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0c6d63da-41bc-4894-bead-198e66c848ac",
+     "translation": "El furoato de mometasona es un corticosteroide que demuestra una potente actividad antiinflamatoria. Se desconoce el mecanismo preciso de la acción de los corticosteroides sobre el asma. La inflamación es un componente importante de la patogénesis del asma.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-naratriptán-1",
+   "drug": "naratriptán",
+   "file": "naratriptán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Naratriptán (traducción no oficial): «El naratriptán se une con alta afinidad a los receptores 5-HT 1B/1D humanos clonados. Las migrañas se deben probablemente a la vasodilatación craneal local y/o a la liberación de neuropéptidos sensoriales (incluidos la sustancia P y el péptido relacionado con el gen de la calcitonina) a través de las terminaciones nerviosas del sistema trigémino.» Texto original en inglés: \"Naratriptan binds with high affinity to human cloned 5-HT 1B/1D receptors. Migraines are likely due to local cranial vasodilatation and/or to the release of sensory neuropeptides (including substance P and calcitonin gene-related peptide) through nerve endings in the trigeminal system.\" ([DailyMed: naratriptan prescribing information, ASCLEMED USA INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938), versión del 2026-08-07; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: naratriptan prescribing information, ASCLEMED USA INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938",
+     "accessed": "2026-12-21",
+     "excerpt": "Naratriptan binds with high affinity to human cloned 5-HT 1B/1D receptors. Migraines are likely due to local cranial vasodilatation and/or to the release of sensory neuropeptides (including substance P and calcitonin gene-related peptide) through nerve endings in the trigeminal system.",
+     "label_version": "2026-08-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "63ea356f-0895-4540-b242-8e611eacd938",
+     "translation": "El naratriptán se une con alta afinidad a los receptores 5-HT 1B/1D humanos clonados. Las migrañas se deben probablemente a la vasodilatación craneal local y/o a la liberación de neuropéptidos sensoriales (incluidos la sustancia P y el péptido relacionado con el gen de la calcitonina) a través de las terminaciones nerviosas del sistema trigémino.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-nitrofurantoína-1",
+   "drug": "nitrofurantoína",
+   "file": "nitrofurantoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción de la nitrofurantoína en los datos compilados para este informe.",
+   "replacement": "Según las secciones «Mechanism of Action» y «Microbiology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Nitrofurantoína (traducción no oficial): «La nitrofurantoína es un fármaco antibacteriano. […] La nitrofurantoína es reducida por una amplia variedad de enzimas, incluidas las flavoproteínas bacterianas, a intermediarios reactivos que son dañinos para macromoléculas como el ADN y las proteínas.» Texto original en inglés: \"Nitrofurantoin is an antibacterial drug. […] Nitrofurantoin is reduced by a wide range of enzymes including bacterial flavoproteins to reactive intermediates which are damaging to macromolecules such as DNA and proteins.\" ([DailyMed: nitrofurantoin prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd99ba40-edff-47c3-9ee4-7e5b7774e5b5), versión del 2026-01-22; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: nitrofurantoin prescribing information, Somerset Therapeutics, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd99ba40-edff-47c3-9ee4-7e5b7774e5b5",
+     "accessed": "2026-12-21",
+     "excerpt": "Nitrofurantoin is an antibacterial drug. […] Nitrofurantoin is reduced by a wide range of enzymes including bacterial flavoproteins to reactive intermediates which are damaging to macromolecules such as DNA and proteins.",
+     "label_version": "2026-01-22",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "dd99ba40-edff-47c3-9ee4-7e5b7774e5b5",
+     "translation": "La nitrofurantoína es un fármaco antibacteriano. […] La nitrofurantoína es reducida por una amplia variedad de enzimas, incluidas las flavoproteínas bacterianas, a intermediarios reactivos que son dañinos para macromoléculas como el ADN y las proteínas.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-olmesartán-2",
+   "drug": "olmesartán",
+   "file": "olmesartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Olmesartán (traducción no oficial): «La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] El olmesartán bloquea los efectos vasoconstrictores de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en el músculo liso vascular.» Texto original en inglés: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.\" ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646), versión del 2023-07-12; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.",
+     "label_version": "2023-07-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5b6f8a18-8f8a-4521-81c3-3a39c73c6646",
+     "translation": "La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] El olmesartán bloquea los efectos vasoconstrictores de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en el músculo liso vascular.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-rivaroxabán-2",
+   "drug": "rivaroxabán",
+   "file": "rivaroxabán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Rivaroxabán (traducción no oficial): «XARELTO es un inhibidor selectivo del FXa. No requiere un cofactor (como la antitrombina III) para su actividad. El rivaroxabán inhibe el FXa libre y la actividad de la protrombinasa. El rivaroxabán no tiene un efecto directo sobre la agregación plaquetaria, pero inhibe indirectamente la agregación plaquetaria inducida por la trombina.» Texto original en inglés: \"XARELTO is a selective inhibitor of FXa. It does not require a cofactor (such as Anti-thrombin III) for activity. Rivaroxaban inhibits free FXa and prothrombinase activity. Rivaroxaban has no direct effect on platelet aggregation, but indirectly inhibits platelet aggregation induced by thrombin.\" ([DailyMed: Xarelto (rivaroxaban) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b), versión del 2026-12-04; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Xarelto (rivaroxaban) prescribing information, Cardinal Health 107, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b",
+     "accessed": "2026-12-21",
+     "excerpt": "XARELTO is a selective inhibitor of FXa. It does not require a cofactor (such as Anti-thrombin III) for activity. Rivaroxaban inhibits free FXa and prothrombinase activity. Rivaroxaban has no direct effect on platelet aggregation, but indirectly inhibits platelet aggregation induced by thrombin.",
+     "label_version": "2026-12-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "d0e105f6-28f3-45ee-83bd-7d458835242b",
+     "translation": "XARELTO es un inhibidor selectivo del FXa. No requiere un cofactor (como la antitrombina III) para su actividad. El rivaroxabán inhibe el FXa libre y la actividad de la protrombinasa. El rivaroxabán no tiene un efecto directo sobre la agregación plaquetaria, pero inhibe indirectamente la agregación plaquetaria inducida por la trombina.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-telmisartán-1",
+   "drug": "telmisartán",
+   "file": "telmisartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Telmisartán (traducción no oficial): «La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] El telmisartán bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en muchos tejidos, como el músculo liso vascular y la glándula suprarrenal.» Texto original en inglés: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation, and renal reabsorption of sodium. […] Telmisartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.\" ([DailyMed: telmisartan prescribing information, NuCare Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=623837fa-c63b-a492-e063-6394a90a0723), versión del 2026-12-09; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: telmisartan prescribing information, NuCare Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=623837fa-c63b-a492-e063-6394a90a0723",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation, and renal reabsorption of sodium. […] Telmisartan blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.",
+     "label_version": "2026-12-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "623837fa-c63b-a492-e063-6394a90a0723",
+     "translation": "La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] El telmisartán bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en muchos tejidos, como el músculo liso vascular y la glándula suprarrenal.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-tretinoína-2",
+   "drug": "tretinoína",
+   "file": "tretinoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Tretinoína (traducción no oficial): «La tretinoína induce la citodiferenciación y la disminución de la proliferación de las células de LPA en cultivo e in vivo. En los pacientes con LPA, el tratamiento con tretinoína produce una maduración inicial de los promielocitos primitivos derivados del clon leucémico, seguida de una repoblación de la médula ósea y de la sangre periférica por células hematopoyéticas normales y policlonales en los pacientes que alcanzan la remisión completa (RC).» Texto original en inglés: \"Tretinoin induces cytodifferentiation and decreased proliferation of APL cells in culture and in vivo. In APL patients, tretinoin treatment produces an initial maturation of the primitive promyelocytes derived from the leukemic clone, followed by a repopulation of the bone marrow and peripheral blood by normal, polyclonal hematopoietic cells in patients achieving complete remission (CR).\" ([DailyMed: tretinoin prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5), versión del 2026-11-16; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: tretinoin prescribing information, American Health Packaging",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22d5a07-623a-4645-b87d-a151b86da8d5",
+     "accessed": "2026-12-21",
+     "excerpt": "Tretinoin induces cytodifferentiation and decreased proliferation of APL cells in culture and in vivo. In APL patients, tretinoin treatment produces an initial maturation of the primitive promyelocytes derived from the leukemic clone, followed by a repopulation of the bone marrow and peripheral blood by normal, polyclonal hematopoietic cells in patients achieving complete remission (CR).",
+     "label_version": "2026-11-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b22d5a07-623a-4645-b87d-a151b86da8d5",
+     "translation": "La tretinoína induce la citodiferenciación y la disminución de la proliferación de las células de LPA en cultivo e in vivo. En los pacientes con LPA, el tratamiento con tretinoína produce una maduración inicial de los promielocitos primitivos derivados del clon leucémico, seguida de una repoblación de la médula ósea y de la sangre periférica por células hematopoyéticas normales y policlonales en los pacientes que alcanzan la remisión completa (RC).",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-valsartán-2",
+   "drug": "valsartán",
+   "file": "valsartán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Valsartán (traducción no oficial): «La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] Diovan (valsartán) bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en muchos tejidos, como el músculo liso vascular y la glándula suprarrenal.» Texto original en inglés: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation, and renal reabsorption of sodium. […] Diovan (valsartan) blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.\" ([DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213), versión del 2026-08-11; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin-converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation, and renal reabsorption of sodium. […] Diovan (valsartan) blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.",
+     "label_version": "2026-08-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5ddba454-f3e6-43c2-a7a6-58365d297213",
+     "translation": "La angiotensina II se forma a partir de la angiotensina I en una reacción catalizada por la enzima convertidora de angiotensina (ECA, cininasa II). La angiotensina II es el principal agente presor del sistema renina-angiotensina, con efectos que incluyen vasoconstricción, estimulación de la síntesis y liberación de aldosterona, estimulación cardíaca y reabsorción renal de sodio. […] Diovan (valsartán) bloquea los efectos vasoconstrictores y secretores de aldosterona de la angiotensina II al bloquear selectivamente la unión de la angiotensina II al receptor AT 1 en muchos tejidos, como el músculo liso vascular y la glándula suprarrenal.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-vincamina-2",
+   "drug": "vincamina",
+   "file": "vincamina.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción de la vincamina en los datos compilados para este informe.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Vincamina es (traducción no oficial): «Desconocido». Texto original en inglés: \"Unknown\" ([ChEMBL CHEMBL1165342 (vincamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1165342), CC BY-SA 3.0; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1165342 (vincamine): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1165342",
+     "accessed": "2026-12-21",
+     "excerpt": "Unknown",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1165342",
+     "translation": "Desconocido",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261221-zolmitriptán-1",
+   "drug": "zolmitriptán",
+   "file": "zolmitriptán.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Zolmitriptán (traducción no oficial): «El zolmitriptán se une con alta afinidad a los receptores 5-HT 1D y 5-HT 1B humanos recombinantes, y con afinidad moderada a los receptores 5-HT 1A. El metabolito N-desmetilado también tiene alta afinidad por los receptores 5-HT 1B/1D y afinidad moderada por los receptores 5-HT 1A.» Texto original en inglés: \"Zolmitriptan binds with high affinity to human recombinant 5-HT 1D and 5-HT 1B receptors, and moderate affinity for 5-HT 1A receptors. The N-desmethyl metabolite also has high affinity for 5-HT 1B/1D and moderate affinity for 5-HT 1A receptors.\" ([DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4), versión del 2026-01-29; consultado el 2026-12-21).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4",
+     "accessed": "2026-12-21",
+     "excerpt": "Zolmitriptan binds with high affinity to human recombinant 5-HT 1D and 5-HT 1B receptors, and moderate affinity for 5-HT 1A receptors. The N-desmethyl metabolite also has high affinity for 5-HT 1B/1D and moderate affinity for 5-HT 1A receptors.",
+     "label_version": "2026-01-29",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "a734b368-6008-441c-ab44-5634e46be9a4",
+     "translation": "El zolmitriptán se une con alta afinidad a los receptores 5-HT 1D y 5-HT 1B humanos recombinantes, y con afinidad moderada a los receptores 5-HT 1A. El metabolito N-desmetilado también tiene alta afinidad por los receptores 5-HT 1B/1D y afinidad moderada por los receptores 5-HT 1A.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-codeína-1",
+   "drug": "codeína",
+   "file": "codeína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Codeína (traducción no oficial): «El sulfato de codeína es un agonista opioide relativamente selectivo del receptor opioide mu, pero con una afinidad mucho más débil que la morfina. Se ha especulado que las propiedades analgésicas de la codeína provienen de su conversión en morfina, aunque el mecanismo exacto de la acción analgésica sigue sin conocerse.» Texto original en inglés: \"Codeine sulfate is an opioid agonist relatively selective for the mu-opioid receptor, but with a much weaker affinity than morphine. The analgesic properties of codeine have been speculated to come from its conversion to morphine, although the exact mechanism of analgesic action remains unknown.\" ([DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293), versión del 2026-01-16; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293",
+     "accessed": "2026-12-22",
+     "excerpt": "Codeine sulfate is an opioid agonist relatively selective for the mu-opioid receptor, but with a much weaker affinity than morphine. The analgesic properties of codeine have been speculated to come from its conversion to morphine, although the exact mechanism of analgesic action remains unknown.",
+     "label_version": "2026-01-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5819bdf7-300e-45b8-8f3a-447b53656293",
+     "translation": "El sulfato de codeína es un agonista opioide relativamente selectivo del receptor opioide mu, pero con una afinidad mucho más débil que la morfina. Se ha especulado que las propiedades analgésicas de la codeína provienen de su conversión en morfina, aunque el mecanismo exacto de la acción analgésica sigue sin conocerse.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-fenitoína-1",
+   "drug": "fenitoína",
+   "file": "fenitoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Fenitoína (traducción no oficial): «No se ha establecido el mecanismo preciso por el cual la fenitoína ejerce su efecto terapéutico, pero se cree que implica el bloqueo dependiente del voltaje de los canales de sodio de la membrana, lo que produce una reducción de las descargas neuronales sostenidas de alta frecuencia.» Texto original en inglés: \"The precise mechanism by which phenytoin exerts its therapeutic effect has not been established but is thought to involve the voltage-dependent blockade of membrane sodium channels resulting in a reduction in sustained high-frequency neuronal discharges.\" ([DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, Coupler LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=618272bb-eda8-8f65-e063-6394a90a9beb), versión del 2026-11-30; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, Coupler LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=618272bb-eda8-8f65-e063-6394a90a9beb",
+     "accessed": "2026-12-22",
+     "excerpt": "The precise mechanism by which phenytoin exerts its therapeutic effect has not been established but is thought to involve the voltage-dependent blockade of membrane sodium channels resulting in a reduction in sustained high-frequency neuronal discharges.",
+     "label_version": "2026-11-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "618272bb-eda8-8f65-e063-6394a90a9beb",
+     "translation": "No se ha establecido el mecanismo preciso por el cual la fenitoína ejerce su efecto terapéutico, pero se cree que implica el bloqueo dependiente del voltaje de los canales de sodio de la membrana, lo que produce una reducción de las descargas neuronales sostenidas de alta frecuencia.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-procaína-1",
+   "drug": "procaína",
+   "file": "procaína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Procaína es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841",
+     "accessed": "2026-12-22",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200841",
+     "note": "ChEMBL records this mechanism under the salt form (procaine hydrochloride) of the same active substance",
+     "translation": "Bloqueador de la subunidad alfa del canal de sodio",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-codeína-2",
+   "drug": "codeína",
+   "file": "codeína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Codeína (traducción no oficial): «El sulfato de codeína es un agonista opioide relativamente selectivo del receptor opioide mu, pero con una afinidad mucho más débil que la morfina. Se ha especulado que las propiedades analgésicas de la codeína provienen de su conversión en morfina, aunque el mecanismo exacto de la acción analgésica sigue sin conocerse.» Texto original en inglés: \"Codeine sulfate is an opioid agonist relatively selective for the mu-opioid receptor, but with a much weaker affinity than morphine. The analgesic properties of codeine have been speculated to come from its conversion to morphine, although the exact mechanism of analgesic action remains unknown.\" ([DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293), versión del 2026-01-16; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293",
+     "accessed": "2026-12-22",
+     "excerpt": "Codeine sulfate is an opioid agonist relatively selective for the mu-opioid receptor, but with a much weaker affinity than morphine. The analgesic properties of codeine have been speculated to come from its conversion to morphine, although the exact mechanism of analgesic action remains unknown.",
+     "label_version": "2026-01-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5819bdf7-300e-45b8-8f3a-447b53656293",
+     "translation": "El sulfato de codeína es un agonista opioide relativamente selectivo del receptor opioide mu, pero con una afinidad mucho más débil que la morfina. Se ha especulado que las propiedades analgésicas de la codeína provienen de su conversión en morfina, aunque el mecanismo exacto de la acción analgésica sigue sin conocerse.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-fenitoína-2",
+   "drug": "fenitoína",
+   "file": "fenitoína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Fenitoína (traducción no oficial): «No se ha establecido el mecanismo preciso por el cual la fenitoína ejerce su efecto terapéutico, pero se cree que implica el bloqueo dependiente del voltaje de los canales de sodio de la membrana, lo que produce una reducción de las descargas neuronales sostenidas de alta frecuencia.» Texto original en inglés: \"The precise mechanism by which phenytoin exerts its therapeutic effect has not been established but is thought to involve the voltage-dependent blockade of membrane sodium channels resulting in a reduction in sustained high-frequency neuronal discharges.\" ([DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, Coupler LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=618272bb-eda8-8f65-e063-6394a90a9beb), versión del 2026-11-30; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, Coupler LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=618272bb-eda8-8f65-e063-6394a90a9beb",
+     "accessed": "2026-12-22",
+     "excerpt": "The precise mechanism by which phenytoin exerts its therapeutic effect has not been established but is thought to involve the voltage-dependent blockade of membrane sodium channels resulting in a reduction in sustained high-frequency neuronal discharges.",
+     "label_version": "2026-11-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "618272bb-eda8-8f65-e063-6394a90a9beb",
+     "translation": "No se ha establecido el mecanismo preciso por el cual la fenitoína ejerce su efecto terapéutico, pero se cree que implica el bloqueo dependiente del voltaje de los canales de sodio de la membrana, lo que produce una reducción de las descargas neuronales sostenidas de alta frecuencia.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-metadona-1",
+   "drug": "metadona",
+   "file": "metadona.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Metadona (traducción no oficial): «El clorhidrato de metadona es un agonista mu; un opioide sintético con múltiples acciones cualitativamente similares a las de la morfina, la más destacada de las cuales afecta al sistema nervioso central y a los órganos compuestos por músculo liso. El síndrome de abstinencia de metadona, aunque cualitativamente similar al de la morfina, difiere en que el inicio es más lento, el curso es más prolongado y los síntomas son menos graves.» Texto original en inglés: \"Methadone hydrochloride is a mu-agonist; a synthetic opioid with multiple actions qualitatively similar to those of morphine, the most prominent of which involves the central nervous system and organs composed of smooth muscle. The methadone withdrawal syndrome, although qualitatively similar to that of morphine, differs in that the onset is slower, the course is more prolonged, and the symptoms are less severe.\" ([DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05), versión del 2026-08-04; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU.",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05",
+     "accessed": "2026-12-22",
+     "excerpt": "Methadone hydrochloride is a mu-agonist; a synthetic opioid with multiple actions qualitatively similar to those of morphine, the most prominent of which involves the central nervous system and organs composed of smooth muscle. The methadone withdrawal syndrome, although qualitatively similar to that of morphine, differs in that the onset is slower, the course is more prolonged, and the symptoms are less severe.",
+     "label_version": "2026-08-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "544483e6-6f9d-4371-9e93-313e54e0ea05",
+     "translation": "El clorhidrato de metadona es un agonista mu; un opioide sintético con múltiples acciones cualitativamente similares a las de la morfina, la más destacada de las cuales afecta al sistema nervioso central y a los órganos compuestos por músculo liso. El síndrome de abstinencia de metadona, aunque cualitativamente similar al de la morfina, difiere en que el inicio es más lento, el curso es más prolongado y los síntomas son menos graves.",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ar-moa-20261222-procaína-2",
+   "drug": "procaína",
+   "file": "procaína.md",
+   "action": "mechanism",
+   "claim": "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe.",
+   "replacement": "Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Procaína es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; consultado el 2026-12-22).",
+   "summary": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841",
+     "accessed": "2026-12-22",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200841",
+     "note": "ChEMBL records this mechanism under the salt form (procaine hydrochloride) of the same active substance",
+     "translation": "Bloqueador de la subunidad alfa del canal de sodio",
+     "translation_lang": "es",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-22); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-22",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

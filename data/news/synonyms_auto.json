@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "achlorhydria": {
       "terms": [
@@ -1087,7 +1087,9 @@
         "acne",
         "gastroparesis",
         "renal hypoplasia",
-        "hyperphosphatemia"
+        "hyperphosphatemia",
+        "insomnia",
+        "Subarachnoid hemorrhage"
       ],
       "sources": {
         "vaginitis": "page",
@@ -1113,7 +1115,9 @@
         "acne": "page",
         "gastroparesis": "page",
         "renal hypoplasia": "page",
-        "hyperphosphatemia": "page"
+        "hyperphosphatemia": "page",
+        "insomnia": "page",
+        "Subarachnoid hemorrhage": "page"
       }
     },
     "disease of orbital region": {
@@ -1559,12 +1563,10 @@
     "herpes zoster": {
       "terms": [
         "herpes zóster",
-        "culebrilla",
         "zona"
       ],
       "sources": {
         "herpes zóster": "llm",
-        "culebrilla": "llm",
         "zona": "llm"
       }
     },
@@ -1616,6 +1618,28 @@
       "sources": {
         "pulmón hiperlúcido": "page",
         "síndrome de Swyer-James": "llm"
+      }
+    },
+    "hyperthyroidism": {
+      "terms": [
+        "hipertiroidismo",
+        "tiroides hiperactiva",
+        "hipertiroideo"
+      ],
+      "sources": {
+        "hipertiroidismo": "llm",
+        "tiroides hiperactiva": "llm",
+        "hipertiroideo": "llm"
+      }
+    },
+    "hypertrichosis": {
+      "terms": [
+        "hipertricosis",
+        "síndrome del hombre lobo"
+      ],
+      "sources": {
+        "hipertricosis": "page",
+        "síndrome del hombre lobo": "llm"
       }
     },
     "hypertrophic cardiomyopathy": {
@@ -1786,6 +1810,16 @@
         "otitis media aguda": "llm"
       }
     },
+    "interventricular septum aneurysm": {
+      "terms": [
+        "aneurisma del tabique interventricular",
+        "aneurisma del septum interventricular"
+      ],
+      "sources": {
+        "aneurisma del tabique interventricular": "page",
+        "aneurisma del septum interventricular": "llm"
+      }
+    },
     "intestinal obstruction": {
       "terms": [
         "obstrucción intestinal",
@@ -1898,6 +1932,14 @@
       "sources": {
         "laringotraqueítis": "llm",
         "crup": "llm"
+      }
+    },
+    "laubry-pezzi syndrome": {
+      "terms": [
+        "síndrome de Laubry Pezzi"
+      ],
+      "sources": {
+        "síndrome de Laubry Pezzi": "llm"
       }
     },
     "leather-bottle stomach": {
@@ -2208,6 +2250,16 @@
       "sources": {
         "papiloma invertido nasosinusal": "llm",
         "papiloma invertido": "llm"
+      }
+    },
+    "necrobiosis lipoidica": {
+      "terms": [
+        "necrobiosis lipoídica",
+        "necrobiosis lipoidea"
+      ],
+      "sources": {
+        "necrobiosis lipoídica": "llm",
+        "necrobiosis lipoidea": "llm"
       }
     },
     "necrotizing ulcerative gingivitis": {
@@ -2922,6 +2974,16 @@
         "hipertensión pulmonar del grupo 3": "llm"
       }
     },
+    "pulmonary valve disease": {
+      "terms": [
+        "enfermedad de la válvula pulmonar",
+        "valvulopatía pulmonar"
+      ],
+      "sources": {
+        "enfermedad de la válvula pulmonar": "llm",
+        "valvulopatía pulmonar": "llm"
+      }
+    },
     "punctate epithelial keratoconjunctivitis": {
       "terms": [
         "Queratoconjuntivitis epitelial punctata",
@@ -3034,6 +3096,14 @@
         "enfermedad de Willis-Ekbom": "llm"
       }
     },
+    "rheumatoid nodulosis": {
+      "terms": [
+        "nódulosis reumatoide"
+      ],
+      "sources": {
+        "nódulosis reumatoide": "page"
+      }
+    },
     "rheumatoid vasculitis": {
       "terms": [
         "vasculitis reumatoide"
@@ -3086,6 +3156,14 @@
         "esquizofrenia": "llm"
       }
     },
+    "schizophreniform disorder": {
+      "terms": [
+        "trastorno esquizofreniforme"
+      ],
+      "sources": {
+        "trastorno esquizofreniforme": "llm"
+      }
+    },
     "schizotypal personality disorder": {
       "terms": [
         "Trastorno esquizotípico de la personalidad"
@@ -3100,6 +3178,16 @@
       ],
       "sources": {
         "colangitis esclerosante": "llm"
+      }
+    },
+    "seborrheic dermatitis": {
+      "terms": [
+        "dermatitis seborreica",
+        "eccema seborreico"
+      ],
+      "sources": {
+        "dermatitis seborreica": "llm",
+        "eccema seborreico": "llm"
       }
     },
     "seborrheic keratosis": {
@@ -3278,6 +3366,16 @@
       "sources": {
         "Enfermedad trombótica": "page",
         "enfermedad tromboembólica": "llm"
+      }
+    },
+    "tinea corporis": {
+      "terms": [
+        "tiña corporal",
+        "tiña del cuerpo"
+      ],
+      "sources": {
+        "tiña corporal": "llm",
+        "tiña del cuerpo": "llm"
       }
     },
     "tinea nigra": {
@@ -3622,7 +3720,8 @@
       "candidiasis": "跟英文標準名相同（已是比對鍵）"
     },
     "cholesterol-ester transfer protein deficiency": {
-      "Deficiencia de la proteína de transferencia de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞"
+      "Deficiencia de la proteína de transferencia de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞",
+      "Deficiencia de proteína de transferencia de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞"
     },
     "closed-angle glaucoma": {
       "glaucoma de ángulo cerrado": "同一個詞指到 2 個預測病名（['angle-closure glaucoma', 'closed-angle glaucoma']）"
@@ -3639,6 +3738,9 @@
     },
     "exostosis": {
       "exostosis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "familial adrenal hypoplasia with absent pituitary luteinizing hormone": {
+      "Hipoplasia suprarrenal familiar con ausencia de hormona luteinizante hipofisaria": "長度不在 4～60 字或超過 6 個詞"
     },
     "feline acquired immunodeficiency syndrome": {
       "VIF": "長度不在 4～60 字或超過 6 個詞"
@@ -3667,6 +3769,7 @@
       "Deficiencia de cofactor 2 de la heparina": "長度不在 4～60 字或超過 6 個詞"
     },
     "herpes zoster": {
+      "culebrilla": "同一個詞指到 2 個預測病名（['herpes zoster', 'tinea corporis']）",
       "herpes zoster": "跟英文標準名相同（已是比對鍵）"
     },
     "hiv infectious disease": {
@@ -3770,6 +3873,10 @@
     },
     "thrombophilia due to protein c deficiency, autosomal recessive": {
       "trombofilia por deficiencia de proteína C, autosómica recesiva": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
+    },
+    "tinea corporis": {
+      "tinea corporis": "跟英文標準名相同（已是比對鍵）",
+      "culebrilla": "同一個詞指到 2 個預測病名（['herpes zoster', 'tinea corporis']）"
     },
     "toxocariasis": {
       "toxocariasis": "跟英文標準名相同（已是比對鍵）"
@@ -4361,6 +4468,28 @@
     "wound myiasis": "2026-12-02",
     "x-linked intellectual disability-ataxia-apraxia syndrome": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "46,xy disorder of sex development": "2026-12-21",
+    "conjunctival disorder": "2026-12-21",
+    "disorder of fucoglycosan synthesis": "2026-12-21",
+    "familial adrenal hypoplasia with absent pituitary luteinizing hormone": "2026-12-21",
+    "genetic syndromic pierre robin syndrome": "2026-12-21",
+    "hypertrichosis": "2026-12-21",
+    "interventricular septum aneurysm": "2026-12-21",
+    "iris disease": "2026-12-21",
+    "jeune syndrome situs inversus": "2026-12-21",
+    "laubry-pezzi syndrome": "2026-12-21",
+    "necrobiosis lipoidica": "2026-12-21",
+    "orofacial clefting syndrome": "2026-12-21",
+    "pagod syndrome": "2026-12-21",
+    "partial deletion of the long arm of chromosome 22": "2026-12-21",
+    "partial deletion of the long arm of chromosome 7": "2026-12-21",
+    "pierre robin syndrome associated with a chromosomal anomaly": "2026-12-21",
+    "pulmonary valve disease": "2026-12-21",
+    "schizophreniform disorder": "2026-12-21",
+    "seborrheic dermatitis": "2026-12-21",
+    "sporadic idiopathic steroid-resistant nephrotic syndrome": "2026-12-21",
+    "tinea corporis": "2026-12-21",
+    "hyperthyroidism": "2026-12-22"
   }
 }

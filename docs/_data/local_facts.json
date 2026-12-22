@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 325,
+ "drugs_total": 361,
  "level_counts": {
-  "L1": 6,
-  "L2": 10,
-  "L3": 15,
-  "L4": 10,
-  "L5": 282
+  "L1": 7,
+  "L2": 11,
+  "L3": 18,
+  "L4": 12,
+  "L5": 309
  },
- "level_na": 2,
- "public_pages": 325,
+ "level_na": 4,
+ "public_pages": 361,
  "licence_snapshot": "ar_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 239,
-  "drugs_with_current": 237,
+  "drugs_with_data": 266,
+  "drugs_with_current": 264,
   "drugs_none_current": 2,
-  "drugs_without_data": 86,
+  "drugs_without_data": 95,
   "drugs_partial": 0,
-  "items_total": 1448,
-  "items_current": 1409
+  "items_total": 1584,
+  "items_current": 1545
  },
  "reviews": {
-  "records": 472,
-  "pages": 295,
-  "public_pages_with_records": 289,
+  "records": 509,
+  "pages": 317,
+  "public_pages_with_records": 311,
   "by_action": {
    "correct": 238,
-   "mechanism": 234
+   "mechanism": 271
   }
  },
  "fhir": {
-  "medication_knowledge": 325,
-  "clinical_use_definition": 1833
+  "medication_knowledge": 359,
+  "clinical_use_definition": 2009
  },
  "top_licensed": [
   {
@@ -157,6 +157,15 @@
    "i": "enfermedad granulomatosa crónica autosómica recesiva"
   },
   {
+   "t": "Mometasona",
+   "u": "/drugs/mometasona/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 3,
+   "r": 4,
+   "i": "linfoma cutáneo primario de células T"
+  },
+  {
    "t": "Acetazolamida",
    "u": "/drugs/acetazolamida/",
    "l": "L5",
@@ -173,15 +182,6 @@
    "lv": 1,
    "r": 3,
    "i": "Gastroparesia"
-  },
-  {
-   "t": "Beclometasona",
-   "u": "/drugs/beclometasona/",
-   "l": "L3",
-   "lt": 2,
-   "lv": 2,
-   "r": 3,
-   "i": "Eccema atópico"
   }
  ],
  "example": {
@@ -390,29 +390,29 @@
   }
  ],
  "files": {
-  "search_index": 325,
-  "drugs_json": 325
+  "search_index": 361,
+  "drugs_json": 361
  },
  "by_level": {
   "L1": {
-   "n": 6,
-   "current": 6
+   "n": 7,
+   "current": 7
   },
   "L2": {
-   "n": 10,
-   "current": 10
+   "n": 11,
+   "current": 11
   },
   "L3": {
-   "n": 15,
-   "current": 15
+   "n": 18,
+   "current": 18
   },
   "L4": {
-   "n": 10,
-   "current": 10
+   "n": 12,
+   "current": 12
   },
   "L5": {
-   "n": 282,
-   "current": 280
+   "n": 309,
+   "current": 307
   }
  },
  "cross": {

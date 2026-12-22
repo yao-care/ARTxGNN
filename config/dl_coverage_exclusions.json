@@ -1,0 +1,9 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥或已有同 DrugBank ID 的公開頁，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "fenofibrato_micronizado": "同一 DrugBank ID（DB01039）已有公開藥物頁 fenofibrato（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "prednisolona_acetato": "同一 DrugBank ID（DB00860）已有公開藥物頁 prednisolona（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "lidocaína": "同一 DrugBank ID（DB00281）在本批已開 lidocaina 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "clorfeniramina_maleato": "同一 DrugBank ID（DB01114）已有公開藥物頁 clorfeniramina（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-22"
+  }
+}

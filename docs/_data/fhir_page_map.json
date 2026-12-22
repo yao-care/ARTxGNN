@@ -18,11 +18,14 @@
       "page": "glucagon",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
+        "NZTxGNN",
         "SgTxGNN",
-        "UkTxGNN"
+        "UkTxGNN",
+        "UsTxGNN"
       ]
     },
     "db00136": {
@@ -93,6 +96,7 @@
       "page": "tramadol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -101,6 +105,8 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -117,8 +123,11 @@
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
@@ -134,6 +143,7 @@
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "UkTxGNN",
@@ -169,23 +179,19 @@
       "page": "metoprolol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
-      ]
-    },
-    "db00275": {
-      "page": "olmesartan",
-      "sources": [
-        "AuTxGNN",
-        "CaTxGNN",
-        "UkTxGNN"
       ]
     },
     "db00287": {
@@ -218,6 +224,7 @@
       "page": "etonogestrel",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
@@ -229,6 +236,7 @@
     "db00304": {
       "page": "desogestrel",
       "sources": [
+        "CHTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
@@ -276,6 +284,7 @@
       "page": "diltiazem",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
@@ -284,6 +293,7 @@
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -399,6 +409,7 @@
         "HkTxGNN",
         "InTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -410,13 +421,17 @@
     "db00425": {
       "page": "zolpidem",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SATxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -458,6 +473,7 @@
     "db00465": {
       "page": "ketorolac",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
@@ -465,13 +481,15 @@
         "ITTxGNN",
         "InTxGNN",
         "NOTxGNN",
-        "SATxGNN"
+        "SATxGNN",
+        "UsTxGNN"
       ]
     },
     "db00471": {
       "page": "montelukast",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -480,6 +498,8 @@
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -515,6 +535,7 @@
       "page": "sotalol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
@@ -522,6 +543,8 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -558,6 +581,7 @@
       "page": "haloperidol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -582,6 +606,7 @@
         "CaTxGNN",
         "HkTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
@@ -606,6 +631,7 @@
       "page": "fluorouracil",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
@@ -644,15 +670,19 @@
       "page": "propranolol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "FRTxGNN",
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "NlTxGNN",
@@ -687,26 +717,6 @@
         "UsTxGNN"
       ]
     },
-    "db00586": {
-      "page": "diclofenac",
-      "sources": [
-        "AuTxGNN",
-        "CHTxGNN",
-        "COTxGNN",
-        "CaTxGNN",
-        "ESTxGNN",
-        "HkTxGNN",
-        "ITTxGNN",
-        "InTxGNN",
-        "JpTxGNN",
-        "KrTxGNN",
-        "NZTxGNN",
-        "SATxGNN",
-        "SgTxGNN",
-        "UsTxGNN",
-        "ZaTxGNN"
-      ]
-    },
     "db00593": {
       "page": "ethosuximide",
       "sources": [
@@ -727,6 +737,7 @@
       "sources": [
         "HkTxGNN",
         "InTxGNN",
+        "MyTxGNN",
         "SATxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -741,6 +752,8 @@
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -762,10 +775,12 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -782,9 +797,11 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -840,12 +857,14 @@
     "db00656": {
       "page": "trazodone",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN",
@@ -856,14 +875,18 @@
       "page": "verapamil",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
@@ -885,11 +908,14 @@
       "page": "warfarin",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CaTxGNN",
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -901,6 +927,7 @@
       "page": "midazolam",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -913,6 +940,7 @@
         "ITTxGNN",
         "InTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -926,7 +954,10 @@
       "page": "fludrocortisone",
       "sources": [
         "AuTxGNN",
-        "HkTxGNN"
+        "CHTxGNN",
+        "HkTxGNN",
+        "NZTxGNN",
+        "SgTxGNN"
       ]
     },
     "db00700": {
@@ -966,6 +997,7 @@
       "page": "lisinopril",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
@@ -975,6 +1007,7 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -987,6 +1020,7 @@
       "page": "imiquimod",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -1029,18 +1063,21 @@
       "page": "clopidogrel",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "DkTxGNN",
         "ESTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "FRTxGNN",
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -1053,11 +1090,14 @@
     "db00759": {
       "page": "tetracycline",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1069,14 +1109,18 @@
     "db00768": {
       "page": "olopatadine",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -1095,6 +1139,8 @@
         "ESTxGNN",
         "ITTxGNN",
         "NZTxGNN",
+        "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1193,6 +1239,7 @@
       "page": "donepezil",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
@@ -1200,6 +1247,7 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1212,9 +1260,12 @@
       "page": "pseudoephedrine",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UsTxGNN",
@@ -1260,6 +1311,8 @@
       "page": "zonisamide",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
+        "ESTxGNN",
         "NlTxGNN",
         "UkTxGNN"
       ]
@@ -1267,6 +1320,7 @@
     "db00929": {
       "page": "misoprostol",
       "sources": [
+        "CHTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
@@ -1285,6 +1339,8 @@
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UsTxGNN",
@@ -1295,6 +1351,7 @@
       "page": "salmeterol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -1305,6 +1362,7 @@
         "NZTxGNN",
         "SgTxGNN",
         "UkTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1329,6 +1387,7 @@
     "db00963": {
       "page": "bromfenac",
       "sources": [
+        "CHTxGNN",
         "CaTxGNN",
         "UkTxGNN"
       ]
@@ -1361,13 +1420,17 @@
       "page": "formoterol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1397,6 +1460,7 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1424,6 +1488,8 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1455,8 +1521,19 @@
       "page": "memantine",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
+        "CHTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "DETxGNN",
+        "ESTxGNN",
+        "EuTxGNN",
+        "FITxGNN",
         "HkTxGNN",
+        "ITTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "NOTxGNN",
         "SgTxGNN",
         "UkTxGNN"
       ]
@@ -1471,6 +1548,7 @@
         "HkTxGNN",
         "InTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1503,6 +1581,7 @@
     "db01075": {
       "page": "diphenhydramine",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "HkTxGNN",
@@ -1550,6 +1629,8 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1593,8 +1674,12 @@
       "sources": [
         "CHTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
+        "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1627,6 +1712,8 @@
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -1758,13 +1845,17 @@
       "page": "enoxaparin",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "DkTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -1796,6 +1887,7 @@
       "page": "gemfibrozil",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "FRTxGNN",
@@ -1813,13 +1905,24 @@
       "page": "varenicline",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
+        "CHTxGNN",
         "CaTxGNN",
-        "HkTxGNN"
+        "ESTxGNN",
+        "HkTxGNN",
+        "ITTxGNN",
+        "MyTxGNN",
+        "NZTxGNN",
+        "SgTxGNN",
+        "UsTxGNN"
       ]
     },
     "db01288": {
       "page": "fenoterol",
       "sources": [
+        "KrTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1827,6 +1930,7 @@
       "page": "cefoxitin",
       "sources": [
         "CaTxGNN",
+        "KrTxGNN",
         "SATxGNN",
         "UsTxGNN"
       ]
@@ -1849,6 +1953,7 @@
       "page": "flunitrazepam",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
         "HkTxGNN",
         "NlTxGNN"
       ]
@@ -1857,6 +1962,7 @@
       "page": "bromazepam",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN"
@@ -1869,11 +1975,13 @@
         "COTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "SgTxGNN"
       ]
@@ -1885,7 +1993,10 @@
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1895,6 +2006,7 @@
         "AuTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "MyTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1904,6 +2016,7 @@
     "db01628": {
       "page": "etoricoxib",
       "sources": [
+        "CHTxGNN",
         "DkTxGNN",
         "HkTxGNN",
         "NlTxGNN",
@@ -1929,9 +2042,12 @@
     "db02300": {
       "page": "calcipotriol",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NlTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -1942,6 +2058,7 @@
       "page": "estriol",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
         "DkTxGNN",
         "HkTxGNN",
         "NlTxGNN",
@@ -1989,11 +2106,14 @@
       "page": "nebivolol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -2028,15 +2148,25 @@
       "sources": [
         "ESTxGNN",
         "InTxGNN",
-        "JpTxGNN"
+        "JpTxGNN",
+        "KrTxGNN",
+        "MyTxGNN"
       ]
     },
     "db05039": {
       "page": "indacaterol",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
+        "CHTxGNN",
         "CaTxGNN",
+        "DETxGNN",
+        "EuTxGNN",
+        "FITxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "NOTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -2059,6 +2189,7 @@
         "CHTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "MyTxGNN",
         "UkTxGNN"
       ]
     },
@@ -2066,6 +2197,7 @@
       "page": "prasugrel",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
@@ -2077,6 +2209,7 @@
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "SATxGNN",
         "UkTxGNN",
@@ -2086,8 +2219,13 @@
     "db06711": {
       "page": "naphazoline",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "NZTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -2100,6 +2238,7 @@
     "db06742": {
       "page": "ambroxol",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "ESTxGNN",
         "FRTxGNN",
@@ -2114,8 +2253,12 @@
     "db06802": {
       "page": "nepafenac",
       "sources": [
+        "BrTxGNN",
+        "CHTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "DkTxGNN",
+        "ESTxGNN",
         "HkTxGNN",
         "UkTxGNN"
       ]
@@ -2146,6 +2289,7 @@
     "db08995": {
       "page": "diosmin",
       "sources": [
+        "CHTxGNN",
         "HkTxGNN"
       ]
     },
@@ -2160,7 +2304,8 @@
         "InTxGNN",
         "NOTxGNN",
         "SATxGNN",
-        "UkTxGNN"
+        "UkTxGNN",
+        "UsTxGNN"
       ]
     },
     "db09081": {
@@ -2194,6 +2339,8 @@
       "page": "dienogest",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
@@ -2206,12 +2353,14 @@
       "page": "loxoprofen",
       "sources": [
         "JpTxGNN",
+        "KrTxGNN",
         "SATxGNN"
       ]
     },
     "db09214": {
       "page": "dexketoprofen",
       "sources": [
+        "CHTxGNN",
         "HkTxGNN",
         "UkTxGNN"
       ]
@@ -2221,15 +2370,19 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "MyTxGNN",
         "ZaTxGNN"
       ]
     },
     "db09324": {
       "page": "sulbactam",
       "sources": [
+        "BrTxGNN",
         "COTxGNN",
         "HkTxGNN",
-        "InTxGNN"
+        "InTxGNN",
+        "KrTxGNN",
+        "MyTxGNN"
       ]
     },
     "db09462": {
@@ -2252,6 +2405,7 @@
     "db09564": {
       "page": "insulin_degludec",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
@@ -2272,13 +2426,17 @@
       "sources": [
         "HkTxGNN",
         "InTxGNN",
-        "SATxGNN"
+        "KrTxGNN",
+        "SATxGNN",
+        "UsTxGNN"
       ]
     },
     "db11750": {
       "page": "clobetasol",
       "sources": [
         "AuTxGNN",
+        "CHTxGNN",
+        "COTxGNN",
         "HkTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
@@ -2296,7 +2454,10 @@
       "page": "clobetasone",
       "sources": [
         "CaTxGNN",
-        "HkTxGNN"
+        "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "NZTxGNN"
       ]
     }
   }

@@ -3,7 +3,7 @@ layout: default
 title: Evidencia Moderada (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "25 medicamentos con nivel de evidencia L3–L4 en este sitio (Argentina), p. ej. Alprazolam, Beclometasona, Calcipotriol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno."
+description: "30 medicamentos con nivel de evidencia L3–L4 en este sitio (Argentina), p. ej. Alprazolam, Beclometasona, Calcipotriol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno."
 ---
 
 # Evidencia Moderada (L3-L4)

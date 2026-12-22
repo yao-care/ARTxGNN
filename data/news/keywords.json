@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 325,
+  "drug_count": 361,
   "drugs": [
     {
       "slug": "acenocumarol",
@@ -949,6 +949,28 @@
       "url": "/drugs/clotrimazol/"
     },
     {
+      "slug": "clozapina",
+      "name": "Clozapina",
+      "keywords": {
+        "en": [
+          "clozapina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/clozapina/"
+    },
+    {
+      "slug": "codeína",
+      "name": "Codeína",
+      "keywords": {
+        "en": [
+          "codeína"
+        ],
+        "es": []
+      },
+      "url": "/drugs/codeína/"
+    },
+    {
       "slug": "colchicina",
       "name": "Colchicina",
       "keywords": {
@@ -1092,6 +1114,17 @@
       "url": "/drugs/diclofenac/"
     },
     {
+      "slug": "diclofenac-sódico",
+      "name": "Diclofenac Sódico",
+      "keywords": {
+        "en": [
+          "diclofenac sódico"
+        ],
+        "es": []
+      },
+      "url": "/drugs/diclofenac-sódico/"
+    },
+    {
       "slug": "dienogest",
       "name": "Dienogest",
       "keywords": {
@@ -1101,6 +1134,17 @@
         "es": []
       },
       "url": "/drugs/dienogest/"
+    },
+    {
+      "slug": "difluprednato",
+      "name": "Difluprednato",
+      "keywords": {
+        "en": [
+          "difluprednato"
+        ],
+        "es": []
+      },
+      "url": "/drugs/difluprednato/"
     },
     {
       "slug": "digoxina",
@@ -1156,6 +1200,17 @@
         "es": []
       },
       "url": "/drugs/diphenhydramine/"
+    },
+    {
+      "slug": "domperidona",
+      "name": "Domperidona",
+      "keywords": {
+        "en": [
+          "domperidona"
+        ],
+        "es": []
+      },
+      "url": "/drugs/domperidona/"
     },
     {
       "slug": "donepezil",
@@ -1477,6 +1532,17 @@
       "url": "/drugs/fenilefrina/"
     },
     {
+      "slug": "fenitoína",
+      "name": "Fenitoína",
+      "keywords": {
+        "en": [
+          "fenitoína"
+        ],
+        "es": []
+      },
+      "url": "/drugs/fenitoína/"
+    },
+    {
       "slug": "fenobarbital",
       "name": "Fenobarbital",
       "keywords": {
@@ -1508,6 +1574,17 @@
         "es": []
       },
       "url": "/drugs/fenoterol/"
+    },
+    {
+      "slug": "fentanilo",
+      "name": "Fentanilo",
+      "keywords": {
+        "en": [
+          "fentanilo"
+        ],
+        "es": []
+      },
+      "url": "/drugs/fentanilo/"
     },
     {
       "slug": "fexofenadina",
@@ -1576,6 +1653,17 @@
       "url": "/drugs/flumethasone/"
     },
     {
+      "slug": "flunarizina",
+      "name": "Flunarizina",
+      "keywords": {
+        "en": [
+          "flunarizina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/flunarizina/"
+    },
+    {
       "slug": "flunitrazepam",
       "name": "Flunitrazepam",
       "keywords": {
@@ -1629,6 +1717,17 @@
         "es": []
       },
       "url": "/drugs/flurbiprofen/"
+    },
+    {
+      "slug": "fluticasona",
+      "name": "Fluticasona",
+      "keywords": {
+        "en": [
+          "fluticasona"
+        ],
+        "es": []
+      },
+      "url": "/drugs/fluticasona/"
     },
     {
       "slug": "fluvastatina",
@@ -1785,6 +1884,17 @@
       "url": "/drugs/hesperidin/"
     },
     {
+      "slug": "hexetidina",
+      "name": "Hexetidina",
+      "keywords": {
+        "en": [
+          "hexetidina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/hexetidina/"
+    },
+    {
       "slug": "hidrocortisona",
       "name": "Hidrocortisona",
       "keywords": {
@@ -1827,6 +1937,17 @@
         "es": []
       },
       "url": "/drugs/ibuprofen/"
+    },
+    {
+      "slug": "ibuprofeno",
+      "name": "Ibuprofeno",
+      "keywords": {
+        "en": [
+          "ibuprofeno"
+        ],
+        "es": []
+      },
+      "url": "/drugs/ibuprofeno/"
     },
     {
       "slug": "idebenone",
@@ -1939,6 +2060,17 @@
       "url": "/drugs/insulina-glulisina/"
     },
     {
+      "slug": "irbesartán",
+      "name": "Irbesartán",
+      "keywords": {
+        "en": [
+          "irbesartán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/irbesartán/"
+    },
+    {
       "slug": "isoniazid",
       "name": "Isoniazid",
       "keywords": {
@@ -1948,6 +2080,17 @@
         "es": []
       },
       "url": "/drugs/isoniazid/"
+    },
+    {
+      "slug": "isotretinoína",
+      "name": "Isotretinoína",
+      "keywords": {
+        "en": [
+          "isotretinoína"
+        ],
+        "es": []
+      },
+      "url": "/drugs/isotretinoína/"
     },
     {
       "slug": "isoxsuprina",
@@ -1981,6 +2124,17 @@
         "es": []
       },
       "url": "/drugs/itraconazol/"
+    },
+    {
+      "slug": "ivabradina",
+      "name": "Ivabradina",
+      "keywords": {
+        "en": [
+          "ivabradina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/ivabradina/"
     },
     {
       "slug": "ivermectina",
@@ -2025,6 +2179,17 @@
         "es": []
       },
       "url": "/drugs/labetalol/"
+    },
+    {
+      "slug": "lacosamida",
+      "name": "Lacosamida",
+      "keywords": {
+        "en": [
+          "lacosamida"
+        ],
+        "es": []
+      },
+      "url": "/drugs/lacosamida/"
     },
     {
       "slug": "lactulose",
@@ -2159,6 +2324,17 @@
       "url": "/drugs/levotiroxina/"
     },
     {
+      "slug": "lidocaina",
+      "name": "Lidocaina",
+      "keywords": {
+        "en": [
+          "lidocaina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/lidocaina/"
+    },
+    {
       "slug": "lincomycin",
       "name": "Lincomycin",
       "keywords": {
@@ -2223,6 +2399,17 @@
         "es": []
       },
       "url": "/drugs/lornoxicam/"
+    },
+    {
+      "slug": "losartán",
+      "name": "Losartán",
+      "keywords": {
+        "en": [
+          "losartán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/losartán/"
     },
     {
       "slug": "loxoprofen",
@@ -2291,6 +2478,17 @@
       "url": "/drugs/memantine/"
     },
     {
+      "slug": "meperidina",
+      "name": "Meperidina",
+      "keywords": {
+        "en": [
+          "meperidina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/meperidina/"
+    },
+    {
       "slug": "mesalazina",
       "name": "Mesalazina",
       "keywords": {
@@ -2300,6 +2498,17 @@
         "es": []
       },
       "url": "/drugs/mesalazina/"
+    },
+    {
+      "slug": "metadona",
+      "name": "Metadona",
+      "keywords": {
+        "en": [
+          "metadona"
+        ],
+        "es": []
+      },
+      "url": "/drugs/metadona/"
     },
     {
       "slug": "metformina",
@@ -2467,6 +2676,17 @@
       "url": "/drugs/modafinil/"
     },
     {
+      "slug": "mometasona",
+      "name": "Mometasona",
+      "keywords": {
+        "en": [
+          "mometasona"
+        ],
+        "es": []
+      },
+      "url": "/drugs/mometasona/"
+    },
+    {
       "slug": "montelukast",
       "name": "Montelukast",
       "keywords": {
@@ -2555,6 +2775,17 @@
       "url": "/drugs/naproxeno/"
     },
     {
+      "slug": "naratriptán",
+      "name": "Naratriptán",
+      "keywords": {
+        "en": [
+          "naratriptán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/naratriptán/"
+    },
+    {
       "slug": "natamycin",
       "name": "Natamycin",
       "keywords": {
@@ -2588,6 +2819,17 @@
       "url": "/drugs/nepafenac/"
     },
     {
+      "slug": "nicergolina",
+      "name": "Nicergolina",
+      "keywords": {
+        "en": [
+          "nicergolina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/nicergolina/"
+    },
+    {
       "slug": "nimodipina",
       "name": "Nimodipina",
       "keywords": {
@@ -2608,6 +2850,28 @@
         "es": []
       },
       "url": "/drugs/nistatina/"
+    },
+    {
+      "slug": "nitrofurantoína",
+      "name": "Nitrofurantoína",
+      "keywords": {
+        "en": [
+          "nitrofurantoína"
+        ],
+        "es": []
+      },
+      "url": "/drugs/nitrofurantoína/"
+    },
+    {
+      "slug": "nitroglicerina",
+      "name": "Nitroglicerina",
+      "keywords": {
+        "en": [
+          "nitroglicerina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/nitroglicerina/"
     },
     {
       "slug": "norfloxacina",
@@ -2663,6 +2927,17 @@
         "es": []
       },
       "url": "/drugs/olmesartan/"
+    },
+    {
+      "slug": "olmesartán",
+      "name": "Olmesartán",
+      "keywords": {
+        "en": [
+          "olmesartán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/olmesartán/"
     },
     {
       "slug": "olopatadine",
@@ -2962,6 +3237,17 @@
       "url": "/drugs/pridinol/"
     },
     {
+      "slug": "procaína",
+      "name": "Procaína",
+      "keywords": {
+        "en": [
+          "procaína"
+        ],
+        "es": []
+      },
+      "url": "/drugs/procaína/"
+    },
+    {
       "slug": "progesterona",
       "name": "Progesterona",
       "keywords": {
@@ -3081,6 +3367,17 @@
         "es": []
       },
       "url": "/drugs/risperidona/"
+    },
+    {
+      "slug": "rivaroxabán",
+      "name": "Rivaroxabán",
+      "keywords": {
+        "en": [
+          "rivaroxabán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/rivaroxabán/"
     },
     {
       "slug": "rivastigmina",
@@ -3270,6 +3567,17 @@
       "url": "/drugs/sulpirida/"
     },
     {
+      "slug": "sumatriptán",
+      "name": "Sumatriptán",
+      "keywords": {
+        "en": [
+          "sumatriptán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/sumatriptán/"
+    },
+    {
       "slug": "tadalafil",
       "name": "Tadalafil",
       "keywords": {
@@ -3290,6 +3598,17 @@
         "es": []
       },
       "url": "/drugs/tamsulosina/"
+    },
+    {
+      "slug": "telmisartán",
+      "name": "Telmisartán",
+      "keywords": {
+        "en": [
+          "telmisartán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/telmisartán/"
     },
     {
       "slug": "terazosin",
@@ -3380,6 +3699,17 @@
       "url": "/drugs/tiotropio/"
     },
     {
+      "slug": "tizanidina",
+      "name": "Tizanidina",
+      "keywords": {
+        "en": [
+          "tizanidina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/tizanidina/"
+    },
+    {
       "slug": "tobramicina",
       "name": "Tobramicina",
       "keywords": {
@@ -3435,6 +3765,17 @@
       "url": "/drugs/trazodone/"
     },
     {
+      "slug": "tretinoína",
+      "name": "Tretinoína",
+      "keywords": {
+        "en": [
+          "tretinoína"
+        ],
+        "es": []
+      },
+      "url": "/drugs/tretinoína/"
+    },
+    {
       "slug": "triamcinolone",
       "name": "Triamcinolone",
       "keywords": {
@@ -3457,6 +3798,17 @@
       "url": "/drugs/trifluoperazina/"
     },
     {
+      "slug": "trimebutina",
+      "name": "Trimebutina",
+      "keywords": {
+        "en": [
+          "trimebutina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/trimebutina/"
+    },
+    {
       "slug": "trimetoprima",
       "name": "Trimetoprima",
       "keywords": {
@@ -3477,6 +3829,17 @@
         "es": []
       },
       "url": "/drugs/tropicamida/"
+    },
+    {
+      "slug": "valsartán",
+      "name": "Valsartán",
+      "keywords": {
+        "en": [
+          "valsartán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/valsartán/"
     },
     {
       "slug": "vancomicina",
@@ -3534,6 +3897,17 @@
       "url": "/drugs/vildagliptin/"
     },
     {
+      "slug": "vincamina",
+      "name": "Vincamina",
+      "keywords": {
+        "en": [
+          "vincamina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/vincamina/"
+    },
+    {
       "slug": "warfarin",
       "name": "Warfarin",
       "keywords": {
@@ -3545,6 +3919,17 @@
       "url": "/drugs/warfarin/"
     },
     {
+      "slug": "yohimbina",
+      "name": "Yohimbina",
+      "keywords": {
+        "en": [
+          "yohimbina"
+        ],
+        "es": []
+      },
+      "url": "/drugs/yohimbina/"
+    },
+    {
       "slug": "ziprasidona",
       "name": "Ziprasidona",
       "keywords": {
@@ -3554,6 +3939,17 @@
         "es": []
       },
       "url": "/drugs/ziprasidona/"
+    },
+    {
+      "slug": "zolmitriptán",
+      "name": "Zolmitriptán",
+      "keywords": {
+        "en": [
+          "zolmitriptán"
+        ],
+        "es": []
+      },
+      "url": "/drugs/zolmitriptán/"
     },
     {
       "slug": "zolpidem",
@@ -4180,6 +4576,7 @@
         "cetirizina",
         "clofedanol",
         "clorfeniramina",
+        "codeína",
         "cyproheptadine",
         "desloratadina",
         "dextrometorfano",
@@ -4222,6 +4619,12 @@
           }
         ],
         "clorfeniramina": [
+          {
+            "name": "Enfermedad de la cavidad nasal (nasal cavity disease)",
+            "level": "L5"
+          }
+        ],
+        "codeína": [
           {
             "name": "Enfermedad de la cavidad nasal (nasal cavity disease)",
             "level": "L5"
@@ -4510,6 +4913,7 @@
         "fluconazol",
         "fluorometholone",
         "levofloxacina",
+        "lidocaina",
         "metronidazol",
         "minocycline",
         "mupirocin",
@@ -4587,6 +4991,12 @@
           }
         ],
         "levofloxacina": [
+          {
+            "name": "Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis)",
+            "level": "L5"
+          }
+        ],
+        "lidocaina": [
           {
             "name": "Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis)",
             "level": "L5"
@@ -5588,7 +5998,9 @@
         "dutasteride",
         "finasteride",
         "indacaterol",
+        "ivabradina",
         "naphazoline",
+        "nicergolina",
         "silodosina",
         "tadalafil",
         "tamsulosina",
@@ -5631,9 +6043,21 @@
             "level": "L5"
           }
         ],
+        "ivabradina": [
+          {
+            "name": "Ambras type hypertrichosis universalis congenita",
+            "level": "L5"
+          }
+        ],
         "naphazoline": [
           {
             "name": "Hipertricosis universal congénita tipo Ambras (Ambras type hypertrichosis universalis congenita)",
+            "level": "L5"
+          }
+        ],
+        "nicergolina": [
+          {
+            "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
           }
         ],
@@ -5678,7 +6102,9 @@
         "diazoxide",
         "dutasteride",
         "finasteride",
+        "ivabradina",
         "naphazoline",
+        "nicergolina",
         "silodosina",
         "tadalafil",
         "tamsulosina"
@@ -5714,9 +6140,21 @@
             "level": "L5"
           }
         ],
+        "ivabradina": [
+          {
+            "name": "malformation syndrome with odontal and/or periodontal component",
+            "level": "L5"
+          }
+        ],
         "naphazoline": [
           {
             "name": "Síndrome de malformación con componente odontológico y/o periodontal (malformation syndrome with odontal and/or periodontal component)",
+            "level": "L5"
+          }
+        ],
+        "nicergolina": [
+          {
+            "name": "malformation syndrome with odontal and/or periodontal component",
             "level": "L5"
           }
         ],
@@ -5755,7 +6193,9 @@
         "diazoxide",
         "dutasteride",
         "finasteride",
+        "ivabradina",
         "naphazoline",
+        "nicergolina",
         "silodosina",
         "tadalafil",
         "tamsulosina"
@@ -5791,7 +6231,19 @@
             "level": "L5"
           }
         ],
+        "ivabradina": [
+          {
+            "name": "syndrome with a Dandy-Walker malformation as major feature",
+            "level": "L5"
+          }
+        ],
         "naphazoline": [
+          {
+            "name": "syndrome with a Dandy-Walker malformation as major feature",
+            "level": "L5"
+          }
+        ],
+        "nicergolina": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
             "level": "L5"
@@ -5832,6 +6284,8 @@
         "diazoxide",
         "dutasteride",
         "finasteride",
+        "ivabradina",
+        "nicergolina",
         "silodosina",
         "tadalafil",
         "tamsulosina"
@@ -5862,6 +6316,18 @@
           }
         ],
         "finasteride": [
+          {
+            "name": "isolated genetic hair shaft abnormality",
+            "level": "L5"
+          }
+        ],
+        "ivabradina": [
+          {
+            "name": "isolated genetic hair shaft abnormality",
+            "level": "L5"
+          }
+        ],
+        "nicergolina": [
           {
             "name": "isolated genetic hair shaft abnormality",
             "level": "L5"
@@ -5953,6 +6419,7 @@
       "related_drugs": [
         "alfuzosina-clorh",
         "clofedanol",
+        "codeína",
         "dextrometorfano",
         "dimenhydrinate",
         "epinastina",
@@ -5968,6 +6435,12 @@
         "clofedanol": [
           {
             "name": "Urticaria alérgica (allergic urticaria)",
+            "level": "L5"
+          }
+        ],
+        "codeína": [
+          {
+            "name": "allergic urticaria",
             "level": "L5"
           }
         ],
@@ -6042,6 +6515,7 @@
         "bimatoprost",
         "diazoxide",
         "diclofenac",
+        "diclofenac-sódico",
         "dorzolamida",
         "dutasteride",
         "espironolactona",
@@ -6052,6 +6526,7 @@
         "naphazoline",
         "nepafenac",
         "olmesartan",
+        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -6076,6 +6551,12 @@
           }
         ],
         "diclofenac": [
+          {
+            "name": "Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
           {
             "name": "Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)",
             "level": "L5"
@@ -6141,6 +6622,12 @@
             "level": "L5"
           }
         ],
+        "olmesartán": [
+          {
+            "name": "hypotrichosis simplex of the scalp",
+            "level": "L5"
+          }
+        ],
         "tamsulosina": [
           {
             "name": "hypotrichosis simplex of the scalp",
@@ -6177,6 +6664,7 @@
         "dexketoprofen",
         "diazoxide",
         "diclofenac",
+        "diclofenac-sódico",
         "dorzolamida",
         "dutasteride",
         "espironolactona",
@@ -6185,7 +6673,9 @@
         "minoxidil",
         "naphazoline",
         "nepafenac",
+        "nitroglicerina",
         "olmesartan",
+        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -6222,6 +6712,12 @@
           }
         ],
         "diclofenac": [
+          {
+            "name": "congenital hypotrichosis milia",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -6275,7 +6771,19 @@
             "level": "L5"
           }
         ],
+        "nitroglicerina": [
+          {
+            "name": "congenital hypotrichosis milia",
+            "level": "L5"
+          }
+        ],
         "olmesartan": [
+          {
+            "name": "congenital hypotrichosis milia",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -6329,12 +6837,16 @@
         "clortalidona",
         "eplerenone",
         "felodipina",
+        "irbesartán",
         "labetalol",
         "lisinopril",
+        "losartán",
         "metoprolol",
         "nebivolol",
         "perindopril",
         "ramipril",
+        "telmisartán",
+        "valsartán",
         "verapamil"
       ],
       "related_basis": {
@@ -6404,6 +6916,12 @@
             "level": "L5"
           }
         ],
+        "irbesartán": [
+          {
+            "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
+            "level": "L5"
+          }
+        ],
         "labetalol": [
           {
             "name": "Hipertensión pulmonar por enfermedad pulmonar y/o hipoxia (pulmonary hypertension owing to lung disease and/or hypoxia)",
@@ -6413,6 +6931,12 @@
         "lisinopril": [
           {
             "name": "Hipertensión pulmonar por enfermedad pulmonar y/o hipoxia (pulmonary hypertension owing to lung disease and/or hypoxia)",
+            "level": "L5"
+          }
+        ],
+        "losartán": [
+          {
+            "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
             "level": "L5"
           }
         ],
@@ -6437,6 +6961,18 @@
         "ramipril": [
           {
             "name": "Hipertensión pulmonar por enfermedad pulmonar y/o hipoxia (pulmonary hypertension owing to lung disease and/or hypoxia)",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
+          {
+            "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
+            "level": "L5"
+          }
+        ],
+        "valsartán": [
+          {
+            "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
             "level": "L5"
           }
         ],
@@ -6469,12 +7005,16 @@
         "clortalidona",
         "eplerenone",
         "felodipina",
+        "irbesartán",
         "labetalol",
         "lisinopril",
+        "losartán",
         "metoprolol",
         "nebivolol",
         "perindopril",
         "ramipril",
+        "telmisartán",
+        "valsartán",
         "verapamil"
       ],
       "related_basis": {
@@ -6544,6 +7084,12 @@
             "level": "L5"
           }
         ],
+        "irbesartán": [
+          {
+            "name": "pulmonary hypertension with unclear multifactorial mechanism",
+            "level": "L5"
+          }
+        ],
         "labetalol": [
           {
             "name": "pulmonary hypertension with unclear multifactorial mechanism",
@@ -6551,6 +7097,12 @@
           }
         ],
         "lisinopril": [
+          {
+            "name": "pulmonary hypertension with unclear multifactorial mechanism",
+            "level": "L5"
+          }
+        ],
+        "losartán": [
           {
             "name": "pulmonary hypertension with unclear multifactorial mechanism",
             "level": "L5"
@@ -6575,6 +7127,18 @@
           }
         ],
         "ramipril": [
+          {
+            "name": "pulmonary hypertension with unclear multifactorial mechanism",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
+          {
+            "name": "pulmonary hypertension with unclear multifactorial mechanism",
+            "level": "L5"
+          }
+        ],
+        "valsartán": [
           {
             "name": "pulmonary hypertension with unclear multifactorial mechanism",
             "level": "L5"
@@ -6616,12 +7180,17 @@
         "clortalidona",
         "eplerenone",
         "felodipina",
+        "irbesartán",
+        "isotretinoína",
         "labetalol",
         "lisinopril",
+        "losartán",
         "metoprolol",
         "nebivolol",
         "perindopril",
         "ramipril",
+        "telmisartán",
+        "valsartán",
         "verapamil"
       ],
       "related_basis": {
@@ -6691,6 +7260,18 @@
             "level": "L5"
           }
         ],
+        "irbesartán": [
+          {
+            "name": "enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
+            "level": "L5"
+          }
+        ],
+        "isotretinoína": [
+          {
+            "name": "Enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
+            "level": "L5"
+          }
+        ],
         "labetalol": [
           {
             "name": "enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
@@ -6701,6 +7282,12 @@
           {
             "name": "enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
             "level": "L5"
+          }
+        ],
+        "losartán": [
+          {
+            "name": "enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
+            "level": "L4"
           }
         ],
         "metoprolol": [
@@ -6724,6 +7311,18 @@
         "ramipril": [
           {
             "name": "enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
+          {
+            "name": "malignant hypertensive renal disease",
+            "level": "L5"
+          }
+        ],
+        "valsartán": [
+          {
+            "name": "Enfermedad renal hipertensiva maligna (malignant hypertensive renal disease)",
             "level": "L5"
           }
         ],
@@ -6757,10 +7356,13 @@
         "eplerenone",
         "felodipina",
         "lisinopril",
+        "losartán",
         "metoprolol",
         "nebivolol",
         "perindopril",
         "ramipril",
+        "telmisartán",
+        "valsartán",
         "verapamil"
       ],
       "related_basis": {
@@ -6836,6 +7438,12 @@
             "level": "L5"
           }
         ],
+        "losartán": [
+          {
+            "name": "Braddock syndrome",
+            "level": "L5"
+          }
+        ],
         "metoprolol": [
           {
             "name": "Braddock syndrome",
@@ -6855,6 +7463,18 @@
           }
         ],
         "ramipril": [
+          {
+            "name": "Braddock syndrome",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
+          {
+            "name": "Braddock syndrome",
+            "level": "L5"
+          }
+        ],
+        "valsartán": [
           {
             "name": "Braddock syndrome",
             "level": "L5"
@@ -6891,7 +7511,8 @@
         "clortalidona",
         "felodipina",
         "lisinopril",
-        "metoprolol"
+        "metoprolol",
+        "valsartán"
       ],
       "related_basis": {
         "aliskiren": [
@@ -6931,6 +7552,12 @@
           }
         ],
         "metoprolol": [
+          {
+            "name": "chronic pulmonary heart disease",
+            "level": "L5"
+          }
+        ],
+        "valsartán": [
           {
             "name": "chronic pulmonary heart disease",
             "level": "L5"
@@ -8403,8 +9030,10 @@
         "gemfibrozil",
         "levocetirizina",
         "mesalazina",
+        "nitrofurantoína",
         "prasugrel",
         "rifampicin",
+        "rivaroxabán",
         "sacubitril",
         "warfarin"
       ],
@@ -8451,6 +9080,12 @@
             "level": "L5"
           }
         ],
+        "nitrofurantoína": [
+          {
+            "name": "artritis reumatoide (rheumatoid arthritis)",
+            "level": "L5"
+          }
+        ],
         "prasugrel": [
           {
             "name": "Artritis reumatoide (rheumatoid arthritis)",
@@ -8460,6 +9095,12 @@
         "rifampicin": [
           {
             "name": "Artritis reumatoide (rheumatoid arthritis)",
+            "level": "L5"
+          }
+        ],
+        "rivaroxabán": [
+          {
+            "name": "artritis reumatoide (rheumatoid arthritis)",
             "level": "L5"
           }
         ],
@@ -8497,14 +9138,17 @@
         "flurbiprofen",
         "gemfibrozil",
         "ibuprofen",
+        "ibuprofeno",
         "indometacina",
         "leflunomida",
         "levocetirizina",
         "lornoxicam",
         "loxoprofen",
         "naproxeno",
+        "nitrofurantoína",
         "piroxicam",
         "prasugrel",
+        "rivaroxabán",
         "sulfasalazina"
       ],
       "related_basis": {
@@ -8533,6 +9177,12 @@
           }
         ],
         "ibuprofen": [
+          {
+            "name": "brachydactyly-syndactyly syndrome",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
           {
             "name": "brachydactyly-syndactyly syndrome",
             "level": "L5"
@@ -8574,6 +9224,12 @@
             "level": "L5"
           }
         ],
+        "nitrofurantoína": [
+          {
+            "name": "brachydactyly-syndactyly syndrome",
+            "level": "L5"
+          }
+        ],
         "piroxicam": [
           {
             "name": "brachydactyly-syndactyly syndrome",
@@ -8581,6 +9237,12 @@
           }
         ],
         "prasugrel": [
+          {
+            "name": "brachydactyly-syndactyly syndrome",
+            "level": "L5"
+          }
+        ],
+        "rivaroxabán": [
           {
             "name": "brachydactyly-syndactyly syndrome",
             "level": "L5"
@@ -8613,6 +9275,10 @@
         "aripiprazol",
         "atomoxetina",
         "clonidina",
+        "clozapina",
+        "lacosamida",
+        "meperidina",
+        "metadona",
         "metoprolol",
         "morfina-clorhidrato",
         "propafenona",
@@ -8642,6 +9308,30 @@
           }
         ],
         "clonidina": [
+          {
+            "name": "trichotillomania",
+            "level": "L5"
+          }
+        ],
+        "clozapina": [
+          {
+            "name": "trichotillomania",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "trichotillomania",
+            "level": "L5"
+          }
+        ],
+        "meperidina": [
+          {
+            "name": "trichotillomania",
+            "level": "L5"
+          }
+        ],
+        "metadona": [
           {
             "name": "trichotillomania",
             "level": "L5"
@@ -8717,6 +9407,7 @@
         "flurbiprofen",
         "gemfibrozil",
         "ibuprofen",
+        "ibuprofeno",
         "indometacina",
         "leflunomida",
         "levocetirizina",
@@ -8724,6 +9415,7 @@
         "loxoprofen",
         "meloxicam",
         "naproxeno",
+        "nitrofurantoína",
         "piroxicam",
         "sulfasalazina"
       ],
@@ -8755,6 +9447,12 @@
         "ibuprofen": [
           {
             "name": "Síndrome de microftalmía colobomatosa-displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
+          {
+            "name": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
             "level": "L5"
           }
         ],
@@ -8800,6 +9498,12 @@
             "level": "L5"
           }
         ],
+        "nitrofurantoína": [
+          {
+            "name": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
+            "level": "L5"
+          }
+        ],
         "piroxicam": [
           {
             "name": "Síndrome de microftalmía colobomatosa-displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)",
@@ -8830,7 +9534,9 @@
       ],
       "related_drugs": [
         "amiodarona",
-        "carboximetilcisteína"
+        "carboximetilcisteína",
+        "nitrofurantoína",
+        "rivaroxabán"
       ],
       "related_basis": {
         "amiodarona": [
@@ -8842,6 +9548,18 @@
         "carboximetilcisteína": [
           {
             "name": "gota (gout)",
+            "level": "L5"
+          }
+        ],
+        "nitrofurantoína": [
+          {
+            "name": "gout",
+            "level": "L5"
+          }
+        ],
+        "rivaroxabán": [
+          {
+            "name": "gout",
             "level": "L5"
           }
         ]
@@ -8870,7 +9588,8 @@
         "atorvastatín",
         "ramipril",
         "rosuvastatina",
-        "simvastatin"
+        "simvastatin",
+        "telmisartán"
       ],
       "related_basis": {
         "amlodipina": [
@@ -8902,6 +9621,12 @@
             "name": "Infarto del tronco encefálico (brain stem infarction)",
             "level": "L5"
           }
+        ],
+        "telmisartán": [
+          {
+            "name": "brain stem infarction",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -8921,7 +9646,8 @@
       ],
       "related_drugs": [
         "amlodipina",
-        "ramipril"
+        "ramipril",
+        "telmisartán"
       ],
       "related_basis": {
         "amlodipina": [
@@ -8931,6 +9657,12 @@
           }
         ],
         "ramipril": [
+          {
+            "name": "cerebral artery occlusion",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
           {
             "name": "cerebral artery occlusion",
             "level": "L5"
@@ -8973,7 +9705,8 @@
         "flecainida",
         "ramipril",
         "rosuvastatina",
-        "simvastatin"
+        "simvastatin",
+        "telmisartán"
       ],
       "related_basis": {
         "amlodipina": [
@@ -9005,6 +9738,12 @@
             "name": "ABri amyloidosis",
             "level": "L5"
           }
+        ],
+        "telmisartán": [
+          {
+            "name": "ABri amyloidosis",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -9026,7 +9765,8 @@
       ],
       "related_drugs": [
         "amlodipina",
-        "ramipril"
+        "ramipril",
+        "telmisartán"
       ],
       "related_basis": {
         "amlodipina": [
@@ -9036,6 +9776,12 @@
           }
         ],
         "ramipril": [
+          {
+            "name": "intracerebral hemorrhage",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
           {
             "name": "intracerebral hemorrhage",
             "level": "L5"
@@ -9900,10 +10646,17 @@
         "síndrome de Malan"
       ],
       "related_drugs": [
-        "aripiprazol"
+        "aripiprazol",
+        "clozapina"
       ],
       "related_basis": {
         "aripiprazol": [
+          {
+            "name": "Malan overgrowth syndrome",
+            "level": "L5"
+          }
+        ],
+        "clozapina": [
           {
             "name": "Malan overgrowth syndrome",
             "level": "L5"
@@ -10108,7 +10861,8 @@
         "midodrine",
         "pramipexol",
         "ropinirol",
-        "rotigotina"
+        "rotigotina",
+        "yohimbina"
       ],
       "related_basis": {
         "atomoxetina": [
@@ -10154,6 +10908,12 @@
           }
         ],
         "rotigotina": [
+          {
+            "name": "faciodigitogenital syndrome",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
           {
             "name": "faciodigitogenital syndrome",
             "level": "L5"
@@ -10297,7 +11057,10 @@
       "related_drugs": [
         "atomoxetina",
         "clonidina",
+        "clozapina",
         "fluoxetina",
+        "lacosamida",
+        "metadona",
         "morfina-clorhidrato",
         "propafenona",
         "sotalol",
@@ -10319,7 +11082,25 @@
             "level": "L5"
           }
         ],
+        "clozapina": [
+          {
+            "name": "Trastorno afectivo bipolar maníaco (manic bipolar affective disorder)",
+            "level": "L2"
+          }
+        ],
         "fluoxetina": [
+          {
+            "name": "manic bipolar affective disorder",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "Trastorno afectivo bipolar maníaco (manic bipolar affective disorder)",
+            "level": "L3"
+          }
+        ],
+        "metadona": [
           {
             "name": "manic bipolar affective disorder",
             "level": "L5"
@@ -10388,8 +11169,15 @@
       "related_drugs": [
         "atomoxetina",
         "clonidina",
+        "clozapina",
+        "fentanilo",
+        "lacosamida",
+        "meperidina",
+        "metadona",
         "morfina-clorhidrato",
+        "procaína",
         "thioridazine",
+        "tizanidina",
         "ziprasidona",
         "zonisamide"
       ],
@@ -10406,7 +11194,43 @@
             "level": "L5"
           }
         ],
+        "clozapina": [
+          {
+            "name": "Tourette syndrome",
+            "level": "L5"
+          }
+        ],
+        "fentanilo": [
+          {
+            "name": "Tourette syndrome",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "Tourette syndrome",
+            "level": "L5"
+          }
+        ],
+        "meperidina": [
+          {
+            "name": "Síndrome de Tourette (Tourette syndrome)",
+            "level": "L5"
+          }
+        ],
+        "metadona": [
+          {
+            "name": "Síndrome de Tourette (Tourette syndrome)",
+            "level": "L4"
+          }
+        ],
         "morfina-clorhidrato": [
+          {
+            "name": "Tourette syndrome",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "Tourette syndrome",
             "level": "L5"
@@ -10415,6 +11239,12 @@
         "thioridazine": [
           {
             "name": "Síndrome de Tourette (Tourette syndrome)",
+            "level": "L5"
+          }
+        ],
+        "tizanidina": [
+          {
+            "name": "Tourette syndrome",
             "level": "L5"
           }
         ],
@@ -10531,6 +11361,7 @@
         "fluvastatina",
         "gemfibrozil",
         "rifampicin",
+        "rivaroxabán",
         "rosuvastatina",
         "simvastatin"
       ],
@@ -10554,6 +11385,12 @@
           }
         ],
         "rifampicin": [
+          {
+            "name": "HIV infectious disease",
+            "level": "L5"
+          }
+        ],
+        "rivaroxabán": [
           {
             "name": "HIV infectious disease",
             "level": "L5"
@@ -10720,15 +11557,22 @@
         "doxazosina",
         "etoricoxib",
         "flunitrazepam",
+        "fluticasona",
         "glycerin",
+        "lacosamida",
         "lornoxicam",
         "memantine",
         "morfina-clorhidrato",
+        "nicergolina",
         "olmesartan",
+        "olmesartán",
         "prasugrel",
         "pregabalina",
         "terazosin",
-        "varenicline"
+        "tizanidina",
+        "trimebutina",
+        "varenicline",
+        "yohimbina"
       ],
       "related_basis": {
         "atropina-sulfato": [
@@ -10797,9 +11641,21 @@
             "level": "L5"
           }
         ],
+        "fluticasona": [
+          {
+            "name": "trastorno de migraña (migraine disorder)",
+            "level": "L5"
+          }
+        ],
         "glycerin": [
           {
             "name": "Trastorno de migraña (migraine disorder)",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "migraine disorder",
             "level": "L5"
           }
         ],
@@ -10821,9 +11677,21 @@
             "level": "L5"
           }
         ],
+        "nicergolina": [
+          {
+            "name": "migraine disorder",
+            "level": "L5"
+          }
+        ],
         "olmesartan": [
           {
             "name": "Trastorno de migraña (migraine disorder)",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
+          {
+            "name": "migraine disorder",
             "level": "L5"
           }
         ],
@@ -10845,7 +11713,25 @@
             "level": "L5"
           }
         ],
+        "tizanidina": [
+          {
+            "name": "trastorno de migraña (migraine disorder)",
+            "level": "L1"
+          }
+        ],
+        "trimebutina": [
+          {
+            "name": "trastorno de migraña (migraine disorder)",
+            "level": "L3"
+          }
+        ],
         "varenicline": [
+          {
+            "name": "Trastorno de migraña (migraine disorder)",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
           {
             "name": "Trastorno de migraña (migraine disorder)",
             "level": "L5"
@@ -10882,17 +11768,23 @@
         "dutasteride",
         "etoricoxib",
         "flunitrazepam",
+        "fluticasona",
         "glycerin",
+        "lacosamida",
         "lornoxicam",
         "memantine",
         "morfina-clorhidrato",
         "olmesartan",
+        "olmesartán",
         "prasugrel",
         "pregabalina",
         "tadalafil",
         "tamsulosina",
         "terazosin",
-        "varenicline"
+        "tizanidina",
+        "trimebutina",
+        "varenicline",
+        "yohimbina"
       ],
       "related_basis": {
         "atropina-sulfato": [
@@ -10955,9 +11847,21 @@
             "level": "L5"
           }
         ],
+        "fluticasona": [
+          {
+            "name": "migraine with brainstem aura",
+            "level": "L5"
+          }
+        ],
         "glycerin": [
           {
             "name": "migraña con aura de tronco encefálico (migraine with brainstem aura)",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ],
@@ -10982,6 +11886,12 @@
         "olmesartan": [
           {
             "name": "migraña con aura de tronco encefálico (migraine with brainstem aura)",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
+          {
+            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ],
@@ -11015,9 +11925,27 @@
             "level": "L5"
           }
         ],
+        "tizanidina": [
+          {
+            "name": "migraine with brainstem aura",
+            "level": "L5"
+          }
+        ],
+        "trimebutina": [
+          {
+            "name": "migraine with brainstem aura",
+            "level": "L5"
+          }
+        ],
         "varenicline": [
           {
             "name": "migraña con aura de tronco encefálico (migraine with brainstem aura)",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
+          {
+            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ]
@@ -11084,13 +12012,15 @@
         "biperideno",
         "bupropión",
         "clomipramina",
+        "clozapina",
         "diazepam",
         "midodrine",
         "nortriptilina",
         "pramipexol",
         "ropinirol",
         "rotigotina",
-        "thioridazine"
+        "thioridazine",
+        "yohimbina"
       ],
       "related_basis": {
         "baclofeno": [
@@ -11112,6 +12042,12 @@
           }
         ],
         "clomipramina": [
+          {
+            "name": "attention deficit-hyperactivity disorder",
+            "level": "L5"
+          }
+        ],
+        "clozapina": [
           {
             "name": "attention deficit-hyperactivity disorder",
             "level": "L5"
@@ -11154,6 +12090,12 @@
           }
         ],
         "thioridazine": [
+          {
+            "name": "attention deficit-hyperactivity disorder",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
           {
             "name": "attention deficit-hyperactivity disorder",
             "level": "L5"
@@ -11292,6 +12234,8 @@
         "benzocaína",
         "ciclobenzaprina",
         "clofedanol",
+        "lacosamida",
+        "lidocaina",
         "metronidazol",
         "salbutamol"
       ],
@@ -11311,6 +12255,18 @@
         "clofedanol": [
           {
             "name": "Conjuntivitis papilar (papillary conjunctivitis)",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "papillary conjunctivitis",
+            "level": "L5"
+          }
+        ],
+        "lidocaina": [
+          {
+            "name": "papillary conjunctivitis",
             "level": "L5"
           }
         ],
@@ -11485,6 +12441,7 @@
         "hidrocortisona",
         "prednisolona",
         "prednisona",
+        "tretinoína",
         "triamcinolone"
       ],
       "related_basis": {
@@ -11519,6 +12476,12 @@
           }
         ],
         "prednisona": [
+          {
+            "name": "Quinquaud's folliculitis decalvans",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "Quinquaud's folliculitis decalvans",
             "level": "L5"
@@ -11807,12 +12770,14 @@
         "bimatoprost",
         "diazoxide",
         "diclofenac",
+        "diclofenac-sódico",
         "dorzolamida",
         "dutasteride",
         "glycerin",
         "minoxidil",
         "naphazoline",
         "olmesartan",
+        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -11831,6 +12796,12 @@
           }
         ],
         "diclofenac": [
+          {
+            "name": "diffuse alopecia areata",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
           {
             "name": "diffuse alopecia areata",
             "level": "L5"
@@ -11867,6 +12838,12 @@
           }
         ],
         "olmesartan": [
+          {
+            "name": "diffuse alopecia areata",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
           {
             "name": "diffuse alopecia areata",
             "level": "L5"
@@ -11914,6 +12891,7 @@
         "glycerin",
         "naphazoline",
         "olmesartan",
+        "olmesartán",
         "tamsulosina",
         "terazosin",
         "varenicline"
@@ -11956,6 +12934,12 @@
           }
         ],
         "olmesartan": [
+          {
+            "name": "alopecia",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
           {
             "name": "alopecia",
             "level": "L5"
@@ -12332,6 +13316,7 @@
       "related_drugs": [
         "bromfenac",
         "calcipotriol",
+        "difluprednato",
         "hydroquinone",
         "mesalazina",
         "nepafenac"
@@ -12344,6 +13329,12 @@
           }
         ],
         "calcipotriol": [
+          {
+            "name": "vulvar inverted follicular keratosis",
+            "level": "L5"
+          }
+        ],
+        "difluprednato": [
           {
             "name": "vulvar inverted follicular keratosis",
             "level": "L5"
@@ -12442,6 +13433,7 @@
       "related_drugs": [
         "bromfenac",
         "calcipotriol",
+        "difluprednato",
         "hydroquinone",
         "mesalazina",
         "nepafenac"
@@ -12457,6 +13449,12 @@
           {
             "name": "Queratosis seborreica (seborrheic keratosis)",
             "level": "L3"
+          }
+        ],
+        "difluprednato": [
+          {
+            "name": "seborrheic keratosis",
+            "level": "L5"
           }
         ],
         "hydroquinone": [
@@ -12983,6 +13981,7 @@
       ],
       "related_drugs": [
         "bupropión",
+        "clozapina",
         "diazepam",
         "midodrine",
         "morfina-clorhidrato",
@@ -12991,6 +13990,12 @@
       ],
       "related_basis": {
         "bupropión": [
+          {
+            "name": "attention deficit hyperactivity disorder, inattentive type",
+            "level": "L5"
+          }
+        ],
+        "clozapina": [
           {
             "name": "attention deficit hyperactivity disorder, inattentive type",
             "level": "L5"
@@ -13136,6 +14141,7 @@
         "carbamazepina",
         "clonazepam",
         "felbamato",
+        "fenitoína",
         "fenobarbital",
         "lamotrigina",
         "lorazepam",
@@ -13163,6 +14169,12 @@
         "felbamato": [
           {
             "name": "neoplasia del nervio trigémino (trigeminal nerve neoplasm)",
+            "level": "L5"
+          }
+        ],
+        "fenitoína": [
+          {
+            "name": "Neoplasia del nervio trigémino (trigeminal nerve neoplasm)",
             "level": "L5"
           }
         ],
@@ -13847,7 +14859,9 @@
         "chlorzoxazone",
         "etoricoxib",
         "memantine",
+        "nitroglicerina",
         "olmesartan",
+        "olmesartán",
         "prasugrel",
         "varenicline"
       ],
@@ -13876,9 +14890,21 @@
             "level": "L5"
           }
         ],
+        "nitroglicerina": [
+          {
+            "name": "hipertensión pulmonar (pulmonary hypertension)",
+            "level": "L3"
+          }
+        ],
         "olmesartan": [
           {
             "name": "Hipertensión pulmonar (pulmonary hypertension)",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
+          {
+            "name": "pulmonary hypertension",
             "level": "L5"
           }
         ],
@@ -13917,9 +14943,14 @@
       "related_drugs": [
         "candesartán",
         "digoxina",
+        "fluticasona",
+        "losartán",
         "olmesartan",
+        "olmesartán",
         "propafenona",
         "ramipril",
+        "telmisartán",
+        "valsartán",
         "zonisamide"
       ],
       "related_basis": {
@@ -13935,7 +14966,25 @@
             "level": "L5"
           }
         ],
+        "fluticasona": [
+          {
+            "name": "Prinzmetal angina",
+            "level": "L5"
+          }
+        ],
+        "losartán": [
+          {
+            "name": "Prinzmetal angina",
+            "level": "L5"
+          }
+        ],
         "olmesartan": [
+          {
+            "name": "Angina de Prinzmetal (Prinzmetal angina)",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
           {
             "name": "Angina de Prinzmetal (Prinzmetal angina)",
             "level": "L5"
@@ -13950,6 +14999,18 @@
         "ramipril": [
           {
             "name": "Angina de Prinzmetal (Prinzmetal angina)",
+            "level": "L5"
+          }
+        ],
+        "telmisartán": [
+          {
+            "name": "Angina de Prinzmetal (Prinzmetal angina)",
+            "level": "L5"
+          }
+        ],
+        "valsartán": [
+          {
+            "name": "Prinzmetal angina",
             "level": "L5"
           }
         ],
@@ -13975,7 +15036,9 @@
         "chlorzoxazone",
         "etoricoxib",
         "memantine",
+        "nitroglicerina",
         "olmesartan",
+        "olmesartán",
         "prasugrel",
         "tadalafil",
         "terazosin"
@@ -14005,7 +15068,19 @@
             "level": "L5"
           }
         ],
+        "nitroglicerina": [
+          {
+            "name": "kyphoscoliotic heart disease",
+            "level": "L5"
+          }
+        ],
         "olmesartan": [
+          {
+            "name": "kyphoscoliotic heart disease",
+            "level": "L5"
+          }
+        ],
+        "olmesartán": [
           {
             "name": "kyphoscoliotic heart disease",
             "level": "L5"
@@ -14049,7 +15124,10 @@
         "candesartán",
         "chlorzoxazone",
         "etoricoxib",
-        "flunitrazepam"
+        "flunitrazepam",
+        "naratriptán",
+        "tizanidina",
+        "zolmitriptán"
       ],
       "related_basis": {
         "candesartán": [
@@ -14075,6 +15153,24 @@
             "name": "atrophoderma vermiculata",
             "level": "L5"
           }
+        ],
+        "naratriptán": [
+          {
+            "name": "atrofodermia vermiculada (atrophoderma vermiculata)",
+            "level": "L5"
+          }
+        ],
+        "tizanidina": [
+          {
+            "name": "atrophoderma vermiculata",
+            "level": "L5"
+          }
+        ],
+        "zolmitriptán": [
+          {
+            "name": "atrofodermia vermiculada (atrophoderma vermiculata)",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -14090,7 +15186,10 @@
       "related_drugs": [
         "candesartán",
         "chlorzoxazone",
-        "etoricoxib"
+        "etoricoxib",
+        "naratriptán",
+        "tizanidina",
+        "zolmitriptán"
       ],
       "related_basis": {
         "candesartán": [
@@ -14106,6 +15205,24 @@
           }
         ],
         "etoricoxib": [
+          {
+            "name": "ulerythema ophryogenesis",
+            "level": "L5"
+          }
+        ],
+        "naratriptán": [
+          {
+            "name": "ulerythema ophryogenesis",
+            "level": "L5"
+          }
+        ],
+        "tizanidina": [
+          {
+            "name": "ulerythema ophryogenesis",
+            "level": "L5"
+          }
+        ],
+        "zolmitriptán": [
           {
             "name": "ulerythema ophryogenesis",
             "level": "L5"
@@ -14129,11 +15246,18 @@
       ],
       "related_drugs": [
         "carbamazepina",
+        "fenitoína",
         "fenobarbital",
         "levetiracetam"
       ],
       "related_basis": {
         "carbamazepina": [
+          {
+            "name": "beta-ketothiolase deficiency",
+            "level": "L5"
+          }
+        ],
+        "fenitoína": [
           {
             "name": "beta-ketothiolase deficiency",
             "level": "L5"
@@ -14572,15 +15696,18 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
+        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
+        "ibuprofeno",
         "indometacina",
         "meloxicam",
         "naproxeno",
         "piroxicam",
         "sulfasalazina",
-        "tramadol"
+        "tramadol",
+        "tretinoína"
       ],
       "related_basis": {
         "celecoxib": [
@@ -14592,6 +15719,12 @@
         "diclofenac": [
           {
             "name": "displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
+          {
+            "name": "acromesomelic dysplasia, Hunter-Thompson type",
             "level": "L5"
           }
         ],
@@ -14608,6 +15741,12 @@
           }
         ],
         "ibuprofen": [
+          {
+            "name": "displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
           {
             "name": "displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
             "level": "L5"
@@ -14648,6 +15787,12 @@
             "name": "displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
             "level": "L5"
           }
+        ],
+        "tretinoína": [
+          {
+            "name": "acromesomelic dysplasia, Hunter-Thompson type",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -14663,9 +15808,11 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
+        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
+        "ibuprofeno",
         "indometacina",
         "meloxicam",
         "naproxeno",
@@ -14686,6 +15833,12 @@
             "level": "L5"
           }
         ],
+        "diclofenac-sódico": [
+          {
+            "name": "brachyolmia-amelogenesis imperfecta syndrome",
+            "level": "L5"
+          }
+        ],
         "etofenamato": [
           {
             "name": "brachyolmia-amelogenesis imperfecta syndrome",
@@ -14699,6 +15852,12 @@
           }
         ],
         "ibuprofen": [
+          {
+            "name": "brachyolmia-amelogenesis imperfecta syndrome",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
           {
             "name": "brachyolmia-amelogenesis imperfecta syndrome",
             "level": "L5"
@@ -14754,9 +15913,11 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
+        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
+        "ibuprofeno",
         "indometacina",
         "meloxicam",
         "piroxicam",
@@ -14776,6 +15937,12 @@
             "level": "L5"
           }
         ],
+        "diclofenac-sódico": [
+          {
+            "name": "myosclerosis",
+            "level": "L5"
+          }
+        ],
         "etofenamato": [
           {
             "name": "myosclerosis",
@@ -14789,6 +15956,12 @@
           }
         ],
         "ibuprofen": [
+          {
+            "name": "myosclerosis",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
           {
             "name": "myosclerosis",
             "level": "L5"
@@ -14878,8 +16051,10 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
+        "diclofenac-sódico",
         "flurbiprofen",
         "ibuprofen",
+        "ibuprofeno",
         "indometacina",
         "meloxicam",
         "piroxicam",
@@ -14898,6 +16073,12 @@
             "level": "L5"
           }
         ],
+        "diclofenac-sódico": [
+          {
+            "name": "brachyolmia",
+            "level": "L5"
+          }
+        ],
         "flurbiprofen": [
           {
             "name": "brachyolmia",
@@ -14905,6 +16086,12 @@
           }
         ],
         "ibuprofen": [
+          {
+            "name": "brachyolmia",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
           {
             "name": "brachyolmia",
             "level": "L5"
@@ -14943,15 +16130,21 @@
         "en": [
           "rheumatoid nodulosis"
         ],
-        "es": []
+        "es": [
+          "nódulosis reumatoide"
+        ]
       },
+      "auto_terms": [
+        "nódulosis reumatoide"
+      ],
       "related_drugs": [
         "celecoxib",
         "cloroquina",
         "indometacina",
         "meloxicam",
         "piroxicam",
-        "tramadol"
+        "tramadol",
+        "tretinoína"
       ],
       "related_basis": {
         "celecoxib": [
@@ -14989,6 +16182,12 @@
             "name": "rheumatoid nodulosis",
             "level": "L5"
           }
+        ],
+        "tretinoína": [
+          {
+            "name": "nódulosis reumatoide (rheumatoid nodulosis)",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -15009,6 +16208,7 @@
       "related_drugs": [
         "celecoxib",
         "diclofenac",
+        "diclofenac-sódico",
         "indometacina",
         "meloxicam",
         "piroxicam",
@@ -15022,6 +16222,12 @@
           }
         ],
         "diclofenac": [
+          {
+            "name": "WHIM syndrome",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
           {
             "name": "WHIM syndrome",
             "level": "L5"
@@ -15074,6 +16280,7 @@
         "epinastina",
         "fexofenadina",
         "ketorolac",
+        "lidocaina",
         "olopatadine"
       ],
       "related_basis": {
@@ -15113,6 +16320,12 @@
             "level": "L5"
           }
         ],
+        "lidocaina": [
+          {
+            "name": "rosacea conjunctivitis",
+            "level": "L5"
+          }
+        ],
         "olopatadine": [
           {
             "name": "Conjuntivitis rosácea (rosacea conjunctivitis)",
@@ -15137,9 +16350,15 @@
       ],
       "related_drugs": [
         "chlorzoxazone",
+        "domperidona",
         "ethosuximide",
+        "fentanilo",
         "flecainida",
         "indacaterol",
+        "ivabradina",
+        "lacosamida",
+        "metadona",
+        "nicergolina",
         "nimodipina",
         "propafenona",
         "quinidine",
@@ -15152,7 +16371,19 @@
             "level": "L5"
           }
         ],
+        "domperidona": [
+          {
+            "name": "Síndrome nefrogénico de antidiuresis inapropiada (nephrogenic syndrome of inappropriate antidiuresis)",
+            "level": "L5"
+          }
+        ],
         "ethosuximide": [
+          {
+            "name": "Síndrome nefrogénico de antidiuresis inapropiada (nephrogenic syndrome of inappropriate antidiuresis)",
+            "level": "L5"
+          }
+        ],
+        "fentanilo": [
           {
             "name": "Síndrome nefrogénico de antidiuresis inapropiada (nephrogenic syndrome of inappropriate antidiuresis)",
             "level": "L5"
@@ -15167,6 +16398,30 @@
         "indacaterol": [
           {
             "name": "Síndrome nefrogénico de antidiuresis inapropiada (nephrogenic syndrome of inappropriate antidiuresis)",
+            "level": "L5"
+          }
+        ],
+        "ivabradina": [
+          {
+            "name": "nephrogenic syndrome of inappropriate antidiuresis",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "nephrogenic syndrome of inappropriate antidiuresis",
+            "level": "L5"
+          }
+        ],
+        "metadona": [
+          {
+            "name": "nephrogenic syndrome of inappropriate antidiuresis",
+            "level": "L5"
+          }
+        ],
+        "nicergolina": [
+          {
+            "name": "nephrogenic syndrome of inappropriate antidiuresis",
             "level": "L5"
           }
         ],
@@ -15214,6 +16469,7 @@
       ],
       "related_drugs": [
         "ciclobenzaprina",
+        "lacosamida",
         "morfina-clorhidrato"
       ],
       "related_basis": {
@@ -15221,6 +16477,12 @@
           {
             "name": "Síndrome de dolor miofascial (myofascial pain syndrome)",
             "level": "L3"
+          }
+        ],
+        "lacosamida": [
+          {
+            "name": "myofascial pain syndrome",
+            "level": "L5"
           }
         ],
         "morfina-clorhidrato": [
@@ -15630,6 +16892,7 @@
         "citalopram",
         "desvenlafaxina",
         "duloxetina",
+        "lacosamida",
         "thioridazine",
         "trazodone"
       ],
@@ -15647,6 +16910,12 @@
           }
         ],
         "duloxetina": [
+          {
+            "name": "obsessive-compulsive disorder",
+            "level": "L5"
+          }
+        ],
+        "lacosamida": [
           {
             "name": "obsessive-compulsive disorder",
             "level": "L5"
@@ -15927,6 +17196,7 @@
         "clindamicina",
         "doxiciclina",
         "eritromicina",
+        "lidocaina",
         "minocycline",
         "tobramicina"
       ],
@@ -15944,6 +17214,12 @@
           }
         ],
         "eritromicina": [
+          {
+            "name": "exposure keratitis",
+            "level": "L5"
+          }
+        ],
+        "lidocaina": [
           {
             "name": "exposure keratitis",
             "level": "L5"
@@ -15974,10 +17250,17 @@
       },
       "related_drugs": [
         "clindamicina",
+        "lidocaina",
         "tobramicina"
       ],
       "related_basis": {
         "clindamicina": [
+          {
+            "name": "non-human animal disease",
+            "level": "L5"
+          }
+        ],
+        "lidocaina": [
           {
             "name": "non-human animal disease",
             "level": "L5"
@@ -16239,7 +17522,8 @@
       "related_drugs": [
         "clobetasol",
         "clobetasone",
-        "fludrocortisone"
+        "fludrocortisone",
+        "mometasona"
       ],
       "related_basis": {
         "clobetasol": [
@@ -16257,6 +17541,12 @@
         "fludrocortisone": [
           {
             "name": "Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)",
+            "level": "L5"
+          }
+        ],
+        "mometasona": [
+          {
+            "name": "linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)",
             "level": "L5"
           }
         ]
@@ -16392,10 +17682,17 @@
         "insuficiencia adrenal"
       ],
       "related_drugs": [
-        "clobetasone"
+        "clobetasone",
+        "difluprednato"
       ],
       "related_basis": {
         "clobetasone": [
+          {
+            "name": "adrenocortical insufficiency",
+            "level": "L5"
+          }
+        ],
+        "difluprednato": [
           {
             "name": "adrenocortical insufficiency",
             "level": "L5"
@@ -16439,10 +17736,24 @@
         "síndrome nefrótico"
       ],
       "related_drugs": [
-        "clobetasone"
+        "clobetasone",
+        "difluprednato",
+        "lidocaina"
       ],
       "related_basis": {
         "clobetasone": [
+          {
+            "name": "nephrotic syndrome",
+            "level": "L5"
+          }
+        ],
+        "difluprednato": [
+          {
+            "name": "nephrotic syndrome",
+            "level": "L5"
+          }
+        ],
+        "lidocaina": [
           {
             "name": "nephrotic syndrome",
             "level": "L5"
@@ -16635,7 +17946,8 @@
       "related_drugs": [
         "clopidogrel",
         "mesalazina",
-        "sulfasalazina"
+        "sulfasalazina",
+        "tretinoína"
       ],
       "related_basis": {
         "clopidogrel": [
@@ -16651,6 +17963,12 @@
           }
         ],
         "sulfasalazina": [
+          {
+            "name": "osteoarthritis",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "osteoarthritis",
             "level": "L5"
@@ -16676,7 +17994,8 @@
         "clopidogrel",
         "dexketoprofen",
         "lornoxicam",
-        "pregabalina"
+        "pregabalina",
+        "procaína"
       ],
       "related_basis": {
         "clopidogrel": [
@@ -16702,6 +18021,12 @@
             "name": "Tendinitis",
             "level": "L5"
           }
+        ],
+        "procaína": [
+          {
+            "name": "tendinitis",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -16717,7 +18042,8 @@
       "related_drugs": [
         "clopidogrel",
         "dexketoprofen",
-        "pregabalina"
+        "pregabalina",
+        "procaína"
       ],
       "related_basis": {
         "clopidogrel": [
@@ -16733,6 +18059,12 @@
           }
         ],
         "pregabalina": [
+          {
+            "name": "myositis fibrosa",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "myositis fibrosa",
             "level": "L5"
@@ -16758,7 +18090,8 @@
         "clopidogrel",
         "dexketoprofen",
         "lornoxicam",
-        "pregabalina"
+        "pregabalina",
+        "procaína"
       ],
       "related_basis": {
         "clopidogrel": [
@@ -16780,6 +18113,12 @@
           }
         ],
         "pregabalina": [
+          {
+            "name": "idiopathic granulomatous myositis",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "idiopathic granulomatous myositis",
             "level": "L5"
@@ -17150,7 +18489,8 @@
       "related_drugs": [
         "cloroquina",
         "indometacina",
-        "tramadol"
+        "tramadol",
+        "tretinoína"
       ],
       "related_basis": {
         "cloroquina": [
@@ -17166,6 +18506,12 @@
           }
         ],
         "tramadol": [
+          {
+            "name": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
             "level": "L5"
@@ -17188,10 +18534,17 @@
         "poliartritis crónica juvenil"
       ],
       "related_drugs": [
-        "cloroquina"
+        "cloroquina",
+        "tretinoína"
       ],
       "related_basis": {
         "cloroquina": [
+          {
+            "name": "juvenile chronic polyarthritis",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "juvenile chronic polyarthritis",
             "level": "L5"
@@ -17218,9 +18571,11 @@
       "related_drugs": [
         "cloroquina",
         "diclofenac",
+        "diclofenac-sódico",
         "indometacina",
         "piroxicam",
-        "tramadol"
+        "tramadol",
+        "tretinoína"
       ],
       "related_basis": {
         "cloroquina": [
@@ -17230,6 +18585,12 @@
           }
         ],
         "diclofenac": [
+          {
+            "name": "juvenile idiopathic arthritis",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
           {
             "name": "juvenile idiopathic arthritis",
             "level": "L5"
@@ -17248,6 +18609,12 @@
           }
         ],
         "tramadol": [
+          {
+            "name": "juvenile idiopathic arthritis",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "juvenile idiopathic arthritis",
             "level": "L5"
@@ -17277,7 +18644,9 @@
         "glycerin",
         "minoxidil",
         "naphazoline",
-        "varenicline"
+        "nitroglicerina",
+        "varenicline",
+        "yohimbina"
       ],
       "related_basis": {
         "clortalidona": [
@@ -17310,7 +18679,19 @@
             "level": "L5"
           }
         ],
+        "nitroglicerina": [
+          {
+            "name": "primary hereditary glaucoma",
+            "level": "L5"
+          }
+        ],
         "varenicline": [
+          {
+            "name": "primary hereditary glaucoma",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
           {
             "name": "primary hereditary glaucoma",
             "level": "L5"
@@ -17338,7 +18719,9 @@
         "glycerin",
         "naphazoline",
         "olmesartan",
-        "varenicline"
+        "olmesartán",
+        "varenicline",
+        "yohimbina"
       ],
       "related_basis": {
         "clortalidona": [
@@ -17371,7 +18754,19 @@
             "level": "L5"
           }
         ],
+        "olmesartán": [
+          {
+            "name": "open-angle glaucoma",
+            "level": "L5"
+          }
+        ],
         "varenicline": [
+          {
+            "name": "open-angle glaucoma",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
           {
             "name": "open-angle glaucoma",
             "level": "L5"
@@ -17407,6 +18802,179 @@
         "dorzolamida": [
           {
             "name": "acute pulmonary heart disease",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "schizophreniform disorder",
+      "keywords": {
+        "en": [
+          "schizophreniform disorder"
+        ],
+        "es": [
+          "trastorno esquizofreniforme"
+        ]
+      },
+      "auto_terms": [
+        "trastorno esquizofreniforme"
+      ],
+      "related_drugs": [
+        "clozapina"
+      ],
+      "related_basis": {
+        "clozapina": [
+          {
+            "name": "schizophreniform disorder",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "bipolar disorder",
+      "keywords": {
+        "en": [
+          "bipolar disorder"
+        ],
+        "es": [
+          "trastorno bipolar",
+          "bipolaridad",
+          "trastorno afectivo bipolar"
+        ]
+      },
+      "auto_terms": [
+        "trastorno bipolar",
+        "bipolaridad",
+        "trastorno afectivo bipolar"
+      ],
+      "related_drugs": [
+        "clozapina",
+        "thioridazine"
+      ],
+      "related_basis": {
+        "clozapina": [
+          {
+            "name": "bipolar disorder",
+            "level": "L5"
+          }
+        ],
+        "thioridazine": [
+          {
+            "name": "bipolar disorder",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "major affective disorder",
+      "keywords": {
+        "en": [
+          "major affective disorder"
+        ],
+        "es": [
+          "trastorno afectivo mayor"
+        ]
+      },
+      "auto_terms": [
+        "trastorno afectivo mayor"
+      ],
+      "related_drugs": [
+        "clozapina",
+        "thioridazine"
+      ],
+      "related_basis": {
+        "clozapina": [
+          {
+            "name": "major affective disorder",
+            "level": "L5"
+          }
+        ],
+        "thioridazine": [
+          {
+            "name": "major affective disorder",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "trigeminal autonomic cephalalgia",
+      "keywords": {
+        "en": [
+          "trigeminal autonomic cephalalgia"
+        ],
+        "es": [
+          "cefalea trigémino autonómica",
+          "cefaleas trigémino autonómicas"
+        ]
+      },
+      "auto_terms": [
+        "cefalea trigémino autonómica",
+        "cefaleas trigémino autonómicas"
+      ],
+      "related_drugs": [
+        "codeína",
+        "dextrometorfano",
+        "etoricoxib",
+        "fenilefrina",
+        "indacaterol",
+        "ketorolac",
+        "lornoxicam",
+        "metadona"
+      ],
+      "related_basis": {
+        "codeína": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "dextrometorfano": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "etoricoxib": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "fenilefrina": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "indacaterol": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "ketorolac": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "lornoxicam": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "metadona": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
             "level": "L5"
           }
         ]
@@ -17958,10 +19526,17 @@
       ],
       "related_drugs": [
         "dexketoprofen",
+        "procaína",
         "zonisamide"
       ],
       "related_basis": {
         "dexketoprofen": [
+          {
+            "name": "fibromyalgia",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "fibromyalgia",
             "level": "L5"
@@ -17997,8 +19572,10 @@
         "indacaterol",
         "ketorolac",
         "lornoxicam",
+        "metadona",
         "oxymetazoline",
-        "varenicline"
+        "varenicline",
+        "yohimbina"
       ],
       "related_basis": {
         "dexketoprofen": [
@@ -18031,6 +19608,12 @@
             "level": "L5"
           }
         ],
+        "metadona": [
+          {
+            "name": "headache disorder",
+            "level": "L5"
+          }
+        ],
         "oxymetazoline": [
           {
             "name": "cefalea (headache disorder)",
@@ -18040,6 +19623,12 @@
         "varenicline": [
           {
             "name": "cefalea (headache disorder)",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
+          {
+            "name": "headache disorder",
             "level": "L5"
           }
         ]
@@ -18267,69 +19856,6 @@
       "original_drugs": []
     },
     {
-      "name": "trigeminal autonomic cephalalgia",
-      "keywords": {
-        "en": [
-          "trigeminal autonomic cephalalgia"
-        ],
-        "es": [
-          "cefalea trigémino autonómica",
-          "cefaleas trigémino autonómicas"
-        ]
-      },
-      "auto_terms": [
-        "cefalea trigémino autonómica",
-        "cefaleas trigémino autonómicas"
-      ],
-      "related_drugs": [
-        "dextrometorfano",
-        "etoricoxib",
-        "fenilefrina",
-        "indacaterol",
-        "ketorolac",
-        "lornoxicam"
-      ],
-      "related_basis": {
-        "dextrometorfano": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "etoricoxib": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "fenilefrina": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "indacaterol": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "ketorolac": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "lornoxicam": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
       "name": "cauda equina syndrome",
       "keywords": {
         "en": [
@@ -18498,16 +20024,25 @@
       ],
       "related_drugs": [
         "diclofenac",
+        "diclofenac-sódico",
         "etofenamato",
         "flurbiprofen",
         "ibuprofen",
+        "ibuprofeno",
         "meloxicam",
         "mesalazina",
         "piroxicam",
-        "tramadol"
+        "tramadol",
+        "tretinoína"
       ],
       "related_basis": {
         "diclofenac": [
+          {
+            "name": "pseudoachondroplasia",
+            "level": "L5"
+          }
+        ],
+        "diclofenac-sódico": [
           {
             "name": "pseudoachondroplasia",
             "level": "L5"
@@ -18526,6 +20061,12 @@
           }
         ],
         "ibuprofen": [
+          {
+            "name": "pseudoachondroplasia",
+            "level": "L5"
+          }
+        ],
+        "ibuprofeno": [
           {
             "name": "pseudoachondroplasia",
             "level": "L5"
@@ -18550,6 +20091,12 @@
           }
         ],
         "tramadol": [
+          {
+            "name": "pseudoachondroplasia",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "pseudoachondroplasia",
             "level": "L5"
@@ -18697,6 +20244,146 @@
         "dienogest": [
           {
             "name": "partial trisomy/tetrasomy of the short arm of chromosome 18",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "familial adrenal hypoplasia with absent pituitary luteinizing hormone",
+      "keywords": {
+        "en": [
+          "familial adrenal hypoplasia with absent pituitary luteinizing hormone"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "difluprednato"
+      ],
+      "related_basis": {
+        "difluprednato": [
+          {
+            "name": "Hipoplasia suprarrenal familiar con ausencia de hormona luteinizante hipofisaria (familial adrenal hypoplasia with absent pituitary luteinizing hormone)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "pagod syndrome",
+      "keywords": {
+        "en": [
+          "pagod syndrome"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "difluprednato"
+      ],
+      "related_basis": {
+        "difluprednato": [
+          {
+            "name": "PAGOD syndrome",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "seborrheic dermatitis",
+      "keywords": {
+        "en": [
+          "seborrheic dermatitis"
+        ],
+        "es": [
+          "dermatitis seborreica",
+          "eccema seborreico"
+        ]
+      },
+      "auto_terms": [
+        "dermatitis seborreica",
+        "eccema seborreico"
+      ],
+      "related_drugs": [
+        "difluprednato"
+      ],
+      "related_basis": {
+        "difluprednato": [
+          {
+            "name": "seborrheic dermatitis",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "46,xy disorder of sex development",
+      "keywords": {
+        "en": [
+          "46,xy disorder of sex development"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "difluprednato"
+      ],
+      "related_basis": {
+        "difluprednato": [
+          {
+            "name": "46,XY disorder of sex development",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "necrobiosis lipoidica",
+      "keywords": {
+        "en": [
+          "necrobiosis lipoidica"
+        ],
+        "es": [
+          "necrobiosis lipoídica",
+          "necrobiosis lipoidea"
+        ]
+      },
+      "auto_terms": [
+        "necrobiosis lipoídica",
+        "necrobiosis lipoidea"
+      ],
+      "related_drugs": [
+        "difluprednato"
+      ],
+      "related_basis": {
+        "difluprednato": [
+          {
+            "name": "necrobiosis lipoidica",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "iris disease",
+      "keywords": {
+        "en": [
+          "iris disease"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "difluprednato"
+      ],
+      "related_basis": {
+        "difluprednato": [
+          {
+            "name": "iris disease",
             "level": "L5"
           }
         ]
@@ -19933,11 +21620,18 @@
       ],
       "related_drugs": [
         "felbamato",
+        "fenitoína",
         "fenobarbital",
         "lamotrigina"
       ],
       "related_basis": {
         "felbamato": [
+          {
+            "name": "trigeminal neuralgia",
+            "level": "L5"
+          }
+        ],
+        "fenitoína": [
           {
             "name": "trigeminal neuralgia",
             "level": "L5"
@@ -21092,10 +22786,24 @@
       },
       "related_drugs": [
         "gemfibrozil",
+        "nitrofurantoína",
+        "procaína",
         "zonisamide"
       ],
       "related_basis": {
         "gemfibrozil": [
+          {
+            "name": "methemoglobinemia, alpha type",
+            "level": "L5"
+          }
+        ],
+        "nitrofurantoína": [
+          {
+            "name": "methemoglobinemia, alpha type",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "methemoglobinemia, alpha type",
             "level": "L5"
@@ -21124,10 +22832,17 @@
         "colangitis esclerosante"
       ],
       "related_drugs": [
-        "gemfibrozil"
+        "gemfibrozil",
+        "nitrofurantoína"
       ],
       "related_basis": {
         "gemfibrozil": [
+          {
+            "name": "sclerosing cholangitis",
+            "level": "L5"
+          }
+        ],
+        "nitrofurantoína": [
           {
             "name": "sclerosing cholangitis",
             "level": "L5"
@@ -21146,10 +22861,17 @@
       },
       "related_drugs": [
         "gemfibrozil",
+        "procaína",
         "zonisamide"
       ],
       "related_basis": {
         "gemfibrozil": [
+          {
+            "name": "methemoglobin reductase deficiency",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "methemoglobin reductase deficiency",
             "level": "L5"
@@ -22477,6 +24199,235 @@
       "original_drugs": []
     },
     {
+      "name": "interventricular septum aneurysm",
+      "keywords": {
+        "en": [
+          "interventricular septum aneurysm"
+        ],
+        "es": [
+          "aneurisma del tabique interventricular",
+          "aneurisma del septum interventricular"
+        ]
+      },
+      "auto_terms": [
+        "aneurisma del tabique interventricular",
+        "aneurisma del septum interventricular"
+      ],
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "aneurisma del tabique interventricular (interventricular septum aneurysm)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "pulmonary valve disease",
+      "keywords": {
+        "en": [
+          "pulmonary valve disease"
+        ],
+        "es": [
+          "enfermedad de la válvula pulmonar",
+          "valvulopatía pulmonar"
+        ]
+      },
+      "auto_terms": [
+        "enfermedad de la válvula pulmonar",
+        "valvulopatía pulmonar"
+      ],
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "pulmonary valve disease",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "orofacial clefting syndrome",
+      "keywords": {
+        "en": [
+          "orofacial clefting syndrome"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "orofacial clefting syndrome",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "laubry-pezzi syndrome",
+      "keywords": {
+        "en": [
+          "laubry-pezzi syndrome"
+        ],
+        "es": [
+          "síndrome de Laubry Pezzi"
+        ]
+      },
+      "auto_terms": [
+        "síndrome de Laubry Pezzi"
+      ],
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "Laubry-Pezzi syndrome",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "genetic syndromic pierre robin syndrome",
+      "keywords": {
+        "en": [
+          "genetic syndromic pierre robin syndrome"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "genetic syndromic Pierre Robin syndrome",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "disorder of fucoglycosan synthesis",
+      "keywords": {
+        "en": [
+          "disorder of fucoglycosan synthesis"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "disorder of fucoglycosan synthesis",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "partial deletion of the long arm of chromosome 22",
+      "keywords": {
+        "en": [
+          "partial deletion of the long arm of chromosome 22"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "partial deletion of the long arm of chromosome 22",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "pierre robin syndrome associated with a chromosomal anomaly",
+      "keywords": {
+        "en": [
+          "pierre robin syndrome associated with a chromosomal anomaly"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "Pierre Robin syndrome associated with a chromosomal anomaly",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "partial deletion of the long arm of chromosome 7",
+      "keywords": {
+        "en": [
+          "partial deletion of the long arm of chromosome 7"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "partial deletion of the long arm of chromosome 7",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "jeune syndrome situs inversus",
+      "keywords": {
+        "en": [
+          "jeune syndrome situs inversus"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "hexetidina"
+      ],
+      "related_basis": {
+        "hexetidina": [
+          {
+            "name": "Jeune syndrome situs inversus",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "lichen disease",
       "keywords": {
         "en": [
@@ -23059,10 +25010,17 @@
       ],
       "related_drugs": [
         "indacaterol",
+        "procaína",
         "salbutamol"
       ],
       "related_basis": {
         "indacaterol": [
+          {
+            "name": "anaphylaxis",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
           {
             "name": "anaphylaxis",
             "level": "L5"
@@ -23437,6 +25395,41 @@
         "itopride": [
           {
             "name": "Enfermedad de Crohn del intestino delgado (small bowel Crohn disease)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "hypertrichosis",
+      "keywords": {
+        "en": [
+          "hypertrichosis"
+        ],
+        "es": [
+          "hipertricosis",
+          "síndrome del hombre lobo"
+        ]
+      },
+      "auto_terms": [
+        "hipertricosis",
+        "síndrome del hombre lobo"
+      ],
+      "related_drugs": [
+        "ivabradina",
+        "nicergolina"
+      ],
+      "related_basis": {
+        "ivabradina": [
+          {
+            "name": "hipertricosis (hypertrichosis (disease))",
+            "level": "L5"
+          }
+        ],
+        "nicergolina": [
+          {
+            "name": "hipertricosis (hypertrichosis (disease))",
             "level": "L5"
           }
         ]
@@ -24001,6 +25994,111 @@
       "original_drugs": []
     },
     {
+      "name": "atopic conjunctivitis",
+      "keywords": {
+        "en": [
+          "atopic conjunctivitis"
+        ],
+        "es": [
+          "conjuntivitis atópica"
+        ]
+      },
+      "auto_terms": [
+        "conjuntivitis atópica"
+      ],
+      "related_drugs": [
+        "lidocaina",
+        "salbutamol"
+      ],
+      "related_basis": {
+        "lidocaina": [
+          {
+            "name": "atopic conjunctivitis",
+            "level": "L5"
+          }
+        ],
+        "salbutamol": [
+          {
+            "name": "atopic conjunctivitis",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": [
+        "ketorolac"
+      ]
+    },
+    {
+      "name": "conjunctival disorder",
+      "keywords": {
+        "en": [
+          "conjunctival disorder"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "lidocaina"
+      ],
+      "related_basis": {
+        "lidocaina": [
+          {
+            "name": "conjunctival disorder",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "tinea corporis",
+      "keywords": {
+        "en": [
+          "tinea corporis"
+        ],
+        "es": [
+          "tiña corporal",
+          "tiña del cuerpo"
+        ]
+      },
+      "auto_terms": [
+        "tiña corporal",
+        "tiña del cuerpo"
+      ],
+      "related_drugs": [
+        "lidocaina"
+      ],
+      "related_basis": {
+        "lidocaina": [
+          {
+            "name": "tinea corporis",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "sporadic idiopathic steroid-resistant nephrotic syndrome",
+      "keywords": {
+        "en": [
+          "sporadic idiopathic steroid-resistant nephrotic syndrome"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "lidocaina"
+      ],
+      "related_basis": {
+        "lidocaina": [
+          {
+            "name": "sporadic idiopathic steroid-resistant nephrotic syndrome",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "peripheral dysostosis",
       "keywords": {
         "en": [
@@ -24109,10 +26207,24 @@
       },
       "related_drugs": [
         "lisinopril",
+        "losartán",
+        "nitrofurantoína",
         "sacubitril"
       ],
       "related_basis": {
         "lisinopril": [
+          {
+            "name": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
+            "level": "L5"
+          }
+        ],
+        "losartán": [
+          {
+            "name": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
+            "level": "L5"
+          }
+        ],
+        "nitrofurantoína": [
           {
             "name": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
             "level": "L5"
@@ -24327,6 +26439,41 @@
       "original_drugs": []
     },
     {
+      "name": "brain small vessel disease 1 with or without ocular anomalies",
+      "keywords": {
+        "en": [
+          "brain small vessel disease 1 with or without ocular anomalies"
+        ],
+        "es": []
+      },
+      "related_drugs": [
+        "losartán",
+        "nitrofurantoína",
+        "sacubitril"
+      ],
+      "related_basis": {
+        "losartán": [
+          {
+            "name": "brain small vessel disease 1 with or without ocular anomalies",
+            "level": "L5"
+          }
+        ],
+        "nitrofurantoína": [
+          {
+            "name": "brain small vessel disease 1 with or without ocular anomalies",
+            "level": "L5"
+          }
+        ],
+        "sacubitril": [
+          {
+            "name": "Enfermedad de vasos pequeños cerebrales tipo 1 con o sin anomalías oculares (brain small vessel disease 1 with or without ocular anomalies)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "frontorhiny",
       "keywords": {
         "en": [
@@ -24449,6 +26596,52 @@
         "sulfasalazina": [
           {
             "name": "congenital hypotrichosis with juvenile macular dystrophy",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "common cold",
+      "keywords": {
+        "en": [
+          "common cold"
+        ],
+        "es": [
+          "resfriado común",
+          "resfriado",
+          "catarro",
+          "constipado"
+        ]
+      },
+      "auto_terms": [
+        "resfriado común",
+        "resfriado",
+        "catarro",
+        "constipado"
+      ],
+      "related_drugs": [
+        "metadona",
+        "salbutamol",
+        "yohimbina"
+      ],
+      "related_basis": {
+        "metadona": [
+          {
+            "name": "common cold",
+            "level": "L5"
+          }
+        ],
+        "salbutamol": [
+          {
+            "name": "common cold",
+            "level": "L5"
+          }
+        ],
+        "yohimbina": [
+          {
+            "name": "common cold",
             "level": "L5"
           }
         ]
@@ -24932,12 +27125,26 @@
       ],
       "related_drugs": [
         "morfina-clorhidrato",
+        "nitrofurantoína",
+        "procaína",
         "zonisamide"
       ],
       "related_basis": {
         "morfina-clorhidrato": [
           {
             "name": "methemoglobinemia",
+            "level": "L5"
+          }
+        ],
+        "nitrofurantoína": [
+          {
+            "name": "methemoglobinemia",
+            "level": "L5"
+          }
+        ],
+        "procaína": [
+          {
+            "name": "metahemoglobinemia (methemoglobinemia)",
             "level": "L5"
           }
         ],
@@ -25202,6 +27409,41 @@
         "rifaximin": [
           {
             "name": "osteoradionecrosis of the mandible",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "diabetic nephropathy",
+      "keywords": {
+        "en": [
+          "diabetic nephropathy"
+        ],
+        "es": [
+          "nefropatía diabética",
+          "enfermedad renal diabética"
+        ]
+      },
+      "auto_terms": [
+        "nefropatía diabética",
+        "enfermedad renal diabética"
+      ],
+      "related_drugs": [
+        "nitrofurantoína",
+        "sacubitril"
+      ],
+      "related_basis": {
+        "nitrofurantoína": [
+          {
+            "name": "diabetic nephropathy",
+            "level": "L5"
+          }
+        ],
+        "sacubitril": [
+          {
+            "name": "diabetic nephropathy",
             "level": "L5"
           }
         ]
@@ -25638,6 +27880,36 @@
       "original_drugs": []
     },
     {
+      "name": "hyperthyroidism",
+      "keywords": {
+        "en": [
+          "hyperthyroidism"
+        ],
+        "es": [
+          "hipertiroidismo",
+          "tiroides hiperactiva",
+          "hipertiroideo"
+        ]
+      },
+      "auto_terms": [
+        "hipertiroidismo",
+        "tiroides hiperactiva",
+        "hipertiroideo"
+      ],
+      "related_drugs": [
+        "procaína"
+      ],
+      "related_basis": {
+        "procaína": [
+          {
+            "name": "hyperthyroidism",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "periodic paralysis with transient compartment-like syndrome",
       "keywords": {
         "en": [
@@ -25836,55 +28108,6 @@
       "original_drugs": []
     },
     {
-      "name": "brain small vessel disease 1 with or without ocular anomalies",
-      "keywords": {
-        "en": [
-          "brain small vessel disease 1 with or without ocular anomalies"
-        ],
-        "es": []
-      },
-      "related_drugs": [
-        "sacubitril"
-      ],
-      "related_basis": {
-        "sacubitril": [
-          {
-            "name": "Enfermedad de vasos pequeños cerebrales tipo 1 con o sin anomalías oculares (brain small vessel disease 1 with or without ocular anomalies)",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "diabetic nephropathy",
-      "keywords": {
-        "en": [
-          "diabetic nephropathy"
-        ],
-        "es": [
-          "nefropatía diabética",
-          "enfermedad renal diabética"
-        ]
-      },
-      "auto_terms": [
-        "nefropatía diabética",
-        "enfermedad renal diabética"
-      ],
-      "related_drugs": [
-        "sacubitril"
-      ],
-      "related_basis": {
-        "sacubitril": [
-          {
-            "name": "diabetic nephropathy",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
       "name": "hemoglobinopathy",
       "keywords": {
         "en": [
@@ -25913,66 +28136,6 @@
       "original_drugs": []
     },
     {
-      "name": "common cold",
-      "keywords": {
-        "en": [
-          "common cold"
-        ],
-        "es": [
-          "resfriado común",
-          "resfriado",
-          "catarro",
-          "constipado"
-        ]
-      },
-      "auto_terms": [
-        "resfriado común",
-        "resfriado",
-        "catarro",
-        "constipado"
-      ],
-      "related_drugs": [
-        "salbutamol"
-      ],
-      "related_basis": {
-        "salbutamol": [
-          {
-            "name": "common cold",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "atopic conjunctivitis",
-      "keywords": {
-        "en": [
-          "atopic conjunctivitis"
-        ],
-        "es": [
-          "conjuntivitis atópica"
-        ]
-      },
-      "auto_terms": [
-        "conjuntivitis atópica"
-      ],
-      "related_drugs": [
-        "salbutamol"
-      ],
-      "related_basis": {
-        "salbutamol": [
-          {
-            "name": "atopic conjunctivitis",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": [
-        "ketorolac"
-      ]
-    },
-    {
       "name": "anorectal stricture",
       "keywords": {
         "en": [
@@ -25992,62 +28155,6 @@
         "salbutamol": [
           {
             "name": "anorectal stricture",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "major affective disorder",
-      "keywords": {
-        "en": [
-          "major affective disorder"
-        ],
-        "es": [
-          "trastorno afectivo mayor"
-        ]
-      },
-      "auto_terms": [
-        "trastorno afectivo mayor"
-      ],
-      "related_drugs": [
-        "thioridazine"
-      ],
-      "related_basis": {
-        "thioridazine": [
-          {
-            "name": "major affective disorder",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "bipolar disorder",
-      "keywords": {
-        "en": [
-          "bipolar disorder"
-        ],
-        "es": [
-          "trastorno bipolar",
-          "bipolaridad",
-          "trastorno afectivo bipolar"
-        ]
-      },
-      "auto_terms": [
-        "trastorno bipolar",
-        "bipolaridad",
-        "trastorno afectivo bipolar"
-      ],
-      "related_drugs": [
-        "thioridazine"
-      ],
-      "related_basis": {
-        "thioridazine": [
-          {
-            "name": "bipolar disorder",
             "level": "L5"
           }
         ]
@@ -26443,10 +28550,17 @@
         "es": []
       },
       "related_drugs": [
-        "tramadol"
+        "tramadol",
+        "tretinoína"
       ],
       "related_basis": {
         "tramadol": [
+          {
+            "name": "juvenile arthritis due to defect in LACC1",
+            "level": "L5"
+          }
+        ],
+        "tretinoína": [
           {
             "name": "juvenile arthritis due to defect in LACC1",
             "level": "L5"
@@ -26609,6 +28723,6 @@
     }
   },
   "category_max_level": 4,
-  "indication_count": 578,
+  "indication_count": 600,
   "links_note": "related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，不是預測。由 scripts/news_links.py 依 search-index.json 重算。"
 }

@@ -3,7 +3,7 @@ layout: default
 title: Solo Predicción del Modelo (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "282 medicamentos con nivel de evidencia L5 en este sitio (Argentina), p. ej. Aciclovir, Allopurinol, Ambroxol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno."
+description: "309 medicamentos con nivel de evidencia L5 en este sitio (Argentina), p. ej. Aciclovir, Allopurinol, Ambroxol, con la nueva indicación principal predicha, los productos del listado de PAMI y las revisiones de cada uno."
 ---
 
 # Solo Predicción del Modelo (L5)
