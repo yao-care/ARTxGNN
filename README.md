@@ -24,18 +24,18 @@ Predicciones de reposicionamiento de medicamentos para medicamentos del listado 
 | **Medicamentos unicos** | 390 |
 | **Indicaciones unicas** | 14,310 |
 | **Datos DDI** | 160,235 |
-| **Recursos FHIR** | 325 MK / 1,833 CUD |
+| **Recursos FHIR** | 359 MK / 2,009 CUD |
 
 ### Distribucion de niveles de evidencia
 
 | Nivel de evidencia | Cantidad de informes | Descripcion |
 |---------|-------|------|
-| **L1** | 6 | Multiples ECAs de Fase 3 |
-| **L2** | 10 | ECA unico o multiples Fase 2 |
-| **L3** | 15 | Estudios observacionales |
-| **L4** | 10 | Estudios preclinicos / mecanisticos |
-| **L5** | 282 | Solo prediccion computacional |
-| **N/A** | 2 | Solo usos conocidos (sin nuevas predicciones) |
+| **L1** | 7 | Multiples ECAs de Fase 3 |
+| **L2** | 11 | ECA unico o multiples Fase 2 |
+| **L3** | 18 | Estudios observacionales |
+| **L4** | 12 | Estudios preclinicos / mecanisticos |
+| **L5** | 309 | Solo prediccion computacional |
+| **N/A** | 4 | Solo usos conocidos (sin nuevas predicciones) |
 
 ### Por fuente
 
