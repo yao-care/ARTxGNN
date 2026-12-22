@@ -1,5 +1,5 @@
 {
-  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
+  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站），以及靠本站 front matter drugbank_id／去分隔符號同名／鹽類寫法才對到的資源（how＝對法）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
   "map": {
     "db00030": {
       "page": "insulin_human",
@@ -28,6 +28,22 @@
         "UsTxGNN"
       ]
     },
+    "db00047": {
+      "page": "insulina_glargina",
+      "how": "drugbank_id"
+    },
+    "db00091": {
+      "page": "ciclosporina",
+      "how": "drugbank_id"
+    },
+    "db00121": {
+      "page": "biotina",
+      "how": "drugbank_id"
+    },
+    "db00125": {
+      "page": "arginina",
+      "how": "drugbank_id"
+    },
     "db00136": {
       "page": "calcitriol",
       "sources": [
@@ -47,6 +63,14 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00176": {
+      "page": "fluvoxamina",
+      "how": "drugbank_id"
+    },
+    "db00177": {
+      "page": "valsartán",
+      "how": "drugbank_id"
     },
     "db00178": {
       "page": "ramipril",
@@ -70,6 +94,10 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00181": {
+      "page": "baclofeno",
+      "how": "drugbank_id"
     },
     "db00186": {
       "page": "lorazepam",
@@ -115,6 +143,22 @@
         "ZaTxGNN"
       ]
     },
+    "db00196": {
+      "page": "fluconazol",
+      "how": "drugbank_id"
+    },
+    "db00199": {
+      "page": "eritromicina",
+      "how": "drugbank_id"
+    },
+    "db00207": {
+      "page": "azitromicina",
+      "how": "drugbank_id"
+    },
+    "db00210": {
+      "page": "adapaleno",
+      "how": "drugbank_id"
+    },
     "db00211": {
       "page": "midodrine",
       "sources": [
@@ -127,10 +171,13 @@
         "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
-        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00213": {
+      "page": "pantoprazol",
+      "how": "drugbank_id"
     },
     "db00215": {
       "page": "citalopram",
@@ -143,13 +190,16 @@
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
-        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "UkTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00218": {
+      "page": "moxifloxacina",
+      "how": "drugbank_id"
     },
     "db00222": {
       "page": "glimepiride",
@@ -175,6 +225,42 @@
         "ZaTxGNN"
       ]
     },
+    "db00230": {
+      "page": "pregabalina",
+      "how": "drugbank_id"
+    },
+    "db00244": {
+      "page": "mesalazina",
+      "how": "drugbank_id"
+    },
+    "db00246": {
+      "page": "ziprasidona",
+      "how": "drugbank_id"
+    },
+    "db00248": {
+      "page": "cabergolina",
+      "how": "drugbank_id"
+    },
+    "db00249": {
+      "page": "idoxuridina",
+      "how": "drugbank_id"
+    },
+    "db00250": {
+      "page": "dapsona",
+      "how": "drugbank_id"
+    },
+    "db00252": {
+      "page": "fenitoína",
+      "how": "drugbank_id"
+    },
+    "db00254": {
+      "page": "doxiciclina",
+      "how": "drugbank_id"
+    },
+    "db00257": {
+      "page": "clotrimazol",
+      "how": "drugbank_id"
+    },
     "db00264": {
       "page": "metoprolol",
       "sources": [
@@ -193,6 +279,26 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00268": {
+      "page": "ropinirol",
+      "how": "drugbank_id"
+    },
+    "db00273": {
+      "page": "topiramato",
+      "how": "drugbank_id"
+    },
+    "db00275": {
+      "page": "olmesartán",
+      "how": "drugbank_id"
+    },
+    "db00279": {
+      "page": "liotironina",
+      "how": "drugbank_id"
+    },
+    "db00281": {
+      "page": "lidocaina",
+      "how": "drugbank_id"
     },
     "db00287": {
       "page": "travoprost",
@@ -220,6 +326,10 @@
         "ZaTxGNN"
       ]
     },
+    "db00289": {
+      "page": "atomoxetina",
+      "how": "drugbank_id"
+    },
     "db00294": {
       "page": "etonogestrel",
       "sources": [
@@ -233,6 +343,10 @@
         "ZaTxGNN"
       ]
     },
+    "db00295": {
+      "page": "morfina_clorhidrato",
+      "how": "drugbank_id"
+    },
     "db00304": {
       "page": "desogestrel",
       "sources": [
@@ -244,6 +358,18 @@
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00310": {
+      "page": "clortalidona",
+      "how": "drugbank_id"
+    },
+    "db00315": {
+      "page": "zolmitriptán",
+      "how": "drugbank_id"
+    },
+    "db00318": {
+      "page": "codeína",
+      "how": "drugbank_id"
     },
     "db00324": {
       "page": "fluorometholone",
@@ -258,6 +384,22 @@
         "SgTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00328": {
+      "page": "indometacina",
+      "how": "drugbank_id"
+    },
+    "db00331": {
+      "page": "metformina",
+      "how": "drugbank_id"
+    },
+    "db00333": {
+      "page": "metadona",
+      "how": "drugbank_id"
+    },
+    "db00334": {
+      "page": "olanzapina",
+      "how": "drugbank_id"
     },
     "db00335": {
       "page": "atenolol",
@@ -280,6 +422,14 @@
         "ZaTxGNN"
       ]
     },
+    "db00338": {
+      "page": "omeprazol",
+      "how": "drugbank_id"
+    },
+    "db00341": {
+      "page": "cetirizina",
+      "how": "drugbank_id"
+    },
     "db00343": {
       "page": "diltiazem",
       "sources": [
@@ -301,6 +451,10 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00346": {
+      "page": "alfuzosina_clorh",
+      "how": "drugbank_id"
     },
     "db00349": {
       "page": "clobazam",
@@ -351,6 +505,18 @@
         "HkTxGNN"
       ]
     },
+    "db00363": {
+      "page": "clozapina",
+      "how": "drugbank_id"
+    },
+    "db00364": {
+      "page": "sucralfato",
+      "how": "drugbank_id"
+    },
+    "db00366": {
+      "page": "doxilamina",
+      "how": "drugbank_id"
+    },
     "db00367": {
       "page": "levonorgestrel",
       "sources": [
@@ -371,11 +537,47 @@
         "ZaTxGNN"
       ]
     },
+    "db00370": {
+      "page": "mirtazapina",
+      "how": "drugbank_id"
+    },
+    "db00381": {
+      "page": "amlodipina",
+      "how": "drugbank_id"
+    },
+    "db00388": {
+      "page": "fenilefrina",
+      "how": "drugbank_id"
+    },
+    "db00390": {
+      "page": "digoxina",
+      "how": "drugbank_id"
+    },
+    "db00391": {
+      "page": "sulpirida",
+      "how": "drugbank_id"
+    },
+    "db00393": {
+      "page": "nimodipina",
+      "how": "drugbank_id"
+    },
+    "db00394": {
+      "page": "beclometasona",
+      "how": "drugbank_id"
+    },
     "db00395": {
       "page": "carisoprodol",
       "sources": [
         "HkTxGNN"
       ]
+    },
+    "db00396": {
+      "page": "progesterona",
+      "how": "drugbank_id"
+    },
+    "db00400": {
+      "page": "griseofulvina",
+      "how": "drugbank_id"
     },
     "db00404": {
       "page": "alprazolam",
@@ -409,7 +611,6 @@
         "HkTxGNN",
         "InTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -417,6 +618,22 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00413": {
+      "page": "pramipexol",
+      "how": "drugbank_id"
+    },
+    "db00415": {
+      "page": "ampicilina",
+      "how": "drugbank_id"
+    },
+    "db00421": {
+      "page": "espironolactona",
+      "how": "drugbank_id"
+    },
+    "db00422": {
+      "page": "metilfenidato",
+      "how": "drugbank_id"
     },
     "db00425": {
       "page": "zolpidem",
@@ -470,6 +687,38 @@
         "ZaTxGNN"
       ]
     },
+    "db00438": {
+      "page": "ceftazidima",
+      "how": "drugbank_id"
+    },
+    "db00440": {
+      "page": "trimetoprima",
+      "how": "drugbank_id"
+    },
+    "db00443": {
+      "page": "betametasona",
+      "how": "drugbank_id"
+    },
+    "db00446": {
+      "page": "cloranfenicol",
+      "how": "drugbank_id"
+    },
+    "db00448": {
+      "page": "lansoprazol",
+      "how": "drugbank_id"
+    },
+    "db00451": {
+      "page": "levotiroxina",
+      "how": "drugbank_id"
+    },
+    "db00454": {
+      "page": "meperidina",
+      "how": "drugbank_id"
+    },
+    "db00459": {
+      "page": "acitretina",
+      "how": "drugbank_id"
+    },
     "db00465": {
       "page": "ketorolac",
       "sources": [
@@ -507,6 +756,18 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00472": {
+      "page": "fluoxetina",
+      "how": "drugbank_id"
+    },
+    "db00476": {
+      "page": "duloxetina",
+      "how": "drugbank_id"
+    },
+    "db00479": {
+      "page": "amikacina",
+      "how": "drugbank_id"
     },
     "db00482": {
       "page": "celecoxib",
@@ -600,6 +861,14 @@
         "ZaTxGNN"
       ]
     },
+    "db00512": {
+      "page": "vancomicina",
+      "how": "drugbank_id"
+    },
+    "db00514": {
+      "page": "dextrometorfano",
+      "how": "drugbank_id"
+    },
     "db00527": {
       "page": "cinchocaine",
       "sources": [
@@ -610,6 +879,14 @@
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00537": {
+      "page": "ciprofloxacina",
+      "how": "drugbank_id"
+    },
+    "db00540": {
+      "page": "nortriptilina",
+      "how": "drugbank_id"
     },
     "db00542": {
       "page": "benazepril",
@@ -646,6 +923,10 @@
         "UsTxGNN"
       ]
     },
+    "db00545": {
+      "page": "piridostigmina",
+      "how": "drugbank_id"
+    },
     "db00554": {
       "page": "piroxicam",
       "sources": [
@@ -666,6 +947,18 @@
         "UsTxGNN"
       ]
     },
+    "db00555": {
+      "page": "lamotrigina",
+      "how": "drugbank_id"
+    },
+    "db00563": {
+      "page": "metotrexato",
+      "how": "drugbank_id"
+    },
+    "db00564": {
+      "page": "carbamazepina",
+      "how": "drugbank_id"
+    },
     "db00571": {
       "page": "propranolol",
       "sources": [
@@ -675,7 +968,6 @@
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
-        "EuTxGNN",
         "FITxGNN",
         "FRTxGNN",
         "HkTxGNN",
@@ -692,6 +984,14 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00572": {
+      "page": "atropina_sulfato",
+      "how": "drugbank_id"
+    },
+    "db00575": {
+      "page": "clonidina",
+      "how": "drugbank_id"
     },
     "db00579": {
       "page": "mazindol",
@@ -717,6 +1017,14 @@
         "UsTxGNN"
       ]
     },
+    "db00586": {
+      "page": "diclofenac_sódico",
+      "how": "drugbank_id"
+    },
+    "db00590": {
+      "page": "doxazosina",
+      "how": "drugbank_id"
+    },
     "db00593": {
       "page": "ethosuximide",
       "sources": [
@@ -731,6 +1039,10 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00594": {
+      "page": "amilorida",
+      "how": "drugbank_id"
     },
     "db00595": {
       "page": "oxytetracycline",
@@ -761,6 +1073,18 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00602": {
+      "page": "ivermectina",
+      "how": "drugbank_id"
+    },
+    "db00603": {
+      "page": "medroxiprogesterona",
+      "how": "drugbank_id"
+    },
+    "db00608": {
+      "page": "cloroquina",
+      "how": "drugbank_id"
     },
     "db00612": {
       "page": "bisoprolol",
@@ -797,13 +1121,16 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00635": {
+      "page": "prednisona",
+      "how": "drugbank_id"
     },
     "db00641": {
       "page": "simvastatin",
@@ -826,6 +1153,14 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00643": {
+      "page": "mebendazol",
+      "how": "drugbank_id"
+    },
+    "db00646": {
+      "page": "nistatina",
+      "how": "drugbank_id"
     },
     "db00654": {
       "page": "latanoprost",
@@ -886,7 +1221,6 @@
         "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
-        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
@@ -897,6 +1231,18 @@
       "sources": [
         "CaTxGNN"
       ]
+    },
+    "db00669": {
+      "page": "sumatriptán",
+      "how": "drugbank_id"
+    },
+    "db00674": {
+      "page": "galantamina",
+      "how": "drugbank_id"
+    },
+    "db00678": {
+      "page": "losartán",
+      "how": "drugbank_id"
     },
     "db00679": {
       "page": "thioridazine",
@@ -940,7 +1286,6 @@
         "ITTxGNN",
         "InTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -950,15 +1295,30 @@
         "ZaTxGNN"
       ]
     },
+    "db00684": {
+      "page": "tobramicina",
+      "how": "drugbank_id"
+    },
     "db00687": {
       "page": "fludrocortisone",
       "sources": [
         "AuTxGNN",
         "CHTxGNN",
         "HkTxGNN",
-        "NZTxGNN",
-        "SgTxGNN"
+        "NZTxGNN"
       ]
+    },
+    "db00697": {
+      "page": "tizanidina",
+      "how": "drugbank_id"
+    },
+    "db00698": {
+      "page": "nitrofurantoína",
+      "how": "drugbank_id"
+    },
+    "db00699": {
+      "page": "nicergolina",
+      "how": "drugbank_id"
     },
     "db00700": {
       "page": "eplerenone",
@@ -975,6 +1335,10 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00706": {
+      "page": "tamsulosina",
+      "how": "drugbank_id"
     },
     "db00712": {
       "page": "flurbiprofen",
@@ -993,6 +1357,14 @@
         "UsTxGNN"
       ]
     },
+    "db00715": {
+      "page": "paroxetina",
+      "how": "drugbank_id"
+    },
+    "db00721": {
+      "page": "procaína",
+      "how": "drugbank_id"
+    },
     "db00722": {
       "page": "lisinopril",
       "sources": [
@@ -1007,7 +1379,6 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -1041,6 +1412,22 @@
         "UsTxGNN"
       ]
     },
+    "db00727": {
+      "page": "nitroglicerina",
+      "how": "drugbank_id"
+    },
+    "db00734": {
+      "page": "risperidona",
+      "how": "drugbank_id"
+    },
+    "db00736": {
+      "page": "esomeprazol",
+      "how": "drugbank_id"
+    },
+    "db00741": {
+      "page": "hidrocortisona",
+      "how": "drugbank_id"
+    },
     "db00745": {
       "page": "modafinil",
       "sources": [
@@ -1058,6 +1445,18 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00748": {
+      "page": "carbinoxamina",
+      "how": "drugbank_id"
+    },
+    "db00751": {
+      "page": "epinastina",
+      "how": "drugbank_id"
+    },
+    "db00755": {
+      "page": "tretinoína",
+      "how": "drugbank_id"
     },
     "db00758": {
       "page": "clopidogrel",
@@ -1106,6 +1505,10 @@
         "ZaTxGNN"
       ]
     },
+    "db00764": {
+      "page": "mometasona",
+      "how": "drugbank_id"
+    },
     "db00768": {
       "page": "olopatadine",
       "sources": [
@@ -1130,6 +1533,18 @@
         "ZaTxGNN"
       ]
     },
+    "db00776": {
+      "page": "oxcarbazepina",
+      "how": "drugbank_id"
+    },
+    "db00787": {
+      "page": "aciclovir",
+      "how": "drugbank_id"
+    },
+    "db00788": {
+      "page": "naproxeno",
+      "how": "drugbank_id"
+    },
     "db00790": {
       "page": "perindopril",
       "sources": [
@@ -1143,6 +1558,26 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00795": {
+      "page": "sulfasalazina",
+      "how": "drugbank_id"
+    },
+    "db00796": {
+      "page": "candesartán_cilexetil",
+      "how": "drugbank_id"
+    },
+    "db00809": {
+      "page": "tropicamida",
+      "how": "drugbank_id"
+    },
+    "db00810": {
+      "page": "biperideno",
+      "how": "drugbank_id"
+    },
+    "db00813": {
+      "page": "fentanilo",
+      "how": "drugbank_id"
     },
     "db00814": {
       "page": "meloxicam",
@@ -1165,6 +1600,10 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00819": {
+      "page": "acetazolamida",
+      "how": "drugbank_id"
     },
     "db00820": {
       "page": "tadalafil",
@@ -1200,6 +1639,10 @@
         "UsTxGNN"
       ]
     },
+    "db00828": {
+      "page": "fosfomicina",
+      "how": "drugbank_id"
+    },
     "db00829": {
       "page": "diazepam",
       "sources": [
@@ -1221,6 +1664,14 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00831": {
+      "page": "trifluoperazina",
+      "how": "drugbank_id"
+    },
+    "db00836": {
+      "page": "loperamida",
+      "how": "drugbank_id"
     },
     "db00842": {
       "page": "oxazepam",
@@ -1272,6 +1723,14 @@
         "ZaTxGNN"
       ]
     },
+    "db00860": {
+      "page": "prednisolona",
+      "how": "drugbank_id"
+    },
+    "db00869": {
+      "page": "dorzolamida",
+      "how": "drugbank_id"
+    },
     "db00905": {
       "page": "bimatoprost",
       "sources": [
@@ -1316,6 +1775,30 @@
         "NlTxGNN",
         "UkTxGNN"
       ]
+    },
+    "db00911": {
+      "page": "tinidazol",
+      "how": "drugbank_id"
+    },
+    "db00915": {
+      "page": "amantadina",
+      "how": "drugbank_id"
+    },
+    "db00916": {
+      "page": "metronidazol",
+      "how": "drugbank_id"
+    },
+    "db00921": {
+      "page": "buprenorfina",
+      "how": "drugbank_id"
+    },
+    "db00924": {
+      "page": "ciclobenzaprina",
+      "how": "drugbank_id"
+    },
+    "db00927": {
+      "page": "famotidina",
+      "how": "drugbank_id"
     },
     "db00929": {
       "page": "misoprostol",
@@ -1366,6 +1849,14 @@
         "ZaTxGNN"
       ]
     },
+    "db00949": {
+      "page": "felbamato",
+      "how": "drugbank_id"
+    },
+    "db00950": {
+      "page": "fexofenadina",
+      "how": "drugbank_id"
+    },
     "db00951": {
       "page": "isoniazid",
       "sources": [
@@ -1384,13 +1875,26 @@
         "ZaTxGNN"
       ]
     },
+    "db00952": {
+      "page": "naratriptán",
+      "how": "drugbank_id"
+    },
     "db00963": {
       "page": "bromfenac",
       "sources": [
         "CHTxGNN",
         "CaTxGNN",
+        "SATxGNN",
         "UkTxGNN"
       ]
+    },
+    "db00966": {
+      "page": "telmisartán",
+      "how": "drugbank_id"
+    },
+    "db00967": {
+      "page": "desloratadina",
+      "how": "drugbank_id"
     },
     "db00973": {
       "page": "ezetimibe",
@@ -1415,6 +1919,14 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00977": {
+      "page": "etinilestradiol",
+      "how": "drugbank_id"
+    },
+    "db00982": {
+      "page": "isotretinoína",
+      "how": "drugbank_id"
     },
     "db00983": {
       "page": "formoterol",
@@ -1448,6 +1960,10 @@
         "UsTxGNN"
       ]
     },
+    "db00989": {
+      "page": "rivastigmina",
+      "how": "drugbank_id"
+    },
     "db01001": {
       "page": "salbutamol",
       "sources": [
@@ -1478,6 +1994,10 @@
         "UsTxGNN"
       ]
     },
+    "db01015": {
+      "page": "sulfametoxazol",
+      "how": "drugbank_id"
+    },
     "db01017": {
       "page": "minocycline",
       "sources": [
@@ -1498,6 +2018,10 @@
         "ZaTxGNN"
       ]
     },
+    "db01023": {
+      "page": "felodipina",
+      "how": "drugbank_id"
+    },
     "db01026": {
       "page": "ketoconazole",
       "sources": [
@@ -1517,6 +2041,18 @@
         "ZaTxGNN"
       ]
     },
+    "db01029": {
+      "page": "irbesartán",
+      "how": "drugbank_id"
+    },
+    "db01037": {
+      "page": "selegilina",
+      "how": "drugbank_id"
+    },
+    "db01039": {
+      "page": "fenofibrato",
+      "how": "drugbank_id"
+    },
     "db01043": {
       "page": "memantine",
       "sources": [
@@ -1534,6 +2070,7 @@
         "KrTxGNN",
         "MyTxGNN",
         "NOTxGNN",
+        "SATxGNN",
         "SgTxGNN",
         "UkTxGNN"
       ]
@@ -1548,12 +2085,27 @@
         "HkTxGNN",
         "InTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UkTxGNN"
       ]
+    },
+    "db01050": {
+      "page": "ibuprofeno",
+      "how": "drugbank_id"
+    },
+    "db01059": {
+      "page": "norfloxacina",
+      "how": "drugbank_id"
+    },
+    "db01060": {
+      "page": "amoxicilina",
+      "how": "drugbank_id"
+    },
+    "db01062": {
+      "page": "oxibutinina",
+      "how": "drugbank_id"
     },
     "db01068": {
       "page": "clonazepam",
@@ -1596,6 +2148,14 @@
         "ZaTxGNN"
       ]
     },
+    "db01076": {
+      "page": "atorvastatín",
+      "how": "drugbank_id"
+    },
+    "db01082": {
+      "page": "estreptomicina",
+      "how": "drugbank_id"
+    },
     "db01083": {
       "page": "orlistat",
       "sources": [
@@ -1619,6 +2179,26 @@
         "UsTxGNN"
       ]
     },
+    "db01086": {
+      "page": "benzocaína",
+      "how": "drugbank_id"
+    },
+    "db01095": {
+      "page": "fluvastatina",
+      "how": "drugbank_id"
+    },
+    "db01097": {
+      "page": "leflunomida",
+      "how": "drugbank_id"
+    },
+    "db01098": {
+      "page": "rosuvastatina",
+      "how": "drugbank_id"
+    },
+    "db01104": {
+      "page": "sertralina",
+      "how": "drugbank_id"
+    },
     "db01109": {
       "page": "heparin",
       "sources": [
@@ -1636,6 +2216,22 @@
         "SgTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db01110": {
+      "page": "miconazol",
+      "how": "drugbank_id"
+    },
+    "db01112": {
+      "page": "cefuroxima",
+      "how": "drugbank_id"
+    },
+    "db01114": {
+      "page": "clorfeniramina",
+      "how": "drugbank_id"
+    },
+    "db01118": {
+      "page": "amiodarona",
+      "how": "drugbank_id"
     },
     "db01119": {
       "page": "diazoxide",
@@ -1678,10 +2274,13 @@
         "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
-        "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01132": {
+      "page": "pioglitazona",
+      "how": "drugbank_id"
     },
     "db01136": {
       "page": "carvedilol",
@@ -1704,6 +2303,14 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01137": {
+      "page": "levofloxacina",
+      "how": "drugbank_id"
+    },
+    "db01156": {
+      "page": "bupropión",
+      "how": "drugbank_id"
     },
     "db01162": {
       "page": "terazosin",
@@ -1736,12 +2343,40 @@
         "ZaTxGNN"
       ]
     },
+    "db01167": {
+      "page": "itraconazol",
+      "how": "drugbank_id"
+    },
+    "db01173": {
+      "page": "orfenadrina",
+      "how": "drugbank_id"
+    },
+    "db01174": {
+      "page": "fenobarbital",
+      "how": "drugbank_id"
+    },
     "db01179": {
       "page": "podofilox",
       "sources": [
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db01182": {
+      "page": "propafenona",
+      "how": "drugbank_id"
+    },
+    "db01184": {
+      "page": "domperidona",
+      "how": "drugbank_id"
+    },
+    "db01190": {
+      "page": "clindamicina",
+      "how": "drugbank_id"
+    },
+    "db01195": {
+      "page": "flecainida",
+      "how": "drugbank_id"
     },
     "db01202": {
       "page": "levetiracetam",
@@ -1777,6 +2412,14 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db01211": {
+      "page": "claritromicina",
+      "how": "drugbank_id"
+    },
+    "db01212": {
+      "page": "ceftriaxona",
+      "how": "drugbank_id"
     },
     "db01216": {
       "page": "finasteride",
@@ -1841,6 +2484,10 @@
         "ZaTxGNN"
       ]
     },
+    "db01224": {
+      "page": "quetiapina",
+      "how": "drugbank_id"
+    },
     "db01225": {
       "page": "enoxaparin",
       "sources": [
@@ -1850,7 +2497,6 @@
         "CaTxGNN",
         "DETxGNN",
         "DkTxGNN",
-        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
@@ -1863,6 +2509,14 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db01233": {
+      "page": "metoclopramida",
+      "how": "drugbank_id"
+    },
+    "db01234": {
+      "page": "dexametasona",
+      "how": "drugbank_id"
     },
     "db01235": {
       "page": "levodopa",
@@ -1883,6 +2537,10 @@
         "ZaTxGNN"
       ]
     },
+    "db01238": {
+      "page": "aripiprazol",
+      "how": "drugbank_id"
+    },
     "db01241": {
       "page": "gemfibrozil",
       "sources": [
@@ -1900,6 +2558,14 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db01242": {
+      "page": "clomipramina",
+      "how": "drugbank_id"
+    },
+    "db01267": {
+      "page": "paliperidona",
+      "how": "drugbank_id"
     },
     "db01273": {
       "page": "varenicline",
@@ -1926,6 +2592,14 @@
         "ZaTxGNN"
       ]
     },
+    "db01309": {
+      "page": "insulina_glulisina",
+      "how": "drugbank_id"
+    },
+    "db01327": {
+      "page": "cefazolina",
+      "how": "drugbank_id"
+    },
     "db01331": {
       "page": "cefoxitin",
       "sources": [
@@ -1935,12 +2609,36 @@
         "UsTxGNN"
       ]
     },
+    "db01367": {
+      "page": "rasagilina",
+      "how": "drugbank_id"
+    },
+    "db01392": {
+      "page": "yohimbina",
+      "how": "drugbank_id"
+    },
+    "db01394": {
+      "page": "colchicina",
+      "how": "drugbank_id"
+    },
     "db01404": {
       "page": "ginseng",
       "sources": [
         "HkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01407": {
+      "page": "clenbuterol",
+      "how": "drugbank_id"
+    },
+    "db01409": {
+      "page": "tiotropio",
+      "how": "drugbank_id"
+    },
+    "db01418": {
+      "page": "acenocumarol",
+      "how": "drugbank_id"
     },
     "db01438": {
       "page": "phenazopyridine",
@@ -1968,6 +2666,10 @@
         "HkTxGNN"
       ]
     },
+    "db01597": {
+      "page": "cilastatín",
+      "how": "drugbank_id"
+    },
     "db01598": {
       "page": "imipenem",
       "sources": [
@@ -1981,7 +2683,6 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "SgTxGNN"
       ]
@@ -1996,7 +2697,6 @@
         "KrTxGNN",
         "MyTxGNN",
         "SATxGNN",
-        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -2046,13 +2746,15 @@
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "NlTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db04339": {
+      "page": "carboximetilcisteína",
+      "how": "drugbank_id"
     },
     "db04573": {
       "page": "estriol",
@@ -2064,6 +2766,10 @@
         "NlTxGNN",
         "UkTxGNN"
       ]
+    },
+    "db04599": {
+      "page": "aniracetam",
+      "how": "drugbank_id"
     },
     "db04703": {
       "page": "hesperidin",
@@ -2077,6 +2783,10 @@
         "CaTxGNN",
         "HkTxGNN"
       ]
+    },
+    "db04841": {
+      "page": "flunarizina",
+      "how": "drugbank_id"
     },
     "db04854": {
       "page": "febuxostat",
@@ -2149,7 +2859,6 @@
         "ESTxGNN",
         "InTxGNN",
         "JpTxGNN",
-        "KrTxGNN",
         "MyTxGNN"
       ]
     },
@@ -2165,10 +2874,13 @@
         "FITxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db05271": {
+      "page": "rotigotina",
+      "how": "drugbank_id"
     },
     "db05351": {
       "page": "dexlansoprazole",
@@ -2193,6 +2905,14 @@
         "UkTxGNN"
       ]
     },
+    "db06151": {
+      "page": "acetilcisteína",
+      "how": "drugbank_id"
+    },
+    "db06207": {
+      "page": "silodosina",
+      "how": "drugbank_id"
+    },
     "db06209": {
       "page": "prasugrel",
       "sources": [
@@ -2209,12 +2929,31 @@
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
-        "KrTxGNN",
         "NOTxGNN",
         "SATxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db06218": {
+      "page": "lacosamida",
+      "how": "drugbank_id"
+    },
+    "db06228": {
+      "page": "rivaroxabán",
+      "how": "drugbank_id"
+    },
+    "db06282": {
+      "page": "levocetirizina",
+      "how": "drugbank_id"
+    },
+    "db06594": {
+      "page": "agomelatina",
+      "how": "drugbank_id"
+    },
+    "db06700": {
+      "page": "desvenlafaxina",
+      "how": "drugbank_id"
     },
     "db06711": {
       "page": "naphazoline",
@@ -2225,7 +2964,7 @@
         "KrTxGNN",
         "MyTxGNN",
         "NZTxGNN",
-        "SgTxGNN",
+        "SATxGNN",
         "ZaTxGNN"
       ]
     },
@@ -2249,6 +2988,10 @@
         "SATxGNN",
         "SgTxGNN"
       ]
+    },
+    "db06781": {
+      "page": "difluprednato",
+      "how": "drugbank_id"
     },
     "db06802": {
       "page": "nepafenac",
@@ -2286,6 +3029,22 @@
         "UsTxGNN"
       ]
     },
+    "db08842": {
+      "page": "acetilcarnitina",
+      "how": "drugbank_id"
+    },
+    "db08941": {
+      "page": "isoxsuprina",
+      "how": "drugbank_id"
+    },
+    "db08958": {
+      "page": "hexetidina",
+      "how": "drugbank_id"
+    },
+    "db08984": {
+      "page": "etofenamato",
+      "how": "drugbank_id"
+    },
     "db08995": {
       "page": "diosmin",
       "sources": [
@@ -2307,6 +3066,14 @@
         "UkTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db09038": {
+      "page": "empagliflozina",
+      "how": "drugbank_id"
+    },
+    "db09064": {
+      "page": "ciprofibrato",
+      "how": "drugbank_id"
     },
     "db09081": {
       "page": "idebenone",
@@ -2334,6 +3101,18 @@
         "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db09083": {
+      "page": "ivabradina",
+      "how": "drugbank_id"
+    },
+    "db09084": {
+      "page": "bencidamina",
+      "how": "drugbank_id"
+    },
+    "db09089": {
+      "page": "trimebutina",
+      "how": "drugbank_id"
     },
     "db09123": {
       "page": "dienogest",
@@ -2431,6 +3210,14 @@
         "UsTxGNN"
       ]
     },
+    "db11582": {
+      "page": "thiocolchicoside",
+      "how": "drugbank_id"
+    },
+    "db11675": {
+      "page": "mosapride",
+      "how": "drugbank_id"
+    },
     "db11750": {
       "page": "clobetasol",
       "sources": [
@@ -2441,6 +3228,10 @@
         "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db11989": {
+      "page": "benznidazol",
+      "how": "drugbank_id"
     },
     "db12478": {
       "page": "piribedil",
@@ -2455,10 +3246,33 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
-        "NZTxGNN"
+        "NZTxGNN",
+        "SATxGNN"
       ]
+    },
+    "db13169": {
+      "page": "nandrolone",
+      "how": "drugbank_id"
+    },
+    "db13374": {
+      "page": "vincamina",
+      "how": "drugbank_id"
+    },
+    "db13642": {
+      "page": "pridinol",
+      "how": "drugbank_id"
+    },
+    "db13738": {
+      "page": "camylofin",
+      "how": "drugbank_id"
+    },
+    "db13867": {
+      "page": "fluticasona",
+      "how": "drugbank_id"
+    },
+    "db13919": {
+      "page": "candesartán",
+      "how": "drugbank_id"
     }
   }
 }
