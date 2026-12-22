@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Idoxuridina. 10 indicaciones predichas."
 permalink: /news/idoxuridina/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Idoxuridina
@@ -44,7 +44,7 @@ Esta página combina las indicaciones predichas por IA para Idoxuridina con las 
 
 ## Noticias relacionadas (7)
 
-### [Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color](https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5)
+### [Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - ABC Color](https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">herpes genital</span>
 

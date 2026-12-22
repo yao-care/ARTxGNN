@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Celecoxib. 7 indicaciones predichas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Celecoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Celecoxib?">
-<strong>Celecoxib</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
+<strong>Celecoxib</strong> tiene actualmente <strong>5 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Celecoxib con las ú
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Celecoxib</span> <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “celecoxib” → la noticia menciona este medicamento</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+---
 
 ### [Artritis reumatoide en Yucatán: ¿por qué hay tantos casos y qué factores la agravan? - Diario de Yucatán](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVUwTWFVNGU1OXFxWFZuNjNDMnVvNS1GMVNFM1B0SFhEQ1pjalBNRjN3NW9rZHJ2ZC02TW5YcmJITk50MFR3N2dMRThLdXBRMUtnd19iTHN5aXpwNGRLeHVXc2VJR3hHYTJmN1lOcXE4NmdXdHZhY3A2VGl6LUVQLUZPYXF2R0dTV2hIcmlPMEp2VUFvdjAzRF9uUVluWnZSc2JDVGgyRGYxdw?oc=5)
 

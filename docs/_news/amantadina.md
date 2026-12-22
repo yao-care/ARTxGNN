@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amantadina. 4 indicaciones predichas."
 permalink: /news/amantadina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Amantadina
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Amantadina con las �
 
 ### [El Gobierno reorganiza la ANMAT: cambio de nombre, nuevas funciones y un plan de modernización](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHFhZEY1U2dmcHJ1c3dlT05XWW1Qb3k4WWhTSWhVM0hCS2hSUGJUOVBCSXdQUlQ1MkJGN0JOX1VtdEd5WTdhNE1ta0hIb1pkaUtIMGxMSEI0WFZRREJtNHlOMHRfZkhLWFF0RWVoeE1ONGtTbTBWendkbzdtczctejlHSC1PMWUtNVoyQ1VZTkJVS2t2Tkx5dEhkOGIwd3YyY0Qzc051RkNoU2phc3YtVkszeHBLa0FhY0lpSHRoUXQ1bEJKbm5tdWZyS0tLaWPSAeoBQVVfeXFMT25PWGxVU3FhX2p6YkZfRXhIUEc5UWtxakdrRjFkYlIyRks4dU5fekR2ZDNCc1FyOEdSQWJHUjFiOGFUZGNhNXlVLVRWNDJjS1N0SXdGLWJkejBiNUtKcHpmUmc1bnJfQWJUMW44TUEtVm41WnItX3BwblpJNnNlN2ItY3diV1BNY01uRzgzeWozNmo1RE1HZ3RmR0JyQVdQTkVyTkk5aXNTRnJYR3pTX2U1OUNtbkdMSWg4NEVYakNoblJsaXQ1NW45MzNhYTdaNnVNNFd0b2xsSEY0ZnQxSnhjaG5pQ2M5WkZn?oc=5)
 
-2026-12-21 <span class="news-indication-tag">PLAN</span>
+2026-12-20 <span class="news-indication-tag">PLAN</span>
 
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 

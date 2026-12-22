@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 13 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Los efectos nocivos del tabaquismo en las probabilidades de ser padre.](https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YWhZSktmX0FNb3hqdzd5MkpqWldpMXdiX1VWdVFoVkhWWGtVMnBmRDBaNkY4VzdRaUdTNFhzSXZZQnVHV09IdFVkZWpnS3FJMTJyRUljZHlWVE13U0JpY0xjTElqQ1lBbXNUNjVXc1U1VnhuUV9idw?oc=5)
+
+2026-12-20
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YWhZSktmX0FNb3hqdzd5MkpqWldpMXdiX1VWdVFoVkhWWGtVMnBmRDBaNkY4VzdRaUdTNFhzSXZZQnVHV09IdFVkZWpnS3FJMTJyRUljZHlWVE13U0JpY0xjTElqQ1lBbXNUNjVXc1U1VnhuUV9idw?oc=5)
+
+---
 
 ### [Ghazi Zaatari, experto en tabaquismo: “Se está intentando normalizar de nuevo el consumo y asociarlo con una imagen de glamour” - EL PAÍS](https://news.google.com/rss/articles/CBMihwJBVV95cUxQbG91RkpzMlNqNGdyaGZKYjhyTGxyWWduT0V1ZXlnZVZyekNwcmtDWGdremtnQkg4dGNKOGNGQmd6dUJKYW82OXJTRFNHbUJBV2dmQ0RNSDJSU2QwcWJhYng5Y3Itd2oyaGJDZmVQZmV3bUtNWmVLbnc5Vml6MnNRV3JtZ2IxVEx4NFpDcGdZSFdMVWpUYW8xcHR2cHdLTjBZUkdvUGx0VnE5RG05MHVQZ0JFTGF2NWlaNlVzSzBHZXd4WnRIbmVpS2JvdVVxY3UzRTFfVVdsWnFUU0VmNTZzOUNqeUY4NTUxdHFET0owQ1o1aXVqQVUxNGtBNHROVFRxUHd3QU5YONIBmwJBVV95cUxOaXlLM042Z21zOFVyZkoyZnlTNEpJY2ZMU2drUzBrUW5JS0ZqcWFzc25OdGs4Mnk2dDJ0bk5uMTgyd1VTdmd4aHN3a3BTdEx0RjlOb0EzLTE4UWd6T2lZb28yNGNKUGtaYWY4a1NodGlFVEFxSGo4b3RFTEgwTmVSM0VzTjNkNXFkbi1GcV85c29WOXRWanhaVlpiY3NrSE1YYjZkR2huaENfTXo2U0dmbmVoLW0zNTBRanBuV3hjeUNzTU5GMXcwS1hZLTA5V1JBbTcwb1ZOZDh2eVhIbzNqTHJhNzNhS0lRQ0daeWVhQzd1TWdkZjBIOE5xWlRSZk8yX2FNcDZlV3Zvby1PdzlSVUxkd21LQUhWZkNJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (31)
+
+### [Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Celecoxib</span> <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+---
+
+### [Cultura y sida](https://news.google.com/rss/articles/CBMijAFBVV95cUxOei0yUm9KU0dQUXV2aTdMNnVHc04zNU5ZenFwZFFmSTBUQ2gyU3k5djk2QVkzQ1Y3YV9Bd3VuN1MzRTJLLWthbi1xcGdDX3ZoUjNqTU9WNXBmWHh1UXA1bVNwb0ZEWHhyNnhXYTJocE5lNmtJRnBQRHlJaFdoZWxPSFM1N3JSVDA3SjdvcdIBjAFBVV95cUxNNGFOZEN1WF92blVDTnRwTlY4aEFKZ3VQSGMwMnRPMWJFZVVVa1c0VVBHTG5VMlhfWkdBN1FXN2ptbDAxZ0VmQkFqd2Z2dVdUNDZIdnJzRm5faUpQeGhBM1ZuQ2x4OEtscEdmd1dKRTZYdklaQnFZZWVvbURIeGJWN3R4QWs2Sm9XOTVmSA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Milenio](https://news.google.com/rss/articles/CBMijAFBVV95cUxOei0yUm9KU0dQUXV2aTdMNnVHc04zNU5ZenFwZFFmSTBUQ2gyU3k5djk2QVkzQ1Y3YV9Bd3VuN1MzRTJLLWthbi1xcGdDX3ZoUjNqTU9WNXBmWHh1UXA1bVNwb0ZEWHhyNnhXYTJocE5lNmtJRnBQRHlJaFdoZWxPSFM1N3JSVDA3SjdvcdIBjAFBVV95cUxNNGFOZEN1WF92blVDTnRwTlY4aEFKZ3VQSGMwMnRPMWJFZVVVa1c0VVBHTG5VMlhfWkdBN1FXN2ptbDAxZ0VmQkFqd2Z2dVdUNDZIdnJzRm5faUpQeGhBM1ZuQ2x4OEtscEdmd1dKRTZYdklaQnFZZWVvbURIeGJWN3R4QWs2Sm9XOTVmSA?oc=5)
+
+---
 
 ### [Más de 70 personas participaron en jornada de prevención del VIH/Sida - Alcaldía de Chia](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uTlI1X1hTVGZWOVFyQ3pvbmNreEpyOEVjUTdyUEpCMkFyQ3BDSmRhLUNBem5LbHFoM0pMYUpSc2hTcXNGdXJob0pMQnZGMS10SVpucE9JOGhsOEU?oc=5)
 

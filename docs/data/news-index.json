@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T22:32:03.964001+00:00",
-  "count": 1027,
+  "generated": "2026-12-22T03:48:54.473801+00:00",
+  "count": 1033,
   "news": [
     {
       "id": "fc1254ad71a3",
@@ -18,61 +18,6 @@
           "name": "obesity",
           "keyword": "obesidad",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3319ed1b705e",
-      "title": "México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana",
-      "published": "2026-12-21T20:01:40+00:00",
-      "sources": [
-        {
-          "name": "MARCA",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "dolor de cabeza",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "oxymetazoline",
-              "name": "Oxymetazoline",
-              "url": "/drugs/oxymetazoline/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
         }
       ]
     },
@@ -101,106 +46,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ede322142ca6",
-      "title": "¡Baches, el dolor de cabeza de los tabasqueños! - Tabasco HOY",
-      "published": "2026-12-21T13:11:52+00:00",
-      "sources": [
-        {
-          "name": "Tabasco HOY",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5VmZSUUNhY0JkWGZXZDZFY0VVTndxMTY4OWxCbHotY01wZkVDeWc2YllvVFhlaEJQOWZEYjJWSnhpWWpDcmwtbEJlZGw5RENsRDA3a2o4dnQ4ak1tU3dreVRUTzJtS2lzY1ctZkJyVFh1ZUtRWmc2eXI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "dolor de cabeza",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "oxymetazoline",
-              "name": "Oxymetazoline",
-              "url": "/drugs/oxymetazoline/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3178cbf09d8e",
-      "title": "El Gobierno reorganiza la ANMAT: cambio de nombre, nuevas funciones y un plan de modernización",
-      "published": "2026-12-21T13:02:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHFhZEY1U2dmcHJ1c3dlT05XWW1Qb3k4WWhTSWhVM0hCS2hSUGJUOVBCSXdQUlQ1MkJGN0JOX1VtdEd5WTdhNE1ta0hIb1pkaUtIMGxMSEI0WFZRREJtNHlOMHRfZkhLWFF0RWVoeE1ONGtTbTBWendkbzdtczctejlHSC1PMWUtNVoyQ1VZTkJVS2t2Tkx5dEhkOGIwd3YyY0Qzc051RkNoU2phc3YtVkszeHBLa0FhY0lpSHRoUXQ1bEJKbm5tdWZyS0tLaWPSAeoBQVVfeXFMT25PWGxVU3FhX2p6YkZfRXhIUEc5UWtxakdrRjFkYlIyRks4dU5fekR2ZDNCc1FyOEdSQWJHUjFiOGFUZGNhNXlVLVRWNDJjS1N0SXdGLWJkejBiNUtKcHpmUmc1bnJfQWJUMW44TUEtVm41WnItX3BwblpJNnNlN2ItY3diV1BNY01uRzgzeWozNmo1RE1HZ3RmR0JyQVdQTkVyTkk5aXNTRnJYR3pTX2U1OUNtbkdMSWg4NEVYakNoblJsaXQ1NW45MzNhYTdaNnVNNFd0b2xsSEY0ZnQxSnhjaG5pQ2M5WkZn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadina",
-              "name": "Amantadina",
-              "url": "/drugs/amantadina/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "piribedil",
-              "name": "Piribedil",
-              "url": "/drugs/piribedil/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
             }
           ]
         }
@@ -306,6 +151,779 @@
               "slug": "terazosin",
               "name": "Terazosin",
               "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22d431dc04f3",
+      "title": "Uno de cada cuatro hombres sufrirá una hernia inguinal: así afecta el colágeno y la obesidad - La Razón",
+      "published": "2026-12-21T12:27:00+00:00",
+      "sources": [
+        {
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p0MEMyLW9WQk1tV2UtXzlOZWZINW5oeDNmXzJ0ZEx5cVZxeEd0dXhPRWJySDNWTjVuRFlLNHhYN0U2Y1lXZ3Nsai1kcUZ0cUpEcnBHRjhOVmdxT2V0dG1SNWZOVGV3R2FXaTVjVUJFQ1B2Q2x6aUNHZUFhN01fX2VaYmd0UVJHaVpjdmtsMFJyRG9maF9WYXZ2dU9qdWtGQ2hkaTg4QzZTbVlzTTNqNUlNd3BqaGhmUThXeTlLVVJ3NFYtQ1FMN2tEMWx2QlpDc0hGdEhYdzYzNktBZWNRT9IB9AFBVV95cUxPVmZJRnNDeUdNRU9TMEhGNUVySjJSb1F3elZiRzl1b1U0TlFJZHdlMF94Q25kT3JQTC15cnBzcVB0eGFrbnJhUDlYX210bk5WTlQzTkxHVm5fOUZsSHZpdVBxemxfay1wUFZZR1NhNDhQWnZ1QUhjZm5CRFo0VVJXc2xpandnMV8zbjVFWkxPY2dKdXh6TFZsRkdQZkF2aEd3aThteWJVZFBzdk1MZUhFcHU3X3JYZHd3Ylh5MkVOSUNVNHhJTFZWY1VOaDUta01xVzR2djh0ai1pVXZfZ3dwdEs5S29weFRHLXZkR3dlSTFZUV80?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4194b536f297",
+      "title": "Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico",
+      "published": "2026-12-21T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "celecoxib",
+          "name": "Celecoxib",
+          "slug": "celecoxib",
+          "url": "/drugs/celecoxib/"
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f2573cb1058",
+      "title": "Cultura y sida",
+      "published": "2026-12-21T06:13:55+00:00",
+      "sources": [
+        {
+          "name": "Milenio",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOei0yUm9KU0dQUXV2aTdMNnVHc04zNU5ZenFwZFFmSTBUQ2gyU3k5djk2QVkzQ1Y3YV9Bd3VuN1MzRTJLLWthbi1xcGdDX3ZoUjNqTU9WNXBmWHh1UXA1bVNwb0ZEWHhyNnhXYTJocE5lNmtJRnBQRHlJaFdoZWxPSFM1N3JSVDA3SjdvcdIBjAFBVV95cUxNNGFOZEN1WF92blVDTnRwTlY4aEFKZ3VQSGMwMnRPMWJFZVVVa1c0VVBHTG5VMlhfWkdBN1FXN2ptbDAxZ0VmQkFqd2Z2dVdUNDZIdnJzRm5faUpQeGhBM1ZuQ2x4OEtscEdmd1dKRTZYdklaQnFZZWVvbURIeGJWN3R4QWs2Sm9XOTVmSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazol",
+              "name": "Tinidazol",
+              "url": "/drugs/tinidazol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3178cbf09d8e",
+      "title": "El Gobierno reorganiza la ANMAT: cambio de nombre, nuevas funciones y un plan de modernización",
+      "published": "2026-12-20T19:58:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHFhZEY1U2dmcHJ1c3dlT05XWW1Qb3k4WWhTSWhVM0hCS2hSUGJUOVBCSXdQUlQ1MkJGN0JOX1VtdEd5WTdhNE1ta0hIb1pkaUtIMGxMSEI0WFZRREJtNHlOMHRfZkhLWFF0RWVoeE1ONGtTbTBWendkbzdtczctejlHSC1PMWUtNVoyQ1VZTkJVS2t2Tkx5dEhkOGIwd3YyY0Qzc051RkNoU2phc3YtVkszeHBLa0FhY0lpSHRoUXQ1bEJKbm5tdWZyS0tLaWPSAeoBQVVfeXFMT25PWGxVU3FhX2p6YkZfRXhIUEc5UWtxakdrRjFkYlIyRks4dU5fekR2ZDNCc1FyOEdSQWJHUjFiOGFUZGNhNXlVLVRWNDJjS1N0SXdGLWJkejBiNUtKcHpmUmc1bnJfQWJUMW44TUEtVm41WnItX3BwblpJNnNlN2ItY3diV1BNY01uRzgzeWozNmo1RE1HZ3RmR0JyQVdQTkVyTkk5aXNTRnJYR3pTX2U1OUNtbkdMSWg4NEVYakNoblJsaXQ1NW45MzNhYTdaNnVNNFd0b2xsSEY0ZnQxSnhjaG5pQ2M5WkZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d36b0f3d041e",
+      "title": "Los efectos nocivos del tabaquismo en las probabilidades de ser padre.",
+      "published": "2026-12-20T05:00:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YWhZSktmX0FNb3hqdzd5MkpqWldpMXdiX1VWdVFoVkhWWGtVMnBmRDBaNkY4VzdRaUdTNFhzSXZZQnVHV09IdFVkZWpnS3FJMTJyRUljZHlWVE13U0JpY0xjTElqQ1lBbXNUNjVXc1U1VnhuUV9idw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabaquismo",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da2144d9970a",
+      "title": "El uso de antibióticos en la infancia aumenta el riesgo de síndrome del intestino irritable en la edad adulta joven - Uruguay Al Día",
+      "published": "2026-12-19T00:12:31+00:00",
+      "sources": [
+        {
+          "name": "Uruguay Al Día",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUJKMG1wb3QycFMwZXBsdWo3WEVUQ1l6XzZ2SjBBMlpSYjJMTDd2WnhYTE5yaXBNODRkMDk2TEVSaC1BWldVd2VvSE9EcWZUdTBaQXBPa3VjNWx4NVFkQmVvaHdhV1gxTS13TWVHSS1SYUpJb2U3QmNiX3hoSng1YkJvTkd2NWgyaEtWWENBbTRfRDVKMEZDc3VtSzJoOEdfVVl4a2xvb3c3YjhCbmY1eWlkbnpYMUxoMHBLRjZnOWd1LUhDZHZWN1l6VzJsejI2QUo3cG4wM0pDM3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "síndrome del intestino irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ba51ca9bfec",
+      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
+      "published": "2026-12-18T20:51:21+00:00",
+      "sources": [
+        {
+          "name": "Uno Entre Rios",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f7d98bde382",
+      "title": "Uso de antibióticos en la infancia eleva el riesgo de colon irritable - Panorama Ecuador",
+      "published": "2026-12-18T14:52:46+00:00",
+      "sources": [
+        {
+          "name": "Panorama Ecuador",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8add90e7eaa",
+      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
+      "published": "2026-12-18T14:46:07+00:00",
+      "sources": [
+        {
+          "name": "Primera Edición",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8100aa8c4538",
+      "title": "No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.",
+      "published": "2026-12-18T11:22:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51489247dd1d",
+      "title": "Pruebas genéticas podrían ayudar a personalizar monitoreo del síndrome nefrótico - Lab Medica en Español",
+      "published": "2026-12-17T23:34:45+00:00",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMU9Jd3ZmOU5veGRaVEJodHYyS3Z2RFNRZ1dCVU9oYjF0MDFvVGxmZng4b2VwREdoVlN6RVhicXBfYUpfMXRzMHlQQVUwQWlsYVpWTk82ZURxZG9IYTdlREZCVGk1SXdiZUxqWGViWXV4YjdBN2xSSXh0UmtUVURzNElqZkRuYTJReHBvbXhPMk8tbW45N1dfVGUyTlNNMDZQWlFYV0FpdER1aGdyS2pid3VSZUQ4c3oxTFFVUWFzUDV3NnRuck1vbGtuUnFhVkdpQ0kyNlkyTGxlZjdFXzA1eVZxbEg1Z9IB7wFBVV95cUxPdGkxWXp1VVZUdC1FOFBCU21qcXg1Qm9MdjlnemQ0N01wb2dnS1UyUTA1ZDVlQ3RhTHhUcExtb2R3NmNoM3ctX0s3WmtYdWNBZG0wUXdqTGlOWldvYmNadE5DenRjUm8yWURPdk5RYVF4cVVBa2pCN3F5d0hyRTQzQnRmbE1wLW85NmJudzJFb21EYmVIV092S3dUWHdVcVJzREY0b2pSNl9JRVRuSUVxc1Q4VFgzczlSalRpZHh4MWZQTEdxWFdOTnk3MUF1MUEwNmt2QVh4NkdEVmxIbFdVSDRhNzZZZTBkTThyR0FDVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrotic syndrome",
+          "keyword": "síndrome nefrótico",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "427584a3ec7c",
+      "title": "Terapia génica del MIT muestra resultados prometedores contra el síndrome de Phelan-McDermid",
+      "published": "2026-12-17T22:19:15+00:00",
+      "sources": [
+        {
+          "name": "DiarioBitcoin",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVljSWRXMGR2T1JwMzNNTnlIak5fY2QwcDY5eVZvclZ3OHJ4eFF4dXQtSXhBSGhBRUJBcU9SbWpzTWV6ckFVcGZxc0JSNnU4X19nbkNjTnRjWmloZm5OMzdNdUQyUVdraHJ6SDVDN3U4V1Q0YnNDSDdBOGdVcHhCYjRSdjdoNW1rR3N3YTgyeENLa3RXTTl4Qi1xSUQ1N3ZFUG1naWFsZ2FiV0dzdHYxZUN1Z3piajVwaHlybFpDZWFYME9VemhwYzlqcks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "síndrome de Phelan-McDermid",
+          "related_drugs": [
+            {
+              "slug": "aripiprazol",
+              "name": "Aripiprazol",
+              "url": "/drugs/aripiprazol/"
+            },
+            {
+              "slug": "risperidona",
+              "name": "Risperidona",
+              "url": "/drugs/risperidona/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0aab6ff202ae",
+      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
+      "published": "2026-12-17T21:45:00+00:00",
+      "sources": [
+        {
+          "name": "Radio Rafaela",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b00c3bc1fdd",
+      "title": "Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista - Columna Digital",
+      "published": "2026-12-17T16:40:08+00:00",
+      "sources": [
+        {
+          "name": "Columna Digital",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a57ec6d78d9",
+      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
+      "published": "2026-12-17T11:04:35+00:00",
+      "sources": [
+        {
+          "name": "Diario El Día de La Plata",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45f626fc7ba0",
+      "title": "Dos mujeres mueren en el Hospital por las secuelas de la COVID-19 - Ceuta Televisión",
+      "published": "2026-12-17T09:21:33+00:00",
+      "sources": [
+        {
+          "name": "Ceuta Televisión",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "secuelas de la covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovir",
+              "name": "Aciclovir",
+              "url": "/drugs/aciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5058dd3bf42",
+      "title": "Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes",
+      "published": "2026-12-16T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Nacional - El diario de los lectores influyentes",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "sinusitis crónica",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "tetracycline",
+              "name": "Tetracycline",
+              "url": "/drugs/tetracycline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c672c874d644",
+      "title": "Cáncer de intestino: tiene 22 años, le dieron entre dos y tres años de vida y alerta a los jóvenes - EL PAÍS Uruguay",
+      "published": "2026-12-16T20:05:06+00:00",
+      "sources": [
+        {
+          "name": "EL PAÍS Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPajRTQWx5UUlZVGVqc1ZlTFpRbXpSR3RuazB0YThJZ1BQRXR6WDREQkc5clQ2UTA0OUdOSWtUX18taXI2ZThTX2p3bDI0X3dKQkxZWFp0aHRsVjdXTHdfMlJNLWRaUWdfNWlwM2hUMDV5YmF6V3hZVXRPQXFKYTVBRXlzNnZKNmUxWFZJcFVRSDE4VnJ6S3ZEaTJDSWd1QU51TTRhV1h5enZnZkpPcks2b0dob0FSbFJlcVJxVC1fNlk4QXc2RU1NeHVnc3BKWkpUSWxvY05VajV0UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8621ea7535dc",
+      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - ABC Color",
+      "published": "2026-12-16T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "ABC Color",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "herpetic vulvovaginitis",
+          "keyword": "herpes genital",
+          "related_drugs": [
+            {
+              "slug": "idoxuridina",
+              "name": "Idoxuridina",
+              "url": "/drugs/idoxuridina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "579b6c93409b",
+      "title": "Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.",
+      "published": "2026-12-16T08:46:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "188c4dc03c74",
+      "title": "Colon irritable y microbiota: la advertencia de una especialista sobre cómo comemos y el estrés diario - EL PAÍS Uruguay",
+      "published": "2026-12-15T23:35:49+00:00",
+      "sources": [
+        {
+          "name": "EL PAÍS Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "colon irritable",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "tropicamida",
+              "name": "Tropicamida",
+              "url": "/drugs/tropicamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84f6a304e5d",
+      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
+      "published": "2026-12-15T13:31:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3319ed1b705e",
+      "title": "México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana",
+      "published": "2026-12-21T20:01:40+00:00",
+      "sources": [
+        {
+          "name": "MARCA",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ede322142ca6",
+      "title": "¡Baches, el dolor de cabeza de los tabasqueños! - Tabasco HOY",
+      "published": "2026-12-21T13:11:52+00:00",
+      "sources": [
+        {
+          "name": "Tabasco HOY",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5VmZSUUNhY0JkWGZXZDZFY0VVTndxMTY4OWxCbHotY01wZkVDeWc2YllvVFhlaEJQOWZEYjJWSnhpWWpDcmwtbEJlZGw5RENsRDA3a2o4dnQ4ak1tU3dreVRUTzJtS2lzY1ctZkJyVFh1ZUtRWmc2eXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "dolor de cabeza",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "oxymetazoline",
+              "name": "Oxymetazoline",
+              "url": "/drugs/oxymetazoline/"
             },
             {
               "slug": "varenicline",
@@ -2944,31 +3562,6 @@
       ]
     },
     {
-      "id": "1ba51ca9bfec",
-      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
-      "published": "2026-12-18T20:51:21+00:00",
-      "sources": [
-        {
-          "name": "Uno Entre Rios",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d0587734ac45",
       "title": "Congreso binacional Brasil–Uruguay sobre innovación y teragnosis en oncología - Sindicato Médico del Uruguay (SMU)",
       "published": "2026-12-18T19:36:12+00:00",
@@ -3157,31 +3750,6 @@
       ]
     },
     {
-      "id": "f8add90e7eaa",
-      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
-      "published": "2026-12-18T14:46:07+00:00",
-      "sources": [
-        {
-          "name": "Primera Edición",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "242560802b5c",
       "title": "Estiman que los medicamentos para la obesidad superarán los 100 mil millones de dólares en ventas en 2027 - Radio Mitre",
       "published": "2026-12-18T12:22:42+00:00",
@@ -3361,81 +3929,6 @@
         {
           "name": "Azteca Bajío",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmROa1B6RS02UTUxZFc5WXBQV3U5TDZ1dmk0RzVLZmJvZ3ZoZXc5VkJjb1hxQlduUzlWRHJfZHg0ZTRBSnUzbjBrMld6c1FVYjJiMkNqaW9samkzTGJWVHk5ck01N013WG5yX3VmOVhGMjFMM1J2NTFrUmdLWF82SEg0ZEV3UHgxU1laUWNVR0Z1V2VpOHNaVlA1Y1ptc3V2b0k3VVF5U3RVV3dqWm9DNDNXYmRhQkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0aab6ff202ae",
-      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
-      "published": "2026-12-17T21:45:00+00:00",
-      "sources": [
-        {
-          "name": "Radio Rafaela",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6b00c3bc1fdd",
-      "title": "Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista - Columna Digital",
-      "published": "2026-12-17T16:40:08+00:00",
-      "sources": [
-        {
-          "name": "Columna Digital",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2a57ec6d78d9",
-      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
-      "published": "2026-12-17T11:04:35+00:00",
-      "sources": [
-        {
-          "name": "Diario El Día de La Plata",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
         }
       ],
       "keywords": [
@@ -6243,36 +6736,6 @@
       ]
     },
     {
-      "id": "8100aa8c4538",
-      "title": "No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.",
-      "published": "2026-12-18T11:22:40+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6105a80b3206",
       "title": "Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña",
       "published": "2026-12-18T10:26:01+00:00",
@@ -6307,36 +6770,6 @@
               "slug": "vancomicina",
               "name": "Vancomicina",
               "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "427584a3ec7c",
-      "title": "Terapia génica del MIT muestra resultados prometedores contra el síndrome de Phelan-McDermid",
-      "published": "2026-12-17T22:19:15+00:00",
-      "sources": [
-        {
-          "name": "DiarioBitcoin",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVljSWRXMGR2T1JwMzNNTnlIak5fY2QwcDY5eVZvclZ3OHJ4eFF4dXQtSXhBSGhBRUJBcU9SbWpzTWV6ckFVcGZxc0JSNnU4X19nbkNjTnRjWmloZm5OMzdNdUQyUVdraHJ6SDVDN3U4V1Q0YnNDSDdBOGdVcHhCYjRSdjdoNW1rR3N3YTgyeENLa3RXTTl4Qi1xSUQ1N3ZFUG1naWFsZ2FiV0dzdHYxZUN1Z3piajVwaHlybFpDZWFYME9VemhwYzlqcks?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "síndrome de Phelan-McDermid",
-          "related_drugs": [
-            {
-              "slug": "aripiprazol",
-              "name": "Aripiprazol",
-              "url": "/drugs/aripiprazol/"
-            },
-            {
-              "slug": "risperidona",
-              "name": "Risperidona",
-              "url": "/drugs/risperidona/"
             }
           ]
         }
@@ -6703,31 +7136,6 @@
       ]
     },
     {
-      "id": "45f626fc7ba0",
-      "title": "Dos mujeres mueren en el Hospital por las secuelas de la COVID-19 - Ceuta Televisión",
-      "published": "2026-12-17T09:21:33+00:00",
-      "sources": [
-        {
-          "name": "Ceuta Televisión",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "secuelas de la covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovir",
-              "name": "Aciclovir",
-              "url": "/drugs/aciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cd5edd81cb70",
       "title": "¿El alcohol del rompope casero mata la salmonela del huevo crudo? Ben Chapman, experto en inocuidad alimentaria de la Universidad Estatal de Carolina del Norte, explica por qué no basta",
       "published": "2026-12-17T00:00:00+00:00",
@@ -6768,68 +7176,6 @@
       ]
     },
     {
-      "id": "b5058dd3bf42",
-      "title": "Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes",
-      "published": "2026-12-16T22:30:00+00:00",
-      "sources": [
-        {
-          "name": "El Nacional - El diario de los lectores influyentes",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic rhinosinusitis",
-          "keyword": "sinusitis crónica",
-          "related_drugs": [
-            {
-              "slug": "ampicilina",
-              "name": "Ampicilina",
-              "url": "/drugs/ampicilina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
-            },
-            {
-              "slug": "tetracycline",
-              "name": "Tetracycline",
-              "url": "/drugs/tetracycline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusitis",
-          "related_drugs": [
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b7a12a7d1c76",
       "title": "Retinopatía diabética se asocia con más deterioro cognitivo",
       "published": "2026-12-16T08:02:41+00:00",
@@ -6849,36 +7195,6 @@
               "slug": "ginseng",
               "name": "Ginseng",
               "url": "/drugs/ginseng/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a84f6a304e5d",
-      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
-      "published": "2026-12-15T13:31:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -7259,41 +7575,6 @@
               "slug": "flunitrazepam",
               "name": "Flunitrazepam",
               "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f7d98bde382",
-      "title": "Uso de antibióticos en la infancia eleva el riesgo de colon irritable - Panorama Ecuador",
-      "published": "2026-12-18T14:52:46+00:00",
-      "sources": [
-        {
-          "name": "Panorama Ecuador",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2piUE42WjBtZlFGYmdTNFRnVW1Zd3RudFk1cmtiVDU4VU9kTFF4dG11VTI0eFRDTUZiRUF3VmV6TVBNZk5DbXpVMnFBY3czamFsQWtmODEyby1rMHVnWjJIS3kxQm1MUXY2Ykx4Wkp3akhQQVY4WFNxWFE3RFVkdUQxTm1LN25uUEo0M3hrZTVzZHBNM1ZRb25EU0RZQi1pWkRnQWVCQXU5QnpKM0xwVGUwU1Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "colon irritable",
-          "related_drugs": [
-            {
-              "slug": "glucagon",
-              "name": "Glucagon",
-              "url": "/drugs/glucagon/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "tropicamida",
-              "name": "Tropicamida",
-              "url": "/drugs/tropicamida/"
             }
           ]
         }
@@ -7704,71 +7985,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "579b6c93409b",
-      "title": "Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.",
-      "published": "2026-12-16T08:46:37+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "188c4dc03c74",
-      "title": "Colon irritable y microbiota: la advertencia de una especialista sobre cómo comemos y el estrés diario - EL PAÍS Uruguay",
-      "published": "2026-12-15T23:35:49+00:00",
-      "sources": [
-        {
-          "name": "EL PAÍS Uruguay",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "colon irritable",
-          "related_drugs": [
-            {
-              "slug": "glucagon",
-              "name": "Glucagon",
-              "url": "/drugs/glucagon/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "tropicamida",
-              "name": "Tropicamida",
-              "url": "/drugs/tropicamida/"
             }
           ]
         }
@@ -8804,31 +9020,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c2d694c79032",
-      "title": "Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color",
-      "published": "2026-12-16T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "ABC Color",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "herpetic vulvovaginitis",
-          "keyword": "herpes genital",
-          "related_drugs": [
-            {
-              "slug": "idoxuridina",
-              "name": "Idoxuridina",
-              "url": "/drugs/idoxuridina/"
             }
           ]
         }
@@ -10049,36 +10240,6 @@
           "name": "obesity",
           "keyword": "obesidad",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c672c874d644",
-      "title": "Cáncer de intestino: tiene 22 años, le dieron entre dos y tres años de vida y alerta a los jóvenes - EL PAÍS Uruguay",
-      "published": "2026-12-16T20:05:06+00:00",
-      "sources": [
-        {
-          "name": "EL PAÍS Uruguay",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPajRTQWx5UUlZVGVqc1ZlTFpRbXpSR3RuazB0YThJZ1BQRXR6WDREQkc5clQ2UTA0OUdOSWtUX18taXI2ZThTX2p3bDI0X3dKQkxZWFp0aHRsVjdXTHdfMlJNLWRaUWdfNWlwM2hUMDV5YmF6V3hZVXRPQXFKYTVBRXlzNnZKNmUxWFZJcFVRSDE4VnJ6S3ZEaTJDSWd1QU51TTRhV1h5enZnZkpPcks2b0dob0FSbFJlcVJxVC1fNlk4QXc2RU1NeHVnc3BKWkpUSWxvY05VajV0UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
         }
       ]
     },

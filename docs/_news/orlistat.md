@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>25 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>26 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
 
 ### [Medicamentos falsificados para diabetes y obesidad: un riesgo que puede agravar la enfermedad - El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5)
 
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <span class="news-basis">Relación: “obesidad” → indicación original</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5)
+
+---
+
+### [Uno de cada cuatro hombres sufrirá una hernia inguinal: así afecta el colágeno y la obesidad - La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p0MEMyLW9WQk1tV2UtXzlOZWZINW5oeDNmXzJ0ZEx5cVZxeEd0dXhPRWJySDNWTjVuRFlLNHhYN0U2Y1lXZ3Nsai1kcUZ0cUpEcnBHRjhOVmdxT2V0dG1SNWZOVGV3R2FXaTVjVUJFQ1B2Q2x6aUNHZUFhN01fX2VaYmd0UVJHaVpjdmtsMFJyRG9maF9WYXZ2dU9qdWtGQ2hkaTg4QzZTbVlzTTNqNUlNd3BqaGhmUThXeTlLVVJ3NFYtQ1FMN2tEMWx2QlpDc0hGdEhYdzYzNktBZWNRT9IB9AFBVV95cUxPVmZJRnNDeUdNRU9TMEhGNUVySjJSb1F3elZiRzl1b1U0TlFJZHdlMF94Q25kT3JQTC15cnBzcVB0eGFrbnJhUDlYX210bk5WTlQzTkxHVm5fOUZsSHZpdVBxemxfay1wUFZZR1NhNDhQWnZ1QUhjZm5CRFo0VVJXc2xpandnMV8zbjVFWkxPY2dKdXh6TFZsRkdQZkF2aEd3aThteWJVZFBzdk1MZUhFcHU3X3JYZHd3Ylh5MkVOSUNVNHhJTFZWY1VOaDUta01xVzR2djh0ai1pVXZfZ3dwdEs5S29weFRHLXZkR3dlSTFZUV80?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p0MEMyLW9WQk1tV2UtXzlOZWZINW5oeDNmXzJ0ZEx5cVZxeEd0dXhPRWJySDNWTjVuRFlLNHhYN0U2Y1lXZ3Nsai1kcUZ0cUpEcnBHRjhOVmdxT2V0dG1SNWZOVGV3R2FXaTVjVUJFQ1B2Q2x6aUNHZUFhN01fX2VaYmd0UVJHaVpjdmtsMFJyRG9maF9WYXZ2dU9qdWtGQ2hkaTg4QzZTbVlzTTNqNUlNd3BqaGhmUThXeTlLVVJ3NFYtQ1FMN2tEMWx2QlpDc0hGdEhYdzYzNktBZWNRT9IB9AFBVV95cUxPVmZJRnNDeUdNRU9TMEhGNUVySjJSb1F3elZiRzl1b1U0TlFJZHdlMF94Q25kT3JQTC15cnBzcVB0eGFrbnJhUDlYX210bk5WTlQzTkxHVm5fOUZsSHZpdVBxemxfay1wUFZZR1NhNDhQWnZ1QUhjZm5CRFo0VVJXc2xpandnMV8zbjVFWkxPY2dKdXh6TFZsRkdQZkF2aEd3aThteWJVZFBzdk1MZUhFcHU3X3JYZHd3Ylh5MkVOSUNVNHhJTFZWY1VOaDUta01xVzR2djh0ai1pVXZfZ3dwdEs5S29weFRHLXZkR3dlSTFZUV80?oc=5)
 
 ---
 
