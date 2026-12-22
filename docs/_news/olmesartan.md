@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Olmesartan. 10 indicaciones predichas."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Olmesartan
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Olmesartan con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
+
+### [Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Telva](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
+
+---
 
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 
@@ -521,26 +541,6 @@ Fuente: [EntreMayores](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFNC
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [TN](https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQdIBigJBVV95cUxNV1VhZmZFU09qSUl1Wlp6WFg3bFd3Mkp0UVVWSWdnemg0eFQ3MG9iUlkzUjVoVWVsSk10MFVTZ3NPMFpzZy0ydW0tS1UxTUVyNUg2dDctWlZoODJLQThVYi1wSTY5N0k2dFd6Q1dXQzFmdGJjSXBfQUtSSjk0QzFFZ1NqNnJleTQySG9qWGswaGVfX3AtbzRURjdNZXhpTFl3VVl5MVhRZkF0ckNhZlJjbjRrLTlIV3J5ejdwYXduSnNvcWxlTnFUbVZUWlJncGlwSGEzYXo4b1pxdy1TYml6YkdmamhLZ2FWTFZiYnB1Z3htTF9ITmVDRm5BUzhxSTczaWM3OUdpS0tDQQ?oc=5)
-
----
-
-### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
----
-
-### [Los expertos lo tienen claro: "No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética"](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Xataka](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR25WWUg3NnBjQ1dmY2JNVl8xaS1RaFVTN1lVaERUbGcyZ1VEclkza1ZsUUJVZXhCME9kVlRYYUgzNXVKRFBDcmVMTlhkMnJHQjJVaTFpaTlsckVPNV9KT0UtazllVXo3aHh5MHlIWF9XMElBMlBLMWJ1dWdpZXNlNlVLZEJONTV4Ni1HQlZOWmt5N1B0WmZPRzRDbDFLamlPVWN2dzFhQm5nSDZqVTJLdDFNaV9UelQ4Y1cxUGd0Mmt3djJqN3E3ZVdybkLSAdIBQVVfeXFMTlowQXBkcHhzczBwbTZZaXdvaldsM1pNNXdBY01fRDJja2hWZVM2X2dZeTdVXzI4U0t4MGJQSEI4Nm80RDFNOFBiY0RDZkFiTUhvYVpGbUdabGlpRFJWSjVhaU1WdGJmeWp6QkIzSlBtN1Byak5sTlJ5OXcyeTExa1RjdXZwSUlyOG1yOVFuamJfQ0pwOU51VHpsVHFKTE8tMEUxZE1SN1pXdTVfUkV2RFI5RkFnRkRXVW52YUdhQ0pTU0RCUVZidVJ1QXUtSEJjNHN3?oc=5)
 
 ---
 

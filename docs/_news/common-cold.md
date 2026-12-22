@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre resfriado común (common cold)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre resfriado común (common cold). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre resfriado común (common cold). 8 noticias, 3 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre resfriado común (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre resfriado común (common cold)?">
-<strong>resfriado común (common cold)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>resfriado común (common cold)</strong> tiene actualmente <strong>8 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «resfriado común» y 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/metadona/' | relative_url }}">Metadona</a></li>
 <li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
+<li><a href="{{ '/drugs/yohimbina/' | relative_url }}">Yohimbina</a></li>
 </ul>
 </div>
 

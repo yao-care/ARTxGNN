@@ -1,0 +1,541 @@
+---
+layout: default
+title: "Noticias sobre Procaína"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Procaína. 10 indicaciones predichas."
+permalink: /news/procaína/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre Procaína
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Procaína?">
+<strong>Procaína</strong> tiene actualmente <strong>45 noticias</strong> y 10 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Procaína con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (10)</strong>:<ul>
+<li>metahemoglobinemia (methemoglobinemia)</li>
+<li>methemoglobinemia, alpha type</li>
+<li>Tourette syndrome</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafiláctico</span></li>
+<li>methemoglobin reductase deficiency</li>
+<li>hyperthyroidism</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromialgia</span></li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinopatía</span></li>
+<li>myositis fibrosa</li>
+<li>idiopathic granulomatous myositis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/procaína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (45)
+
+### [Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Diario Veterinario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5)
+
+---
+
+### [Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Tourette syndrome» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+---
+
+### [Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5)
+
+---
+
+### [Afibe pone cifras al impacto de la fibromialgia: menos empleo, más bajas y sobrecoste para las familias de Zamora - Zamora News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3FEMGR4NnBYbVBuNXF4Qk51V1dvX0Y0d3Rqd182SnlHd0ttQ0NSbEU2dUpJSk1nQnFJelREYWNJNF9rcm0xY2VDaGZ6Qk9LYzFXaUxGUWRNUzVGdjFQX2NtNHBtbzR4azY0bDB1dUI2WThMdjNCd3ViMTF1MDczV21yc0Q3eEdWbW9lSXpZSWZmMkowQmJrcUtBWjVXSzVhdjFhX2R4UVhpa1E3MGttVFF3dlNhZmRobWF5Wnh0R3pmcDh0V05ka3JBMEJ0WXhKbnllYnUzbzE1TTJUdUpHdXJrNmVoQdIB6wFBVV95cUxORmk3eWZEWlhnN1ZCeDRLWlhVa0Q0MnY1ZE1fU1JGZ1hNLWxuNGFYRzBMaktyQlA2bmxVcmNRU1lXdThlbWRTWDNGMDBhQjBTZ1hjWUY2U01ZUnRhQ0UxYWxYTUdJY1dubWZGUDc2eDhValdPcjMwUEdLdzE1OF9ObkRKOVl4QkN1bU53cXAtY3hkLTFZUWRZTnRoQlA3MmhkdFFrdm1CQmR1aW1rQ2U1MjhqMmVZOTh5cTA5amhtSjNwMXhoWmJWMndCcGtZZ3BGLW1vdGtfMmplMkpmUGdzQWVNcEVzdVF3dkV3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Zamora News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3FEMGR4NnBYbVBuNXF4Qk51V1dvX0Y0d3Rqd182SnlHd0ttQ0NSbEU2dUpJSk1nQnFJelREYWNJNF9rcm0xY2VDaGZ6Qk9LYzFXaUxGUWRNUzVGdjFQX2NtNHBtbzR4azY0bDB1dUI2WThMdjNCd3ViMTF1MDczV21yc0Q3eEdWbW9lSXpZSWZmMkowQmJrcUtBWjVXSzVhdjFhX2R4UVhpa1E3MGttVFF3dlNhZmRobWF5Wnh0R3pmcDh0V05ka3JBMEJ0WXhKbnllYnUzbzE1TTJUdUpHdXJrNmVoQdIB6wFBVV95cUxORmk3eWZEWlhnN1ZCeDRLWlhVa0Q0MnY1ZE1fU1JGZ1hNLWxuNGFYRzBMaktyQlA2bmxVcmNRU1lXdThlbWRTWDNGMDBhQjBTZ1hjWUY2U01ZUnRhQ0UxYWxYTUdJY1dubWZGUDc2eDhValdPcjMwUEdLdzE1OF9ObkRKOVl4QkN1bU53cXAtY3hkLTFZUWRZTnRoQlA3MmhkdFFrdm1CQmR1aW1rQ2U1MjhqMmVZOTh5cTA5amhtSjNwMXhoWmJWMndCcGtZZ3BGLW1vdGtfMmplMkpmUGdzQWVNcEVzdVF3dkV3?oc=5)
+
+---
+
+### [Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [SoriaNoticias](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5)
+
+---
+
+### [Anafilaxia: la grave reacción alérgica que puede provocar la muerte en cuestión de minutos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+---
+
+### [Cómo se manifiesta la fibromialgia en mujeres y cómo se trata - Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5)
+
+---
+
+### [Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5)
+
+---
+
+### [UniRadio Jaén inaugura su nuevo proyecto ‘Simplemente Solidario’, dando voz y visibilidad a AFIXA y a las personas afectadas por fibromialgia | Diario Digital de la UJA | Compromiso con la sociedad - Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGVQNEtaTHZCV25MM0Iyc3huMFFBQ2pTRFh6djJqQ1Z6aXZMcUFQM3lFSkRjQ2hrQkE5dFJJTEJCeWNFcEhTZTlPWnRBVXBJOWFlOWNSS3FtLW1jV1c3VGllV1A0UDRZaV9VWHVkNjZ4R00xRU51UHNsZ0czUmRwc1RBZ012N3hQYTFjS2h3ajFNMzh2LVVSWGFaNGZFd3h1TmZJQ3BtS3hScTQ2bFVaT2ZDaVF4bGRzWml1cFFTazZUTVdiYkxZ?oc=5)
+
+---
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+---
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
+
+---
+
+### [Descubren un biomarcador para el diagnóstico y diana terapéutica en la anafilaxia](https://news.google.com/rss/articles/CBMizwFBVV95cUxNMUFPNVRsU1kyX0lkUEY2NkNKbEMwQ3p6V1J4emJqX2lyWFlUZWd4S3BlOGViVGNNX25iSmRPYlFiMWlEQzBkSi1hbk5IdFRfSk5maUZKSXUwY3duNjg0U0d6QVdEVV8xR1ZCcWc2NnV5M05vbzg5WlB3WExselZ0N3RSWlVnNDVUMDlpeXZIclFrSFBfVjEyVmFmV1RHS0RpNmIya0czQUZncHlxckNsOW1uOVNoMnFoUE9vZHR6SzF0NXRCRkFKemkzZGRYdUHSAeoBQVVfeXFMT2MtUjloMTYtV3c1YmNzbjgzUUZpWmRVaWc1WENCUDE4VlFtaVlYNmd2dVVsa2ZsQzlRSzcyM3pGWWt6RjBaWjdKcU9XX0R1VzVqZmcyajF1SHhpSXFUMVZrV2wtTjNEVG40Q2wwd05IRkRhQy1WaFlnamxtN05sRk1WaUlRNmF3WWpFa0tOYXhCSmRKbEZESXl0R3RKVU9CLUNFN2J4c1A0M0FEdkFEQlFaYnRycnFXRVl5cFN6cHRpbkx4eG1xSlQ3VmpQVFJNMlJKdkN3LTdpb3ZJVE1jcjIyalBRVnZ6WlRn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMizwFBVV95cUxNMUFPNVRsU1kyX0lkUEY2NkNKbEMwQ3p6V1J4emJqX2lyWFlUZWd4S3BlOGViVGNNX25iSmRPYlFiMWlEQzBkSi1hbk5IdFRfSk5maUZKSXUwY3duNjg0U0d6QVdEVV8xR1ZCcWc2NnV5M05vbzg5WlB3WExselZ0N3RSWlVnNDVUMDlpeXZIclFrSFBfVjEyVmFmV1RHS0RpNmIya0czQUZncHlxckNsOW1uOVNoMnFoUE9vZHR6SzF0NXRCRkFKemkzZGRYdUHSAeoBQVVfeXFMT2MtUjloMTYtV3c1YmNzbjgzUUZpWmRVaWc1WENCUDE4VlFtaVlYNmd2dVVsa2ZsQzlRSzcyM3pGWWt6RjBaWjdKcU9XX0R1VzVqZmcyajF1SHhpSXFUMVZrV2wtTjNEVG40Q2wwd05IRkRhQy1WaFlnamxtN05sRk1WaUlRNmF3WWpFa0tOYXhCSmRKbEZESXl0R3RKVU9CLUNFN2J4c1A0M0FEdkFEQlFaYnRycnFXRVl5cFN6cHRpbkx4eG1xSlQ3VmpQVFJNMlJKdkN3LTdpb3ZJVE1jcjIyalBRVnZ6WlRn?oc=5)
+
+---
+
+### [Identifican biomarcador clave para diagnóstico y tratamiento en anafilaxia - Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2dobmJtYUJMMDVRb184RG1fYk5KQVFZTzBjSkR6STFob3NDQ2F0MkFrNUpodEQyUVlvZTZpZUJ6QXhKMVhTSWR1Y3l4V3hQSFp1VlVvQm42Y1F4QTJiM1pOMUdHbVd4aEwzUDhwMDFGdEJKSkltcjl5QnJQZVU4Wm1hYTF0SXdzdlltMk9sSWpZLXk2WUtlSjVnWVkyZWw2azlnN2piMjJOTFpjMWtUeDVnbWptMzd3NU9PRdIBwgFBVV95cUxOUzVxcDZGUk0tWnRGNlVsTk1rb09lRTlDa3Y5LTN0d05kcEl1X2VVZG1tOExBaDVvM2gyNk4wQkFyYzY2cmx3ZlZhWXN4V3h5TDdoUndobXlwT0dwWTlpWUhFTWhsQkhNazhOMGJMdE83Y2ctcmRjOHlSRWMtU056anIyRkl2WkhVd3NUSkJEWFVoMFo5QmdpaVZfb29YY2JNQ1RNN1ZKS29vRFhTQ2Vwd2ZfUGQtb05UbzV5V2VTOVlsZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2dobmJtYUJMMDVRb184RG1fYk5KQVFZTzBjSkR6STFob3NDQ2F0MkFrNUpodEQyUVlvZTZpZUJ6QXhKMVhTSWR1Y3l4V3hQSFp1VlVvQm42Y1F4QTJiM1pOMUdHbVd4aEwzUDhwMDFGdEJKSkltcjl5QnJQZVU4Wm1hYTF0SXdzdlltMk9sSWpZLXk2WUtlSjVnWVkyZWw2azlnN2piMjJOTFpjMWtUeDVnbWptMzd3NU9PRdIBwgFBVV95cUxOUzVxcDZGUk0tWnRGNlVsTk1rb09lRTlDa3Y5LTN0d05kcEl1X2VVZG1tOExBaDVvM2gyNk4wQkFyYzY2cmx3ZlZhWXN4V3h5TDdoUndobXlwT0dwWTlpWUhFTWhsQkhNazhOMGJMdE83Y2ctcmRjOHlSRWMtU056anIyRkl2WkhVd3NUSkJEWFVoMFo5QmdpaVZfb29YY2JNQ1RNN1ZKS29vRFhTQ2Vwd2ZfUGQtb05UbzV5V2VTOVlsZw?oc=5)
+
+---
+
+### [El daño en la capa protectora de los vasos sanguíneos abre vías frente a la anafilaxia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5)
+
+---
+
+### [Descubren un biomarcador para el diagnóstico y diana terapéutica en la anafilaxia](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZU5Bc2RxUmR1Z3FoNG9pd0NBTVc0MldHNjJXUTIwSUZsTF9aS0RtWXdjb1ZfaVRNYTA4RDE0NzhDT2hWci1IMHNDOU5TeUFzSmRZcVpTZ1lXVFR4QjFDOERYeVRBb0t2dnJ0VlZQbzdEU2xhSExaWVNMQXpDVFppSzdldFdaaU5kV1R3NC1kYzVjYU1sRzRMYnp4NDl2NUFaUUJqM0wtX2xtWGRBeUxMdmJDcjFnbnl3bEU1NHhmMlIyUlpFQlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZU5Bc2RxUmR1Z3FoNG9pd0NBTVc0MldHNjJXUTIwSUZsTF9aS0RtWXdjb1ZfaVRNYTA4RDE0NzhDT2hWci1IMHNDOU5TeUFzSmRZcVpTZ1lXVFR4QjFDOERYeVRBb0t2dnJ0VlZQbzdEU2xhSExaWVNMQXpDVFppSzdldFdaaU5kV1R3NC1kYzVjYU1sRzRMYnp4NDl2NUFaUUJqM0wtX2xtWGRBeUxMdmJDcjFnbnl3bEU1NHhmMlIyUlpFQlE?oc=5)
+
+---
+
+### [El deterioro de la capa protectora de los vasos sanguíneos (glicocálix) aparece como biomarcador para el diagnóstico y diana terapéutica en la anafilaxia](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLV9HZDRBaFJwRkRMZWdJXzRyNVQxZ0EzMWJwYXJneHZCbUdmYmNQeUVHX1NCQmRiR0l5bDVVSWZlWGVDWERMMkdYcjhUR1F6OVpnTUxfN29JRFltajQ3R0FNU1pSajZBR3g5RVJjcnljM2lsNU55aFlmQTZvTjNrMGdvcWhWVzBVWHd6X2Q0UnhCYkh3ZlMteFJZRTlJS0hsM1VfVWMySTBoWEUtdEIxcF9OcTI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLV9HZDRBaFJwRkRMZWdJXzRyNVQxZ0EzMWJwYXJneHZCbUdmYmNQeUVHX1NCQmRiR0l5bDVVSWZlWGVDWERMMkdYcjhUR1F6OVpnTUxfN29JRFltajQ3R0FNU1pSajZBR3g5RVJjcnljM2lsNU55aFlmQTZvTjNrMGdvcWhWVzBVWHd6X2Q0UnhCYkh3ZlMteFJZRTlJS0hsM1VfVWMySTBoWEUtdEIxcF9OcTI?oc=5)
+
+---
+
+### [Fibromialgia y trabajo: el dolor que también amenaza el empleo y la economía de las familias salmantinas - Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Tribuna de Salamanca.](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW1xRlhtalRIYTU4Tm5Zdk9OZEhqb2R5dUZMeWhMaHEtREdnVGV6WFZTM3NHdGJzcnc4VnFrNTZhYjdnSG5PanJtUFNGZnB3Z3o0Yk5DOEdRS0JTb04zbTlBYWJnVE9xdkFhbHk5MWxmZ0VCdkxtVk1qN25tZmlMTkVDSk94bFB1cG9RMnlnd1F0REZkc25EOER4VG9vUVphRUY4V212X01Nbm5lS0JzRzNtU3YxNE9ocGNhalpONHV1OXpNRWRJblp0dWhoc25oVERRdGJSanpWWjlTRDFKQlBUUm5OU1k?oc=5)
+
+---
+
+### [Un estudio de FFISCYL pone de manifiesto el importante impacto de la fibromialgia en el empleo y la economía familiar - Palencia en la Red](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Palencia en la Red](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHhEMlg4ZF9xSEZGYi04d20tbDNvTVRiX2FtUXcxQ3BSZmNuVk1IUzM2NkxKb2poVnEzOVJFVVgwTjc1VEh6LS1ibmFiRFhPb0h4aXV5SnVSak1GOE1ER2VsX21mQlpjVWtVMXYwSUlLREZ4VlYyNWFERlA0NGlmdGpuSFlWaDUtQjd1bEtkMWoxSVc3UGZWRnNiMEllU3B0dXg5WjI4cEFBYkJ2WDc3NktvNlFjTngzQXZucFpHeEwyblQ5aTJvdi1Gako3M2JsMVVXYjk0NGQweDNXWkVZRGV0RQ?oc=5)
+
+---
+
+### [Un hombre de 91 años sufrió un shock anafiláctico a causa de la picadura de una abeja.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01a0VNRFRrbnJBQ2ZHVDJ5NnlyTkN4R2kyUXE1TEQ0ZXRMV2NsajRXeWtBT0syQWY0V1VfRDRlTk9ldHY0LUwtQ3ltYnR5dVRyOW4yb2pndE9vbzd3eWJpa1lYaXJIZzVFZmZBc0doNkJOdFR2WVNuU2duOTBWQUE?oc=5)
+
+---
+
+### [Fibromialgia: las señales de alerta de una enfermedad que afecta más a las mujeres - La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5aYUVrWU5zTGNMOHBtOGhicEQ4TktYeUNIaXN1UzNRNGhEU19BYk1UZ3l4dFdYekdpdFBxSWJ2ay1UY0VuSFMyeS1kaGFCTVZoMEF2MmhXM2NuUlB4eG16RHhXM3kyWVVlTC1Xa25SeEUtZFBuNm5HX0NJalJNUHlLR0FUU21MZURtYWZyMFdqRW1LZVlTT0NrTlIxUWtwdmZ2UVloRTlKSVVuWnlueGxUMTdLUlVqUmhDQkY1WlhJSW1aZThKR0xsTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5aYUVrWU5zTGNMOHBtOGhicEQ4TktYeUNIaXN1UzNRNGhEU19BYk1UZ3l4dFdYekdpdFBxSWJ2ay1UY0VuSFMyeS1kaGFCTVZoMEF2MmhXM2NuUlB4eG16RHhXM3kyWVVlTC1Xa25SeEUtZFBuNm5HX0NJalJNUHlLR0FUU21MZURtYWZyMFdqRW1LZVlTT0NrTlIxUWtwdmZ2UVloRTlKSVVuWnlueGxUMTdLUlVqUmhDQkY1WlhJSW1aZThKR0xsTQ?oc=5)
+
+---
+
+### [UniRadio Jaén pone en marcha un proyecto solidario para apoyar a las personas con fibromialgia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkh5MVNKVWdWLVVBT0psbW1HNThKS3poaTVXNlBfVzhJWDhLM3E3d1RndWRuM1dSU3ZwaEs3cHZGMDFsNFF4Z2lOQURRNk00THo0c0lyalptOS1iMGNSd3ZWUmpneHhlM0ppbjNuZWF5RGZLZE55QTVWeGxucnJRYlItb251cm1IZmhac1JSMWhTaU1nWUlFdC1MMGFRcWNvM29LQ2xfYUdvYkhERVdIMHNvQWI4ekF6a0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkh5MVNKVWdWLVVBT0psbW1HNThKS3poaTVXNlBfVzhJWDhLM3E3d1RndWRuM1dSU3ZwaEs3cHZGMDFsNFF4Z2lOQURRNk00THo0c0lyalptOS1iMGNSd3ZWUmpneHhlM0ppbjNuZWF5RGZLZE55QTVWeGxucnJRYlItb251cm1IZmhac1JSMWhTaU1nWUlFdC1MMGFRcWNvM29LQ2xfYUdvYkhERVdIMHNvQWI4ekF6a0E?oc=5)
+
+---
+
+### [UniRadio Jaén da voz a la fibromialgia con AFIXA - Hora Jaén](https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVkZVgtMGVDaGhNeElab0E3ejE3eGlETktvZ2xURHBaWlhILWROMUlNV3JrWXo4YmVWUGIzckFLYVVGb3pLd0tTXzNyMmp3aUI0Yl93LW8xS2cwc1M1TE81Q3JUbXFtQ0hTdGJJalcwRXczMGtuRG1kRHYzSHdBeExYUWxhZ3Z6c3VZZy1R?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Hora Jaén](https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVkZVgtMGVDaGhNeElab0E3ejE3eGlETktvZ2xURHBaWlhILWROMUlNV3JrWXo4YmVWUGIzckFLYVVGb3pLd0tTXzNyMmp3aUI0Yl93LW8xS2cwc1M1TE81Q3JUbXFtQ0hTdGJJalcwRXczMGtuRG1kRHYzSHdBeExYUWxhZ3Z6c3VZZy1R?oc=5)
+
+---
+
+### [Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: por qué no confundir una anafilaxia con un atracón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Novamas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+---
+
+### [La Municipalidad realizó capacitaciones para actuar ante casos de anafilaxia - Municipalidad de Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVF2WlVfZm51d3NTOUMyTzdpSDJmdm5PTDlJOXhQbndrbWZGcnBSeS04MFNBYlVWTnl1a3U4dUU4MmhoZkpsRnZFSXlpSmlaRmUwZno0MlNyRnNkTUdDRWQyUkdCV2dLQnc3Y214ejVILUxPY0x6NVhncW94UndYLUVKb3NNRkRJY1d3MDAwaFliaEduM1l1SEdnNS1LTlY2VHpKRUZUUWFUb0g1TkJBUA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Municipalidad de Paraná](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVF2WlVfZm51d3NTOUMyTzdpSDJmdm5PTDlJOXhQbndrbWZGcnBSeS04MFNBYlVWTnl1a3U4dUU4MmhoZkpsRnZFSXlpSmlaRmUwZno0MlNyRnNkTUdDRWQyUkdCV2dLQnc3Y214ejVILUxPY0x6NVhncW94UndYLUVKb3NNRkRJY1d3MDAwaFliaEduM1l1SEdnNS1LTlY2VHpKRUZUUWFUb0g1TkJBUA?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: cómo distinguir una indigestión de una anafilaxia y cómo actuar - El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+---
+
+### [La Municipalidad de Paraná capacitó a su personal para actuar ante casos de anafilaxia - Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+---
+
+### [Proponen que el 21 de noviembre sea el día de concientización sobre la anafilaxia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZlVYbWdtbXBrVFlwUWtwenVjbUZYV3prTWlsYTNWUnFnWlR2RVpZNklqdWxhX01QalpnVlFLMEt6LWo4aFpHMnJNOEcxMHF3ajgtS0VYdFBoMkJzS05rVlE3SndMRlhtcDdocEppaUhYZ3E3NVJFX0xCMFd0ako1Tm5JV0tGb0ZHME9oZVpOeFpCX05DcXk0V0E1R294MEV2Vk9GY0stZ1dDV3VaVTVUaXNaTThEX1V00gGyAUFVX3lxTE9kVFVFaVAtVjZuOFV2Q2ZxUjFiVm1tT1IzZnFqUjg0X0EyclBLcS1SVUJxMTQ4dGFNZko0NllTQjgyUmhsSVFoYlBDMmh2dUNpOXczczlaa1RwQ0d5Z3l5S3RjbEtMOEtHVDQ1cXg5WkczdENUOHJTWDVvSFNwZlVXQUNxcjRyUUozUFVFeXJiZE53RGVJa3NuNU04QXBsdFhXV015NmV4YzNBc1lqZGVVc3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZlVYbWdtbXBrVFlwUWtwenVjbUZYV3prTWlsYTNWUnFnWlR2RVpZNklqdWxhX01QalpnVlFLMEt6LWo4aFpHMnJNOEcxMHF3ajgtS0VYdFBoMkJzS05rVlE3SndMRlhtcDdocEppaUhYZ3E3NVJFX0xCMFd0ako1Tm5JV0tGb0ZHME9oZVpOeFpCX05DcXk0V0E1R294MEV2Vk9GY0stZ1dDV3VaVTVUaXNaTThEX1V00gGyAUFVX3lxTE9kVFVFaVAtVjZuOFV2Q2ZxUjFiVm1tT1IzZnFqUjg0X0EyclBLcS1SVUJxMTQ4dGFNZko0NllTQjgyUmhsSVFoYlBDMmh2dUNpOXczczlaa1RwQ0d5Z3l5S3RjbEtMOEtHVDQ1cXg5WkczdENUOHJTWDVvSFNwZlVXQUNxcjRyUUozUFVFeXJiZE53RGVJa3NuNU04QXBsdFhXV015NmV4YzNBc1lqZGVVc3c?oc=5)
+
+---
+
+### [Investigadores de la CEU UCH mejoran la precisión de la termografía para detectar la tendinopatía rotuliana en deportistas](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tendinopatía</span>
+
+<span class="news-basis">Relación: “tendinopatía” → indicación predicha «tendinitis» (L5)</span>
+
+Fuente: [Información](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
+
+---
+
+### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Tourette syndrome» (L5)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
+
+---
+
+### [Más de 20 años viviendo con fibromialgia: «Nos duele desde la raíz del pelo hasta los pies» - Voces de Cuenca](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEljQTdFRTNUU3ZOdHQ4bS1GMUZBcjRaTzk1R0dIaWNmSjNiMUdxTkhLc05weWVmWmF0NGFYT0drcnpDOWozWTRDMXZHZDhpTkJldEY3S0Q1RUl5SmpQUVhzQTM5U0NBNkFUTExLNTJHaktKUjgtUlp4S1llbkdYUUZZVGd4UmppT3RSLThtNlBWbmNBY3liRTR4d3lzZDd6VU9qLTFyaW83XzEwTlNzc3ZZdHFVaXl0UVVKWXdyRC05RmVQblgxNDk4WWU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Voces de Cuenca](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEljQTdFRTNUU3ZOdHQ4bS1GMUZBcjRaTzk1R0dIaWNmSjNiMUdxTkhLc05weWVmWmF0NGFYT0drcnpDOWozWTRDMXZHZDhpTkJldEY3S0Q1RUl5SmpQUVhzQTM5U0NBNkFUTExLNTJHaktKUjgtUlp4S1llbkdYUUZZVGd4UmppT3RSLThtNlBWbmNBY3liRTR4d3lzZDd6VU9qLTFyaW83XzEwTlNzc3ZZdHFVaXl0UVVKWXdyRC05RmVQblgxNDk4WWU?oc=5)
+
+---
+
+### [Deuda saldada en la Legislatura: la fibromialgia ya tiene ley de asistencia integral en Buenos Aires](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3JGZlZyMXp5ZnJnQ2F4YUwxM1ZxamtUcmswN0pudFZzNWpsdGMtb3RabkRTN2w2WXAyVURubl80M0dVYWttYl9sQi1DSWNwU1pHQ2owTzdtQ2pqNUZFZlh6clczamp5VDh4NmRhQ3pzYmR0TVRpZks0NE9MTkxSSE15aFhMRWVsWS1sVEJIRHAxSE1MOEQ0NGJFY3ItaFJKdnprU29Cc2pwcUVRdzNIbkdGZVlmNWdXYW5mT2JaV3k0WUFTVXo0LUhVLXVmaDRERmc5bTViRGJaM2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Infocielo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3JGZlZyMXp5ZnJnQ2F4YUwxM1ZxamtUcmswN0pudFZzNWpsdGMtb3RabkRTN2w2WXAyVURubl80M0dVYWttYl9sQi1DSWNwU1pHQ2owTzdtQ2pqNUZFZlh6clczamp5VDh4NmRhQ3pzYmR0TVRpZks0NE9MTkxSSE15aFhMRWVsWS1sVEJIRHAxSE1MOEQ0NGJFY3ItaFJKdnprU29Cc2pwcUVRdzNIbkdGZVlmNWdXYW5mT2JaV3k0WUFTVXo0LUhVLXVmaDRERmc5bTViRGJaM2c?oc=5)
+
+---
+
+### [Alergias en Navidad: cómo evitar y actuar ante una anafilaxia](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnkxWkFRendLdVB1TGZqcGVBclE5clZ1TkVEaGxIV2dPWHpaY3JXYjNUb1pDQmdBMUxRV3l1S2hnRnFESDJJV2VYc1p5QUF0Y0pjVkhOWTJxVkN1VGhYMDF4QU5jaHItandmc2wtZ2h2T2tIeGJRWkJsTXBUR01YeERncGJLNDhUMGRVbXJBQUtka3RJeEE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Xornal21](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnkxWkFRendLdVB1TGZqcGVBclE5clZ1TkVEaGxIV2dPWHpaY3JXYjNUb1pDQmdBMUxRV3l1S2hnRnFESDJJV2VYc1p5QUF0Y0pjVkhOWTJxVkN1VGhYMDF4QU5jaHItandmc2wtZ2h2T2tIeGJRWkJsTXBUR01YeERncGJLNDhUMGRVbXJBQUtka3RJeEE?oc=5)
+
+---
+
+### [González de Echávarri, neurólogo: "La fibromialgia no es algo que la gente se invente; hay una alteración" - El Confidencial](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEptcERZSzJUdmNHaVUyQVU4cjBHa2VqRjRNRko5Vm9XVjBERHR5c3lnWXBsUjUzTG4wV2s4d1FhUWk3UzNVcjhlczRJd3dCeE1nV1Y0NVJGWGhCSV9fbFU3QWNhSXA4NUxHemE2SlhaazFpdW5mVjBnaVhGRWNxVUlvSXdQRjdLYmJFMVJTT3lvbXA1UkMwZEdWVXc0RzFEWlM5VUJPeGdGaDFiR3ViVHR1Y0lVSmk0R2h3YThzdTM4LUdD?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEptcERZSzJUdmNHaVUyQVU4cjBHa2VqRjRNRko5Vm9XVjBERHR5c3lnWXBsUjUzTG4wV2s4d1FhUWk3UzNVcjhlczRJd3dCeE1nV1Y0NVJGWGhCSV9fbFU3QWNhSXA4NUxHemE2SlhaazFpdW5mVjBnaVhGRWNxVUlvSXdQRjdLYmJFMVJTT3lvbXA1UkMwZEdWVXc0RzFEWlM5VUJPeGdGaDFiR3ViVHR1Y0lVSmk0R2h3YThzdTM4LUdD?oc=5)
+
+---
+
+### [La fibromialgia ya tiene una ley bonaerense después de años de reclamos](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlpjVXNIV3Q5T1NPUlhFbEx3ZFd1SW15SWhJX0JRQXFic3BpcFprcXV0T2hiRnpSeWhaTlRVQXBhSVVBNGFOcmZVM1JlVUN0bDBJUVB2Z3YyXzdyamRQaTQ2cW9BVE9uNUlvdHF0c1FaOEZSbzhfNUcySGFZdzhCRTlmUElJZmFuSVRrd0RuRlJHQnYyejg5ZjVJLXAzTFAtOHZZakxNWGJ2N09ZYWR6ZQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Página|12](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlpjVXNIV3Q5T1NPUlhFbEx3ZFd1SW15SWhJX0JRQXFic3BpcFprcXV0T2hiRnpSeWhaTlRVQXBhSVVBNGFOcmZVM1JlVUN0bDBJUVB2Z3YyXzdyamRQaTQ2cW9BVE9uNUlvdHF0c1FaOEZSbzhfNUcySGFZdzhCRTlmUElJZmFuSVRrd0RuRlJHQnYyejg5ZjVJLXAzTFAtOHZZakxNWGJ2N09ZYWR6ZQ?oc=5)
+
+---
+
+### [Las duras palabras de Lady Gaga sobre la fibromialgia: "Todo el lado derecho de mi cuerpo está sufriendo espasmos. Me duele la cara" - Cadena 100](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkhKdTJMSHlpQnAxb0I0V1hiWGFUNTh3UFh0VjJYWVJiQ0t2eDhSVnk2YkVJLTBJbDM2ZGVMMkZLT0xwV2otN2VxTXotMmE5eDhOZGRsNmZOOHctWGNySi02d3dXVUxmd3NfUnhjVjNLSU1iSFo1NWVPUTc5N3FpckxqY09VblRCdWl4X3V2T2RnUDZfTTEySXBtZ2hkR1VobHRoTDk0bUg3bUw4RTZmeU1vSDVoaG1sWHRZY0tTQ2ZBdWEzV19yT1l4RXRxVDNGSG42R19BSkhwVEw5M2JjMm0tSjN2VE9kVFlhc3J0Z1E4SXfSAfgBQVVfeXFMTjduT1ZtcjBWUUZSdFZuTFlYWVU4QzZ4S21UYS14b05NSWhRUXJPN2lyX0FBZHZsR3ZqcGdiT29pRl9DWV94ZWVNZUtFbFBScF9VVXVhTHFfakp1RHpjMTIxOHNLamNvb0dwaXluWWdfUmhfTXRIRnEybmQ4YmRFMTFqbkdZZkpYLXJ4WFpfSXNFYjFkaDQ3YlA2MU5OMjZlYjIzTDZMU1pGdmZwS054SW96d09NSWdlQU9PRXExYmxaRTlKM2MwSDVtR3ZEeWVtMHBfd21fNUJBVThRZnZBSHlnY3VRZFdSZ195YklaUUg5bUtsd3ctRmM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkhKdTJMSHlpQnAxb0I0V1hiWGFUNTh3UFh0VjJYWVJiQ0t2eDhSVnk2YkVJLTBJbDM2ZGVMMkZLT0xwV2otN2VxTXotMmE5eDhOZGRsNmZOOHctWGNySi02d3dXVUxmd3NfUnhjVjNLSU1iSFo1NWVPUTc5N3FpckxqY09VblRCdWl4X3V2T2RnUDZfTTEySXBtZ2hkR1VobHRoTDk0bUg3bUw4RTZmeU1vSDVoaG1sWHRZY0tTQ2ZBdWEzV19yT1l4RXRxVDNGSG42R19BSkhwVEw5M2JjMm0tSjN2VE9kVFlhc3J0Z1E4SXfSAfgBQVVfeXFMTjduT1ZtcjBWUUZSdFZuTFlYWVU4QzZ4S21UYS14b05NSWhRUXJPN2lyX0FBZHZsR3ZqcGdiT29pRl9DWV94ZWVNZUtFbFBScF9VVXVhTHFfakp1RHpjMTIxOHNLamNvb0dwaXluWWdfUmhfTXRIRnEybmQ4YmRFMTFqbkdZZkpYLXJ4WFpfSXNFYjFkaDQ3YlA2MU5OMjZlYjIzTDZMU1pGdmZwS054SW96d09NSWdlQU9PRXExYmxaRTlKM2MwSDVtR3ZEeWVtMHBfd21fNUJBVThRZnZBSHlnY3VRZFdSZ195YklaUUg5bUtsd3ctRmM?oc=5)
+
+---
+
+### [Concierto solidario de Navidad en La Mercè de Palma por la fibromialgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXJablUyVTBMUFdHcXBkbkN0bVk0amhlaFBzM0s5Z0VSOEdZM2xKQktQMzItOHlyRDlUNjNNbjloNHBwMHo5TGFKVm5wR01JSWFLTVdwOXNHQlJGOGtFMmMzb1VvTXplYV85MUFIUF9jWWNQaWFBajhTX0JvSjVEUXdEdS1rZDFxdlJHaHhBYkUzM3htb1pfVmVqTjFjVkgzSGVDV29Cc2FuSXBJbEE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXJablUyVTBMUFdHcXBkbkN0bVk0amhlaFBzM0s5Z0VSOEdZM2xKQktQMzItOHlyRDlUNjNNbjloNHBwMHo5TGFKVm5wR01JSWFLTVdwOXNHQlJGOGtFMmMzb1VvTXplYV85MUFIUF9jWWNQaWFBajhTX0JvSjVEUXdEdS1rZDFxdlJHaHhBYkUzM3htb1pfVmVqTjFjVkgzSGVDV29Cc2FuSXBJbEE?oc=5)
+
+---
+
+### [Xavi Abat, abogado: "Si tienes fibromialgia, ya puedes obtener la pension de incapacidad; el Tribunal entiende que es incompatible con trabajar" - El Confidencial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWZhakhOUlk4UnFFOHlzRFRvY09mN3JSLWNETWJmTTF6VXI4LTd5MVY0SnFnbWdVbFBqbjN6azhRMHRSUi16ZE9yWVZFNDE0UzkycjM1WTBEQmc0S2tYSDdZSDJlNjVselBJSVBmZl9DOTVUTVFvTG81QndsaU95ZmJpT2RMLVlZMURkUWliM3hDbDhHM2piNlRxaktqZE16VHlhY1JoRGtmaElfOTVTV2RRLWExQV9wSVAwRzF1LU5tQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWZhakhOUlk4UnFFOHlzRFRvY09mN3JSLWNETWJmTTF6VXI4LTd5MVY0SnFnbWdVbFBqbjN6azhRMHRSUi16ZE9yWVZFNDE0UzkycjM1WTBEQmc0S2tYSDdZSDJlNjVselBJSVBmZl9DOTVUTVFvTG81QndsaU95ZmJpT2RMLVlZMURkUWliM3hDbDhHM2piNlRxaktqZE16VHlhY1JoRGtmaElfOTVTV2RRLWExQV9wSVAwRzF1LU5tQQ?oc=5)
+
+---
+
+### [Ley Matías Colaprete: impulsan capacitaciones y un nuevo proyecto para concientizar sobre la anafilaxia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
+
+---
+
+### [Arata sobre la ley de Fibromialgia: “Es un avance muy importante para miles de familias” - Diario Democracia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWFVMHVzUUI4czA2b2JHLVJfX2kzSmRvVWdwTDdya3ppUlJ5UmhIUTMxbU41dFZTREphdVBfclAtdS1rMm1iZXB3akVBZ09MTzBrOW91bThaUzFjd3UwQnowakZJNXZsdkltTXI5djZhVDBrNS1FYVdZY21Fd2hpWUF3Z0N2aGsyVHo1TG96aFVEbnRCaTNqODVhd1hRelBXX0dNQ18xaw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Diario Democracia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWFVMHVzUUI4czA2b2JHLVJfX2kzSmRvVWdwTDdya3ppUlJ5UmhIUTMxbU41dFZTREphdVBfclAtdS1rMm1iZXB3akVBZ09MTzBrOW91bThaUzFjd3UwQnowakZJNXZsdkltTXI5djZhVDBrNS1FYVdZY21Fd2hpWUF3Z0N2aGsyVHo1TG96aFVEbnRCaTNqODVhd1hRelBXX0dNQ18xaw?oc=5)
+
+---
+
+### [Ley Matias Colaprete: concientización y prevención ante la anafilaxia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
+
+---
+
+### [Se conforma una nueva Asociación Civil para la prevención de la anafilaxia en Entre Ríos](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
+
+---
+
+### [Desarrollo Humano acompañó la conformación de una nueva Asociación Civil dedicada a la prevención de la anafilaxia - La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
+
+---
+
+### [Tragedia por shock anafiláctico tras comer pizza - Il Mattino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

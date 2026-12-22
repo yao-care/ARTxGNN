@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre trastorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/thioridazine/' | relative_url }}">Thioridazine</a></li>
 </ul>
 </div>

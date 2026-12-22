@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre migraña (migraine disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre migraña (migraine disorder). 39 noticias, 20 medicamentos relacionados."
+description: "Noticias de salud sobre migraña (migraine disorder). 39 noticias, 27 medicamentos relacionados."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre migraña (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre migraña (migraine disorder)?">
-<strong>migraña (migraine disorder)</strong> tiene actualmente <strong>39 noticias</strong> y 20 medicamentos relacionados.
+<strong>migraña (migraine disorder)</strong> tiene actualmente <strong>39 noticias</strong> y 27 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,14 +36,21 @@ Esta página reúne las últimas noticias de salud sobre «migraña» y enumera 
 <li><a href="{{ '/drugs/doxazosina/' | relative_url }}">Doxazosina</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Flunitrazepam</a></li>
+<li><a href="{{ '/drugs/fluticasona/' | relative_url }}">Fluticasona</a></li>
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
+<li><a href="{{ '/drugs/lacosamida/' | relative_url }}">Lacosamida</a></li>
 <li><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Lornoxicam</a></li>
 <li><a href="{{ '/drugs/memantine/' | relative_url }}">Memantine</a></li>
+<li><a href="{{ '/drugs/nicergolina/' | relative_url }}">Nicergolina</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
+<li><a href="{{ '/drugs/olmesartán/' | relative_url }}">Olmesartán</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/pregabalina/' | relative_url }}">Pregabalina</a></li>
 <li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
+<li><a href="{{ '/drugs/tizanidina/' | relative_url }}">Tizanidina</a></li>
+<li><a href="{{ '/drugs/trimebutina/' | relative_url }}">Trimebutina</a></li>
 <li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
+<li><a href="{{ '/drugs/yohimbina/' | relative_url }}">Yohimbina</a></li>
 </ul>
 </div>
 

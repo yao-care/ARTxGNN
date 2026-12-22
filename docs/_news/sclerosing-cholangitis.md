@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre colangitis esclerosante (sclerosing cholangitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colangitis esclerosante (sclerosing cholangitis). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre colangitis esclerosante (sclerosing cholangitis). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre colangitis esclerosante (sclerosing cholangitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colangitis esclerosante (sclerosing cholangitis)?">
-<strong>colangitis esclerosante (sclerosing cholangitis)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>colangitis esclerosante (sclerosing cholangitis)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «colangitis esclerosan
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Nitrofurantoína</a></li>
 </ul>
 </div>
 

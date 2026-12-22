@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tendinopatía (tendinitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tendinopatía (tendinitis). 1 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre tendinopatía (tendinitis). 1 noticias, 5 medicamentos relacionados."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre tendinopatía (tendinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tendinopatía (tendinitis)?">
-<strong>tendinopatía (tendinitis)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
+<strong>tendinopatía (tendinitis)</strong> tiene actualmente <strong>1 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «tendinopatía» y enu
 <li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
 <li><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Lornoxicam</a></li>
 <li><a href="{{ '/drugs/pregabalina/' | relative_url }}">Pregabalina</a></li>
+<li><a href="{{ '/drugs/procaína/' | relative_url }}">Procaína</a></li>
 </ul>
 </div>
 

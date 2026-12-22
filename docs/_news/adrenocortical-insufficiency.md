@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia suprarrenal (adrenocortical insufficiency)?">
-<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia suprarr
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/clobetasone/' | relative_url }}">Clobetasone</a></li>
+<li><a href="{{ '/drugs/difluprednato/' | relative_url }}">Difluprednato</a></li>
 </ul>
 </div>
 

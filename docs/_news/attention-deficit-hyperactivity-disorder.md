@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 50 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 50 noticias, 13 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>50 noticias</strong> y 11 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>50 noticias</strong> y 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 <li><a href="{{ '/drugs/biperideno/' | relative_url }}">Biperideno</a></li>
 <li><a href="{{ '/drugs/bupropión/' | relative_url }}">Bupropión</a></li>
 <li><a href="{{ '/drugs/clomipramina/' | relative_url }}">Clomipramina</a></li>
+<li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
 <li><a href="{{ '/drugs/midodrine/' | relative_url }}">Midodrine</a></li>
 <li><a href="{{ '/drugs/nortriptilina/' | relative_url }}">Nortriptilina</a></li>
@@ -37,6 +38,7 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 <li><a href="{{ '/drugs/ropinirol/' | relative_url }}">Ropinirol</a></li>
 <li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/thioridazine/' | relative_url }}">Thioridazine</a></li>
+<li><a href="{{ '/drugs/yohimbina/' | relative_url }}">Yohimbina</a></li>
 </ul>
 </div>
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Tourette (tourette syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Tourette (tourette syndrome). 2 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre Tourette (tourette syndrome). 2 noticias, 13 medicamentos relacionados."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 6 medicamentos relacionados.
+<strong>Tourette (tourette syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 13 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,14 @@ Esta página reúne las últimas noticias de salud sobre «Tourette» y enumera 
 <ul>
 <li><a href="{{ '/drugs/atomoxetina/' | relative_url }}">Atomoxetina</a></li>
 <li><a href="{{ '/drugs/clonidina/' | relative_url }}">Clonidina</a></li>
+<li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
+<li><a href="{{ '/drugs/fentanilo/' | relative_url }}">Fentanilo</a></li>
+<li><a href="{{ '/drugs/lacosamida/' | relative_url }}">Lacosamida</a></li>
+<li><a href="{{ '/drugs/meperidina/' | relative_url }}">Meperidina</a></li>
+<li><a href="{{ '/drugs/metadona/' | relative_url }}">Metadona</a></li>
+<li><a href="{{ '/drugs/procaína/' | relative_url }}">Procaína</a></li>
 <li><a href="{{ '/drugs/thioridazine/' | relative_url }}">Thioridazine</a></li>
+<li><a href="{{ '/drugs/tizanidina/' | relative_url }}">Tizanidina</a></li>
 <li><a href="{{ '/drugs/ziprasidona/' | relative_url }}">Ziprasidona</a></li>
 <li><a href="{{ '/drugs/zonisamide/' | relative_url }}">Zonisamide</a></li>
 </ul>

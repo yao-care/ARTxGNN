@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dolor de cabeza (headache disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dolor de cabeza (headache disorder). 18 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre dolor de cabeza (headache disorder). 18 noticias, 9 medicamentos relacionados."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre dolor de cabeza (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dolor de cabeza (headache disorder)?">
-<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>18 noticias</strong> y 7 medicamentos relacionados.
+<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>18 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,8 +31,10 @@ Esta página reúne las últimas noticias de salud sobre «dolor de cabeza» y e
 <li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol</a></li>
 <li><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ketorolac</a></li>
 <li><a href="{{ '/drugs/lornoxicam/' | relative_url }}">Lornoxicam</a></li>
+<li><a href="{{ '/drugs/metadona/' | relative_url }}">Metadona</a></li>
 <li><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">Oxymetazoline</a></li>
 <li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
+<li><a href="{{ '/drugs/yohimbina/' | relative_url }}">Yohimbina</a></li>
 </ul>
 </div>
 

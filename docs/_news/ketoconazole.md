@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketoconazole. 1 indicaciones predichas."
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Ketoconazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketoconazole?">
-<strong>Ketoconazole</strong> tiene actualmente <strong>16 noticias</strong> y 1 indicaciones predichas.
+<strong>Ketoconazole</strong> tiene actualmente <strong>18 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Esta página combina las indicaciones predichas por IA para Ketoconazole con las
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
+
+### [Acné juvenil: salud pública y acceso a tratamiento - Periodismo Público](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTVEa0NaNUhoR0ZZMWkzWEdyemF5Q0hsdXM3bUR5a1RYeUJvQlBxLWxmTWRuMGo5U2RYUXhzS2QyOUYzcHFLM2trSW0yRVlRVnU0bkZQbHhJelpiZ0Nac2hHSmItdG83clJyaFhMMlc2N3FxRVg1cXVRRzliOXktaHRaaU8yZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [Periodismo Público](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTVEa0NaNUhoR0ZZMWkzWEdyemF5Q0hsdXM3bUR5a1RYeUJvQlBxLWxmTWRuMGo5U2RYUXhzS2QyOUYzcHFLM2trSW0yRVlRVnU0bkZQbHhJelpiZ0Nac2hHSmItdG83clJyaFhMMlc2N3FxRVg1cXVRRzliOXktaHRaaU8yZw?oc=5)
+
+---
+
+### [De eliminar manchas o cicatrices de acné, hasta mejorar la calidad de la piel: analizamos con los expertos cada tratamiento de láser](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2FuRDYwd0xWQ0xTSTJ0dWdVMmtXVktxdlBwYW8xbjRpOUJBOGhjbEpKa2RYREZuMEk0alhJckhaMHcydXRUOURSVURpUDM3bkRnY0hlYnBDcHpxTEVVVVVrN0NIcDJiOV9Xa0oxX3RPNFE0aTFMT0x6cWJOYmRZenhOTlE0c2RUczkyZzdwZm1uaFNYblQyVVg3Y3Uxa1dKSFZpOThpX1V3QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [HOLA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2FuRDYwd0xWQ0xTSTJ0dWdVMmtXVktxdlBwYW8xbjRpOUJBOGhjbEpKa2RYREZuMEk0alhJckhaMHcydXRUOURSVURpUDM3bkRnY0hlYnBDcHpxTEVVVVVrN0NIcDJiOV9Xa0oxX3RPNFE0aTFMT0x6cWJOYmRZenhOTlE0c2RUczkyZzdwZm1uaFNYblQyVVg3Y3Uxa1dKSFZpOThpX1V3QQ?oc=5)
+
+---
 
 ### [Rostro hinchado, acné y piel seca: cómo cuidar tu rostro durante las fiestas de Navidad](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQklrUHJ4dURaamJOMElJNW50b3BuUzNhNFRtSkVzejI2U0ZyMEEtRlpqcnlYN1dLYW9LTFBMM0EyZ1I5a1FXbjJ3ZFdoS0hHcDh0WFhfbHpTRmpJZ1hhUkJ4WFQwVDFNTGhySFdQQjY4V3FjOFJWNS1LOTYyX0FUZWRYaXEyTDZvREVlMFhJTkZkYkFsT1dacno3X05XTmRZVzZXWHB0OWVocWtpSUZpTjVTNnZ3eDVPd21GSA?oc=5)
 
