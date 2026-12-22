@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre pelada (alopecia areata)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre pelada (alopecia areata). 5 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre pelada (alopecia areata). 7 noticias, 4 medicamentos relacionados."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre pelada (alopecia areata)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre pelada (alopecia areata)?">
-<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
+<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>7 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Esta página reúne las últimas noticias de salud sobre «pelada» y enumera po
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [Ravella adjudica la reposición de los cierres de A Pelada y Vilaxoán - Diario de Arousa](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWjA3SnM4d1hzY1hHZm50RThvWk9RZ3RNcXM0Q2Vubzd1LUxnRzdxNVRaaEtwVGFBZ18zLWl3Y0pNdGZHalVhWUNJc2xjRDJtRU5ZUjlDWm5WRXRZb0J4eDg0Nm9oZ0gybm44UWYxYUFwMHd1UDR1RGtvQVh1UXF5cmdnbWlGenJKd2l6Vk53SUl6clFqNkpON0JGZGtSZmdrdllqbG9rWUpwTFExcmJyMWtDRV9seXhFTUl3LXdJdF80aWdxY3AxYVptT0x4V0ZrOXdhOFBTWjVsVjJm?oc=5)
+
+2026-12-22
+
+Fuente: [Diario de Arousa](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWjA3SnM4d1hzY1hHZm50RThvWk9RZ3RNcXM0Q2Vubzd1LUxnRzdxNVRaaEtwVGFBZ18zLWl3Y0pNdGZHalVhWUNJc2xjRDJtRU5ZUjlDWm5WRXRZb0J4eDg0Nm9oZ0gybm44UWYxYUFwMHd1UDR1RGtvQVh1UXF5cmdnbWlGenJKd2l6Vk53SUl6clFqNkpON0JGZGtSZmdrdllqbG9rWUpwTFExcmJyMWtDRV9seXhFTUl3LXdJdF80aWdxY3AxYVptT0x4V0ZrOXdhOFBTWjVsVjJm?oc=5)
+
+---
+
+### [CEIP MONTAÑA PELADA - Cadena 100](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVG1RZk5mMXRKRHZjeGx0djNvOHpaVDEwVUhiN3Rva19Kdm0yMVo2a01yYVJJNkdwalVHYzJWUWVKUVEyemJTRzJTTWl2NXhOMUZscGtNQVNEUWtSenk2RVF2RVVpQU4xMXg1M3NtU3Y5MVpfRmJWblFSdWhiQUw0a0ZxcTg2ektPQlNiRW1mUHcwNnlvQklLRlFhRFo2aC03OUp2YkdpOUZsUkFoSi11S2xCeG43NTh4WG9BazhlbTZ0NmVQeHpqSGI3cWp5U0pDTHNLb3hMSEVDUGpv0gHiAUFVX3lxTFAwMXVaUE9pcUtaRzBBS2w5eUFuR0t1cmI2MWktMm1zblU2TzFaUVZrRi1wekhqTkJQMEo5LVZXamZSZURObjJTTkpUS1l3aC1URFhSdzRab2paTW1mQkEwcFRhT0wzSUtpamg0TFhLTXFzcFFYWlFsOFpTN1Mxekh6dVJrSU1TSjduNlVQQ0dhYmNzQVdDaU51c1dfX1Zpa2RXWmpxRXgza2FWV3hCWVgtbEZBLXBWSWhiRnRjeUZSYncwZk1iN0xWUWN0RW5ERXU4bVJHUndEMmxMYTRNeFZ6eUE?oc=5)
+
+2026-12-21
+
+Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVG1RZk5mMXRKRHZjeGx0djNvOHpaVDEwVUhiN3Rva19Kdm0yMVo2a01yYVJJNkdwalVHYzJWUWVKUVEyemJTRzJTTWl2NXhOMUZscGtNQVNEUWtSenk2RVF2RVVpQU4xMXg1M3NtU3Y5MVpfRmJWblFSdWhiQUw0a0ZxcTg2ektPQlNiRW1mUHcwNnlvQklLRlFhRFo2aC03OUp2YkdpOUZsUkFoSi11S2xCeG43NTh4WG9BazhlbTZ0NmVQeHpqSGI3cWp5U0pDTHNLb3hMSEVDUGpv0gHiAUFVX3lxTFAwMXVaUE9pcUtaRzBBS2w5eUFuR0t1cmI2MWktMm1zblU2TzFaUVZrRi1wekhqTkJQMEo5LVZXamZSZURObjJTTkpUS1l3aC1URFhSdzRab2paTW1mQkEwcFRhT0wzSUtpamg0TFhLTXFzcFFYWlFsOFpTN1Mxekh6dVJrSU1TSjduNlVQQ0dhYmNzQVdDaU51c1dfX1Zpa2RXWmpxRXgza2FWV3hCWVgtbEZBLXBWSWhiRnRjeUZSYncwZk1iN0xWUWN0RW5ERXU4bVJHUndEMmxMYTRNeFZ6eUE?oc=5)
+
+---
 
 ### [Ladrones dejaron casi “pelada” una barbería de Villa Krause - Tiempo de San Juan](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWR6WEZKbk9ic1VyeVFMYUU5MXV5dE42WVRqWmI5NVlHSWplcTJHdkNQS2wwWWJQX3JmU0RpNEdqOWxtenZkclJQR09XMXA3T1I2QURhX0prNEstWHNicTVKclZUUS1WdHpFdkVhdzIwczdOUGdpYUhwcEVFSkM5S0h3a3RrbU1ERlNRbE1vX2owYmRwMF9WTTlhV0hnMFM4QTl1T2Vnazc4ckM4eWhzeA?oc=5)
 
