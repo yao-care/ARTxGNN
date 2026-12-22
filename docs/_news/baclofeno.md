@@ -36,6 +36,16 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 
 ## Noticias relacionadas (50)
 
+### [Médicos comparan redes sociales con el tabaquismo y piden límites para menores](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nZU9LMDdYSVk0bThMSzRITlM3QXBEMkM2Rm1adjdDU05sSEU3NGQ5Rk8zazItVEhsUWd4N1ZiZWVxenRlVjNGeFQyNUF6UWRsaFR4NUhvYmFKSS0xSFFrREZ3QlktXzQtQV9J?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Catholic.net](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nZU9LMDdYSVk0bThMSzRITlM3QXBEMkM2Rm1adjdDU05sSEU3NGQ5Rk8zazItVEhsUWd4N1ZiZWVxenRlVjNGeFQyNUF6UWRsaFR4NUhvYmFKSS0xSFFrREZ3QlktXzQtQV9J?oc=5)
+
+---
+
 ### [Daniella Karagach cuenta cómo el baile la ayudó tras el TDAH](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">TDAH</span>
@@ -523,16 +533,6 @@ Fuente: [vanguardia.com.mx](https://news.google.com/rss/articles/CBMiuwFBVV95cUx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Saludiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
-
----
-
-### [TDAH en adultos: nadie debería necesitar media vida para entender qué le pasa](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkxZZEZaOTNxUG9XQkQwYW9STDA4R2pITHRfVkllMHZhd0hoQTBBclBCZzlQYUNNSDFFdzdjYmgweTJoMjNQQ0JNTWROMEVTV01ZcUJZSV9ITGlhZUF2Qk9QRG1TS21yYXB2c3AtLXA5Zk83TmRkeUNKUnNvb09HOGFaTGxucTdkWDJiUGNienR6WjJYeU41S1V4VUNkT04yRWZoM0FHR0o?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkxZZEZaOTNxUG9XQkQwYW9STDA4R2pITHRfVkllMHZhd0hoQTBBclBCZzlQYUNNSDFFdzdjYmgweTJoMjNQQ0JNTWROMEVTV01ZcUJZSV9ITGlhZUF2Qk9QRG1TS21yYXB2c3AtLXA5Zk83TmRkeUNKUnNvb09HOGFaTGxucTdkWDJiUGNienR6WjJYeU41S1V4VUNkT04yRWZoM0FHR0o?oc=5)
 
 ---
 

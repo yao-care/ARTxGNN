@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasol. 1 indicaciones predichas."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Clobetasol
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Suecia registra la menor mortalidad por cáncer de pulmón de la UE, pero su éxito esconde una paradoja - Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
+
+---
+
 ### [Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">tumor</span>
@@ -42,6 +52,16 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 <span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
+
+---
+
+### [El hospital FV trata un tumor cerebral extremadamente raro en una niña camboyana.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPanlENUJ2WUhfVEFDTmVOckU1ck5DT0U5cldRWmVEUGtvZ1lfaHllWmhWUUtwVEo1MUtUQzdOVGVGT21IZGozX2pmQVF3djZqcnFIMWpORTJQWjNqRnpMZGpxUHgzU19UeU1nRC1RUDh3UzdqSFNZZnJsWXpTaGxZeUJpUVZNa2hBVkdFNEs1SzZRQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPanlENUJ2WUhfVEFDTmVOckU1ck5DT0U5cldRWmVEUGtvZ1lfaHllWmhWUUtwVEo1MUtUQzdOVGVGT21IZGozX2pmQVF3djZqcnFIMWpORTJQWjNqRnpMZGpxUHgzU19UeU1nRC1RUDh3UzdqSFNZZnJsWXpTaGxZeUJpUVZNa2hBVkdFNEs1SzZRQQ?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ
 <span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [El Mundo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEpnNG1YcVI5d1Brd1V5RWNrZUJKM202VmJvQ2NMN0dYTkNTaUF0TkpZNmEyeFJrYTd0emdxbVQzSzVFS2RlanlRVWdJVHUtTlVPTFJydE9FRnMxbzZlSUlFaElORmkycDlpLS10OFVqV2t5QVNtYTl6Qms4WnhXUHdidjRHbVhs?oc=5)
-
----
-
-### [Oncólogos y farmacéuticos, unidos contra el cáncer - IM Farmacias](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGZYeFlsU1dVX0JyV1ljNWEwZ2N1ejBpTE03ZC1KZ2xOdmF3S08zdDRzWnBhVVpmSXBpNENNZFpVckp5Z3ZNLU1xdENpdFAwbjFzZG1hSjFrbllXdVkwbllMbTNOSk54WUJiLThNYjhGY0xGYU5NQU1HOXppeERyWjd5MGFSelFOVGRPTUl2ZEVUZkRLTTUtdzZvWdIBlgFBVV95cUxQWGRXTzQ3SnlFeVB4YzhFTk4wbWZKTzlJN2UzZl8xRjFnem1IR3JzMTlraHBSRE15b1JPT2pQT1lCYzN2VEJWYVFGbzNaczFFOV9FT3hodGlGMWlydVZMc3lxMFNFTUxROGxlSUs5b0dJNllCNmZQSDF3allKUVliaXhfQWF5bXBwc3lZLUgya0FLNHBjWmc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGZYeFlsU1dVX0JyV1ljNWEwZ2N1ejBpTE03ZC1KZ2xOdmF3S08zdDRzWnBhVVpmSXBpNENNZFpVckp5Z3ZNLU1xdENpdFAwbjFzZG1hSjFrbllXdVkwbllMbTNOSk54WUJiLThNYjhGY0xGYU5NQU1HOXppeERyWjd5MGFSelFOVGRPTUl2ZEVUZkRLTTUtdzZvWdIBlgFBVV95cUxQWGRXTzQ3SnlFeVB4YzhFTk4wbWZKTzlJN2UzZl8xRjFnem1IR3JzMTlraHBSRE15b1JPT2pQT1lCYzN2VEJWYVFGbzNaczFFOV9FT3hodGlGMWlydVZMc3lxMFNFTUxROGxlSUs5b0dJNllCNmZQSDF3allKUVliaXhfQWF5bXBwc3lZLUgya0FLNHBjWmc?oc=5)
-
----
-
-### [Ronquera persistente: Un signo de alerta de cáncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
 
 ---
 

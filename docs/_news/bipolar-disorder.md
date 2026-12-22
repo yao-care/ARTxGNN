@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 16 noticias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (16)
+
+### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+2026-12-21
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+---
+
+### [Sentencias de pacientes con trastorno bipolar alertan del infradiagnóstico y la discontinuidad asistencial](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+2026-12-21
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+---
+
+### [Ari Telch ha rechazado que los problemas con sus vecinos estén relacionados con el trastorno bipolar que padece.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
+
+2026-12-20
+
+Fuente: [anamariacanseco.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
+
+---
 
 ### [El tratamiento farmacológico se asocia con un menor riesgo de reingreso hospitalario en personas con trastorno bipolar y trastornos psicóticos - Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
 

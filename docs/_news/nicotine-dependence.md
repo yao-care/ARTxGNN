@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 13 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 14 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Médicos comparan redes sociales con el tabaquismo y piden límites para menores](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nZU9LMDdYSVk0bThMSzRITlM3QXBEMkM2Rm1adjdDU05sSEU3NGQ5Rk8zazItVEhsUWd4N1ZiZWVxenRlVjNGeFQyNUF6UWRsaFR4NUhvYmFKSS0xSFFrREZ3QlktXzQtQV9J?oc=5)
+
+2026-12-21
+
+Fuente: [Catholic.net](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nZU9LMDdYSVk0bThMSzRITlM3QXBEMkM2Rm1adjdDU05sSEU3NGQ5Rk8zazItVEhsUWd4N1ZiZWVxenRlVjNGeFQyNUF6UWRsaFR4NUhvYmFKSS0xSFFrREZ3QlktXzQtQV9J?oc=5)
+
+---
 
 ### [Los efectos nocivos del tabaquismo en las probabilidades de ser padre.](https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YWhZSktmX0FNb3hqdzd5MkpqWldpMXdiX1VWdVFoVkhWWGtVMnBmRDBaNkY4VzdRaUdTNFhzSXZZQnVHV09IdFVkZWpnS3FJMTJyRUljZHlWVE13U0JpY0xjTElqQ1lBbXNUNjVXc1U1VnhuUV9idw?oc=5)
 

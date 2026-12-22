@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thioridazine. 10 indicaciones predichas."
 permalink: /news/thioridazine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Thioridazine
@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Thioridazine con las
 
 ## Noticias relacionadas (50)
 
+### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">trastorno bipolar</span> <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+---
+
+### [Sentencias de pacientes con trastorno bipolar alertan del infradiagnóstico y la discontinuidad asistencial](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+---
+
 ### [Daniella Karagach cuenta cómo el baile la ayudó tras el TDAH](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">TDAH</span>
@@ -61,6 +81,16 @@ Fuente: [AhoraMismo.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNk
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+---
+
+### [Ari Telch ha rechazado que los problemas con sus vecinos estén relacionados con el trastorno bipolar que padece.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [anamariacanseco.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fuente: [https://urbanlife.es/](https://news.google.com/rss/articles/CBMihwFBVV9
 <span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [El Diario de Madrid](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1FjaHB2OU4xeFhNc2NZQlI4a2EwUVloNl9fV1JyZ0pWcUxDeTNoUTBKNndPMTdVMVVWWS1wbkJYeFY0dWpSa0lMRlozZTdydWhDUzltX2JMU2lLYXRhZWtFRjZodG12eWZwbE9LYko0Y3VVMEd4UWRoQlV6UmVYR3poZzU3SXVxNF9lTDI0WkE1cU0zalpIWGV2aFZYaTlHa1BBeGRBUnVMcFgxM2Nuemg5MWliaFY1dmxBcldaODIwV21IaXRpaGNOeXfSAdIBQVVfeXFMUGlPSmFmTWVQTmxFN0tVOW9HVFBveTdxS0IwOW5CRGl6b0FqOTc0MEZtNzY1bEpLdnUzVkxxeWhEZDZoV1dlMWR4SG9RaVpST3NOTjJDblFTT3Frd21vbGZmT2U1NzJNSk9WanMyWDRVWUphNDBrSlhUOUgyWW9HVnVtTm9PNXExWE53MzB3WXhHTVhxSTRFb0ZHcmEwUDBTUmhDTGNRVjB0N2o0VDZhS0RpYzduM2dlcDNlRjZublZhUGtuTS1uaFFoYkh3djhfUDVR?oc=5)
-
----
-
-### [Seis de cada diez personas con trastorno bipolar juzgadas en España no estaban en seguimiento psiquiátrico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDdWT1VoRUM2X19LYTNRU2pBM2x3Z29xM2xKT2dNNWhHRFFqVnE0ajFyNVVIdXh5ZnNHX1g0eHczYjJDUjhhell4a09VR29fUnM3RTh3LTVtaDlPd2VMMU5GWWdIUEs2QV9TSTUxU3Z1ODBqTXd1NWljUnk1Y0NnTDFURExsMzdlQ3NLbnBhNWducEFXWG43SDNQSjF2MGY0OXVmWVV5aHV4UHY5WThjczg2anIzb09ZN2V5YTJWTW1Ia2RremMwVG5wQkdZaE42T3BCZ0V3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">trastorno bipolar</span>
-
-<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
-
-Fuente: [Servimedia](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDdWT1VoRUM2X19LYTNRU2pBM2x3Z29xM2xKT2dNNWhHRFFqVnE0ajFyNVVIdXh5ZnNHX1g0eHczYjJDUjhhell4a09VR29fUnM3RTh3LTVtaDlPd2VMMU5GWWdIUEs2QV9TSTUxU3Z1ODBqTXd1NWljUnk1Y0NnTDFURExsMzdlQ3NLbnBhNWducEFXWG43SDNQSjF2MGY0OXVmWVV5aHV4UHY5WThjczg2anIzb09ZN2V5YTJWTW1Ia2RremMwVG5wQkdZaE42T3BCZ0V3?oc=5)
-
----
-
-### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
-
----
-
-### [Los estudiantes acercan el conocimiento sobre el TDAH a los jóvenes.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
 
 ---
 
