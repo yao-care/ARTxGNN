@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 17 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 20 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (20)
+
+### [La Lepra, el Lobo y el Tomba, ante un martes clave: los sorteos de la AFA que marcarán su camino en 2027 - Sitio Andino](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdUWEswb1dJV1NqdnJkLWgxbHV1LUtSTVhsTzBJaUI5Y3BhREo3TkREcHQ3N3hadE1DTFhxclRVbkFWcFE2NjI3RlQ3bmpXNXJkMFZjeWNoZ0JNSGZUNzFzd3E2NUpndWNtRDUxM3pUYnppcU85V0FqdlAySjZiaVhjMGkwSzN4YWRaQktjVG1NWDRiQWswdGhhRHh5a2Z3YTIyam1jVDhKLTVFcUk5R193OVlmVTQyeTRNWG5XUEhRdDdzM3E1c3I2aVpidkhtaEIxbjdHZVE5RUV30gHiAUFVX3lxTFBxemxubEREMEdiajA4OWZuQXFDby1neGtrcjN3UFUtRGpuN3haRzR4LXRKaUxHUlExd0RRN3AxVG9Ya21OU0d3T1pfRzRqbWhFOXhPcXE5S1A0N2owUy1zT3dFaWJmbWpRa2wzQnFid1ZhX18tNVFRUW1RZm9FenNDZC1pV2FvSmRfRmktYXhUempiVXBBVHRETHFNd09wUlBNb3FHOWR6emRwYWF3aVczaldWQ0owaDI4RTdJTTZlRWliTHZlMl8zcWxOUHEzTm1zQkdISTgzWFRmOHYyWmt4cnc?oc=5)
+
+2026-12-21
+
+Fuente: [Sitio Andino](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdUWEswb1dJV1NqdnJkLWgxbHV1LUtSTVhsTzBJaUI5Y3BhREo3TkREcHQ3N3hadE1DTFhxclRVbkFWcFE2NjI3RlQ3bmpXNXJkMFZjeWNoZ0JNSGZUNzFzd3E2NUpndWNtRDUxM3pUYnppcU85V0FqdlAySjZiaVhjMGkwSzN4YWRaQktjVG1NWDRiQWswdGhhRHh5a2Z3YTIyam1jVDhKLTVFcUk5R193OVlmVTQyeTRNWG5XUEhRdDdzM3E1c3I2aVpidkhtaEIxbjdHZVE5RUV30gHiAUFVX3lxTFBxemxubEREMEdiajA4OWZuQXFDby1neGtrcjN3UFUtRGpuN3haRzR4LXRKaUxHUlExd0RRN3AxVG9Ya21OU0d3T1pfRzRqbWhFOXhPcXE5S1A0N2owUy1zT3dFaWJmbWpRa2wzQnFid1ZhX18tNVFRUW1RZm9FenNDZC1pV2FvSmRfRmktYXhUempiVXBBVHRETHFNd09wUlBNb3FHOWR6emRwYWF3aVczaldWQ0owaDI4RTdJTTZlRWliTHZlMl8zcWxOUHEzTm1zQkdISTgzWFRmOHYyWmt4cnc?oc=5)
+
+---
+
+### [Sorokdo y la historia de la lepra](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+2026-12-20
+
+Fuente: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+---
+
+### [River se movió por el goleador de la Libertadores y habló con la Lepra: "Buen puerto" - Soy del Millo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5)
+
+2026-12-19
+
+Fuente: [Soy del Millo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5)
+
+---
 
 ### [Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
 

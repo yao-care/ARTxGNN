@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miasis (myiasis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miasis (myiasis). 10 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre miasis (myiasis). 11 noticias, 2 medicamentos relacionados."
 permalink: /news/myiasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre miasis (myiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miasis (myiasis)?">
-<strong>miasis (myiasis)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
+<strong>miasis (myiasis)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «miasis» y enumera po
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Gusano barrenador: se disparan los casos de miasis humana en México; Veracruz concentra las infecciones - Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWRCZjhXUWFGUDRBb1Bvb1JhRUVGeDVtMzFaX1QzbUFjTVB6TllaNlNISEZScU9WWTMwV1ViMGJ5MHhXek00SDJQelhFWFYzdGVkcEktNm9nWGJxLWZkSHVhWkZtRVdtY2pOeFlzMW05Vi1TVV90UThxeVFudHF3eXNPb2tCSE5qUG4tMTFHXzZWdGdGU01FcnYzQXR1bmw2MHpmMzA0ODVOWmMwV3NhTE42R2hpSVdKbFNuMjdLYzBpTkxYUVFnbGRlQWZWNFZfTkxkLThuUTNGcENBOVE?oc=5)
+
+2026-12-20
+
+Fuente: [Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWRCZjhXUWFGUDRBb1Bvb1JhRUVGeDVtMzFaX1QzbUFjTVB6TllaNlNISEZScU9WWTMwV1ViMGJ5MHhXek00SDJQelhFWFYzdGVkcEktNm9nWGJxLWZkSHVhWkZtRVdtY2pOeFlzMW05Vi1TVV90UThxeVFudHF3eXNPb2tCSE5qUG4tMTFHXzZWdGdGU01FcnYzQXR1bmw2MHpmMzA0ODVOWmMwV3NhTE42R2hpSVdKbFNuMjdLYzBpTkxYUVFnbGRlQWZWNFZfTkxkLThuUTNGcENBOVE?oc=5)
+
+---
 
 ### [Comité de Salud en Sinaloa de Leyva revisa 50 casos de dengue, vacunación invernal y miasis](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOUZoYklHNnBUOWVMeUdiQ3VzU21CSV9uYkptT2oyMy0wdnVLaHgycGh5eXlvWkItcmI5QzN4YVdZT05WemtvX3RJV1JISXRFeV93UzExdW1VY0Y0YUNRNklTMXhlMTA1SVppMWVvU05xVXZuZ1c1NG1HSGRsMnN0SjRsYVlYVUREOTJuZHhScmRJa1dVUTlTTnMyNXRuWkRiMTVieFNOQlRkVnFGOW5VU2hDWHdXQUNOX1B0cWIwRS1GZ0pfLXVlVlhPdGFmYlo0ajIwQ0ZJM1Q2YWFXZjZRYVJBSENkUQ?oc=5)
 

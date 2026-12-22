@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre neurosis (neurotic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre neurosis (neurotic disorder). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre neurosis (neurotic disorder). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre neurosis (neurotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «neurosis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (5)
+
+### [Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
+
+2026-12-18
+
+Fuente: [El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
+
+---
+
+### [How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5)
+
+2026-12-18
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5)
+
+---
+
+### [Neurosis nuestra de cada día / ¿Estás cansado o estás quemado? - El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
+
+2026-12-18
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
+
+---
 
 ### [Neurosis en Chile: Venta de entradas](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
 

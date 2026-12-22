@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>19 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>26 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (26)
+
+### [Medicamentos falsificados para diabetes y obesidad: un riesgo que puede agravar la enfermedad - El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5)
+
+---
+
+### [Uno de cada cuatro hombres sufrirá una hernia inguinal: así afecta el colágeno y la obesidad - La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p0MEMyLW9WQk1tV2UtXzlOZWZINW5oeDNmXzJ0ZEx5cVZxeEd0dXhPRWJySDNWTjVuRFlLNHhYN0U2Y1lXZ3Nsai1kcUZ0cUpEcnBHRjhOVmdxT2V0dG1SNWZOVGV3R2FXaTVjVUJFQ1B2Q2x6aUNHZUFhN01fX2VaYmd0UVJHaVpjdmtsMFJyRG9maF9WYXZ2dU9qdWtGQ2hkaTg4QzZTbVlzTTNqNUlNd3BqaGhmUThXeTlLVVJ3NFYtQ1FMN2tEMWx2QlpDc0hGdEhYdzYzNktBZWNRT9IB9AFBVV95cUxPVmZJRnNDeUdNRU9TMEhGNUVySjJSb1F3elZiRzl1b1U0TlFJZHdlMF94Q25kT3JQTC15cnBzcVB0eGFrbnJhUDlYX210bk5WTlQzTkxHVm5fOUZsSHZpdVBxemxfay1wUFZZR1NhNDhQWnZ1QUhjZm5CRFo0VVJXc2xpandnMV8zbjVFWkxPY2dKdXh6TFZsRkdQZkF2aEd3aThteWJVZFBzdk1MZUhFcHU3X3JYZHd3Ylh5MkVOSUNVNHhJTFZWY1VOaDUta01xVzR2djh0ai1pVXZfZ3dwdEs5S29weFRHLXZkR3dlSTFZUV80?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p0MEMyLW9WQk1tV2UtXzlOZWZINW5oeDNmXzJ0ZEx5cVZxeEd0dXhPRWJySDNWTjVuRFlLNHhYN0U2Y1lXZ3Nsai1kcUZ0cUpEcnBHRjhOVmdxT2V0dG1SNWZOVGV3R2FXaTVjVUJFQ1B2Q2x6aUNHZUFhN01fX2VaYmd0UVJHaVpjdmtsMFJyRG9maF9WYXZ2dU9qdWtGQ2hkaTg4QzZTbVlzTTNqNUlNd3BqaGhmUThXeTlLVVJ3NFYtQ1FMN2tEMWx2QlpDc0hGdEhYdzYzNktBZWNRT9IB9AFBVV95cUxPVmZJRnNDeUdNRU9TMEhGNUVySjJSb1F3elZiRzl1b1U0TlFJZHdlMF94Q25kT3JQTC15cnBzcVB0eGFrbnJhUDlYX210bk5WTlQzTkxHVm5fOUZsSHZpdVBxemxfay1wUFZZR1NhNDhQWnZ1QUhjZm5CRFo0VVJXc2xpandnMV8zbjVFWkxPY2dKdXh6TFZsRkdQZkF2aEd3aThteWJVZFBzdk1MZUhFcHU3X3JYZHd3Ylh5MkVOSUNVNHhJTFZWY1VOaDUta01xVzR2djh0ai1pVXZfZ3dwdEs5S29weFRHLXZkR3dlSTFZUV80?oc=5)
+
+---
+
+### [FDA aprueba nueva inyección semanal contra la obesidad que combina dos medicamentos - Noticias SIN](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEV6YVhuYnZ0YkJSeGQxUk1raFoxc1BYcDZ6X3VJbTJtYzhvWE1jNDhIQktCREc0LXBfRWpPUVFXbkdWVUFvSDYtWm1RaF9aVlNySGVWY2NYUmtNUnZWbmhkQjlkRFdFUmxtZmg0VkotWmRCTWpoWTRuVExmTEE2YlNMRGFZRl93OGwwQ1lrblhTRHV6cjRaZDNJSTR5ckZfbFBjbzduMGEtaXlMX2FVTW1R0gG6AUFVX3lxTFBUaDF6djVpMDEyS1FkVjhRUHgwS284YzRWZWJNZG9fOVJpOEVkUFpLWEhSSFFtb3NBOUtWUnk3czhiU2xWS3VlMFBlMmMzTWlhTW5GbUN3RkI1N25MaWgyZ3pWSFVjNkIwaFEyRVhsd0ZQbWRnSEZDbkVvelVhdU9zMnpzMWlUNldTa2N4dTJNalM1X2RqNEtZeUJDcW5zLVBwTE5WbVpyZHMycjZkdjFKMG53ZUdsZ1RFQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEV6YVhuYnZ0YkJSeGQxUk1raFoxc1BYcDZ6X3VJbTJtYzhvWE1jNDhIQktCREc0LXBfRWpPUVFXbkdWVUFvSDYtWm1RaF9aVlNySGVWY2NYUmtNUnZWbmhkQjlkRFdFUmxtZmg0VkotWmRCTWpoWTRuVExmTEE2YlNMRGFZRl93OGwwQ1lrblhTRHV6cjRaZDNJSTR5ckZfbFBjbzduMGEtaXlMX2FVTW1R0gG6AUFVX3lxTFBUaDF6djVpMDEyS1FkVjhRUHgwS284YzRWZWJNZG9fOVJpOEVkUFpLWEhSSFFtb3NBOUtWUnk3czhiU2xWS3VlMFBlMmMzTWlhTW5GbUN3RkI1N25MaWgyZ3pWSFVjNkIwaFEyRVhsd0ZQbWRnSEZDbkVvelVhdU9zMnpzMWlUNldTa2N4dTJNalM1X2RqNEtZeUJDcW5zLVBwTE5WbVpyZHMycjZkdjFKMG53ZUdsZ1RFQQ?oc=5)
+
+---
+
+### [La FDA aprobó Glemway para la obesidad: qué mostró el ensayo de 68 semanas - El Argentino Diario](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHhJTTlyUW5nTkhMdUJ3YTJZajdBSWhxZnVpRHEyNlE3UDZ0aEZQTTdQdWtWaVQtQ0ExN1c4SWdwTWtXMlA2YktHR0tCWmVLT2YzRTZ3YVBPdFlJbzlna3BEMGpYNXB2a1ZhRW45NTJaeGhBQTItT2Z3dVVQTFVfU2x0eUtkeTRvdFpZSG9WZ0VyLVl2THgzWjg3UGpyWDBBbkktZmthY1VWcDd0cWMxZlUtS0hZN2RzbjBBVkdwbmhDSzNLZHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [El Argentino Diario](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHhJTTlyUW5nTkhMdUJ3YTJZajdBSWhxZnVpRHEyNlE3UDZ0aEZQTTdQdWtWaVQtQ0ExN1c4SWdwTWtXMlA2YktHR0tCWmVLT2YzRTZ3YVBPdFlJbzlna3BEMGpYNXB2a1ZhRW45NTJaeGhBQTItT2Z3dVVQTFVfU2x0eUtkeTRvdFpZSG9WZ0VyLVl2THgzWjg3UGpyWDBBbkktZmthY1VWcDd0cWMxZlUtS0hZN2RzbjBBVkdwbmhDSzNLZHc?oc=5)
+
+---
 
 ### [El nuevo medicamento semanal contra la obesidad que promete bajar hasta un 22,7% del peso - El Liberal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5)
 
@@ -42,6 +82,36 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <span class="news-basis">Relación: “obesidad” → indicación original</span>
 
 Fuente: [El Liberal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWtGS0drM0x1cW81YkNidllBS21LZDdzNzdIMkxRbVYxSzVCWk0tV29yUW13S1dGb0xkSmR3cGwyVlBMVXAxMXhhVGZXeUZSc0sxU0VwSjlYNDBFcklGdTdfaXVsNGNVZnp5SGdVUzN0a0FIQzZZSGtYelMtbV92UEpEUGIyWExROVJTODNhZzhSTElJVHRVTktkWTN1b2Z2T0FYa1RHMVRzd2YxM2dIbGtvWkRQZHFxYVlqZ2pyRWhCNGY2SGFHTW9mdTNYN1hISXEzUUtDWk4ydjdMTnNqcUNBN1XSAe4BQVVfeXFMUE52a3ZGSnJFeTY2S090RzFydFJhVEJpTXpQQk9UcFhFRnZraFRxMWdRQ05sY3RQak5GYTlzb0VjZTQxUVd1NWtwclN4bDFLY05LS1VFUDJ4RHFUWWszOXZhek8yYlpYd2NLVEVDMksxSm1lb3JpRGtJR0h4WG5LU0Z2Nmdzbi1yWUhCT0Y5WUVmVnI1Y090amg3UUgyQ2pIeEhFd2w5UVU4QkF6VmRhNmhTdmktX3VwdDEyTVk5bHpiQlp5V3h1cHFxZFJpdDdHeGJfNHFuYl9JdVRQOGRocEdaem5iYnhsNURQbmdUZw?oc=5)
+
+---
+
+### [FDA aprueba nueva inyección semanal para tratar la obesidad](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTVBWUtIQmxYVkh2WkdmZ21sZ2taLTVjQXpsS1F1bndWRFY5Vld6SmgyUWhWNlVxTnhWY0NTNnBPaHZaRVlGWld0bldmcWNrOVRJSG1NellDZXpOWlZLSUZHVGRENUVvdW5rUVZDb000aTkxamRzUEFnajBLVFhuS1huLXhTd2tCai1NVjJxR0tESkt1Y2JTb0g4dUl6RWM2X0HSAZYBQVVfeXFMTWM1N1FKYloyVkdTVE5SZTFOLWh2SVZXd3BfakdsX0VZQTdJcll4eTlValR6di1LM1l3aUFfcWVWTE9XdjZzSlF3NzRwWWlvT01UUjlYS1NPS2VTVDc5QnE2V2hnYmJOQ0w0SW5nbE5vYzlnd0dnNnFMb0ZEdE4zVlJJRHc1aHY0NllkVVlVOUs5dTdUc0dn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTVBWUtIQmxYVkh2WkdmZ21sZ2taLTVjQXpsS1F1bndWRFY5Vld6SmgyUWhWNlVxTnhWY0NTNnBPaHZaRVlGWld0bldmcWNrOVRJSG1NellDZXpOWlZLSUZHVGRENUVvdW5rUVZDb000aTkxamRzUEFnajBLVFhuS1huLXhTd2tCai1NVjJxR0tESkt1Y2JTb0g4dUl6RWM2X0HSAZYBQVVfeXFMTWM1N1FKYloyVkdTVE5SZTFOLWh2SVZXd3BfakdsX0VZQTdJcll4eTlValR6di1LM1l3aUFfcWVWTE9XdjZzSlF3NzRwWWlvT01UUjlYS1NPS2VTVDc5QnE2V2hnYmJOQ0w0SW5nbE5vYzlnd0dnNnFMb0ZEdE4zVlJJRHc1aHY0NllkVVlVOUs5dTdUc0dn?oc=5)
+
+---
+
+### [La FDA avala nueva inyección contra la obesidad con doble acción sobre el apetito - La Tribuna (México)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQnM3QlVnNDEwU2s0OHpWQVFQbVd0U3N6ODE5VWQ2MmM5Z2ZrYjYzNzM5VU9pMXJtZldMb0V1Z0gzTnEtc2FXcHkzaDZ5em5sc1d3WDhyX2NLVlRoWXBSbTMzTHdPc2M3azF3VTdzV1QtTWlxQ2IzTm9BMFkxc1Qya3M4ekRZM3BBQnNxYmdONTE0QTFody1XR2lVV3BVQVQyMVJTYnNMeWdBWEFseFVrbWpFcEV0RmxaR29QS09lNFpDdF9OQjhzeWJhREtldHpTZWVQNlNjSHNXMHp5?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [La Tribuna (México)](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQnM3QlVnNDEwU2s0OHpWQVFQbVd0U3N6ODE5VWQ2MmM5Z2ZrYjYzNzM5VU9pMXJtZldMb0V1Z0gzTnEtc2FXcHkzaDZ5em5sc1d3WDhyX2NLVlRoWXBSbTMzTHdPc2M3azF3VTdzV1QtTWlxQ2IzTm9BMFkxc1Qya3M4ekRZM3BBQnNxYmdONTE0QTFody1XR2lVV3BVQVQyMVJTYnNMeWdBWEFseFVrbWpFcEV0RmxaR29QS09lNFpDdF9OQjhzeWJhREtldHpTZWVQNlNjSHNXMHp5?oc=5)
+
+---
+
+### [FDA aprueba Glemway: adultos con obesidad pierden hasta 22.7% de peso en 68 semanas - Columna Digital](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGVrTEd5S1pranE4R2N0SjB0dDJLSGhCR2kxVmxQelVIRXBGd0VKNmFKZzJYMFdOaTRlSnlmODFOVnJuZmlHTG1pTlhNSHptb3NBSElmbXVBaWVuMFAyVzF4Qno4YThsRXAycXdMN0dnd0g3dGZUOGZyTTU1eEx6OXBXTXQxMjUxTmhZYW1ERUJkbzNueTJKNw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Columna Digital](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGVrTEd5S1pranE4R2N0SjB0dDJLSGhCR2kxVmxQelVIRXBGd0VKNmFKZzJYMFdOaTRlSnlmODFOVnJuZmlHTG1pTlhNSHptb3NBSElmbXVBaWVuMFAyVzF4Qno4YThsRXAycXdMN0dnd0g3dGZUOGZyTTU1eEx6OXBXTXQxMjUxTmhZYW1ERUJkbzNueTJKNw?oc=5)
 
 ---
 

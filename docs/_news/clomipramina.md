@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramina. 8 indicaciones predichas."
 permalink: /news/clomipramina/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Clomipramina
@@ -41,6 +41,26 @@ Esta página combina las indicaciones predichas por IA para Clomipramina con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Daniella Karagach cuenta cómo el baile la ayudó tras el TDAH](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [AhoraMismo.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
+
+---
+
+### [Navidad, compromisos y agotamiento mental: 5 claves para sobrellevar diciembre si tienes TDAH - El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
+
+2026-12-19 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
+
+---
 
 ### [Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
 
@@ -102,6 +122,16 @@ Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlZWNFAybV
 
 ---
 
+### [TDAH y TEA en adultos: por qué las instituciones educativas dificultan el estudio - Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNtUHZWcFdXSHJlY0NQUGdqUHJuQzAxM3hSUjF0a0VPT2pZSzdZY0JuWTVKZE9iQU5zUzAwam12Tkgyd2IyaGN3RTdTX0dLLThXSkFvRlJJVGpkTTlhWERDOXR0aldLRFdpa3U0MktkVzFJRjlMNG5lR3ZYbGdBQVd0MTI3amRmbHpOczdFdHNHU0x3R0dZM2VCblRtU1kzb3JGWTV5T1hpWVY3UERBNld3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNtUHZWcFdXSHJlY0NQUGdqUHJuQzAxM3hSUjF0a0VPT2pZSzdZY0JuWTVKZE9iQU5zUzAwam12Tkgyd2IyaGN3RTdTX0dLLThXSkFvRlJJVGpkTTlhWERDOXR0aldLRFdpa3U0MktkVzFJRjlMNG5lR3ZYbGdBQVd0MTI3amRmbHpOczdFdHNHU0x3R0dZM2VCblRtU1kzb3JGWTV5T1hpWVY3UERBNld3?oc=5)
+
+---
+
 ### [DRELP desarrolla la estrategias para atender a escolares con TDAH Y TEA - AP Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG5aMldJTEFHb1dUb3V4TlZ2Ql9tem9KT3djNkRBaHV1eGFWcVlkZndQQTlEMEo1ZGtESExsNF9kejViZmZZLVEzMFc5RGkwU2JqeU5SMnk0Z1BYRld4eXdlTnlGRW84czZfdlE2cDhiSXR0bkdLQjlqeE9QQWFwNVFRcVdzU0trR253Q3RncWl5SnhRWktQbUpsZHBLQ3FabVAta3BCWS0?oc=5)
 
 2026-12-18 <span class="news-indication-tag">TDAH</span>
@@ -109,6 +139,26 @@ Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlZWNFAybV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [AP Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG5aMldJTEFHb1dUb3V4TlZ2Ql9tem9KT3djNkRBaHV1eGFWcVlkZndQQTlEMEo1ZGtESExsNF9kejViZmZZLVEzMFc5RGkwU2JqeU5SMnk0Z1BYRld4eXdlTnlGRW84czZfdlE2cDhiSXR0bkdLQjlqeE9QQWFwNVFRcVdzU0trR253Q3RncWl5SnhRWktQbUpsZHBLQ3FabVAta3BCWS0?oc=5)
+
+---
+
+### [Escolares con autismo y TDAH: DRELP anuncia capacitación para 500 educadores - Diario Expreso](https://news.google.com/rss/articles/CBMipAJBVV95cUxOdG8xLTRHZVloX25KZ0tKM19kd1FGYzlmQUI1aHAtQlU4azR0UkQ0N2Zta2FXdGpOMUc4VlE2TmFteTBMYm9KdXZ1Ym03QzRzMzlHOXNBTWl1NTJRZXVQS0k3WkQ3c3lOQjhkTmFMWk5ENzk2aTRPa1JzZU5aSkNpSVJuaURROGhFZ0N2bl9rS21LY3JBTWw2M3pGWXU2XzFlOUpRbGFsbjVaRUtjczU0UVdxSnM4WmZ5cG0xR2Q0cjk3V3F2SXJMeUR3YVI2czlZR3d5TEJidHEyaHkxLXM5WGJYZWNLMDJyRHlFVFdCZW1yUFhYQ01NY0VkNXNjSmF5NzBsd2o4MjBuWUJNaERxc2Y0X0czUGtIbmQyM3Q2dGhraU5N?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Diario Expreso](https://news.google.com/rss/articles/CBMipAJBVV95cUxOdG8xLTRHZVloX25KZ0tKM19kd1FGYzlmQUI1aHAtQlU4azR0UkQ0N2Zta2FXdGpOMUc4VlE2TmFteTBMYm9KdXZ1Ym03QzRzMzlHOXNBTWl1NTJRZXVQS0k3WkQ3c3lOQjhkTmFMWk5ENzk2aTRPa1JzZU5aSkNpSVJuaURROGhFZ0N2bl9rS21LY3JBTWw2M3pGWXU2XzFlOUpRbGFsbjVaRUtjczU0UVdxSnM4WmZ5cG0xR2Q0cjk3V3F2SXJMeUR3YVI2czlZR3d5TEJidHEyaHkxLXM5WGJYZWNLMDJyRHlFVFdCZW1yUFhYQ01NY0VkNXNjSmF5NzBsd2o4MjBuWUJNaERxc2Y0X0czUGtIbmQyM3Q2dGhraU5N?oc=5)
+
+---
+
+### [¿Clomipramina para el TOC en adultos?](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjl2WDdRNjNHbHZhdjlwbnNIRVN2OFJGcndHdWJPNE96TFFPaFZPTTFadm1DYi1YcXdYcEdiNnJtZUM2TXdZOGNMcDNfN2tmanBRejJ4RVFFeUdoM1pBV0dReVREWkVBYUNFMW1iWHd5T3YwcVBQcmdwSUZWTWRIQ0ljRTcxckFxSlYzbkhDZndQa19MVGQ4YmlVU2xyLUlPejc2VDJmdDdzQ3JadGc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Clomipramina</span>
+
+<span class="news-basis">Relación: “clomipramina” → la noticia menciona este medicamento</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjl2WDdRNjNHbHZhdjlwbnNIRVN2OFJGcndHdWJPNE96TFFPaFZPTTFadm1DYi1YcXdYcEdiNnJtZUM2TXdZOGNMcDNfN2tmanBRejJ4RVFFeUdoM1pBV0dReVREWkVBYUNFMW1iWHd5T3YwcVBQcmdwSUZWTWRIQ0ljRTcxckFxSlYzbkhDZndQa19MVGQ4YmlVU2xyLUlPejc2VDJmdDdzQ3JadGc?oc=5)
 
 ---
 
@@ -312,16 +362,6 @@ Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV9
 
 ---
 
-### [TDAH y TEA en adultos: por qué las instituciones educativas dificultan el estudio - Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNtUHZWcFdXSHJlY0NQUGdqUHJuQzAxM3hSUjF0a0VPT2pZSzdZY0JuWTVKZE9iQU5zUzAwam12Tkgyd2IyaGN3RTdTX0dLLThXSkFvRlJJVGpkTTlhWERDOXR0aldLRFdpa3U0MktkVzFJRjlMNG5lR3ZYbGdBQVd0MTI3amRmbHpOczdFdHNHU0x3R0dZM2VCblRtU1kzb3JGWTV5T1hpWVY3UERBNld3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNtUHZWcFdXSHJlY0NQUGdqUHJuQzAxM3hSUjF0a0VPT2pZSzdZY0JuWTVKZE9iQU5zUzAwam12Tkgyd2IyaGN3RTdTX0dLLThXSkFvRlJJVGpkTTlhWERDOXR0aldLRFdpa3U0MktkVzFJRjlMNG5lR3ZYbGdBQVd0MTI3amRmbHpOczdFdHNHU0x3R0dZM2VCblRtU1kzb3JGWTV5T1hpWVY3UERBNld3?oc=5)
-
----
-
 ### [Altas capacidades y TDAH: niños que necesitan aprender de otra manera](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdiakpWQ2Q1ZTBYQzh6a0tScXNzdXFBSzI1Tmtrc0M1UC1JOHJMcWRQVC1acmFjaGlzcHFVTmZnVGF2Mm1DeDl1OFQtdmlRZEdLdjFiZmxRaF96aDBYUEpmTjJ1T1pWV2lrdndwMUdaQVh4cEJ3Y21YWk5Cc2tlMVpYT2JBQ0VUQXp4cVY0dEx4cTY2eGdHN3M?oc=5)
 
 2026-12-12 <span class="news-indication-tag">TDAH</span>
@@ -499,46 +539,6 @@ Fuente: [Los Andes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalJqUDV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [diarioeloriental.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElWOS1EaExLQmttLUpvbWhRc19oUEY2Sk9Hem5sS1lWbEdHOURQRUxORk9ScTlYQTdGbFVncnNGZDZEM1lRamxSWWkwUDlZeWdHc0ZseVhGQUF3R1o4MDd4UGRLdFNqSmFDb0pnSEktYUpqTXpmQkZ3ZFNYajVrQzFna0wzTm5GRU9uSEVRWlRRbF92R2NSOWIxa2Y2ODM2VmQ2Q25ITQ?oc=5)
-
----
-
-### [Muskizko 3 Miliak visibilizará el TDAH en su segunda edición](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa285ZlhTSS1iRU9vMFREWnQ3VjZxZEt2Z3ExR1dXTkdjWHFVeHhEZVQwUm5lWHcxVnR1RHhobGNCSy1ObHJFU09xTUVOaVNYRE9tWWZsejRySzV1UVItMGZuVnNUMUFTREVtSjlvcXNmV2dkRmZqSG9XV2Zmdm8yNGQzSFU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [tele7.tv](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa285ZlhTSS1iRU9vMFREWnQ3VjZxZEt2Z3ExR1dXTkdjWHFVeHhEZVQwUm5lWHcxVnR1RHhobGNCSy1ObHJFU09xTUVOaVNYRE9tWWZsejRySzV1UVItMGZuVnNUMUFTREVtSjlvcXNmV2dkRmZqSG9XV2Zmdm8yNGQzSFU?oc=5)
-
----
-
-### [La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVJaV0NTejdpMGZ5S1doV2pQOE9Qd2h2dllrRGdLZFhaWGp1c2hsNDdSMWxyaGtKVTV2eDBvOENWeXRHQ2FHZndWVWhMQ2pSVVdoOE1uU1ZkeTZER1d5YXBBaG9yWXN5Y3UtNTktSUNZT3ZucVVwcjE4VWp2Z3BZVHN4ck9OMENlZmw1OGRPc0FnN0NKZHY1VGh1ckMwWmY4alBGR1Z2TmwyeHJQV0VCVnhhRUM1Y3V5eWlPOHJqTEs1UER1dmowNFFhelJGcDl2VkcwRnZCSVJIbkpFM2phVmhB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVJaV0NTejdpMGZ5S1doV2pQOE9Qd2h2dllrRGdLZFhaWGp1c2hsNDdSMWxyaGtKVTV2eDBvOENWeXRHQ2FHZndWVWhMQ2pSVVdoOE1uU1ZkeTZER1d5YXBBaG9yWXN5Y3UtNTktSUNZT3ZucVVwcjE4VWp2Z3BZVHN4ck9OMENlZmw1OGRPc0FnN0NKZHY1VGh1ckMwWmY4alBGR1Z2TmwyeHJQV0VCVnhhRUM1Y3V5eWlPOHJqTEs1UER1dmowNFFhelJGcDl2VkcwRnZCSVJIbkpFM2phVmhB?oc=5)
-
----
-
-### [Los futuros parques inundables de Valencia integrarán espacios terapéuticos para niños con TDAH, una apuesta por la inclusión nacida de la tragedia de la DANA - València Extra](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [València Extra](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5)
-
----
-
-### [Desayunos solidarios para apoyar a la Asociación TDAH - Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5)
 
 ---
 

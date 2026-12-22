@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre infarto cerebral (stroke disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infarto cerebral (stroke disorder). 9 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre infarto cerebral (stroke disorder). 10 noticias, 2 medicamentos relacionados."
 permalink: /news/stroke-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre infarto cerebral (stroke disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre infarto cerebral (stroke disorder)?">
-<strong>infarto cerebral (stroke disorder)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
+<strong>infarto cerebral (stroke disorder)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne las últimas noticias de salud sobre «infarto cerebral» y 
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
 
 ### [Hijo de “El Charro” Lomelí sufrió un infarto cerebral; está hospitalizado y requiere de apoyo - La Silla Rota](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5)
 
 2026-12-17
 
 Fuente: [La Silla Rota](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5)
+
+---
+
+### [​El príncipe de Japón Masahito de Hitachi, hospitalizado por un infarto cerebral - Diario Estrategia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1NLenNFVU5rUzdqQ0hIQllJM3VfTHlWNVJITnBBb0xHcldIVXlfbFpXa0YtWlUybERGUkRGQjJpTWUzRkRyWUVQSkNHUEhXRkR5NjhEVkNhUXlsNVowaWd0XzF4S0tIOWtQa25aWG9SUE1mOHhWZEV0ckl4M3cweFRhU1lKMGVLb1NWY3pfWVpBUUwxOElEZ3RaWTZfRXd5ZmJlTDJvUTRjejBTakhHc2paZVpKczAyYWttb082OEc?oc=5)
+
+2026-12-14
+
+Fuente: [Diario Estrategia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1NLenNFVU5rUzdqQ0hIQllJM3VfTHlWNVJITnBBb0xHcldIVXlfbFpXa0YtWlUybERGUkRGQjJpTWUzRkRyWUVQSkNHUEhXRkR5NjhEVkNhUXlsNVowaWd0XzF4S0tIOWtQa25aWG9SUE1mOHhWZEV0ckl4M3cweFRhU1lKMGVLb1NWY3pfWVpBUUwxOElEZ3RaWTZfRXd5ZmJlTDJvUTRjejBTakhHc2paZVpKczAyYWttb082OEc?oc=5)
 
 ---
 
