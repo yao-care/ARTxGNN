@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Cilastatín con las 
 
 ## Noticias relacionadas (50)
 
+### [Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
+
+---
+
 ### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Bronquitis</span>
@@ -530,16 +540,6 @@ Fuente: [Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBV
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5)
-
----
-
-### [Salud advierte sobre presencia de salmonela en pollo empanizado - Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
 
 ---
 

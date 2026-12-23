@@ -283,12 +283,17 @@
     {
       "url": "/news/budesonide/",
       "title": "Noticias sobre Budesonide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
       "count": 3
+    },
+    {
+      "url": "/news/polyp-of-vocal-cord/",
+      "title": "Noticias sobre pólipo en las cuerdas vocales (polyp of vocal cord)",
+      "count": 1
     }
   ],
   "/drugs/bupropión/": [
@@ -462,6 +467,11 @@
       "count": 39
     },
     {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 4
+    },
+    {
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 4
@@ -469,11 +479,6 @@
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
-    },
-    {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
       "count": 3
     },
     {
@@ -1231,7 +1236,7 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/salmonellosis/",
@@ -1241,7 +1246,7 @@
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/chronic-rhinosinusitis/",

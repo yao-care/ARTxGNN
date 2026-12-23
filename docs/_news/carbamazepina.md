@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 
 ## Noticias relacionadas (50)
 
+### [Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata - El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
+
+---
+
 ### [Suecia registra la menor mortalidad por cáncer de pulmón de la UE, pero su éxito esconde una paradoja - Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -524,16 +534,6 @@ Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3c1E2akJ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMWZZbFM1RGF3ckxqeDE1ckxPVFJHeFZGTTZiNVRleUhjUUoyVU8yWFNCYktnRk1HWVlFdWp6Z0tDSnViNTBIVkFwWGdCekREX2NZelZpRHJwaVBUWnoxXzY3a29OSkY4djhRU1RMdWhmRllUVXdadDd1eEQ0VFJKYUJlRTNPRW1KbjhvU2hRZ0ZlNFBUQVlCVVBxd0lOUmJlRzhybtIBqgFBVV95cUxQZi1MbnVpRXlmVWYzMHBNWVJEQnc3RHd6eU5sYWtEcTlBZkF2d0d3TWRJOHpEZ2lZcXdvV0ZQdExraDItZGxVeXkzV3UyWmtOYnFyWGtrUjZSNUtjRTlfcjM5TTZoa0VsWE5JUHYyajFSVlBLU0drMVd6LXVCaUoyOFBib2oxcHoyZVN2U1hCdldma3FFODFMYzhMMUttMS02Rzlqai0zbnRVZw?oc=5)
-
----
-
-### [GSK y la Agencia I+D+i cofinanciarán con U$S 1 millón investigaciones en hepatología y oncología en la Argentina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlhMRG5NaUlpMWVlQlctaGNqMEE3dTN2dF9NQkF2WkljQ3JEQU5vM2ZsOXE1RmlhbDdOaHFia2VXZEtEeXExVjhPTVNaSkRZcVlSczlnUnFHdmdKZXV5R09tZ3dCYW5GNmVVQ0NXclJpVDQ1aHdLQWE5MXMzMVQ1Z1FPMzFRVmU0MldadUNYaWIwUmFMV0RGb0tEZEJsSGhvTmRaaVUtZVMyN0VKTW1pTjBWN1BVU0xTcUN2aVVmcnZkanZRMkwzajdjQzRKb29PYVFz?oc=5)
-
-2026-12-17 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [CureCompass](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlhMRG5NaUlpMWVlQlctaGNqMEE3dTN2dF9NQkF2WkljQ3JEQU5vM2ZsOXE1RmlhbDdOaHFia2VXZEtEeXExVjhPTVNaSkRZcVlSczlnUnFHdmdKZXV5R09tZ3dCYW5GNmVVQ0NXclJpVDQ1aHdLQWE5MXMzMVQ1Z1FPMzFRVmU0MldadUNYaWIwUmFMV0RGb0tEZEJsSGhvTmRaaVUtZVMyN0VKTW1pTjBWN1BVU0xTcUN2aVVmcnZkanZRMkwzajdjQzRKb29PYVFz?oc=5)
 
 ---
 

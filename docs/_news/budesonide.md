@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Budesonide?">
-<strong>Budesonide</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Budesonide</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Budesonide con las �
 <li>Eccema atópico (atopic eczema)</li>
 <li>Bronquitis (bronchitis)</li>
 <li>dermatitis, atopic</li>
-<li>polyp of vocal cord</li>
+<li class="indication-matched">polyp of vocal cord<span class="indication-tag">📰 pólipo en las cuerdas vocales</span></li>
 <li>polyp of middle ear</li>
 <li>epulis</li>
 <li>fibroepithelial polyp</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Budesonide con las �
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Mika Nakashima pausa el canto por un pólipo en las cuerdas vocales - Razón y Saber](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEFMRlhwY0RxTkNoRFlvR1BCQ2xMbFcteDFCZkZCY2RLUExXd200WmRxdU5ndlRFQ192d3QtcHFobkg2azZoYUo1Nm9VN0ZSNFpOYjF3SWNsN0o3S2xGcjZZX2pkdF9CaVhuUVplSWhNRnB3TDB5bF9BRVVGMmpmYkkxNlE1T0swM05XUl9tSVc2TldRVnVUN2ViQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pólipo en las cuerdas vocales</span>
+
+<span class="news-basis">Relación: “pólipo en las cuerdas vocales” → indicación predicha «polyp of vocal cord» (L5)</span>
+
+Fuente: [Razón y Saber](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEFMRlhwY0RxTkNoRFlvR1BCQ2xMbFcteDFCZkZCY2RLUExXd200WmRxdU5ndlRFQ192d3QtcHFobkg2azZoYUo1Nm9VN0ZSNFpOYjF3SWNsN0o3S2xGcjZZX2pkdF9CaVhuUVplSWhNRnB3TDB5bF9BRVVGMmpmYkkxNlE1T0swM05XUl9tSVc2TldRVnVUN2ViQQ?oc=5)
+
+---
 
 ### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
 
