@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Zonisamide?">
-<strong>Zonisamide</strong> tiene actualmente <strong>31 noticias</strong> y 9 indicaciones predichas.
+<strong>Zonisamide</strong> tiene actualmente <strong>32 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Zonisamide con las �
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
 
 ### [El Gobierno de Castilla-La Mancha apoya a 'Fibroreal' con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0xrWlg1LUlPaVN4UDAyeWk3bkFfak9SVGRCY2tyUjB6RzBnM0UyOUxoSjdRcnlZeUstNHpqbVp3RVlHQzRFTDNCcVFIdWR5WDVzRFhDUERJVGh4RUl5UUNjUjJNdTBTN2YxYXVaRGt2dXVwbnFOY3l1U25VaFNVZmRPaUlJYnVObV9JQ3A5Xy0xVEFpVnVuOUdQRDFUdDRNLWFHWklkbS1XTW1KVl9iUkJHYmxCN1hpQk5iV2Yyck5PbFhpbFQ1MG5pUFQxSU10ZTA5ZzNyT3JZdlhLdWFiQkJpSXl0MGhDaDAzVkd1TkN6bUZPZE5Bc1RUVDE3WXRrTjdZdjROWUFOck5pUk1j0gGUAkFVX3lxTE84ZW04YzlzN3docU1kbVRialprQTRCbUstLUp0N0VTMm5jVHNnSERKSVhQUnpIak1qUzlFOXFzdUNhdE42ZzRyOEpzNWt3OTNJQVZIV0xXaldlcFBUR0VKREZtbTFrR2VXVTlVa0p4V3g1WVpWd19xUVNteFIxTTNQdEsyWVJ1OVY4NFNSbGItYmdiNllJNlAtUEJ6ZHVOY1A1NUxBUHVST0wxRzh2SFk3MTFRS0JxRmZQbElrZXdFZWxnTFlTcWhBMFJsX0dpVVp1YkJKaUgxZVJBc1JZdUk0T3J4dXZ0eGFxc0JVbS1STFBqRVhVNEZOdEJfTEFxRGhtaDJDTXdjRTBvbjRRSkxENzZFSg?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Zonisamide con las �
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0xrWlg1LUlPaVN4UDAyeWk3bkFfak9SVGRCY2tyUjB6RzBnM0UyOUxoSjdRcnlZeUstNHpqbVp3RVlHQzRFTDNCcVFIdWR5WDVzRFhDUERJVGh4RUl5UUNjUjJNdTBTN2YxYXVaRGt2dXVwbnFOY3l1U25VaFNVZmRPaUlJYnVObV9JQ3A5Xy0xVEFpVnVuOUdQRDFUdDRNLWFHWklkbS1XTW1KVl9iUkJHYmxCN1hpQk5iV2Yyck5PbFhpbFQ1MG5pUFQxSU10ZTA5ZzNyT3JZdlhLdWFiQkJpSXl0MGhDaDAzVkd1TkN6bUZPZE5Bc1RUVDE3WXRrTjdZdjROWUFOck5pUk1j0gGUAkFVX3lxTE84ZW04YzlzN3docU1kbVRialprQTRCbUstLUp0N0VTMm5jVHNnSERKSVhQUnpIak1qUzlFOXFzdUNhdE42ZzRyOEpzNWt3OTNJQVZIV0xXaldlcFBUR0VKREZtbTFrR2VXVTlVa0p4V3g1WVpWd19xUVNteFIxTTNQdEsyWVJ1OVY4NFNSbGItYmdiNllJNlAtUEJ6ZHVOY1A1NUxBUHVST0wxRzh2SFk3MTFRS0JxRmZQbElrZXdFZWxnTFlTcWhBMFJsX0dpVVp1YkJKaUgxZVJBc1JZdUk0T3J4dXZ0eGFxc0JVbS1STFBqRVhVNEZOdEJfTEFxRGhtaDJDTXdjRTBvbjRRSkxENzZFSg?oc=5)
+
+---
+
+### [Piura: conjuntivitis aumenta por calor y polvo, advierte oftalmólogo - Noticias Piura 3.0](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjuntivitis (conjunctivitis)» (L5)</span>
+
+Fuente: [Noticias Piura 3.0](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5)
 
 ---
 

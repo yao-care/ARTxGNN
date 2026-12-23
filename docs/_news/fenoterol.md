@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fenoterol. 8 indicaciones predichas."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fenoterol?">
-<strong>Fenoterol</strong> tiene actualmente <strong>8 noticias</strong> y 8 indicaciones predichas.
+<strong>Fenoterol</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Fenoterol con las ú
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Evoplay renueva el clásico formato de frutas con su nueva tragamonedas Fruit Fusion: Three Pots](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0h1b3d6ajZPb1dKY0lOSGRBOFVqVHFOUmtEZlJCbmdpMFhobF9ycS1MTFVpcjIwRUxwNEpJUUpJeno0dmtTRTRWemU4MERXa2pUN1J4cmVlaFpSUnc1S1duYi1jajVaRVBRRjUxa2lOYzBGa2swMmJHTEZzZ3BBT1pIUF85RWJucnYySXkxUHltaFRJUGxuX0QzV0RRY1I5R3c2OTVLWmpROG9pdllid3BzUWVQRjE1Nlg1UGdvYm5KaEVSRUdPb2lqRlJOczY3X3J5b3QzWDJBYVIwNGdTRVpYeDVnVGI4eWYxbDk1d0M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Yogonet](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0h1b3d6ajZPb1dKY0lOSGRBOFVqVHFOUmtEZlJCbmdpMFhobF9ycS1MTFVpcjIwRUxwNEpJUUpJeno0dmtTRTRWemU4MERXa2pUN1J4cmVlaFpSUnc1S1duYi1jajVaRVBRRjUxa2lOYzBGa2swMmJHTEZzZ3BBT1pIUF85RWJucnYySXkxUHltaFRJUGxuX0QzV0RRY1I5R3c2OTVLWmpROG9pdllid3BzUWVQRjE1Nlg1UGdvYm5KaEVSRUdPb2lqRlJOczY3X3J5b3QzWDJBYVIwNGdTRVpYeDVnVGI4eWYxbDk1d0M?oc=5)
+
+---
+
+### [La tradición navideña del Rastre de Pots vuelve a sonar en El Puig de Santa Maria el 5 de enero para guiar a los Reyes Magos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEtLbHM3el9qY1ZQRWM4V29QSmt1UHNzU1JDZnp2MzFHRi03Nlc4dDd4QlpXeGd0SmdDa080QjdoMWRnclF0UVlnalNFNGhxYld0ckh2TWVkVkJsWkp0RDc2LXYzTHAwTnZWMUZjSTdaZ2gzUkNEUUxyWDBmWXcwcGdabHZNRXdZcWtnVFhfVWx5VmZyQ2lzR0NJNjNLSkRZYUQ5ZkhzMlZsbGktalRnNDlBdWdrYkhrNy1QbHN3VlVsRGZLSWZTaFRkYkRPbHU4TlNuX1BhTGNLM2NRVlQwZVJTSGFka09nYVhlWA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [ComarcalCV](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEtLbHM3el9qY1ZQRWM4V29QSmt1UHNzU1JDZnp2MzFHRi03Nlc4dDd4QlpXeGd0SmdDa080QjdoMWRnclF0UVlnalNFNGhxYld0ckh2TWVkVkJsWkp0RDc2LXYzTHAwTnZWMUZjSTdaZ2gzUkNEUUxyWDBmWXcwcGdabHZNRXdZcWtnVFhfVWx5VmZyQ2lzR0NJNjNLSkRZYUQ5ZkhzMlZsbGktalRnNDlBdWdrYkhrNy1QbHN3VlVsRGZLSWZTaFRkYkRPbHU4TlNuX1BhTGNLM2NRVlQwZVJTSGFka09nYVhlWA?oc=5)
+
+---
 
 ### [El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatín. 9 indicaciones predichas."
 permalink: /news/cilastatín/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Cilastatín
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatín?">
-<strong>Cilastatín</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatín</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Cilastatín con las 
 <p><a href="{{ '/drugs/cilastatín/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «bronchitis» (L5)</span>
+
+Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
 
 ### [Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
 

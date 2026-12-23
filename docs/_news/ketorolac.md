@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketorolac. 3 indicaciones predichas."
 permalink: /news/ketorolac/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Ketorolac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketorolac?">
-<strong>Ketorolac</strong> tiene actualmente <strong>22 noticias</strong> y 3 indicaciones predichas.
+<strong>Ketorolac</strong> tiene actualmente <strong>23 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Piura: conjuntivitis aumenta por calor y polvo, advierte oftalmólogo - Noticias Piura 3.0](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación original</span>
+
+Fuente: [Noticias Piura 3.0](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5)
+
+---
 
 ### [México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5)
 

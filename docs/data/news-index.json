@@ -1,7 +1,1547 @@
 {
-  "generated": "2026-12-23T00:23:05.118990+00:00",
-  "count": 1074,
+  "generated": "2026-12-23T07:05:39.173892+00:00",
+  "count": 1100,
   "news": [
+    {
+      "id": "00a362000c52",
+      "title": "Taiwán duda de que posible plan de México para declarar chips cumpla las normas de EE.UU.",
+      "published": "2026-12-23T03:45:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclh2TWJ1TW1RYUpwclpPVVdzRjN5RHdOVzlHcGZXX2JmWGNyeVZOUUI0c0hyQWRkNE41Vm1tUmNpT2hEYjc4ejREWWJiSW9xaGF1eDlycWtBSUxtV1pYMmt3TWdKUXMzZEs4S2hERlFyV0duNTI3aFpqNGQ2c1FMUTBpOHBZdk1HdHZKN1NfZWRCMGJWem9TZlByaGNybmd1RC1fdnFuY1dPMG1XcFFLbkNFQTc0U3NIRXBGVFZLOF9waW1hcHlJV0VWdnRORGg3WWh4SzhHONIB8gFBVV95cUxQSUFuVzhVQ1NRR2pTcTNtWjRFT1pTZlpSaC1TVTBBZU9tQ3gwbm9pNzJjOWo4RkpRLUxZR0JnUDhza1dzTFNxZWgwY0F1dktreF9lQ2dCVW1rX0htbDVOYWlBRUxaYjFGOGFaWmxQdWRpWkJZampuY0JPOENHZlE5ajV1QkRtTmh4RDdLRmJ6TGFWaWdyZldlZGxBMHhUalFGODVMR0o3OXBWSl9iUUlDZEJJOG0ySXJmcE93eUxJV2l0NkZmRU5VU1h0S3V0R0owSDhVZ1FTRDBveW1qTC1iYm9iUEpidURaM1NhVmtCUlFMZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa0bf793d75e",
+      "title": "Hipertensión pulmonar: las proteínas que avisan del riesgo",
+      "published": "2026-12-23T02:43:29+00:00",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "Hipertensión pulmonar",
+          "related_drugs": [
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglicerina",
+              "name": "Nitroglicerina",
+              "url": "/drugs/nitroglicerina/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02fc6d002543",
+      "title": "Ravier defendió el plan económico de Milei y cuestionó el gradualismo de Macri: “Este Gobierno no esperó nada”",
+      "published": "2026-12-23T02:13:00+00:00",
+      "sources": [
+        {
+          "name": "TN",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTByX2p4aUcwdC14amRKVFVISUZ6OE5KWThrRkd2MDZNcGVnbXdBTEN3V0QxdUxDckZIUG5FMGR5NWJfLVl0ZHlBcFQ2djBXUXBFYXVCcmt5dGhPTmQyaU9FcU9yOHZ2anc2X3FGU2JLQTRlLTZCT0ZPRklURXdfQ3ZNODk4SnZ5enBMZDUyZ2dnaFQ2Q0pkUVZxMGlFajFPcW1OSm9xTl8xczdfOEVMUXpsUTVtM3FjaFBaRDlUcW5ncGZ3akVnczQxN3JTa0NPdmF1V3JJbnFzTUxBWGRN0gHzAUFVX3lxTE5wbEtuRTN6Tkd6TFdnRkYxM2tkeXM0WG9VRWVzUVNMbndXemNSYndtZEdidGtzd3BfZXFhTkJ6X2VneVlRRDF2ZzFDS0NOQnRremJoOVljTWRSVE1TcC16M1QySEdrYVJPcXRGUEZmY1k1cnlYN0tuOGFRMENtZjV3TmczQS02d095RXZKbW5UR19JX3lCblhyd2hMT09YeVdMZllnRWxQalA5dE9Qb0M2YWdiY2thNEJDRkNzYk02c09IUV91NGl2WFl0YkFZS0phdVlyWDc3ck9hN254NW4xNEcyTUpaN3EwOC1oRU1hNEJ3QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4ceab84f41d",
+      "title": "Milei defendió el plan en Cadena Nacional y prometió un 2027 de crecimiento sin crisis - Diario El Sol Mendoza",
+      "published": "2026-12-23T00:01:00+00:00",
+      "sources": [
+        {
+          "name": "Diario El Sol Mendoza",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHJUM3dyOVRQRzBJWXZVeHZCQWZZR09hYWJHMVhNN0VKeUlmVFZnRHVmX2RSQVJzdW9nX0gwekpldWszRThDQWNiTUFreXAzNTYxbHNFWkJ0cS12c2ttalZDSFRyWlItbGZEbkl5aEg5YWZHMFcwbkUxc3BpSC1xdjhKMzNHVWJMcmFjUUY3LTZIemxObUNBMUkxcnh4S0h3bWhNcS1yRDNUQ05wTTJNQWNoMXJiSl9MT0lBZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc80c195dd25",
+      "title": "Electromovilidad: el plan de CABA para impulsar el uso de autos eléctricos mediante créditos e incentivos fiscales",
+      "published": "2026-12-22T23:56:00+00:00",
+      "sources": [
+        {
+          "name": "Ambito",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXIzd1d3cGNiNnZndUM0c0tyU2l5UVFIYWt6WTBfS0lJeFprTGFyZjVua0xMTW1fcXpXcDdNY09kVUtBaGN0MlAzZUxSc3VRSk9MNlhNalhlcnhfYzBkeTdlZW0zRUhfMkVrVHZuWTNIQVBacHFzdzhIRG5ZQ3ZDdUtLWVJPbUxQYncydm1FcjFKSWhaY19CMjIybm80WjRLN3lXMTRDUWQ4OEtjVFNqdnZBVFJBb3QtU0swS1JGM2QyYVnSAcgBQVVfeXFMTnhQQnFMVU9DOGRXYy1aYXpBcjJ1Nkswb3VTanZlemFyLVdRNVMxVXBVMzFvU0VTZllzcnpDT0plLUowSHZEcm1zSWNmaFFlREF1VEJqWC1BX2R0NU11aHI3MGVhOE5JQXNDMkJlUGpDNFRmdmlaUFd3R0Jsa0NjT2VZd205andDa3NvOGtQYWU2SnJhYmF0bDNXWTRXaS1zUkpESTF1R081R0hkUl8yUkR4NExlaVNERGUxWS1DY0tuUkdkQ2FmOUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c2a97715e83",
+      "title": "¿Hay más casos de autismo y TDAH o se detectan mejor? Esto explican especialistas en La Laguna - TV Azteca Laguna",
+      "published": "2026-12-22T22:26:59+00:00",
+      "sources": [
+        {
+          "name": "TV Azteca Laguna",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0x0SWtTdEhXdVg3S2dxMm8wcXFjcWtOUFAzYXdSa1dkME01dTBkeV9xMmJGR0tRSDdIdmhpUHBwZXhIbDZDRkFxVDlmdlluMnZrSGxJSWxPTFZCelRNN1JDN0xoajZDNkRBMmZWX1pzWEpzdTgzZnhKZkh1UkN1RHJ0dDNhdVN3WHI0eW9ZbGxnVE1uY0xPRFBqbGNId2hIWnBrNzU1MnpNU212dW1OaXp3ZmFhd0hLeVJURzZKNUFFT3kyN2FSZlB4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0d8542391f2",
+      "title": "El Gobierno activó su plan B para garantizar el pago de la deuda en 2027 y el riesgo país cerró en 785 puntos - Política y Medios",
+      "published": "2026-12-22T22:02:26+00:00",
+      "sources": [
+        {
+          "name": "Política y Medios",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQkRsRGdIUWpUNlNWMjV0YVoxb21YQm02NktQSTJKVnNxV1B5TThJMEhCVkN6SHNYTlZDVV9PQ3hpZkt5QzZxYnZ5MmhNUkROa2ZJcUZoNGVQSnFSQnRpbzBjTlJYeWRpRlJ1ZW5KM3d0Xzg1OHgwODBHV250ZTZWMlN5a2JVMmpaWmlmZHpMUHdxZ2xVNnVJVTVqbVQ0eWZXTzJmN1pSSHZfdHlxODgweHMtN2pCM19YdGNEd09qdzQ3RnlVZDNocmljdzZnV3RvZXBlbGNkcDljS3MtR3l1RHllT2hzZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70c02ab0570b",
+      "title": "Reitmans (Canada) Limited (RET) elimina los períodos de restricción de su plan de compra automática de acciones",
+      "published": "2026-12-22T22:01:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BVFROOW1jWHprWHRMdVVSMmExelhSN1FOLV93d29nb3hrb3BxRFhwNmRwd05ScUpMSnllSE05VlZPSEVscG8yV0JDTVdibURGOWVkVFVYdzcwRjlVRXZ1NzNZMDJtRjdrdnkwOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7241c9c74e3",
+      "title": "La apuesta de Estudiantes tiene fecha: el impacto en el plan - El Editor Platense",
+      "published": "2026-12-22T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Editor Platense",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaGtQWGg3N2tzdHdTc0VqVFk3NmdLN1BYTWFWakpHTzJXWDJqV2plTUE1MXJORnpuRzM4alA5SmhSRnc2NXBrZHNfcXJ2UTJaM24zWDdIb1BubEhDY19FQkhYTE5zVkVJYXo0OHVab0FOLWFrdFhQd2gtV0dtdVRHU0c3NFpaQWg4YmFsWl9QaVA4NE5pODlrc1pnNVlJUEZsUlRrNGFpV2RZeV81b2ZULThJOW5ubUtMelR1U2x3X2xOM3hpdFY1a1BqUFQxampj0gHWAUFVX3lxTE9OdXNRZTVtVHFiRTRXWU9NT2dBNXhUd0Y4ODkxZFI5OXhrT0FLS2NTTVMzNzdMelBXOWhKcGY2SFFKLXZKTzM4OFkwcmtaTVR3d0tPeV9ta29rWHdNR01DMnc0aHJTTmZsYTNCRUwwbGt3VW5YSzZuQ2RrYXloMkNqc1B4VnVNNFFSckUyUHJFQXNST2JOQTZLenJxLWtFaXFXc2VqVkR5c3p5Q2tMcWxMVW83TmRNMDdSX1BFYWQ1UFN4U1lvd2lmVmJOeThpaVJ4LVZReWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba5c0eee3cbd",
+      "title": "Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro",
+      "published": "2026-12-22T17:27:05+00:00",
+      "sources": [
+        {
+          "name": "Expreso Querétaro",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "Bronquitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "cefazolina",
+              "name": "Cefazolina",
+              "url": "/drugs/cefazolina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "cinchocaine",
+              "name": "Cinchocaine",
+              "url": "/drugs/cinchocaine/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "phenazopyridine",
+              "name": "Phenazopyridine",
+              "url": "/drugs/phenazopyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3dbf7981e5c",
+      "title": "Salud: El Banco Interamericano de Desarrollo financiará el plan de modernización que impulsa la Provincia - LM Cipolletti",
+      "published": "2026-12-22T17:23:00+00:00",
+      "sources": [
+        {
+          "name": "LM Cipolletti",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTFdMR2g4U1M2QU9mOW04WDI4QlZ1WFk2eVhWb3h6aDZPTVppdGtmdjQ1UkF6SkwyRFNCSDJxcFlGT1RwNUE3X3JGMl9TZVphTE9uNU1EV2V1UzZ4TWU0aER5dkUtZDVlU0VHY1BjVW5VclNQN2w1c0JRMzhrcHRLZnhKTzlSZ1BMRWhGQXpTWDdzV0V6bU5LdDdsbUNMQnkzejBjSllPWFI2RkpQQ2ZRMms3Ny0zRjVCd1hyTWtLY25LSDd1a05vLVpfMHRtd1hKQ1FBUUlhU042OTdfcGQ00gHkAUFVX3lxTE9EMDNZVlJZeWhraU44YndxN01yRGFDUEN3akFkeEpNajhpNXNNd1ZYWlRpU2NZWjRnVVdsX2VITXZUSllHaGpBckF5R1V3ZHVxX2lWdUhqRmtZMEZSZUY3cXhkNktfNUktNDJGcU01V0FzZEVwRWlsbGRPV3VlampoQXpYX3Q2d2w4SWxHdDJfel9sczRMOWkwQVNFeGhJQjhPWHFmSGI5UG1yWTB3YmNITGJyaFEwWFo1Y3lvUHBnNWFfbVVRWlVtcDAtaDZHZndEOGx4a280cE1wMjNuOHRZVjZURg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfd1531e7cd7",
+      "title": "CDC releases a measles-response plan, but it's short on specifics - La Nación",
+      "published": "2026-12-22T16:52:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZks2NmF4b3QxUGtSRG8zVE9hYkdmdEJYX3ZfLThZMUZnclhqUEtKUzJCTFhsZ1lNclFscWpKVS1uSGtPSEZYQVhBY1lQdW9OU25DVXZ2S3FWZjFWSVFSTnlkdHdtSUJGRGZXWXQtdk9lS285VmFFM19fdFFTYXRCaGJGYmk4SGdvZUIwdDJoeko1RVN6TUdHcllzN201ampDc3drbTJkems4SW5q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b71626b6c17",
+      "title": "Más horas de clases y foco en Lengua y Matemática: el plan educativo de Córdoba para 2027",
+      "published": "2026-12-22T16:50:39+00:00",
+      "sources": [
+        {
+          "name": "puntoapunto.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2piLTRZV2RvMlAwMVpaZTRfOGlqWTZsSDlFNENrc1NmdUY3bExvSzJ1VFlVeE9CYlhTM2o5TFRyQmVpbWx3T1ZKVjFNQlFTbndrSlEtcVRXdDVFMnYxQjVlZXdsUHJxb0hFeS1YajhuM1Q1cEJzczFraTFHc0NkWUxxOTMwWGFFT1hFZkhjNXdFQUUtWWV3UDhxQjhDeUFRdHBvME5lbDZsS20yeVVic3Z6TU05UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadina",
+              "name": "Amantadina",
+              "url": "/drugs/amantadina/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "piribedil",
+              "name": "Piribedil",
+              "url": "/drugs/piribedil/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7c6a4723c5d",
+      "title": "Piura: conjuntivitis aumenta por calor y polvo, advierte oftalmólogo - Noticias Piura 3.0",
+      "published": "2026-12-22T15:03:06+00:00",
+      "sources": [
+        {
+          "name": "Noticias Piura 3.0",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8b77e66b384",
+      "title": "Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory",
+      "published": "2026-12-22T05:21:51+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2FCbkJqZFc1aVRYOTFKZ2R1SXppZkxkZV8zLUxKaDJaZWdPQ2RuRVFrZnRzVmQxaHBhVGdZU3ZBLXVQLU1QNllMZi1NUjUza0hHcjMzMDRVUGdUS2l6WktaM1NRemdnYnZtZ3FwNXNvaEJxWVg1bEo2UlloWlRiOVNkY1RFb3VxbTlfSzJoSnFVeHdDMGF6TzlhaFhnS09RV2JlWVpLbHpQZGhtTjBnRndDY1dGWU92bFRtc1BFTlM1SkZ3YUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7049ebbce7d",
+      "title": "Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia",
+      "published": "2026-12-22T04:55:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Enfermedad ocular",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bab558af7d8b",
+      "title": "Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica",
+      "published": "2026-12-22T01:20:35+00:00",
+      "sources": [
+        {
+          "name": "La Prensa Gráfica",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "633d4fe3f6e4",
+      "title": "TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México",
+      "published": "2026-12-22T00:25:04+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fca3398cc78",
+      "title": "Santi Millán, 58 años, tras convivir toda su vida con TDAH sin diagnosticar: \"El hecho de saberlo hace que lo gestiones un poco mejor\"",
+      "published": "2026-12-21T19:01:00+00:00",
+      "sources": [
+        {
+          "name": "HOLA",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b074dc0195e5",
+      "title": "Rafa Guerrero, psicólogo: \"Estamos diagnosticando TDAH en cinco minutos a niños que están traumatizados\" - El Confidencial",
+      "published": "2026-12-21T15:54:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f67bfdff576",
+      "title": "Evoplay renueva el clásico formato de frutas con su nueva tragamonedas Fruit Fusion: Three Pots",
+      "published": "2026-12-21T15:32:06+00:00",
+      "sources": [
+        {
+          "name": "Yogonet",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0h1b3d6ajZPb1dKY0lOSGRBOFVqVHFOUmtEZlJCbmdpMFhobF9ycS1MTFVpcjIwRUxwNEpJUUpJeno0dmtTRTRWemU4MERXa2pUN1J4cmVlaFpSUnc1S1duYi1jajVaRVBRRjUxa2lOYzBGa2swMmJHTEZzZ3BBT1pIUF85RWJucnYySXkxUHltaFRJUGxuX0QzV0RRY1I5R3c2OTVLWmpROG9pdllid3BzUWVQRjE1Nlg1UGdvYm5KaEVSRUdPb2lqRlJOczY3X3J5b3QzWDJBYVIwNGdTRVpYeDVnVGI4eWYxbDk1d0M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "mazindol",
+              "name": "Mazindol",
+              "url": "/drugs/mazindol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "940515f61232",
+      "title": "La tradición navideña del Rastre de Pots vuelve a sonar en El Puig de Santa Maria el 5 de enero para guiar a los Reyes Magos",
+      "published": "2026-12-21T14:35:46+00:00",
+      "sources": [
+        {
+          "name": "ComarcalCV",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEtLbHM3el9qY1ZQRWM4V29QSmt1UHNzU1JDZnp2MzFHRi03Nlc4dDd4QlpXeGd0SmdDa080QjdoMWRnclF0UVlnalNFNGhxYld0ckh2TWVkVkJsWkp0RDc2LXYzTHAwTnZWMUZjSTdaZ2gzUkNEUUxyWDBmWXcwcGdabHZNRXdZcWtnVFhfVWx5VmZyQ2lzR0NJNjNLSkRZYUQ5ZkhzMlZsbGktalRnNDlBdWdrYkhrNy1QbHN3VlVsRGZLSWZTaFRkYkRPbHU4TlNuX1BhTGNLM2NRVlQwZVJTSGFka09nYVhlWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "mazindol",
+              "name": "Mazindol",
+              "url": "/drugs/mazindol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ff4944d5605",
+      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
+      "published": "2026-12-21T09:00:52+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnpJRWQ5NWxZZTJOcGx2MDRzYVdvOS1zVDBKVmREYWdTVE12b0hlRHBKRkFXb0pQa0lMRHdXYU9OSU5nOGgtSzFUbGlnX2pXUEJrV21qMDRFWlkxQ3Qtbm5HdUxTb3ZMWDVlVEFmQlN3bjZYRXQwbDVHaHk0OHdUTnJHdGtrWHZrWWdFR09zSkNPTXZMSjQ4dDVIM2tGNFY5NVNGdW1QZWZHOWZTazE4ZS1oZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ae118168eec",
+      "title": "Eduardo Velay, profesor de niños con cáncer: \"Incluso cuando saben que no hay esperanza, quieren venir a clase\"",
+      "published": "2026-12-21T05:00:48+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5cf1c2043f5",
+      "title": "El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias",
+      "published": "2026-12-20T22:24:47+00:00",
+      "sources": [
+        {
+          "name": "Las Provincias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "mazindol",
+              "name": "Mazindol",
+              "url": "/drugs/mazindol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "518af9f35203",
+      "title": "World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'",
+      "published": "2026-12-20T08:45:29+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeDZEd0o1ZHpmQVNKT0N3TlhMaVhtcVBDVlZuaDdOV2dWVVdGRVpzUFB3T2JHUVFmYTd2MXNCWnhlMmRPWWh2ZE1VWFMwLXNWdFdXUXlZYXduYlpNQS03V0g3V2dwaDBLSTJPUklsTGdFdUEwVVBSSFZPYUFIekxzOUtlSXliUDhnTjAzODZnNC1lT0Y2MmZDSXRLelA0dHBRYWdyY3BPS1p5WlYwRUx4MExZMkhtaEFrczVGb01HOWlhN2l5bVZacDFoanhveGdtbEpmNFFYaERGcHBXX29ITkJGak9OVkRLM1FZZjBSTWVtOFhYOTZDakh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51b9ca177625",
+      "title": "Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia",
+      "published": "2026-12-20T04:01:46+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetina",
+              "name": "Atomoxetina",
+              "url": "/drugs/atomoxetina/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "fentanilo",
+              "name": "Fentanilo",
+              "url": "/drugs/fentanilo/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "meperidina",
+              "name": "Meperidina",
+              "url": "/drugs/meperidina/"
+            },
+            {
+              "slug": "metadona",
+              "name": "Metadona",
+              "url": "/drugs/metadona/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "ziprasidona",
+              "name": "Ziprasidona",
+              "url": "/drugs/ziprasidona/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08c25d287efc",
+      "title": "Escasez de medicamentos para la conjuntivitis en las farmacias: las boticas denuncian problemas de suministro - El Español",
+      "published": "2026-12-19T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkNMVThZTDFxT3JXZ3RKLTU5NEhtV05fZnQ0VUdfTUpjLWR5UGgwZEJvWmUxWG8wQkxnYld5MUE1Q2R2TmRyWUVEbHgwSDJ0bE14aEFMdWRYT3ZIQkxaaUwtYXBkTGpYUDMtY25pdFZVWTR1ek9uLTJLdTFtNEtRTDdtNzR0OS00ZTZmSld3LWQ4RXdVUUZXY0lJV20zeUJTVnlHSkc0OU1aZDUwWnFmNm5aU2FVSlg0OF9OX3JpVFhQdmh5MXZfSUpFWUhwOTdYRjNFMXZ6NWh6OERTVTZoSjNNNnRRalZleFpMY3hnSjlOUzk5aWd4alVfcTFOVDTSAYQCQVVfeXFMTURMY0pZMlktS1AtNHFNOTc1c0VWUHA5R2tuNV9TY3BGOGg1M0VVWFZHMnh5b09KdTlzNXpBeWtrLS15TlQxSDFobUNqLVdmTlhSa1hoOXY5SXNkblc1cE40TS1SMVR0dUpOYnhVekNhNEliY2Vvak5Yb3BYNTVEMzVRbmlxcFZuVmQ5djFFeW5MLVFqVy1fWmphMlBaU2FSbXA3YnU0MWlSX0Nfc241TEx3LUxJYnFSdDM1bU1wMEdiLXhIMnc1UjlVbE1PV1Fwb2YzOFYyTlRybXhYd0w0aWg1OUhIemlmVHZtWVlJNWJmNjhoLTJOcF9KcFdKd1VLMHZGb0Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8afbcb7b1028",
+      "title": "\"Se tropieza una y nos caemos todas\": Una enfermedad ocular amenaza con dejar ciegas a varias mujeres de una misma familia",
+      "published": "2026-12-18T22:54:00+00:00",
+      "sources": [
+        {
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Enfermedad ocular",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a601836c6fb",
+      "title": "Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món",
+      "published": "2026-12-18T13:48:44+00:00",
+      "sources": [
+        {
+          "name": "El Món",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "mazindol",
+              "name": "Mazindol",
+              "url": "/drugs/mazindol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "240cab0bf672",
+      "title": "Conjuntivitis por sol daña ojos de indígenas en los Altos",
+      "published": "2026-12-18T00:54:50+00:00",
+      "sources": [
+        {
+          "name": "alertachiapas.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEx6WGVMZnBSSFBRcE44TDBURFUxZmpRVzdISnQ4NTdkTmIzelgxSXJTdWVRWjF2b1FuajBpRXVXUFNqX28wUTRockxTVm9xXzlqSjdYZ2piWGZScXU3VVlfdEpnaDU4WkNiQ2hybk5keWdUZmkzdHliQml3N1BOVXZ5ckdPai13RjRWeklXZG1kVjU0VlFWTjZJVmJZaU9jbFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49bf10a09386",
+      "title": "EOT, la enfermedad que se confunde con una conjuntivitis y puede dejar secuelas irreversibles - El Mundo",
+      "published": "2026-12-17T16:29:07+00:00",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNjV2xmclJXU1ZhclNYajd0Wlp1V0x3TGItQUxGQW03MmNudUxuVzRWUElIMm5kSm1zYlJiTTltVTdnbGpsVFp3bVBMZnF5eEJDOGF2dndBc2FYQm1KcEpoTmpiMXhnVm9hQnF0MDJGSXJyMVEzX0XSAXxBVV95cUxQMjNKdHpkNktUNXNTYjlQQlRieUJaQmVja0xIcDYtaUdEMWQwcHBDd1BSelhTaWQySGFvSDYyUXRfVkNBbnd2d0N5RFpzYk11SGhwaTNmNEZDRmJNemxMclhNZ3B6ZU00aEMwMmo4VDA2X0JRMVZSRktlSWJo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1fa573cf31e",
+      "title": "Kodiak Sciences sube tras el éxito de un fármaco para una enfermedad ocular en fase avanzada; la empresa lanza una oferta de acciones",
+      "published": "2026-12-16T16:29:21+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42UVZHRF8yNmF0cWhjbHJGczJsYmVNZUdjdDNIVXpqcU15WENzcVYwUm1sUWdaY2l5Ul82TVY1V1lKdk5ZMW1rUEdlMVhkWFFjdURFMzltTzMxb2NsX0s4ZHV3OHdlOU9lWlBQdjhHdm9IWFJZdWR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Enfermedad ocular",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d2220a6c9d8a",
       "title": "El Gobierno de Castilla-La Mancha apoya a 'Fibroreal' con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - La Comarca de Puertollano",
@@ -1787,86 +3327,6 @@
               "slug": "levonorgestrel",
               "name": "Levonorgestrel",
               "url": "/drugs/levonorgestrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "51b9ca177625",
-      "title": "Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia",
-      "published": "2026-12-20T04:01:46+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetina",
-              "name": "Atomoxetina",
-              "url": "/drugs/atomoxetina/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "fentanilo",
-              "name": "Fentanilo",
-              "url": "/drugs/fentanilo/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "meperidina",
-              "name": "Meperidina",
-              "url": "/drugs/meperidina/"
-            },
-            {
-              "slug": "metadona",
-              "name": "Metadona",
-              "url": "/drugs/metadona/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "ziprasidona",
-              "name": "Ziprasidona",
-              "url": "/drugs/ziprasidona/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -6284,36 +7744,6 @@
       ]
     },
     {
-      "id": "f5cf1c2043f5",
-      "title": "El Rastre de Pots y la cabalgata completan una Navidad repleta de planes - Las Provincias",
-      "published": "2026-12-20T22:24:47+00:00",
-      "sources": [
-        {
-          "name": "Las Provincias",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2VTSHN6SHJrQ19VUEdtWUNxbFRMZzF2UnZQMXJEdHZMX3JFa0ZVMy15LWNOTnJTNVJsUGp4Z1U1aUtTTGVCbndfWnlzSEdmUDh2WUZlMXNjV1FHdl9RamdvcXFEZjBQaW5Sb2s5bFExRVdvV0g1ZGlPNnpYT3JLNmtjWlhLMW5XaENHcXhLQWZsb25ialpLRHRraXk0dmotM2FhcF9RRkF4bkhlVXdraE9fa2t4SlNLYWNFdEpWeVBmdU5wa2fSAcsBQVVfeXFMTTF1NFJHa1A5bm16U3FkenJLLVQ4YWM0Ul9SVGY0STRtcUlOeXhmcFRnUmVTdzBKLWpyeXlZWUxfb3NnNFk1UVc0RXJwekIxRVp0eDhXS1R5RlE2aUVfQ05NUjNmUWFCLVVZR1A5bC1YYzFxUEpkZ19lelBxMk1VZTZndElkaXFZdVhLTUFZYWV1YXQwUFI4T0VHdDd0c0JCaDlJa0R6RDBZbTlPMjItRE5kN3ZCMlVWMHFmM3RTTllmYXBfOEhDLVdaczA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "fenoterol",
-              "name": "Fenoterol",
-              "url": "/drugs/fenoterol/"
-            },
-            {
-              "slug": "mazindol",
-              "name": "Mazindol",
-              "url": "/drugs/mazindol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0a105db25384",
       "title": "El plan de Insua en San Lorenzo ante la salida de Auzmendi: dos viejos conocidos y un tapado",
       "published": "2026-12-20T19:54:01+00:00",
@@ -7298,36 +8728,6 @@
               "slug": "yohimbina",
               "name": "Yohimbina",
               "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4a601836c6fb",
-      "title": "Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món",
-      "published": "2026-12-18T13:48:44+00:00",
-      "sources": [
-        {
-          "name": "El Món",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "fenoterol",
-              "name": "Fenoterol",
-              "url": "/drugs/fenoterol/"
-            },
-            {
-              "slug": "mazindol",
-              "name": "Mazindol",
-              "url": "/drugs/mazindol/"
             }
           ]
         }
@@ -11693,56 +13093,6 @@
       ]
     },
     {
-      "id": "08c25d287efc",
-      "title": "Escasez de medicamentos para la conjuntivitis en las farmacias: las boticas denuncian problemas de suministro - El Español",
-      "published": "2026-12-19T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "El Español",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkNMVThZTDFxT3JXZ3RKLTU5NEhtV05fZnQ0VUdfTUpjLWR5UGgwZEJvWmUxWG8wQkxnYld5MUE1Q2R2TmRyWUVEbHgwSDJ0bE14aEFMdWRYT3ZIQkxaaUwtYXBkTGpYUDMtY25pdFZVWTR1ek9uLTJLdTFtNEtRTDdtNzR0OS00ZTZmSld3LWQ4RXdVUUZXY0lJV20zeUJTVnlHSkc0OU1aZDUwWnFmNm5aU2FVSlg0OF9OX3JpVFhQdmh5MXZfSUpFWUhwOTdYRjNFMXZ6NWh6OERTVTZoSjNNNnRRalZleFpMY3hnSjlOUzk5aWd4alVfcTFOVDTSAYQCQVVfeXFMTURMY0pZMlktS1AtNHFNOTc1c0VWUHA5R2tuNV9TY3BGOGg1M0VVWFZHMnh5b09KdTlzNXpBeWtrLS15TlQxSDFobUNqLVdmTlhSa1hoOXY5SXNkblc1cE40TS1SMVR0dUpOYnhVekNhNEliY2Vvak5Yb3BYNTVEMzVRbmlxcFZuVmQ5djFFeW5MLVFqVy1fWmphMlBaU2FSbXA3YnU0MWlSX0Nfc241TEx3LUxJYnFSdDM1bU1wMEdiLXhIMnc1UjlVbE1PV1Fwb2YzOFYyTlRybXhYd0w0aWg1OUhIemlmVHZtWVlJNWJmNjhoLTJOcF9KcFdKd1VLMHZGb0Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicilina",
-              "name": "Ampicilina",
-              "url": "/drugs/ampicilina/"
-            },
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamida",
-              "name": "Loperamida",
-              "url": "/drugs/loperamida/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4a6201ec821a",
       "title": "UNIVERSIDAD-ESTADO Y DESARROLLO PRODUCTIVO La UNNE y el Min. de Educación acuerdan un plan de formación para fortalecer el sector foresto-industrial en Corrientes - Medios Unne",
       "published": "2026-12-19T02:41:07+00:00",
@@ -11878,41 +13228,6 @@
       ]
     },
     {
-      "id": "8afbcb7b1028",
-      "title": "\"Se tropieza una y nos caemos todas\": Una enfermedad ocular amenaza con dejar ciegas a varias mujeres de una misma familia",
-      "published": "2026-12-18T22:54:00+00:00",
-      "sources": [
-        {
-          "name": "Univision",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Enfermedad ocular",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5cd9546be489",
       "title": "Hacienda presenta plan para refinanciar deuda por 6.5 billones de pesos en 2027",
       "published": "2026-12-18T22:30:00+00:00",
@@ -11983,56 +13298,6 @@
       ]
     },
     {
-      "id": "240cab0bf672",
-      "title": "Conjuntivitis por sol daña ojos de indígenas en los Altos",
-      "published": "2026-12-18T00:54:50+00:00",
-      "sources": [
-        {
-          "name": "alertachiapas.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEx6WGVMZnBSSFBRcE44TDBURFUxZmpRVzdISnQ4NTdkTmIzelgxSXJTdWVRWjF2b1FuajBpRXVXUFNqX28wUTRockxTVm9xXzlqSjdYZ2piWGZScXU3VVlfdEpnaDU4WkNiQ2hybk5keWdUZmkzdHliQml3N1BOVXZ5ckdPai13RjRWeklXZG1kVjU0VlFWTjZJVmJZaU9jbFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicilina",
-              "name": "Ampicilina",
-              "url": "/drugs/ampicilina/"
-            },
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamida",
-              "name": "Loperamida",
-              "url": "/drugs/loperamida/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cd55a4daacc8",
       "title": "José Mourinho fires warning message to Real Madrid squad - Yahoo Sports",
       "published": "2026-12-17T21:05:00+00:00",
@@ -12052,56 +13317,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "49bf10a09386",
-      "title": "EOT, la enfermedad que se confunde con una conjuntivitis y puede dejar secuelas irreversibles - El Mundo",
-      "published": "2026-12-17T16:29:07+00:00",
-      "sources": [
-        {
-          "name": "El Mundo",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNjV2xmclJXU1ZhclNYajd0Wlp1V0x3TGItQUxGQW03MmNudUxuVzRWUElIMm5kSm1zYlJiTTltVTdnbGpsVFp3bVBMZnF5eEJDOGF2dndBc2FYQm1KcEpoTmpiMXhnVm9hQnF0MDJGSXJyMVEzX0XSAXxBVV95cUxQMjNKdHpkNktUNXNTYjlQQlRieUJaQmVja0xIcDYtaUdEMWQwcHBDd1BSelhTaWQySGFvSDYyUXRfVkNBbnd2d0N5RFpzYk11SGhwaTNmNEZDRmJNemxMclhNZ3B6ZU00aEMwMmo4VDA2X0JRMVZSRktlSWJo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicilina",
-              "name": "Ampicilina",
-              "url": "/drugs/ampicilina/"
-            },
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamida",
-              "name": "Loperamida",
-              "url": "/drugs/loperamida/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }

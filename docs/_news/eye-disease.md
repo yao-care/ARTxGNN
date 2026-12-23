@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Enfermedad ocular (eye disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Enfermedad ocular (eye disease). 7 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Enfermedad ocular (eye disease). 9 noticias, 3 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Enfermedad ocular (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Enfermedad ocular (eye disease)?">
-<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
+<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ Esta página reúne las últimas noticias de salud sobre «Enfermedad ocular» y
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
+
+2026-12-22
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
+
+---
 
 ### ["Se tropieza una y nos caemos todas": Una enfermedad ocular amenaza con dejar ciegas a varias mujeres de una misma familia](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
 
 2026-12-18
 
 Fuente: [Univision](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
+
+---
+
+### [Kodiak Sciences sube tras el éxito de un fármaco para una enfermedad ocular en fase avanzada; la empresa lanza una oferta de acciones](https://news.google.com/rss/articles/CBMid0FVX3lxTE42UVZHRF8yNmF0cWhjbHJGczJsYmVNZUdjdDNIVXpqcU15WENzcVYwUm1sUWdaY2l5Ul82TVY1V1lKdk5ZMW1rUEdlMVhkWFFjdURFMzltTzMxb2NsX0s4ZHV3OHdlOU9lWlBQdjhHdm9IWFJZdWR3?oc=5)
+
+2026-12-16
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE42UVZHRF8yNmF0cWhjbHJGczJsYmVNZUdjdDNIVXpqcU15WENzcVYwUm1sUWdaY2l5Ul82TVY1V1lKdk5ZMW1rUEdlMVhkWFFjdURFMzltTzMxb2NsX0s4ZHV3OHdlOU9lWlBQdjhHdm9IWFJZdWR3?oc=5)
 
 ---
 
