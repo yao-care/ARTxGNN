@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lactulose. 8 indicaciones predichas."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lactulose?">
-<strong>Lactulose</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
+<strong>Lactulose</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Lactulose con las ú
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (6)
+
+### [Identifican un gen asociado a mal pronóstico en cáncer de vías biliares - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ21SVnEwS19VeGFhQkRQd0NqcHVrcHJhNnZrbUdpektZNGY3Vm9QNDR1Qjc4MzNxcGZlbVVHTlBDMDhoUGd6VjdkZmRESFl4WVloQUtHR3pmV0ptWHBCUnE0NG4xRzhGV3BCN2ktYWpISEtfQzlZenE4YmpGc1hFSVFmWGs0WnRDV295c0draUZEclRaN0Y4MTl1UDhJbERsdktpV0hMOVdsaFdocTlLQ2o3X2kyeW80bG16ci1OUdIBugFBVV95cUxQQVpCUHoycWFqWWNPdlFad3pvOG95OWJBcGNGSWt1NElWWGRZUWlqLTV2d1IwVEh6SDE1aHJvUmsza20xalpubGtreG1VNFlWak1hTUZvU2pXZGpub3k0R2xhTU5iSnhyRUxFVkQyZ3gxNkExNWhMS0pLdGxOTXJPbldHWExIbllmUEJ0QmNfYkdmcTF2SHVpNk5nTVA3VExCQ0tIRUFQR3U1RFR6bEZRNXFQczRyeDZ6ZHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vías biliares</span>
+
+<span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ21SVnEwS19VeGFhQkRQd0NqcHVrcHJhNnZrbUdpektZNGY3Vm9QNDR1Qjc4MzNxcGZlbVVHTlBDMDhoUGd6VjdkZmRESFl4WVloQUtHR3pmV0ptWHBCUnE0NG4xRzhGV3BCN2ktYWpISEtfQzlZenE4YmpGc1hFSVFmWGs0WnRDV295c0draUZEclRaN0Y4MTl1UDhJbERsdktpV0hMOVdsaFdocTlLQ2o3X2kyeW80bG16ci1OUdIBugFBVV95cUxQQVpCUHoycWFqWWNPdlFad3pvOG95OWJBcGNGSWt1NElWWGRZUWlqLTV2d1IwVEh6SDE1aHJvUmsza20xalpubGtreG1VNFlWak1hTUZvU2pXZGpub3k0R2xhTU5iSnhyRUxFVkQyZ3gxNkExNWhMS0pLdGxOTXJPbldHWExIbllmUEJ0QmNfYkdmcTF2SHVpNk5nTVA3VExCQ0tIRUFQR3U1RFR6bEZRNXFQczRyeDZ6ZHc?oc=5)
+
+---
+
+### [¿Por qué los adultos mayores y las personas con diabetes deben tomar precauciones especiales contra los cálculos renales en climas fríos?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkVVMExRb2ZaM25qUUJ2Z0NQRGpjc1I0MXh0TlRqanozRXlsZkpNMS1pNUN0XzRkQjFyNW13dTJVb0RuU09ZMjRHOVdkYllJQlg0UGtiT21FZElmcmJGdTBOTWpnbkl4Wm43TGRCNS1mWDZQMER4YW9yRl9DV3J5SnFFY1Q1YnRxMGlYa0lBNnNjVXhBdnNXcWhYcFMwcWtZSFhwQXRBRlM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cálculos renales</span>
+
+<span class="news-basis">Relación: “cálculos renales” → indicación predicha «nephrolithiasis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkVVMExRb2ZaM25qUUJ2Z0NQRGpjc1I0MXh0TlRqanozRXlsZkpNMS1pNUN0XzRkQjFyNW13dTJVb0RuU09ZMjRHOVdkYllJQlg0UGtiT21FZElmcmJGdTBOTWpnbkl4Wm43TGRCNS1mWDZQMER4YW9yRl9DV3J5SnFFY1Q1YnRxMGlYa0lBNnNjVXhBdnNXcWhYcFMwcWtZSFhwQXRBRlM?oc=5)
+
+---
+
+### [Cómo es el modelo de IA que promete predecir la composición de cálculos renales sin necesidad de nuevas pruebas](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGUzc3BRcEtLWEhPLUxsRWM3Z1AxYlZYT3ctXzNXSXZSazVWMHNvSy1uN01adENTRzNpeHJ6V281Z2ppdVNwVVhMUnEtLVdSSjQwZTBlcUd2ZkNuRFdDYnVYTFNKdGUyTmphUzUxbWMydjBYbklfQmRkcVpkNG52azA1aHBPUlM0cFdVNGdQYmx1SDV5T2xlN0pzcm1teEpPanFicFZoU09MVFR2VlBURTFhY1VyblV2OWJ6czBBeHVTUzh2QmI3eEZGaWo2WkJvbnBvOVpwS0tFdTI5ejBVMzJ6eG13OHNW0gGDAkFVX3lxTE9vdHNzcmRIZEFLU1Q0eENPSmpLVGo0NTRWUXBnaVc2RndvRGJ5NlVfVkhKZFVoZTRIbWpvbWRLVGRjTlhaV21DTWt0cDE5RWNqeGNfbkVKeXgzczhmUzRmMlBBX1hxV0ZIR1ItY0ZZR1g3MFlXVmt4SlZZOW85QVZ1cmNwU2lPUWh0UVZ2Z0lHTDB4TjlHdERWNWNQWGM3NFNSZU5oaTllSVVsX29DNUF6aFNWMVZoY21wQkpKWW1kbU5ERFBpVk5BbE1yTXV3WFdXUEUzS1V6Y3RadVNQRW5CbEFaamRDOEt3YnFOdkowNmQ0bV8yTGhGTWRGcG56bVBCU1U?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cálculos renales</span>
+
+<span class="news-basis">Relación: “cálculos renales” → indicación predicha «nephrolithiasis» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGUzc3BRcEtLWEhPLUxsRWM3Z1AxYlZYT3ctXzNXSXZSazVWMHNvSy1uN01adENTRzNpeHJ6V281Z2ppdVNwVVhMUnEtLVdSSjQwZTBlcUd2ZkNuRFdDYnVYTFNKdGUyTmphUzUxbWMydjBYbklfQmRkcVpkNG52azA1aHBPUlM0cFdVNGdQYmx1SDV5T2xlN0pzcm1teEpPanFicFZoU09MVFR2VlBURTFhY1VyblV2OWJ6czBBeHVTUzh2QmI3eEZGaWo2WkJvbnBvOVpwS0tFdTI5ejBVMzJ6eG13OHNW0gGDAkFVX3lxTE9vdHNzcmRIZEFLU1Q0eENPSmpLVGo0NTRWUXBnaVc2RndvRGJ5NlVfVkhKZFVoZTRIbWpvbWRLVGRjTlhaV21DTWt0cDE5RWNqeGNfbkVKeXgzczhmUzRmMlBBX1hxV0ZIR1ItY0ZZR1g3MFlXVmt4SlZZOW85QVZ1cmNwU2lPUWh0UVZ2Z0lHTDB4TjlHdERWNWNQWGM3NFNSZU5oaTllSVVsX29DNUF6aFNWMVZoY21wQkpKWW1kbU5ERFBpVk5BbE1yTXV3WFdXUEUzS1V6Y3RadVNQRW5CbEFaamRDOEt3YnFOdkowNmQ0bV8yTGhGTWRGcG56bVBCU1U?oc=5)
+
+---
 
 ### [Dietas altas en proteína y riesgo de cálculos renales](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMzNmppX1VKbGdrTlpuM0FvRzdvZm51dk1qNVRpTGhnYjFBeGt2bnI4Rkd1YUxZaG94WFF3MXRwZ2lubTNrZkpPZHVIRlJtZDR4dXUzUkpKSkdoMUk0N0VSaWo0Z2NSQUF0c2hHNkw1WkVQZk56STk4SzlSTW1jZEk0SEp2eWJfMTFocThTVUF6dzdHRV9SeV9tcGJDRHM3SXVObXpwT2psWXA2eg?oc=5)
 

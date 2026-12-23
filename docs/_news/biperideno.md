@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [Farmacias privadas alistan plan para evitar desabasto de medicinas controladas y psiquiátricas - UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+---
+
 ### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NX
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
-
----
-
-### [El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV8yU25CYUphYVBnSUZkUFNKMXN0R0c0MUZQdGx4LVJucXpMcm5waFFfOEREcXRVcnRKTUYwdjZhQk1IbHEtRzlDeHFZdlplY1RxOXZDbEN1NVg5WUhTOFNiUHN4NG9RcGdkWE9KbHMyWGRKYlp4cm01cF83YjhjaGVXb1NXVnhwUDlnRDc1ajRFZzQzRk1DQVVaN0I2Q0xHY3Z0bm1pa2RYdE40eURHRkxtY1lBUQ?oc=5)
 
 ---
 

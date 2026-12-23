@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dolor de cabeza (headache disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dolor de cabeza (headache disorder). 18 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre dolor de cabeza (headache disorder). 20 noticias, 9 medicamentos relacionados."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre dolor de cabeza (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dolor de cabeza (headache disorder)?">
-<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>18 noticias</strong> y 9 medicamentos relacionados.
+<strong>dolor de cabeza (headache disorder)</strong> tiene actualmente <strong>20 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne las últimas noticias de salud sobre «dolor de cabeza» y e
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (20)
+
+### [Colpensiones advirtió cómo solucionar dolor de cabeza que se avecina para miles de colombianos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+2026-12-23
+
+Fuente: [Pulzo](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+---
+
+### [El nuevo dolor de cabeza que trajo la Navidad a Meiggs: toldos azules llegan hasta la Alameda y alertan que "bloquea accesos y frena el ingreso de clientes" - The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+2026-12-23
+
+Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+---
 
 ### [México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5)
 

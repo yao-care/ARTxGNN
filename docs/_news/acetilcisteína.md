@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetilcisteína. 10 indicaciones predichas."
 permalink: /news/acetilcisteína/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Acetilcisteína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetilcisteína?">
-<strong>Acetilcisteína</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetilcisteína</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteína con 
 <li>acute laryngopharyngitis</li>
 <li>tracheal disease</li>
 <li>transient ischemic attack (disease)</li>
-<li>laryngotracheitis</li>
+<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 crup</span></li>
 <li>angle-closure glaucoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetilcisteína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (16)
+
+### [La Universidad del Aconcagua integrará un proyecto interuniversitario clave de inclusión y accesibilidad junto al CRUP - Universidades Hoy](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQldzQUV4b3l5N2I5MzhHaFJBZE4wUEJ6MWwyLXRRaTQyc3g0dFVhbGJ4X0xYUzdxTWVFNFpkRV9oRXZmR25VVVFwWFRyaVZQMTNVNnptNFBUWFRiYVFyT254Qm9sdGxHamRtZ3MxWEFHZWhOZklhREZ2TnZXNklyaC1GSl9nT1FjRm92UjZzc0NWNDk2TlBucDl4ZDctSG9pMHl0THdYX0ozTjVhamtQenU1M1Q2a2laNUJHWG1GbmtqWmdlZVA1Q0xrQUNUc0t4TWxJZHR1Z0dYZmNnVzF2a1Zua0gycC1raG9Ld1QtbDRfTm12?oc=5)
+
+2026-12-22 <span class="news-indication-tag">crup</span>
+
+<span class="news-basis">Relación: “crup” → indicación predicha «laryngotracheitis» (L5)</span>
+
+Fuente: [Universidades Hoy](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQldzQUV4b3l5N2I5MzhHaFJBZE4wUEJ6MWwyLXRRaTQyc3g0dFVhbGJ4X0xYUzdxTWVFNFpkRV9oRXZmR25VVVFwWFRyaVZQMTNVNnptNFBUWFRiYVFyT254Qm9sdGxHamRtZ3MxWEFHZWhOZklhREZ2TnZXNklyaC1GSl9nT1FjRm92UjZzc0NWNDk2TlBucDl4ZDctSG9pMHl0THdYX0ozTjVhamtQenU1M1Q2a2laNUJHWG1GbmtqWmdlZVA1Q0xrQUNUc0t4TWxJZHR1Z0dYZmNnVzF2a1Zua0gycC1raG9Ld1QtbDRfTm12?oc=5)
+
+---
 
 ### [¡Cuidado con el celular! Así afecta el ojo seco a los niños por el uso de pantallas y las señales de alerta - Cadena Politica](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQTdfbE5oNnI4bDJRUXBTVm9MdV9MY3dfd3BvdTdSM0plemVGcVV3aXJvQ2JLSlNsVVdLLUN2ZzhKNXd4NnV5alAtVkVjcFlZeFBPRlRDTFRGSENJZ3o1YmpCSWg1TzNTbURHdVlCZE16Q0pWWHFibGNKSjkydXpfZVl5QlE0SUFLRkpKV2ZZUQ?oc=5)
 
@@ -131,6 +141,16 @@ Fuente: [www.elbonaerense.news](https://news.google.com/rss/articles/CBMi0gFBVV9
 <span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
 
 Fuente: [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
+
+---
+
+### [El sindicato de empleados de universidades privadas acordó llevar a 2,2 millones el salario base tras el acuerdo con los rectores del CRUP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkFTdjdFdEhsellEUjc4Y0FrXzRpdlJqWU1DZTZXQ3JWYUl0cVZkelI0NVlEdXNMU3ctZ0FmaE5EaVA4eS1xbUM3ejRWRTVNMVlzdnoyZDdURGZqT2VvR3pxNWZ5MWRzNGp5YWNkbGlyNW1FdWJwNXZLSWltbzB1UEZJLVlMRHU3ZVd4Z0pnZ05JXzVCQzZIVnJnU3BIdGNWUGVoVll5aXFPWjcydk5Oc0xrTGhXemJQcFNmWnRjZi1qMXF2TmRsdkVtSE9RQkZUc1pRT3FUVXZRRHMyUld0OWtnbE5oaE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">crup</span>
+
+<span class="news-basis">Relación: “crup” → indicación predicha «laryngotracheitis» (L5)</span>
+
+Fuente: [LineaSindical.com.ar](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkFTdjdFdEhsellEUjc4Y0FrXzRpdlJqWU1DZTZXQ3JWYUl0cVZkelI0NVlEdXNMU3ctZ0FmaE5EaVA4eS1xbUM3ejRWRTVNMVlzdnoyZDdURGZqT2VvR3pxNWZ5MWRzNGp5YWNkbGlyNW1FdWJwNXZLSWltbzB1UEZJLVlMRHU3ZVd4Z0pnZ05JXzVCQzZIVnJnU3BIdGNWUGVoVll5aXFPWjcydk5Oc0xrTGhXemJQcFNmWnRjZi1qMXF2TmRsdkVtSE9RQkZUc1pRT3FUVXZRRHMyUld0OWtnbE5oaE0?oc=5)
 
 ---
 
