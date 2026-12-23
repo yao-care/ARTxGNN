@@ -1,7 +1,570 @@
 {
-  "generated": "2026-12-22T19:09:39.670427+00:00",
-  "count": 1068,
+  "generated": "2026-12-23T00:23:05.118990+00:00",
+  "count": 1074,
   "news": [
+    {
+      "id": "d2220a6c9d8a",
+      "title": "El Gobierno de Castilla-La Mancha apoya a 'Fibroreal' con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - La Comarca de Puertollano",
+      "published": "2026-12-22T21:53:55+00:00",
+      "sources": [
+        {
+          "name": "La Comarca de Puertollano",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0xrWlg1LUlPaVN4UDAyeWk3bkFfak9SVGRCY2tyUjB6RzBnM0UyOUxoSjdRcnlZeUstNHpqbVp3RVlHQzRFTDNCcVFIdWR5WDVzRFhDUERJVGh4RUl5UUNjUjJNdTBTN2YxYXVaRGt2dXVwbnFOY3l1U25VaFNVZmRPaUlJYnVObV9JQ3A5Xy0xVEFpVnVuOUdQRDFUdDRNLWFHWklkbS1XTW1KVl9iUkJHYmxCN1hpQk5iV2Yyck5PbFhpbFQ1MG5pUFQxSU10ZTA5ZzNyT3JZdlhLdWFiQkJpSXl0MGhDaDAzVkd1TkN6bUZPZE5Bc1RUVDE3WXRrTjdZdjROWUFOck5pUk1j0gGUAkFVX3lxTE84ZW04YzlzN3docU1kbVRialprQTRCbUstLUp0N0VTMm5jVHNnSERKSVhQUnpIak1qUzlFOXFzdUNhdE42ZzRyOEpzNWt3OTNJQVZIV0xXaldlcFBUR0VKREZtbTFrR2VXVTlVa0p4V3g1WVpWd19xUVNteFIxTTNQdEsyWVJ1OVY4NFNSbGItYmdiNllJNlAtUEJ6ZHVOY1A1NUxBUHVST0wxRzh2SFk3MTFRS0JxRmZQbElrZXdFZWxnTFlTcWhBMFJsX0dpVVp1YkJKaUgxZVJBc1JZdUk0T3J4dXZ0eGFxc0JVbS1STFBqRVhVNEZOdEJfTEFxRGhtaDJDTXdjRTBvbjRRSkxENzZFSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c0dd5cdd944",
+      "title": "Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia",
+      "published": "2026-12-22T04:02:24+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df5cae6b6ae8",
+      "title": "El TSJA niega la incapacidad permanente total a una cuidadora de Cádiz que padece fibromialgia",
+      "published": "2026-12-21T19:22:00+00:00",
+      "sources": [
+        {
+          "name": "Andaluciainforma.es",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOUxXOWpyZGt1WEFYdndCLUt4QnRaLXlMNmpDZmljTnpVd1dhR0IzWkYxYzFwcWc0UnNOMkZ3NWZ3Vkg4OV9pMFlSSGxFUlZuTFhuelVZSDhjTXpKT2x4RGlIZUdzN0dfNklac285ejEwaVVxS3E5R2VXUl9fNFl3QkJhbzVHbGRSQ0RRdklBUlh3aU5iOUlBV1ZqRVBmM0x6THJiZTNpVTZzUlVKbjVIRHIxWW10dzhJNmJhc3RiZ2h3T2pKa0JfdTBtRHlZejUzVnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c9d83e301f",
+      "title": "Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»",
+      "published": "2026-12-21T16:30:02+00:00",
+      "sources": [
+        {
+          "name": "Telva",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e0c320fd46a",
+      "title": "Una limpiadora con fibromialgia logra la incapacidad absoluta con el 100% de la pensión después de que la Seguridad Social intentara dejar fuera del juicio el cáncer de mama que le detectaron durante el proceso - Noticias Trabajo",
+      "published": "2026-12-21T13:16:18+00:00",
+      "sources": [
+        {
+          "name": "Noticias Trabajo",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZnp6WWo5TXFXNlpUNE5IYmlIVk44V1lkbGJrRmRvNHhpLUlGa1l6bWZTa3FUSWt5SWhrUjBmSllNLVBRejY1b0FaM003d2Joc0swcTRoM05SbUdSNi1XcW5EenBYUG16OGZzcm1QYXNFLUNEU1ZNWnRKOWlrOFp4aVFQWlJQVURTQ2RUbzRiWmtxRXlBdWI1bGRzTUE5TjI1aHpSU2h1ZWVqX1pOQndVcXp0cWE2dElXUG9HY1RlVVR5ZE5zTkM3QjVvbFFnczN5eTQ4QjItY2FKM1duYXViZGcyb25VYThRZW9DX3RRTzBxN3BUYlNJY0tKUFRxZ0xtdHY3VkFSQmx5TFEwUkFTUE1BTjlOaXU4V19PVm1ObTM1LTJ2emFVMFZMNWRmMU9mUDFsLVlSVjd0d1I2T01QSzJtMmx5STY1MmRLaTNRaklKRUlJRjVzMUdjVkdlR0ZFa0hGeDdHNEdKcEtmcWxoU0xxX1FoWlHSAfwCQVVfeXFMT3B4akY2YmJwQ2RlMG93Y1BWZkVMLWwyMmN6M1FiTzlsM2ZWMGduV3MxdnVIa2J3SnJuNDFUZGpGTGVTbGRYUUJaT05BV1hCUmZxdDhsb29MLVlnb2toaUQzbVJfQ3hKbmsyX0UtcmxlQkFQVlhyaER4VGh1RHFwNTQ1dHB4Yk55QzBNUjltQ1hmMm5jUFNHZTh4QjFhVXdkcFpoMGhCYWtrOVU2YmZvaEwxVXQxNW5paGxtUXRhQXo4WVJqYWJjLUJOSGJxTzNXNG5rRDVJZVVTdzhKQWgtMmZIRnU2LXo5NFU4dGVPb0hQV2lUZ0M0MEIzX2E0a1hUV2ZiN0gyWGxhdVFOM1UyLTk4bTBvT2JnNlNNTmZIaHJnS1YtTjdDb0MzSGpzd0dkbktGOUdqeDd3THhDaURPT3FKeG1iUnJsUWVVNHl6c2NmRXk1bnNjR3dmaUxDNFVXZktXRE85bmd6aVJMelR4eWlqNVpsLXBLckVPZWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "390f24062d49",
+      "title": "Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes",
+      "published": "2026-12-21T11:41:41+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "trastorno bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9738f6cc3f9f",
+      "title": "El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales - Gaceta Médica",
+      "published": "2026-12-21T10:12:26+00:00",
+      "sources": [
+        {
+          "name": "Gaceta Médica",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd32f70880da",
+      "title": "Se realizó en nuestra ciudad la charla de concientización sobre fibromialgia - La Dorrego",
+      "published": "2026-12-20T16:11:42+00:00",
+      "sources": [
+        {
+          "name": "La Dorrego",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbdf4f87e18c",
+      "title": "Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco",
+      "published": "2026-12-19T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "Quadratín Tabasco",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4225a3443993",
+      "title": "Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia",
+      "published": "2026-12-19T09:08:00+00:00",
+      "sources": [
+        {
+          "name": "SoriaNoticias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "762364db5910",
+      "title": "Artritis reumatoide: 40 años de avances médicos transforman el pronóstico y evitan la incapacidad - Medicina y Salud Pública",
+      "published": "2026-12-19T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d974a8d5856a",
+      "title": "Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER",
+      "published": "2026-12-18T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "Cadena SER",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6b852570050",
+      "title": "Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: \"Me han estafado\" - Antena 3",
+      "published": "2026-12-17T17:14:56+00:00",
+      "sources": [
+        {
+          "name": "Antena 3",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "enfermedad de Lyme",
+          "related_drugs": [
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7cbd1778f51",
+      "title": "Ronquera persistente: Un signo de alerta de cáncer de laringe.",
+      "published": "2026-12-17T09:56:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fba860d2076",
+      "title": "Los pacientes con glaucoma, entre los más afectados por la falta de colirios en las farmacias de Baleares - Diario de Mallorca",
+      "published": "2026-12-16T05:01:02+00:00",
+      "sources": [
+        {
+          "name": "Diario de Mallorca",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm5FT2JpeDRDbFNnLUcxUjlNUjRDdXo3T2l2YVpIZTV4UmhlVXEzZGJiVV9EQUN5aHhHNDVIVkN5NHVaM2hab19semc4YmRFSUxqMFh3UUhlR3JTcVpVMUotSkVvQ1VBdkd0dGtRdzE0M2tWQllVUkxlNS1SeUs1OE9oVk9Qc2hkMUhCTUJMMkhxTW9HcDVZcUF1ZkluYWJnTFdKdjZ0TjNtUTA1bXlJ0gG0AUFVX3lxTE1SVWtFMzB6UUtiM1dnVTktaXVKUDNSZkNLOEc1S21UMzAxY2c3MzhJVl9VN29VLXVud2lKRHY2QnVjQ2pUc3FaOHFEYTVmU3V4QTNPeXRrRXpJY0IxN0tBVktZOWJRb19uRF9HdFlrdzNNQ1BHbTZGcHV2R3pIQlVjXzFwYXBEbFBhQk1xeEhHSHFzSDZLQ2o0dnZhcTNzYUUzNFhIZ2xHTjZ4VzJKM2daRkVKcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "cabergolina",
+              "name": "Cabergolina",
+              "url": "/drugs/cabergolina/"
+            },
+            {
+              "slug": "rivastigmina",
+              "name": "Rivastigmina",
+              "url": "/drugs/rivastigmina/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "eb045318f32b",
       "title": "Los psicólogos explican: \"El estrés solo es un problema de gestión del tiempo, pero la ansiedad aparece cuando te complicas la vida\"",
@@ -198,68 +761,6 @@
           "name": "obesity",
           "keyword": "obesidad",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "390f24062d49",
-      "title": "Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes",
-      "published": "2026-12-21T11:41:41+00:00",
-      "sources": [
-        {
-          "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "trastorno bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "esquizofrenia",
-          "related_drugs": [
-            {
-              "slug": "orfenadrina",
-              "name": "Orfenadrina",
-              "url": "/drugs/orfenadrina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "selegilina",
-              "name": "Selegilina",
-              "url": "/drugs/selegilina/"
-            }
-          ]
         }
       ]
     },
@@ -1142,86 +1643,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b2c9d83e301f",
-      "title": "Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»",
-      "published": "2026-12-21T16:30:02+00:00",
-      "sources": [
-        {
-          "name": "Telva",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -2123,11 +2544,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -2666,36 +3082,6 @@
       ]
     },
     {
-      "id": "9738f6cc3f9f",
-      "title": "El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales - Gaceta Médica",
-      "published": "2026-12-21T10:12:26+00:00",
-      "sources": [
-        {
-          "name": "Gaceta Médica",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e4fae499c716",
       "title": "El dolor de cabeza de los contenedores en Príncipe Benavides: vecinos y comerciantes denuncian deficiencias - La Ciutat",
       "published": "2026-12-21T08:37:00+00:00",
@@ -2860,11 +3246,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -3098,31 +3479,6 @@
               "slug": "moxifloxacina",
               "name": "Moxifloxacina",
               "url": "/drugs/moxifloxacina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d6b852570050",
-      "title": "Pierde 75.000 euros en una enfermedad de Lyme que en realidad no tenía: \"Me han estafado\" - Antena 3",
-      "published": "2026-12-17T17:14:56+00:00",
-      "sources": [
-        {
-          "name": "Antena 3",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkkzcXA5ZUNWb0dONjZwcnRIQUR6M0ItOWVBMDdJZ0JmTENLRXM0T1JLR0xSNTFtNjRuSC0zdUI4Z1VKN0dBVmI5OWhpWXhwbUFmTXRMdmJGT3lzODFKMVdsZjlULUhnZkJvUTlyeE52VWZoN3U5RjU1aFhKUVpjMFl1a2tfVHZWMVM1V2tuUUFqeW1pU05zV3dmazJId1FtVUM4V21YM1hralJTelZZWjF1dFctempOaGRiRW8xZ1ZpM0RmSmVUbnhfMW9Ma2ZwWUl4SXFRVENuN0x6RGFMeTdQbW9FZi02c2Zz0gHrAUFVX3lxTE9aMEJ2R294bzV5dlYyZy1MMEFoWXVYcTNsNjNZUEFMSDNNNVBZTDFjeWlJUDFJeTdPNUZINW56TEdqSE5tTVdvMGwtZW1aVFhYM0hWbUhzMkRhdzQ4UnRWMmtjeXI4c29EdjVvOUpYLXk3RW5pU1VDRVBmVFBiT2VPWVJHSjRJVERyUFFGcTFJeC12Tlh4ZHdXb0VXZ3NPdUduNkpnOHkzdk9VQk9mNHpwMk54TUU0aUZUbF9CVTBTWTMyeldLd1hUQUR2aWZYMHF3eTl6aERhWjNVbGdwanE4MXRlRHRjUHE2eGM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "enfermedad de Lyme",
-          "related_drugs": [
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
             }
           ]
         }
@@ -3586,11 +3942,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -3885,11 +4236,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -4083,11 +4429,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -4537,11 +4878,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -4714,36 +5050,6 @@
               "slug": "metronidazol",
               "name": "Metronidazol",
               "url": "/drugs/metronidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7cbd1778f51",
-      "title": "Ronquera persistente: Un signo de alerta de cáncer de laringe.",
-      "published": "2026-12-17T09:56:24+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
             }
           ]
         }
@@ -7617,41 +7923,6 @@
       ]
     },
     {
-      "id": "fbdf4f87e18c",
-      "title": "Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco",
-      "published": "2026-12-19T22:15:00+00:00",
-      "sources": [
-        {
-          "name": "Quadratín Tabasco",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c4e9dd0e9fba",
       "title": "«Fobia y Zalamería» (por Jesús Antonio Fernández Olmedo)",
       "published": "2026-12-19T17:53:50+00:00",
@@ -7734,41 +8005,6 @@
         {
           "name": "Zamora News",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3FEMGR4NnBYbVBuNXF4Qk51V1dvX0Y0d3Rqd182SnlHd0ttQ0NSbEU2dUpJSk1nQnFJelREYWNJNF9rcm0xY2VDaGZ6Qk9LYzFXaUxGUWRNUzVGdjFQX2NtNHBtbzR4azY0bDB1dUI2WThMdjNCd3ViMTF1MDczV21yc0Q3eEdWbW9lSXpZSWZmMkowQmJrcUtBWjVXSzVhdjFhX2R4UVhpa1E3MGttVFF3dlNhZmRobWF5Wnh0R3pmcDh0V05ka3JBMEJ0WXhKbnllYnUzbzE1TTJUdUpHdXJrNmVoQdIB6wFBVV95cUxORmk3eWZEWlhnN1ZCeDRLWlhVa0Q0MnY1ZE1fU1JGZ1hNLWxuNGFYRzBMaktyQlA2bmxVcmNRU1lXdThlbWRTWDNGMDBhQjBTZ1hjWUY2U01ZUnRhQ0UxYWxYTUdJY1dubWZGUDc2eDhValdPcjMwUEdLdzE1OF9ObkRKOVl4QkN1bU53cXAtY3hkLTFZUWRZTnRoQlA3MmhkdFFrdm1CQmR1aW1rQ2U1MjhqMmVZOTh5cTA5amhtSjNwMXhoWmJWMndCcGtZZ3BGLW1vdGtfMmplMkpmUGdzQWVNcEVzdVF3dkV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4225a3443993",
-      "title": "Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia",
-      "published": "2026-12-19T09:08:00+00:00",
-      "sources": [
-        {
-          "name": "SoriaNoticias",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5"
         }
       ],
       "keywords": [
@@ -7939,41 +8175,6 @@
         {
           "name": "Medios AZ",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWV9hUndlekFwQkVieHJZM19YXy0zZ25hMEZYMHNLVHhab2R1MVdHZmExQ2w0c0tvWTJhTXZ4dmR4VDViUl9uQzBSLVdJOWtaSWstZV8wcTBFQktNSkpfOUxFemNGYzNPOGVRSUFyZ01sT05NNi1qQmNPaXVpSHB2RVRURnJBcDd2ZENyUG1yemRzWXREMUEwamhCdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d974a8d5856a",
-      "title": "Los enfermos de fibromialgia denuncian que ocultan su enfermedad por miedo a no encontrar trabajo o ser despedidos - Cadena SER",
-      "published": "2026-12-18T12:30:00+00:00",
-      "sources": [
-        {
-          "name": "Cadena SER",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRW1TU1hCdWl6Z3pZS0ZWYnhrbnNPSjFXOHJXTnh1YmUtV1hyQ3RBR0gtdkdPdWJTWlFGUXY5MWNiV3dFQkZyQjh4akd2R3lJRUF4bGlhSmY0aThrQ3hhNmhhR1lROUU2dEdWblZlckFjQmRmb0EySkR0LWpIcVloTU9teUdnV1B3MHo2T1VacjcxWUxCX1kzdlVwa1otdzR6LUg3bkxfQnpsNUJfbElUUW5jU0tYS2JHTldFWDN4WWtsMFZIWDRsb2wxUVRyc2NKRkdXQlZRYmdXZWJ4WEFXLXc5M000TXYwakdPOEtjQ1JnVFkxazk0WWZjbmNMUVNWTFZ6MEk0bUHSAZwCQVVfeXFMTU95R01SVmZyV2diMWhmZEpmNGdZc04xZTNLTjJJallEQWUySGx1U3NsSmEzTjJqSkhMcnJSenV2a1B1SkF6Nm42N3RIRmNpMmFXQjFyck1ZQklOaEJ2SS14Qm90eUN0MkdnZHlSZVo5bWhFWEpYU3JOdk9TOTdCcVlYQ2JEb1BJTFdDcEJmSXA5SmZNSDVzTXhnS0Jhby1ScGM1Q3NaVlJMMV9JOExzZ1JFQlY5enI3ZDZoY3FrZjBlbDhLUURnS1l3SjRrOEVDc0VZSklEV05zb1FSUzZZUk0wSllCd1dQT1FGWHZfTkJ5TFdtbDg3QXA4V2dEVWh6c053NXlxTmdmN0JKamx0cjZkLWdXeVRsMVVuTmk?oc=5"
         }
       ],
       "keywords": [
@@ -8456,36 +8657,6 @@
               "slug": "estreptomicina",
               "name": "Estreptomicina",
               "url": "/drugs/estreptomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3fba860d2076",
-      "title": "Los pacientes con glaucoma, entre los más afectados por la falta de colirios en las farmacias de Baleares - Diario de Mallorca",
-      "published": "2026-12-16T05:01:02+00:00",
-      "sources": [
-        {
-          "name": "Diario de Mallorca",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm5FT2JpeDRDbFNnLUcxUjlNUjRDdXo3T2l2YVpIZTV4UmhlVXEzZGJiVV9EQUN5aHhHNDVIVkN5NHVaM2hab19semc4YmRFSUxqMFh3UUhlR3JTcVpVMUotSkVvQ1VBdkd0dGtRdzE0M2tWQllVUkxlNS1SeUs1OE9oVk9Qc2hkMUhCTUJMMkhxTW9HcDVZcUF1ZkluYWJnTFdKdjZ0TjNtUTA1bXlJ0gG0AUFVX3lxTE1SVWtFMzB6UUtiM1dnVTktaXVKUDNSZkNLOEc1S21UMzAxY2c3MzhJVl9VN29VLXVud2lKRHY2QnVjQ2pUc3FaOHFEYTVmU3V4QTNPeXRrRXpJY0IxN0tBVktZOWJRb19uRF9HdFlrdzNNQ1BHbTZGcHV2R3pIQlVjXzFwYXBEbFBhQk1xeEhHSHFzSDZLQ2o0dnZhcTNzYUUzNFhIZ2xHTjZ4VzJKM2daRkVKcA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "cabergolina",
-              "name": "Cabergolina",
-              "url": "/drugs/cabergolina/"
-            },
-            {
-              "slug": "rivastigmina",
-              "name": "Rivastigmina",
-              "url": "/drugs/rivastigmina/"
             }
           ]
         }
@@ -9728,11 +9899,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -9943,11 +10109,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -10016,11 +10177,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -10141,11 +10297,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -13738,11 +13889,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -14021,11 +14167,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -14543,11 +14684,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -14738,11 +14874,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -14881,11 +15012,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -15080,11 +15206,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -15223,11 +15344,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -15428,11 +15544,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -16271,11 +16382,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -16469,11 +16575,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -17547,11 +17648,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -17620,11 +17716,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -18665,11 +18756,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -18728,11 +18814,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -19544,11 +19625,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -19647,11 +19723,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -19782,11 +19853,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -19939,11 +20005,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -21329,11 +21390,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -21472,11 +21528,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -21619,11 +21670,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -21764,11 +21810,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -21907,11 +21948,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -23953,11 +23989,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -24096,11 +24127,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -24243,11 +24269,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -24388,11 +24409,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -24531,11 +24547,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -24730,11 +24741,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -24873,11 +24879,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -25382,11 +25383,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -25485,11 +25481,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -25610,11 +25601,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -25844,11 +25830,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -25996,11 +25977,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -26131,11 +26107,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -26241,11 +26212,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -26344,11 +26310,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -26469,11 +26430,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -29595,11 +29551,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -30110,11 +30061,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -30210,11 +30156,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "varenicline",
@@ -31015,11 +30956,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -33418,11 +33354,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -33491,11 +33422,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -33833,11 +33759,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -34068,11 +33989,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -34141,11 +34057,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -35495,11 +35406,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -35765,11 +35671,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -35958,11 +35859,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -36165,11 +36061,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -36340,11 +36231,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -36485,11 +36371,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "prasugrel",
               "name": "Prasugrel",
               "url": "/drugs/prasugrel/"
@@ -36628,11 +36509,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -39820,11 +39696,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -40958,11 +40829,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -41303,11 +41169,6 @@
               "url": "/drugs/olmesartan/"
             },
             {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
-            },
-            {
               "slug": "tamsulosina",
               "name": "Tamsulosina",
               "url": "/drugs/tamsulosina/"
@@ -41431,11 +41292,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -41568,11 +41424,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",
@@ -42696,11 +42547,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "prasugrel",
@@ -43924,11 +43770,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olmesartán",
-              "name": "Olmesartán",
-              "url": "/drugs/olmesartán/"
             },
             {
               "slug": "tamsulosina",

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Loxoprofen. 2 indicaciones predichas."
 permalink: /news/loxoprofen/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Loxoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Loxoprofen?">
-<strong>Loxoprofen</strong> tiene actualmente <strong>5 noticias</strong> y 2 indicaciones predichas.
+<strong>Loxoprofen</strong> tiene actualmente <strong>6 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Loxoprofen con las �
 <p><a href="{{ '/drugs/loxoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Un paciente será indemnizado: el SAS reconoce fallos tras una intervención en el menisco que provocó una artritis por infección](https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1ZDS0FlbjBRRlFXdTBkd0dlZTljTGxBSUVpcXhPMUhOcVd6X01UNnJDMGRiWmpXWFRxTFEtMm94dHJrQmc0ajJBcFhxVEE3Y01xU09ESll3NC1lUFNCSU1RSTdMYW5vVWp4dWpIX0xuMjBTbV9yRFdnTFRSLUZWenRMa0NiSTRNamp0cHhUei02N2RjQnhaUGVxWFpNajAwWHd5OHVSankxbjdhdmJEUTFBU18zSnFZeE9sczRDcG5uYlpaUzZ5a1NTQ3RDdFY4OUIxb1hzSUpBR2lWWXpPSm9vc2pjV3pod2t3Qk14SDVXRTJoQ3VuVmV5MnBVRXhtckR6RDNn?oc=5)
 
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Loxoprofen con las �
 <span class="news-basis">Relación: “artritis” → indicación original</span>
 
 Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1ZDS0FlbjBRRlFXdTBkd0dlZTljTGxBSUVpcXhPMUhOcVd6X01UNnJDMGRiWmpXWFRxTFEtMm94dHJrQmc0ajJBcFhxVEE3Y01xU09ESll3NC1lUFNCSU1RSTdMYW5vVWp4dWpIX0xuMjBTbV9yRFdnTFRSLUZWenRMa0NiSTRNamp0cHhUei02N2RjQnhaUGVxWFpNajAwWHd5OHVSankxbjdhdmJEUTFBU18zSnFZeE9sczRDcG5uYlpaUzZ5a1NTQ3RDdFY4OUIxb1hzSUpBR2lWWXpPSm9vc2pjV3pod2t3Qk14SDVXRTJoQ3VuVmV5MnBVRXhtckR6RDNn?oc=5)
+
+---
+
+### [Artritis reumatoide: 40 años de avances médicos transforman el pronóstico y evitan la incapacidad - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5)
 
 ---
 

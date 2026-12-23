@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre artritis idiopática juvenil (juvenile idiopathic arthritis). 1 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre artritis idiopática juvenil (juvenile idiopathic arthritis). 1 noticias, 6 medicamentos relacionados."
 permalink: /news/juvenile-idiopathic-arthritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre artritis idiopática juvenil (juvenile idiopathic arthritis)?">
-<strong>artritis idiopática juvenil (juvenile idiopathic arthritis)</strong> tiene actualmente <strong>1 noticias</strong> y 7 medicamentos relacionados.
+<strong>artritis idiopática juvenil (juvenile idiopathic arthritis)</strong> tiene actualmente <strong>1 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

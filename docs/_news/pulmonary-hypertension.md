@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 2 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 2 noticias, 8 medicamentos relacionados."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Hipertensión pulmonar (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertensión pulmonar (pulmonary hypertension)?">
-<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>2 noticias</strong> y 9 medicamentos relacionados.
+<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>2 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,6 @@ Esta página reúne las últimas noticias de salud sobre «Hipertensión pulmona
 <li><a href="{{ '/drugs/memantine/' | relative_url }}">Memantine</a></li>
 <li><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Nitroglicerina</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
-<li><a href="{{ '/drugs/olmesartán/' | relative_url }}">Olmesartán</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
 </ul>

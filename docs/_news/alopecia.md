@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 32 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 32 noticias, 10 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre calvicie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>32 noticias</strong> y 11 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>32 noticias</strong> y 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,6 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
 <li><a href="{{ '/drugs/naphazoline/' | relative_url }}">Naphazoline</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
-<li><a href="{{ '/drugs/olmesartán/' | relative_url }}">Olmesartán</a></li>
 <li><a href="{{ '/drugs/tamsulosina/' | relative_url }}">Tamsulosina</a></li>
 <li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
 <li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
