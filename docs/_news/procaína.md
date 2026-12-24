@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Procaína con las ú
 
 ## Noticias relacionadas (50)
 
+### [Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
+
+---
+
+### [Qué es la fibromialgia y por qué afecta más a las mujeres - Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5)
+
+---
+
 ### [El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">shock anafiláctico</span>
@@ -74,16 +94,6 @@ Fuente: [Diario Veterinario](https://news.google.com/rss/articles/CBMisAFBVV95cU
 
 ---
 
-### [Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
-
-2026-12-22 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
-
----
-
 ### [El TSJA niega la incapacidad permanente total a una cuidadora de Cádiz que padece fibromialgia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOUxXOWpyZGt1WEFYdndCLUt4QnRaLXlMNmpDZmljTnpVd1dhR0IzWkYxYzFwcWc0UnNOMkZ3NWZ3Vkg4OV9pMFlSSGxFUlZuTFhuelVZSDhjTXpKT2x4RGlIZUdzN0dfNklac285ejEwaVVxS3E5R2VXUl9fNFl3QkJhbzVHbGRSQ0RRdklBUlh3aU5iOUlBV1ZqRVBmM0x6THJiZTNpVTZzUlVKbjVIRHIxWW10dzhJNmJhc3RiZ2h3T2pKa0JfdTBtRHlZejUzVnc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">fibromialgia</span>
@@ -111,6 +121,16 @@ Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMi9wJBVV95cUxN
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [La Dorrego](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5)
+
+---
+
+### [Qué es la fibromialgia, cuáles son sus síntomas y por qué se presenta con más frecuencia en mujeres - La Nación](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Diario Democracia](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
-
----
-
-### [Se conforma una nueva Asociación Civil para la prevención de la anafilaxia en Entre Ríos](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
----
-
-### [Desarrollo Humano acompañó la conformación de una nueva Asociación Civil dedicada a la prevención de la anafilaxia - La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
 
 ---
 

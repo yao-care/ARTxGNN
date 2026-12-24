@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nitrofurantoína. 10 indicaciones predichas."
 permalink: /news/nitrofurantoína/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Nitrofurantoína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitrofurantoína?">
-<strong>Nitrofurantoína</strong> tiene actualmente <strong>26 noticias</strong> y 10 indicaciones predichas.
+<strong>Nitrofurantoína</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina las indicaciones predichas por IA para Nitrofurantoína con
 <p><a href="{{ '/drugs/nitrofurantoína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (31)
+
+### [ICIGA–UNSA PARTICIPA EN EL CIERRE DEL PROYECTO “GOTA A GOTA, SOSTENIBILIDAD QUE BROTA” JUNTO A LAS UGEL AREQUIPA SUR Y NORTE](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZE82SGdTRHFMbUpTNi1FODlQeVgweHllRks2NzNnU3ZHUTZReGtxN19ja3hDVkxod0lnY09HaU14Y1VubS1LXzgyV29GNEp1YjFYaVhDSGtHNXViMXBwenRTOVZReXZQS2M4VVRqMVNRZTBva1EwWDVrQ1psalRkNXRlMVZEeVN4MFhQeGpMQ3N4bkZjWnRUZ0lpTVN1VjllcGJn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [UNSA](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZE82SGdTRHFMbUpTNi1FODlQeVgweHllRks2NzNnU3ZHUTZReGtxN19ja3hDVkxod0lnY09HaU14Y1VubS1LXzgyV29GNEp1YjFYaVhDSGtHNXViMXBwenRTOVZReXZQS2M4VVRqMVNRZTBva1EwWDVrQ1psalRkNXRlMVZEeVN4MFhQeGpMQ3N4bkZjWnRUZ0lpTVN1VjllcGJn?oc=5)
+
+---
+
+### [Identifican al cobrador ‘gota a gota’ que fue baleado en Ibagué - El Nuevo Dia (Colombia)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHI1ZE44U3I2SUpyT2hmdktnVWgwWWNWMmF1Zll6UGhYSXcxcUdMV0xnRnNBNUcyM0VpXzdCTmllVjlBcktVNlRqS01OMGFja0E2c0NndTFxdlZHNGcycXBnLUFscjFMQjZ0V3RuWlFYS3pjQ0U3a3JZTWlwSE1uQnV2eVRZYVA3OFpiRXVHWEZGcFdQb0xUZlVuVERTY1hha2xaOXUxN2E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [El Nuevo Dia (Colombia)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHI1ZE44U3I2SUpyT2hmdktnVWgwWWNWMmF1Zll6UGhYSXcxcUdMV0xnRnNBNUcyM0VpXzdCTmllVjlBcktVNlRqS01OMGFja0E2c0NndTFxdlZHNGcycXBnLUFscjFMQjZ0V3RuWlFYS3pjQ0U3a3JZTWlwSE1uQnV2eVRZYVA3OFpiRXVHWEZGcFdQb0xUZlVuVERTY1hha2xaOXUxN2E?oc=5)
+
+---
+
+### [Una gota de sangre que protege el futuro: U. de Chile y Ministerio de Salud renuevan su alianza en la Pesquisa Neonatal Ampliada - Instituto de Nutrición y Tecnología de los Alimentos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEtiTW1DMXBOanRSX1pKVVJZX1pPdDd1dzVyWVZRME5CLTV4ei1zdjYzV1FkR0J2YVBKd1huMV9QR2RRbGxULVpFV1ZkdkZzOXRrcmtVZUE1STJWTGU0VjNuQjRRWnNQV0NXalYwQTVtTzZURDdqNkxYeUhwMXJWUHVaQ3Rjajl1UzRxamRDLUp0dUdzZHhRR0d6Qm9WVWhqSVpBWFNoUS14aFIw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Instituto de Nutrición y Tecnología de los Alimentos](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEtiTW1DMXBOanRSX1pKVVJZX1pPdDd1dzVyWVZRME5CLTV4ei1zdjYzV1FkR0J2YVBKd1huMV9QR2RRbGxULVpFV1ZkdkZzOXRrcmtVZUE1STJWTGU0VjNuQjRRWnNQV0NXalYwQTVtTzZURDdqNkxYeUhwMXJWUHVaQ3Rjajl1UzRxamRDLUp0dUdzZHhRR0d6Qm9WVWhqSVpBWFNoUS14aFIw?oc=5)
+
+---
+
+### [Dark Cómics, Gota a Gota y Domínguez ganan el Concurso de Escaparates Navideños de Guadalajara - Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Nueva Alcarria.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJsbklhanBTZXpFdnBLMFYyM3J2eVVuRFpiSEU0eGFpZmVEQlB0aHAyNTNSRG1KSUlYejE5ZWxrQjJneG9fSk1Lc0ZSbnpGdzhhbWRJaVZsVFlucUZqZ3A1SmJtVzM3LU5LMi1oUGI1OWlmcU9IVmpnb0hVOWpjWGc3S21JVFlfWl9iNzBZM3VDU2U5TDVQdVUwZ0RnSk9ERmJfaTBsMlFoeVBndDRQVVJkaGVLQk5pUm8yeWZHck9vaVpPYmg0eA?oc=5)
+
+---
+
+### [Galán le cierra la llave al gota a gota: comerciantes recibirán bienes gratis pa'l negocio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Alerta](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
+
+---
 
 ### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Etoricoxib. 9 indicaciones predichas."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Etoricoxib
@@ -90,6 +90,16 @@ Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
 
 Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+---
+
+### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
-
----
-
-### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
 
 ---
 

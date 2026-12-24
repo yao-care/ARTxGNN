@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amlodipina. 9 indicaciones predichas."
 permalink: /news/amlodipina/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Amlodipina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amlodipina?">
-<strong>Amlodipina</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
+<strong>Amlodipina</strong> tiene actualmente <strong>20 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Amlodipina con las �
 <p><a href="{{ '/drugs/amlodipina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (20)
+
+### [Derrapó en su motocicleta por el pavimento mojado y sufrió una hemorragia cerebral - Contacto Hoy](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Contacto Hoy](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5)
+
+---
+
+### [Muere mexicano bajo custodia de ICE por hemorragia cerebral; SRE exige aclarar las circunstancias - Radio Fórmula](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Radio Fórmula](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5)
+
+---
+
+### [Muere mexicano bajo custodia del ICE en Tennessee por presunta hemorragia cerebral](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkotZmJ4aERrOHR5X0Q5YVJYcDhHdTdubmQzdFV1cHIta3FRcUh4Rl84N0VKNEEyWThrRmtRWEFUWWtXSkV0Q3d4MFJ0SjgzTnRkcTZ5eFF6ZFpWUEJfTGxwcWo1dTUxRk9yVUxHeWJtS2hCOEdEWGpKNVIybTRHNlNRWHU3ZTJ0TE9JVF9nYVhyeG1GRlloUGNsWlJaXzJ1Wk0wS1puaHhyVWFrSENHeXZYbGNJUVIxMl9xR0Fn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Potosinoticias.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkotZmJ4aERrOHR5X0Q5YVJYcDhHdTdubmQzdFV1cHIta3FRcUh4Rl84N0VKNEEyWThrRmtRWEFUWWtXSkV0Q3d4MFJ0SjgzTnRkcTZ5eFF6ZFpWUEJfTGxwcWo1dTUxRk9yVUxHeWJtS2hCOEdEWGpKNVIybTRHNlNRWHU3ZTJ0TE9JVF9nYVhyeG1GRlloUGNsWlJaXzJ1Wk0wS1puaHhyVWFrSENHeXZYbGNJUVIxMl9xR0Fn?oc=5)
+
+---
 
 ### [Hemorragia cerebral a menor edad, asociada con beber alcohol en exceso](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2x4NnBtOFNGellMQXhPVVUzSGZvNEprNE1VQ0VBakVCa21wTmlrM00zVldDdzMwZ2g3Qm04NWRjbmpmZkhiamQ4STBGLUJEMTJyNEFPRmZETlFPTGRMb0RpOXBfQlVhN0VFbXdYRWpiUVc5YkF3MEx5RllQRTZvS1ctWTVKWHhYX2tsUmZOQmhxd3JMVF9WamlUUlVYZ9IBowFBVV95cUxORDh2SENSMmJnbk9NcWppczFITzVLS2p2cEJSNnVKVXUzY0htQjZnd2tQbXhuQ05NRWRBWjhPTjRCTlhuS1FrYjdfT0FnZk9fRGloZjZ0a0Nlc1pnQ01ETTlyWVdtNEVDaEU4NDd1LWYyX1EydEFIWDhzYnZtLXVTNXFzWTc1X3hnOHV5NGJCcExyeTVWaTQ2WE5DNnBRNnlVWTU4?oc=5)
 
