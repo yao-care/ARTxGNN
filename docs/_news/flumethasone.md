@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flumethasone. 10 indicaciones predichas."
 permalink: /news/flumethasone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Flumethasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flumethasone?">
-<strong>Flumethasone</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Flumethasone</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Flumethasone con las
 <p><a href="{{ '/drugs/flumethasone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pelada</span>
+
+<span class="news-basis">Relación: “pelada” → indicación predicha «alopecia areata» (L5)</span>
+
+Fuente: [Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
+
+---
 
 ### [Ravella adjudica la reposición de los cierres de A Pelada y Vilaxoán - Diario de Arousa](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWjA3SnM4d1hzY1hHZm50RThvWk9RZ3RNcXM0Q2Vubzd1LUxnRzdxNVRaaEtwVGFBZ18zLWl3Y0pNdGZHalVhWUNJc2xjRDJtRU5ZUjlDWm5WRXRZb0J4eDg0Nm9oZ0gybm44UWYxYUFwMHd1UDR1RGtvQVh1UXF5cmdnbWlGenJKd2l6Vk53SUl6clFqNkpON0JGZGtSZmdrdllqbG9rWUpwTFExcmJyMWtDRV9seXhFTUl3LXdJdF80aWdxY3AxYVptT0x4V0ZrOXdhOFBTWjVsVjJm?oc=5)
 

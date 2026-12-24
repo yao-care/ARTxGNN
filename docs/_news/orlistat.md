@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>26 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>28 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (28)
+
+### [Glemway: El Nuevo Fármaco que Combina Dos Moléculas para Combatir la Obesidad - Diario CAMBIO22](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGtDMW5tUGVUNWVhOWNHNU1LdWhKVzBzLUJNSkZYeTYxQWQyXzdSd3hjcDR1TEZJV1pRUzJRRjE1Z1BzZFc4SFkyVURibUVaOU5QTzlTamdJbm1zM1Nsck9vVUhMSnVCWlItV0ZEZE5BeTNuX3Fpb1Q2SzRhNzlmZHZjSXZyTTMxb01UOEh2blFNT0ZYZW9MQlp1LXNFQkxQdlc5M1Fn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Diario CAMBIO22](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGtDMW5tUGVUNWVhOWNHNU1LdWhKVzBzLUJNSkZYeTYxQWQyXzdSd3hjcDR1TEZJV1pRUzJRRjE1Z1BzZFc4SFkyVURibUVaOU5QTzlTamdJbm1zM1Nsck9vVUhMSnVCWlItV0ZEZE5BeTNuX3Fpb1Q2SzRhNzlmZHZjSXZyTTMxb01UOEh2blFNT0ZYZW9MQlp1LXNFQkxQdlc5M1Fn?oc=5)
+
+---
 
 ### [Medicamentos falsificados para diabetes y obesidad: un riesgo que puede agravar la enfermedad - El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcU9icFdaejhPckNmUFlzUzM3bG5qRHU5eDVUVUk2ckNtQVgybmFQMVBRVFlaRllmeTJTTk5ZdE9OV1k3c1dRWVhHY3RyaFhiNmQzdEtxVGZUVWJvcmI4QlRGb1ZjRTJnS3UzWWZMWnJtUVV0TG1OMnM5ZU1DcHhnT29ncEZ0cUVNb21GZkdYSVIza0QxLVBCRFExSVE4el92U1pxNG5YLTh3emFzcUUzZWszM0Vzem9XWmJ4RHgyYi1QZkpVWk1vMWs2bHRXSlVfakI0R2htR0dTeWhGb0tBWEhVcWQ?oc=5)
 
@@ -52,6 +62,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 <span class="news-basis">Relación: “obesidad” → indicación original</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p0MEMyLW9WQk1tV2UtXzlOZWZINW5oeDNmXzJ0ZEx5cVZxeEd0dXhPRWJySDNWTjVuRFlLNHhYN0U2Y1lXZ3Nsai1kcUZ0cUpEcnBHRjhOVmdxT2V0dG1SNWZOVGV3R2FXaTVjVUJFQ1B2Q2x6aUNHZUFhN01fX2VaYmd0UVJHaVpjdmtsMFJyRG9maF9WYXZ2dU9qdWtGQ2hkaTg4QzZTbVlzTTNqNUlNd3BqaGhmUThXeTlLVVJ3NFYtQ1FMN2tEMWx2QlpDc0hGdEhYdzYzNktBZWNRT9IB9AFBVV95cUxPVmZJRnNDeUdNRU9TMEhGNUVySjJSb1F3elZiRzl1b1U0TlFJZHdlMF94Q25kT3JQTC15cnBzcVB0eGFrbnJhUDlYX210bk5WTlQzTkxHVm5fOUZsSHZpdVBxemxfay1wUFZZR1NhNDhQWnZ1QUhjZm5CRFo0VVJXc2xpandnMV8zbjVFWkxPY2dKdXh6TFZsRkdQZkF2aEd3aThteWJVZFBzdk1MZUhFcHU3X3JYZHd3Ylh5MkVOSUNVNHhJTFZWY1VOaDUta01xVzR2djh0ai1pVXZfZ3dwdEs5S29weFRHLXZkR3dlSTFZUV80?oc=5)
+
+---
+
+### [FDA aprueba Glemway, una nueva inyección semanal para tratar la obesidad](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWw2UHp1NmJoVENHTXhGVXNxZk5NLTV3U2xXZm9FMENDMzJ1R0NOTTRJemg1Mzh4VkNrOXlYblFfQU1zSDlnVERqelpZZE82WU1SeXcyc2VzTDRINnpZdWFLREhJS3pzQmJfRDN0VFB6MmgwUjlOWjJ0NGxPUWVYZndlYzU3aDdqelAxSEwtcC1uV2FsdFV3RmRmUFd1X0x5ZnZfNlFsYkhjdUd3VS1tNjNB0gGmAUFVX3lxTE92SVNnRnpmQ2VsaHQtTzJ5R1BYcG5WMng5LVktbWhxMkhmbmdDTHA0YWdlLTlOVUZZTjN4Tm9Hbnpta21CdXFRTGF0SThjMFdxNlY1b0JjZmpKMXFRRTFwX1RjS2x4THl1Q253OHI1SFJEVVJPQ2VUOTBteFAyTEkzYzRENUFsSVJDS3BBajM3NEx2YW5hMXZBMkwzN2VOaVNMN21EUGc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWw2UHp1NmJoVENHTXhGVXNxZk5NLTV3U2xXZm9FMENDMzJ1R0NOTTRJemg1Mzh4VkNrOXlYblFfQU1zSDlnVERqelpZZE82WU1SeXcyc2VzTDRINnpZdWFLREhJS3pzQmJfRDN0VFB6MmgwUjlOWjJ0NGxPUWVYZndlYzU3aDdqelAxSEwtcC1uV2FsdFV3RmRmUFd1X0x5ZnZfNlFsYkhjdUd3VS1tNjNB0gGmAUFVX3lxTE92SVNnRnpmQ2VsaHQtTzJ5R1BYcG5WMng5LVktbWhxMkhmbmdDTHA0YWdlLTlOVUZZTjN4Tm9Hbnpta21CdXFRTGF0SThjMFdxNlY1b0JjZmpKMXFRRTFwX1RjS2x4THl1Q253OHI1SFJEVVJPQ2VUOTBteFAyTEkzYzRENUFsSVJDS3BBajM3NEx2YW5hMXZBMkwzN2VOaVNMN21EUGc?oc=5) · [eltiempomx.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXpoTDBBdkFmUDk5N0R0eWVjUTQ1UFBxY0w4Yy1tbHZfU2FPOU10YUZNa0pwdVJQXy1tNGJpVmVld1BQbEF4RkZtZzVBT0tqRWx0cm1Ia19iVmNSZXR1NFFsYTA0Q3VYVzRsamxZWUs3eDZWZTR6NzRTNzRpcmNjaWdBZHJNbTByRTRYVGpQVHIxdGxEZmZ4ZV9pZ0pBU21Mb0VNNktlYlhSZVnSAZ8BQVVfeXFMTUlvbjN3U2tTMUtFSU52LXEycjJQTUVIZ09ySzA1YlBNb0dDaDdWVW4zRmhHYkhWampFR3VUb1FfVjMteTNzeDR5ajFiQ19lS1Q3cnMxRFpNcDZtdTNMNm51QUxJOHhvb2NFLWJJaGdHSElGc2hncjFadFVkYkFDSXhCX19MWG5Wa1gtX3o1ODllSklTaFBQQkNPcENxM3Q4?oc=5)
 
 ---
 

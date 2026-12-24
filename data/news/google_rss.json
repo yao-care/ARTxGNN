@@ -1,113 +1,13 @@
 {
-  "fetched_at": "2026-12-24T16:20:10.301566+00:00",
+  "fetched_at": "2026-12-24T21:55:16.617542+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
-    {
-      "id": "52021af044f1",
-      "title": "Director del IMSS Bienestar reconoce que la mayoría de los hospitales carecen de almacenes adecuados para guardar medicamentos - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb1Y2eWstNWJlbEJMZDMzUmxZR0xacVdPaUJXckY2MmpBZkhOYk5UQnZiclFhZVVHdU5PdGxpYXRJSlZTV2dSZE9TazlzUEFFWGxnZXNuQU9xVXpGQmxDN2F6QVhzUEVyWUc5ZEphdlJ0eXhOVGZKRlByWHlQZV9Wd3ZyMGlnemQwck9BTW85SGNLUUlOWlRpZ1l0NWVWbnE1TW5yV3c0QWNwM3k5LXgyLVNwZklJbWRXYUpfMVUzR1JXZGxnX0hOdTNKdWhRU25VekVycl9OcFhxc1cxRGkyelFOVWV2NXY0U1ZhOGZBSWtscl9kNW9sU09idVR0d9IBmAJBVV95cUxQVkhYV2h3QnFFU1lURXFRTVNIeDZlOS1xb19OQUlucnp2OC1ZN1d3UnVkMmxJR1c1YzEtbTJJdTEyZ1Vfbm9pY1NBOGgzWlU1bWhuaGVndDUwc1l6bVNLWlVnaTJCYTNPX2RoUkdxeXJjcXhUckJpMF9Kb241cTJjUXI4YVhxb3d1dmtrTXdjWWFDd1ozcUN5QXpuWGlIc2hIY3dqZndrMGMybENKdUNlR19ldTg3N2FzdXptTGdLaWZ3MTVHWmdJWnFkbzZaN1d4cWFGVVk1bEczYzVSbkFFMkx2aTBHZHExX1UyLUktQU5hbUROdFBtd2I0b2RaNV9VZUlGWTVWVDQzVXZoaXo2UVlPRk1Ca3RG?oc=5",
-      "published": "2026-12-24T01:50:00+00:00",
-      "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com"
-      }
-    },
-    {
-      "id": "f61e5dbc7650",
-      "title": "Salud: Bianco reconoció las dificultades del sistema sanitario y Moccero planteó la preocupación por los medicamentos - La Nueva Radio Suárez",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPb0pGaGhkYVZjSEtsRzBPZDkwOC05VFc4N1FPX3lYMjYtRzlrU2xCQlAtLVJ0MGEyMWNWd3RqWl94UWNydzJSeVFfNWFYSUZ6T3BXS3BVSVRIQ2VvYzVyZTBNREFBSUVxOXRlYTJRa1hpVEtTeXh6R3NMczBHc0JpUG5PUFg5YnJDMk0waWR3STRzZVJTN0JYMjd0NDhBQlNBdnl1dmluQ3J2TjR1RldZZWZvN09VbllBNk5jblBQcm8zOFktMmRWRldkRWEyNV9rMlN2ZThaYWdjOTlva3VBV1JLTld3ZlBza1pHZjVOdXYtbmVWdWFXVEFHUl96MGVHQUpWaQ?oc=5",
-      "published": "2026-12-23T00:51:14+00:00",
-      "source": {
-        "name": "La Nueva Radio Suárez",
-        "url": "https://www.lanuevaradiosuarez.com.ar"
-      }
-    },
     {
       "id": "db0bd3b3f6f9",
       "title": "La Provincia presentó el primer lote de su propia mifepristona - Provincia de Buenos Aires |",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2ZnYmhWZ19wOG9OQWE0M1Nla2NsbVp1RDVoV3NSRlhwUGI5bDY3aTlDb0lCeGFURUxPWFM0TEFhbFB0RGloWHpFTlYxQ3lmZUJpOWZOZzBRU0t5NVg3Rzk5LVBjWGxQUzBaR202RnA1ZFV3eGJxMlpMeDE2UU1Md21rbnE2R3FwcDJPUVBTOS1nNGl2WmpxSEdtRGNrOGpHQmM2dnF2UEZlVUhhcVlpSkJRc04?oc=5",
       "published": "2026-12-21T18:30:00+00:00",
-      "source": {
-        "name": "Provincia de Buenos Aires |",
-        "url": "https://www.gba.gob.ar"
-      }
-    },
-    {
-      "id": "f978e00b1a07",
-      "title": "Río Grande recibió una importante donación de medicamentos para fortalecer los centros municipales de salud - Minuto Fueguino",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeWN5d204RWlUZ1Ytc21YM3k0Z2s2TFN0emhzSFNRWWUybDVKUVdBamUyUEgyTEhWeTZBSDVfQ0tqcDFoM2g3NGZ6SGNlNWlYV2FJS2tMVVFfekVoeGpIUGVMdHNwTEZlSWhraEZOY0NqSGhaNzZISk1QOEVXM0ZZLWVEVWVqY3RFcGhDZ3UxQmhzWjZNeTFKejNScnhmZnN3MDNTUFV4dEE5RUVybEVuV0s4RUFsaEU4UzA1dlVZUmQtT0l6TWJXNTdvMGptYjB5ZFVPV0FKeVRYYWZNbnNNRWQxeHRhR01p?oc=5",
-      "published": "2026-12-23T16:08:01+00:00",
-      "source": {
-        "name": "Minuto Fueguino",
-        "url": "https://www.minutofueguino.com.ar"
-      }
-    },
-    {
-      "id": "275dac78b5e3",
-      "title": "Incautaron más de 180 kilos de medicamentos y productos médicos sin habilitación en dos puntos de Mendoza - Sitio Andino",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc0dXeTl3NHhnSEplRDAyaU94NFdVOTQ5aFVHOEFoaF9tUzNPSnRJMTF3d3dZY1VIcGVPeFFoOXU1alVPWW5oTE8wS1BOMTlGNEVkOVppRHFiQmNfeXBTWmxnM0dScERibmRQVHM5Z0pmV1ZIbDZCampJYzVYb1RTb3I2TVRFdl93NjhQVGtBQU43ZzhzQ1VacldMTFNpRi1aR3BkNHA1YWVoUnhKNVNma0hqUVluRFZNM210LTFaTFh0eF9NWHpTb2hkWVhYVGNKc0NrSzdlNNIB3AFBVV95cUxOVktid2hjM2UtMm9RSkdaWXFLVFRfRVVaTWJqeVpvc08tdUhTS05DWEloSnp0YW1aLTNOcXpLb2Y5ejl4MUJ4NjF5anI3bEpCZDR3R1Fqcjl3SmZRZzVKY3hhVHFjbnpTX0wzQWFkTWRDVHJvZEdTVkg4SFczZm8yMGdLZVU1bWtIbEt6VEVuRloyNVNtUVVUdzM3VmNkeXV0QkFPRF8teDBVdExhUk1vSVJ3MGx5NUR5YWhJVUMzMkx3M3JGSjB2TzZ5R09udk9rcVFPM3R5TE85OG9W?oc=5",
-      "published": "2026-12-22T09:55:00+00:00",
-      "source": {
-        "name": "Sitio Andino",
-        "url": "https://www.sitioandino.com.ar"
-      }
-    },
-    {
-      "id": "4cd4a0a0806e",
-      "title": "“Pepo” Brandán vuelve a denunciar demoras en la entrega de medicamentos esenciales - El Corredor Noticias",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX2gyeHJaT0pBR1Y4VnVQQ1lLZmhCcGIzVEdTSTNjVUpKX3M4elh5UXMwZGM0WWoyaWVka0hlUXM0YlAwWFdFNm9LaWNSVE9KVkZob3UzN1hGSFZLTHZoUWxUS2RHNGRGRjdYdEdRb1VsQXlwbFZIcXUzblFYT2JRTG82Z250ajIzYzV6ZkRtSjlSRndyd1lpNXZoc2Z5bkM5WjN3QmtYbnE3NTZYZmZHRFdiY2FLVmZXT2cyV3FqZWM3bVBfRngtdXBWVzRnSXZKWEZoZkNDLTPSAd4BQVVfeXFMTm5iM2pUMUhKbDdSc1BYWGhVeUpyaFY2SlBPT1VtUS1ja2V0aXk3X0lhTDVIQWI3bXpUaDBiellTM2RWNjI5RDRaOURWd0tLdk05cloyQldScnV1VWlFWGlWTzFSNjhvQnh4TmFSZWVxNlZGU1BmZHBWUkJndWk1dmRmRDFERktfOXBIUWEwLUp5bTdGMG1EdGRLT0diTkd4bEE2aV8wcExBWXlGYmh2TzR4UDVDMHJ2dXp5R3NGSDNZQXJtdUItSlFVb0toV1BhaDc4U3JOZ2VrZnJ3a3NB?oc=5",
-      "published": "2026-12-23T12:56:23+00:00",
-      "source": {
-        "name": "El Corredor Noticias",
-        "url": "https://www.elcorredornoticias.com"
-      }
-    },
-    {
-      "id": "ba06e4f6ca1d",
-      "title": "El Gobierno cambia la Anmat: qué pasará con los medicamentos, las obras sociales y las prepagas - La Voz del Interior",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2xmazFNSEdfMkpfLW5VaXdKTjd2S2VydEVGclkwR0ZnTWFXZzNmNjQ5YndmMGJOM2lDakpVLUQteW5Xa0I4akZ5a210VHZwM0NfRG5SMHdiRGJVWnlYd3JfcHB6YUxpS2p4ZmhZd1FVMnVMWnVlVWVEeXZCUngwUl9OS0kzdVJjVWNCRVpPMlYwb2ZVcFp6QzFxOHJUcklSaWlHa3VIdDZmNExHMHQzcXZWcTdMbGhUYjRV?oc=5",
-      "published": "2026-12-21T12:26:41+00:00",
-      "source": {
-        "name": "La Voz del Interior",
-        "url": "https://www.lavoz.com.ar"
-      }
-    },
-    {
-      "id": "e627b7955714",
-      "title": "La Provincia reparte el primer lote del medicamento para garantizar la IVE - Página|12",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWVPTDJ5QlVtUzVtRnRrS251NThmRmhwOWd6a0c4UnY2UG9qbkZqbThZSnRYdWxTNk5ua3IydDNjTTdxZG5PcHg5SjhFUWxaMnNjandUM0dscWhRb2pnUFprcklEU3pNZGZXMjdxX1kyZGRTVERueVNDSDduTm1lX3JkZDZxRmRwMjBUVDFsc1hCV1RTQ3oyaEN4OXQzaVJlNEo4N3pLWDZfUnVPNUlmOURaUlQ?oc=5",
-      "published": "2026-12-21T23:04:23+00:00",
-      "source": {
-        "name": "Página|12",
-        "url": "https://www.pagina12.com.ar"
-      }
-    },
-    {
-      "id": "684ec33757fe",
-      "title": "La ANMAT cambia de nombre y recomendará qué medicamentos deberían cubrir las obras sociales, las prepagas y el Estado - TN",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYzJ6aHFKQ2ZpRXJFM0JlbTByM2pXZGZ1RjcwbnRzdXFIUFdsakc1VnhlbTItWDhheTdGX3c0SkZONHBwNGRhYXZLa1NqY2FBbWhMQVVCbWVvbnBVSjZNS2FLZ1BRM2tyWXBnSUFDNlc2TnczdGUyRVZ5ZGdFU0ZENmJVb3o2Q3dVaWZvdXlSN25EN1pCOEZNcDZpR08wZ0w0VGppXzFkYllwOVNMYzhqbWU1Y2hLaml5YVhMcXhUdXNmN0hVZ3c4bGVnSXA0cG1sU1A5dUJVeVBsWGVNYmMtR2RSaTR1X2dUa3A40gH_AUFVX3lxTE1JZEVLbERVVmRvSkRuMEExT0FHWEhQbEpTdWx4WDAtaXh0WWFKcVJybjl1cDk1ZFZtZlFIMjZ1S0hDTWFvcEJOSFlWcFZZOGZHT0RTSy1KbkxpaE5sMVhIcFRvQkd3VEtBdDNCMXhCRjk2WTVkaUdhalNIWnBueWtnRVNDeS1kaDhjOGRQdUY0NmN2TzdNQ1VzRUZ5TmEzWXNuR25XRUJlTm94SnVmb2gwYWdJY21CV3k2MGhEaF9qTFR0c29wdnltRmkxdXFNZmJVVF9ta1lXd0tEYnhGa01YdzdFVEZqd0dpZVpXb0FGNlJISzNLeWJySndPUEphMA?oc=5",
-      "published": "2026-12-21T07:38:02+00:00",
-      "source": {
-        "name": "TN",
-        "url": "https://tn.com.ar"
-      }
-    },
-    {
-      "id": "05e8ad777554",
-      "title": "Superintendencia de Salud le puso freno a Coosalud EPS por quejas por falta de medicamentos y tratamientos: ordenó medidas cautelares - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdF93OFJCMFR6TXdFTFFlQkpvTnd2dEdBMjVFQmZ6eDROZlJyak9rWXFrdWstR0otOEpuS3FEWWtCVTB5STF2S3hkQ1c2alZTdXdZQldzR3ZzMFZ2Y1NORGFWbUptVmpydHIxOEVMd3BneUNWamRCYUNjSUc4TTBMMDFSVFBZbldQNlRscjlBU2JjYlliVktpQ0RvclpjLXFackNwMU9wVkZIYlR0NHpYVGMtajVKMkdFSWxlb2szZGlzaTNOYzZ4UTdZZG0wNEFDTTlwTEp3LUlFVWRkNWRYOHozeWRWWnd4T0VmemtmTy1Ma3kxWlY1SFdHeHByZUtEU0VlY3NjdHXSAaMCQVVfeXFMUEo0QlB4eXRfbDRWa1NXUnR0ODBwcXdEU3ROUmxBSlhKbmtqTGlfWjJmTXFZNHl1Wnoza2tZS3dnQktacFF3XzlBQUFtb1VVSF9EV2ZaUkVjcjRkNnJIdzM2YUstYVctNDZ2OVJNbW5Tb25RZFpMdWZ6Y1ZqQTFPNnRxOG5DVFVCOFd1YVl2dEF6SGdsUVA1eW5VVXFVSDE0UzRsdDduYW9tdm9QMnMzS3NqdTlFb3N5REtCdGNreG1tQTI2dW1fQ0RHWWVnVnZybGFqQ3dHTmRfRzVBZWV4azhydVlmSmRaejZxRTJadjJJb0RoZ1dfTk9JWWdrUXhaUUtTSXNiOERxRGRMQXYxM2JtVGVaUVNiUUoyR3pESnowMU1F?oc=5",
-      "published": "2026-12-22T18:43:00+00:00",
-      "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com"
-      }
-    },
-    {
-      "id": "01a05fe67879",
-      "title": "La Provincia comenzó a producir y distribuir Mifepristona en hospitales públicos - Provincia de Buenos Aires |",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3FQZWtURnd1dzlvRW1IaXcycnptZG5aUUhva09RY21aV0ZrME1UY0ZuWTN4SHpHSVJxZGJVdTdOMDc2N09KWGgxejZ4aWxBOXRaM2lROUZCLXhCazdMczZUNUx2V0FGUmE5al9aTm9fUFNuc2JMSzBzOXhlOHQzaFRFcnBvYkloUUxvZ01NU25wS1ZnYnBvTXJwQlRXYnRLamZXMVVLb0g0MkZkMjc0U1dEcUcycnNVYTlyVU5XQUZRbGVlTzBB?oc=5",
-      "published": "2026-12-24T14:08:53+00:00",
       "source": {
         "name": "Provincia de Buenos Aires |",
         "url": "https://www.gba.gob.ar"
@@ -124,16 +24,6 @@
       }
     },
     {
-      "id": "bc5a2fb185f6",
-      "title": "El creciente consumo de medicamentos para bajar de peso hace que la temporada festiva se presente muy diferente. Enlace en comentarios. - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1k1TVZjeEl2alRIaGhYVUR3WUFOSFluYkxrZ0ZmNmswZS1aSmRwTWRDbXVSNklOSE95Q1A5Q3l4WWVsQm5sZ1BKdXBubTdJbFVJSlBqTHNXS2s2SWVpM1Flc1NOeHpZV2JwbzFXaHg3bHhRZnJ5aXNNbjJkREt0Q29FSGNzbzVlYnFZNDdSOFlJMElCeUgta0o2X1Nwc1FMdktPdzVpMk5YLXlTYnNlcnIyc0U0X3p4TEJETVNVbC1UUGtBWjVuOUZhbXBHM25jbXhsZUhDVFdVQQ?oc=5",
-      "published": "2026-12-23T23:18:07+00:00",
-      "source": {
-        "name": "Facebook",
-        "url": "https://www.facebook.com"
-      }
-    },
-    {
       "id": "1ae35df0eec2",
       "title": "Río Grande recibió una donación de medicamentos para sus centros de salud - Del Fuego Noticias",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaV9aS2h6WkZ3aURaQjRZZWp1MDlOckFzQ2luM09LQWZDd3NJa1V1ZlM2QWpEY2dxLTJ6UkVqb3RMSEtnOTVyZFUxdUJqOEloZUVxWWZXb0VKQXI5Mjg3Ym9QNUdMZHplOVRuM1dabWxVX0NHQ2hmbVltaWZQMC1vUHRwRU93QmlQYTFER0pzczJBSVJvNEVuc2FnbHlFdko1WnMzWWluOTNNdw?oc=5",
@@ -141,16 +31,6 @@
       "source": {
         "name": "Del Fuego Noticias",
         "url": "https://delfuegonoticias.com.ar"
-      }
-    },
-    {
-      "id": "0cd8b9b52086",
-      "title": "Atención jubilados: PAMI cambia la forma de retirar medicamentos en las farmacias en 2027 - Clarin.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT1pkOF90bE1LWllNRGhVeWZ3d1lEOEtjVTJVVmIwMUxNUTU0SVd5WnNmQkRxUWtEMmREQndYQzV6ajhUQW9PUFhrSlFGZkVPUnFxLXhwVEFHV0RfZjlGdUY4UTJxMU5KQ09Jd3VNdjRnUGR6QllmZVhRQUdEa1hwZnV3UkhDQjBZSWhoU3pxVS1oRUYycGhqWkU5TDI4VGFwNUZiUE1YRm5mT3FHVnE0X2VKcXRyWmVrMVU0RXNheHBGUU5DZjI2VG9IZFpNZw?oc=5",
-      "published": "2026-12-24T11:00:08+00:00",
-      "source": {
-        "name": "Clarin.com",
-        "url": "https://www.clarin.com"
       }
     },
     {
@@ -164,13 +44,23 @@
       }
     },
     {
-      "id": "7ab97d7a37be",
-      "title": "Robaron medicamentos del Centro de Salud de Las Tunitas - El Eco",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0F6NV9WNF9WSjZWbGItTVJQNmFRTXViaXVEMWt5U2NRS0k4b204LUJHT2dUYjBvU1NxUWpmRG5tMnZSNThnREhvcnEyT3FXUlNBU21jTjR1cmlCS3NURUdNTzdTRGVzaGliWUxZT21nZ1BCVmJqdWtHM2lFcEZfSENEdVdWM090ZDQtYkc4T0RMRlBJemc?oc=5",
-      "published": "2026-12-21T15:41:27+00:00",
+      "id": "0cd8b9b52086",
+      "title": "Atención jubilados: PAMI cambia la forma de retirar medicamentos en las farmacias en 2027 - Clarin.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT1pkOF90bE1LWllNRGhVeWZ3d1lEOEtjVTJVVmIwMUxNUTU0SVd5WnNmQkRxUWtEMmREQndYQzV6ajhUQW9PUFhrSlFGZkVPUnFxLXhwVEFHV0RfZjlGdUY4UTJxMU5KQ09Jd3VNdjRnUGR6QllmZVhRQUdEa1hwZnV3UkhDQjBZSWhoU3pxVS1oRUYycGhqWkU5TDI4VGFwNUZiUE1YRm5mT3FHVnE0X2VKcXRyWmVrMVU0RXNheHBGUU5DZjI2VG9IZFpNZw?oc=5",
+      "published": "2026-12-24T11:00:08+00:00",
       "source": {
-        "name": "El Eco",
-        "url": "https://www.eleco.com.ar"
+        "name": "Clarin.com",
+        "url": "https://www.clarin.com"
+      }
+    },
+    {
+      "id": "4a8f8feaa031",
+      "title": "Salud recuerda que los medicamentos solo pueden venderse en farmacias habilitadas - Prensa Río Negro",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlZqaUlBX2tKeC15U1hTcE4tazUxb2puU2pQZ3ZvRTZ3OHhOUV9LU3JmZDREV1J1YmVkdGxzaHdjUXNXeUV5dndjbEtaNloydmFQNHY5THktWlFTRDRfN3RKdFFXZ19wYmNoS0Q4Nl9aSHpWMUNlNksxUGhtUmtYTUFYdlYxWlFRWDNtSTBNSWswX0ZiVWpKQVhOdlBRZHg5QXNBRnl5cnllVWFsd3VVUDZuUEExZUVVcTRLU2dBMnlyQXEyUGc?oc=5",
+      "published": "2026-12-08T12:32:04+00:00",
+      "source": {
+        "name": "Prensa Río Negro",
+        "url": "https://prensa.rionegro.gov.ar"
       }
     },
     {
@@ -184,13 +74,33 @@
       }
     },
     {
-      "id": "35ec6b7a8269",
-      "title": "La Fundación Bienestar entregó insumos al Centro Municipal de Salud N°1 - Infofueguina",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1ZobW5rcUtWU2kxVUZaMkEwRWVmbmdDTHBSdFJJUWx5QWRRaTZoODAybTlHQjFmOHkwaklLaUpFcWdTX1g4VVVKdzg4OHZWVHVXYkwyekFkVVQ4WHdXdWZTaHp4MXFUUmF1a1FQRVNwem83RTl0NTB5MWFqNlhySFNSamxKUnlTSHF3Z09qMExhd0dBT182TFVhZjVjbXB3eGdJZTd6bFE0SWNFTFhUV3U1b0FLY3RLdWNvZGljN1JPQVB1ZExLdURtcDlzUHVFaDRaTXFuRi1ZUQ?oc=5",
-      "published": "2026-12-24T07:15:00+00:00",
+      "id": "bc5a2fb185f6",
+      "title": "El creciente consumo de medicamentos para bajar de peso hace que la temporada festiva se presente muy diferente. Enlace en comentarios. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1k1TVZjeEl2alRIaGhYVUR3WUFOSFluYkxrZ0ZmNmswZS1aSmRwTWRDbXVSNklOSE95Q1A5Q3l4WWVsQm5sZ1BKdXBubTdJbFVJSlBqTHNXS2s2SWVpM1Flc1NOeHpZV2JwbzFXaHg3bHhRZnJ5aXNNbjJkREt0Q29FSGNzbzVlYnFZNDdSOFlJMElCeUgta0o2X1Nwc1FMdktPdzVpMk5YLXlTYnNlcnIyc0U0X3p4TEJETVNVbC1UUGtBWjVuOUZhbXBHM25jbXhsZUhDVFdVQQ?oc=5",
+      "published": "2026-12-23T23:18:07+00:00",
       "source": {
-        "name": "Infofueguina",
-        "url": "https://www.infofueguina.com"
+        "name": "Facebook",
+        "url": "https://www.facebook.com"
+      }
+    },
+    {
+      "id": "6d2cab5bce06",
+      "title": "Novo Nordisk: campaña y estrategia de precios - Pharmabiz.NET",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XcUFHcWNmZTB3VWpMSVNZbjBTN1hUVTJHNDdVTzdSU1pjZGVqTURDd2lyclRrVzY1MDNjdzBGUTNSck1HZE1KV3FVR2hfOE5IR0Q4LXMzNTlQSENaTUJnRTNaQUFwd2UxQjNQaGFLbFdwTXZWUmphTm1MUQ?oc=5",
+      "published": "2026-12-24T19:45:06+00:00",
+      "source": {
+        "name": "Pharmabiz.NET",
+        "url": "https://www.pharmabiz.net"
+      }
+    },
+    {
+      "id": "e627b7955714",
+      "title": "La Provincia reparte el primer lote del medicamento para garantizar la IVE - Página|12",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWVPTDJ5QlVtUzVtRnRrS251NThmRmhwOWd6a0c4UnY2UG9qbkZqbThZSnRYdWxTNk5ua3IydDNjTTdxZG5PcHg5SjhFUWxaMnNjandUM0dscWhRb2pnUFprcklEU3pNZGZXMjdxX1kyZGRTVERueVNDSDduTm1lX3JkZDZxRmRwMjBUVDFsc1hCV1RTQ3oyaEN4OXQzaVJlNEo4N3pLWDZfUnVPNUlmOURaUlQ?oc=5",
+      "published": "2026-12-21T23:04:23+00:00",
+      "source": {
+        "name": "Página|12",
+        "url": "https://www.pagina12.com.ar"
       }
     },
     {
@@ -214,13 +124,13 @@
       }
     },
     {
-      "id": "4a8f8feaa031",
-      "title": "Salud recuerda que los medicamentos solo pueden venderse en farmacias habilitadas - Prensa Río Negro",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlZqaUlBX2tKeC15U1hTcE4tazUxb2puU2pQZ3ZvRTZ3OHhOUV9LU3JmZDREV1J1YmVkdGxzaHdjUXNXeUV5dndjbEtaNloydmFQNHY5THktWlFTRDRfN3RKdFFXZ19wYmNoS0Q4Nl9aSHpWMUNlNksxUGhtUmtYTUFYdlYxWlFRWDNtSTBNSWswX0ZiVWpKQVhOdlBRZHg5QXNBRnl5cnllVWFsd3VVUDZuUEExZUVVcTRLU2dBMnlyQXEyUGc?oc=5",
-      "published": "2026-12-08T12:32:04+00:00",
+      "id": "35ec6b7a8269",
+      "title": "La Fundación Bienestar entregó insumos al Centro Municipal de Salud N°1 - Infofueguina",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1ZobW5rcUtWU2kxVUZaMkEwRWVmbmdDTHBSdFJJUWx5QWRRaTZoODAybTlHQjFmOHkwaklLaUpFcWdTX1g4VVVKdzg4OHZWVHVXYkwyekFkVVQ4WHdXdWZTaHp4MXFUUmF1a1FQRVNwem83RTl0NTB5MWFqNlhySFNSamxKUnlTSHF3Z09qMExhd0dBT182TFVhZjVjbXB3eGdJZTd6bFE0SWNFTFhUV3U1b0FLY3RLdWNvZGljN1JPQVB1ZExLdURtcDlzUHVFaDRaTXFuRi1ZUQ?oc=5",
+      "published": "2026-12-24T07:15:00+00:00",
       "source": {
-        "name": "Prensa Río Negro",
-        "url": "https://prensa.rionegro.gov.ar"
+        "name": "Infofueguina",
+        "url": "https://www.infofueguina.com"
       }
     },
     {
@@ -231,6 +141,26 @@
       "source": {
         "name": "Gustavo Sylvestre",
         "url": "https://gustavosylvestre.com"
+      }
+    },
+    {
+      "id": "52021af044f1",
+      "title": "Director del IMSS Bienestar reconoce que la mayoría de los hospitales carecen de almacenes adecuados para guardar medicamentos - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb1Y2eWstNWJlbEJMZDMzUmxZR0xacVdPaUJXckY2MmpBZkhOYk5UQnZiclFhZVVHdU5PdGxpYXRJSlZTV2dSZE9TazlzUEFFWGxnZXNuQU9xVXpGQmxDN2F6QVhzUEVyWUc5ZEphdlJ0eXhOVGZKRlByWHlQZV9Wd3ZyMGlnemQwck9BTW85SGNLUUlOWlRpZ1l0NWVWbnE1TW5yV3c0QWNwM3k5LXgyLVNwZklJbWRXYUpfMVUzR1JXZGxnX0hOdTNKdWhRU25VekVycl9OcFhxc1cxRGkyelFOVWV2NXY0U1ZhOGZBSWtscl9kNW9sU09idVR0d9IBmAJBVV95cUxQVkhYV2h3QnFFU1lURXFRTVNIeDZlOS1xb19OQUlucnp2OC1ZN1d3UnVkMmxJR1c1YzEtbTJJdTEyZ1Vfbm9pY1NBOGgzWlU1bWhuaGVndDUwc1l6bVNLWlVnaTJCYTNPX2RoUkdxeXJjcXhUckJpMF9Kb241cTJjUXI4YVhxb3d1dmtrTXdjWWFDd1ozcUN5QXpuWGlIc2hIY3dqZndrMGMybENKdUNlR19ldTg3N2FzdXptTGdLaWZ3MTVHWmdJWnFkbzZaN1d4cWFGVVk1bEczYzVSbkFFMkx2aTBHZHExX1UyLUktQU5hbUROdFBtd2I0b2RaNV9VZUlGWTVWVDQzVXZoaXo2UVlPRk1Ca3RG?oc=5",
+      "published": "2026-12-24T01:50:00+00:00",
+      "source": {
+        "name": "Infobae",
+        "url": "https://www.infobae.com"
+      }
+    },
+    {
+      "id": "01a05fe67879",
+      "title": "La Provincia comenzó a producir y distribuir Mifepristona en hospitales públicos - Provincia de Buenos Aires |",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3FQZWtURnd1dzlvRW1IaXcycnptZG5aUUhva09RY21aV0ZrME1UY0ZuWTN4SHpHSVJxZGJVdTdOMDc2N09KWGgxejZ4aWxBOXRaM2lROUZCLXhCazdMczZUNUx2V0FGUmE5al9aTm9fUFNuc2JMSzBzOXhlOHQzaFRFcnBvYkloUUxvZ01NU25wS1ZnYnBvTXJwQlRXYnRLamZXMVVLb0g0MkZkMjc0U1dEcUcycnNVYTlyVU5XQUZRbGVlTzBB?oc=5",
+      "published": "2026-12-24T14:08:53+00:00",
+      "source": {
+        "name": "Provincia de Buenos Aires |",
+        "url": "https://www.gba.gob.ar"
       }
     },
     {
@@ -254,16 +184,6 @@
       }
     },
     {
-      "id": "eba201a255d5",
-      "title": "El Gobierno refuerza el presupuesto de Salud para garantizar medicamentos, vacunas y el funcionamiento de hospitales de alta complejidad - Argentina.gob.ar",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVG1aazhUR2tKSkQwMkdibk9hMUROUmM5U3JPdHBRWVJXa1lHd25CYjBjT3RKVmJRejJLcUJlM3lKNmcwcjNyTGY4T2kwLU5neDF5d2pkeDNPU2VZUnN3NnQwaDlVNTc2N29xZnpubTVTOWNob3pUR0YyNkVFRDNKSGJnakxzeHZiY0FYR2NLZF9aTG5qRTh3U0twTkNpSHNiYWNlZE5yajZXaWJiZVpXRE1tZE0yQzdqekFnUXJFWDRMUQ?oc=5",
-      "published": "2026-09-04T07:00:00+00:00",
-      "source": {
-        "name": "Argentina.gob.ar",
-        "url": "https://www.argentina.gob.ar"
-      }
-    },
-    {
       "id": "e90856ac6eee",
       "title": "Enzo lleva 10 años en PROFARSE elaborando medicamentos para todos los rionegrinos - Gobierno de Río Negro",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRHpSZFR0WUdCQUVxTWI1RVdXZ1pMUnMxanE1TERIdFllbko2NGxvaFpaeS1EeHhDd19rWEVMdE93RDBCM2lxaWkzajJjQnNEeVBMemlXZ1RNd2ZzMEtlcVFYRDZKbDR0bGtwOGxUVkt6dHhsYU53RXZMeVNfRnJRMzBXM1pZbUpOTDFvc2xRaUJHWk05a0R2bDhCZUx2dnVOOEhDc0o2ZWNLcWVsQktfcDlHNGVnWVhVS2JfWg?oc=5",
@@ -274,13 +194,13 @@
       }
     },
     {
-      "id": "618a2e98e7ac",
-      "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXZkxWbS11eDlGTXdHXzZmRU00TEdsVkRpY0lsTDExVDkxajVweDNHaXE0WFA3ZGVudnVyODZkLWQwTXltT3g3T3A2d2pKV3ROd0JNcktBNjJqRTY50gFiQVVfeXFMTjAySmwxUUVSQVM1bEpQdS1handyazJsY2RmamF4Ri1uQjhQeGpmTlI5NXdER1RpQmZEc1NaQnJLNXdRM2JzS0JRTWhQaXIzWlZZY3dQR18yQ2FaUFMwUW50Q1E?oc=5",
-      "published": "2026-12-23T11:42:41+00:00",
+      "id": "eba201a255d5",
+      "title": "El Gobierno refuerza el presupuesto de Salud para garantizar medicamentos, vacunas y el funcionamiento de hospitales de alta complejidad - Argentina.gob.ar",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVG1aazhUR2tKSkQwMkdibk9hMUROUmM5U3JPdHBRWVJXa1lHd25CYjBjT3RKVmJRejJLcUJlM3lKNmcwcjNyTGY4T2kwLU5neDF5d2pkeDNPU2VZUnN3NnQwaDlVNTc2N29xZnpubTVTOWNob3pUR0YyNkVFRDNKSGJnakxzeHZiY0FYR2NLZF9aTG5qRTh3U0twTkNpSHNiYWNlZE5yajZXaWJiZVpXRE1tZE0yQzdqekFnUXJFWDRMUQ?oc=5",
+      "published": "2026-09-04T07:00:00+00:00",
       "source": {
-        "name": "BBC",
-        "url": "https://www.bbc.com"
+        "name": "Argentina.gob.ar",
+        "url": "https://www.argentina.gob.ar"
       }
     },
     {
@@ -294,6 +214,16 @@
       }
     },
     {
+      "id": "618a2e98e7ac",
+      "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXZkxWbS11eDlGTXdHXzZmRU00TEdsVkRpY0lsTDExVDkxajVweDNHaXE0WFA3ZGVudnVyODZkLWQwTXltT3g3T3A2d2pKV3ROd0JNcktBNjJqRTY50gFiQVVfeXFMTjAySmwxUUVSQVM1bEpQdS1handyazJsY2RmamF4Ri1uQjhQeGpmTlI5NXdER1RpQmZEc1NaQnJLNXdRM2JzS0JRTWhQaXIzWlZZY3dQR18yQ2FaUFMwUW50Q1E?oc=5",
+      "published": "2026-12-23T11:42:41+00:00",
+      "source": {
+        "name": "BBC",
+        "url": "https://www.bbc.com"
+      }
+    },
+    {
       "id": "2745651087f0",
       "title": "Salud refuerza las reservas de medicamentos e insumos en hospitales departamentales ante posibles cortes... - Si San Juan",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeE5ULThZd0wydFV3eF9Vb0toS2VtQ1huX3RKeEZqYVREcF9sbmd1REFnX05kT0h5NFlBZEVPMXVVdWdteVVZNGU4b01oWlYtRDVHbGMwUEZpQzROeE1iTU90c0F0c1RaRVVhV1pKZzM2b3VmTG8tSElPUXE1TDBiNWRfSWRiVnIwbHlYb0psS19wdWx0M3MyWklpLTgwb2pwYlBxeURIeDJQNnNxOWhjZ2wyZXBxejVqSFkyTVRvZGI5NWI4b3FTbVNsSEkxYS1zRHB4UnFNUnJQSTY0MXZTZFZ4MTJMS1JkZ0JySldSV21IbGlSOGlz0gH8AUFVX3lxTE5yTTQteE5PSlRjZ0JXVENOQXZWdy1EVzV1TnpRX2hkdTVyXzBtY1dNSEhQZ21seDhxMUlfMFotLUIzeGtNZER5Q0ZPVWNwYzg4Z3dvOHJOQjNJd0pSNmN3RXpnWjNtT3FkVTNGODA0S0Jfc1hhR3EyY1Z4REZWU1JWN1YxUndQellIS1lUb0NNendnS2Q1ckUzUm1sdlJicG5uc2pFVnNneGdKS3puTmJVb3pnLWhwbFIxTDhCUjNHVEhEUXZiVm5BeGJySmdYcmVrclhoeVcwQmRhbmJhbkRJYUJpVG41alhHaEpHbW94d2JWZWV3OU14MFFPNQ?oc=5",
@@ -304,20 +234,20 @@
       }
     },
     {
-      "id": "72af2d7773c1",
-      "title": "ANMAT pasa a ser Agencia Nacional de Medicamentos y Análisis de Tecnología Sanitaria y absorbe CONETEC - CureCompass",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDQzVlZwZVVPZ3Ntd2dESjYzQkpPLW9vSjA3cUhsTE1VVE1BMzdRM0IzLU9EaTJtdzA0dWwwMXVNUFVnOERPbkJLWjh2WEJaQ2F2M1lfb2p3RGY5Z3FhdjZ6Mmp3ai1kc2xuV0tqMkZVTlZwNVFEWTJjeDRLSG93UTlxbXB3X0RxZW5zMV9QSnpNUmZVR0xicVBCMEwxc25KYm1Cd0xhZ0k4SEhfNk1RREpoQkI1VFE1NHBwYkhfT1dZQnF3YmxpZldR?oc=5",
-      "published": "2026-12-21T15:12:43+00:00",
-      "source": {
-        "name": "CureCompass",
-        "url": "https://curecompass.com.ar"
-      }
-    },
-    {
       "id": "320a809502cd",
       "title": "Bolivia traza una ruta de trabajo para ampliar el acceso a medicamentos de alto costo y tecnologías sanitarias a través de la OPS - Pan American Health Organization (PAHO)",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGdKdjZZanBaV0xBb0RwNW03c3hCb2FtX2k3bFk2RV8tQmxCeDZseGJoNW5zSWhyUGVCUXBLQlRWcThKMWdtVTZCT0FibnZ1eUJGS3RFYmpMZE9nYUdIZlZPSE1TUDh2cE41X2d0YkJqNFhKQ3J2SjFTN2tYdGdnUm5IcDFnRjFoOGxhTjRLeTlDRko0MmIxOFR5cnRMd3BEN0JubDA2dUNVY2FGdG5pYXBlZHE?oc=5",
       "published": "2026-12-14T18:30:11+00:00",
+      "source": {
+        "name": "Pan American Health Organization (PAHO)",
+        "url": "https://www.paho.org"
+      }
+    },
+    {
+      "id": "2fb2f2228676",
+      "title": "Paraguay inicia la evaluación de su sistema regulatorio de medicamentos con una herramienta de la OMS - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUhza2xVdlprTXdhLXZ6ejBZV2RSQkIyQ19EUEtoN3BpRUh1bG5RSktMVjlZd1Fqc3JCMFdEdUxzVjJyUnNPNzAyWUJ4RzdRMjNESWZLMHRBcUdTM2ItSlp0VzRrSktleERQQTZFM2dDV2pZRmRnYjZXWkM0N2FNbFpYMzVmdUVxcGM0eHVBOTJ5NlQ4WjM3Z0JPLWdCV3gzamcxNEVzLTFXc1FYT0tMN1psbkVvaURRS0w2SkdR?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
       "source": {
         "name": "Pan American Health Organization (PAHO)",
         "url": "https://www.paho.org"
@@ -334,23 +264,13 @@
       }
     },
     {
-      "id": "a54c1c3a7760",
-      "title": "Sanidad anuncia casi tres meses de desabastecimiento para un tratamiento de la osteoporosis, aunque hay alternativas - Xataka",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaXA4UDQwMl83NVE4RHhUblJHamJiNXNTdW5lV0NCSE1TWWgzQVVnbkltczJ5eHg0bElydDJzYVVERTNHQXlfT1kxMWxDU2VfZHQyVmVMSFc3RURIVzNMTGFsYV9yZWdXZHlCdXRxRlhvX25sSEM0aE50bjJvaHE4MFlwdHhncWZTZ2VtV0xaZHBkTk9JVnJBcjlCMWUzY3NsRXZXM3E4RmhUWFZ6emFCc3ByYWcxeWExYjNEZWJxdU1SZDhkUTl4cVlpWlNLM2piaVHSAdcBQVVfeXFMTmVkeGMyWmwxc05uaXJVR3JzZkxURTd1eGtrbEtWb0lKVlBSYkltclNBeXNpOF9uWTdyUm1QX1l5YUpIZTlwb0RrUExMVWxHU2dybUMwNUpSN2RYRUN1Ri1iQ3VqNlNXdXVIT01IRWFQRTNkVXlkcXJNeTJ0ZzBhTFNXQUcxcDg4MmUwLWxxcUZHZkdXN2FmcFhiM1hwSGY3V3NLTXdaVDF2eWpjWklSRjlrQ0xweVlBMGFSVjE2dzR4blpFU1NZaW95ZHJLZjhMT3lsUzA3Y2s?oc=5",
-      "published": "2026-12-24T10:31:00+00:00",
+      "id": "275dac78b5e3",
+      "title": "Incautaron más de 180 kilos de medicamentos y productos médicos sin habilitación en dos puntos de Mendoza - Sitio Andino",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc0dXeTl3NHhnSEplRDAyaU94NFdVOTQ5aFVHOEFoaF9tUzNPSnRJMTF3d3dZY1VIcGVPeFFoOXU1alVPWW5oTE8wS1BOMTlGNEVkOVppRHFiQmNfeXBTWmxnM0dScERibmRQVHM5Z0pmV1ZIbDZCampJYzVYb1RTb3I2TVRFdl93NjhQVGtBQU43ZzhzQ1VacldMTFNpRi1aR3BkNHA1YWVoUnhKNVNma0hqUVluRFZNM210LTFaTFh0eF9NWHpTb2hkWVhYVGNKc0NrSzdlNNIB3AFBVV95cUxOVktid2hjM2UtMm9RSkdaWXFLVFRfRVVaTWJqeVpvc08tdUhTS05DWEloSnp0YW1aLTNOcXpLb2Y5ejl4MUJ4NjF5anI3bEpCZDR3R1Fqcjl3SmZRZzVKY3hhVHFjbnpTX0wzQWFkTWRDVHJvZEdTVkg4SFczZm8yMGdLZVU1bWtIbEt6VEVuRloyNVNtUVVUdzM3VmNkeXV0QkFPRF8teDBVdExhUk1vSVJ3MGx5NUR5YWhJVUMzMkx3M3JGSjB2TzZ5R09udk9rcVFPM3R5TE85OG9W?oc=5",
+      "published": "2026-12-22T09:55:00+00:00",
       "source": {
-        "name": "Xataka",
-        "url": "https://www.xataka.com"
-      }
-    },
-    {
-      "id": "2fb2f2228676",
-      "title": "Paraguay inicia la evaluación de su sistema regulatorio de medicamentos con una herramienta de la OMS - Pan American Health Organization (PAHO)",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUhza2xVdlprTXdhLXZ6ejBZV2RSQkIyQ19EUEtoN3BpRUh1bG5RSktMVjlZd1Fqc3JCMFdEdUxzVjJyUnNPNzAyWUJ4RzdRMjNESWZLMHRBcUdTM2ItSlp0VzRrSktleERQQTZFM2dDV2pZRmRnYjZXWkM0N2FNbFpYMzVmdUVxcGM0eHVBOTJ5NlQ4WjM3Z0JPLWdCV3gzamcxNEVzLTFXc1FYT0tMN1psbkVvaURRS0w2SkdR?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "source": {
-        "name": "Pan American Health Organization (PAHO)",
-        "url": "https://www.paho.org"
+        "name": "Sitio Andino",
+        "url": "https://www.sitioandino.com.ar"
       }
     },
     {
@@ -364,26 +284,6 @@
       }
     },
     {
-      "id": "7d4d11cbe320",
-      "title": "Salud conecta la atención primaria y las farmacias comunitarias para mejorar la gestión de la medicación - www.caib.es",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcTNBRWg2N1BseWRjVlJpVEktRkhTVU9PVXRJXzhQU2ViaFd4UkhRbHJoakpSMTJhNENzNzd3bTBUd2tfR3lWX2s3NVNpTTRYVlJoRm5UcU51aWd0QnN6a09SM0ZERnFJNUJHZGlZZXl1akRCY0NYamRfdmtsM3RENFlHUTA4NDZFREdSaEwyRlpOQXUwMGtxaThLaVM3dDZxYml3SWNILVNmdkhWMG81ZW9CNnJzREVaMWZkSG0wWDkwWXhTTkUzWFhBOGVjSTVhSkFRbVBlbWZfN0MxcDNDRHc5elhvaVBkRVlHR2poc3otSG5jSVA4?oc=5",
-      "published": "2026-12-24T02:48:45+00:00",
-      "source": {
-        "name": "www.caib.es",
-        "url": "https://www.caib.es"
-      }
-    },
-    {
-      "id": "fc74674ddb69",
-      "title": "Secuestran casi 5 mil anabólicos ilegales en Villa Lugano - Diario El Norte - San Nicolás",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEVaSXp5c0RuM2ktcTVFNTBuU3E0bFBTMzhJdzBkTmg1Qjg2M2t0UW03aVpjdmxURE8zTXk5UDFZOXEydVNQc0J5ZzZIbFBlc0ZWNF9NUkJvVElZNFhYalRla0tSZHhFbGR0Y05LNDlJWmhINjlsazM2cXVxRXZjVWdONXp6VDU2WDNEeXFTWXU?oc=5",
-      "published": "2026-12-24T15:03:44+00:00",
-      "source": {
-        "name": "Diario El Norte - San Nicolás",
-        "url": "https://diarioelnorte.com.ar"
-      }
-    },
-    {
       "id": "b1aa4999255f",
       "title": "Salud Pública garantiza la provisión de medicamentos ante la falta de envíos del programa nacional Remediar - Gobierno de la Provincia de Salta, Argentina",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWtMaFFhVG1QekRhR3Q4SlRldXc4ZF9zaXNsTnVUQVR4VGQtOWkwTXRNbzZsM0xDZm5pUzVSOGRtdWJ4bV92a0F0dFhQN3ZqY0ZVOElhTVpJcVJoSWlMMmVRaE5qYWhnTDNhd2N3R1RndnRkb09YWmJlaFgyX00wci10eVNBVzc4Q2xaTkZpZEpJN2pRSm1PdjVKWXByNThvbDlLU1R6b3EwRzR5YlhTbGNDZWppUGV2enByUmZBT0R5cXdHS3NyUDVxZlNROGpXLUxsWm1remJMT1VwN0lNRENld1lKWlJJaEMw?oc=5",
@@ -391,36 +291,6 @@
       "source": {
         "name": "Gobierno de la Provincia de Salta, Argentina",
         "url": "https://www.salta.gob.ar"
-      }
-    },
-    {
-      "id": "b2835fff683c",
-      "title": "Cooke hace balance de su mandato al frente de la EMA: «Ha sido un privilegio trabajar por los pacientes, la salud pública y la ciencia - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaVThQU1M4UERfVFE4aTJfUGVWQTJfMlZheU1yaUJ0NlRyZXVOUlZDd0QxZk9FSHJFcE5HYWxIdnZqWTVlTkRySU93VTFyWWM3TWVQcWpaYUJHYlhYeERxYXdMcnlnQk9qaWZBYkZhWQ?oc=5",
-      "published": "2026-12-21T15:05:03+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
-      }
-    },
-    {
-      "id": "b63ecd5b8881",
-      "title": "Cáncer y trombosis: por qué se forman trombos y cómo se tratan - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5",
-      "published": "2026-12-23T23:01:00+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "ec565da259af",
-      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5",
-      "published": "2026-12-24T13:02:39+00:00",
-      "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com"
       }
     },
     {
@@ -434,13 +304,13 @@
       }
     },
     {
-      "id": "ab92396815db",
-      "title": "Provincia presentó su propia mifepristona y comenzará a distribuirla en hospitales y centros de salud - 0221",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM0swWWFNbzYxc0xXOXpkQjBLcjlzSGhaeGktaHhvTXJhbEpVcC1mMXBIbThTN2pYck9ZZW5mVUU1MmFpNV84cVlmMWZvQmQ3ODdDNHV5Q2dFQ2lyZThzekNaMlYwRUtQMFNwX3hHOGNSVlhhVGNkU0h0MnFLdkVDWWpSbWRlQklqVjlPTzQyc1FOcHVVLWdmOUsyc0czUTZlczVhZlhEWTFINTFuODVQQkJDc1pYWHNaMTYtZEp1bklKWXdOb0V0MTFuekE0U3Ra0gHWAUFVX3lxTFB3WDY5OC1Bam0ya2JndHUwSHVPcVBPUGVlS3JfZDJqRHl3UFhzbnZ5dm90bHJFeG1yUDFwallUOXJLSUFtbDR3TTREN3dYQ0ptMzlyTVo4dUg5NXZpZkxRMzI2aVJBZWVWODdmZXl0YUI2NkhGejlHdlFjRlRId0lUaUJHdnN3SjhNNjJ2ZHo4d3FiSzYwQmNSc01qODI5U2hwSXJfVzRZT3o1Y2pPZ3NKV2pEWXF6SUIzN2hWZ3NQU2w5VktOdzhzZU96eVM4TnNQWFdjLVE?oc=5",
-      "published": "2026-12-21T21:18:00+00:00",
+      "id": "a54c1c3a7760",
+      "title": "Sanidad anuncia casi tres meses de desabastecimiento para un tratamiento de la osteoporosis, aunque hay alternativas - Xataka",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaXA4UDQwMl83NVE4RHhUblJHamJiNXNTdW5lV0NCSE1TWWgzQVVnbkltczJ5eHg0bElydDJzYVVERTNHQXlfT1kxMWxDU2VfZHQyVmVMSFc3RURIVzNMTGFsYV9yZWdXZHlCdXRxRlhvX25sSEM0aE50bjJvaHE4MFlwdHhncWZTZ2VtV0xaZHBkTk9JVnJBcjlCMWUzY3NsRXZXM3E4RmhUWFZ6emFCc3ByYWcxeWExYjNEZWJxdU1SZDhkUTl4cVlpWlNLM2piaVHSAdcBQVVfeXFMTmVkeGMyWmwxc05uaXJVR3JzZkxURTd1eGtrbEtWb0lKVlBSYkltclNBeXNpOF9uWTdyUm1QX1l5YUpIZTlwb0RrUExMVWxHU2dybUMwNUpSN2RYRUN1Ri1iQ3VqNlNXdXVIT01IRWFQRTNkVXlkcXJNeTJ0ZzBhTFNXQUcxcDg4MmUwLWxxcUZHZkdXN2FmcFhiM1hwSGY3V3NLTXdaVDF2eWpjWklSRjlrQ0xweVlBMGFSVjE2dzR4blpFU1NZaW95ZHJLZjhMT3lsUzA3Y2s?oc=5",
+      "published": "2026-12-24T10:31:00+00:00",
       "source": {
-        "name": "0221",
-        "url": "https://www.0221.com.ar"
+        "name": "Xataka",
+        "url": "https://www.xataka.com"
       }
     },
     {
@@ -454,53 +324,13 @@
       }
     },
     {
-      "id": "b98cb58fec86",
-      "title": "Cansancio después del cáncer: cuándo puede ser el corazón - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5",
-      "published": "2026-12-23T23:13:00+00:00",
+      "id": "ab92396815db",
+      "title": "Provincia presentó su propia mifepristona y comenzará a distribuirla en hospitales y centros de salud - 0221",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM0swWWFNbzYxc0xXOXpkQjBLcjlzSGhaeGktaHhvTXJhbEpVcC1mMXBIbThTN2pYck9ZZW5mVUU1MmFpNV84cVlmMWZvQmQ3ODdDNHV5Q2dFQ2lyZThzekNaMlYwRUtQMFNwX3hHOGNSVlhhVGNkU0h0MnFLdkVDWWpSbWRlQklqVjlPTzQyc1FOcHVVLWdmOUsyc0czUTZlczVhZlhEWTFINTFuODVQQkJDc1pYWHNaMTYtZEp1bklKWXdOb0V0MTFuekE0U3Ra0gHWAUFVX3lxTFB3WDY5OC1Bam0ya2JndHUwSHVPcVBPUGVlS3JfZDJqRHl3UFhzbnZ5dm90bHJFeG1yUDFwallUOXJLSUFtbDR3TTREN3dYQ0ptMzlyTVo4dUg5NXZpZkxRMzI2aVJBZWVWODdmZXl0YUI2NkhGejlHdlFjRlRId0lUaUJHdnN3SjhNNjJ2ZHo4d3FiSzYwQmNSc01qODI5U2hwSXJfVzRZT3o1Y2pPZ3NKV2pEWXF6SUIzN2hWZ3NQU2w5VktOdzhzZU96eVM4TnNQWFdjLVE?oc=5",
+      "published": "2026-12-21T21:18:00+00:00",
       "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "d9d27ea57975",
-      "title": "Aborto legal: la Provincia presentó su primera producción pública de mifepristona - ANDigital",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUZMbHNJODJUa3JxcHRudzRieEw1d0lQLWRNU1VCTHRBSk1fTlNsQ1BRWFEzMXFDdV90NnYtWFBTYzBPTTN5ZG14Z1drTFV1NV82b3RnSGdOdVlTeHRRbEN3Rk9FRjczaDhpUjd2THRHZm5QWTU3b2tPQWY1QWNfUDA2eWl6S2c4eFpSRjNLZUpicHdQSmdmMDZoclpMZ3RfQjZHQjRSeTdBcm05R1NFeGl2OUVNZWdvaFE?oc=5",
-      "published": "2026-12-21T19:59:32+00:00",
-      "source": {
-        "name": "ANDigital",
-        "url": "https://andigital.com.ar"
-      }
-    },
-    {
-      "id": "e759ff1e002e",
-      "title": "El Estado dejó de comprar medicamentos esenciales para la interrupción del embarazo: reclamamos una respuesta judicial - Centro de Estudios Legales y Sociales (CELS)",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOG5ST0VVZDcwVnlGWkVfN3FkaVBRd01lMGszcXRWZk1VU01yenRFNnFOVFJhM09ha2FUWUZWbmNsdXJ4TU95T1VGNzE2TTdZaC1qeVkzc19MWnhXQThLWThNQ0hncVIyT2VOanFPd0tEQmlMTW90V3hRXzZzeGtKc2duMS0xTEIyM0ttUlBVQWtjWkRPZUFBcWotdVJEM1h3MGlXZlRjYXVEWi1QOE56MjhzMjJHN1hnWGQxMmd4RktiVUpGSzNZcHVCRWh0NEtLUnlxR2pQa19pZnI5QTczeFY2Sk1oMDVScXc?oc=5",
-      "published": "2026-11-02T08:00:00+00:00",
-      "source": {
-        "name": "Centro de Estudios Legales y Sociales (CELS)",
-        "url": "https://www.cels.org.ar"
-      }
-    },
-    {
-      "id": "a2687c4e4634",
-      "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5",
-      "published": "2026-12-19T13:52:00+00:00",
-      "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
-      }
-    },
-    {
-      "id": "1829ed67d1c1",
-      "title": "El gobierno de Milei redujo al mínimo el listado de medicamentos del Plan Remediar - Chequeado",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3BmMVlyZzcxNHU0NjdtbFh2MEtoTUxHWWFKVHZiMk83TG5GMmpzWVppaHNveTAyeU9QWFZ5VTN0MndhYnN1Zm11WHBYbFJwck5kQ3lpN1FfMm9uQ0JNLWxaNjhwejBzajhKVWpYdjRYajN1dDJlTThZZjFEOXhMQWxjQmFmWkViR2VkY3ZzTmljTzRFVTFjdFNabFFPQXdRRTNhSWFsZXdKckVxclpV?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "source": {
-        "name": "Chequeado",
-        "url": "https://chequeado.com"
+        "name": "0221",
+        "url": "https://www.0221.com.ar"
       }
     },
     {
@@ -514,6 +344,56 @@
       }
     },
     {
+      "id": "e759ff1e002e",
+      "title": "El Estado dejó de comprar medicamentos esenciales para la interrupción del embarazo: reclamamos una respuesta judicial - Centro de Estudios Legales y Sociales (CELS)",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOG5ST0VVZDcwVnlGWkVfN3FkaVBRd01lMGszcXRWZk1VU01yenRFNnFOVFJhM09ha2FUWUZWbmNsdXJ4TU95T1VGNzE2TTdZaC1qeVkzc19MWnhXQThLWThNQ0hncVIyT2VOanFPd0tEQmlMTW90V3hRXzZzeGtKc2duMS0xTEIyM0ttUlBVQWtjWkRPZUFBcWotdVJEM1h3MGlXZlRjYXVEWi1QOE56MjhzMjJHN1hnWGQxMmd4RktiVUpGSzNZcHVCRWh0NEtLUnlxR2pQa19pZnI5QTczeFY2Sk1oMDVScXc?oc=5",
+      "published": "2026-11-02T08:00:00+00:00",
+      "source": {
+        "name": "Centro de Estudios Legales y Sociales (CELS)",
+        "url": "https://www.cels.org.ar"
+      }
+    },
+    {
+      "id": "d9d27ea57975",
+      "title": "Aborto legal: la Provincia presentó su primera producción pública de mifepristona - ANDigital",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUZMbHNJODJUa3JxcHRudzRieEw1d0lQLWRNU1VCTHRBSk1fTlNsQ1BRWFEzMXFDdV90NnYtWFBTYzBPTTN5ZG14Z1drTFV1NV82b3RnSGdOdVlTeHRRbEN3Rk9FRjczaDhpUjd2THRHZm5QWTU3b2tPQWY1QWNfUDA2eWl6S2c4eFpSRjNLZUpicHdQSmdmMDZoclpMZ3RfQjZHQjRSeTdBcm05R1NFeGl2OUVNZWdvaFE?oc=5",
+      "published": "2026-12-21T19:59:32+00:00",
+      "source": {
+        "name": "ANDigital",
+        "url": "https://andigital.com.ar"
+      }
+    },
+    {
+      "id": "1829ed67d1c1",
+      "title": "El gobierno de Milei redujo al mínimo el listado de medicamentos del Plan Remediar - Chequeado",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3BmMVlyZzcxNHU0NjdtbFh2MEtoTUxHWWFKVHZiMk83TG5GMmpzWVppaHNveTAyeU9QWFZ5VTN0MndhYnN1Zm11WHBYbFJwck5kQ3lpN1FfMm9uQ0JNLWxaNjhwejBzajhKVWpYdjRYajN1dDJlTThZZjFEOXhMQWxjQmFmWkViR2VkY3ZzTmljTzRFVTFjdFNabFFPQXdRRTNhSWFsZXdKckVxclpV?oc=5",
+      "published": "2026-10-16T07:00:00+00:00",
+      "source": {
+        "name": "Chequeado",
+        "url": "https://chequeado.com"
+      }
+    },
+    {
+      "id": "ec565da259af",
+      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5",
+      "published": "2026-12-24T13:02:39+00:00",
+      "source": {
+        "name": "El Periódico",
+        "url": "https://www.elperiodico.com"
+      }
+    },
+    {
+      "id": "fc74674ddb69",
+      "title": "Secuestran casi 5 mil anabólicos ilegales en Villa Lugano - Diario El Norte - San Nicolás",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEVaSXp5c0RuM2ktcTVFNTBuU3E0bFBTMzhJdzBkTmg1Qjg2M2t0UW03aVpjdmxURE8zTXk5UDFZOXEydVNQc0J5ZzZIbFBlc0ZWNF9NUkJvVElZNFhYalRla0tSZHhFbGR0Y05LNDlJWmhINjlsazM2cXVxRXZjVWdONXp6VDU2WDNEeXFTWXU?oc=5",
+      "published": "2026-12-24T15:03:44+00:00",
+      "source": {
+        "name": "Diario El Norte - San Nicolás",
+        "url": "https://diarioelnorte.com.ar"
+      }
+    },
+    {
       "id": "22ddb506aef1",
       "title": "PROFARSE: el trabajo que garantiza la calidad de cada medicamento que llega a los hospitales - Gobierno de Río Negro",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1hVT2wyeUs1SXBRRXl6ZlRpV0VkVEluajhKVElZZGZENEJVcW9ySEFMZXBQUVJUTmxGenRXc0pBLUpGZVR3S3lOaWx3MlhyazdHeDBoZ0lwQzN1LVBFNlltajNkTXY3VVNsaEV3RkxVNzR4Qll0WmR3b3Z1cFJyTGhTd2tZNXpkVnZuTG1IRFJ5cW5ldW5jbE1nZ2FuemMwUjFFekMwZEdfLUlpUUtzRWMydU5mS2dPMnV2VzIwWTM2YkV1YTlXNDlB?oc=5",
@@ -524,6 +404,16 @@
       }
     },
     {
+      "id": "a2687c4e4634",
+      "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5",
+      "published": "2026-12-19T13:52:00+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
       "id": "372d777547ef",
       "title": "Salud Municipal concretó una jornada de acceso gratuito a medicamentos destinados a tratamientos de enfermedades crónicas - comodoro.gov.ar",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMGdUY3NVWDdTam9JNWlWclhfOTJRZzBnR2JfLWYtV1RJNm5HbUU2N2NBTGgtTGphUXRRV3hBV01uZ20zOGUtVjVmZGRITXRpTVByaHlxWk80TndZM2RjZnMtWkdQNjJYN0NtelRYQjc1aWZaNnp3M09CRUpnZWVIRnB6SW9Zcld0UTdPY2RnUXhwZEU2ZlVta2xUZ24xdG1NNGVZUG1OUldOMENPQ3Rkc0x3bERaY1UzR19xWVpKUzdvV0ZrYVF5OGxZWXVDREtFb0NmX0poMlRORHVlcktidXhPb0RZcUZGWjhnRTVyR0dqWkk?oc=5",
@@ -531,6 +421,16 @@
       "source": {
         "name": "comodoro.gov.ar",
         "url": "https://www.comodoro.gov.ar"
+      }
+    },
+    {
+      "id": "7d4d11cbe320",
+      "title": "Salud conecta la atención primaria y las farmacias comunitarias para mejorar la gestión de la medicación - www.caib.es",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcTNBRWg2N1BseWRjVlJpVEktRkhTVU9PVXRJXzhQU2ViaFd4UkhRbHJoakpSMTJhNENzNzd3bTBUd2tfR3lWX2s3NVNpTTRYVlJoRm5UcU51aWd0QnN6a09SM0ZERnFJNUJHZGlZZXl1akRCY0NYamRfdmtsM3RENFlHUTA4NDZFREdSaEwyRlpOQXUwMGtxaThLaVM3dDZxYml3SWNILVNmdkhWMG81ZW9CNnJzREVaMWZkSG0wWDkwWXhTTkUzWFhBOGVjSTVhSkFRbVBlbWZfN0MxcDNDRHc5elhvaVBkRVlHR2poc3otSG5jSVA4?oc=5",
+      "published": "2026-12-24T02:48:45+00:00",
+      "source": {
+        "name": "www.caib.es",
+        "url": "https://www.caib.es"
       }
     },
     {
@@ -554,23 +454,23 @@
       }
     },
     {
-      "id": "3b80b152e720",
-      "title": "Disfrute la Navidad, coma saludable y no olvide sus medicamentos - CSS Noticias",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWl83QVE0VW9WVmx3WURvbU9ZNjd5WXd4a01aQ1h5RUtiM25nX3VabjVsQU9vYXdONWNSSVk5SXk4TF81TzhuVEplMnd4UUxRb2lwd3U3THBVdTZoNjhfaWJhZDZzYllmMU9PMUtRS0ZxN2NlWlduTUpvY3V3Z0N2bVNtdmxfR0xIbnZ1MlZobWRxLUk5b2wya2hwdGh3UWFJbDhF?oc=5",
-      "published": "2026-12-24T15:26:23+00:00",
+      "id": "6ecd1bed7279",
+      "title": "Salud Pública garantiza la provisión de medicamentos ante la reestructuración del programa nacional Remediar - Gobierno de la Provincia de Salta, Argentina",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0FoWXFaQlhDNzJpa0ZIWEZyR3kzS3pQMUpJcldRVDhqUEF4QmV5VGo5NVJBREdlR0IyVFdrel9mRk9uU2tXUVktVTQxWTNvdW5JSnBrRzlFT3NSS2JQSXRCa0JEUkJseWgxVGhfZG1CZHA3N2dfSWFSODE1MzY5U1VHaUZxV01TU1RqZG1hS1RkUjkyR2djdXlVT0Jmd2Z6QXpvZVV4R1p1T3N2cWdHQmdObk5lbTRURHJwN2JEdm1XSmFPaUREaVpvVjQ4ak9leWxsY2tNZjVDMEk2OEFDc1daN1RySkdabjFVMA?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
       "source": {
-        "name": "CSS Noticias",
-        "url": "https://prensa.css.gob.pa"
+        "name": "Gobierno de la Provincia de Salta, Argentina",
+        "url": "https://www.salta.gob.ar"
       }
     },
     {
-      "id": "eadcee1503e2",
-      "title": "¿Medicamentos más caros y más tarde? EE UU presiona a Europa - Cinco Días",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEhaaDBtRDhVTFpfemp3bm81eU00TlMyOVQ5cjl4U0ZRX3A1MG04ajNBREIwMU0yWWFBWUxrMEJjMlRxajRldVVEMTd0dUhoU0ZlVHRtbGowTE5XYmV2b3Npc1I4VDdEc1dTMWZTT0dZWDJtMm5hX2o3YXF2dk51WEh5dGJvR1VSd3dpUldOYktuQkY4SzVSWThpeXFFMndxWExyeWtsbzAxREgzZy01TWF2YlU1MF95MGdvZdIB0AFBVV95cUxQVkFRZEdIR1NRWEoxSUY0aTk0LVNxZGtVdDQydkU2ajNOX3ctZ3dOUDZGNEpYbTRHRURSejRXTFNDMTA5YnUwS0VFSTc1Y2tBTkpQVkt6QTJZSnAwVVFzWm1waUJqcGk3dm9IRFMzOEJVcHFLSjlvUWltNnBCY2UyRENXcmNGRGVfakZ1Ti05ZDJ1VXBxNDYwSTBDLVRIak94V3RkSUJWVGpUMlBjWW1NZ1RVdWpaaHZHdFU0NW9TZDAxaGhSVkhmRkYwWnF5WWR0?oc=5",
-      "published": "2026-12-24T04:30:00+00:00",
+      "id": "f978e00b1a07",
+      "title": "Río Grande recibió una importante donación de medicamentos para fortalecer los centros municipales de salud - Minuto Fueguino",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeWN5d204RWlUZ1Ytc21YM3k0Z2s2TFN0emhzSFNRWWUybDVKUVdBamUyUEgyTEhWeTZBSDVfQ0tqcDFoM2g3NGZ6SGNlNWlYV2FJS2tMVVFfekVoeGpIUGVMdHNwTEZlSWhraEZOY0NqSGhaNzZISk1QOEVXM0ZZLWVEVWVqY3RFcGhDZ3UxQmhzWjZNeTFKejNScnhmZnN3MDNTUFV4dEE5RUVybEVuV0s4RUFsaEU4UzA1dlVZUmQtT0l6TWJXNTdvMGptYjB5ZFVPV0FKeVRYYWZNbnNNRWQxeHRhR01p?oc=5",
+      "published": "2026-12-23T16:08:01+00:00",
       "source": {
-        "name": "Cinco Días",
-        "url": "https://cincodias.elpais.com"
+        "name": "Minuto Fueguino",
+        "url": "https://www.minutofueguino.com.ar"
       }
     },
     {
@@ -584,13 +484,23 @@
       }
     },
     {
-      "id": "6ecd1bed7279",
-      "title": "Salud Pública garantiza la provisión de medicamentos ante la reestructuración del programa nacional Remediar - Gobierno de la Provincia de Salta, Argentina",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0FoWXFaQlhDNzJpa0ZIWEZyR3kzS3pQMUpJcldRVDhqUEF4QmV5VGo5NVJBREdlR0IyVFdrel9mRk9uU2tXUVktVTQxWTNvdW5JSnBrRzlFT3NSS2JQSXRCa0JEUkJseWgxVGhfZG1CZHA3N2dfSWFSODE1MzY5U1VHaUZxV01TU1RqZG1hS1RkUjkyR2djdXlVT0Jmd2Z6QXpvZVV4R1p1T3N2cWdHQmdObk5lbTRURHJwN2JEdm1XSmFPaUREaVpvVjQ4ak9leWxsY2tNZjVDMEk2OEFDc1daN1RySkdabjFVMA?oc=5",
-      "published": "2026-04-13T07:00:00+00:00",
+      "id": "b63ecd5b8881",
+      "title": "Cáncer y trombosis: por qué se forman trombos y cómo se tratan - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5",
+      "published": "2026-12-23T23:01:00+00:00",
       "source": {
-        "name": "Gobierno de la Provincia de Salta, Argentina",
-        "url": "https://www.salta.gob.ar"
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "3b80b152e720",
+      "title": "Disfrute la Navidad, coma saludable y no olvide sus medicamentos - CSS Noticias",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWl83QVE0VW9WVmx3WURvbU9ZNjd5WXd4a01aQ1h5RUtiM25nX3VabjVsQU9vYXdONWNSSVk5SXk4TF81TzhuVEplMnd4UUxRb2lwd3U3THBVdTZoNjhfaWJhZDZzYllmMU9PMUtRS0ZxN2NlWlduTUpvY3V3Z0N2bVNtdmxfR0xIbnZ1MlZobWRxLUk5b2wya2hwdGh3UWFJbDhF?oc=5",
+      "published": "2026-12-24T15:26:23+00:00",
+      "source": {
+        "name": "CSS Noticias",
+        "url": "https://prensa.css.gob.pa"
       }
     },
     {
@@ -604,6 +514,16 @@
       }
     },
     {
+      "id": "6e7d9f32df8f",
+      "title": "PAMI cambia el sistema para retirar medicamentos: qué deberán presentar los jubilados desde enero - HolaSalta Noticias",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVHQtUkN2cC1fRkYyNkRMQmJlZkFpelo4VnRqOHl4cDQxZjhHX09NOEZyXy1uTEVTM0ZUUVgyaDdvOGEzZWJoRFVzazJxT2xnYmlmam1yUS1ITkdKVGx2LWhremVHdlhLU3FmTnJVeUNtcnBWUzlqYjR1a2hpOHNuWjdqSU96a2FWSUZ2NjFDUldSVUZ0bUdhbGpKeGpGb0t1OWl3UFNtaUxrTEpMbDlkRTZXTE1RcTN6WldzdkJpc0hWZw?oc=5",
+      "published": "2026-12-24T18:11:41+00:00",
+      "source": {
+        "name": "HolaSalta Noticias",
+        "url": "https://holasalta.com"
+      }
+    },
+    {
       "id": "05004994ac6a",
       "title": "Operativo Tesãi Ñepytyvõ y Jupigui: Salud y sanidad militar acercan servicios de salud a familias afectadas por inundaciones - Ministerio de Salud Publica y Bienestar Social",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMXVFMXQ2SWs2WVBSV0dmYnRyNWZvbGw3blVXMk5oaHBQYWFmSVAtRWxvaFFSQ3Zrd21ha0Q3T2tCWkczd2N0eUppS2ZqclR0bGEwMndyR1hUM2M0ejI2V0x1bmJ5LVotUmVYRTNIUXJ2akF5eXYxd3NyV1NDREhmRWFsVEV6SHpqcF9ETHdyeWw4RW5CY3hCQWkxZXprRW1qTDc5c1A4RkR3aFBIa0FDelNBNzVFR3NEWVJtZUFuRDRGR0kxLU9GU2tfNGJoaGd1My1KMUtETmM1c3JTLXZzNWZKOEZJTjRuNjAyRURhZTcwal8zTkU1UVk3YWRNZlZ1U2lOeTYxSk5iRGd4UlE?oc=5",
@@ -611,26 +531,6 @@
       "source": {
         "name": "Ministerio de Salud Publica y Bienestar Social",
         "url": "https://www.mspbs.gov.py"
-      }
-    },
-    {
-      "id": "0c4356cf0363",
-      "title": "Nueva York abre una investigación penal sobre el trato a pacientes embarazadas en un hospital de Queens - Univision",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNU0ZiS2lWZ0Z1S1pmVnZvTUNJdGx6Qy1udHdqSUtIZ2F3NTNxQzRGLWJHNW8zSzdwLW5yc2tFRUZfd3lrTGY1aVF0bXNUVFFENWlMeW5BVGdrbHV5UVF2a2VkTDAzcFE5UXhmZmVWbUpzdkE1U0N2RlRkdUM0b0VkVEFmNWJDem5ZbUJlLVEyenNWN0Jmc1BaVFlwSzJHUEpQcXBscDBIR2p4S3V3Y3pVYVFBSzd3UUc1czNBcmgxclRYYXVEaGhxSHktVGtmbXBOdXkwZFZSeG9KZTN6M3hyYzJGeGNQTkVqQjM2S2Nn?oc=5",
-      "published": "2026-12-24T03:00:19+00:00",
-      "source": {
-        "name": "Univision",
-        "url": "https://www.univision.com"
-      }
-    },
-    {
-      "id": "e9b56e8efd35",
-      "title": "De farmacia comunitaria y lectura entre líneas - El Globalfarma",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazhQMkM3OGVwWEdwWC1HVEY2STJRZThJaTlWdl9CVktyNEwxR1N0dkhhUU5tYnpCdFRrbXVFbkJ2aWIyREdBR3VpTUllZmpIc0owb2ZyLURjRUxBRUpZUkxpeFFzRWNrZWFEQ29ZQWN5NzZUNWFHanlSYkFUeFRpSE5BUmw?oc=5",
-      "published": "2026-12-22T17:24:11+00:00",
-      "source": {
-        "name": "El Globalfarma",
-        "url": "https://elglobalfarma.com"
       }
     },
     {
@@ -644,6 +544,26 @@
       }
     },
     {
+      "id": "e9b56e8efd35",
+      "title": "De farmacia comunitaria y lectura entre líneas - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazhQMkM3OGVwWEdwWC1HVEY2STJRZThJaTlWdl9CVktyNEwxR1N0dkhhUU5tYnpCdFRrbXVFbkJ2aWIyREdBR3VpTUllZmpIc0owb2ZyLURjRUxBRUpZUkxpeFFzRWNrZWFEQ29ZQWN5NzZUNWFHanlSYkFUeFRpSE5BUmw?oc=5",
+      "published": "2026-12-22T17:24:11+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
+      "id": "b98cb58fec86",
+      "title": "Cansancio después del cáncer: cuándo puede ser el corazón - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5",
+      "published": "2026-12-23T23:13:00+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
+      }
+    },
+    {
       "id": "37c40b52e868",
       "title": "PROFARSE por dentro: el trabajo y el compromiso detrás de cada medicamento - Gobierno de Río Negro",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjgwMkdKR09WN3VvS0p5WDNXMWdtdGVVNWhhU1RMbDJ5d0NTY3NBN295SXVUSnBocl8zNzR2bHJqY2RYTnE0cmxZTFhwLUNZSTdKOUxBNTYtR1NQQlpwamJvb2NjWE81Tk5XdEtKcGlOSUd4bmk1eE5wUFE0RU1DWVpmSGF3M2xxNF9UaE5QU1FzenZHQjYxV2hLQVRfcl9kR3VwRWpuZ2tfZmV4RzNIMUxR?oc=5",
@@ -654,13 +574,13 @@
       }
     },
     {
-      "id": "b71616aba261",
-      "title": "San Pedro recibe dotación de medicamentos e insumos para asistencia ante la crecida - Ministerio de Salud Publica y Bienestar Social",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWMzcFRQTTljam5kUFVvdUp3U1FybkctcURUM0FkSG9LbnlDajdIYUtfQ1NkLTJaeF9qblFKNWx5WmMwTk1FbVZqX3lDTnpMdmJ1bjJnUGp0QzRsWEhZQlJzRU9XemZGbThfQ2xVSU9oa0twcFlBMjZuRnN4UnV4WjFkb2k3dGJOanVoaVNfczJGVkRmRkNYOVBqX0ZheUNuWWxaY1JKekJvWmZZNjhKUGVrX1pMeDNSQTFkTHVHdUdZRUhV?oc=5",
-      "published": "2026-12-21T15:04:39+00:00",
+      "id": "e47b09cce6e8",
+      "title": "Secuestraron 180 kilos de medicamentos e insumos médicos irregulares: investigan su origen y distribución en Mendoza - Los Andes",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUTNtRE5ndXZnOFNOdk96ZHlTT1ltLXN3Rk5OUjNpbE1XaXFqYU4yZDVLY0k2dFFUQkN2ZkVYX3lLa1ZRTUlFT1pxb3Vqc0haZElfTW1LTkVLMmw4OG9JcnVtTFYzRFBsb0hwMGE2UnNtWUVVX1BXeGVEVkVLVnhKYzNLd3h1N0NsU1FySnpXU1VsZmJVRDNUWm0wZk9GUjg3OXRkckdEbzh5VGxpcmxudHFhazUzZnFfdlN1S2k4bHAyYTBURXlldzJSd2otOEZTTDlMSUxNMWc4cE5LWHFqajg3VzIxNDh5VVJzem5B?oc=5",
+      "published": "2026-12-22T16:47:00+00:00",
       "source": {
-        "name": "Ministerio de Salud Publica y Bienestar Social",
-        "url": "https://www.mspbs.gov.py"
+        "name": "Los Andes",
+        "url": "https://www.losandes.com.ar"
       }
     },
     {
@@ -684,6 +604,36 @@
       }
     },
     {
+      "id": "b71616aba261",
+      "title": "San Pedro recibe dotación de medicamentos e insumos para asistencia ante la crecida - Ministerio de Salud Publica y Bienestar Social",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWMzcFRQTTljam5kUFVvdUp3U1FybkctcURUM0FkSG9LbnlDajdIYUtfQ1NkLTJaeF9qblFKNWx5WmMwTk1FbVZqX3lDTnpMdmJ1bjJnUGp0QzRsWEhZQlJzRU9XemZGbThfQ2xVSU9oa0twcFlBMjZuRnN4UnV4WjFkb2k3dGJOanVoaVNfczJGVkRmRkNYOVBqX0ZheUNuWWxaY1JKekJvWmZZNjhKUGVrX1pMeDNSQTFkTHVHdUdZRUhV?oc=5",
+      "published": "2026-12-21T15:04:39+00:00",
+      "source": {
+        "name": "Ministerio de Salud Publica y Bienestar Social",
+        "url": "https://www.mspbs.gov.py"
+      }
+    },
+    {
+      "id": "eadcee1503e2",
+      "title": "¿Medicamentos más caros y más tarde? EE UU presiona a Europa - Cinco Días",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEhaaDBtRDhVTFpfemp3bm81eU00TlMyOVQ5cjl4U0ZRX3A1MG04ajNBREIwMU0yWWFBWUxrMEJjMlRxajRldVVEMTd0dUhoU0ZlVHRtbGowTE5XYmV2b3Npc1I4VDdEc1dTMWZTT0dZWDJtMm5hX2o3YXF2dk51WEh5dGJvR1VSd3dpUldOYktuQkY4SzVSWThpeXFFMndxWExyeWtsbzAxREgzZy01TWF2YlU1MF95MGdvZdIB0AFBVV95cUxQVkFRZEdIR1NRWEoxSUY0aTk0LVNxZGtVdDQydkU2ajNOX3ctZ3dOUDZGNEpYbTRHRURSejRXTFNDMTA5YnUwS0VFSTc1Y2tBTkpQVkt6QTJZSnAwVVFzWm1waUJqcGk3dm9IRFMzOEJVcHFLSjlvUWltNnBCY2UyRENXcmNGRGVfakZ1Ti05ZDJ1VXBxNDYwSTBDLVRIak94V3RkSUJWVGpUMlBjWW1NZ1RVdWpaaHZHdFU0NW9TZDAxaGhSVkhmRkYwWnF5WWR0?oc=5",
+      "published": "2026-12-24T04:30:00+00:00",
+      "source": {
+        "name": "Cinco Días",
+        "url": "https://cincodias.elpais.com"
+      }
+    },
+    {
+      "id": "377f865539d3",
+      "title": "La Acción Estratégica en Salud 2027 eleva su financiación por encima de los 156 millones de euros - El Globalfarma",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdXVHV1VXTmNlc2tST1UzOXI1NGhfRnNpM2VsaXNDYkg4ZWpwT2pLaFYyLUFOaXFHR3BlT2JjZGZpbE9GanoyLWc4Z0VqTi1YNTBSR3lFcTVIVWxXUVFoZjdJRGtfTUtaMzVwU3dpczNfdzkyZExZZXpLbXJ1bndKT3NjTmw?oc=5",
+      "published": "2026-12-22T11:22:12+00:00",
+      "source": {
+        "name": "El Globalfarma",
+        "url": "https://elglobalfarma.com"
+      }
+    },
+    {
       "id": "0a06f2fdbc66",
       "title": "El Hospital San Bernardo inauguró la primera farmacia pública para la preparación de medicamentos endovenosos - Gobierno de la Provincia de Salta, Argentina",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnRpdm1IMlJObzFvQjNlVlBtdGZGdkQ4cjhfcndTUFRvb2FlY0VCUno3dEd3aEoxbmJEbU1tS2JJUEhOVlNDSlBSU2FDa2IyblJlNHBkR2ZxeGRianA1c1FSUXFsVW53U1N3SHFNV1lPemtVNTZ3aXdyU2RsLVIwaXl4NXZFQnpydHI2VnFmNUZNWTJTampmb1JlTVNLSTVNTFJpNlgtT2F1djVSSFFka1JEaVROT21WYWZGcExvcE4yVTlXMHVqeXZpWFNzcVdVZkdBZUtOWUpuUnlzSWg3Z0ZYM1NYVW0wX3FPRmJn?oc=5",
@@ -694,26 +644,6 @@
       }
     },
     {
-      "id": "f5f9512cad07",
-      "title": "El Gobierno Nacional moviliza más de 19,7 millones de unidades de medicamentos e insumos para sostener los tratamientos en cuatro provincias afectadas por las lluvias – Ministerio de Salud Pública - Ministerio de Salud Pública",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdEh2T0pNWC0xZmdXbnFXTE5zZGEwaEQ3UUhrOGN4V3p1YkhrZHpBNUh3OFN5NDlGUkczZTkxbnhkU0l0eVlJUVozOEwwMU1pMkcyVEFaMmREYkVuU1hxbDNNbVJNT1ZOLTZlWEZRU1d0N0o2VTU5YldzZ0pZMko0Um5NOGZSaFRVMG9yVmRoVThJUXR0R1NENUZmdk9PT0ZRWkpUZlVGRXVUdUdVZVBVdDlEM2lKcHNZTlBXcFVMZHg2ZVNMMEQ4WERUSExnd0ZYemM2TnM5c0VnTGM1bzlFaTR0QzJ0R00xdEl2QVJvay1JbGhObTBfZFYxUXJ2LVRYNlRwanpCN2xhNmZ0US15all0QTFoTjlqTDBB?oc=5",
-      "published": "2026-12-22T00:23:31+00:00",
-      "source": {
-        "name": "Ministerio de Salud Pública",
-        "url": "https://www.salud.gob.ec"
-      }
-    },
-    {
-      "id": "44dedacade12",
-      "title": "Hospital de Nueva York despide a un médico que recetó medicamentos a decenas de pacientes embarazadas sin su consentimiento - CNN en Español",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXRkdHB1cWdsbmZadUNaMWhzQTc1XzQxdTZtc3VsOEZYZ2ltQk9kcVpEUHhCdnVxa2ozNS1RUTgzZ1NZbU1QaXZ3T3M3elZLcUJkLXRxakxLc1dVRlZXQndteDNfZTVXYW9xT0xTUXZFZ05hYjNmWlJJU0lxOWZmZDNOSW9IRWJlSlVpOUUyd1lRM29jTVFJ?oc=5",
-      "published": "2026-12-21T16:59:00+00:00",
-      "source": {
-        "name": "CNN en Español",
-        "url": "https://cnnespanol.cnn.com"
-      }
-    },
-    {
       "id": "b07c1c18f9c3",
       "title": "Córdoba rechaza la restricción de medicamentos esenciales dispuesto por Nación y advierte sobre el impacto en el Primer Nivel de Atención – prensa.cba.gov.ar - Prensa Cba",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS1NkOTRIVW5xWVFlUkgtd09HUVhkTkFaZ0ZZRXVfcnJMdTFUczdmYmZJLUxtbFYxbGlzU1pmbDZoYkNtREp6NmlMNmdLNHFIWU5MXzU0MURfdEZJVVNaZ0JTdm1FaTJSZVBkTmtNZTUzbzdkYVpzbkVmODc0OHhhUjEzTURIclF6ZDVhUXFKNE9fMF9MemNHZkV6aUNaWFBoeGJVTFc5MGhiR2JyMzdQN1djbExZVFVPMVhPVlBwVUw1eUlINTdjb1g4ckZkSTY1Y25veFJJMjRIdDZiOVREQ3c1cDYzU1lOQ1kwd0RpVjJjVDBDay1v?oc=5",
@@ -721,6 +651,16 @@
       "source": {
         "name": "Prensa Cba",
         "url": "https://prensa.cba.gov.ar"
+      }
+    },
+    {
+      "id": "f5f9512cad07",
+      "title": "El Gobierno Nacional moviliza más de 19,7 millones de unidades de medicamentos e insumos para sostener los tratamientos en cuatro provincias afectadas por las lluvias – Ministerio de Salud Pública - Ministerio de Salud Pública",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdEh2T0pNWC0xZmdXbnFXTE5zZGEwaEQ3UUhrOGN4V3p1YkhrZHpBNUh3OFN5NDlGUkczZTkxbnhkU0l0eVlJUVozOEwwMU1pMkcyVEFaMmREYkVuU1hxbDNNbVJNT1ZOLTZlWEZRU1d0N0o2VTU5YldzZ0pZMko0Um5NOGZSaFRVMG9yVmRoVThJUXR0R1NENUZmdk9PT0ZRWkpUZlVGRXVUdUdVZVBVdDlEM2lKcHNZTlBXcFVMZHg2ZVNMMEQ4WERUSExnd0ZYemM2TnM5c0VnTGM1bzlFaTR0QzJ0R00xdEl2QVJvay1JbGhObTBfZFYxUXJ2LVRYNlRwanpCN2xhNmZ0US15all0QTFoTjlqTDBB?oc=5",
+      "published": "2026-12-22T00:23:31+00:00",
+      "source": {
+        "name": "Ministerio de Salud Pública",
+        "url": "https://www.salud.gob.ec"
       }
     },
     {
@@ -754,23 +694,23 @@
       }
     },
     {
-      "id": "e5bf47d811c6",
-      "title": "La Municipalidad garantiza el medicamento como bien esencial a pesar de la caída del Plan Remediar - Noticias MR",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3BuUUJrTkc2eE5STllIWS10WVQ4V2pXU05YUEY5R2tyemtFdERmc0xEcmViYUZTYnZSWHJ6REp0YXpodXQ2MzFnOE0tRW9mSzNDSlIxR0YyQllwSGRSVjRwNndYaGxEUHRYeHZnOG8wcmJIVGtpVy1pYjBsMm5RNjBIVlU3LTVOaTdoQlh1Y2ZDQklqc1ZEY28xTXBObElROGhCSHlMaFFHQmpWdHhGU0tRQWNqcW1adjd5aXl5LW5jeHNiVGdHTFhFbEFDUGpRdmVXVzRyWjhDcmhXcV9GaGl2WjhZZHpWRTZ3RGVsYjdhWU1wWi13NA?oc=5",
-      "published": "2026-07-03T07:00:00+00:00",
+      "id": "d96609a9b11a",
+      "title": "La OPS destacó la política de medicamentos provincial por su eficiencia y ahorro - Provincia de Buenos Aires |",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTks0ZU41YlNsTnRKN29QTzE5ZDFFQk5lb19zOGZCZll6Mkc3VEdjNlFmZHFGSHZmMGJMdHcxVHVzdUM3YmNBVlYxVjBrZE94WU9PQWJMZFVOMlRYUno4clR6UHRnMTU0b3Z4SUVFN3JGQ3pHaFBSdlZyY1N1WFpJbzVKYnN5ZnRZOEZ6LTVTWTJxTkZNNnZLUDk5NThmYkMwUHlSRUhsR1RPWHhIVjN2YVZGNFgwNlhCZFQyLUxvbGdFU3NkNV81UFNR?oc=5",
+      "published": "2026-03-21T07:00:00+00:00",
       "source": {
-        "name": "Noticias MR",
-        "url": "https://rosarionoticias.gob.ar"
+        "name": "Provincia de Buenos Aires |",
+        "url": "https://www.gba.gob.ar"
       }
     },
     {
-      "id": "25fff2bf90dd",
-      "title": "Falsos medicamentos - Comunidad de Madrid |",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56YmN6RmpNdGhrUFBoRTAzTGhJSWNjVmJXVnQ3QUdiaGJ4cWVzTWRnZXRVVFEycU5FVWhIcERPZ19faWppSU1Jbk9qRzJ0WlVwUnpJc1Bxa3NjSjBibjhQS1RRVm0?oc=5",
-      "published": "2026-12-17T13:22:02+00:00",
+      "id": "5982197c0c8d",
+      "title": "Aprueban en EE.UU. nueva droga para bajar de peso - iProfesional",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1pOa1VJRFJHS2UtTUFMQXNIclZLVEpwSnQ3Q0djekZ3Rl9uaFpkaDJHVXJGR291bjUwejIzMUxZTmY2YVk1Y19lcEZ6WHZHeFFCcjFGVDcydXNXbmh2eGNfQksxRDVNaVVsMmVyNEJKVXdQNmlWWWtNYWlQV0pvUEpjMFJOMkMzSHhBSHJvNU84Mk3SAZgBQVVfeXFMTjhLTmVNRGZBeDBkWFozOFZjLVB0UGllYXctb0xjeXotVFRBTUY3dGdHMHFkeUFCZlhFd2ZzRFJGbjB4SFA4MFhLTVEtOTlVRjJaWlZfT0NSXzVZOVEyWDR0T2pyM2dyT2pGaTZOaV9kT1g1T3ZWM0s4bUhXWXh5empxOEVyZUNJY0gwZGdkZ3haQnF3WVN0aXQ?oc=5",
+      "published": "2026-12-23T08:00:00+00:00",
       "source": {
-        "name": "Comunidad de Madrid |",
-        "url": "https://www.comunidad.madrid"
+        "name": "iProfesional",
+        "url": "https://www.iprofesional.com"
       }
     },
     {
@@ -794,6 +734,16 @@
       }
     },
     {
+      "id": "2a82e54e1f9b",
+      "title": "Buscan con urgencia un medicamento para una nena de 11 años en Orán - HolaSalta Noticias",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG1CeFI0NEh2d1hEM29tNlE2X1VoQU5pR0VTYVRJZGtXYnc4bEVMVkh3bDE0bGd3OFBDMDBKS203bFJqQ0ticG9RWG82NHB3aGVhLW1oNk5vNXp4SWs2YjRkbGM4RUJLRnlrQ0llNkxfdmtvN24yeE53OTBvV2hTaW4tUFdLaWVGeHFUUHlHVzRmRGNfQmtURnhNVQ?oc=5",
+      "published": "2026-12-24T16:22:07+00:00",
+      "source": {
+        "name": "HolaSalta Noticias",
+        "url": "https://holasalta.com"
+      }
+    },
+    {
       "id": "95f1287d09e4",
       "title": "Secretaría de Salud fortalece capacidades para proteger la disponibilidad y calidad de medicamentos e insumos de salud - Pan American Health Organization (PAHO)",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR094aFN5WW9CQ09XRW5mMHJzQ250U3JVY3hXVGpLTEpBVEE5N3V4c0UwUi1MVzcyNllpVEpmNTM0dHVpTzRDVUplRmhJY20yb0VEMWlTVnBja2dvZlBVU0pMQkRPTWRyaHBFXzM5WnJ3ZWhwTGpQdE8zUEl4N1Voa3JWaFBMdy1hVjdJUVFGMGZjbzg2M2tCUEhabmEySWlpbmJITHdYa29LV1hIV3FaMzJPN2pRUmhYdUE?oc=5",
@@ -801,26 +751,6 @@
       "source": {
         "name": "Pan American Health Organization (PAHO)",
         "url": "https://www.paho.org"
-      }
-    },
-    {
-      "id": "d96609a9b11a",
-      "title": "La OPS destacó la política de medicamentos provincial por su eficiencia y ahorro - Provincia de Buenos Aires |",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTks0ZU41YlNsTnRKN29QTzE5ZDFFQk5lb19zOGZCZll6Mkc3VEdjNlFmZHFGSHZmMGJMdHcxVHVzdUM3YmNBVlYxVjBrZE94WU9PQWJMZFVOMlRYUno4clR6UHRnMTU0b3Z4SUVFN3JGQ3pHaFBSdlZyY1N1WFpJbzVKYnN5ZnRZOEZ6LTVTWTJxTkZNNnZLUDk5NThmYkMwUHlSRUhsR1RPWHhIVjN2YVZGNFgwNlhCZFQyLUxvbGdFU3NkNV81UFNR?oc=5",
-      "published": "2026-03-21T07:00:00+00:00",
-      "source": {
-        "name": "Provincia de Buenos Aires |",
-        "url": "https://www.gba.gob.ar"
-      }
-    },
-    {
-      "id": "16f6a24c9145",
-      "title": "Viajar en Navidad con medicamentos: los errores que debes evitar y qué llevar en el botiquín - La Voz de Galicia",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeW83QUpZUm1aR2hSWE4yY0lQQTNORkxsczNLSTFjNkJIcWFvTExuQTBmd3FxUy1nZkhaYmozZ21pdjlCWGtJSGJLVl8yNVROY01pTDJLUGRnYW56UlZtQ1VGa1ZacVFHSXBKTmltZDRKc0gyaW5SdVRqaWlWMDZzZ3ROM1FfbHRJZDlfazkzLWk1WHZJd0pSd2F2NGRIUi03SC16YzBhYWx4aFpqT3FQREZ3ajFMZ1E0WTlobDZpdU5zdGJZcElwSXZSVExOTlVNZV9UQ3hIc01IWjRUYTJYeXdpZERsc1BSaUJTby1wTENlWWlFSEtRRtIB_gFBVV95cUxORlpRQ3JqX1ptWlRZUUZWcUlPVEMtWG5DWWFSTzhkcFk3Z213eEx6ZWNDTjU0VkpfZFJHckNwNDh3ODZfVUptdTZSbkd5d0NrOWdNUjlnb0piZk9lOEQ5Tllaa0J1M00wWDlRYmk4bVpRTVhoTnkyMVRPMlppY3pSOEViODdHSVg2XzhvejVtSXVMMFczSlV1Z25JRkYxb0dLLVNPSVFXTjBRaF9DenVjYlJ6dFVMY1Ric0VZallUZllMenhTTG5vd1lMY2VROGlSZGJpU3pKWjJQcTZSeW01WFR5YlBmaXk4aVBnUlhxTGJxQnJlMUc5a1hGQlJCZw?oc=5",
-      "published": "2026-12-23T04:01:27+00:00",
-      "source": {
-        "name": "La Voz de Galicia",
-        "url": "https://www.lavozdegalicia.es"
       }
     },
     {
@@ -854,23 +784,23 @@
       }
     },
     {
-      "id": "7d4e11f050e0",
-      "title": "Angola contará con cuatro fábricas de producción de medicamentos - Prensa Latina",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhiVEdvVDF5YjJhMGVBOHNUamtqNVFBMjVWTUlPYmFvNURvMHdFTzIwa19UTmhWeGxvMlFUZFh2TDlqbHhVa2toajJqcTNPS0p1elpQd3BNVklVR2VhYzRRZUxQMjBVNjFVT0NKRTB4Qk0wZ1YwejNOU0ZheVQ3RDk5QTI1TWp6S3JrMXpNYzRUTlpVdzhCOUcyVWR2TDk1OEpVcy0tZ2Y?oc=5",
-      "published": "2026-12-24T06:49:00+00:00",
+      "id": "25fff2bf90dd",
+      "title": "Falsos medicamentos - Comunidad de Madrid |",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56YmN6RmpNdGhrUFBoRTAzTGhJSWNjVmJXVnQ3QUdiaGJ4cWVzTWRnZXRVVFEycU5FVWhIcERPZ19faWppSU1Jbk9qRzJ0WlVwUnpJc1Bxa3NjSjBibjhQS1RRVm0?oc=5",
+      "published": "2026-12-17T13:22:02+00:00",
       "source": {
-        "name": "Prensa Latina",
-        "url": "https://www.prensa-latina.cu"
+        "name": "Comunidad de Madrid |",
+        "url": "https://www.comunidad.madrid"
       }
     },
     {
-      "id": "5982197c0c8d",
-      "title": "Aprueban en EE.UU. nueva droga para bajar de peso - iProfesional",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1pOa1VJRFJHS2UtTUFMQXNIclZLVEpwSnQ3Q0djekZ3Rl9uaFpkaDJHVXJGR291bjUwejIzMUxZTmY2YVk1Y19lcEZ6WHZHeFFCcjFGVDcydXNXbmh2eGNfQksxRDVNaVVsMmVyNEJKVXdQNmlWWWtNYWlQV0pvUEpjMFJOMkMzSHhBSHJvNU84Mk3SAZgBQVVfeXFMTjhLTmVNRGZBeDBkWFozOFZjLVB0UGllYXctb0xjeXotVFRBTUY3dGdHMHFkeUFCZlhFd2ZzRFJGbjB4SFA4MFhLTVEtOTlVRjJaWlZfT0NSXzVZOVEyWDR0T2pyM2dyT2pGaTZOaV9kT1g1T3ZWM0s4bUhXWXh5empxOEVyZUNJY0gwZGdkZ3haQnF3WVN0aXQ?oc=5",
-      "published": "2026-12-23T08:00:00+00:00",
+      "id": "16f6a24c9145",
+      "title": "Viajar en Navidad con medicamentos: los errores que debes evitar y qué llevar en el botiquín - La Voz de Galicia",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeW83QUpZUm1aR2hSWE4yY0lQQTNORkxsczNLSTFjNkJIcWFvTExuQTBmd3FxUy1nZkhaYmozZ21pdjlCWGtJSGJLVl8yNVROY01pTDJLUGRnYW56UlZtQ1VGa1ZacVFHSXBKTmltZDRKc0gyaW5SdVRqaWlWMDZzZ3ROM1FfbHRJZDlfazkzLWk1WHZJd0pSd2F2NGRIUi03SC16YzBhYWx4aFpqT3FQREZ3ajFMZ1E0WTlobDZpdU5zdGJZcElwSXZSVExOTlVNZV9UQ3hIc01IWjRUYTJYeXdpZERsc1BSaUJTby1wTENlWWlFSEtRRtIB_gFBVV95cUxORlpRQ3JqX1ptWlRZUUZWcUlPVEMtWG5DWWFSTzhkcFk3Z213eEx6ZWNDTjU0VkpfZFJHckNwNDh3ODZfVUptdTZSbkd5d0NrOWdNUjlnb0piZk9lOEQ5Tllaa0J1M00wWDlRYmk4bVpRTVhoTnkyMVRPMlppY3pSOEViODdHSVg2XzhvejVtSXVMMFczSlV1Z25JRkYxb0dLLVNPSVFXTjBRaF9DenVjYlJ6dFVMY1Ric0VZallUZllMenhTTG5vd1lMY2VROGlSZGJpU3pKWjJQcTZSeW01WFR5YlBmaXk4aVBnUlhxTGJxQnJlMUc5a1hGQlJCZw?oc=5",
+      "published": "2026-12-23T04:01:27+00:00",
       "source": {
-        "name": "iProfesional",
-        "url": "https://www.iprofesional.com"
+        "name": "La Voz de Galicia",
+        "url": "https://www.lavozdegalicia.es"
       }
     },
     {
@@ -894,13 +824,13 @@
       }
     },
     {
-      "id": "b92efcfcf43e",
-      "title": "Los medicamentos solo deben adquirirse en farmacias habilitadas - Si San Juan",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2lqbmc3RDJQLVFCUHpWQWNvYmtJNDk3d1o1NGplS09wdzJCRV9RRjdFMTU0WVpEejlZZ2l5S2gxNklPS2dlZlVmXzlENjU5bHAxRy0wMWNYb2JiV1lHY3hBOTFsRjNsaUg4TElxZy14bFFZWWNoRXNobVdmYUdZekVrcVUyMWY5cU9EMUZNMFAyZ0N4cjBnNjhncERSSDVldGFGQ045NXRGSDU3MDhMcWZwc3PSAboBQVVfeXFMTnBPUWJVOVdzN1pxU3EzeUNGZzZlUW85OXFfaTZhWG81aWk5WUl5V18yMzNCZ2cxbGs5dlRDMVE4b05BN2M2WXlKTEt6UWlPWldsYjlrYUh4c1pPU2loelpQVGtMdEVacVRKZFJyZWxGSjFBWkxvakhPSTJEcmVod0wxb09JVzdnYlZidk83anpDZ09fX0FERzhxOVprV2ItVk9wNFlRYXhNZTZQLW9aRzRvRlNKSlEtUV9B?oc=5",
-      "published": "2026-08-05T07:00:00+00:00",
+      "id": "44dedacade12",
+      "title": "Hospital de Nueva York despide a un médico que recetó medicamentos a decenas de pacientes embarazadas sin su consentimiento - CNN en Español",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXRkdHB1cWdsbmZadUNaMWhzQTc1XzQxdTZtc3VsOEZYZ2ltQk9kcVpEUHhCdnVxa2ozNS1RUTgzZ1NZbU1QaXZ3T3M3elZLcUJkLXRxakxLc1dVRlZXQndteDNfZTVXYW9xT0xTUXZFZ05hYjNmWlJJU0lxOWZmZDNOSW9IRWJlSlVpOUUyd1lRM29jTVFJ?oc=5",
+      "published": "2026-12-21T16:59:00+00:00",
       "source": {
-        "name": "Si San Juan",
-        "url": "https://sisanjuan.gob.ar"
+        "name": "CNN en Español",
+        "url": "https://cnnespanol.cnn.com"
       }
     },
     {
@@ -954,16 +884,6 @@
       }
     },
     {
-      "id": "03922ac3e1fe",
-      "title": "La Agencia del Medicamento de EEUU da luz verde a un ensayo contra el cáncer que utiliza un desinfectante pese a las alertas médicas - 20 Minutos",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeThxUk1rZ0RtSDE4dkQ5X3dRVklGQUE2M3d3ai1NMFZkaVptczQ4Ym1IaHVlWkc4RnZXR18xNm9XNmZranBKVy1kTkVCdVo4YlYwNU5fQmVkTkZBS1pTcDRROG1zdFFxZ2JLU2pLQy1XTzhYcTV0RXNOczJlV3hoalRoems0MkYwZ0lZM2ZZMjQwRnA1NmJQTHBsekRhNlJqZFdoX2lablNPb1hBaENCSDZqR2dNODh5ODB2OGF1TXRkOFRfMEtxTWRIUzlQYTJOd2VmbE8tM3NGUktPVm5JclhObDgwVXFyVmI5Q1JQQ2JFNHFWX1Bxa2Q2Z9IBgwJBVV95cUxPZGM4Ym00eEFVRE52WUNlUnpMaVdGamhXUTZPbnFpdjZqbHE0WkstZDc4bmpCUzMxNHltSmNIXzZrc2ZaaVdUUTZBNm9LUmFVRFFwdl9ZNkI1a1dJX3JQajgwVXVVODRuUEVYNTRzT3BBa0lqaTZOSmx0clZGWlQwaVpfeV9yM3k2V0pOVTlfbGhhcUxJRGhFbkx5a0xyZ3VvVGpnUjJ0TkpUUy1hVGxNSzUwZHc0WU5ZcmpKRDdRZ2IwTWllMFd1Z3ZBZW9IVTdPZ0ZXZXFLQ1VmOXRld01GckxsMzlaOEduMVhFWlJZM1ZYQTVjNWk0UkNYU2RxRmpzVFFv?oc=5",
-      "published": "2026-12-24T11:45:51+00:00",
-      "source": {
-        "name": "20 Minutos",
-        "url": "https://www.20minutos.es"
-      }
-    },
-    {
       "id": "ac768d3de222",
       "title": "Kicillof recorrió nuevas instalaciones en el Hospital Rossi y visitó el depósito de Medicamentos Bonaerenses - Provincia de Buenos Aires |",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQXzRXUFNfdkNIdFp1cmtsUXdQWmxrYWNNU2ZxZUVYX1RhVDhQYkFPRFhGdFFOZzhLNS1UWlQ0S0MyVDJWYzAyYUExTEhmU2w3VUtyNnJsemxkUEtweTdtOFM4SWZ6cDEyTE95bG1tS29TclZjOWtHZTM3b3hrQVptNE84VzdyVXJpUi1zMFZhU0hrYzQwSHlpdEZwVGdZbTM5UzZEYUhRQzZIcGtLRDNrS2MwS09Ob3RiUnlVRVE2b2wxUkU0RDNFOHFaeVhHQQ?oc=5",
@@ -971,16 +891,6 @@
       "source": {
         "name": "Provincia de Buenos Aires |",
         "url": "https://www.gba.gob.ar"
-      }
-    },
-    {
-      "id": "10eba6074c90",
-      "title": "Congreso y Salud coordinan acciones para fortalecer la atención médica en el norte de Francisco Morazán - Congreso Nacional de Honduras",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16V2tqQVY1ZHlNaWpPeXRkMzg3MDZHM1p6WE1CR3dLRHdySzlfRFpuT1lGZzQ2c2tmcWpBc21wN1JYSHJVTERYeUdJYXJ3NFB6MnFaaVMtZE4zMjd6bGMtdzNTeUN3UjJmakRuWjdR?oc=5",
-      "published": "2026-12-23T21:45:08+00:00",
-      "source": {
-        "name": "Congreso Nacional de Honduras",
-        "url": "https://congresonacional.hn"
       }
     },
     {
@@ -994,13 +904,103 @@
       }
     },
     {
-      "id": "e4186e250642",
-      "title": "Sanidad comunica casi tres meses de desabastecimiento para un conocido tratamiento de la osteoporosis - Redacción Médica",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQT1ZzNjdpQXp0c25kVmFLTDROWllYNHhGU09jSlNMLUI0bFRhYmx2Z25uY1NnMGRkZ3N1dkE3LVNyVUFhSENzRDVCTmtkb29yaDcydUxNM1pPQ0pRNlNrWk1mVFJpXzNrRnNFLUFoSVZpNDBXMkxyc1FMM3hWVFd4RHM2Ym5YQXQ4bW81VFNPYnhYaklFR3NfelVCb1lhcHkxbUtkMDhvUzB0ZG9BYjR4VEt3ZzFSMGxVaVppcUpkd05Lc1VKR0VQZ1ZMLTljOVpidVc0bjR0NXI5WUlyTzN6TVUweXdLVGlrM1A5cERpa2VjTzVJOWhRVGdiLUJjUy1Ed1RpM3hQcTE0YVpmQUFwdjRqd9IBmAJBVV95cUxPX3Vxd2llb0U2b1o5RW42QTVKY3JwMV9HNUtUWHdROV93LTU3UEkyZlFjNFdwWXkwenFYTE05YXV0LWY0cFoyOTJtc0ltcTQwaDJsbzA4SDFydEVyMEd0Y1l4dG5Bem1DUU5EdkRIVG5BRHpCT1lQT05ZOVFaR1FHOUtld25PdGxTZVJEWmQ4ZUU2dkZEWGhYMGEyUjZuRmxhSFA0RHpxdTlqUDRGOVRFaHZNUXl0b1ByUXNEdXVSS25GZ0w3VGhESVBqNUgwSWRxU1FxQm52NDJqaTVVcVdocXFieG84WFpJSG9UMnVLU1JlWVZMY01ubFVBQmI1N3RlZ3EydVg4YzFhdTBlSjBtN05GZnUxYVRD?oc=5",
-      "published": "2026-12-24T04:10:00+00:00",
+      "id": "8c7b9c24e94f",
+      "title": "Provincia refuerza con fondos propios la cobertura de medicamentos para pacientes con cáncer - Gobierno de Santa Fe",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1URTM5WF96QjRTT242TDFFY1BWSUNBOFVJTlpHVExJZF9NalhMSVBFSi1sOVpYN3E0NVNMQ3Zkc1BmNnNqUDgtTEZPM0JTWWtTU0pCekdTLVd1ZHVOV0JocQ?oc=5",
+      "published": "2026-03-22T07:00:00+00:00",
       "source": {
-        "name": "Redacción Médica",
-        "url": "https://www.redaccionmedica.com"
+        "name": "Gobierno de Santa Fe",
+        "url": "https://www.santafe.gob.ar"
+      }
+    },
+    {
+      "id": "1a8c9f858e39",
+      "title": "Salud: ante la fuerte reducción en los envíos de Nación, la Provincia amplió la compra de medicamentos esenciales - Gobierno de Santa Fe",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GeHQ2S2JOQ1JEekM5X2NlU2hiWFFvUTJpdEtTWGxFVXZEMjZ0dXhsU0F1dEFRNGtlYXdvT0RjamJnMzNmV3dLR1RLMjdXOU44RDRBQ3I0alhhMjNfZC1uWQ?oc=5",
+      "published": "2026-03-23T07:00:00+00:00",
+      "source": {
+        "name": "Gobierno de Santa Fe",
+        "url": "https://www.santafe.gob.ar"
+      }
+    },
+    {
+      "id": "ea8a8a0bd3f7",
+      "title": "El programa “La Muni en tu Barrio” acercó controles, vacunas y medicamentos al Ongay - Municipalidad de Corrientes",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb09VWjFySzgtS0twNlJPTWprdEZDOHFtS0lFTzFrUEVJYTRUWHp0aGROQlc4QXdrMmZqdEZEcWROeXRvQlBWZEg4Y00xUllBdTFuR3pZa0F3Zy01dUw3a09SbG9oOEhCZGJHLXZWT2YwVXRBNF9oMFpvU1BkUUNoVWhmenY3YXZIcnd0OTJVdV9mckdUb3M3VV9YclljQUxIQlBmVnVyelBYZk94elp3ckZGNTlsa0FYMEVULXlPNA?oc=5",
+      "published": "2026-09-09T07:00:00+00:00",
+      "source": {
+        "name": "Municipalidad de Corrientes",
+        "url": "https://ciudaddecorrientes.gov.ar"
+      }
+    },
+    {
+      "id": "8eb927cac894",
+      "title": "Medicamentos Solidarios: más de 3.600 tratamientos garantizados para aliviar el bolsillo de las familias - comodoro.gov.ar",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1FuRGdGS3U2eGd6Qzd6T3ZCbmtUcUlWamRBMEtrRWtQNE82ZkY4aWFOMFFZVHFxaVE0dnZxZDNsUFJtQ2dfZFN3cjVYLXBXenpoZ3JiRzFLdTNKMTNIRWs2eEFabEpkQ3V4RFFjSTMtbDRHSzJmM2ZvMnNzeVg5ZnVSUDRQVFB5R0xlWG5scEswZVJUT1B1UEIyM1RZQWRESkZnXzhXYTRrdUtuMWsyM19NaHgwOXVHdW9jaC1HUW1DaFFKZm5jc0dWVlB5SEVTRDRCRVJhcXpGVEU?oc=5",
+      "published": "2026-07-13T07:00:00+00:00",
+      "source": {
+        "name": "comodoro.gov.ar",
+        "url": "https://www.comodoro.gov.ar"
+      }
+    },
+    {
+      "id": "e5bf47d811c6",
+      "title": "La Municipalidad garantiza el medicamento como bien esencial a pesar de la caída del Plan Remediar - Noticias MR",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3BuUUJrTkc2eE5STllIWS10WVQ4V2pXU05YUEY5R2tyemtFdERmc0xEcmViYUZTYnZSWHJ6REp0YXpodXQ2MzFnOE0tRW9mSzNDSlIxR0YyQllwSGRSVjRwNndYaGxEUHRYeHZnOG8wcmJIVGtpVy1pYjBsMm5RNjBIVlU3LTVOaTdoQlh1Y2ZDQklqc1ZEY28xTXBObElROGhCSHlMaFFHQmpWdHhGU0tRQWNqcW1adjd5aXl5LW5jeHNiVGdHTFhFbEFDUGpRdmVXVzRyWjhDcmhXcV9GaGl2WjhZZHpWRTZ3RGVsYjdhWU1wWi13NA?oc=5",
+      "published": "2026-07-03T07:00:00+00:00",
+      "source": {
+        "name": "Noticias MR",
+        "url": "https://rosarionoticias.gob.ar"
+      }
+    },
+    {
+      "id": "a0334f6105ee",
+      "title": "¿Bajar de peso antes de las fiestas? La advertencia médica sobre los fármacos para adelgazar - Rosario3",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNDhJbEFkLVdRdFhBZnIzLUxSOHZnaGFicEZpRTRyZ0VOeDJVU1dzN0FnbUpxeGg0LTRBOXQ0N0FvQmtLemxlMVR2elc1Y1NURjRkRmhXcnhMbEVCQ0w5clJvWnEzanhKdkF0bG1Fb1ByaU51RVVNWFNtSUdWcWRPUUJqUW1Qdmg1U1NoeEVvMXplZVI0d1V3SGNuVVNzSEMwSmRXMERhZk50TW1hTDRsZ215WGJBaXFLaVJQczg5WXJ6VVhCbTUteEtzRzhnV0dLRFVDVjBwVdIB1wFBVV95cUxQNDhJbEFkLVdRdFhBZnIzLUxSOHZnaGFicEZpRTRyZ0VOeDJVU1dzN0FnbUpxeGg0LTRBOXQ0N0FvQmtLemxlMVR2elc1Y1NURjRkRmhXcnhMbEVCQ0w5clJvWnEzanhKdkF0bG1Fb1ByaU51RVVNWFNtSUdWcWRPUUJqUW1Qdmg1U1NoeEVvMXplZVI0d1V3SGNuVVNzSEMwSmRXMERhZk50TW1hTDRsZ215WGJBaXFLaVJQczg5WXJ6VVhCbTUteEtzRzhnV0dLRFVDVjBwVQ?oc=5",
+      "published": "2026-12-22T09:25:00+00:00",
+      "source": {
+        "name": "Rosario3",
+        "url": "https://www.rosario3.com"
+      }
+    },
+    {
+      "id": "49171df5a0bc",
+      "title": "La Municipalidad de Córdoba capacita a equipos de salud en el uso de la app DispensAR - Municipalidad de Córdoba.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHNoU0k5Vmd6UjY2RkJkUW5fTjVXSDAzQ1M5REQzTVNjbGpNNjZGQ0s2NUdNNThydUg4M3NFOVJVT1YycXNKeV80Sm8ycWRDNks3UlB0dkd4dW51djdHX05yXzhYaDl4dVhEaklJTG44UV9rbzIyTUJWbmZqbGlfdU9fNHdiUnNpRGRHcTQ5NUdGamNvdnRBVVRtUkt5dXNVbHBXdlo1RF9iN0t3bGc?oc=5",
+      "published": "2026-04-24T07:00:00+00:00",
+      "source": {
+        "name": "Municipalidad de Córdoba.",
+        "url": "https://cordoba.gob.ar"
+      }
+    },
+    {
+      "id": "0e290c77cba8",
+      "title": "Panamá fortalece el uso racional de medicamentos para mejorar la seguridad de los pacientes y la sostenibilidad del sistema de salud - OPS/OMS | Organización Panamericana de la Salud - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnJUTWhPZmJUcmFpQk9LdU9Ua2t5aWVJRHFGNEV5NG1ZLXZlSXcyVFVNY01EbnJ3QXJUVWRIVXltU1ZLVXJJWGpZMEJBX3NWelpEd2o2a0dpa0R5WlZsSXpNRHp5S2NtV0hlVmlzOXFYcVluYVBVVDNuRDlsdi14U3JTQVh6WTlaaThkbTdwbE1qZ2hkcXVXd1pBZHVxTE5hVjFKNExka1NUdlJ1d09zcmh6RFFyYng5?oc=5",
+      "published": "2026-07-07T07:00:00+00:00",
+      "source": {
+        "name": "Pan American Health Organization (PAHO)",
+        "url": "https://www.paho.org"
+      }
+    },
+    {
+      "id": "35122234495a",
+      "title": "El Ministerio de Salud y la Facultad de Bioquímica avanzan en acciones conjuntas para fortalecer la producción de medicamentos - Ministerio de Salud Pública de Tucumán",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSXdFbnpSSjJGY3oyWXhyMF9wZkxKQldOR0lfb0EwUGFidnpzWVJwZmlWd2dGRE9QM2E1VzMwSmp4OXlUZi1rZmxSYUxYT2R0UnhPUFUyM1ZJa1RqRnRrbjVzU2hTMEZqcEhHd2hWclNBTkxHWGZnSUpzZ0J1ZmE3VmJRRGRNTnVxLVJ3OEdYdEFhS2plb2lKTUgyUEtOamlUbUplWlhTVklCWFdsUFRqTlpJQmF4aXlrd3IyYlJ0ZS1VWUdqVm1VbXF6THVJaU1Vb2NsSFIxTXhKVEEyMGlWUXR0Z3cwdHlt?oc=5",
+      "published": "2026-05-08T07:00:00+00:00",
+      "source": {
+        "name": "Ministerio de Salud Pública de Tucumán",
+        "url": "https://msptucuman.gov.ar"
+      }
+    },
+    {
+      "id": "6b077c339111",
+      "title": "Uruguay avanza en la construcción de una hoja de ruta para mejorar el acceso a medicamentos y tratamientos de alto costo con apoyo de OPS - OPS/OMS | Organización Panamericana de la Salud - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa095bG01MTJuOXZiRkJuSnk0THdRZjJHeFZ1YWhSWEU4NVdVZ3FmY21NWEZoRGMyRk96V0R3Q0RRSTZwMEQ1U0poWU16RklUaEJYT1JuOURIUTQxZm5raS1uRF92SG9COHRWY1RUc01PWndmX1RCanRBb2RlWWxKMk8zUDgtcXRpXzc0VTVGWUgzeHhadVBoZDNjLWREallmYTFPcmgwbld2YlJYV0MybHNB?oc=5",
+      "published": "2026-07-09T07:00:00+00:00",
+      "source": {
+        "name": "Pan American Health Organization (PAHO)",
+        "url": "https://www.paho.org"
       }
     }
   ]
