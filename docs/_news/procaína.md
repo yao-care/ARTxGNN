@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaína. 10 indicaciones predichas."
 permalink: /news/procaína/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Procaína
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Procaína con las ú
 <li>metahemoglobinemia (methemoglobinemia)</li>
 <li>methemoglobinemia, alpha type</li>
 <li>Tourette syndrome</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafiláctico</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilaxia</span></li>
 <li>methemoglobin reductase deficiency</li>
 <li>hyperthyroidism</li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromialgia</span></li>
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procaína con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
+
+---
 
 ### [El Gobierno de Castilla-La Mancha apoya a 'Fibroreal' con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0xrWlg1LUlPaVN4UDAyeWk3bkFfak9SVGRCY2tyUjB6RzBnM0UyOUxoSjdRcnlZeUstNHpqbVp3RVlHQzRFTDNCcVFIdWR5WDVzRFhDUERJVGh4RUl5UUNjUjJNdTBTN2YxYXVaRGt2dXVwbnFOY3l1U25VaFNVZmRPaUlJYnVObV9JQ3A5Xy0xVEFpVnVuOUdQRDFUdDRNLWFHWklkbS1XTW1KVl9iUkJHYmxCN1hpQk5iV2Yyck5PbFhpbFQ1MG5pUFQxSU10ZTA5ZzNyT3JZdlhLdWFiQkJpSXl0MGhDaDAzVkd1TkN6bUZPZE5Bc1RUVDE3WXRrTjdZdjROWUFOck5pUk1j0gGUAkFVX3lxTE84ZW04YzlzN3docU1kbVRialprQTRCbUstLUp0N0VTMm5jVHNnSERKSVhQUnpIak1qUzlFOXFzdUNhdE42ZzRyOEpzNWt3OTNJQVZIV0xXaldlcFBUR0VKREZtbTFrR2VXVTlVa0p4V3g1WVpWd19xUVNteFIxTTNQdEsyWVJ1OVY4NFNSbGItYmdiNllJNlAtUEJ6ZHVOY1A1NUxBUHVST0wxRzh2SFk3MTFRS0JxRmZQbElrZXdFZWxnTFlTcWhBMFJsX0dpVVp1YkJKaUgxZVJBc1JZdUk0T3J4dXZ0eGFxc0JVbS1STFBqRVhVNEZOdEJfTEFxRGhtaDJDTXdjRTBvbjRRSkxENzZFSg?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
-
----
-
-### [Tragedia por shock anafiláctico tras comer pizza - Il Mattino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">shock anafiláctico</span>
-
-<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5)
 
 ---
 

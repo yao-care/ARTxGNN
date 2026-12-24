@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatín. 9 indicaciones predichas."
 permalink: /news/cilastatín/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Cilastatín
@@ -35,13 +35,23 @@ Esta página combina las indicaciones predichas por IA para Cilastatín con las 
 <li>paratyphoid fever</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 Bronquitis</span></li>
 <li>diffuse scleroderma</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonela</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelosis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cilastatín/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Mango precortado sería el origen de un brote mortal de salmonela - Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+---
 
 ### [Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
 
@@ -63,6 +73,36 @@ Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 
 ---
 
+### [Mango fresco precortado, probable origen de un brote de salmonela en el Reino Unido](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2gwYmpkNVlCbW50Y3p0b1draG5PZHhXY3JfVDE0OW9uWGt0am9qR1FXUWlLSGlLY0lWSVdWblJUOFdndEZpcXVSN2xGU0ZMWEZKSmFhY0F6QUlubmg3Rkw0Z0dTMlNzMmtMVmdKYWVvVzRxNlJXYTZEMXhMdVNhR2dWX3lEbGpXZmJ4OVhCNFhTOGRsQnAyZWxWRkFRRVp0YzNyLWYwZ1BNb0k4Y3paaHZmZWVQRzI5d1dERzJvTjA2WmtLNlFqQUd6Yw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [FreshPlaza](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2gwYmpkNVlCbW50Y3p0b1draG5PZHhXY3JfVDE0OW9uWGt0am9qR1FXUWlLSGlLY0lWSVdWblJUOFdndEZpcXVSN2xGU0ZMWEZKSmFhY0F6QUlubmg3Rkw0Z0dTMlNzMmtMVmdKYWVvVzRxNlJXYTZEMXhMdVNhR2dWX3lEbGpXZmJ4OVhCNFhTOGRsQnAyZWxWRkFRRVp0YzNyLWYwZ1BNb0k4Y3paaHZmZWVQRzI5d1dERzJvTjA2WmtLNlFqQUd6Yw?oc=5)
+
+---
+
+### [Mango precortado, probable vehículo de un brote de salmonela con 43 infecciones en Reino Unido](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWE1TjRFdWsxYm1HWW02RElKYzlQOVFBSzB1NUQ2SVplaEg5VEZuTUZhcUFBdlFMdTZVQS1nZHZHS2g0MDBKYmw0TjRPWXRVdnZxU0JwUXE2eEctUnBZSmRKZzd1N0hRQUEyU1MtcXBwVURTaWxxazdnM0xpV3JybzJ2VWl3b1VWclV1eHRReU9yTWZ6Z2J4Ym1wVnNRMDFTYVNtd3FualYxdDJXYS1r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWE1TjRFdWsxYm1HWW02RElKYzlQOVFBSzB1NUQ2SVplaEg5VEZuTUZhcUFBdlFMdTZVQS1nZHZHS2g0MDBKYmw0TjRPWXRVdnZxU0JwUXE2eEctUnBZSmRKZzd1N0hRQUEyU1MtcXBwVURTaWxxazdnM0xpV3JybzJ2VWl3b1VWclV1eHRReU9yTWZ6Z2J4Ym1wVnNRMDFTYVNtd3FualYxdDJXYS1r?oc=5)
+
+---
+
+### [La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+2026-12-21 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+---
+
 ### [Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
 
 2026-12-18 <span class="news-indication-tag">salmonelosis</span>
@@ -80,6 +120,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Eje Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTYtTnRHakplRFh6RnRLRXJfMkNlTHNHWkVNajdpQ1FydTg4Um90bmZNTFo2N2dRNE9PRkgyendnUml6ZUY5WkgwTXR1azBxUnp5dEZkbVQxY0lreXpuczZvQkg3MlM1SnpXMmdyYk9Uc1AyYUo3VXlXdmJncGJRaGpDalNhMFFncjQ1SnB5MnZFUnJGMmFHV3dNSktTODhjTFhUS282OXhBc3RVS3JyVUppYzNBczRQalMxRkhuT0xlOVpHNlFxTGJjMDZBX3ZCNTRFWVFHTQ?oc=5)
+
+---
+
+### [Pais Vasco eleva sus controles ante el repunte de la salmonelosis e insta a conservar y cocinar bien el huevo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Fuente: [HolaSalta Noticias](https://news.google.com/rss/articles/CBMipwFBVV95cU
 <span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMirAFBVV95cUxOQlBXNU13enhDbTVUbGw4eWVtTC1jWHA2Qmk5UnpYM0dzRGM3QlhpMnpIb29FYVZlYkQzVU45RktzUFM5MUNYNTNreWJHSFVRZmNLYnVsanR4OU5pejVjblJkQzUwRUlRTEZiTDI1MGxyaGVCNkJ4d2pCeEFTQkdjX1JyNHhUNzlnREhFNzBra3FNRkZaNW54QThzQ3c5QXpST2dQcGlrZjVBdGhD0gGkAUFVX3lxTFBfWEN4RDhKZm1lY1Q1LUlGOU9WaFJjZl94ZmNtYkxvYmxrNE9sNHpNR25RQ2YyNWUyalRWeUFKN1pDU3RGNTMyb3hkV19TOEtoR2pyOTNKQnZnXzRzaEFOVDdmbFFfYmV1SlE0dUtpbFBHdEdXNFFCd2VKYjAwTVd6d3ppQlhJbFFqdlJSbDRPcjZfaTFvdFM1OGJlZndYUDRYQWp1?oc=5)
-
----
-
-### [Hábitos diarios para evitar resfriados, influenza y bronquitis durante el invierno - El Sol de la Laguna - El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Bronquitis</span>
-
-<span class="news-basis">Relación: “Bronquitis” → indicación predicha «bronchitis» (L5)</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
-
----
-
-### [¿Puede el agua transmitir salmonela? Un estudio investiga una variante emergente de la bacteria en Europa - El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5)
-
----
-
-### [Retirado del mercado un lote de un cosmético debido a la presencia del microorganismo 'Staphylococcus aureus'](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGFVamJMWk1rbjRERmxmTDM2Q05CckRkQlVwblJmMWZRSXdIMHBpeTlaQk1xVnRIbG01aktqR1c1dWxTcWpNLXROOUNLX0VmSDdxMldmTFVuc0dQWURFbjExZldGa0duVk1zd2ZYYUlRcGxzMWpsU0hobEFtc0Z4dy0waw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Staphylococcus aureus</span>
-
-<span class="news-basis">Relación: “Staphylococcus aureus” → indicación predicha «Infección por Staphylococcus aureus (staphylococcus aureus infection)» (L3)</span>
-
-Fuente: [Zamora24horas](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGFVamJMWk1rbjRERmxmTDM2Q05CckRkQlVwblJmMWZRSXdIMHBpeTlaQk1xVnRIbG01aktqR1c1dWxTcWpNLXROOUNLX0VmSDdxMldmTFVuc0dQWURFbjExZldGa0duVk1zd2ZYYUlRcGxzMWpsU0hobEFtc0Z4dy0waw?oc=5)
-
----
-
-### [Cómo actuar ante la alerta sanitaria por salmonela - Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
-
----
-
-### [Cómo hacer en casa una mayonesa saludable y sin riesgo de salmonela - El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5)
 
 ---
 

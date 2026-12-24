@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>46 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (50)
+
+### [Mango precortado sería el origen de un brote mortal de salmonela - Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+---
 
 ### [Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
 
@@ -50,6 +60,36 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
+
+---
+
+### [Mango fresco precortado, probable origen de un brote de salmonela en el Reino Unido](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2gwYmpkNVlCbW50Y3p0b1draG5PZHhXY3JfVDE0OW9uWGt0am9qR1FXUWlLSGlLY0lWSVdWblJUOFdndEZpcXVSN2xGU0ZMWEZKSmFhY0F6QUlubmg3Rkw0Z0dTMlNzMmtMVmdKYWVvVzRxNlJXYTZEMXhMdVNhR2dWX3lEbGpXZmJ4OVhCNFhTOGRsQnAyZWxWRkFRRVp0YzNyLWYwZ1BNb0k4Y3paaHZmZWVQRzI5d1dERzJvTjA2WmtLNlFqQUd6Yw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [FreshPlaza](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2gwYmpkNVlCbW50Y3p0b1draG5PZHhXY3JfVDE0OW9uWGt0am9qR1FXUWlLSGlLY0lWSVdWblJUOFdndEZpcXVSN2xGU0ZMWEZKSmFhY0F6QUlubmg3Rkw0Z0dTMlNzMmtMVmdKYWVvVzRxNlJXYTZEMXhMdVNhR2dWX3lEbGpXZmJ4OVhCNFhTOGRsQnAyZWxWRkFRRVp0YzNyLWYwZ1BNb0k4Y3paaHZmZWVQRzI5d1dERzJvTjA2WmtLNlFqQUd6Yw?oc=5)
+
+---
+
+### [Mango precortado, probable vehículo de un brote de salmonela con 43 infecciones en Reino Unido](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWE1TjRFdWsxYm1HWW02RElKYzlQOVFBSzB1NUQ2SVplaEg5VEZuTUZhcUFBdlFMdTZVQS1nZHZHS2g0MDBKYmw0TjRPWXRVdnZxU0JwUXE2eEctUnBZSmRKZzd1N0hRQUEyU1MtcXBwVURTaWxxazdnM0xpV3JybzJ2VWl3b1VWclV1eHRReU9yTWZ6Z2J4Ym1wVnNRMDFTYVNtd3FualYxdDJXYS1r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWE1TjRFdWsxYm1HWW02RElKYzlQOVFBSzB1NUQ2SVplaEg5VEZuTUZhcUFBdlFMdTZVQS1nZHZHS2g0MDBKYmw0TjRPWXRVdnZxU0JwUXE2eEctUnBZSmRKZzd1N0hRQUEyU1MtcXBwVURTaWxxazdnM0xpV3JybzJ2VWl3b1VWclV1eHRReU9yTWZ6Z2J4Ym1wVnNRMDFTYVNtd3FualYxdDJXYS1r?oc=5)
+
+---
+
+### [La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+2026-12-21 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
 
 ---
 
@@ -70,6 +110,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Eje Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTYtTnRHakplRFh6RnRLRXJfMkNlTHNHWkVNajdpQ1FydTg4Um90bmZNTFo2N2dRNE9PRkgyendnUml6ZUY5WkgwTXR1azBxUnp5dEZkbVQxY0lreXpuczZvQkg3MlM1SnpXMmdyYk9Uc1AyYUo3VXlXdmJncGJRaGpDalNhMFFncjQ1SnB5MnZFUnJGMmFHV3dNSktTODhjTFhUS282OXhBc3RVS3JyVUppYzNBczRQalMxRkhuT0xlOVpHNlFxTGJjMDZBX3ZCNTRFWVFHTQ?oc=5)
+
+---
+
+### [Pais Vasco eleva sus controles ante el repunte de la salmonelosis e insta a conservar y cocinar bien el huevo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
 
 ---
 
@@ -490,16 +540,6 @@ Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUh
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
-
----
-
-### [Casos de cólera y fiebre tifoidea en Filipinas en 2026 - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXFSMjhfXzFiOE1xWnY0VDF3TWk1NmFYMF9CRWJlNko3ZHV2RzludWdoWjVQQ21GOWhKb2tGZDhpZGRSSmd5OTZ6OXBkczNWemE5S1BPQXY2b2lnSFZEWE9EWTVFWnBOYmxUYlZBMko4VzNMSHFqbU5Ea1pjZTUzaU1VWW5VaUZlZW9J?oc=5)
-
-2026-11-27 <span class="news-indication-tag">fiebre tifoidea</span>
-
-<span class="news-basis">Relación: “fiebre tifoidea” → indicación predicha «typhoid fever» (L5)</span>
-
-Fuente: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXFSMjhfXzFiOE1xWnY0VDF3TWk1NmFYMF9CRWJlNko3ZHV2RzludWdoWjVQQ21GOWhKb2tGZDhpZGRSSmd5OTZ6OXBkczNWemE5S1BPQXY2b2lnSFZEWE9EWTVFWnBOYmxUYlZBMko4VzNMSHFqbU5Ea1pjZTUzaU1VWW5VaUZlZW9J?oc=5)
 
 ---
 

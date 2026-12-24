@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre cáncer (cancer)
@@ -32,6 +32,22 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cansancio después del cáncer: cuándo puede ser el corazón](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
+
+2026-12-23
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
+
+---
+
+### [Cáncer y trombosis: por qué se forman trombos y cómo se tratan](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5)
+
+2026-12-23
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5)
+
+---
 
 ### [Los 10 hallazgos más destacados del MIT en 2026: del cáncer de colon a los efectos del sonido sobre la función cerebral](https://news.google.com/rss/articles/CBMiigJBVV95cUxNX0hTYV9DUkJ1SEhrSGROQW9XZEwzdTlKa1k5Qmd0VlhoTm1xaEd4WEM0YWxTTTVPZkFkdnlCVXgwTXdyVXRQOTBGRUtNZzVCWXduTWVSc2ItQlMzTUZXQWpFOXNNVGNKVWhoSF84dnF1OWRKaDlOenNYZ3gyLUdnRmwydzc0Z0RMSkdXcGljazlrT0JZUl9TNG15R3d4TVBjZVhQTnp6R1Zsa1VBdEZ5UUtFQ0ZuOHRTOG9fcUdWY0VDSWdjRkF4S0kxV1Z5UDZPaXliZ0pmVXZ0X3NQUmJhUGV3VEM1VmJrZk9fT3VhZjdzRnRJZWd0MjZLVzJ3WVF2NHlVM0pjSzc4UdIBpAJBVV95cUxPSWNjUkc1VUxEMDRtNVdNeEhlS1ptTzhFTU5HUUx5NWxjRjNzX3pWNFJvblUyR1lSWF9fRndFMVZqTFFZeFZNaVdvdlBjemwtbXhabW1Hb0lkc2ZncExkZGM4U0t6dFdmZXRvR2o0bnFpb0hrWWl1UExjbkZ3SzZqSUVqTmF3Z05nWDlxeXBvc2QtNmQybUZzSVpWMml0MXptMnhjdHJDZ3hpeHdOcDZiMGhWX0VKQzNFYWZvR1hXNUVJZ3U5bEwyZTR2WU5DZ2ZsWVB1c09CcjF1RnVEdFlEbTk5VE5oWHFGcU5aUkRsaWk2clRCU1BGdFJtX3JPZ0V5aHZXSEFZSmw0UHdMZlpVR1czTF9uamlGNWc2SzdLLXpUV20t?oc=5)
 
@@ -414,22 +430,6 @@ Fuente: [La Voz de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cU
 2026-12-18
 
 Fuente: [Diario La Tribuna](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWNCV2QyLU5DY3F2RS1XZDhjTG4xSHhjUGVkMTJFWWoyZlQ2VVR4MmFJQWVoYWg1SWdxRDRHamE5Z25DV3RtalUwZm9FODNRbUpmOEpZUUJIOHpjS1R3VjlsbGhDQ0F4ZTI3WGRhaWxLcFZsd1E3bEplaWczTHMyMFo0b2FiLWtpNUw2TnpRLW9XbzNvWkItbENVczBLX21yZ3RfNkNHaHZTbjdNS2lucmVja0lnM080Z0tScWpXNjdBamZPQnBrUDA3TkFSaWFfNVV3UkFvcjdNYURLdWc4dmo4LTVPYnRxSHctbnRrczF1U2pV?oc=5)
-
----
-
-### [Una investigación granadina desarrolla nanofármacos magnéticos que abren nuevas posibilidades para el diagnóstico y tratamiento del cáncer de colon - El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjdXc1JkcVB2UVoxdVBJeGdLRlo0SEpxME13UURSNngtWjRQUXM4WU9iSlZON0lmOWZYX05LVnFHV2w2eVBNWnNhaHM2MGNrazJheDN5MnhwYTktRG50aFRsN0ZKYUpOR204NWFILW96MGwtcWFLUXZfeVBKZ2FTbjJZZDFCb2tHVXF1VGMyVnJicUtxdVpVQ1JlMnZ2N2p5M3hldTYyaVJRbzhqS0FRMHp5WkVzeUR0YnhRUmlHUmkwaVZ1MXU2M0FXZUVuNlpRbXNmZg?oc=5)
-
-2026-12-18
-
-Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjdXc1JkcVB2UVoxdVBJeGdLRlo0SEpxME13UURSNngtWjRQUXM4WU9iSlZON0lmOWZYX05LVnFHV2w2eVBNWnNhaHM2MGNrazJheDN5MnhwYTktRG50aFRsN0ZKYUpOR204NWFILW96MGwtcWFLUXZfeVBKZ2FTbjJZZDFCb2tHVXF1VGMyVnJicUtxdVpVQ1JlMnZ2N2p5M3hldTYyaVJRbzhqS0FRMHp5WkVzeUR0YnhRUmlHUmkwaVZ1MXU2M0FXZUVuNlpRbXNmZg?oc=5)
-
----
-
-### [Lindsey Vonn se somete a la extirpación de células cancerosas del párpado: «Se acabó el cáncer para mí - Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
-
-2026-12-18
-
-Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
 
 ---
 
