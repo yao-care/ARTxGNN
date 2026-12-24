@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clonidina. 10 indicaciones predichas."
 permalink: /news/clonidina/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Clonidina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clonidina?">
-<strong>Clonidina</strong> tiene actualmente <strong>44 noticias</strong> y 10 indicaciones predichas.
+<strong>Clonidina</strong> tiene actualmente <strong>46 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clonidina con las ú
 <p><a href="{{ '/drugs/clonidina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (46)
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+---
 
 ### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
 
@@ -71,6 +81,16 @@ Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
 
 Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+---
+
+### [Dra. Elena Riva, neuróloga: "A partir de cuatro ataques de migraña al mes hay que valorar un tratamiento preventivo" - La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
 
 ---
 

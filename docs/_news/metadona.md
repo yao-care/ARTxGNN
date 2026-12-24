@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metadona. 7 indicaciones predichas."
 permalink: /news/metadona/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Metadona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metadona?">
-<strong>Metadona</strong> tiene actualmente <strong>30 noticias</strong> y 7 indicaciones predichas.
+<strong>Metadona</strong> tiene actualmente <strong>33 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <p><a href="{{ '/drugs/metadona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (33)
 
 ### [Colpensiones advirtió cómo solucionar dolor de cabeza que se avecina para miles de colombianos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
 
@@ -61,6 +61,16 @@ Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0
 
 ---
 
+### [¿Qué es el dolor de cabeza postorgásmico y cuándo es peligroso? Los episodios intensos pueden extenderse desde un minuto hasta 24 horas - La Prensa Gráfica](https://news.google.com/rss/articles/CBMimgJBVV95cUxOalVfY3ZWY0N2eVhtTm1mVTU1eTBIb0hpa2wta3pYTTZ6MFJuckhVbTJtSGRPbzNqbWxlZEdyMzdfbzZJRkVTNE9zRmdQd3g1eGd4NTVKc3U3blJ2RGFERjY2NXJTUkRHNE9yWTlaclprMGlQY2wtbmVQUzlfVFpLeEJiUVdlYXRvSm5qMnhkNjFheWpQeXBsMkFyZzRIN042dmtaeEVFN25YOERhR0d1XzZGUFh3Z1VRM1Q5OW5mektmZVh5VlhyR3lpdlhNN2JOVzIxQ1FuVkQ3dHRmNEJDelF4Q3owYzRubXpRSGZ6LWFsTzJHWTNuU2s1RFczUnVibV9jWXQ4ODFvcWJVQ2QyLXZRanViNzNoS3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMimgJBVV95cUxOalVfY3ZWY0N2eVhtTm1mVTU1eTBIb0hpa2wta3pYTTZ6MFJuckhVbTJtSGRPbzNqbWxlZEdyMzdfbzZJRkVTNE9zRmdQd3g1eGd4NTVKc3U3blJ2RGFERjY2NXJTUkRHNE9yWTlaclprMGlQY2wtbmVQUzlfVFpLeEJiUVdlYXRvSm5qMnhkNjFheWpQeXBsMkFyZzRIN042dmtaeEVFN25YOERhR0d1XzZGUFh3Z1VRM1Q5OW5mektmZVh5VlhyR3lpdlhNN2JOVzIxQ1FuVkQ3dHRmNEJDelF4Q3owYzRubXpRSGZ6LWFsTzJHWTNuU2s1RFczUnVibV9jWXQ4ODFvcWJVQ2QyLXZRanViNzNoS3c?oc=5)
+
+---
+
 ### [México, el dolor de cabeza de Roberto Martínez: Así su historial ante Selección Mexicana](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
@@ -68,6 +78,16 @@ Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
 
 Fuente: [MARCA](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTJyUWZVVDdGeVZvVEtDUG5HeWNJVWVmRTI1ZU1GdV9hdFJVWWd1TzFRUF9rS2l2Nnpmb3A4OU4xVkN4eEZYbnA5VFN4bXlBRE1TUDF1czVEbGYxNWRHLVZQREdqbXJUUXROekRvYm9MTXlPMWYxM0gwb0pwY0pyN0tvNVRmZWRBT3ozNFVYM1BVZU0wcmFvVTZtckdzTDdoVHhaYTNjamJXR0hla3VhTF9jcU1hS3FWSjk0RHRUWnFsMWxJQVlwWFBn0gHKAUFVX3lxTE1pRTM2aHhhZ2ZRalY2T19Gb09iTTRyMlVNQjVXazJNbDZ0YXlNVHVZTURrNVBWemszZHZSMC1mc1dFcGlUU2pDWTQyZG95cDlWMEhzR2pGWXg4QlZEQTd3LVl0M2Z2ZUFkcWNYamdGMDZhYjZRWE5qNFlTZjRSS1JiZkJxVVQ4WEVlV3RubjRqRC1yUklRckJvVWlRVDlOV2twOTNybnhOSlgzdzR3dy1zeVI2YVNXTWFRUVZaMWJLMHJpanhpd2d5YVE?oc=5)
+
+---
+
+### [Gripe o catarro: un médico de familia aclara cómo diferenciarlos y qué errores no cometer con la medicación](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOHFnWjU3QzdLYzA3c2JvZVNzRTZxeE5HWTJDVkIwWk5KN2I3cHRXYW1OTktYeXY1OElFMkpwZEZ2WWtxR2hNQkJoZ1lKU1hPcWJId2lMSUh5REJ4WGp6bkRya0hOTDVtWS00d3pEcVhpLTB3OHUwMWRtcVozdGdWRnpuRUJxcmZ4TFRWY0VpOS1xY0piem5LQjhGeEhqR1F5TF9tZThIQXEyb2lFRmpkcjRtXzZqajFDN0s0QnVBSnZnYkZlQ0diX19KVkV1UmZ5LVRzQVl0NFRZM0J3Q01qN3Bud0lrSUhoazduT3NpaWR5dHo5M21BdW8xTGVCWms5WnFSMtIBigJBVV95cUxQaEcwUTR4WmpOMEd6STJsR1MzenFyaU5SRTJ1NmtxbkMxbmRZU2xmbkgtZzZVYWU1dlRQQXEwZVEyM0NBRXM4bnpBeldnUGVzZHRpZC1fdVM0R053Nmw0SmtyYjgzZWkwN0d0Vk9fRFlUZ2wxR0tQZll1R1pUVDRNM1FSbWRRQVJSVVpGOVlCN2JOcDB4TmZMdTFMM0lsMUs1UnJDZWFfbm0yNkZmNTRYS0J1cU1fZ3ROSWRRNEY0c3ltM3JTaWFMY1k5aW9GRmUwbEM2SHNpV0dEU1RYc0pXRlNFMzNpRTBPYUt0VzkwMC14cW5HU25wb241d3NZTGVVV0NEdG5KdVE3Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMihAJBVV95cUxOOHFnWjU3QzdLYzA3c2JvZVNzRTZxeE5HWTJDVkIwWk5KN2I3cHRXYW1OTktYeXY1OElFMkpwZEZ2WWtxR2hNQkJoZ1lKU1hPcWJId2lMSUh5REJ4WGp6bkRya0hOTDVtWS00d3pEcVhpLTB3OHUwMWRtcVozdGdWRnpuRUJxcmZ4TFRWY0VpOS1xY0piem5LQjhGeEhqR1F5TF9tZThIQXEyb2lFRmpkcjRtXzZqajFDN0s0QnVBSnZnYkZlQ0diX19KVkV1UmZ5LVRzQVl0NFRZM0J3Q01qN3Bud0lrSUhoazduT3NpaWR5dHo5M21BdW8xTGVCWms5WnFSMtIBigJBVV95cUxQaEcwUTR4WmpOMEd6STJsR1MzenFyaU5SRTJ1NmtxbkMxbmRZU2xmbkgtZzZVYWU1dlRQQXEwZVEyM0NBRXM4bnpBeldnUGVzZHRpZC1fdVM0R053Nmw0SmtyYjgzZWkwN0d0Vk9fRFlUZ2wxR0tQZll1R1pUVDRNM1FSbWRRQVJSVVpGOVlCN2JOcDB4TmZMdTFMM0lsMUs1UnJDZWFfbm0yNkZmNTRYS0J1cU1fZ3ROSWRRNEY0c3ltM3JTaWFMY1k5aW9GRmUwbEM2SHNpV0dEU1RYc0pXRlNFMzNpRTBPYUt0VzkwMC14cW5HU25wb241d3NZTGVVV0NEdG5KdVE3Zw?oc=5)
 
 ---
 
@@ -88,6 +108,16 @@ Fuente: [Tabasco HOY](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5V
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
 
 Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUNkQzdvZF9BTG5uZHhNUTVIazd3OGlWbWt2LXVCWnJMVmUwYzgxOExHcDU1bkY0QWNhTTE0U0VuT1oyb05fVjdac1lOWkFXS2Rlb3BsWjZrNU9PR29oYXlqYmJ1S0IybDNZalBoZVJ4dms5Q3R2TG41RkhfYk5SeDRWOUY0cmxDcUd6MFVwRDlBbUsxSTBnRjhWWjV1cnhjWmo2UFRPWUVyQU4weENoaWhqUUIxbFhFY2JtU29OeHBFRG1STTFhYmdjQUpkb2ZrR1RTMlQyY09DRVRWN29xUNIB5gFBVV95cUxNeWZLY2ZCeDBpTl9zcXFSVDVTWER5aUlpZEdfVURUNTBwOXdGeG1fQ2NfLWJEVWFxUXFvcUNuYXdGVGZvalp3Vkt3T3BiTVZJVzNXOUFYSjExeFFWUWNsai1FMlpGMUVPYmhZWkpNVWhYRUlIR1NJVkJ2NEF1bW1yTUYxbklaRXZja1AwNWpESER6eWFiUGtwU1BZZGphZzdhaklOMEwzckxnY1pXX0owcmJsdjVyTU1QZzViRzJCZW04Q2VPc2tiU3RiSmNYbUwzODRmSDc1VTE0b1VFcFVTMXhTb19rUQ?oc=5)
+
+---
+
+### [Más allá de un catarro: cómo el virus respiratorio sincitial (VRS) descompensa a los mayores de 60 años](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGkyYmRkbjdvdkFFekN4NTVoQ3k4c3ptbTFTS3VXZGEtck5Od29DNTRDTEI4MnhsZ0E4NUlRNjQ0bmJ0ZHlHeU44UU9WaWZ4eGtROE83c2VqYWZMVUFsY1NIdHRzRGZaa3Y0WmtuUUk0VURIS2lMU1lncFByRDZ0cWRpelVOVGRYbFRnQkxEMTZ4TV9sTkJKanJFcEJwT2d0YWNfYXAtUW5sajJTZlRVWU9RZjBLU01aX1HSAb8BQVVfeXFMTXp5ZkNCZVdvMDg4dlQ0WUZDc2kyQkFiWlRCN21HU1U3NTBoamh1el93V3BGd0RlY3BqVXJueG9sY0daZ3NJdW9YMzhZSFpuc1pYNlFtTEhsNDRqWThaNGp1UTlZQlpEVWpqZkU0SEpIRFZuRjQxNUdPWEwwV0FhdWs0TTNmX1dUTEdEVmpvclh3T3ktMU5DVkFxd1ZxaXBnRUYzUXNYT0s2RnNHd3ZnemtXZUhXajQ0TW4wT2cyUjA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGkyYmRkbjdvdkFFekN4NTVoQ3k4c3ptbTFTS3VXZGEtck5Od29DNTRDTEI4MnhsZ0E4NUlRNjQ0bmJ0ZHlHeU44UU9WaWZ4eGtROE83c2VqYWZMVUFsY1NIdHRzRGZaa3Y0WmtuUUk0VURIS2lMU1lncFByRDZ0cWRpelVOVGRYbFRnQkxEMTZ4TV9sTkJKanJFcEJwT2d0YWNfYXAtUW5sajJTZlRVWU9RZjBLU01aX1HSAb8BQVVfeXFMTXp5ZkNCZVdvMDg4dlQ0WUZDc2kyQkFiWlRCN21HU1U3NTBoamh1el93V3BGd0RlY3BqVXJueG9sY0daZ3NJdW9YMzhZSFpuc1pYNlFtTEhsNDRqWThaNGp1UTlZQlpEVWpqZkU0SEpIRFZuRjQxNUdPWEwwV0FhdWs0TTNmX1dUTEdEVmpvclh3T3ktMU5DVkFxd1ZxaXBnRUYzUXNYT0s2RnNHd3ZnemtXZUhXajQ0TW4wT2cyUjA?oc=5)
 
 ---
 
