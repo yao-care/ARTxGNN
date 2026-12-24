@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluoxetina. 8 indicaciones predichas."
 permalink: /news/fluoxetina/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Fluoxetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluoxetina?">
-<strong>Fluoxetina</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
+<strong>Fluoxetina</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Fluoxetina con las �
 <p><a href="{{ '/drugs/fluoxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (23)
+
+### [Delgado ve con pocas expectativas la presidencia del Congreso de Cayetana Álvarez de Toledo: "Es una persona con fobia a la pluralidad"](https://news.google.com/rss/articles/CBMijgJBVV95cUxOOFVuT3R6Rll5alZpbUVfc0kzZ0RmYUdwSkt0WVpnTjVKcUhCR1RoMHRCU2VibVNPaHdEVXBQRlhkd2pWcXNzSGcxemp5YWJxVXI0WW1rc1JTZ0M4SzZhZl9PdXpHT1dNd0tHdE0yZDJfY0dGN213Rm1FTDRkR2t2MVlZbk1qZmNMajFQX0NGdlJGZUljaXh3dUJXWTU4aUNFXzQ4Szd4VVdxYUpYWUh3T3UySENLYk1iR3RKOGJtQ2QxakJrMVlnUnNfdEZPQ1BZYlJGUXhmX0NnNG5NWTRlTWNoVndQV2J4cWpxVWZUVlRuc1lja3NrZnZWT042RURXWDNBcV8tRVhGS2UzckHSAY4CQVVfeXFMUEUzTUN5MF9LLUFIZE5FNllVenczYmRteHBZY2RiMTRhNjF0TnFQQUlZbGJhcmlnMGxYMEpRV0VjLW5DcERjYm1WUXVGOHVaRTExZnBjSERYQS1wb0RVTXlmUHFUSzlxRWxFNE1oN1RwemNQQUp4ZFZuQWxNUXVPTHp6RlJwRVgwTDZfSzh0NC1VLW54NFJKLXpVc2lPOFAzSnZvYTgwSlZjRVQ1QURZMjBWQTdCelZmZVpXVmR1aVJHYjRDQzZYdG1LRWRuNXY3NHN3cnNiM2huekZFRV9acXJSbVBIRnJTYnJoVTJjTjR4bHhTSGhvNWVubzJxZmdxUTkydHlwTUdqZng4cnN3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMijgJBVV95cUxOOFVuT3R6Rll5alZpbUVfc0kzZ0RmYUdwSkt0WVpnTjVKcUhCR1RoMHRCU2VibVNPaHdEVXBQRlhkd2pWcXNzSGcxemp5YWJxVXI0WW1rc1JTZ0M4SzZhZl9PdXpHT1dNd0tHdE0yZDJfY0dGN213Rm1FTDRkR2t2MVlZbk1qZmNMajFQX0NGdlJGZUljaXh3dUJXWTU4aUNFXzQ4Szd4VVdxYUpYWUh3T3UySENLYk1iR3RKOGJtQ2QxakJrMVlnUnNfdEZPQ1BZYlJGUXhmX0NnNG5NWTRlTWNoVndQV2J4cWpxVWZUVlRuc1lja3NrZnZWT042RURXWDNBcV8tRVhGS2UzckHSAY4CQVVfeXFMUEUzTUN5MF9LLUFIZE5FNllVenczYmRteHBZY2RiMTRhNjF0TnFQQUlZbGJhcmlnMGxYMEpRV0VjLW5DcERjYm1WUXVGOHVaRTExZnBjSERYQS1wb0RVTXlmUHFUSzlxRWxFNE1oN1RwemNQQUp4ZFZuQWxNUXVPTHp6RlJwRVgwTDZfSzh0NC1VLW54NFJKLXpVc2lPOFAzSnZvYTgwSlZjRVQ1QURZMjBWQTdCelZmZVpXVmR1aVJHYjRDQzZYdG1LRWRuNXY3NHN3cnNiM2huekZFRV9acXJSbVBIRnJTYnJoVTJjTjR4bHhTSGhvNWVubzJxZmdxUTkydHlwTUdqZng4cnN3?oc=5)
+
+---
+
+### [Delgado: "Álvarez de Toledo tiene fobia plural"](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbEZsVUh4SmJiNjVRaXRQYkNUdHduZ1pJRkJTZ3VWR19DcHBBWHJ1aDZfaUhha0tYUzdSbEV3Y3JZLVpNY19PaEhjWEtoV0s5V1d4V3NsSFJRODJYamk2WnlRZ3BkbjNXQThfVWJmWWlHaHRPLWgtbm5JV1c5TWEzeVI1NVk4eVVvc3kyTzZxUjlIV1FoblZYZkd0eWk2SDRCcE5Ma1RpLUhURmVndlpCdVpYQUJoNEIwZzdwaE9EdGp3cHJvWlRKOThZOF9PaUs2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fobia</span>
+
+<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
+
+Fuente: [atresplayer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbEZsVUh4SmJiNjVRaXRQYkNUdHduZ1pJRkJTZ3VWR19DcHBBWHJ1aDZfaUhha0tYUzdSbEV3Y3JZLVpNY19PaEhjWEtoV0s5V1d4V3NsSFJRODJYamk2WnlRZ3BkbjNXQThfVWJmWWlHaHRPLWgtbm5JV1c5TWEzeVI1NVk4eVVvc3kyTzZxUjlIV1FoblZYZkd0eWk2SDRCcE5Ma1RpLUhURmVndlpCdVpYQUJoNEIwZzdwaE9EdGp3cHJvWlRKOThZOF9PaUs2?oc=5)
+
+---
 
 ### [«Fobia y Zalamería» (por Jesús Antonio Fernández Olmedo)](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVvM3RPR2JlVHJvcTAzZ1NtYkdlWDJTWk0yR0pIY0N0MEdmcmxrX3dqWndBVTZRMjhWWTNjNU1CSFVhSlhDMDZuQlJqSExxYmluSGdaV0M3d0E2SWNzTWNHUW9jY0V0SFl4VWdMUTN3WDFCbTNvOE12eERjU2RMYkkyamF6OW5rZ0tIWnJZNXhNTlFL?oc=5)
 

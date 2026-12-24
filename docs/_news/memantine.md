@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Memantine. 4 indicaciones predichas."
 permalink: /news/memantine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Memantine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Memantine?">
-<strong>Memantine</strong> tiene actualmente <strong>41 noticias</strong> y 4 indicaciones predichas.
+<strong>Memantine</strong> tiene actualmente <strong>48 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,77 @@ Esta página combina las indicaciones predichas por IA para Memantine con las ú
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (48)
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+---
+
+### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+---
+
+### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+---
+
+### [Niebla mental y migraña: ¿por qué a veces nos cuesta tanto concentrarnos?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+---
+
+### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+---
+
+### [Hipertensión pulmonar: las proteínas que avisan del riesgo](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+---
+
+### [Dra. Elena Riva, neuróloga: "A partir de cuatro ataques de migraña al mes hay que valorar un tratamiento preventivo" - La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
+
+---
 
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 

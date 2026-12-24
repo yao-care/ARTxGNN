@@ -1,6 +1,6 @@
 {
-  "total": 357,
-  "generated_at": "2026-12-22T18:38:32.996605",
+  "total": 355,
+  "generated_at": "2026-12-24T04:36:17.507935",
   "drugs": [
     {
       "name": "Acenocumarol",
@@ -1686,27 +1686,6 @@
       "indication_count": 10,
       "predicted_indication": "",
       "inn": "DICLOFENAC",
-      "predicted_indications": [
-        "hypotrichosis simplex of the scalp",
-        "acromesomelic dysplasia, Hunter-Thompson type",
-        "pseudoachondroplasia",
-        "brachyolmia",
-        "brachyolmia-amelogenesis imperfecta syndrome",
-        "congenital hypotrichosis milia",
-        "myosclerosis",
-        "diffuse alopecia areata",
-        "juvenile idiopathic arthritis",
-        "WHIM syndrome"
-      ],
-      "approved_indication": "No consta en los datos locales"
-    },
-    {
-      "name": "Diclofenac Sódico",
-      "file": "diclofenac_sódico.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Diclofenac",
       "predicted_indications": [
         "hypotrichosis simplex of the scalp",
         "acromesomelic dysplasia, Hunter-Thompson type",
@@ -4364,27 +4343,6 @@
       "indication_count": 10,
       "predicted_indication": "",
       "inn": "OLMESARTAN",
-      "predicted_indications": [
-        "Prinzmetal angina",
-        "hypotrichosis simplex of the scalp",
-        "migraine disorder",
-        "alopecia",
-        "pulmonary hypertension",
-        "congenital hypotrichosis milia",
-        "diffuse alopecia areata",
-        "migraine with brainstem aura",
-        "kyphoscoliotic heart disease",
-        "open-angle glaucoma"
-      ],
-      "approved_indication": "No consta en los datos locales"
-    },
-    {
-      "name": "Olmesartán",
-      "file": "olmesartán.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Olmesartan",
       "predicted_indications": [
         "Prinzmetal angina",
         "hypotrichosis simplex of the scalp",

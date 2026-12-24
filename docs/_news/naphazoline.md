@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Naphazoline. 10 indicaciones predichas."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Naphazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Naphazoline?">
-<strong>Naphazoline</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
+<strong>Naphazoline</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Naphazoline con las 
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (35)
+
+### [John Cena continúa recibiendo tratamiento contra la calvicie - Primera Hora](https://news.google.com/rss/articles/CBMivgFBVV95cUxOazRfbkNILUpoUU9kRkh2dU5HZnFGVUw0QjhjeXFMWW12OTZmWTQwdFd2eHBwcDhFUkdSbGE0QzMwUlpCTnN2SE1UY1dITk5SeEJwT2FETzd4MHM4Q2NGbUNCNGUzWVhSQ09WOEJXVlJqYUlEbHVxd0tGb2NRMnNVWDl4azFFelZyUm9Gcm01LUc3TmFjUDZLSm9LZDg1Y3ZCbzlJOHJRR3lCTzlxYVB0TTAwSDJIYUlodmtOS01R?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMivgFBVV95cUxOazRfbkNILUpoUU9kRkh2dU5HZnFGVUw0QjhjeXFMWW12OTZmWTQwdFd2eHBwcDhFUkdSbGE0QzMwUlpCTnN2SE1UY1dITk5SeEJwT2FETzd4MHM4Q2NGbUNCNGUzWVhSQ09WOEJXVlJqYUlEbHVxd0tGb2NRMnNVWDl4azFFelZyUm9Gcm01LUc3TmFjUDZLSm9LZDg1Y3ZCbzlJOHJRR3lCTzlxYVB0TTAwSDJIYUlodmtOS01R?oc=5)
+
+---
+
+### [¡Adiós calvicie! Presentan el peine inteligente que hace crecer el cabello mucho mejor y más rápido que el mi - La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNSUXBXS2ZuZ0pOQVl5cWZXMDY3ODJvc0NSSnBMRTA5Sl9JeXdUUmhra3BDam9VOHFOeE45NElEOGxHRXd5Q1Noemt3SmlKTEVDU05sZ0dKTnpRX0hfNk5XZ3NpcWxObEtZcXFXaHJZQXZQYWVfSFFieGROVmd4Zy1lZXVsWTRlNXBPN241ODNZV09Ja2ozWmc4TUdIcjI5OUZvRnJLR19wX193cjFVeEJPN3JId2NZWk5HTkhsQWV5TGhJNXo5WWdtNHJQLWdEWE0zNFJNZkNIVnc4b3hxUdIB8AFBVV95cUxQLU9ySV93Ym0zLWpzcmZZLUpaTzNzTTVRY3N6d29CSUZmdXE1R3N3eEQzY0pCV3lrX0N2UUZ4YldYZ0FjTEtJOF9DX1l2SU11MUtpeFVWWmZpSF93UU9NaWdnckhjS21FdTkxZ1ozcE1OQmNQN3hpbU83aVptX0t3QkNnc2cwYUVPeE5aS1JXZzhpVUgzUFpRcmhwd3RsTTRnTjNyMm1rWGF1LXB4WUZqWXRsRHJITUhzSjJCdm1rOG5QZUNna28tZWNieUxJR1p6U2MzeTQ3YXE1dDU1c2JJODZPcU0tTTI2RE55aWZqN2I?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNSUXBXS2ZuZ0pOQVl5cWZXMDY3ODJvc0NSSnBMRTA5Sl9JeXdUUmhra3BDam9VOHFOeE45NElEOGxHRXd5Q1Noemt3SmlKTEVDU05sZ0dKTnpRX0hfNk5XZ3NpcWxObEtZcXFXaHJZQXZQYWVfSFFieGROVmd4Zy1lZXVsWTRlNXBPN241ODNZV09Ja2ozWmc4TUdIcjI5OUZvRnJLR19wX193cjFVeEJPN3JId2NZWk5HTkhsQWV5TGhJNXo5WWdtNHJQLWdEWE0zNFJNZkNIVnc4b3hxUdIB8AFBVV95cUxQLU9ySV93Ym0zLWpzcmZZLUpaTzNzTTVRY3N6d29CSUZmdXE1R3N3eEQzY0pCV3lrX0N2UUZ4YldYZ0FjTEtJOF9DX1l2SU11MUtpeFVWWmZpSF93UU9NaWdnckhjS21FdTkxZ1ozcE1OQmNQN3hpbU83aVptX0t3QkNnc2cwYUVPeE5aS1JXZzhpVUgzUFpRcmhwd3RsTTRnTjNyMm1rWGF1LXB4WUZqWXRsRHJITUhzSjJCdm1rOG5QZUNna28tZWNieUxJR1p6U2MzeTQ3YXE1dDU1c2JJODZPcU0tTTI2RE55aWZqN2I?oc=5)
+
+---
 
 ### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 14 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ojo seco (dry eye syndrome). 15 noticias, 1 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre ojo seco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
+<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
+
+2026-12-22
+
+Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
+
+---
 
 ### [¡Cuidado con el celular! Así afecta el ojo seco a los niños por el uso de pantallas y las señales de alerta - Cadena Politica](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQTdfbE5oNnI4bDJRUXBTVm9MdV9MY3dfd3BvdTdSM0plemVGcVV3aXJvQ2JLSlNsVVdLLUN2ZzhKNXd4NnV5alAtVkVjcFlZeFBPRlRDTFRGSENJZ3o1YmpCSWg1TzNTbURHdVlCZE16Q0pWWHFibGNKSjkydXpfZVl5QlE0SUFLRkpKV2ZZUQ?oc=5)
 
@@ -40,11 +48,11 @@ Fuente: [Cadena Politica](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ
 
 ---
 
-### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
+### [Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWWtvdjEyUDUtaFZQTlVHY0ZKbzZYOEhEWGV0YV8wX1RhOFhER3dKeXpTbnU2dVV2enVHM2gzbEZMSGZVWlI5M21kR09lSmRoT1V6T2ZDUU92dkR1ZFE?oc=5)
 
 2026-12-18
 
-Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWWtvdjEyUDUtaFZQTlVHY0ZKbzZYOEhEWGV0YV8wX1RhOFhER3dKeXpTbnU2dVV2enVHM2gzbEZMSGZVWlI5M21kR09lSmRoT1V6T2ZDUU92dkR1ZFE?oc=5)
 
 ---
 

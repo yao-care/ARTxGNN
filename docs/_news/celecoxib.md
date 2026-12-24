@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Celecoxib. 7 indicaciones predichas."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Celecoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Celecoxib?">
-<strong>Celecoxib</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
+<strong>Celecoxib</strong> tiene actualmente <strong>9 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Esta página combina las indicaciones predichas por IA para Celecoxib con las ú
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (9)
+
+### [Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
+
+---
+
+### [Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5)
+
+---
 
 ### [Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
 
@@ -58,6 +78,16 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4Rm
 <span class="news-basis">Relación: “artritis” → indicación original</span>
 
 Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1ZDS0FlbjBRRlFXdTBkd0dlZTljTGxBSUVpcXhPMUhOcVd6X01UNnJDMGRiWmpXWFRxTFEtMm94dHJrQmc0ajJBcFhxVEE3Y01xU09ESll3NC1lUFNCSU1RSTdMYW5vVWp4dWpIX0xuMjBTbV9yRFdnTFRSLUZWenRMa0NiSTRNamp0cHhUei02N2RjQnhaUGVxWFpNajAwWHd5OHVSankxbjdhdmJEUTFBU18zSnFZeE9sczRDcG5uYlpaUzZ5a1NTQ3RDdFY4OUIxb1hzSUpBR2lWWXpPSm9vc2pjV3pod2t3Qk14SDVXRTJoQ3VuVmV5MnBVRXhtckR6RDNn?oc=5)
+
+---
+
+### [Artritis reumatoide: 40 años de avances médicos transforman el pronóstico y evitan la incapacidad - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">artritis</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5)
 
 ---
 

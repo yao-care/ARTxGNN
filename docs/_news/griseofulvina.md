@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Griseofulvina. 5 indicaciones predichas."
 permalink: /news/griseofulvina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Griseofulvina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Griseofulvina?">
-<strong>Griseofulvina</strong> tiene actualmente <strong>14 noticias</strong> y 5 indicaciones predichas.
+<strong>Griseofulvina</strong> tiene actualmente <strong>16 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Griseofulvina con la
 <p><a href="{{ '/drugs/griseofulvina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (16)
+
+### [San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple en una adolescente - Radio Popular San Luis](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [Radio Popular San Luis](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5)
+
+---
+
+### [Histórico: San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple - Agencia de Noticias San Luis](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmFPbTA2bjl5QXlnRWFqRkp6SXU0R3h1WWt2Rm9PWk85TWlvVDk2OVFXX2xFWE11TldHeHA4a3FMUkpQQW15aFoyRldMdHRkd3N0RHJUbk9GMXdwWVotVnFJc2gyZE92YzFnQ2xldmtSdmI3aUI5bGg2UkszUnR3Z0tOaV9nZDV5RE8tbjdBeWY5UW9SQXVBM2tHRkpNOGtxU1ZGQy15OFVNTTlYRHd1eDV2SXRUb1prcGFLdVlzOVpnU3l0WEpCeXFuejY1NUU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hidatidosis</span>
+
+<span class="news-basis">Relación: “hidatidosis” → indicación predicha «echinococcus granulosus infectious disease» (L5)</span>
+
+Fuente: [Agencia de Noticias San Luis](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmFPbTA2bjl5QXlnRWFqRkp6SXU0R3h1WWt2Rm9PWk85TWlvVDk2OVFXX2xFWE11TldHeHA4a3FMUkpQQW15aFoyRldMdHRkd3N0RHJUbk9GMXdwWVotVnFJc2gyZE92YzFnQ2xldmtSdmI3aUI5bGg2UkszUnR3Z0tOaV9nZDV5RE8tbjdBeWY5UW9SQXVBM2tHRkpNOGtxU1ZGQy15OFVNTTlYRHd1eDV2SXRUb1prcGFLdVlzOVpnU3l0WEpCeXFuejY1NUU?oc=5)
+
+---
 
 ### [Gusano barrenador: se disparan los casos de miasis humana en México; Veracruz concentra las infecciones - Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWRCZjhXUWFGUDRBb1Bvb1JhRUVGeDVtMzFaX1QzbUFjTVB6TllaNlNISEZScU9WWTMwV1ViMGJ5MHhXek00SDJQelhFWFYzdGVkcEktNm9nWGJxLWZkSHVhWkZtRVdtY2pOeFlzMW05Vi1TVV90UThxeVFudHF3eXNPb2tCSE5qUG4tMTFHXzZWdGdGU01FcnYzQXR1bmw2MHpmMzA0ODVOWmMwV3NhTE42R2hpSVdKbFNuMjdLYzBpTkxYUVFnbGRlQWZWNFZfTkxkLThuUTNGcENBOVE?oc=5)
 

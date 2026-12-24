@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Isoxsuprina. 10 indicaciones predichas."
 permalink: /news/isoxsuprina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Isoxsuprina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Isoxsuprina?">
-<strong>Isoxsuprina</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Isoxsuprina</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Isoxsuprina con las 
 <p><a href="{{ '/drugs/isoxsuprina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">agrandamiento de la próstata</span>
+
+<span class="news-basis">Relación: “agrandamiento de la próstata” → indicación predicha «hiperplasia prostática benigna (benign prostatic hyperplasia (disease))» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5)
+
+---
 
 ### [Advertencia: El virus sincitial respiratorio (VSR) puede causar neumonía e insuficiencia respiratoria grave.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVllwUjZPZjJvakJkdlRwMFNLNEhMZHczRXNEZFhyMlVib3dEZThrTUxfbGdOMHdmUXI1NXk4UW0ycGp4U29JOFpRUUdmaGdmOVVMZXd1Z3lZczhBX1g1dGltbGFmUkdaLVpqbmtFS0xHOWtfLVRxSDVkd0dlOE0?oc=5)
 

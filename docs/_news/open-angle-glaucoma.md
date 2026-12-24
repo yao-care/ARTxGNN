@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre glaucoma de ángulo abierto (open-angle glaucoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre glaucoma de ángulo abierto (open-angle glaucoma). 1 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre glaucoma de ángulo abierto (open-angle glaucoma). 1 noticias, 7 medicamentos relacionados."
 permalink: /news/open-angle-glaucoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre glaucoma de ángulo abierto (open-angle glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre glaucoma de ángulo abierto (open-angle glaucoma)?">
-<strong>glaucoma de ángulo abierto (open-angle glaucoma)</strong> tiene actualmente <strong>1 noticias</strong> y 8 medicamentos relacionados.
+<strong>glaucoma de ángulo abierto (open-angle glaucoma)</strong> tiene actualmente <strong>1 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,6 @@ Esta página reúne las últimas noticias de salud sobre «glaucoma de ángulo a
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
 <li><a href="{{ '/drugs/naphazoline/' | relative_url }}">Naphazoline</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
-<li><a href="{{ '/drugs/olmesartán/' | relative_url }}">Olmesartán</a></li>
 <li><a href="{{ '/drugs/varenicline/' | relative_url }}">Varenicline</a></li>
 <li><a href="{{ '/drugs/yohimbina/' | relative_url }}">Yohimbina</a></li>
 </ul>

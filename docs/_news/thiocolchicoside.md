@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiocolchicoside. 2 indicaciones predichas."
 permalink: /news/thiocolchicoside/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Thiocolchicoside
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiocolchicoside?">
-<strong>Thiocolchicoside</strong> tiene actualmente <strong>2 noticias</strong> y 2 indicaciones predichas.
+<strong>Thiocolchicoside</strong> tiene actualmente <strong>3 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Thiocolchicoside con
 <p><a href="{{ '/drugs/thiocolchicoside/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [La lucidez del delirio en Delirium tremens, de Javier Vásquez](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
 
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Thiocolchicoside con
 <span class="news-basis">Relación: “delirium tremens” → indicación predicha «alcohol withdrawal delirium» (L5)</span>
 
 Fuente: [ProyContra](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
+
+---
+
+### [JAVIER VÁSQUEZ PRESENTA HOY SU SEGUNDO POEMARIO, “DELIRIUM TREMENS”](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUlvbGE3ZjBZOWM1aFZlWWN1WVBMVVJHTGpKRm5vc3R1dkhreFY4N2huN0w5cGZUMVJXbzN5MWVwRWZia01hUGR1QnlFOFVES3JTQ0pzYl9NdkNmMGs1cHA0MTVzdUZHVTRoT0hGS0tWZEN5UUpwQ3lFcXM3b05tVmlnUllmOGppSWpVek9oRjBxQ28tNVN3TlZTMVFYUEVxZVdpbA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Relación: “delirium tremens” → indicación predicha «alcohol withdrawal delirium» (L5)</span>
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUlvbGE3ZjBZOWM1aFZlWWN1WVBMVVJHTGpKRm5vc3R1dkhreFY4N2huN0w5cGZUMVJXbzN5MWVwRWZia01hUGR1QnlFOFVES3JTQ0pzYl9NdkNmMGs1cHA0MTVzdUZHVTRoT0hGS0tWZEN5UUpwQ3lFcXM3b05tVmlnUllmOGppSWpVek9oRjBxQ28tNVN3TlZTMVFYUEVxZVdpbA?oc=5)
 
 ---
 

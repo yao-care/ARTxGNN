@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre salmonelosis (salmonellosis)"
+title: "Noticias sobre salmonela (salmonellosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre salmonelosis (salmonellosis). 39 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre salmonela (salmonellosis). 44 noticias, 4 medicamentos relacionados."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
-# Noticias sobre salmonelosis (salmonellosis)
+# Noticias sobre salmonela (salmonellosis)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre salmonelosis (salmonellosis)?">
-<strong>salmonelosis (salmonellosis)</strong> tiene actualmente <strong>39 noticias</strong> y 4 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre salmonela (salmonellosis)?">
+<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>44 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «salmonelosis» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «salmonela» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,39 @@ Esta página reúne las últimas noticias de salud sobre «salmonelosis» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (44)
+
+### [Mango precortado sería el origen de un brote mortal de salmonela - Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+2026-12-23
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+---
+
+### [Mango fresco precortado, probable origen de un brote de salmonela en el Reino Unido](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2gwYmpkNVlCbW50Y3p0b1draG5PZHhXY3JfVDE0OW9uWGt0am9qR1FXUWlLSGlLY0lWSVdWblJUOFdndEZpcXVSN2xGU0ZMWEZKSmFhY0F6QUlubmg3Rkw0Z0dTMlNzMmtMVmdKYWVvVzRxNlJXYTZEMXhMdVNhR2dWX3lEbGpXZmJ4OVhCNFhTOGRsQnAyZWxWRkFRRVp0YzNyLWYwZ1BNb0k4Y3paaHZmZWVQRzI5d1dERzJvTjA2WmtLNlFqQUd6Yw?oc=5)
+
+2026-12-22
+
+Fuente: [FreshPlaza](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2gwYmpkNVlCbW50Y3p0b1draG5PZHhXY3JfVDE0OW9uWGt0am9qR1FXUWlLSGlLY0lWSVdWblJUOFdndEZpcXVSN2xGU0ZMWEZKSmFhY0F6QUlubmg3Rkw0Z0dTMlNzMmtMVmdKYWVvVzRxNlJXYTZEMXhMdVNhR2dWX3lEbGpXZmJ4OVhCNFhTOGRsQnAyZWxWRkFRRVp0YzNyLWYwZ1BNb0k4Y3paaHZmZWVQRzI5d1dERzJvTjA2WmtLNlFqQUd6Yw?oc=5)
+
+---
+
+### [Mango precortado, probable vehículo de un brote de salmonela con 43 infecciones en Reino Unido](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWE1TjRFdWsxYm1HWW02RElKYzlQOVFBSzB1NUQ2SVplaEg5VEZuTUZhcUFBdlFMdTZVQS1nZHZHS2g0MDBKYmw0TjRPWXRVdnZxU0JwUXE2eEctUnBZSmRKZzd1N0hRQUEyU1MtcXBwVURTaWxxazdnM0xpV3JybzJ2VWl3b1VWclV1eHRReU9yTWZ6Z2J4Ym1wVnNRMDFTYVNtd3FualYxdDJXYS1r?oc=5)
+
+2026-12-22
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWE1TjRFdWsxYm1HWW02RElKYzlQOVFBSzB1NUQ2SVplaEg5VEZuTUZhcUFBdlFMdTZVQS1nZHZHS2g0MDBKYmw0TjRPWXRVdnZxU0JwUXE2eEctUnBZSmRKZzd1N0hRQUEyU1MtcXBwVURTaWxxazdnM0xpV3JybzJ2VWl3b1VWclV1eHRReU9yTWZ6Z2J4Ym1wVnNRMDFTYVNtd3FualYxdDJXYS1r?oc=5)
+
+---
+
+### [La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+2026-12-21
+
+Fuente: [Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+---
 
 ### [Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
 
@@ -48,6 +80,14 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1
 2026-12-17
 
 Fuente: [Eje Central](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeTYtTnRHakplRFh6RnRLRXJfMkNlTHNHWkVNajdpQ1FydTg4Um90bmZNTFo2N2dRNE9PRkgyendnUml6ZUY5WkgwTXR1azBxUnp5dEZkbVQxY0lreXpuczZvQkg3MlM1SnpXMmdyYk9Uc1AyYUo3VXlXdmJncGJRaGpDalNhMFFncjQ1SnB5MnZFUnJGMmFHV3dNSktTODhjTFhUS282OXhBc3RVS3JyVUppYzNBczRQalMxRkhuT0xlOVpHNlFxTGJjMDZBX3ZCNTRFWVFHTQ?oc=5)
+
+---
+
+### [Pais Vasco eleva sus controles ante el repunte de la salmonelosis e insta a conservar y cocinar bien el huevo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
+
+2026-12-17
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
 
 ---
 
