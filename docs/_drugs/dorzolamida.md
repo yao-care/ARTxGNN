@@ -70,6 +70,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-dorzolamida-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Dorzolamida como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01471158](https://clinicaltrials.gov/study/NCT01471158) | Patient Preference Comparison of AZARGA Versus COSOPT in Patients With Glaucoma | Phase 4 | Completed | 120 | Centro Oftalmológico | 2010-09 – 2011-05 |
+| [NCT05857267](https://clinicaltrials.gov/study/NCT05857267) | Dorzolamide+Timolol Multidose Preservative-free vs Dorzolamida+Timolol BAK Preserved Efficacy and Safety | Phase 4 | Completed | 84 | Clínica de Ojos Dr. Nano · Consultorio Dr. Peyret · Gonella Oftalmólogos y 3 centro(s) más | 2023-03-07 – 2024-11-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-dorzolamida-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -93,6 +108,36 @@ Las cifras actualizadas y el estado de cada producto están en el resumen rápid
 > **Corrección de verificación (2026-12-01)**: Texto original: «Se muestran 5 de las 14 autorizaciones vigentes.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-dorzolamida-1 -->
+
+<!-- review:begin ar-lf-20261225-dorzolamida-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Dorzolamida los datos contienen 14 producto(s): 14 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Poen | 4 |
+| Laboratorio | Siegfried | 3 |
+| Laboratorio | Lab Internacion | 2 |
+| Laboratorio | Elea | 1 |
+| Laboratorio | Denver Farma | 1 |
+| Laboratorio | PharmaDorf | 1 |
+| Laboratorio | otros 2 valor(es) | 2 |
+| Marca comercial | DORLAMIDA | 1 |
+| Marca comercial | ZOPIROL DM | 1 |
+| Marca comercial | GLAUCOTENSIL TD | 1 |
+| Marca comercial | DORLAMIDA T | 1 |
+| Marca comercial | ALIVIAPRES | 1 |
+| Marca comercial | DORZOLAMIDA T DORF | 1 |
+| Marca comercial | otros 8 valor(es) | 8 |
+| Principio activo o asociación | dorzolamida+timolol | 10 |
+| Principio activo o asociación | dorzolamida+timolol+brimonidina | 3 |
+| Principio activo o asociación | dorzolamida | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 14 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-dorzolamida-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,6 +166,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Dorzolamide Hydrochloride Ophthalmic Solution (dorzolamide hydrochloride) prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4698e4e1-c5f6-4db1-9328-74464a85afea) |
 | 2026-12-01 | «5 de las 14 vigentes» → cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 14 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

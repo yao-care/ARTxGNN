@@ -83,6 +83,35 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-diosmin-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Diosmin los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Craveri | 4 |
+| Laboratorio | Gador | 3 |
+| Laboratorio | Teva Argentina | 2 |
+| Laboratorio | Bagó | 2 |
+| Laboratorio | Servier | 2 |
+| Laboratorio | Laboratorios Be | 1 |
+| Laboratorio | otros 6 valor(es) | 6 |
+| Marca comercial | ATUREN | 3 |
+| Marca comercial | DIOSMIN CREMA | 2 |
+| Marca comercial | FLEBON 500 | 2 |
+| Marca comercial | FLEBOTROPIN 300 | 2 |
+| Marca comercial | DIOSMIN | 2 |
+| Marca comercial | VARINON | 2 |
+| Marca comercial | otros 7 valor(es) | 7 |
+| Principio activo o asociación | diosmina+hesperidina micronizada | 14 |
+| Principio activo o asociación | diosmina | 6 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-diosmin-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -114,6 +143,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; versión anterior conservada en el registro) | [ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884) |
 | 2026-11-24 | «todas de producto único» → mayoría asociaciones con hesperidina | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | «una crema» → cremas | Corregido | [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

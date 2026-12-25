@@ -81,6 +81,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [35568141](https://pubmed.ncbi.nlm.nih.gov/35568141/) | 2022 | Preclínico (rata) | Cardiovasc Pathol | La eplerenona mejora el remodelado auricular inducido por hipoxia intermitente crónica |
 | [39707386](https://pubmed.ncbi.nlm.nih.gov/39707386/) | 2024 | Preclínico | Cell Commun Signal | La eplerenona reduce cambios metabólicos hepáticos asociados a cirrosis; la hipoxia activa el MR en hepatocitos |
 
+<!-- review:begin ar-lt-20261225-eplerenone-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Eplerenone como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00232180](https://clinicaltrials.gov/study/NCT00232180) | A Comparison Of Outcomes In Patients In New York Heart Association (NYHA) Class II Heart Failure When Treated With Eplerenone Or Placebo In Addition T… | Phase 3 | Completed | 2743 | Pfizer Investigational Site | 2006-03 – 2012-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-eplerenone-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -104,6 +118,34 @@ Los productos de estos datos son de un solo principio activo; las cifras actuali
 > **Corrección de verificación (2026-12-01)**: Texto original: «Se muestran 5 de las 12 autorizaciones vigentes (todas de producto de un solo principio activo).» Corregido: desde el 2026-11-25 se incorporan a los datos los productos del listado vigente de PAMI posteriores a marzo de 2026, con el mismo criterio de recogida; la frase ya no coincidía con ellos. Las cifras actuales están en el resumen rápido y en la tabla de Información de Mercado en Argentina. El estado del registro en ANMAT no está incluido en estos datos. Actualizado el 2026-12-01: se quitaron las cifras y los estados fijos de los productos; la situación actual está en el resumen rápido y en la tabla de la información de mercado. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades).
 
 <!-- review:end ar-lic-20261125-eplerenone-1 -->
+
+<!-- review:begin ar-lf-20261225-eplerenone-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Eplerenone los datos contienen 14 producto(s): 14 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Teva Argentina | 2 |
+| Laboratorio | Roemmers | 2 |
+| Laboratorio | Elea | 2 |
+| Laboratorio | Laboratorios Be | 2 |
+| Laboratorio | Aspen Pharma | 2 |
+| Laboratorio | Gador | 2 |
+| Laboratorio | otros 1 valor(es) | 2 |
+| Marca comercial | SUFICARD | 2 |
+| Marca comercial | OLDREN | 2 |
+| Marca comercial | ETILES | 2 |
+| Marca comercial | EPLERONA | 2 |
+| Marca comercial | PLERIAM | 2 |
+| Marca comercial | LANX EP 25 MG | 1 |
+| Marca comercial | otros 3 valor(es) | 3 |
+| Principio activo o asociación | eplerenona | 14 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 14 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-eplerenone-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -134,6 +176,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
 | 2026-12-01 | «5 de las 12» → todas | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 14 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

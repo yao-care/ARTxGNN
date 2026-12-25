@@ -66,6 +66,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-insulin_human-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Insulin Human como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00279201](https://clinicaltrials.gov/study/NCT00279201) | The DURABLE Trial: Evaluating the Durability of Starter Insulin Regimens in Patients With Type 2 Diabetes (IOOV) | Phase 4 | Completed | 2091 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-12 – 2009-11 |
+| [NCT01215955](https://clinicaltrials.gov/study/NCT01215955) | Study of Insulin Lispro in Participants With Inadequately Controlled Type 2 Diabetes | Phase 4 | Completed | 1117 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2013-01 |
+| [NCT01232491](https://clinicaltrials.gov/study/NCT01232491) | Impact of Dietary Intervention on Weight Change in Subjects With Type 2 Diabetes | Phase 4 | Completed | 611 | Novo Nordisk Investigational Site | 2010-10-29 – 2011-11-14 |
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01175824](https://clinicaltrials.gov/study/NCT01175824) | Comparison of the Efficacy and Safety of Two Insulin Intensification Strategies | Phase 4 | Completed | 478 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-04 – 2012-11 |
+| [NCT00909480](https://clinicaltrials.gov/study/NCT00909480) | Effect of Insulin Detemir and Insulin Glargine on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 4 | Completed | 457 | Novo Nordisk Investigational Site | 2009-05 – 2010-06 |
+| [NCT00365170](https://clinicaltrials.gov/study/NCT00365170) | Efficacy and Safety of Insulin Aspart vs. Human Insulin During Pregnancy by Women With Type 1 Diabetes | Phase 4 | Completed | 419 | Novo Nordisk Investigational Site | 2002-09 – 2005-04 |
+| [NCT01165684](https://clinicaltrials.gov/study/NCT01165684) | Efficacy and Safety of Basal-bolus Therapy, Comparing Stepwise Addition of Insulin Aspart Versus Complete Basal-bolus Regimen | Phase 4 | Completed | 401 | Novo Nordisk Investigational Site | 2010-10 – 2012-04 |
+| [NCT03760991](https://clinicaltrials.gov/study/NCT03760991) | Evaluation of the Efficacy and Safety of Insulin Glargine 300 U/mL in Patients With Type 2 Diabetes Mellitus Uncontrolled on Other Kinds of Insulin | Phase 4 | Completed | 372 | Investigational site Argentina | 2018-12-18 – 2020-09-23 |
+| [NCT01427920](https://clinicaltrials.gov/study/NCT01427920) | Comparison of Biphasic Insulin Aspart 30 Individually Adjusted by the Subject and the Trial Physician, Both Combined With Metformin in Subjects With T… | Phase 4 | Completed | 348 | Novo Nordisk Investigational Site | 2011-09 – 2012-07 |
+| [NCT01204593](https://clinicaltrials.gov/study/NCT01204593) | baSal BoluS Therapy in patIenTs With TypE 1 Diabetes Mellitus | Phase 4 | Completed | 206 | Investigational Site Number 03201 · Investigational Site Number 03202 · Investigational Site Number 03203 y 2 centro(s) más | 2010-11 – 2013-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 75 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-insulin_human-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos de estos datos son de un solo principio activo; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección.
@@ -89,6 +114,30 @@ Los productos de estos datos son de un solo principio activo; las cifras actuali
 La tabla muestra 5 de los 12 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-insulin_human-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Insulin Human los datos contienen 12 producto(s): 12 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Sanofi-Aventis | 5 |
+| Laboratorio | Denver Farma | 4 |
+| Laboratorio | Novo Nordisk | 3 |
+| Marca comercial | INSULINA INSUMAN | 4 |
+| Marca comercial | INSULINA DENSULIN N | 2 |
+| Marca comercial | INSULINA DENSULIN R | 2 |
+| Marca comercial | INSULINA INSUMAN N SOLOSTAR | 1 |
+| Marca comercial | INSULINA INSULATARD PENFILL | 1 |
+| Marca comercial | INSULINA INSULATARD FLEXPEN | 1 |
+| Marca comercial | otros 1 valor(es) | 1 |
+| Principio activo o asociación | insulina humana | 12 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 12 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-insulin_human-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -118,6 +167,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
 | 2026-12-01 | «12, todas vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 12 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

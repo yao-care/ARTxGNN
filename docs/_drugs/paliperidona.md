@@ -71,6 +71,24 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-paliperidona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Paliperidona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00535132](https://clinicaltrials.gov/study/NCT00535132) | Study to Measure Drug Satisfaction of Patients With Schizophrenia After Switching From Risperidone to Paliperidone | Phase 4 | Completed | 201 | Miami · Buenos Aires · Ciudad Autonoma de y 4 centro(s) más | 2007-10 – 2008-07 |
+| [NCT01724359](https://clinicaltrials.gov/study/NCT01724359) | Tolerability, Safety and Efficacy of Flexibly Dosed Paliperidone ER in Patients With Schizophrenia | Phase 4 | Completed | 95 | Buenos Aires · Rosario | 2008-02 – 2009-11 |
+| [NCT01279213](https://clinicaltrials.gov/study/NCT01279213) | Clozapine/Paliperidone Versus Clozapine/Placebo in Resistant Schizophrenia | Phase 4 | Completed | 70 | Faculty of Psychology | 2009-01 – 2009-12 |
+| [NCT00645099](https://clinicaltrials.gov/study/NCT00645099) | A 6 Month Study to Compare the Metabolic Effects of Paliperidone ER and Olanzapine in Patients With Schizophrenia | Phase 3 | Completed | 462 | Buenos Aires · Córdoba · Mendoza | 2007-10 – 2009-04 |
+| [NCT02087579](https://clinicaltrials.gov/study/NCT02087579) | Parallel Group, Multiple Dose Pharmacokinetics Study of Five Antipsychotic Medications in Psychiatric Participants | Phase 1 | Completed | 305 | Banfield · Buenos Aires · Córdoba y 1 centro(s) más | 2014-02 – 2014-12 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-paliperidona-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -88,6 +106,23 @@ La tabla muestra 5 de los 6 productos de este medicamento en los datos (listado 
 <!-- licenses:end -->
 
 La lista muestra las 5 autorizaciones principales; el titular de todas es Janssen-Cilag.
+
+<!-- review:begin ar-lf-20261225-paliperidona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Paliperidona los datos contienen 6 producto(s): 6 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Janssen-Cilag | 6 |
+| Marca comercial | INVEGA SUSTENNA | 4 |
+| Marca comercial | INVEGA | 2 |
+| Principio activo o asociación | paliperidona | 6 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 6 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-paliperidona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -109,11 +144,13 @@ La predicción no tiene ensayos clínicos ni literatura que la respalden, no hay
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 6 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

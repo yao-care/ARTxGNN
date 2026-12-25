@@ -71,6 +71,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-loperamida-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Loperamida como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02747004](https://clinicaltrials.gov/study/NCT02747004) | A Study of Abemaciclib (LY2835219) Plus Tamoxifen or Abemaciclib Alone in Women With Metastatic Breast Cancer | Phase 2 | Completed | 234 | CENIT Centro de Neurociencias, Investigación y Tratamiento · Fundacion Ars Medica · Clinica Viedma y 3 centro(s) más | 2016-09-14 – 2026-09-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-loperamida-1 -->
+
 ## Información de Mercado en Argentina
 
 Los datos locales muestran que el fármaco está comercializado, con al menos 20 autorizaciones vigentes de productos de un solo principio activo (la lista puede ser parcial). Principales autorizaciones:
@@ -88,6 +102,34 @@ Los datos locales muestran que el fármaco está comercializado, con al menos 20
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-loperamida-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Loperamida los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Finadiet | 5 |
+| Laboratorio | Eurofarma | 2 |
+| Laboratorio | Ronnet | 2 |
+| Laboratorio | Rospaw | 2 |
+| Laboratorio | Cetus | 1 |
+| Laboratorio | Fabra | 1 |
+| Laboratorio | otros 7 valor(es) | 7 |
+| Marca comercial | REGULANE CB | 2 |
+| Marca comercial | COLIFILM | 2 |
+| Marca comercial | REGULANE | 2 |
+| Marca comercial | NORMASEC | 2 |
+| Marca comercial | LOPERIX | 2 |
+| Marca comercial | IONET | 1 |
+| Marca comercial | otros 9 valor(es) | 9 |
+| Principio activo o asociación | loperamida | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-loperamida-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -111,11 +153,13 @@ La predicción no cuenta con ensayos clínicos, literatura ni mecanismo plausibl
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: loperamide hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74b9893a-18c3-4117-85c2-edab8e7b3b3b) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,37 @@ Las cifras actualizadas y el estado de cada producto están en el resumen rápid
 
 <!-- review:end ar-lic-20261201s-clorfeniramina-1 -->
 
+<!-- review:begin ar-lf-20261225-clorfeniramina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Clorfeniramina los datos contienen 14 producto(s): 14 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Fecofar | 4 |
+| Laboratorio | Teva Argentina | 3 |
+| Laboratorio | Temis-Lostaló | 3 |
+| Laboratorio | Bayer Consumer | 2 |
+| Laboratorio | Roemmers | 1 |
+| Laboratorio | Monserrat | 1 |
+| Marca comercial | DEXALERGIN | 3 |
+| Marca comercial | ALERGITRAT | 2 |
+| Marca comercial | ASEPTOBRON ANTIGRIPAL FORTE | 2 |
+| Marca comercial | DUFLEGRIP | 2 |
+| Marca comercial | TABCIN COMPUESTO | 2 |
+| Marca comercial | ASEPTOBRON | 1 |
+| Marca comercial | otros 2 valor(es) | 2 |
+| Principio activo o asociación | paracetamol+clorfeniramina+asoc. | 5 |
+| Principio activo o asociación | dexametasona+clorfeniramina | 3 |
+| Principio activo o asociación | clorfeniramina | 2 |
+| Principio activo o asociación | clorfeniramina maleato+ibuprofen | 2 |
+| Principio activo o asociación | otros 2 valor(es) | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 14 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-clorfeniramina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -130,6 +161,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tuxarin (codeine phosphate and chlorpheniramine maleate) prescribing information, Mainpointe Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7cfab67-6087-4ab4-b7cd-4f9295413180) |
 | 2026-12-01 | «5 de las 14 vigentes» → cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 14 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

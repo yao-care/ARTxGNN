@@ -119,6 +119,34 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-ketorolac-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ketorolac los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Laboratorios Be | 4 |
+| Laboratorio | Casasco | 3 |
+| Laboratorio | Pfizer | 3 |
+| Laboratorio | Fabra | 2 |
+| Laboratorio | Microsules Arg. | 2 |
+| Laboratorio | Roemmers | 2 |
+| Laboratorio | otros 4 valor(es) | 4 |
+| Marca comercial | SINALGICO | 3 |
+| Marca comercial | DOLTEN | 3 |
+| Marca comercial | KETOROLAC FABRA | 2 |
+| Marca comercial | TELEDOL | 2 |
+| Marca comercial | KEMANAT | 2 |
+| Marca comercial | DORIXINA FORTE NF | 2 |
+| Marca comercial | otros 6 valor(es) | 6 |
+| Principio activo o asociación | ketorolac | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ketorolac-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según la base de conocimiento** (no provienen del prospecto): enfermedad ulcerosa péptica activa, úlcera gástrica, enfermedad inflamatoria intestinal, trastornos de la coagulación y hemofilia, accidente cerebrovascular e infarto cerebral, infarto de miocardio y enfermedad cardiovascular, hipertensión, insuficiencia renal, enfermedad hepática, asma, diabetes mellitus (incluida cetoacidosis diabética), anemia y hemoglobinopatías, artritis reumatoide y síndrome de ojo seco.
@@ -158,6 +186,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «5 de las 20» → sin cifra | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

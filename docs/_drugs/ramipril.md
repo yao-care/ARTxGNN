@@ -77,6 +77,27 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [18464162](https://pubmed.ncbi.nlm.nih.gov/18464162/) | 2008 | Preclínico (animal) | Microcirculation | Ramipril o valsartán atenúan la pérdida de capilares peritubulares; relación indirecta |
 | [24907870](https://pubmed.ncbi.nlm.nih.gov/24907870/) | 2014 | Preclínico (animal) | Basic Res Cardiol | Activación de guanilil ciclasa soluble tras infarto frente a inhibición de la ECA; relación indirecta |
 
+<!-- review:begin ar-lt-20261225-ramipril-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ramipril como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.350 Boehringer Ingelheim Investigational Site · 502.373.351 Boehringer Ingelheim Investigational Site · 502.373.352 Boehringer Ingelheim Investigational Site y 21 centro(s) más | 2001-11 |
+| [NCT00631917](https://clinicaltrials.gov/study/NCT00631917) | A Study Evaluating the Gastrointestinal (GI) Safety and Tolerability of Aliskiren Compared to Ramipril in Essential Hypertension | Phase 4 | Completed | 774 | Investigative Site | 2008-02 – 2009-09 |
+| [NCT00507845](https://clinicaltrials.gov/study/NCT00507845) | Use of Ramipril and Felodipine Combination Therapy in Hypertension: An Effectiveness Study With Local Patients in Argentina | Phase 4 | Completed | 271 | Sanofi-aventis administrative office | 2007-06 |
+| [NCT00502242](https://clinicaltrials.gov/study/NCT00502242) | Study Evaluating The Effect Of Ramipril On Urinary Protein Excretion In Renal Transplant Patients Converted To Sirolimus | Phase 4 | Completed | 229 | Pfizer Investigational Site | 2007-12 – 2013-09 |
+| [NCT02924727](https://clinicaltrials.gov/study/NCT02924727) | Prospective ARNI vs ACE Inhibitor Trial to DetermIne Superiority in Reducing Heart Failure Events After MI | Phase 3 | Completed | 5669 | Novartis Investigative Site | 2016-12-09 – 2021-02-26 |
+| [NCT01321255](https://clinicaltrials.gov/study/NCT01321255) | Fixed Dose Combination Drug (Polypill)for Secondary Cardiovascular Prevention. | Phase 3 | Completed | 2118 | Sanatorio Güemes · CENUDIAB · Centro Médico GEA 3 Privado y 21 centro(s) más | 2012-01 – 2014-06 |
+| [NCT00281593](https://clinicaltrials.gov/study/NCT00281593) | Telmisartan (Micardis) and Ramipril (Altace) - Factorial Design Study for the Treatment of Hypertension | Phase 3 | Completed | 1354 | 1236.1.601 Boehringer Ingelheim Investigational Site · 1236.1.604 Boehringer Ingelheim Investigational Site · 1236.1.605 Boehringer Ingelheim Investigational Site y 18 centro(s) más | 2006-04 |
+| [NCT00389519](https://clinicaltrials.gov/study/NCT00389519) | A Study of the Effectiveness and Safety of Ramipril in the Treatment of Hypertension in Children and Adolescents | Phase 3 | Terminated | 422 | Hospital de Niños "Dr. Ricardo Gutiérrez" · Hospital General Interzonal "Dr. José Penna" · Hospital Interzonal Especializado Materno Infantil y 3 centro(s) más | 2006-10 – 2007-11 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 8 registros; la tabla muestra 8, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-ramipril-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -100,6 +121,27 @@ Se listan las autorizaciones principales; las cifras actualizadas y el estado de
 > **Corrección de verificación (2026-12-01)**: Texto original: «Las 9 autorizaciones registradas están vigentes; se listan las 5 principales.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-ramipril-1 -->
+
+<!-- review:begin ar-lf-20261225-ramipril-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ramipril los datos contienen 9 producto(s): 9 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | PharmaDorf | 6 |
+| Laboratorio | Temis-Lostaló | 3 |
+| Marca comercial | TRITACE | 4 |
+| Marca comercial | LOSTAPRES | 3 |
+| Marca comercial | TRITACE 5 HCT | 1 |
+| Marca comercial | TRITACE 10 HCT | 1 |
+| Principio activo o asociación | ramipril | 7 |
+| Principio activo o asociación | ramipril+hidroclorotiazida | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 9 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ramipril-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -132,6 +174,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
 | 2026-12-01 | «las 9 vigentes» → cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 9 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 8 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

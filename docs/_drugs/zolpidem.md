@@ -69,6 +69,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-zolpidem-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Zolpidem como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT07801742](https://clinicaltrials.gov/study/NCT07801742) | EFFECT OF ZOLPIDEM ON SLEEP QUALITY AND OPIOID CONSUMPTION FOLLOWING PRIMARY TOTAL KNEE ARTHROPLASTY: A PROSPECTIVE, RANDOMIZED, DOUBLE-BLIND, PLACEBO… | Phase 4 | Completed | 54 | Sanatorio Allende | 2025-08-05 – 2026-06-09 |
+| [NCT01097382](https://clinicaltrials.gov/study/NCT01097382) | Sleep Satisfaction and Psychomotor Performance of Adults | Phase 4 | Completed | 30 | Investigational Site Number 10 · Investigational Site Number 1 · Investigational Site Number 4 y 3 centro(s) más | 2010-03 – 2011-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-zolpidem-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos de estos datos son de un solo principio activo; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. Se listan las 5 principales:
@@ -92,6 +107,34 @@ Los productos de estos datos son de un solo principio activo; las cifras actuali
 La tabla muestra 5 de los 16 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-zolpidem-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Zolpidem los datos contienen 16 producto(s): 16 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Gador | 5 |
+| Laboratorio | Bagó | 2 |
+| Laboratorio | Sanofi-Aventis | 2 |
+| Laboratorio | Baliarda | 1 |
+| Laboratorio | Biotechno Pharm | 1 |
+| Laboratorio | Teva Argentina | 1 |
+| Laboratorio | otros 4 valor(es) | 4 |
+| Marca comercial | NOCTE 10 | 2 |
+| Marca comercial | AMBIEN CR | 2 |
+| Marca comercial | SOMIT CR | 2 |
+| Marca comercial | SOMIT | 2 |
+| Marca comercial | DORMILAN | 1 |
+| Marca comercial | ZOLDEM | 1 |
+| Marca comercial | otros 6 valor(es) | 6 |
+| Principio activo o asociación | zolpidem | 16 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 16 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-zolpidem-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,6 +166,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | Número de autorizaciones eliminado | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 16 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

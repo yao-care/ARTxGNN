@@ -82,6 +82,22 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [9476089](https://pubmed.ncbi.nlm.nih.gov/9476089/) | 1997 | Observacional | Gynecol Endocrinol | Actividad de células NK y niveles de hormonas sexuales en 37 pacientes con mastopatía. |
 | [7788004](https://pubmed.ncbi.nlm.nih.gov/7788004/) | 1995 | Observacional | Eur J Endocrinol | Hormonas tiroideas en la enfermedad fibroquística, con y sin macroquistes. |
 
+<!-- review:begin ar-lt-20261225-progesterona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Progesterona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04209543](https://clinicaltrials.gov/study/NCT04209543) | Estetrol for the Treatment of Moderate to Severe Vasomotor Symptoms in Postmenopausal Women (E4Comfort Study I) | Phase 3 | Completed | 1570 | IDIM - Instituto de Investigaciones Metabolicas · Mautalen Salud e Investigacion · Fundacion Respirar (Centro Medico Dra. De Salvo) - Instituto Argentino de Investigaciones Clinicas (IAIC) S.R.L y 6 centro(s) más | 2019-12-30 – 2024-02-08 |
+| [NCT01143064](https://clinicaltrials.gov/study/NCT01143064) | Efficacy and Safety Study of Intravenous Progesterone in Patients With Severe Traumatic Brain Injury | Phase 3 | Completed | 1195 | Hospital Francisco Lopez Lima · Hospital de Emergencias Clemente Alvarez (HECA) · Hospital Nacional "Profesor Alejandro Posadas" y 4 centro(s) más | 2010-06 – 2014-03 |
+| [NCT00536003](https://clinicaltrials.gov/study/NCT00536003) | Vaginal Progesterone to Prevent Preterm Delivery in Women With Preterm Labor | Phase 3 | Terminated | 384 | Hospital Interzonal Alberto Antranik Eurnekian · Hospital Carlos G. Durand · Instituto Universitario CEMIC y 21 centro(s) más | 2006-07 – 2012-12 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-progesterona-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -97,6 +113,32 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 La tabla muestra 5 de los 12 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-progesterona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Progesterona los datos contienen 12 producto(s): 12 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Ferring | 4 |
+| Laboratorio | Megalabs Argent | 3 |
+| Laboratorio | Elea | 3 |
+| Laboratorio | Merck Serono | 1 |
+| Laboratorio | Laboratorios Be | 1 |
+| Marca comercial | UTROGESTAN | 4 |
+| Marca comercial | MAFEL 200 | 2 |
+| Marca comercial | PROGEST 200 | 2 |
+| Marca comercial | MAFEL | 1 |
+| Marca comercial | CRINONE 8% | 1 |
+| Marca comercial | PROGEST | 1 |
+| Marca comercial | otros 1 valor(es) | 1 |
+| Principio activo o asociación | progesterona | 12 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 12 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-progesterona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -119,11 +161,13 @@ No hay ensayos clínicos ni estudios que evalúen la progesterona en esta enferm
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 12 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

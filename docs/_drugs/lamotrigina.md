@@ -70,6 +70,24 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-lamotrigina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Lamotrigina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00043901](https://clinicaltrials.gov/study/NCT00043901) | Treatment Of Primary Generalized Tonic-Clonic Seizures With An Investigational New Drug | Phase 4 | Completed | 141 | GSK Investigational Site | 2000-12-01 – 2005-03-01 |
+| [NCT06929273](https://clinicaltrials.gov/study/NCT06929273) | A Study to Assess the Long-term Safety of KarXT for the Treatment of Manic Episodes in Bipolar-I Disorder (BALSAM-3) | Phase 3 | Recruiting | 450 | Local Institution - 0128 · Sanatorio Morra S.A. · Local Institution - 0126 y 1 centro(s) más | 2025-07-18 – 2028-06-13 |
+| [NCT00355082](https://clinicaltrials.gov/study/NCT00355082) | Conversion To Monotherapy With Lamictal Extended Release Tablets For Treatment Of Partial Epilepsy | Phase 3 | Completed | 226 | GSK Investigational Site | 2006-05 – 2008-11 |
+| [NCT00104416](https://clinicaltrials.gov/study/NCT00104416) | Study Evaluating LAMICTAL Extended-Release Therapy Added To Current Seizure Treatments In Patients With Primary Generalized Tonic-Clonic Seizures (PGT… | Phase 3 | Completed | 153 | GSK Investigational Site | 2004-12 – 2008-07 |
+| [NCT00044278](https://clinicaltrials.gov/study/NCT00044278) | Pediatric Epilepsy Study in Subjects 1-24 Months | Phase 2 | Completed | 197 | GSK Investigational Site | 2000-09 – 2006-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-lamotrigina-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos recogidos en estos datos son de un solo principio activo; los datos solo incluyen una parte de los productos (las cifras actualizadas y el estado de cada autorización están en el resumen rápido y en la tabla de esta sección). Se muestran las 5 principales:
@@ -93,6 +111,33 @@ Los productos recogidos en estos datos son de un solo principio activo; los dato
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-lamotrigina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Lamotrigina los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Baliarda | 4 |
+| Laboratorio | GlaxoSmithKline | 4 |
+| Laboratorio | Beta | 4 |
+| Laboratorio | Casasco | 3 |
+| Laboratorio | Elea | 3 |
+| Laboratorio | Teva Argentina | 2 |
+| Marca comercial | LAMICTAL DISPERSABLE | 4 |
+| Marca comercial | LAGOTRAN | 4 |
+| Marca comercial | LAMIRAX | 3 |
+| Marca comercial | LAMOCAS | 2 |
+| Marca comercial | EPILEPAX | 2 |
+| Marca comercial | LATRIGIN 100 | 1 |
+| Marca comercial | otros 4 valor(es) | 4 |
+| Principio activo o asociación | lamotrigina | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-lamotrigina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,6 +166,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-12-01 | «al menos 20, todas vigentes» → monofármaco; recogida parcial; cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

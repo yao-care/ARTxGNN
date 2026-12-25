@@ -71,6 +71,30 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-quetiapina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Quetiapina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03317236](https://clinicaltrials.gov/study/NCT03317236) | Bioequivalence Study of Two Extended Release Formulations Containing 50 mg of Quetiapine. | Phase 4 | Completed | 24 | DominguezLab | 2017-03-13 – 2017-10-01 |
+| [NCT00314184](https://clinicaltrials.gov/study/NCT00314184) | Quetiapine Fumarate Bipolar Maintenance Monotherapy | Phase 3 | Completed | 1255 | Research Site | 2005-03 – 2007-07 |
+| [NCT00322595](https://clinicaltrials.gov/study/NCT00322595) | Efficacy and Safety Study of Seroquel SR in the Treatment of Generalized Anxiety Disorder | Phase 3 | Completed | 800 | Research Site | 2006-05 – 2007-05 |
+| [NCT04513912](https://clinicaltrials.gov/study/NCT04513912) | A Study of Seltorexant Compared to Quetiapine XR as Adjunctive Therapy to Antidepressants in Adult and Elderly Participants With Major Depressive Diso… | Phase 3 | Completed | 757 | CENydET - Centro Neurobiologico y de Stress Traumatico · Hospital Italiano · FunDaMos y 8 centro(s) más | 2020-09-15 – 2023-10-03 |
+| [NCT04338321](https://clinicaltrials.gov/study/NCT04338321) | A Long-term Comparison of Esketamine Nasal Spray Versus Quetiapine Extended Release, Both in Combination With a Selective Serotonin Reuptake Inhibitor… | Phase 3 | Completed | 676 | Fundacion para el Estudio y Tratamiento de las Enfermedades Mentales · FunDaMos · CEN Consultorios Especializados en Neurociencias y 5 centro(s) más | 2020-08-21 – 2022-07-15 |
+| [NCT00883493](https://clinicaltrials.gov/study/NCT00883493) | Efficacy and Safety of Quetiapine Versus Quetiapine Plus Lithium in Bipolar Depression | Phase 3 | Completed | 421 | Research Site | 2009-04 – 2011-03 |
+| [NCT00388973](https://clinicaltrials.gov/study/NCT00388973) | Efficacy and Safety Study of Seroquel SR in the Treatment of Major Depressive Disorder | Phase 3 | Completed | 338 | Research Site | 2006-09 – 2007-12 |
+| [NCT00347425](https://clinicaltrials.gov/study/NCT00347425) | Switch Study of Existing Atypical Antipsychotics to Bifeprunox | Phase 3 | Completed | 286 | Site 302 · Site 305 · Site 306 y 5 centro(s) más | 2006-12 – 2008-02 |
+| [NCT00396214](https://clinicaltrials.gov/study/NCT00396214) | Compare the Effects of Bifeprunox and Quetiapine on Weight Changes in Stable Schizophrenic Patients | Phase 3 | Terminated | 83 | Site 502 · Site 506 · Site 505 y 7 centro(s) más | 2007-04 – 2008-01 |
+| [NCT04521478](https://clinicaltrials.gov/study/NCT04521478) | A Study to Test the Effect of Different Doses of BI 1358894 and Quetiapine in People With Depression | Phase 2 | Completed | 389 | Fundación para el Estudio y Tratamiento de las Enfermedades Mentales (FETEM) · CEN (Centro Especializado Neurociencias) · Instituto DAMIC - Fundacion Rusculleda y 5 centro(s) más | 2020-11-20 – 2024-02-02 |
+| [NCT02087579](https://clinicaltrials.gov/study/NCT02087579) | Parallel Group, Multiple Dose Pharmacokinetics Study of Five Antipsychotic Medications in Psychiatric Participants | Phase 1 | Completed | 305 | Banfield · Buenos Aires · Córdoba y 1 centro(s) más | 2014-02 – 2014-12 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 11 registros; la tabla muestra 11, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-quetiapina-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos recogidos en estos datos son de un solo principio activo; los datos solo incluyen una parte de los productos (las cifras actualizadas y el estado de cada autorización están en el resumen rápido y en la tabla de esta sección). Se muestran las 5 principales:
@@ -94,6 +118,34 @@ Los productos recogidos en estos datos son de un solo principio activo; los dato
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-quetiapina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Quetiapina los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Bagó | 3 |
+| Laboratorio | AstraZeneca | 3 |
+| Laboratorio | Megalabs Argent | 3 |
+| Laboratorio | Adium | 2 |
+| Laboratorio | Casasco | 2 |
+| Laboratorio | Vannier | 1 |
+| Laboratorio | otros 6 valor(es) | 6 |
+| Marca comercial | ETIASEL XR | 2 |
+| Marca comercial | QUETIAZIC | 2 |
+| Marca comercial | ROSTRUM | 2 |
+| Marca comercial | SEROQUEL 300 | 1 |
+| Marca comercial | QUETIAPINA VANNIER 100 | 1 |
+| Marca comercial | QTP 100 | 1 |
+| Marca comercial | otros 11 valor(es) | 11 |
+| Principio activo o asociación | quetiapina | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-quetiapina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,6 +173,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «al menos 20, todas vigentes» → monofármaco; recogida parcial; cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 11 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

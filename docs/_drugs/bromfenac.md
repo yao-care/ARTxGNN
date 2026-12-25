@@ -120,6 +120,30 @@ La tabla muestra 4 de los 5 productos de este medicamento en los datos (listado 
 
 ---
 
+<!-- review:begin ar-lf-20261225-bromfenac-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Bromfenac los datos contienen 5 producto(s): 5 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Elea | 1 |
+| Laboratorio | Max Vision | 1 |
+| Laboratorio | Poen | 1 |
+| Laboratorio | Denver Farma | 1 |
+| Laboratorio | Siegfried | 1 |
+| Marca comercial | BERLOFEN | 1 |
+| Marca comercial | FENAC | 1 |
+| Marca comercial | NATAX | 1 |
+| Marca comercial | OFTALFENAC | 1 |
+| Marca comercial | ZEBESTEN | 1 |
+| Principio activo o asociación | bromfenac | 5 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 5 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-bromfenac-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no provienen del prospecto)**: artritis reumatoide, diabetes mellitus y cetoacidosis diabética.
@@ -148,11 +172,12 @@ Existen múltiples ensayos de Fase 3 completados con bromfenaco oftálmico, incl
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Bromfenac Ophthalmic Solution, 0.07% (bromfenac sodium) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4246c669-3c2a-2a2b-3b1c-696deb4ab519) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 5 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

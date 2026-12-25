@@ -73,6 +73,24 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [30809002](https://pubmed.ncbi.nlm.nih.gov/30809002/) | 2019 | Modelo animal preclínico | Hypertension Research | Papel patogénico de la angiotensina II y del sistema NF-κB en un modelo de nefroesclerosis hipertensiva maligna en ratas (uninefrectomía y sobrecarga de sal) |
 
+<!-- review:begin ar-lt-20261225-losartán-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Losartán como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00168857](https://clinicaltrials.gov/study/NCT00168857) | A Prospective, Randomised, Double-blind, Double-dummy, Forced-titration, Multicentre, Parallel Group, One Year Treatment Trial to Compare Telmisartan… | Phase 4 | Completed | 860 | Boehringer Ingelheim Investigational Site · Clinica Coronel Suarez · Hospital San Bernardo | 2003-07-09 |
+| [NCT05402397](https://clinicaltrials.gov/study/NCT05402397) | Losartan and Uric Acid Metabolism in Children With Proteinuric Nephropathies | Phase 4 | Completed | 40 | HGNPE | 2022-07-01 – 2024-01-01 |
+| [NCT00284128](https://clinicaltrials.gov/study/NCT00284128) | AVE7688 in Patients With Mild to Moderate Blood Pressure | Phase 2/3 | Completed | 1940 | Sanofi-Aventis Administrative Office | 2005-12 – 2008-03 |
+| [NCT00219141](https://clinicaltrials.gov/study/NCT00219141) | Aliskiren in Combination With Losartan Compared to Losartan on the Regression of Left Ventricular Hypertrophy in Overweight Patients With Essential Hy… | Phase 3 | Completed | 460 | sites in Argentina | 2005-10 – 2007-11 |
+| [NCT02235909](https://clinicaltrials.gov/study/NCT02235909) | An Efficacy and Safety Study in Children 6 to Less Than 18 Years of Age With Hypertension | Phase 3 | Completed | 377 | Hospital Italiano · Hospital de Niños · Clinica de Nefrologia, Urologia y Enf. Cardiovasculares S A | 2015-03-30 – 2019-11-11 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-losartán-1 -->
+
 ## Información de Mercado en Argentina
 
 Se registran al menos 20 autorizaciones vigentes de losartán como monofármaco; la lista puede ser parcial. Principales autorizaciones:
@@ -107,6 +125,19 @@ La predicción se apoya en un único estudio preclínico en animales y no hay en
 - Datos detallados del mecanismo de acción
 - Información de seguridad del prospecto (advertencias y contraindicaciones) obtenida de ANMAT
 - Revisión de la relevancia clínica frente al uso ya establecido en hipertensión y protección renal
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Ensayos registrados en Argentina: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

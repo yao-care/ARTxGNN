@@ -75,6 +75,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [19220673](https://pubmed.ncbi.nlm.nih.gov/19220673/) | 2009 | Revisión | J Gastroenterol Hepatol | Revisión sobre la efectividad de los agentes procinéticos en enfermedades externas al tubo digestivo, incluido el sistema nervioso central. |
 | [16245431](https://pubmed.ncbi.nlm.nih.gov/16245431/) | 2005 | Reporte de caso | Pol Merkur Lekarski | Niña de 9 años con migraña abdominal que no mejoró con drotaverina, mebeverina ni trimebutina. |
 
+<!-- review:begin ar-lt-20261225-trimebutina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Trimebutina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03359499](https://clinicaltrials.gov/study/NCT03359499) | Impact of Bacillus Clausii Administration on Irritable Bowel Syndrome Patients | Phase 2/3 | Completed | 80 | Hospital Britanico | 2017-08-12 – 2017-11-23 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-trimebutina-1 -->
+
 ## Información de Mercado en Argentina
 
 Se registran al menos 20 autorizaciones y la lista puede ser parcial. De las 20 listadas, 16 están vigentes y 4 canceladas. Principales autorizaciones vigentes:
@@ -93,6 +107,34 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-trimebutina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Trimebutina los datos contienen 20 producto(s): 16 en el listado vigente y 4 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Baliarda | 4 |
+| Laboratorio | Laboratorios Be | 3 |
+| Laboratorio | Pfizer | 2 |
+| Laboratorio | Eczane | 2 |
+| Laboratorio | Eurofarma | 1 |
+| Laboratorio | Craveri | 1 |
+| Laboratorio | otros 3 valor(es) | 3 |
+| Marca comercial | EUMOTIL | 3 |
+| Marca comercial | NORMOPAX 200 | 2 |
+| Marca comercial | MIOPROPAN 200 | 2 |
+| Marca comercial | PROCINET NF | 1 |
+| Marca comercial | DEBRIDAT AP | 1 |
+| Marca comercial | BIORGAN | 1 |
+| Marca comercial | otros 6 valor(es) | 6 |
+| Principio activo o asociación | trimebutina | 16 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 16 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-trimebutina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -109,6 +151,20 @@ El único ensayo aleatorizado evaluó trimebutina como complemento de un triptá
 - Documentar el mecanismo de acción desde una fuente verificada como DrugBank.
 - Confirmar con ensayos controlados si existe un efecto independiente en migraña, más allá de mejorar la absorción de otros fármacos.
 - Evaluar la compatibilidad de vías de administración y formas farmacéuticas con el uso propuesto.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 16 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

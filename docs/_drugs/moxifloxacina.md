@@ -70,6 +70,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-moxifloxacina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Moxifloxacina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00656747](https://clinicaltrials.gov/study/NCT00656747) | Moxifloxacin Versus Amoxicillin Clavulanic Acid in Treatment of Acute Exacerbation of Chronic Bronchitis | Phase 4 | Completed | 1372 | Quilmes · San Juan Bautista · Buenos Aires y 2 centro(s) más | 2008-03 – 2010-12 |
+| [NCT00668304](https://clinicaltrials.gov/study/NCT00668304) | Trial to Evaluate Time to Symptom Relief and Elimination of Infecting Bacteria in Treating Sinusitis With Avelox | Phase 4 | Completed | 192 | San Juan Bautista · Buenos Aires · Córdoba y 2 centro(s) más | 2004-06 – 2005-01 |
+| [NCT00473460](https://clinicaltrials.gov/study/NCT00473460) | Intermittent Moxifloxacin Therapy For The Prevention Of Acute Exacerbations In Patients With Chronic Bronchitis | Phase 3 | Completed | 1404 | San Juan Bautista · Buenos Aires | 2004-10 – 2007-01 |
+| [NCT01968733](https://clinicaltrials.gov/study/NCT01968733) | Efficacy and Safety Study of Intravenous to Oral Solithromycin (CEM-101) Compared to Intravenous to Oral Moxifloxacin in Treatment of Patients With Co… | Phase 3 | Completed | 863 | Caba · Florencia Varela · La Plata y 8 centro(s) más | 2013-11 – 2015-09 |
+| [NCT01756339](https://clinicaltrials.gov/study/NCT01756339) | Efficacy and Safety Study of Oral Solithromycin (CEM-101) Compared to Oral Moxifloxacin in Treatment of Patients With Community-Acquired Bacterial Pne… | Phase 3 | Completed | 860 | La Plata · Loma Hermosa · Tandil y 6 centro(s) más | 2012-12 – 2014-10 |
+| [NCT02679573](https://clinicaltrials.gov/study/NCT02679573) | Study to Compare Delafloxacin to Moxifloxacin for the Treatment of Adults With Community-acquired Bacterial Pneumonia | Phase 3 | Completed | 860 | Melinta 306 Study Site | 2016-12-14 – 2018-08-07 |
+| [NCT00492726](https://clinicaltrials.gov/study/NCT00492726) | Therapy of Complicated Intra-Abdominal Infections With Moxifloxacin or Ertapenem | Phase 3 | Completed | 804 | Ciudadela · De Febrero 3 · Merlo y 6 centro(s) más | 2006-07 – 2009-02 |
+| [NCT00431678](https://clinicaltrials.gov/study/NCT00431678) | Efficacy and Safety of Sequential IV/PO Moxifloxacin in Comparison to IV Levofloxacin Plus IV Ceftriaxone Followed by PO Levofloxacin, in the Treatmen… | Phase 3 | Completed | 738 | Vicente López · Buenos Aires | 2004-01 – 2005-07 |
+| [NCT02813694](https://clinicaltrials.gov/study/NCT02813694) | Study to Compare Lefamulin to Moxifloxacin for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 738 | Site 3056 · Site 3059 · Site 3054 y 5 centro(s) más | 2016-08 – 2018-01 |
+| [NCT02559310](https://clinicaltrials.gov/study/NCT02559310) | Study to Compare Lefamulin to Moxifloxacin (With or Without Linezolid) for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 551 | Site 3005 · Site 3006 · Site 3003 y 3 centro(s) más | 2015-09 – 2017-05 |
+| [NCT01069900](https://clinicaltrials.gov/study/NCT01069900) | Moxifloxacin in Pediatric Subjects With Complicated Intra-abdominal Infection | Phase 3 | Completed | 458 | Hospital de Agudos "Dr. Carlos Bocalandro" | 2010-07-21 – 2015-01-21 |
+| [NCT07595042](https://clinicaltrials.gov/study/NCT07595042) | A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB) | Phase 2 | Not Yet Recruiting | 900 | Fundacion Huesped CRS (Site # 31957) | 2027-06-30 – 2030-10-23 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 12 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-moxifloxacina-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos contienen moxifloxacina como único principio activo, salvo VIGADEXA y MOFLAG D (asociaciones con dexametasona).
@@ -102,6 +127,35 @@ Se muestran las 5 principales; entre los productos de estos datos figuran tambi�
 
 <!-- review:end ar-lic-20261201s-moxifloxacina-1 -->
 
+<!-- review:begin ar-lf-20261225-moxifloxacina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Moxifloxacina los datos contienen 10 producto(s): 10 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Bayer (PH) | 3 |
+| Laboratorio | Novartis | 2 |
+| Laboratorio | Lab Internacion | 2 |
+| Laboratorio | Max Vision | 1 |
+| Laboratorio | Cassará | 1 |
+| Laboratorio | Denver Farma | 1 |
+| Marca comercial | AVELOX | 2 |
+| Marca comercial | AVELOX I.V. | 1 |
+| Marca comercial | FLOMOX | 1 |
+| Marca comercial | VIGAMOX | 1 |
+| Marca comercial | MOXIBASE | 1 |
+| Marca comercial | MOXIDROP | 1 |
+| Marca comercial | otros 3 valor(es) | 3 |
+| Principio activo o asociación | moxifloxacina | 8 |
+| Principio activo o asociación | moxifloxacina+dexametasona clor. | 1 |
+| Principio activo o asociación | moxifloxacina+dexametasona fosf. | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 10 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-moxifloxacina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -130,6 +184,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
 | 2026-11-24 | «de un solo principio activo» → VIGADEXA y MOFLAG D son asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | «otras 5 vigentes» → otros productos de los datos; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 10 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

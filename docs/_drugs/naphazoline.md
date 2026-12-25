@@ -104,6 +104,36 @@ Varios productos, entre ellos MIRUS y MIRA KLONAL de la tabla, no figuraban en e
 
 ---
 
+<!-- review:begin ar-lf-20261225-naphazoline-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Naphazoline los datos contienen 11 producto(s): 7 en el listado vigente y 4 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Biosintex Retai | 2 |
+| Laboratorio | Microsules Arg. | 1 |
+| Laboratorio | Cassará | 1 |
+| Laboratorio | Fecofar | 1 |
+| Laboratorio | Monserrat | 1 |
+| Laboratorio | Klonal | 1 |
+| Marca comercial | NAFAZOLEX | 1 |
+| Marca comercial | RHINAL | 1 |
+| Marca comercial | RINOGEL | 1 |
+| Marca comercial | DRYNISAN | 1 |
+| Marca comercial | REFENAX | 1 |
+| Marca comercial | NEXADRON PLUS | 1 |
+| Marca comercial | otros 1 valor(es) | 1 |
+| Principio activo o asociación | nafazolina+asoc. | 3 |
+| Principio activo o asociación | nafazolina | 2 |
+| Principio activo o asociación | nafazolina+cromoglicato disódico | 1 |
+| Principio activo o asociación | dexametasona+nafazolina+asoc. | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 7 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-naphazoline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones / condiciones de precaución según el grafo de conocimiento** (relaciones fármaco-enfermedad de TxGNN, no texto de prospecto): hipertensión, hiperglucemia, diabetes mellitus, cetoacidosis diabética, glaucoma de ángulo cerrado, enfermedad cardiovascular y cardiopatías, hipertiroidismo (enfermedad de Graves, tirotoxicosis), enfermedades infecciosas oculares y conjuntivitis.
@@ -138,6 +168,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-12-01 | «9 autorizaciones vigentes, ninguna cancelada» → varias ya no figuran en PAMI | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 7 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,24 @@ Ninguna publicación estudia directamente metronidazol en neumocistosis. Se list
 | [16496064](https://pubmed.ncbi.nlm.nih.gov/16496064/) | 2005 | Reporte de caso | J Formos Med Assoc | Perforación de colon por citomegalovirus y colitis amebiana en un paciente con SIDA |
 | [42178576](https://pubmed.ncbi.nlm.nih.gov/42178576/) | 2026 | Reporte de caso | J Med Case Reports | Absceso cerebeloso por *Streptococcus intermedius* como primera manifestación de sarcoidosis |
 
+<!-- review:begin ar-lt-20261225-metronidazol-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Metronidazol como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00195351](https://clinicaltrials.gov/study/NCT00195351) | Study Comparing Tigecycline Versus Ceftriaxone Sodium Plus Metronidazole in Complicated Intra-abdominal Infection | Phase 4 | Completed | 467 | Buenos Aires | 2005-09 – 2008-02 |
+| [NCT01445678](https://clinicaltrials.gov/study/NCT01445678) | Study Comparing the Safety and Efficacy of Intravenous CXA-201 and Intravenous Meropenem in Complicated Intraabdominal Infections | Phase 3 | Completed | 494 | Ciudadelo-Buenos Aires · General Rodriguez · La Plata y 9 centro(s) más | 2011-12-23 – 2013-10-15 |
+| [NCT01499290](https://clinicaltrials.gov/study/NCT01499290) | Compare Ceftazidime-Avibactam + Metronidazole Versus Meropenem for Hospitalized Adults With Complicated Intra-Abdominal Infections | Phase 3 | Completed | 493 | Research Site | 2012-03 – 2014-04 |
+| [NCT01644643](https://clinicaltrials.gov/study/NCT01644643) | Ceftazidime-Avibactam for the Treatment of Infections Due to Ceftazidime Resistant Pathogens | Phase 3 | Completed | 345 | Research Site | 2013-01 – 2014-09 |
+| [NCT01147640](https://clinicaltrials.gov/study/NCT01147640) | Safety and Efficacy Study to Compare IV CXA 101/Tazobactam and Metronidazole With Meropenem in Complicated Intraabdominal Infections | Phase 2 | Completed | 122 | Hospital San Martín · Sanatorio Guemes · Hospital Nuestra Señora de la Misericordia y 3 centro(s) más | 2010-06-25 – 2011-03-25 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-metronidazol-1 -->
+
 ## Información de Mercado en Argentina
 
 Metronidazol figura como comercializado, con al menos 20 autorizaciones vigentes (el listado puede ser parcial). Principales autorizaciones:
@@ -100,6 +118,34 @@ Metronidazol figura como comercializado, con al menos 20 autorizaciones vigentes
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-metronidazol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Metronidazol los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Galderma | 3 |
+| Laboratorio | Fabra | 2 |
+| Laboratorio | PharmaDorf | 2 |
+| Laboratorio | Lazar | 2 |
+| Laboratorio | Omega | 2 |
+| Laboratorio | Pharmatrix | 2 |
+| Laboratorio | otros 7 valor(es) | 7 |
+| Marca comercial | ROZEX | 3 |
+| Marca comercial | METRONIDAZOL FABRA | 2 |
+| Marca comercial | FLAGYL | 2 |
+| Marca comercial | COLPOFILIN | 2 |
+| Marca comercial | NALOX | 2 |
+| Marca comercial | METRAL | 1 |
+| Marca comercial | otros 8 valor(es) | 8 |
+| Principio activo o asociación | metronidazol | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-metronidazol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -122,11 +168,13 @@ No existen ensayos clínicos ni estudios que evalúen metronidazol en neumocisto
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

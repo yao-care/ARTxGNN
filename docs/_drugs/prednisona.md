@@ -84,6 +84,31 @@ Se muestran las publicaciones más relevantes (prioridad: ensayos aleatorizados,
 | [4571041](https://pubmed.ncbi.nlm.nih.gov/4571041/) | 1973 | Estudio clínico | Arch Dermatol | Estudios inmunológicos y tratamiento con prednisona |
 | [4684625](https://pubmed.ncbi.nlm.nih.gov/4684625/) | 1973 | Estudio clínico | CMAJ | Corticoides sistémicos en alopecia total; ciclos más cortos podrían ser suficientes |
 
+<!-- review:begin ar-lt-20261225-prednisona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Prednisona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00717470](https://clinicaltrials.gov/study/NCT00717470) | A Study in Kidney Transplant Subjects to Investigate the Optimal Suppression of Immunity to Help Prevent Kidney Rejection | Phase 4 | Completed | 1252 | Buenos Aires · Córdoba | 2008-05-14 – 2010-03-02 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Centro de Oncologia e Investigacion Buenos Aires COIBA ( Site 0136) · Instituto de Investigaciones Clinicas Mar del Plata ( Site 0129) · Instituto Alexander Fleming ( Site 0125) y 6 centro(s) más | 2025-05-13 – 2031-01-06 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Instituto Damic · Sanatorio Britanico: Hematologia · Sanatorio Parque de Rosario | 2011-07-26 – 2018-01-31 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Hospital Británico de Buenos Aires-Oncology ( Site 0202) · Instituto de Investigaciones Clínicas Mar del Plata ( Site 0201) · Asociación de Beneficencia Hospital Sirio Libanés ( Site 0205) y 4 centro(s) más | 2023-12-31 – 2030-03-29 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01715285](https://clinicaltrials.gov/study/NCT01715285) | A Study of Abiraterone Acetate Plus Low-Dose Prednisone Plus Androgen Deprivation Therapy (ADT) Versus ADT Alone in Newly Diagnosed Participants With… | Phase 3 | Completed | 1209 | Buenos Aires · Caba · Córdoba y 2 centro(s) más | 2013-02-12 – 2022-02-13 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 032002 · Investigational Site Number 032001 · Investigational Site Number 032003 y 1 centro(s) más | 2011-04 – 2015-08 |
+| [NCT06047080](https://clinicaltrials.gov/study/NCT06047080) | An Open-Label Study Comparing Glofitamab and Polatuzumab Vedotin + Rituximab, Cyclophosphamide, Doxorubicin, and Prednisone Versus Pola-R-CHP in Previ… | Phase 3 | Active Not Recruiting | 1130 | Instituto Alexander Fleming · FUNDALEU · Hospital Aleman de Buenos Aires y 1 centro(s) más | 2023-09-18 – 2030-10-30 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Clinica Adventista Belgrano ( Site 0309) · Instituto de Investigaciones Clinicas Mar del Plata ( Site 0306) · Hospital Universitario Austral ( Site 0307) y 5 centro(s) más | 2025-01-27 – 2032-03-29 |
+| [NCT03834506](https://clinicaltrials.gov/study/NCT03834506) | Study of Pembrolizumab (MK-3475) Plus Docetaxel Versus Placebo Plus Docetaxel in Chemotherapy-naïve Metastatic Castration-resistant Prostate Cancer (m… | Phase 3 | Completed | 1030 | Centro de Oncologia e Investigacion Buenos Aires COIBA ( Site 1013) · Instituto de Investigaciones Clinicas ( Site 1000) · Centro de Diagnostico Urologico ( Site 1008) y 6 centro(s) más | 2019-05-02 – 2023-07-18 |
+| [NCT04100018](https://clinicaltrials.gov/study/NCT04100018) | A Study of Nivolumab or Placebo in Combination With Docetaxel in Men With Advanced Castration-resistant Prostate Cancer | Phase 3 | Completed | 1030 | Local Institution - 0129 · Local Institution - 0061 · Local Institution - 0153 y 7 centro(s) más | 2020-02-06 – 2024-06-25 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 51 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-prednisona-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -98,6 +123,23 @@ Se muestran las publicaciones más relevantes (prioridad: ensayos aleatorizados,
 La tabla muestra los 4 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-prednisona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Prednisona los datos contienen 4 producto(s): 4 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Trb-Pharma | 4 |
+| Marca comercial | METILPRES | 3 |
+| Marca comercial | METILPRES 50 | 1 |
+| Principio activo o asociación | prednisona | 4 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 4 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-prednisona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,11 +165,13 @@ Hay un ensayo aleatorizado doble ciego y varias series clínicas que estudian di
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

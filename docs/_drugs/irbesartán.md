@@ -71,6 +71,24 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-irbesartán-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Irbesartán como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00708344](https://clinicaltrials.gov/study/NCT00708344) | ACTUAL: Efficacy and Safety of Irbesartan/Hydrochlorothiazide Combination | Phase 4 | Completed | 832 | Sanofi-Aventis Administrative Office | 2008-06 – 2009-07 |
+| [NCT00249795](https://clinicaltrials.gov/study/NCT00249795) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE I) | Phase 3 | Completed | 9016 | Sanofi-Aventis Administrative Office | 2003-06 – 2009-08 |
+| [NCT00095238](https://clinicaltrials.gov/study/NCT00095238) | Irbesartan in Heart Failure With Preserved Systolic Function (I-Preserve) | Phase 3 | Completed | 4128 | Local Institution | 2002-06 – 2008-07 |
+| [NCT05056727](https://clinicaltrials.gov/study/NCT05056727) | A Study to Evaluate the Effect of Sodium Zirconium Cyclosilicate on Chronic Kidney Disease (CKD) Progression in Participants With CKD and Hyperkalaemi… | Phase 3 | Terminated | 1112 | Research Site | 2021-09-30 – 2024-02-07 |
+| [NCT03493685](https://clinicaltrials.gov/study/NCT03493685) | Study of Sparsentan in Patients With Primary Focal Segmental Glomerulosclerosis (FSGS) | Phase 3 | Completed | 371 | Travere Investigational Site | 2018-04-17 – 2026-03-19 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-irbesartán-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -88,6 +106,29 @@ La tabla muestra 5 de los 8 productos de este medicamento en los datos (listado 
 <!-- licenses:end -->
 
 Estas son las autorizaciones de irbesartán como único principio activo. Existen además otras autorizaciones vigentes de productos combinados, que no se utilizan para describir la situación del irbesartán solo.
+
+<!-- review:begin ar-lf-20261225-irbesartán-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Irbesartán los datos contienen 8 producto(s): 8 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Sanofi-Aventis | 8 |
+| Marca comercial | APROVASC | 3 |
+| Marca comercial | APROVEL 300 | 1 |
+| Marca comercial | APROVEL 150 | 1 |
+| Marca comercial | CO APROVEL 300/12.5MG | 1 |
+| Marca comercial | CO APROVEL 150/12.5MG | 1 |
+| Marca comercial | CO APROVEL 300/25 MG | 1 |
+| Principio activo o asociación | irbesartán+amlodipino | 3 |
+| Principio activo o asociación | irbesartán+hidroclorotiazida | 3 |
+| Principio activo o asociación | irbesartán | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 8 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-irbesartán-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -110,12 +151,14 @@ No existen ensayos clínicos ni publicaciones que estudien directamente esta enf
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 8 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

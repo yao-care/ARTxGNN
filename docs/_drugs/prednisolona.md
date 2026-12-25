@@ -86,6 +86,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [21572877](https://pubmed.ncbi.nlm.nih.gov/21572877/) | 2009 | Estudio clínico | Dermato-endocrinology | Pulsos de prednisolona en dosis media en alopecia areata |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | Estudio de mecanismo | J Cosmet Dermatol | Cambios del TNF-α sérico y tisular como posible mecanismo de los pulsos de esteroides orales |
 
+<!-- review:begin ar-lt-20261225-prednisolona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Prednisolona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00717470](https://clinicaltrials.gov/study/NCT00717470) | A Study in Kidney Transplant Subjects to Investigate the Optimal Suppression of Immunity to Help Prevent Kidney Rejection | Phase 4 | Completed | 1252 | Buenos Aires · Córdoba | 2008-05-14 – 2010-03-02 |
+| [NCT04631315](https://clinicaltrials.gov/study/NCT04631315) | Difluprednate vs. a Prednisolone Acetate - Phenylephrine on Post-operative Inflammation Following Cataract Surgery. | Phase 4 | Completed | 255 | Laboratorios Poen | 2019-03-24 – 2020-07-21 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 032002 · Investigational Site Number 032001 · Investigational Site Number 032003 y 1 centro(s) más | 2011-04 – 2015-08 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Clinica Adventista Belgrano ( Site 0309) · Instituto de Investigaciones Clinicas Mar del Plata ( Site 0306) · Hospital Universitario Austral ( Site 0307) y 5 centro(s) más | 2025-01-27 – 2032-03-29 |
+| [NCT06764485](https://clinicaltrials.gov/study/NCT06764485) | A Study to Compare the Efficacy and Safety of BMS-986365 Versus the Investigator's Choice of Therapy in Participants With Metastatic Castration-resist… | Phase 3 | Active Not Recruiting | 960 | Local Institution - 0125 · Local Institution - 0124 · Local Institution - 0128 y 5 centro(s) más | 2025-03-13 – 2029-01-19 |
+| [NCT07634471](https://clinicaltrials.gov/study/NCT07634471) | A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007) | Phase 2/3 | Recruiting | 960 | Instituto Alexander Fleming ( Site 0105) · Hospital Aleman ( Site 0101) · Sanatorio Nuestra Senora del Rosario ( Site 0104) y 1 centro(s) más | 2026-06-22 – 2035-07-23 |
+| [NCT05288166](https://clinicaltrials.gov/study/NCT05288166) | A Study of Abemaciclib (LY2835219) With Abiraterone in Men With Prostate Cancer That Has Spread to Other Parts of the Body and is Expected to Respond… | Phase 3 | Active Not Recruiting | 925 | Instituto de Investigaciones Clínicas Mar del Plata · Investigaciones Clinicas Moleculares (ICM) · Asociación de Beneficencia Hospital Sirio Libanés y 10 centro(s) más | 2022-04-14 – 2027-10 |
+| [NCT04544436](https://clinicaltrials.gov/study/NCT04544436) | A Study to Evaluate the Efficacy, Safety and Pharmacokinetics (PK) of a Higher Dose of Ocrelizumab in Adults With Relapsing Multiple Sclerosis (RMS) | Phase 3 | Active Not Recruiting | 864 | Centro de Especialidades Neurológicas y Rehabilitación - CENyR · CEMIC · Centro de Investigaciones Médicas Tucuman | 2020-11-26 – 2027-04-01 |
+| [NCT03834519](https://clinicaltrials.gov/study/NCT03834519) | Study of Pembrolizumab (MK-3475) Plus Olaparib Versus Abiraterone Acetate or Enzalutamide in Metastatic Castration-resistant Prostate Cancer (mCRPC) (… | Phase 3 | Completed | 793 | Centro de Oncologia e Investigacion Buenos Aires COIBA ( Site 1013) · Centro de Diagnostico Urologico ( Site 1008) · Hospital Britanico de Buenos Aires ( Site 1006) y 5 centro(s) más | 2019-05-02 – 2024-01-27 |
+| [NCT04548999](https://clinicaltrials.gov/study/NCT04548999) | A Study to Evaluate the Efficacy, Safety and Pharmacokinetics (PK) of a Higher Dose of Ocrelizumab in Adults With Primary Progressive Multiple Scleros… | Phase 3 | Active Not Recruiting | 769 | CEMIC Saavedra · Centro de Especialidades Neurológicas y Rehabilitación - CENyR · INECO | 2020-12-03 – 2027-09-08 |
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Buenos Aires · Corrientes · Santa Fe | 2012-12 – 2015-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 33 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-prednisolona-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -101,6 +126,38 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 La tabla muestra 5 de los 11 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-prednisolona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Prednisolona los datos contienen 11 producto(s): 11 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Abbvie | 2 |
+| Laboratorio | Casasco | 2 |
+| Laboratorio | Denver Farma | 1 |
+| Laboratorio | Elea | 1 |
+| Laboratorio | Lab Internacion | 1 |
+| Laboratorio | Sidus | 1 |
+| Laboratorio | otros 3 valor(es) | 3 |
+| Marca comercial | PROCTO VENART | 2 |
+| Marca comercial | PREDNEFRIN 0.12% | 1 |
+| Marca comercial | OFTALDROP | 1 |
+| Marca comercial | DELTAR | 1 |
+| Marca comercial | PREDNEFRIN FORTE | 1 |
+| Marca comercial | FENIPRED ACETATO | 1 |
+| Marca comercial | otros 4 valor(es) | 4 |
+| Principio activo o asociación | prednisolona+fenilefrina | 5 |
+| Principio activo o asociación | prednisolona+asoc. | 2 |
+| Principio activo o asociación | prednisolona | 2 |
+| Principio activo o asociación | prednisolona acetato+fenilefrina | 1 |
+| Principio activo o asociación | otros 1 valor(es) | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 11 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-prednisolona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -137,6 +194,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-11-24 | Eliminado: «y orales de otro tipo» | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-11-25 | «nueve» eliminado | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 11 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

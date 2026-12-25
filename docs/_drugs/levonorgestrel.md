@@ -75,6 +75,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [7825629](https://pubmed.ncbi.nlm.nih.gov/7825629/) | 1995 | Revisión | Am J Med | Describe la androgenicidad de los progestágenos derivados de la serie de 19 carbonos, grupo al que pertenece levonorgestrel. |
 | [1324552](https://pubmed.ncbi.nlm.nih.gov/1324552/) | 1992 | Revisión | Acta Obstet Gynecol Scand Suppl | Compara la androgenicidad mínima de norgestimato con otros progestágenos en anticonceptivos orales mono y trifásicos. |
 
+<!-- review:begin ar-lt-20261225-levonorgestrel-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Levonorgestrel como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00195559](https://clinicaltrials.gov/study/NCT00195559) | Study Evaluating Combination of Levonorgestrel and Ethinyl Estradiol in Pre-Menstrual Dysphoric Disorder | Phase 3 | Completed | 526 | Buenos Aires · Córdoba · Rosario-Santa Fe | 2005-09 – 2007-12 |
+| [NCT00360490](https://clinicaltrials.gov/study/NCT00360490) | Study in Women With Idiopathic Menorrhagia to Determine the Reduction in Menstrual Blood Loss (MBL) After Treatment With the Levonorgestrel-releasing… | Phase 3 | Completed | 165 | Buenos Aires | 2006-07 – 2008-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-levonorgestrel-1 -->
+
 ## Información de Mercado en Argentina
 
 Las cifras actualizadas y el estado de cada producto de levonorgestrel están en el resumen rápido y en la tabla de esta sección. Se listan las principales:
@@ -98,6 +113,34 @@ Las cifras actualizadas y el estado de cada producto de levonorgestrel están en
 La tabla muestra 5 de los 13 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-levonorgestrel-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Levonorgestrel los datos contienen 13 producto(s): 13 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Gador | 3 |
+| Laboratorio | Adium | 3 |
+| Laboratorio | Elea | 3 |
+| Laboratorio | Bayer (PH) | 2 |
+| Laboratorio | PharmaDorf | 1 |
+| Laboratorio | Pfizer | 1 |
+| Marca comercial | NORFEN | 1 |
+| Marca comercial | APRIL | 1 |
+| Marca comercial | APRIL 28 | 1 |
+| Marca comercial | TRIQUILAR | 1 |
+| Marca comercial | DOS DIAS N | 1 |
+| Marca comercial | TRIDESTAN N | 1 |
+| Marca comercial | otros 7 valor(es) | 7 |
+| Principio activo o asociación | levonorgestrel+etinilestradiol | 12 |
+| Principio activo o asociación | levonorgestrel+estradiol | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 13 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-levonorgestrel-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -134,6 +177,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-12-01 | «se comercializa, 13 vigentes, ninguna cancelada» → cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 13 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

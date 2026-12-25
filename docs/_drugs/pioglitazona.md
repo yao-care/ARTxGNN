@@ -69,6 +69,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-pioglitazona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Pioglitazona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00879970](https://clinicaltrials.gov/study/NCT00879970) | Thiazolidinedione Intervention With Vitamin D Evaluation | Phase 4 | Terminated | 1332 | GSK Investigational Site | 2009-05 – 2010-11 |
+| [NCT00736099](https://clinicaltrials.gov/study/NCT00736099) | Safety and Efficacy of Linagliptin (BI 1356) as Monotherapy or in Combination in Type 2 DM | Phase 3 | Completed | 2122 | 1218.40.54002 Boehringer Ingelheim Investigational Site · 1218.40.54010 Boehringer Ingelheim Investigational Site · 1218.40.54011 Boehringer Ingelheim Investigational Site y 1 centro(s) más | 2008-08 |
+| [NCT00484198](https://clinicaltrials.gov/study/NCT00484198) | Study of Rivoglitazone in Type 2 Diabetes Mellitus | Phase 3 | Completed | 1912 | Loma Verde · Zárate · San Vicente | 2007-04-23 – 2009-02-12 |
+| [NCT00121667](https://clinicaltrials.gov/study/NCT00121667) | Study Assessing Saxagliptin Treatment In Type 2 Diabetic Subjects Who Are Not Controlled With Metformin Alone | Phase 3 | Completed | 1462 | Local Institution | 2005-08 – 2010-02 |
+| [NCT00106808](https://clinicaltrials.gov/study/NCT00106808) | Study of Muraglitazar Versus Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1440 | Local Institution | 2005-08 – 2006-08 |
+| [NCT00327015](https://clinicaltrials.gov/study/NCT00327015) | A Phase 3 Study of BMS-477118 in Combination With Metformin in Subjects With Type 2 Diabetes Who Are Not Controlled With Diet and Exercise | Phase 3 | Completed | 1306 | Local Institution | 2006-05 – 2008-12 |
+| [NCT00226330](https://clinicaltrials.gov/study/NCT00226330) | GALLEX 6: Study to Evaluate the Safety and Tolerability of Tesaglitazar in Patients With Type 2 Diabetes Mellitus | Phase 3 | Terminated | 1100 | Research Site | 2005-03 – 2006-12 |
+| [NCT01064687](https://clinicaltrials.gov/study/NCT01064687) | A Study in Participants With Type 2 Diabetes Mellitus | Phase 3 | Completed | 978 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-02 – 2012-05 |
+| [NCT00683878](https://clinicaltrials.gov/study/NCT00683878) | Add-on to Thiazolidinedione (TZD) Failures | Phase 3 | Completed | 972 | Local Institution | 2008-07 – 2010-06 |
+| [NCT00676338](https://clinicaltrials.gov/study/NCT00676338) | Safety and Efficacy of Exenatide Once Weekly Injection Versus Metformin, Dipeptidyl Peptidase-4 Inhibitor, or Thiazolidinedione as Monotherapy in Drug… | Phase 3 | Completed | 820 | Research Site | 2008-11 – 2011-01 |
+| [NCT00395512](https://clinicaltrials.gov/study/NCT00395512) | Efficacy of Alogliptin With Pioglitazone (Actos®) in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 655 | Cap. Fed. · Chacabuco · La Plata y 3 centro(s) más | 2006-11 – 2008-02 |
+| [NCT00295633](https://clinicaltrials.gov/study/NCT00295633) | A Study Assessing Saxagliptin Treatment in Type 2 Diabetic Subjects Who Are Not Controlled With TZD Therapy Alone | Phase 3 | Completed | 565 | Local Institution | 2006-03 – 2008-10 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 18 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-pioglitazona-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos de estos datos son de un solo principio activo o asociaciones con metformina; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. Los registros locales no incluyen texto de indicación aprobada.
@@ -92,6 +117,30 @@ Los productos de estos datos son de un solo principio activo o asociaciones con 
 La tabla muestra 5 de los 12 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-pioglitazona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Pioglitazona los datos contienen 12 producto(s): 12 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Beta | 5 |
+| Laboratorio | Francelab | 4 |
+| Laboratorio | Lazar | 3 |
+| Marca comercial | HIGLUCEM | 3 |
+| Marca comercial | CERELUC | 3 |
+| Marca comercial | CERELUC MET | 2 |
+| Marca comercial | PIOTAMAX MET 15/850 | 2 |
+| Marca comercial | PIOTAMAX 45 | 1 |
+| Marca comercial | PIOTAMAX 30 | 1 |
+| Principio activo o asociación | pioglitazona | 8 |
+| Principio activo o asociación | metformina+pioglitazona | 4 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 12 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-pioglitazona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -120,6 +169,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-01 | «comercializado, las 12 vigentes» → monofármaco o con metformina; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 12 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

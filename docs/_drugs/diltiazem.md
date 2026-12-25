@@ -98,12 +98,48 @@ La tabla muestra los 17 productos de este medicamento en los datos (listado de m
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-diltiazem-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Diltiazem los datos contienen 17 producto(s): 17 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Roemmers | 9 |
+| Laboratorio | Bagó | 7 |
+| Laboratorio | Teva Argentina | 1 |
+| Marca comercial | ACALIX | 3 |
+| Marca comercial | ACALIX CRONOS | 3 |
+| Marca comercial | ACALIX CD | 2 |
+| Marca comercial | INCORIL AP 90 | 2 |
+| Marca comercial | HART | 1 |
+| Marca comercial | INCORIL AP 120 | 1 |
+| Marca comercial | otros 5 valor(es) | 5 |
+| Principio activo o asociación | diltiazem | 17 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 17 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-diltiazem-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (relaciones fármaco-enfermedad de PrimeKG, no texto de prospecto): enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, angioedema (incluido el hereditario), neutropenia, agranulocitosis, estenosis aórtica, hipotensión, miocardiopatía hipertrófica, taquicardia ventricular, bloqueo auriculoventricular, síndrome de Wolff-Parkinson-White, síndrome de Lown-Ganong-Levine y síndrome del seno enfermo.
 - **Interacciones farmacológicas**: se identificaron 100 interacciones. Entre las principales, de gravedad **mayor**: loperamida. De gravedad **moderada**: hidrocortisona, pioglitazona, bupropión, aprepitant, triamcinolona, morfina, ácido acetilsalicílico, dexametasona, betametasona, budesonida, canagliflozina y varias sales de calcio (fosfato, acetato, carbonato, cloruro, citrato).
 
 Para advertencias y contraindicaciones oficiales, consultar el prospecto.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 17 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

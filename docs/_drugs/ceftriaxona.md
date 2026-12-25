@@ -70,6 +70,26 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-ceftriaxona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ceftriaxona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00195351](https://clinicaltrials.gov/study/NCT00195351) | Study Comparing Tigecycline Versus Ceftriaxone Sodium Plus Metronidazole in Complicated Intra-abdominal Infection | Phase 4 | Completed | 467 | Buenos Aires | 2005-09 – 2008-02 |
+| [NCT01669980](https://clinicaltrials.gov/study/NCT01669980) | Safety and Efficacy Study of Ceftaroline Versus a Comparator in Pediatric Subjects With Complicated Community Acquired Pneumonia (CABP) | Phase 4 | Completed | 40 | Investigative Site | 2012-10 – 2014-08 |
+| [NCT00431678](https://clinicaltrials.gov/study/NCT00431678) | Efficacy and Safety of Sequential IV/PO Moxifloxacin in Comparison to IV Levofloxacin Plus IV Ceftriaxone Followed by PO Levofloxacin, in the Treatmen… | Phase 3 | Completed | 738 | Vicente López · Buenos Aires | 2004-01 – 2005-07 |
+| [NCT00509106](https://clinicaltrials.gov/study/NCT00509106) | Comparative Study of Ceftaroline vs. Ceftriaxone in Adults With Community-Acquired Pneumonia | Phase 3 | Completed | 622 | Investigational Site · Invetigational Site | 2007-07 – 2009-06 |
+| [NCT00621504](https://clinicaltrials.gov/study/NCT00621504) | Comparative Study of Ceftaroline vs. Ceftriaxone in Adult Subjects With Community-Acquired Pneumonia | Phase 3 | Completed | 606 | Investigational Site | 2008-01 – 2009-06 |
+| [NCT01530763](https://clinicaltrials.gov/study/NCT01530763) | Safety and Efficacy Study of Ceftaroline Versus a Comparator in Pediatric Subjects With Community Acquired Bacterial Pneumonia (CABP) | Phase 2/3 | Completed | 161 | Investigational Site | 2012-09 – 2014-07 |
+| [NCT00111644](https://clinicaltrials.gov/study/NCT00111644) | A Study to Assess Beta-Lactam in the Treatment of Hospitalized Patients With Bacterial Pneumonia | Phase 2 | Completed | 302 | Buenos Aires · Ciudadela · Córdoba y 3 centro(s) más | 2005-03 – 2007-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 7 registros; la tabla muestra 7, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-ceftriaxona-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -93,6 +113,26 @@ Las cifras actualizadas y el estado de cada producto están en el resumen rápid
 > **Corrección de verificación (2026-12-01)**: Texto original: «Se muestran 5 de las 7 autorizaciones vigentes.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-ceftriaxona-1 -->
+
+<!-- review:begin ar-lf-20261225-ceftriaxona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ceftriaxona los datos contienen 7 producto(s): 7 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Siegfried | 4 |
+| Laboratorio | Richet | 2 |
+| Laboratorio | Fabra | 1 |
+| Marca comercial | ACANTEX | 4 |
+| Marca comercial | CEFTRIAXONA RICHET | 2 |
+| Marca comercial | CEFTRIAXONA FABRA | 1 |
+| Principio activo o asociación | ceftriaxona | 7 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 7 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ceftriaxona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -120,6 +160,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-12-01 | «5 de las 7 vigentes» → cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 7 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 7 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

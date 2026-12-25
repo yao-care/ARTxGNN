@@ -83,6 +83,31 @@ Ninguno de estos ensayos estudia malformaciones respiratorias; aportan solo apoy
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | Reporte de caso | Rev Fac Cienc Med (Córdoba) | COVID-19 en un paciente joven con pectus excavatum, una alteración de la pared torácica. |
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | Preclínico | Chem Biol Interact | Mecanismos de la disfunción ventilatoria por desregulación colinérgica en ratones expuestos a un agente neurotóxico. |
 
+<!-- review:begin ar-lt-20261225-tiotropio-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Tiotropio como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02603393](https://clinicaltrials.gov/study/NCT02603393) | Evaluation of the Efficacy and Safety of QVA149 (110/50 μg o.d.) vs Tiotropium (18 µg o.d.) + Salmeterol/Fluticasone Propionate FDC (50/500 µg b.i.d.)… | Phase 4 | Completed | 1053 | Novartis Investigative Site | 2015-11-20 – 2017-07-18 |
+| [NCT00525512](https://clinicaltrials.gov/study/NCT00525512) | Tiotropium In Exercise | Phase 4 | Completed | 519 | 205.368.54001 Boehringer Ingelheim Investigational Site · 205.368.54002 Boehringer Ingelheim Investigational Site | 2007-08 |
+| [NCT00388882](https://clinicaltrials.gov/study/NCT00388882) | Trial Comparing Treatment With Tiotropium Inhalation Capsules to Combivent® Inhalation Aerosol in COPD Patients. | Phase 4 | Completed | 327 | 205.346.510 · 205.346.502 · 205.346.503 y 5 centro(s) más | 2006-10-04 |
+| [NCT01126437](https://clinicaltrials.gov/study/NCT01126437) | Comparison of Tiotropium in the HandiHaler Versus the Respimat in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 17183 | 205.452.54003 Boehringer Ingelheim Investigational Site · 205.452.54011 Boehringer Ingelheim Investigational Site · 205.452.54013 Boehringer Ingelheim Investigational Site y 13 centro(s) más | 2010-05 – 2013-05 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.54015 Boehringer Ingelheim Investigational Site · 1237.19.54014 Boehringer Ingelheim Investigational Site · 1237.19.54003 Boehringer Ingelheim Investigational Site y 14 centro(s) más | 2015-01-13 – 2017-03-29 |
+| [NCT00144339](https://clinicaltrials.gov/study/NCT00144339) | Evaluation of the Long- Term Effects of Spiriva on Lung Function in COPD Patients | Phase 3 | Completed | 5993 | 205.235.101 · 205.235.101 Boehringer Ingelheim Investigational Site · 205.235.103 Hospital Alemán y 8 centro(s) más | 2002-12 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT01431274](https://clinicaltrials.gov/study/NCT01431274) | Tiotropium+Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2624 | 1237.5.54010 Boehringer Ingelheim Investigational Site · 1237.5.54013 Boehringer Ingelheim Investigational Site · 1237.5.54016 Boehringer Ingelheim Investigational Site y 10 centro(s) más | 2011-09 – 2013-09 |
+| [NCT01120691](https://clinicaltrials.gov/study/NCT01120691) | Effect of QVA149 Versus NVA237 and Tiotropium on Chronic Obstructive Pulmonary Disorder (COPD) Exacerbations | Phase 3 | Completed | 2224 | Novartis Investigative Site | 2010-04 – 2012-07 |
+| [NCT00463567](https://clinicaltrials.gov/study/NCT00463567) | 26 Week Efficacy, Safety and Tolerability Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 2/3 | Completed | 2059 | Novartis Investigator Site · Novartis | 2007-04 – 2008-08 |
+| [NCT02676089](https://clinicaltrials.gov/study/NCT02676089) | TRIple in Asthma hiGh strenGth vErsus Ics/Laba hs and tiotRopium (TRIGGER) | Phase 3 | Completed | 1437 | Chiesi Clinical Trial Site 432702 · Chiesi Clinical Trial Site 432704 · Chiesi Clinical Trial Site 432705 y 3 centro(s) más | 2016-04-06 – 2018-05-28 |
+| [NCT03158311](https://clinicaltrials.gov/study/NCT03158311) | Study to Compare QVM149 and Free Triple Combination of Salmeterol/Fluticasone + Tiotropium | Phase 3 | Completed | 1426 | Novartis Investigative Site | 2018-02-05 – 2019-07-19 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 27 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-tiotropio-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -94,6 +119,22 @@ Ninguno de estos ensayos estudia malformaciones respiratorias; aportan solo apoy
 La tabla muestra el único producto de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-tiotropio-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Tiotropio los datos contienen 1 producto(s): 1 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Boehringer Inge | 1 |
+| Marca comercial | SPIRIVA RESPIMAT | 1 |
+| Principio activo o asociación | tiotropio | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 1 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-tiotropio-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -115,11 +156,13 @@ No existe ningún estudio que evalúe el tiotropio directamente en malformacione
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

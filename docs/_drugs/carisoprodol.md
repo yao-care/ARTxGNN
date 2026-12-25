@@ -96,6 +96,34 @@ Además de LISTAFLEX (monofármaco), los productos son asociaciones de carisopro
 
 <!-- review:end ar-lic-20261124-carisoprodol-1 -->
 
+<!-- review:begin ar-lf-20261225-carisoprodol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Carisoprodol los datos contienen 10 producto(s): 10 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Roemmers | 4 |
+| Laboratorio | Finadiet | 2 |
+| Laboratorio | Andrómaco | 2 |
+| Laboratorio | Laboratorios Be | 2 |
+| Marca comercial | LISTAFLEX | 2 |
+| Marca comercial | NAPRUX DISTEN | 2 |
+| Marca comercial | FLEXICAMIN B12 | 2 |
+| Marca comercial | FLEXICAMIN | 1 |
+| Marca comercial | SOLOCALM FLEX | 1 |
+| Marca comercial | FLEXICAMIN A | 1 |
+| Marca comercial | otros 1 valor(es) | 1 |
+| Principio activo o asociación | piroxicam+carisoprodol+asoc. | 4 |
+| Principio activo o asociación | carisoprodol | 2 |
+| Principio activo o asociación | naproxeno+carisoprodol | 2 |
+| Principio activo o asociación | piroxicam+carisoprodol | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 10 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-carisoprodol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (relaciones fármaco-enfermedad del modelo, no texto de prospecto): epilepsia, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, hipotiroidismo, úlcera péptica, enfermedad inflamatoria intestinal, hiperplasia prostática benigna, trastornos hipotensivos, gota, abuso/dependencia de sustancias, hemofilia, anemias, colitis por *Clostridium difficile*, paro cardíaco súbito, enfermedades de la conducción cardíaca, insuficiencia respiratoria e insuficiencia suprarrenal (incluida la enfermedad de Addison), entre otras.
@@ -131,6 +159,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Carisoprodol Tablets, Usp, 350 Mg (carisoprodol) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f08f4af-37c2-49b5-a4e3-284414f866fa) |
 | 2026-11-24 | «todas de monofármaco» → la mayoría asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 10 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

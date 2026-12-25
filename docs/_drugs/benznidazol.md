@@ -71,6 +71,29 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-benznidazol-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Benznidazol como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01549236](https://clinicaltrials.gov/study/NCT01549236) | Population Pharmacokinetics Study of Benznidazole in Children With Chagas'Disease | Phase 4 | Completed | 80 | Hospital General de Niños Ricardo Gutierrez · Hospital Público Materno Infantil · Hospital de Niños "Doctor Héctor Quintana" | 2011-05 – 2012-10 |
+| [NCT00123916](https://clinicaltrials.gov/study/NCT00123916) | BENEFIT: Evaluation of the Use of Antiparasital Drug (Benznidazole) in the Treatment of Chronic Chagas' Disease | Phase 3 | Completed | 2854 | BENEFIT Ivestigational Site · BENEFIT Investigational Site | 2004-11 – 2015-08 |
+| [NCT02386358](https://clinicaltrials.gov/study/NCT02386358) | Etiologic Treatment With Benznidazole in Adult Patients With Chronic Chagas Disease. A Randomized Clinical Trial | Phase 3 | Completed | 910 | Instituto Nacional de Parasitología Dr Mario Fatala Chaben | 1999-03 – 2013-04 |
+| [NCT04897516](https://clinicaltrials.gov/study/NCT04897516) | Shorter Benznidazole Regimens Compared to the Standard Regimen for Chagas Disease | Phase 3 | Unknown | 300 | Instituto Nacional de Parasitología "Dr. Mario Fatala Chaben" · Fundación Huésped · Hospital Francisco Javier Muñiz y 3 centro(s) más | 2021-07-28 – 2026-12-01 |
+| [NCT04024163](https://clinicaltrials.gov/study/NCT04024163) | Prospective Study of Benznidazole for Chagas' Disease Children With Chronic Indeterminate Chagas Disease | Phase 3 | Active Not Recruiting | 178 | Hospital de Ninos "Dr. Ricardo Gutierrez" · Hospital "Luis Carlos Lagomaggiore" · Hospital Pediatrico "Dr. Humberto Notti" y 2 centro(s) más | 2019-09-19 – 2028-03-30 |
+| [NCT03672487](https://clinicaltrials.gov/study/NCT03672487) | Short-course Benznidazole Treatment to Reduce Trypanosoma Cruzi Parasitic Load in Women of Reproductive Age | Phase 3 | Completed | 87 | Institute for Clinical Effectiveness and Health Policy | 2019-06-01 – 2025-05-31 |
+| [NCT03191162](https://clinicaltrials.gov/study/NCT03191162) | Evaluation of Different Benznidazole Regimens for the Treatment of Chronic Chagas Disease. | Phase 2 | Completed | 238 | Instituto Nacional de Parasitología Dr. Mario Fatala Chaben (ANLIS) · Instituto de Cardiología de Corrientes Juana Francisca Cabral | 2017-04-21 – 2021-03-16 |
+| [NCT06632600](https://clinicaltrials.gov/study/NCT06632600) | A Study of Efficacy, Safety, Tolerability of LXE408 in Participants With Chronic Chagas Disease. | Phase 2 | Recruiting | 130 | Novartis Investigative Site | 2025-04-28 – 2031-01-21 |
+| [NCT00699387](https://clinicaltrials.gov/study/NCT00699387) | Population Pharmacokinetics of Benznidazole in Children With Chagas Disease | N/A | Completed | 37 | Parasitology Division, Children's Hospital "R Gutierrez" of Buenos Aires | 2007-04 – 2011-05 |
+| [NCT03892213](https://clinicaltrials.gov/study/NCT03892213) | Pharmacokinetic Drug-Drug Interaction Study | Phase 1 | Completed | 28 | FP Clinical Pharma - Juncal 4484 - 3o piso | 2014-10 – 2015-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 10 registros; la tabla muestra 10, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-benznidazol-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -91,6 +114,22 @@ Los productos de estos datos son de un solo principio activo y pertenecen al fab
 > **Corrección de verificación (2026-12-01)**: Texto original: «Ambas autorizaciones corresponden a productos de un solo principio activo, están vigentes y pertenecen al fabricante Elea.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-benznidazol-1 -->
+
+<!-- review:begin ar-lf-20261225-benznidazol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Benznidazol los datos contienen 2 producto(s): 2 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Elea | 2 |
+| Marca comercial | ABARAX | 2 |
+| Principio activo o asociación | benznidazol | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 2 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-benznidazol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -119,6 +158,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-06 | Eliminado: «(TFDA)» | Ya no aparece tras regenerar el informe (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; antes: Corregido) | [PAMI – Medicamentos para entidades (datos abiertos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: benznidazole prescribing information, Exeltis USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8983d6a0-f63f-4f8e-bba4-38223f39e29b) |
 | 2026-12-01 | «ambas vigentes, Elea» → monofármaco, Elea; estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 2 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 10 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

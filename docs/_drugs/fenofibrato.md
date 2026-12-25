@@ -85,6 +85,21 @@ Ninguna de estas publicaciones estudia directamente la deficiencia de CETP en pa
 
 ---
 
+<!-- review:begin ar-lt-20261225-fenofibrato-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Fenofibrato como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01674712](https://clinicaltrials.gov/study/NCT01674712) | A 12-week Study to Compare the Efficacy and Safety of Fixed Combinations of Fenofibrate/Simvastatin 145/20mg and Fenofibrate/Simvastatin 145/40mg Tabl… | Phase 3 | Completed | 575 | Site Reference ID/Investigator# 77961 · Site Reference ID/Investigator# 77957 · Site Reference ID/Investigator# 77958 y 12 centro(s) más | 2012-06 – 2013-10 |
+| [NCT03510884](https://clinicaltrials.gov/study/NCT03510884) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 153 | Investigational Site Number :0320001 | 2018-05-31 – 2022-08-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-fenofibrato-1 -->
+
 ## Información de Mercado en Argentina
 
 Estado de mercado: ✓ Comercializado. A continuación se listan cinco de las autorizaciones registradas.
@@ -105,6 +120,37 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 ---
 
+<!-- review:begin ar-lf-20261225-fenofibrato-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Fenofibrato los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Teva Argentina | 6 |
+| Laboratorio | Laboratorios Be | 3 |
+| Laboratorio | Richet | 2 |
+| Laboratorio | Montpellier | 2 |
+| Laboratorio | Francelab | 2 |
+| Laboratorio | Temis-Lostaló | 1 |
+| Laboratorio | otros 4 valor(es) | 4 |
+| Marca comercial | PROCETOKEN | 3 |
+| Marca comercial | MINUSLIP | 2 |
+| Marca comercial | FENOFIBRATO MICRONIZADO RICHET | 2 |
+| Marca comercial | DAUNLIP | 2 |
+| Marca comercial | TEMPLARIS | 2 |
+| Marca comercial | HIPOSTEROL | 2 |
+| Marca comercial | otros 7 valor(es) | 7 |
+| Principio activo o asociación | fenofibrato micronizado | 15 |
+| Principio activo o asociación | fenofibrato | 2 |
+| Principio activo o asociación | atorvastatín+fenofibrato | 2 |
+| Principio activo o asociación | ezetimibe+fenofibrato | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-fenofibrato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -124,6 +170,20 @@ Consultar el prospecto para información de seguridad.
 - Una justificación fisiopatológica de qué beneficio clínico se buscaría con el fenofibrato en esta condición.
 - Datos detallados del mecanismo de acción.
 - Información de seguridad del prospecto local (advertencias y contraindicaciones).
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -74,6 +74,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [40224942](https://pubmed.ncbi.nlm.nih.gov/40224942/) | 2025 | ECA | Psychiatry and Clinical Psychopharmacology | Aumento con risperidona en trastorno de síntomas somáticos resistente a antidepresivos; menciona el trastorno obsesivo-compulsivo solo como contexto. |
 | [36686097](https://pubmed.ncbi.nlm.nih.gov/36686097/) | 2022 | Revisión | Cureus | Revisión sobre depresión posparto; menciona el trastorno obsesivo-compulsivo como complicación posterior para la madre. |
 
+<!-- review:begin ar-lt-20261225-desvenlafaxina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Desvenlafaxina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04448431](https://clinicaltrials.gov/study/NCT04448431) | Comparison of Vortioxetine and Desvenlafaxine in Adult Patients Suffering From Depression | Phase 4 | Completed | 605 | Clinica Privada Banfield · Cenydet-Centro Neurobiologico Y De Estres Traumatico-Biopsychomedical Research Group Srl · Fundacion para el Estudio y Tratamiento de las enfermedades mentales FETEM y 11 centro(s) más | 2020-06-18 – 2022-02-04 |
+| [NCT00406640](https://clinicaltrials.gov/study/NCT00406640) | Study Evaluating Desvenlafaxine Succinate Sustained Release (DVS SR) vs. Escitalopram in Postmenopausal Women | Phase 3 | Completed | 595 | Buenos Aires · La Plata · Mendoza | 2006-12 – 2008-10 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-desvenlafaxina-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -89,6 +104,34 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 La tabla muestra 5 de los 16 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-desvenlafaxina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Desvenlafaxina los datos contienen 16 producto(s): 16 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Roemmers | 4 |
+| Laboratorio | Pfizer | 3 |
+| Laboratorio | Baliarda | 2 |
+| Laboratorio | Gador | 2 |
+| Laboratorio | Bagó | 2 |
+| Laboratorio | Adium | 2 |
+| Laboratorio | otros 1 valor(es) | 1 |
+| Marca comercial | IXIUM | 4 |
+| Marca comercial | PRISTIQ | 3 |
+| Marca comercial | DROSIX | 2 |
+| Marca comercial | DESLAFAX | 2 |
+| Marca comercial | FAPRIS | 2 |
+| Marca comercial | ALFAXIN 100 | 1 |
+| Marca comercial | otros 2 valor(es) | 2 |
+| Principio activo o asociación | desvenlafaxina | 16 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 16 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-desvenlafaxina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -111,11 +154,13 @@ No hay ningún estudio que evalúe directamente la desvenlafaxina en el trastorn
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Pristiq Extended-Release (desvenlafaxine succinate) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 16 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

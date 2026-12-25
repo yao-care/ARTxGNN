@@ -96,6 +96,30 @@ La tabla muestra 5 de los 12 productos de este medicamento en los datos (listado
 
 Se muestran las 5 primeras de 12 autorizaciones; las restantes corresponden a las marcas IDELIS, ITOPLUS, DOMEKA, ITOPRID y AFLUSAN.
 
+<!-- review:begin ar-lf-20261225-itopride-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Itopride los datos contienen 12 producto(s): 12 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Eczane | 3 |
+| Laboratorio | Rossmore Pharma | 3 |
+| Laboratorio | Domínguez | 3 |
+| Laboratorio | Eurofarma | 2 |
+| Laboratorio | Casasco | 1 |
+| Marca comercial | ITOPLUS | 3 |
+| Marca comercial | DOMEKA | 3 |
+| Marca comercial | AFLUSAN | 3 |
+| Marca comercial | ITOPRID | 2 |
+| Marca comercial | IDELIS | 1 |
+| Principio activo o asociación | itopride | 12 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 12 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-itopride-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para informacion de seguridad.
@@ -122,6 +146,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «comercializado, 12 todas vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 12 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

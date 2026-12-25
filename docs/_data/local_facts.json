@@ -21,12 +21,13 @@
   "items_current": 1538
  },
  "reviews": {
-  "records": 509,
-  "pages": 317,
-  "public_pages_with_records": 309,
+  "records": 1041,
+  "pages": 367,
+  "public_pages_with_records": 359,
   "by_action": {
    "correct": 238,
-   "mechanism": 271
+   "mechanism": 271,
+   "section": 532
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 3,
+   "r": 5,
    "i": "Hipertricosis universal congénita tipo Ambras"
   },
   {
@@ -49,7 +50,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 4,
    "i": "hipertricosis universal congénita tipo Ambras"
   },
   {
@@ -58,7 +59,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 2,
    "i": "Neumocistosis"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "Síndrome faciodigitogenital"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "Síndrome de piernas inquietas"
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "hipotricosis simple del cuero cabelludo"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 3,
    "i": "Enfermedad renal hipertensiva maligna"
   }
  ],
@@ -114,7 +115,7 @@
    "l": "L5",
    "lt": 10,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "rosacea conjunctivitis"
   },
   {
@@ -135,17 +136,8 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 6,
+   "r": 8,
    "i": "queratoconjuntivitis epitelial punteada"
-  },
-  {
-   "t": "Cetirizina",
-   "u": "/drugs/cetirizina/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 4,
-   "i": "enfermedad de la cavidad nasal"
   },
   {
    "t": "Ciclosporina",
@@ -153,7 +145,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 4,
-   "r": 4,
+   "r": 6,
    "i": "enfermedad granulomatosa crónica autosómica recesiva"
   },
   {
@@ -162,26 +154,35 @@
    "l": "L5",
    "lt": 3,
    "lv": 3,
-   "r": 4,
+   "r": 6,
    "i": "linfoma cutáneo primario de células T"
   },
   {
-   "t": "Acetazolamida",
-   "u": "/drugs/acetazolamida/",
+   "t": "Beclometasona",
+   "u": "/drugs/beclometasona/",
+   "l": "L3",
+   "lt": 2,
+   "lv": 2,
+   "r": 5,
+   "i": "Eccema atópico"
+  },
+  {
+   "t": "Benznidazol",
+   "u": "/drugs/benznidazol/",
    "l": "L5",
    "lt": 2,
    "lv": 2,
-   "r": 3,
-   "i": "hipertermia maligna inducida por ejercicio"
+   "r": 5,
+   "i": "analbuminemia congénita"
   },
   {
-   "t": "Arginina",
-   "u": "/drugs/arginina/",
-   "l": "L4",
-   "lt": 1,
-   "lv": 1,
-   "r": 3,
-   "i": "Gastroparesia"
+   "t": "Betametasona",
+   "u": "/drugs/betametasona/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 20,
+   "r": 5,
+   "i": "alopecia mucinosa"
   }
  ],
  "example": {
@@ -190,202 +191,160 @@
   "l": "L1",
   "lt": 8,
   "lv": 8,
-  "r": 1,
+  "r": 3,
   "i": "Trastorno por déficit de atención con hiperactividad"
  },
  "recent_reviews": [
   {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
-   "d": "2026-12-01"
+   "t": "Zolpidem",
+   "u": "/drugs/zolpidem/",
+   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziprasidona",
+   "u": "/drugs/ziprasidona/",
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Vilanterol",
    "u": "/drugs/vilanterol/",
-   "s": "«comercializado, las 5 vigentes» → cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Argentina: 11 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Verapamil",
-   "u": "/drugs/verapamil/",
-   "s": "«las cuatro vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Vancomicina",
    "u": "/drugs/vancomicina/",
-   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valsartán",
+   "u": "/drugs/valsartán/",
+   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tropicamida",
+   "u": "/drugs/tropicamida/",
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Trimetoprima",
    "u": "/drugs/trimetoprima/",
-   "s": "«17 vigentes» → productos en los datos de PAMI; cifras en el resumen rápido",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Trifluoperazina",
-   "u": "/drugs/trifluoperazina/",
-   "s": "«comercialización vigente» → producto en los datos de PAMI",
-   "d": "2026-12-01"
+   "t": "Trimebutina",
+   "u": "/drugs/trimebutina/",
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "«todas vigentes (8 de 8)» → cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
+   "t": "Triamcinolone",
+   "u": "/drugs/triamcinolone/",
+   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tramadol",
+   "u": "/drugs/tramadol/",
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Topiramato",
+   "u": "/drugs/topiramato/",
+   "s": "Ensayos registrados en Argentina: 3 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Tobramicina",
    "u": "/drugs/tobramicina/",
-   "s": "eliminado: «Todas las autorizaciones listadas están vigentes.»",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Thioridazine",
-   "u": "/drugs/thioridazine/",
-   "s": "«las tres vigentes» → Siegfried, monofármaco; estado en la tabla",
-   "d": "2026-12-01"
+   "t": "Tiotropio",
+   "u": "/drugs/tiotropio/",
+   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sotalol",
-   "u": "/drugs/sotalol/",
-   "s": "«las dos vigentes» → principio activo único; estado en la tabla",
-   "d": "2026-12-01"
+   "t": "Ticagrelor",
+   "u": "/drugs/ticagrelor/",
+   "s": "Ensayos registrados en Argentina: 10 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Telmisartán",
+   "u": "/drugs/telmisartán/",
+   "s": "Ensayos registrados en Argentina: 7 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tamsulosina",
+   "u": "/drugs/tamsulosina/",
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tadalafil",
+   "u": "/drugs/tadalafil/",
+   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Sulfasalazina",
+   "u": "/drugs/sulfasalazina/",
+   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Sulfametoxazol",
+   "u": "/drugs/sulfametoxazol/",
+   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Simvastatin",
    "u": "/drugs/simvastatin/",
-   "s": "eliminado: «Todas las listadas están vigentes.»",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Rotigotina",
-   "u": "/drugs/rotigotina/",
-   "s": "«las 4 vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Rasagilina",
-   "u": "/drugs/rasagilina/",
-   "s": "«las cinco vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ramipril",
-   "u": "/drugs/ramipril/",
-   "s": "«las 9 vigentes» → cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Quetiapina",
-   "u": "/drugs/quetiapina/",
-   "s": "«al menos 20, todas vigentes» → monofármaco; recogida parcial; cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Prasugrel",
-   "u": "/drugs/prasugrel/",
-   "s": "«las 8 vigentes» → cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Podofilox",
-   "u": "/drugs/podofilox/",
-   "s": "«comercializado como solución tópica» → solución tópica (PODOXIN) en los datos de PAMI",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pioglitazona",
-   "u": "/drugs/pioglitazona/",
-   "s": "«comercializado, las 12 vigentes» → monofármaco o con metformina; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Perindopril",
-   "u": "/drugs/perindopril/",
-   "s": "«5 de las 13 vigentes, Servier» → titular Servier; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Paroxetina",
-   "u": "/drugs/paroxetina/",
-   "s": "«al menos 20, todas vigentes» → recogida parcial; cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Oxymetazoline",
-   "u": "/drugs/oxymetazoline/",
-   "s": "«se comercializa como spray nasal» → OXILER D en los datos de PAMI",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Oxcarbazepina",
-   "u": "/drugs/oxcarbazepina/",
-   "s": "«13 vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Olmesartan",
-   "u": "/drugs/olmesartan/",
-   "s": "«7 vigentes; las otras dos» → OLMETEC D también en los datos; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Olanzapina",
-   "u": "/drugs/olanzapina/",
-   "s": "«al menos 20, todas vigentes» → monofármaco; recogida parcial; cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
+   "t": "Sertralina",
+   "u": "/drugs/sertralina/",
+   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vilanterol",
-   "u": "/drugs/vilanterol/",
-   "s": "«comercializado, las 5 vigentes» → cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Verapamil",
-   "u": "/drugs/verapamil/",
-   "s": "«las cuatro vigentes» → monofármaco; cifras en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vancomicina",
-   "u": "/drugs/vancomicina/",
-   "s": "«ambas vigentes» → principio activo único; estado en la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trimetoprima",
-   "u": "/drugs/trimetoprima/",
-   "s": "«17 vigentes» → productos en los datos de PAMI; cifras en el resumen rápido",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trifluoperazina",
-   "u": "/drugs/trifluoperazina/",
-   "s": "«comercialización vigente» → producto en los datos de PAMI",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "«todas vigentes (8 de 8)» → cifras y estado en el resumen rápido y la tabla",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tobramicina",
-   "u": "/drugs/tobramicina/",
-   "s": "eliminado: «Todas las autorizaciones listadas están vigentes.»",
+   "t": "Pheniramine",
+   "u": "/drugs/pheniramine/",
+   "s": "«se encuentran vigentes» → ya no figuran en PAMI",
    "d": "2026-12-01"
   }
  ],

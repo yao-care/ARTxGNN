@@ -95,6 +95,31 @@ La tabla muestra 5 de los 9 productos de este medicamento en los datos (listado 
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-sulbactam-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Sulbactam los datos contienen 9 producto(s): 9 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Bagó | 7 |
+| Laboratorio | Fabra | 1 |
+| Laboratorio | Richet | 1 |
+| Marca comercial | TRIFAMOX IBL DUO 200/50 | 1 |
+| Marca comercial | TRIFAMOX IBL | 1 |
+| Marca comercial | TRIFAMOX IBL DUO 875/125 | 1 |
+| Marca comercial | TRIFAMOX IBL 1500 | 1 |
+| Marca comercial | TRIFAMOX IBL 500 | 1 |
+| Marca comercial | AMPIGEN SB | 1 |
+| Marca comercial | otros 3 valor(es) | 3 |
+| Principio activo o asociación | amoxicilina+sulbactam | 7 |
+| Principio activo o asociación | ampicilina+sulbactam | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 9 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-sulbactam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o condiciones de precaución registradas en los datos compilados** (no provienen del texto del prospecto): enfermedad renal, piouréter, colitis por *Clostridium difficile*, enterocolitis necrosante perinatal, mononucleosis infecciosa y síndrome de infección crónica por virus de Epstein-Barr.
@@ -113,6 +138,19 @@ El puntaje del modelo es muy alto (0.9979) y la farmacología es coherente con l
 - Datos del mecanismo de acción original y de las advertencias y contraindicaciones del prospecto de ANMAT.
 - Revisión de las interacciones farmacológicas (la consulta no devolvió resultados).
 - Confirmación de la compatibilidad de vías y formas farmacéuticas con el uso propuesto.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 9 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

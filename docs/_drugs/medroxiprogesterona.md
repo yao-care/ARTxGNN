@@ -89,6 +89,22 @@ La evidencia que estudia directamente la enfermedad fibroquística es limitada y
 | [11379377](https://pubmed.ncbi.nlm.nih.gov/11379377/) | 2001 | Estudio de imagen | Climacteric | Efecto de distintos regímenes hormonales sobre la densidad mamográfica |
 | [8603031](https://pubmed.ncbi.nlm.nih.gov/8603031/) | 1996 | Preclínico/mecanístico | J Steroid Biochem Mol Biol | Control del crecimiento mediado por receptor de andrógenos en cáncer de mama y endometrio; acción de MPA |
 
+<!-- review:begin ar-lt-20261225-medroxiprogesterona-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Medroxiprogesterona como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00808132](https://clinicaltrials.gov/study/NCT00808132) | Study Evaluating The Effects Of Bazedoxifene/Conjugated Estrogens On Endometrial Safety And Postmenopausal Osteoporosis | Phase 3 | Completed | 1886 | Pfizer Investigational Site | 2009-01 – 2011-02 |
+| [NCT00360490](https://clinicaltrials.gov/study/NCT00360490) | Study in Women With Idiopathic Menorrhagia to Determine the Reduction in Menstrual Blood Loss (MBL) After Treatment With the Levonorgestrel-releasing… | Phase 3 | Completed | 165 | Buenos Aires | 2006-07 – 2008-06 |
+| [NCT06979596](https://clinicaltrials.gov/study/NCT06979596) | A Study of MK-5684 in People With Certain Solid Tumors (MK-5684-015/OMAHA-015) | Phase 2 | Recruiting | 250 | Hospital Aleman ( Site 0301) · Centro Medico Dr. Doreski - Fundación Respirar ( Site 0302) · Instituto Alexander Fleming ( Site 0303) | 2025-08-11 – 2027-11-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-medroxiprogesterona-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -100,6 +116,22 @@ La evidencia que estudia directamente la enfermedad fibroquística es limitada y
 La tabla muestra el único producto de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-medroxiprogesterona-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Medroxiprogesterona los datos contienen 1 producto(s): 1 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Pfizer | 1 |
+| Marca comercial | FARLUDIOL | 1 |
+| Principio activo o asociación | estradiol+medroxiprogesterona | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 1 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-medroxiprogesterona-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -129,6 +161,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049) |
 | 2026-12-01 | «una autorización vigente» → FARLUDIOL en los datos de PAMI | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

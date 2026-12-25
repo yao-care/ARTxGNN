@@ -116,6 +116,26 @@ Los productos de estos datos pertenecen a Boehringer Ingelheim; el estado de cad
 
 ---
 
+<!-- review:begin ar-lf-20261225-fenoterol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Fenoterol los datos contienen 4 producto(s): 4 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Boehringer Inge | 4 |
+| Marca comercial | BEROTEC | 1 |
+| Marca comercial | BEROTEC HFA | 1 |
+| Marca comercial | BERODUAL | 1 |
+| Marca comercial | BERODUAL HFA | 1 |
+| Principio activo o asociación | fenoterol | 2 |
+| Principio activo o asociación | ipratropio,bromuro+fenoterol | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 4 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-fenoterol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología de receptores**: los datos compilados muestran actividad sobre los receptores β1 (ADRB1), β2 (ADRB2) y β3 (ADRB3) adrenérgicos. No se registran interacciones con otros fármacos con nivel de gravedad definido.
@@ -149,6 +169,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; versión anterior conservada en el registro) | [ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800) |
 | 2026-12-01 | «todas vigentes» → titular Boehringer Ingelheim; estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

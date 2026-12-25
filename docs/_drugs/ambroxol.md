@@ -90,6 +90,38 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-ambroxol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ambroxol los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Roemmers | 4 |
+| Laboratorio | Elea | 2 |
+| Laboratorio | Savant Generic | 2 |
+| Laboratorio | Montpellier | 2 |
+| Laboratorio | Nova Argentia | 1 |
+| Laboratorio | Bagó | 1 |
+| Laboratorio | otros 8 valor(es) | 8 |
+| Marca comercial | AMOXIDAL RESPIRATORIO DUO | 2 |
+| Marca comercial | FABAMOX BRONQUIAL | 2 |
+| Marca comercial | AMOXIDAL RESPIRATORIO | 2 |
+| Marca comercial | OXIBRON N.F. | 2 |
+| Marca comercial | AMBRIL | 1 |
+| Marca comercial | GRINSIL RESPIRATORIO NF | 1 |
+| Marca comercial | otros 10 valor(es) | 10 |
+| Principio activo o asociación | amoxicilina+ambroxol | 10 |
+| Principio activo o asociación | ambroxol+butetamato | 3 |
+| Principio activo o asociación | claritromicina+ambroxol | 2 |
+| Principio activo o asociación | loratadina+ambroxol | 2 |
+| Principio activo o asociación | otros 2 valor(es) | 3 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ambroxol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registra una interacción de tipo farmacológico con la glucosilceramidasa beta (GBA1). Ambroxol actúa como chaperona de esta enzima: a pH neutro inhibe su actividad, mientras que dentro de las células y sus lisosomas ácidos aumenta la actividad intracelular de la enzima.
@@ -108,6 +140,19 @@ La predicción se apoya solo en el puntaje del modelo (0.9991) y en una revisió
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones del prospecto aprobado por ANMAT
 - Evaluación de la compatibilidad de vías de administración y formas farmacéuticas para uso nasal o de vía aérea superior
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

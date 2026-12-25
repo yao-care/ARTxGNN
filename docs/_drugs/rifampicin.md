@@ -100,6 +100,29 @@ La tabla muestra 5 de los 6 productos de este medicamento en los datos (listado 
 
 No aplica a este informe: rifampicina es un antibiótico y no un fármaco antineoplásico.
 
+<!-- review:begin ar-lf-20261225-rifampicin-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Rifampicin los datos contienen 6 producto(s): 6 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Richet | 3 |
+| Laboratorio | Sanofi-Aventis | 2 |
+| Laboratorio | Austral | 1 |
+| Marca comercial | RIFAMPICINA RICHET | 2 |
+| Marca comercial | RIFADIN | 1 |
+| Marca comercial | RIFALEP | 1 |
+| Marca comercial | RIFAMPICINA AA RICHET | 1 |
+| Marca comercial | RIFINAH | 1 |
+| Principio activo o asociación | rifampicina | 5 |
+| Principio activo o asociación | rifampicina+isoniacida | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 6 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-rifampicin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo registradas en los datos compilados** (no provienen del texto del prospecto): insuficiencia hepática y hepatitis, porfiria, trombocitopenia, neutropenia, agranulocitosis y anemia aplásica, diabetes mellitus y cetoacidosis diabética, gota, neuropatía periférica, abuso de sustancias y ansiedad.
@@ -126,11 +149,12 @@ La predicción es biológicamente plausible para conjuntivitis infecciosa, espec
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 6 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

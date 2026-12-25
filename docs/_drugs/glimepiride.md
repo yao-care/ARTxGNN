@@ -69,6 +69,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-glimepiride-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Glimepiride como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01243424](https://clinicaltrials.gov/study/NCT01243424) | CAROLINA: Cardiovascular Outcome Study of Linagliptin Versus Glimepiride in Patients With Type 2 Diabetes | Phase 3 | Completed | 6103 | Instituto de Investigaciones Clínicas de Bahía Blanca · CIPREC · CENUDIAB y 13 centro(s) más | 2010-11-11 – 2018-08-21 |
+| [NCT01481116](https://clinicaltrials.gov/study/NCT01481116) | Efficacy and Safety of TAK-875 Compared to Glimepiride When Used With Metformin in Participants With Type 2 Diabetes | Phase 3 | Terminated | 2454 | Buenos Aires · Ciudad Autonoma Buenos Aires · Corrientes y 2 centro(s) más | 2012-01 – 2014-04 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.54010 Boehringer Ingelheim Investigational Site · 1245.28.54001 Boehringer Ingelheim Investigational Site · 1245.28.54002 Boehringer Ingelheim Investigational Site y 1 centro(s) más | 2010-08 – 2015-08 |
+| [NCT00968812](https://clinicaltrials.gov/study/NCT00968812) | CANagliflozin Treatment And Trial Analysis-Sulfonylurea (CANTATA-SU) SGLT2 Add-on to Metformin Versus Glimepiride | Phase 3 | Completed | 1452 | Buenos Aires · Mar del Plata · Rosario | 2009-09 – 2013-01 |
+| [NCT00318461](https://clinicaltrials.gov/study/NCT00318461) | To Compare the Effect of Liraglutide When Given Together With Metformin With the Effect of Metformin Given Alone and With the Effect of Glimepiride an… | Phase 3 | Completed | 1091 | Novo Nordisk Investigational Site | 2006-05 – 2008-11 |
+| [NCT00318422](https://clinicaltrials.gov/study/NCT00318422) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 1041 | Novo Nordisk Investigational Site | 2006-05 – 2007-05 |
+| [NCT01075282](https://clinicaltrials.gov/study/NCT01075282) | A Study in Participants With Type 2 Diabetes Mellitus (AWARD-2) | Phase 3 | Completed | 810 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-02 – 2012-11 |
+| [NCT00331851](https://clinicaltrials.gov/study/NCT00331851) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 584 | Novo Nordisk Investigational Site | 2006-05 – 2007-04 |
+| [NCT00225277](https://clinicaltrials.gov/study/NCT00225277) | Efficacy Study of Pioglitazone Compared to Glimepiride on Coronary Atherosclerotic Disease Progression in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 547 | Ciudad de Buenos Aires · Córdoba · Quilmes | 2003-07 – 2007-10 |
+| [NCT01769378](https://clinicaltrials.gov/study/NCT01769378) | Study of How Dulaglutide Compares to Placebo in Participants With Type 2 Diabetes Who Are Also on Sulfonylurea Therapy (AWARD-8) | Phase 3 | Completed | 300 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-01 – 2014-12 |
+| [NCT00469586](https://clinicaltrials.gov/study/NCT00469586) | Efficacy and Safety of Inhaled Insulin Compared to Metformin and Glimepiride in Type 2 Diabetes | Phase 3 | Terminated | 174 | Novo Nordisk Investigational Site | 2007-04-26 – 2008-04-24 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 13 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-glimepiride-1 -->
+
 ## Información de Mercado en Argentina
 
 Se registran productos de glimepirida como único principio activo y también asociaciones con metformina (la lista puede ser parcial). Los registros locales no incluyen texto de indicación aprobada. Principales autorizaciones:
@@ -92,6 +117,34 @@ Se registran productos de glimepirida como único principio activo y también as
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-glimepiride-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Glimepiride los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Sanofi-Aventis | 4 |
+| Laboratorio | Roemmers | 3 |
+| Laboratorio | Gador | 2 |
+| Laboratorio | Francelab | 2 |
+| Laboratorio | Microsules Arg. | 2 |
+| Laboratorio | Craveri | 2 |
+| Laboratorio | otros 5 valor(es) | 5 |
+| Marca comercial | AMARYL | 4 |
+| Marca comercial | ENDIAL | 3 |
+| Marca comercial | LOMET | 2 |
+| Marca comercial | ISLOPIR | 2 |
+| Marca comercial | GLEMAZ | 1 |
+| Marca comercial | GLIMEPLIC | 1 |
+| Marca comercial | otros 7 valor(es) | 7 |
+| Principio activo o asociación | glimepiride | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-glimepiride-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,6 +174,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
 | 2026-11-24 | «todas de un solo principio activo» → también asociaciones con metformina | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

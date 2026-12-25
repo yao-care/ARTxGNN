@@ -76,6 +76,22 @@ No hay literatura que estudie directamente la hipertricosis universal congénita
 
 Por ello, el nivel de evidencia se mantiene en L5.
 
+<!-- review:begin ar-lt-20261225-dutasteride-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Dutasteride como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00056407](https://clinicaltrials.gov/study/NCT00056407) | "REDUCE" - A Clinical Research Study To Reduce The Incidence Of Prostate Cancer In Men Who Are At Increased Risk | Phase 3 | Completed | 8231 | GSK Investigational Site | 2003-03 – 2009-04 |
+| [NCT00090103](https://clinicaltrials.gov/study/NCT00090103) | Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment | Phase 3 | Completed | 4844 | GSK Investigational Site | 2003-11 – 2009-04 |
+| [NCT01231607](https://clinicaltrials.gov/study/NCT01231607) | Dutasteride Versus Placebo and Finasteride in Men With Androgenetic Alopecia | Phase 3 | Completed | 917 | GSK Investigational Site | 2010-10-28 – 2012-02-28 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-dutasteride-1 -->
+
 ## Información de Mercado en Argentina
 
 Dutasterida cuenta con productos en los datos del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. Productos de dutasterida como único principio activo y en asociación con tamsulosina:
@@ -114,6 +130,35 @@ La tabla muestra 5 de los 20 productos de este medicamento en los datos (listado
 
 El texto de indicación aprobada no figura en los datos locales compilados.
 
+<!-- review:begin ar-lf-20261225-dutasteride-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Dutasteride los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Finadiet | 4 |
+| Laboratorio | GlaxoSmithKline | 2 |
+| Laboratorio | Elea | 2 |
+| Laboratorio | Temis-Lostaló | 2 |
+| Laboratorio | Lazar | 2 |
+| Laboratorio | Casasco | 2 |
+| Laboratorio | otros 5 valor(es) | 6 |
+| Marca comercial | LUDASTERIN | 2 |
+| Marca comercial | TANSILOPROST DUO | 2 |
+| Marca comercial | AVODART | 1 |
+| Marca comercial | DOXATEN | 1 |
+| Marca comercial | LINUS | 1 |
+| Marca comercial | UROCONT | 1 |
+| Marca comercial | otros 12 valor(es) | 12 |
+| Principio activo o asociación | dutasteride | 10 |
+| Principio activo o asociación | dutasteride+tamsulosina | 10 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-dutasteride-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas:** se identificaron 100 interacciones potenciales. Las de nivel moderado incluyen aprepitant, cimetidina, claritromicina, clotrimazol y miconazol.
@@ -145,6 +190,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-24 | «Productos de un solo principio activo» → también asociaciones con tamsulosina | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | Número de licencias eliminado (ya no coincidía) | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | «figura como comercializada» → «cuenta con productos en los datos de PAMI» | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

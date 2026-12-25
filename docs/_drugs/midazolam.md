@@ -80,6 +80,23 @@ Ninguno de los ensayos estudia insomnio primario; ambos son de relevancia indire
 | [2883820](https://pubmed.ncbi.nlm.nih.gov/2883820/) | 1986 | Revisión | Acta Psychiatr Scand Suppl | Revisión sobre el uso clínico de hipnóticos benzodiazepínicos y la necesidad de variedad de perfiles. |
 | [17988972](https://pubmed.ncbi.nlm.nih.gov/17988972/) | 2007 | Revisión | Orv Hetil | Revisión sobre insomnio e hipoperfusión cerebral; no es específica de midazolam. |
 
+<!-- review:begin ar-lt-20261225-midazolam-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Midazolam como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00216190](https://clinicaltrials.gov/study/NCT00216190) | A Safety and Efficacy Study of Dexmedetomidine in ICU Patients Requiring Continuous Sedation | Phase 4 | Completed | 420 | Ciudad de Buenos Aires | 2005-03 – 2007-08 |
+| [NCT05208047](https://clinicaltrials.gov/study/NCT05208047) | (Peak) A Phase 3 Randomized Trial of Bezuclastinib (CGT9486)+Sunitinib vs. Sunitinib in Participants With Gastrointestinal Stromal Tumors | Phase 3 | Recruiting | 482 | Instituto Alexander Fleming · Instituto Oncologico de Cordoba (IONC) | 2022-04-14 – 2030-01 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Centro de Investigaciones Médicas y Desarrollo LC S.R.L · Centro Oncologico Korben · Fundacion CORI para la Investigacion y Prevencion del Cancer y 5 centro(s) más | 2023-06-07 – 2029-03-30 |
+| [NCT04557449](https://clinicaltrials.gov/study/NCT04557449) | Study to Test the Safety and Tolerability of PF-07220060 in Participants With Advance Solid Tumors | Phase 2 | Recruiting | 430 | Hospital Británico de Buenos Aires · Fundación Cenit Para La Investigación En Neurociencias · Fundación Respirar y 2 centro(s) más | 2020-09-23 – 2029-10-07 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-midazolam-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -103,6 +120,24 @@ Los productos de estos datos son de un solo principio activo (laboratorios: Soub
 > **Corrección de verificación (2026-12-01)**: Texto original: «Las cinco autorizaciones (fabricante: Soubeiran Chobet) están vigentes y corresponden a producto de un solo principio activo.» Corregido: desde el 2026-11-25 se incorporan a los datos los productos del listado vigente de PAMI posteriores a marzo de 2026, con el mismo criterio de recogida; la frase ya no coincidía con ellos. Las cifras actuales están en el resumen rápido y en la tabla de Información de Mercado en Argentina. El estado del registro en ANMAT no está incluido en estos datos. Actualizado el 2026-12-01: se quitaron las cifras y los estados fijos de los productos; la situación actual está en el resumen rápido y en la tabla de la información de mercado. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades).
 
 <!-- review:end ar-lic-20261125-midazolam-1 -->
+
+<!-- review:begin ar-lf-20261225-midazolam-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Midazolam los datos contienen 6 producto(s): 6 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Soubeiran Chobe | 5 |
+| Laboratorio | Siegfried | 1 |
+| Marca comercial | REM CHOBET | 5 |
+| Marca comercial | DORMICUM | 1 |
+| Principio activo o asociación | midazolam | 6 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 6 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-midazolam-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -132,6 +167,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «Las cinco … Soubeiran Chobet» → todas; se añade Siegfried | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 6 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

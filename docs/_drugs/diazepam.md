@@ -99,6 +99,33 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-diazepam-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Diazepam los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Roemmers | 9 |
+| Laboratorio | Siegfried | 6 |
+| Laboratorio | Cetus | 2 |
+| Laboratorio | Rontag | 2 |
+| Laboratorio | Fabra | 1 |
+| Marca comercial | VALIUM | 6 |
+| Marca comercial | PLIDAN | 4 |
+| Marca comercial | CUADEL | 2 |
+| Marca comercial | DIACTAL ENEMA | 2 |
+| Marca comercial | PLIDEX T | 2 |
+| Marca comercial | SAROMET FULLTIME | 1 |
+| Marca comercial | otros 3 valor(es) | 3 |
+| Principio activo o asociación | diazepam | 17 |
+| Principio activo o asociación | diazepam+trimebutina | 3 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-diazepam-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se consultaron 100 interacciones y se muestran las más relevantes.
@@ -127,11 +154,12 @@ Consultar el prospecto para conocer las advertencias y contraindicaciones oficia
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-20 | "Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la fuente de datos de fármacos. La descripción anterior corresponde a la farmacología conocida de la clase" replaced with a sourced mechanism-of-action statement | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; versión anterior conservada en el registro) | [DailyMed: Valium (diazepam) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

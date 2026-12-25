@@ -34,6 +34,12 @@ _PKG = next(p.parent.parent.name for p in (ROOT / "src").glob("*/regulatory/site
 C = _il.import_module(f"{_PKG}.regulatory.site_config").C
 SITE = C["SITE"]
 OUT = ROOT / "snapshots" / C["SNAPSHOT"]
+
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、怎麼判定「現行有效」都在那支薄殼。
+_lfs = importlib.util.spec_from_file_location("site_blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
 EXTRA = ROOT / "config" / "license_own_extra.json"
 _s = importlib.util.spec_from_file_location("ar_slt", ROOT / "scripts" / "sync_license_tables.py")
 SLT = importlib.util.module_from_spec(_s)
@@ -74,6 +80,8 @@ def build(ws, tag=""):
         if b is not None:
             rows, total, partial = SLT.rows_of(b.get("tfda") or {}, page.stem)
             drugs[page.stem].update(rows=rows, total=total, partial=partial)
+        drugs[page.stem]["local"] = BLFT.L.local_block(BLFT.prep(((b or {}).get("tfda") or {}).get("records") or []),
+                                                        BLFT.FIELDS, valid=BLFT.is_valid)
     meta = {"built": dt.date.today().isoformat(), "release_tag": tag, "pages": len(drugs),
             "rule": "事實層：tools/txgnn/.claude/dump_license_facts_20261021.py；本藥號碼：證據包 tfda.records、事實層 licenses、config/license_own_extra.json"}
     OUT.parent.mkdir(exist_ok=True)
@@ -110,3 +118,11 @@ if __name__ == "__main__":
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "scripts" / "sync_license_tables.py"), "--from-snapshot"], check=True)
         subprocess.run([sys.executable, str(ROOT / "scripts" / "rewrite_license_counts.py")], check=True)
+
+    # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+    if "--no-rewrite" not in a:
+        import subprocess as _blft_sp
+        _blft_r = _blft_sp.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"])
+        if _blft_r.returncode:
+            print(f"  ✗ scripts/build_local_facts_table.py --refresh 失敗（exit {_blft_r.returncode}）", file=sys.stderr)
+            sys.exit(1)

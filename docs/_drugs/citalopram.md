@@ -86,6 +86,23 @@ Ninguno de estos ensayos evalúa citalopram como intervención principal. Aporta
 | [20712565](https://pubmed.ncbi.nlm.nih.gov/20712565/) | 2010 | Revisión | Curr Med Chem | Repasa fármacos pasados, presentes y futuros para el TOC. Indica que los ISRS cambiaron su tratamiento, aunque la serotonina probablemente no lo explica todo. |
 | [22305974](https://pubmed.ncbi.nlm.nih.gov/22305974/) | 2012 | Revisión | BMJ Clin Evid | Revisión general sobre epidemiología y curso del TOC. |
 
+<!-- review:begin ar-lt-20261225-citalopram-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Citalopram como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Banfield · Buenos Aires · Córdoba y 3 centro(s) más | 2015-09-30 – 2017-10-28 |
+| [NCT00531622](https://clinicaltrials.gov/study/NCT00531622) | An Eight-week Study of Saredutant and Escitalopram as Combination Treatment for Major Depressive Disorder | Phase 3 | Completed | 643 | Sanofi-Aventis Administrative Office | 2007-09 – 2009-01 |
+| [NCT00406640](https://clinicaltrials.gov/study/NCT00406640) | Study Evaluating Desvenlafaxine Succinate Sustained Release (DVS SR) vs. Escitalopram in Postmenopausal Women | Phase 3 | Completed | 595 | Buenos Aires · La Plata · Mendoza | 2006-12 – 2008-10 |
+| [NCT01369095](https://clinicaltrials.gov/study/NCT01369095) | Efficacy and Safety of Fixed Doses of BMS 820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 976 | Local Institution | 2011-07 – 2013-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-citalopram-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos de estos datos son de principio activo único; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección. El texto de indicación aprobada no figura en los datos locales. Se muestran 5.
@@ -109,6 +126,29 @@ Los productos de estos datos son de principio activo único; las cifras actualiz
 La tabla muestra 5 de los 7 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-citalopram-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Citalopram los datos contienen 7 producto(s): 7 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Eurofarma | 2 |
+| Laboratorio | Teva Argentina | 2 |
+| Laboratorio | Bagó | 2 |
+| Laboratorio | Roemmers | 1 |
+| Marca comercial | CITTA | 2 |
+| Marca comercial | PSICONOR | 2 |
+| Marca comercial | ZENTIUS | 1 |
+| Marca comercial | HUMORAP 40 | 1 |
+| Marca comercial | HUMORAP 20 | 1 |
+| Principio activo o asociación | citalopram | 7 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 7 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-citalopram-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -152,6 +192,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
 | 2026-12-01 | «7 vigentes» → principio activo único; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 7 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

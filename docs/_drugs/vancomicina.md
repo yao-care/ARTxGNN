@@ -75,6 +75,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Ninguna publicación aborda directamente la esclerodermia difusa, por lo que el nivel de evidencia se mantiene en L5.
 
+<!-- review:begin ar-lt-20261225-vancomicina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Vancomicina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00084266](https://clinicaltrials.gov/study/NCT00084266) | Nosocomial Pneumonia With Suspected Or Proven Methicillin-Resistant Staphylococcus Aureus (MRSA) | Phase 4 | Completed | 1225 | Pfizer Investigational Site | 2004-10 – 2010-03 |
+| [NCT00087490](https://clinicaltrials.gov/study/NCT00087490) | Skin Structure Infections With Suspected or Proven Methicillin-Resistant Staphylococcus Aureus (MRSA) | Phase 4 | Completed | 1077 | Pfizer Investigational Site | 2004-10 – 2007-07 |
+| [NCT01669980](https://clinicaltrials.gov/study/NCT01669980) | Safety and Efficacy Study of Ceftaroline Versus a Comparator in Pediatric Subjects With Complicated Community Acquired Pneumonia (CABP) | Phase 4 | Completed | 40 | Investigative Site | 2012-10 – 2014-08 |
+| [NCT01984684](https://clinicaltrials.gov/study/NCT01984684) | Delafloxacin vs Vancomycin and Aztreonam for the Treatment of Acute Bacterial Skin and Skin Structure Infections | Phase 3 | Completed | 850 | Melinta 303 Study Site | 2014-05 – 2016-01 |
+| [NCT01499277](https://clinicaltrials.gov/study/NCT01499277) | Evaluation of Ceftaroline Fosamil Versus Vancomycin Plus Aztreonam in the Treatment of Patients With Skin Infections | Phase 3 | Completed | 802 | Research Site | 2012-05 – 2015-01 |
+| [NCT03595553](https://clinicaltrials.gov/study/NCT03595553) | Comparison of Ridinilazole Versus Vancomycin Treatment for Clostridium Difficile Infection | Phase 3 | Completed | 759 | Instituto Medico ALAS · Centro Médico Talar · Instituto Medico Platense y 3 centro(s) más | 2019-01-28 – 2021-11-17 |
+| [NCT00424190](https://clinicaltrials.gov/study/NCT00424190) | Comparative Study of Ceftaroline vs. Vancomycin Plus Aztreonam in Adult Subjects With Complicated Skin Infections | Phase 3 | Completed | 698 | Investigational Site · Invetigational Site | 2007-02 – 2007-11 |
+| [NCT00423657](https://clinicaltrials.gov/study/NCT00423657) | Comparative Study of Ceftaroline vs. Vancomycin Plus Aztreonam in Adult Subjects With Complicated Skin Infections | Phase 3 | Completed | 680 | Investigational Site | 2007-03 – 2007-12 |
+| [NCT02607618](https://clinicaltrials.gov/study/NCT02607618) | Phase 3 Study to Evaluate Safety and Efficacy of Iclaprim Versus Vancomycin for ABSSSI: REVIVE-2 | Phase 3 | Completed | 613 | Argentina | 2015-11 – 2017-08-08 |
+| [NCT02814916](https://clinicaltrials.gov/study/NCT02814916) | Dalbavancin for the Treatment of Acute Bacterial Skin and Skin Structure Infections in Children, Known or Suspected to be Caused by Susceptible Gram-p… | Phase 3 | Completed | 199 | Hospital de Ninos Dr. Orlando Alassia /ID# 235562 | 2017-03-30 – 2024-01-01 |
+| [NCT01400867](https://clinicaltrials.gov/study/NCT01400867) | Safety and Efficacy Study of Ceftaroline Versus a Comparator in Pediatric Subjects With Complicated Skin Infections | Phase 2/3 | Completed | 163 | Investigational Site - Buenos Aires 1 · Investigational Site - Buenos Aires 2 · Investigational Site - Buenos Aires 3 y 5 centro(s) más | 2011-12 – 2014-07 |
+| [NCT00035425](https://clinicaltrials.gov/study/NCT00035425) | Treatment of Neutropenic Patients With Fever Who Are Suspected to Have A Gram Positive Infection | Phase 3 | Completed | 120 | Pfizer Investigational Site | 2001-11 – 2002-11 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 14 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-vancomicina-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -95,6 +120,22 @@ Los productos de estos datos son de principio activo único; el estado de cada u
 > **Corrección de verificación (2026-12-01)**: Texto original: «Ambas autorizaciones son de producto único y están vigentes.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-vancomicina-1 -->
+
+<!-- review:begin ar-lf-20261225-vancomicina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Vancomicina los datos contienen 2 producto(s): 2 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Fabra | 2 |
+| Marca comercial | VANCOMICINA FABRA | 2 |
+| Principio activo o asociación | vancomicina | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 2 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-vancomicina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,6 +164,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
 | 2026-12-01 | «ambas vigentes» → principio activo único; estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 2 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

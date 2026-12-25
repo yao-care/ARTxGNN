@@ -94,6 +94,32 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-haloperidol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Haloperidol los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Janssen-Cilag | 7 |
+| Laboratorio | Sidus | 6 |
+| Laboratorio | Medipharma | 4 |
+| Laboratorio | Casasco | 2 |
+| Laboratorio | Denver Farma | 1 |
+| Marca comercial | NEUPRAM | 6 |
+| Marca comercial | HALOPIDOL | 5 |
+| Marca comercial | HALOPERIDOL MEDIPHARMA | 4 |
+| Marca comercial | ENABRAN | 2 |
+| Marca comercial | HALOPERIDOL DENVER FARMA DECANOATO | 1 |
+| Marca comercial | HALOPIDOL DECANOATO | 1 |
+| Marca comercial | otros 1 valor(es) | 1 |
+| Principio activo o asociación | haloperidol | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-haloperidol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Entre las de nivel mayor figuran bupropión, morfina, claritromicina y dolasetrón. Entre las de nivel moderado figuran famotidina, epinefrina, hidrocortisona, anfotericina B, atropina y loperamida, entre otras.
@@ -120,6 +146,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-12-01 | «al menos 20, todas vigentes» → monofármaco; cifras y estado en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

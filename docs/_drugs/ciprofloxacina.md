@@ -78,6 +78,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [20507401](https://pubmed.ncbi.nlm.nih.gov/20507401/) | 2010 | Estudio exploratorio preliminar (descrito como ensayo controlado, doble ciego, aleatorizado) | The Journal of Dermatology | Evalúa si la ciprofloxacina oral reduce la gravedad de la esclerodermia y su utilidad como antifibrótico en la piel; el resumen disponible está truncado y no permite conocer los resultados. |
 | [7728404](https://pubmed.ncbi.nlm.nih.gov/7728404/) | 1995 | Observacional/diagnóstico | British Journal of Rheumatology | 24 pacientes con esclerosis sistémica y síntomas de malabsorción evaluados por sobrecrecimiento bacteriano del intestino delgado, con resultados del tratamiento; apoya un efecto sintomático, no modificador de la enfermedad. |
 
+<!-- review:begin ar-lt-20261225-ciprofloxacina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ciprofloxacina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01599806](https://clinicaltrials.gov/study/NCT01599806) | Ceftazidime-Avibactam Compared With Doripenem Followed by Oral Therapy for Hospitalized Adults With Complicated UTIs (Urinary Tract Infections) | Phase 3 | Completed | 641 | Research Site | 2012-10 – 2014-08 |
+| [NCT01595438](https://clinicaltrials.gov/study/NCT01595438) | Ceftazidime-Avibactam Compared With Doripenem Followed by Oral Therapy for Hospitalized Adults With Complicated UTIs (Urinary Tract Infections) | Phase 3 | Completed | 598 | Research Site | 2012-10 – 2014-08 |
+| [NCT02106832](https://clinicaltrials.gov/study/NCT02106832) | Ciprofloxacin Dry Powder for Inhalation (DPI) in Non-cystic Fibrosis Bronchiectasis (Non-CF BE) | Phase 3 | Completed | 521 | Buenos Aires · Capital Federal · Godoy Cruz y 2 centro(s) más | 2014-04-30 – 2016-10-19 |
+| [NCT01764841](https://clinicaltrials.gov/study/NCT01764841) | Ciprofloxacin Dry Powder for Inhalation in Non-cystic Fibrosis Bronchiectasis (Non-CF BE) | Phase 3 | Completed | 416 | Buenos Aires · Godoy Cruz · Vicente López | 2013-05-02 – 2016-03-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-ciprofloxacina-1 -->
+
 ## Información de Mercado en Argentina
 
 Ciprofloxacina cuenta con al menos 20 autorizaciones vigentes de productos de un solo principio activo (la lista puede ser parcial). Los textos de indicación aprobada no están registrados en los datos locales.
@@ -95,6 +112,34 @@ Ciprofloxacina cuenta con al menos 20 autorizaciones vigentes de productos de un
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-ciprofloxacina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ciprofloxacina los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Casasco | 4 |
+| Laboratorio | Finadiet | 3 |
+| Laboratorio | Lazar | 2 |
+| Laboratorio | Microsules Arg. | 2 |
+| Laboratorio | Biotenk | 1 |
+| Laboratorio | Siegfried | 1 |
+| Laboratorio | otros 7 valor(es) | 7 |
+| Marca comercial | SELKET 500 | 3 |
+| Marca comercial | CIPROFLOXACINA LAZAR | 2 |
+| Marca comercial | REXNER | 2 |
+| Marca comercial | REXNER XR | 2 |
+| Marca comercial | MICROSULF | 2 |
+| Marca comercial | CIPROTENK | 1 |
+| Marca comercial | otros 8 valor(es) | 8 |
+| Principio activo o asociación | ciprofloxacina | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ciprofloxacina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,6 +168,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-12-01 | «presentaciones orales» → también oftálmicas y óticas | Corregido | [PAMI – Listado de precios de medicamentos (datos abiertos; versión 2026-03 y listado vigente)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

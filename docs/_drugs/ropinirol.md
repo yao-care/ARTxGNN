@@ -80,6 +80,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [17483695](https://pubmed.ncbi.nlm.nih.gov/17483695/) | 2007 | Preclínico | J Neuropathol Exp Neurol | Modelo animal de SPI en ratones (indirecta) |
 | [24992083](https://pubmed.ncbi.nlm.nih.gov/24992083/) | 2014 | Estudio clínico | Clin Neuropharmacol | Piribedil frente a pramipexol y ropinirol en enfermedad de Parkinson (indirecta) |
 
+<!-- review:begin ar-lt-20261225-ropinirol-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ropinirol como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01494532](https://clinicaltrials.gov/study/NCT01494532) | A Fixed Dose Study of Ropinirole Prolonged Release as Adjunctive Treatment in Patients With Advanced Parkinson's Disease | Phase 4 | Completed | 352 | GSK Investigational Site | 2012-04-02 – 2014-11-18 |
+| [NCT00036218](https://clinicaltrials.gov/study/NCT00036218) | Study Evaluating Sumanirole for the Treatment of the Signs and Symptoms of Early Parkinson's Disease. | Phase 3 | Completed | 600 | Pfizer Investigational Site | 2001-12 – 2003-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-ropinirol-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -95,6 +110,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 La tabla muestra 5 de los 7 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-ropinirol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ropinirol los datos contienen 7 producto(s): 7 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | GlaxoSmithKline | 7 |
+| Marca comercial | REQUIP | 4 |
+| Marca comercial | REQUIP PD | 3 |
+| Principio activo o asociación | ropinirol | 7 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 7 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ropinirol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -115,6 +147,20 @@ Solo un ensayo aleatorizado reciente (2026) estudia directamente ropinirol en TD
 - Replicación en ensayos de fase 2/3 con mayor número de pacientes
 - Datos del mecanismo de acción y de las advertencias y contraindicaciones del prospecto
 - Plan de monitoreo de seguridad pediátrica (control de impulsos, sueño, edema corneal)
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 7 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

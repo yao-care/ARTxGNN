@@ -131,6 +131,27 @@ Entre los productos de estos datos figura también TANVIMIL GINSENG, cápsulas x
 
 <!-- review:end ar-lic-20261201s-ginseng-1 -->
 
+<!-- review:begin ar-lf-20261225-ginseng-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ginseng los datos contienen 6 producto(s): 6 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Laboratorio Mil | 3 |
+| Laboratorio | Megalabs Argent | 2 |
+| Laboratorio | Temis-Lostaló | 1 |
+| Marca comercial | MARATHON | 3 |
+| Marca comercial | TANVIMIL GINSENG | 2 |
+| Marca comercial | TOTAL MAGNESIANO GINSENG | 1 |
+| Principio activo o asociación | ginseng+vit.+minerales | 5 |
+| Principio activo o asociación | magnesio+ginseng+asoc. | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 6 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ginseng-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 83 interacciones, todas de nivel moderado en los registros mostrados. Destacan los **antidiabéticos**: acarbosa, metformina, pioglitazona, glimepirida, clorpropamida, inhibidores de SGLT2 (canagliflozina, dapagliflozina, empagliflozina), inhibidores de DPP-4 (alogliptina, linagliptina), agonistas de GLP-1 (albiglutida, dulaglutida, semaglutida, lixisenatida) y diversas insulinas (aspart, degludec, detemir, glargina, glulisina). También interactúa con el **ácido acetilsalicílico**. En general, conviene vigilar el riesgo de hipoglucemia al combinar con antidiabéticos.
@@ -163,6 +184,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-24 | «de producto único» → asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-11-24 | «de producto único» → asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | «sexta vigente» → TANVIMIL GINSENG cápsulas también en los datos; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 6 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

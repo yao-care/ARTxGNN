@@ -106,6 +106,32 @@ Los productos de estos datos son de monofármaco; las cifras actualizadas y el e
 
 ---
 
+<!-- review:begin ar-lf-20261225-orlistat-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Orlistat los datos contienen 16 producto(s): 16 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Elea | 4 |
+| Laboratorio | Siegfried | 3 |
+| Laboratorio | Casasco | 3 |
+| Laboratorio | Wunder Pharm | 2 |
+| Laboratorio | Bagó | 2 |
+| Laboratorio | Biotenk | 2 |
+| Marca comercial | CRISPLUS | 4 |
+| Marca comercial | XENICAL | 3 |
+| Marca comercial | OLEOFIN | 3 |
+| Marca comercial | ORLIST | 2 |
+| Marca comercial | FRUGAL | 2 |
+| Marca comercial | LIPOSOL | 2 |
+| Principio activo o asociación | orlistat | 16 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 16 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-orlistat-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no provienen del prospecto)**: insuficiencia hepática, hiperoxaluria primaria, anorexia nerviosa, bulimia nerviosa, trastorno por deficiencia de vitaminas, colestasis (incluidas la colestasis intrahepática recurrente benigna y la familiar) y daño hepático inducido por fármacos.
@@ -141,6 +167,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
 | 2026-12-01 | «5 de las 15» → todas | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 16 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

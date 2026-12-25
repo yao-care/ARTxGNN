@@ -95,6 +95,27 @@ Se muestran las 10 publicaciones más relevantes de las 22 recuperadas.
 | [32028327](https://pubmed.ncbi.nlm.nih.gov/32028327/) | 2020 | Estudio farmacocinético | AIDS | El envejecimiento no modifica la magnitud de las interacciones con darunavir potenciado |
 | [41774493](https://pubmed.ncbi.nlm.nih.gov/41774493/) | 2026 | Preclínico (ratón) | JCI Insight | Atorvastatín reduce la fibrosis cardíaca inducida por VIH/antirretrovirales al bloquear la señal plaquetaria de TGF-β1 |
 
+<!-- review:begin ar-lt-20261225-atorvastatín-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Atorvastatín como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00793754](https://clinicaltrials.gov/study/NCT00793754) | Aspirin Statins Or Both For The Reduction Of Thrombin Generation In Diabetic People | Phase 4 | Completed | 30 | Centro de Educación Médica e Investigaciones Clínicas (CEMIC) | 2009-03 – 2011-10 |
+| [NCT02586155](https://clinicaltrials.gov/study/NCT02586155) | Effect of RVX000222 on Time to Major Adverse Cardiovascular Events in High-Risk T2DM Subjects With CAD | Phase 3 | Completed | 2425 | Instituto de Investigaciones Clinicas Bahia Blanca · Bioclinica Buenos Aires · Centro Privado de Enfermedades Cardiovasculares y 33 centro(s) más | 2015-11 – 2021-06-21 |
+| [NCT00620542](https://clinicaltrials.gov/study/NCT00620542) | CRESTOR Athero Imaging Head to Head IVUS Study | Phase 3 | Completed | 2333 | Research Site | 2008-01 – 2011-06 |
+| [NCT00487994](https://clinicaltrials.gov/study/NCT00487994) | Safety and Efficacy of Lapaquistat Acetate Taken Alone and With Atorvastatin in Subjects With Primary Dyslipidemia | Phase 3 | Completed | 2130 | Buenos Aires · Córdoba · La Plata y 5 centro(s) más | 2004-11 – 2007-05 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT02662569](https://clinicaltrials.gov/study/NCT02662569) | Safety and Efficacy of Evolocumab in Combination With Statin Therapy in Adults With Diabetes and Hyperlipidemia or Mixed Dyslipidemia | Phase 3 | Completed | 986 | Research Site | 2016-04-14 – 2017-12-06 |
+| [NCT03510884](https://clinicaltrials.gov/study/NCT03510884) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 153 | Investigational Site Number :0320001 | 2018-05-31 – 2022-08-05 |
+| [NCT00296374](https://clinicaltrials.gov/study/NCT00296374) | Prospective Evaluation of Proteinuria and Renal Function in Diabetic Patients With Progressive Renal Disease | Phase 2 | Completed | 353 | Research Site · Reasearch Site | 2006-02 – 2009-03 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 8 registros; la tabla muestra 8, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-atorvastatín-1 -->
+
 ## Información de Mercado en Argentina
 
 Hay al menos 20 autorizaciones vigentes y la lista puede ser parcial. Los registros revisados no incluyen texto de indicación aprobada. Se muestran 5 de las principales.
@@ -112,6 +133,34 @@ Hay al menos 20 autorizaciones vigentes y la lista puede ser parcial. Los regist
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-atorvastatín-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Atorvastatín los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Adium | 2 |
+| Laboratorio | Laboratorios Be | 2 |
+| Laboratorio | Teva Argentina | 2 |
+| Laboratorio | Ronnet | 2 |
+| Laboratorio | Casasco | 2 |
+| Laboratorio | Baliarda | 2 |
+| Laboratorio | otros 8 valor(es) | 8 |
+| Marca comercial | LIPIFEN | 2 |
+| Marca comercial | LIPOCAMBI | 2 |
+| Marca comercial | LIPIBEC | 2 |
+| Marca comercial | RONATOR | 2 |
+| Marca comercial | AMPLIAR | 2 |
+| Marca comercial | TORIVAS | 2 |
+| Marca comercial | otros 8 valor(es) | 8 |
+| Principio activo o asociación | atorvastatín | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-atorvastatín-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -136,11 +185,13 @@ Hay ensayos de Fase 2 completados y ECA publicados que estudian directamente ato
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 8 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

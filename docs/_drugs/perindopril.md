@@ -96,6 +96,31 @@ Los productos de estos datos son del titular Servier; las cifras actualizadas y 
 
 <!-- review:end ar-lic-20261201s-perindopril-1 -->
 
+<!-- review:begin ar-lf-20261225-perindopril-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Perindopril los datos contienen 13 producto(s): 13 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Servier | 13 |
+| Marca comercial | TRIPLIXAM | 4 |
+| Marca comercial | COVERENE 10 | 1 |
+| Marca comercial | COVERENE | 1 |
+| Marca comercial | PRETERAX | 1 |
+| Marca comercial | COVERAM 10/10 | 1 |
+| Marca comercial | PRETERAX 10 | 1 |
+| Marca comercial | otros 4 valor(es) | 4 |
+| Principio activo o asociación | perindopril+amlodipina | 4 |
+| Principio activo o asociación | perindopril+indapamida+amlodipin | 4 |
+| Principio activo o asociación | perindopril+indapamida | 3 |
+| Principio activo o asociación | perindopril | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 13 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-perindopril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones. Entre las principales, de nivel **mayor**: citrato de potasio y bicarbonato de potasio (riesgo de hiperpotasemia). De nivel moderado, entre otras: metformina, alogliptina, canagliflozina, dapagliflozina, empagliflozina, saxagliptina, clorpropamida, ácido acetilsalicílico, hidrocortisona, dexametasona, betametasona, triamcinolona, budesonida, bupropión, morfina, dronabinol, ácido picosulfúrico y polietilenglicol con electrolitos.
@@ -126,6 +151,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-12-01 | «5 de las 13 vigentes, Servier» → titular Servier; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 13 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

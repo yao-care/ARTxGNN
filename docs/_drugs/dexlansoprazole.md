@@ -88,6 +88,34 @@ La tabla muestra 5 de los 20 productos recopilados de este medicamento en los da
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-dexlansoprazole-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Dexlansoprazole los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Domínguez | 4 |
+| Laboratorio | Ariston | 4 |
+| Laboratorio | Roemmers | 3 |
+| Laboratorio | Adium | 2 |
+| Laboratorio | Takeda | 2 |
+| Laboratorio | Eczane | 2 |
+| Laboratorio | otros 2 valor(es) | 3 |
+| Marca comercial | IBEPRAL 60 | 2 |
+| Marca comercial | APATRIX 30 | 2 |
+| Marca comercial | APATRIX 60 | 2 |
+| Marca comercial | ARIGASTRIL 30 | 2 |
+| Marca comercial | ARIGASTRIL 60 | 2 |
+| Marca comercial | IBEPRAL 30 | 2 |
+| Marca comercial | otros 5 valor(es) | 8 |
+| Principio activo o asociación | dexlansoprazol | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-dexlansoprazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 118 interacciones. Entre las de nivel mayor figuran **acalabrutinib** y **atazanavir**. Entre las de nivel moderado figuran fosamprenavir, foscarnet, fostamatinib, furosemida, gefitinib, hidroclorotiazida, anfotericina B, amikacina, anfetamina, ampicilina, bosutinib y bumetanida. Entre las de nivel menor figuran ácido acetilsalicílico, axitinib, brivaracetam y cianocobalamina.
@@ -106,6 +134,19 @@ La predicción para gastroduodenitis tiene un puntaje alto (0,9998), pero no exi
 - Datos detallados del mecanismo de acción del fármaco
 - Obtención y análisis del prospecto de ANMAT (advertencias y contraindicaciones)
 - Evaluación de las interacciones de nivel mayor antes de cualquier estudio clínico
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

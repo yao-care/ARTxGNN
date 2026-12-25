@@ -69,6 +69,26 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-ivermectina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ivermectina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04529525](https://clinicaltrials.gov/study/NCT04529525) | Ivermectin to Prevent Hospitalizations in COVID-19 | Phase 2/3 | Completed | 501 | Ministry of Public Health of the Province of Corrientes | 2020-08-19 – 2021-02-22 |
+| [NCT04894721](https://clinicaltrials.gov/study/NCT04894721) | Prophylaxis for COVID-19: Ivermectin in Close Contacts of COVID-19 Cases (IVERNEX-TUC) | Phase 2/3 | Completed | 172 | SI.PRO.SA, Ministerio de Salud Pública | 2021-06-01 – 2021-10-01 |
+| [NCT04701710](https://clinicaltrials.gov/study/NCT04701710) | Prophylaxis Covid-19 in Healthcare Agents by Intensive Treatment With Ivermectin and Iota-carrageenan | Phase 1/2 | Completed | 300 | SI.PRO.SA, Ministerio de Salud Pública | 2020-10-15 – 2020-12-31 |
+| [NCT04784481](https://clinicaltrials.gov/study/NCT04784481) | Ivermectin Reproposing for Mild Stage COVID-19 Outpatients | Phase 1/2 | Completed | 254 | SI.PRO.SA, Ministerio de Salud Pública | 2020-09-20 – 2021-01-18 |
+| [NCT04041453](https://clinicaltrials.gov/study/NCT04041453) | Albendazole Plus High Dose Ivermectin for Trichuriasis in Pediatric Patients | Phase 2 | Completed | 176 | IIET | 2019-10-09 – 2020-03-07 |
+| [NCT04381884](https://clinicaltrials.gov/study/NCT04381884) | Ivermectin Effect on SARS-CoV-2 Replication in Patients With COVID-19 | Phase 2 | Completed | 45 | Hospital de Cuenca Alta · Centro de Educación Médica e Investigaciones Clínicas "Norberto Quirno" CEMIC · Hospital de Infecciosas Francisco Javier Muñiz | 2020-05-18 – 2020-09-29 |
+| [NCT01308268](https://clinicaltrials.gov/study/NCT01308268) | Management of Soil-transmitted Helminthiasis and Strongyloidiasis | N/A | Unknown | 2000 | Instituto de Investigación en Enfermedades Tropicales, Universidad Nacional de Salta | 2010-12 – 2012-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 7 registros; la tabla muestra 7, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-ivermectina-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -84,6 +104,26 @@ Actualmente no hay literatura relacionada disponible.
 La tabla muestra 5 de los 7 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI), primero los que siguen en el listado vigente; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-ivermectina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ivermectina los datos contienen 7 producto(s): 6 en el listado vigente y 1 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Elea | 2 |
+| Laboratorio | Cassará | 2 |
+| Laboratorio | Megalabs Argent | 2 |
+| Marca comercial | IVER P | 2 |
+| Marca comercial | IVERCASS | 2 |
+| Marca comercial | SECURO | 2 |
+| Principio activo o asociación | ivermectina | 6 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 6 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ivermectina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -106,11 +146,13 @@ La predicción no cuenta con ensayos clínicos ni publicaciones que estudien la 
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Stromectol (ivermectin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 6 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 7 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

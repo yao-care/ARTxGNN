@@ -102,6 +102,34 @@ La tabla muestra 5 de los 18 productos de este medicamento en los datos (listado
 
 <!-- licenses:end -->
 
+<!-- review:begin ar-lf-20261225-cetirizina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Cetirizina los datos contienen 18 producto(s): 18 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | GlaxoSmithKline | 4 |
+| Laboratorio | Lazar | 3 |
+| Laboratorio | Dallas | 3 |
+| Laboratorio | Siegfried | 2 |
+| Laboratorio | Cassará | 2 |
+| Laboratorio | Megalabs Argent | 2 |
+| Laboratorio | otros 2 valor(es) | 2 |
+| Marca comercial | CETIZINE | 3 |
+| Marca comercial | CABAL | 3 |
+| Marca comercial | ALIDIAL | 2 |
+| Marca comercial | ATOPIX | 2 |
+| Marca comercial | STOPALER | 2 |
+| Marca comercial | SALVALERG | 2 |
+| Marca comercial | otros 3 valor(es) | 4 |
+| Principio activo o asociación | cetirizina | 18 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 18 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-cetirizina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -131,6 +159,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-24 | Eliminado: «No se encontraron autorizaciones de comercialización para **CETIRIZINA** en el sistema consultado» | Ya no aparece tras regenerar el informe (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; antes: Corregido (revisado el 2026-11-24; versión anterior conservada en el registro)) | [PAMI – Medicamentos para entidades (datos abiertos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-11-06 | Eliminado: «[ ] **Verificar la fuente regulatoria**: Confirmar si la búsqueda debe realizarse en ANMAT (Argentina) en lugar de TFDA (Taiwán), dado que e» | Ya no aparece tras regenerar el informe (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; antes: Corregido) | [PAMI – Medicamentos para entidades (datos abiertos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-12-01 | «18, todas vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 18 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

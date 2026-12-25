@@ -75,6 +75,27 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 **Nivel de evidencia:** L5. El único estudio citado trata del trasplante de células madre y no estudia directamente a la ciclosporina en esta enfermedad, por lo que no se alcanza un nivel superior.
 
+<!-- review:begin ar-lt-20261225-ciclosporina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ciclosporina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT00256750](https://clinicaltrials.gov/study/NCT00256750) | Belatacept Evaluation of Nephroprotection and Efficacy as First-line Immunosuppression (BENEFIT) | Phase 3 | Completed | 738 | Local Institution | 2005-03 – 2015-04 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | Sanatorio Parque · Fundacion Favalaro | 2006-01 – 2011-07 |
+| [NCT01820572](https://clinicaltrials.gov/study/NCT01820572) | A Study in Maintenance Kidney Transplant Recipients Following Conversion to Nulojix® (Belatacept)-Based | Phase 3 | Completed | 446 | Local Institution | 2013-03-27 – 2019-10-24 |
+| [NCT04877288](https://clinicaltrials.gov/study/NCT04877288) | A Study to Evaluate the Benefits and Risks of Conversion of Existing Adolescent Kidney Transplant Recipients Aged 12 to <18 Years to a Belatacept-base… | Phase 3 | Recruiting | 102 | Hospital Italiano de Buenos Aires · Instituto de Trasplantes y Alta Complejidad | 2021-07-21 – 2034-06-30 |
+| [NCT00504543](https://clinicaltrials.gov/study/NCT00504543) | Efficacy, Safety and Tolerability of AEB071 Versus Cyclosporine in the Novo Renal Transplant Recipients | Phase 2 | Completed | 311 | Argentina · Novartis Investigative Site | 2007-07 – 2011-04 |
+| [NCT00820911](https://clinicaltrials.gov/study/NCT00820911) | Efficacy and Safety of AEB071 Versus Cyclosporine in de Novo Renal Transplant Recipients | Phase 2 | Completed | 175 | Novartis Investigative Site | 2008-09 – 2012-07 |
+| [NCT00402168](https://clinicaltrials.gov/study/NCT00402168) | A Study of BMS-224818 (Belatacept) in Patients Who Have Undergone a Kidney Transplant and Are Currently on Stable Cyclosporine or Tacrolimus Regimen W… | Phase 2 | Completed | 173 | Local Institution | 2007-01 – 2013-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 8 registros; la tabla muestra 8, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-ciclosporina-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -97,6 +118,28 @@ Los productos de estos datos son de un solo principio activo; las cifras actuali
 > **Corrección de verificación (2026-12-01)**: Texto original: «Las cuatro autorizaciones están vigentes y corresponden a productos de un solo principio activo.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-ciclosporina-1 -->
+
+<!-- review:begin ar-lf-20261225-ciclosporina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Ciclosporina los datos contienen 4 producto(s): 4 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Abbvie | 1 |
+| Laboratorio | Elea | 1 |
+| Laboratorio | Max Vision | 1 |
+| Laboratorio | Poen | 1 |
+| Marca comercial | RESTASIS | 1 |
+| Marca comercial | INMUNOSPORIN 0.1% | 1 |
+| Marca comercial | CIPOS 0.1 | 1 |
+| Marca comercial | CLOSPORIL 0.1% | 1 |
+| Principio activo o asociación | ciclosporina | 4 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 4 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-ciclosporina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -127,6 +170,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | 2026-11-06 | Eliminado: «TFDA o» | Ya no aparece tras regenerar el informe (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; antes: Corregido) | [PAMI – Medicamentos para entidades (datos abiertos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-12-01 | «las cuatro vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 8 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

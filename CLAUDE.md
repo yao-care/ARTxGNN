@@ -218,3 +218,40 @@ noindex 不補、再跑 0 頁；另以拿掉市場／安全性／結論段的 ac
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 79 則、對到 23 則；新聞頁 藥物 25、適應症 10；關鍵字 578 個（有預測藥物 576、有原適應症藥物 7；太寬的詞 20 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地試驗表與程式產生的在地事實表（2026-12-25）
+
+用戶 2026-12-25 決定（ThTxGNN 試點後逐站推）：沒有可程式取得的在地仿單全文庫的站，藥物頁差異化做兩樣。
+共用程式在母 repo `.claude/local_trials_lib.py`、`.claude/local_facts_table_lib.py`（由 sync_site_tools.py 同步到
+`tools/txgnn/.claude/`），本站只放薄殼（國別代碼、西班牙文字樣、快照欄位、插入位置）。兩個區塊都走既有的查核紀錄機制
+（`docs/_data/drug_reviews.json` 的 `action: section`，由 `scripts/apply_drug_reviews.py` 套用），不直接改 `docs/_drugs/*.md`。
+
+### A. 在地試驗表「## Ensayos Clínicos Registrados en Argentina」（`scripts/build_local_trials.py`）
+
+- 來源：ClinicalTrials.gov API v2，`AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL AND AREA[InterventionName]"<藥>"`，
+  逐藥查（整國一次撈再本機比對重現不了 CTG 伺服器端的模糊比對，2026-12-25 以 Th 回歸測試確認，不要改成整國撈）。
+- 只收「本藥確實是介入」而且「至少一個試驗機構在阿根廷」的試驗；**「Centros de investigación en Argentina」欄是 30 站不會相同的在地文字**。
+  試驗標題與機構名照登錄原文、不翻譯；每頁最多 12 列，依期別與收案數排序。
+- 索引 `docs/_data/local_trials_index.json`（每頁的查詢藥名、NCT 清單、查詢日）進 git，gate 不連網也驗得了；
+  空清單＝阿根廷沒有登記試驗，這種頁不加區塊、也不列待查。
+- 查詢藥名：front matter `monitor_inn`，沒有的退回 title；西班牙文頁名的 flunarizina、sumatriptán 在薄殼的 `ALIASES` 指定英文 INN。
+- 跟既有「Evidencia de Ensayos Clínicos」兩張都留：那一節是「本藥 × 本頁預測適應症」（不分國別），這張是「本藥在阿根廷有沒有登記試驗」。
+- 2026-12-25 全量：公開頁 359 ＝ 有在地試驗 176（表格共 768 列）＋ 阿根廷沒有試驗 183。
+
+### B. 在地事實表「## Resumen de Hechos del Listado de PAMI en Argentina」（`scripts/build_local_facts_table.py`）
+
+- **不需要新來源**：資料全部來自 `snapshots/ar_licenses.json.gz` 的 `drugs[<頁>].local`（`scripts/build_license_snapshot.py`
+  產生快照時依證據包的 PAMI 品項數出來的分布，只數在現行清單上的品項）。快照一變，排程會自動 `--refresh` 重算。
+- 欄位：`license_holder`（Laboratorio）、`brand_name_zh`（Marca comercial）、`ingredients`（Principio activo o asociación）。
+  廠商名照站上既有的 `sync_license_tables._lab`／`LAB_FIX` 修正 PAMI 原始檔的非 ASCII 錯字（Bag¿→Bagó、Cassarß→Cassará…），
+  另有一筆品名修正 `BRAND_FIX`（KINDERVAL MAX EMULSI¿N→EMULSIÓN）；劑型欄是包裝字串、不是分類，不放。
+- **口徑**：本站資料是 **PAMI 給付清單，不是 ANMAT 註冊**，前言與來源句都寫明。
+- 2026-12-25 全量：公開頁 359 ＝ 有事實表 356 ＋ 沒有可列的在地事實 3。
+
+### gate（`scripts/check_seo_docs.py` 最後兩項）
+
+試驗表：每一列的 country＝本站國別且有本國機構、表＝依紀錄重算、索引與表一致（有試驗卻沒有表或相反）、同頁不得兩個同名標題。
+事實表：表＝依紀錄重算、紀錄的 local＝依快照重算、快照有事實卻沒有表、同頁不得兩個同名標題。沒有索引／快照時只比頁面與紀錄。
+
+資料更新後：`python3 scripts/build_local_trials.py`（重查 CTG；`--resume` 可續跑，`--check-online` 只複查索引）、
+`python3 scripts/build_local_facts_table.py --refresh`，最後都要跑 `python3 scripts/apply_drug_reviews.py`。

@@ -87,6 +87,28 @@ La tabla muestra 5 de los 12 productos de este medicamento en los datos (listado
 
 La lista muestra las 5 autorizaciones principales de un total de 12.
 
+<!-- review:begin ar-lf-20261225-benazepril-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Benazepril los datos contienen 12 producto(s): 12 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Baliarda | 3 |
+| Laboratorio | Laboratorios Be | 3 |
+| Laboratorio | Siegfried | 3 |
+| Laboratorio | Casasco | 3 |
+| Marca comercial | ILDUC DUO | 3 |
+| Marca comercial | ARTERIOSAN PLUS | 3 |
+| Marca comercial | TERLOC DUO | 3 |
+| Marca comercial | PELMEC DUO | 3 |
+| Principio activo o asociación | amlodipina+benazepril | 12 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 12 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-benazepril-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 100 interacciones en total; las primeras listadas son de nivel moderado e incluyen hidrocortisona, antidiabéticos (alogliptina, acetohexamida, clorpropamida, dapagliflozina, exenatida, glimepirida, glipizida, gliburida) y varias insulinas (humana, aspart, degludec, detemir, glargina, glulisina, lispro). Esto sugiere vigilar la glucemia ante el uso conjunto con tratamientos antidiabéticos.
@@ -117,6 +139,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lotensin (benazepril hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2abb091b-a53e-46b0-9b84-e5ee8f2bdd8e) |
 | 2026-12-01 | «12 vigentes, todas asociaciones» → asociaciones a dosis fija; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 12 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

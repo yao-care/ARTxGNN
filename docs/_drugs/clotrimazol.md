@@ -96,6 +96,35 @@ Además de los productos de clotrimazol como único principio activo, hay asocia
 
 <!-- review:end ar-lic-20261124-clotrimazol-1 -->
 
+<!-- review:begin ar-lf-20261225-clotrimazol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Clotrimazol los datos contienen 9 producto(s): 9 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Ronnet | 3 |
+| Laboratorio | Siegfried | 2 |
+| Laboratorio | Cassará | 1 |
+| Laboratorio | Organon Arg. | 1 |
+| Laboratorio | Mar | 1 |
+| Laboratorio | Baliarda | 1 |
+| Marca comercial | MYCANDEN | 3 |
+| Marca comercial | MICOMAZOL | 1 |
+| Marca comercial | IKOLAN | 1 |
+| Marca comercial | MICOSEP | 1 |
+| Marca comercial | LOTRICOMB | 1 |
+| Marca comercial | METAMAR PLUS | 1 |
+| Marca comercial | otros 1 valor(es) | 1 |
+| Principio activo o asociación | clotrimazol | 6 |
+| Principio activo o asociación | gentamicina+clotrimazol+betamet. | 2 |
+| Principio activo o asociación | clotrimazol+betametasona | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 9 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-clotrimazol-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -123,6 +152,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
 | 2026-11-24 | «todas de un solo principio activo» → también asociaciones | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 9 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

@@ -79,6 +79,26 @@ Actualmente no hay literatura relacionada disponible.
 
 ---
 
+<!-- review:begin ar-lt-20261225-duloxetina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Duloxetina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01118780](https://clinicaltrials.gov/study/NCT01118780) | A Study of Duloxetine in Elderly Generalized Anxiety Disorder | Phase 4 | Completed | 291 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-10 – 2012-07 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Banfield · Buenos Aires · Córdoba y 3 centro(s) más | 2015-09-30 – 2017-10-28 |
+| [NCT00122837](https://clinicaltrials.gov/study/NCT00122837) | A Comparison of Duloxetine Hydrochloride, Marketed Comparator, and Placebo in the Treatment of Generalized Anxiety Disorder | Phase 3 | Completed | 560 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. test | 2005-04 – 2007-01 |
+| [NCT00849693](https://clinicaltrials.gov/study/NCT00849693) | A Study in the Treatment of Children and Adolescents With Major Depressive Disorder | Phase 3 | Completed | 463 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-03 – 2011-09 |
+| [NCT00125892](https://clinicaltrials.gov/study/NCT00125892) | A Study of Duloxetine in the Treatment of Fibromyalgia | Phase 3 | Completed | 320 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Monday - Friday from 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician · For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Monday - Friday from 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician | 2005-07 – 2007-03 |
+| [NCT01237587](https://clinicaltrials.gov/study/NCT01237587) | A Study of Duloxetine in Adolescents With Juvenile Primary Fibromyalgia Syndrome | Phase 3 | Completed | 184 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-03 – 2017-11-28 |
+| [NCT01369095](https://clinicaltrials.gov/study/NCT01369095) | Efficacy and Safety of Fixed Doses of BMS 820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 976 | Local Institution | 2011-07 – 2013-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 7 registros; la tabla muestra 7, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-duloxetina-1 -->
+
 ## Información de Mercado en Argentina
 
 El estado de mercado es **Comercializado**, y las autorizaciones listadas figuran vigentes. Los registros locales no incluyen texto de indicación aprobada. Principales autorizaciones:
@@ -98,6 +118,34 @@ La tabla muestra 5 de los 18 productos de este medicamento en los datos (listado
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin ar-lf-20261225-duloxetina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Duloxetina los datos contienen 18 producto(s): 18 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Eurofarma | 3 |
+| Laboratorio | Teva Argentina | 3 |
+| Laboratorio | Gador | 3 |
+| Laboratorio | Ariston | 3 |
+| Laboratorio | Megalabs Argent | 2 |
+| Laboratorio | Beta | 2 |
+| Laboratorio | otros 1 valor(es) | 2 |
+| Marca comercial | DULOXIN | 3 |
+| Marca comercial | NITIDEX | 3 |
+| Marca comercial | DUXETIN | 3 |
+| Marca comercial | DUERIX | 3 |
+| Marca comercial | ALACIR | 2 |
+| Marca comercial | DOXALINE | 2 |
+| Marca comercial | otros 1 valor(es) | 2 |
+| Principio activo o asociación | duloxetina | 18 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 18 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-duloxetina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -122,11 +170,13 @@ La predicción no cuenta con ensayos clínicos ni literatura que la respalden (n
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 18 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 7 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,22 @@ Las demás predicciones del modelo tampoco cuentan con ensayos clínicos y tiene
 
 La única publicación recuperada entre todas estas predicciones (PMID [12974527](https://pubmed.ncbi.nlm.nih.gov/12974527/), Oral Diseases, 2003) es una revisión general sobre agentes antiplaca en enfermedades bucales asociadas a biofilm. No estudia el trastorno de la síntesis de fucoglicanos, por lo que probablemente es una asociación espuria y no evidencia específica de enfermedad.
 
+<!-- review:begin ar-lf-20261225-hexetidina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Hexetidina los datos contienen 1 producto(s): 1 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Laboratorios Be | 1 |
+| Marca comercial | BUCHEX FORTE | 1 |
+| Principio activo o asociación | hexetidina+bencidamina | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 1 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-hexetidina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -118,6 +134,19 @@ La predicción se apoya solo en el modelo (nivel L5), sin ensayos clínicos, sin
 - Datos del mecanismo de acción de la hexetidina.
 - Información de seguridad del prospecto aprobado (advertencias y contraindicaciones).
 - Evidencia preclínica o clínica que vincule directamente a la hexetidina con el aneurisma del tabique interventricular. Sin ella, no se recomienda continuar con esta hipótesis.
+
+<!-- review:begin log -->
+
+## Registro de verificación
+
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de verificación | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

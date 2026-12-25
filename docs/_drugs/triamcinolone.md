@@ -72,6 +72,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | Reporte de caso | International Journal of Dermatology | Primer caso de mucinosis folicular idiopática persistente tratado con éxito con bexaroteno tópico en gel; no evalúa triamcinolona |
 | [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | Reporte de caso | Hifuka Kiyo. Acta Dermatologica | Reporte de un caso de alopecia mucinosa de Pinkus (mucinosis folicular de Jablonska); sin resumen disponible |
 
+<!-- review:begin ar-lt-20261225-triamcinolone-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Triamcinolone como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01362608](https://clinicaltrials.gov/study/NCT01362608) | Safety & Efficacy of Canakinumab (ACZ885) in Patients With Frequent Flares for Whom Nonsterodial Anti-Inflammatory Drug (NSAIDs) and/ or Colchicine Ar… | Phase 3 | Terminated | 136 | Novartis Investigative Site | 2011-06-20 – 2015-05-19 |
+| [NCT00798369](https://clinicaltrials.gov/study/NCT00798369) | Targeted Dose Finding of Canakinumab (ACZ885) for Management of Acute Flare in Refractory or Contraindicated Gout Patients | Phase 2 | Completed | 200 | Novartis Investigative site | 2008-11 – 2009-08 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-triamcinolone-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -87,6 +102,29 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 La tabla muestra los 5 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-triamcinolone-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Triamcinolone los datos contienen 5 producto(s): 5 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Pharmatrix | 2 |
+| Laboratorio | Siegfried | 2 |
+| Laboratorio | Bagó | 1 |
+| Marca comercial | MANTUS | 2 |
+| Marca comercial | GLYTOP | 1 |
+| Marca comercial | GLYTOP-F | 1 |
+| Marca comercial | BAGOVIT A PLUS | 1 |
+| Principio activo o asociación | triamcinolona | 2 |
+| Principio activo o asociación | triamcinolona+asoc. | 2 |
+| Principio activo o asociación | vit.a+triamcinolona | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 5 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-triamcinolone-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -111,11 +149,13 @@ La predicción tiene un puntaje TxGNN muy alto, pero no existen ensayos clínico
 
 ## Registro de verificación
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación, el registro de verificación de esta página: afirmaciones contrastadas con los datos oficiales (listado de medicamentos de PAMI). Las correcciones se limitan a datos básicos; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 5 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

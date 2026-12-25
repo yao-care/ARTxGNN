@@ -69,6 +69,28 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-heparin-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Heparin como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00790907](https://clinicaltrials.gov/study/NCT00790907) | Fondaparinux Trial With Unfractionated Heparin (UFH) During Revascularization in Acute Coronary Syndromes (ACS) | Phase 4 | Completed | 3235 | GSK Investigational Site | 2009-02 – 2010-05 |
+| [NCT04530578](https://clinicaltrials.gov/study/NCT04530578) | Nebulized Heparin in Severe Acute Respiratory Syndrome COVID-19 | Phase 4 | Unknown | 200 | Clinica San Camilo | 2020-06-01 – 2021-06-01 |
+| [NCT00986154](https://clinicaltrials.gov/study/NCT00986154) | Comparative Investigation of Low Molecular Weight (LMW) Heparin/Edoxaban Tosylate (DU176b) Versus (LMW) Heparin/Warfarin in the Treatment of Symptomat… | Phase 3 | Completed | 8292 | Investigational Site 1100 · Investigational Site 1103 · Investigational Site 1106 y 4 centro(s) más | 2009-10 – 2013-04 |
+| [NCT04635241](https://clinicaltrials.gov/study/NCT04635241) | Inhaled Heparin for Hospitalised COVID-19 Patients | Phase 2/3 | Completed | 485 | San Camilo Clinic | 2020-06-01 – 2025-01-18 |
+| [NCT04655586](https://clinicaltrials.gov/study/NCT04655586) | Assessing Safety, Hospitalization and Efficacy of rNAPc2 in COVID-19 | Phase 2/3 | Completed | 160 | ARCA Investigational Site #127 · ARCA Investigational Site #130 · ARCA Investigational Site #112 y 5 centro(s) más | 2020-12-10 – 2022-03-07 |
+| [NCT00062803](https://clinicaltrials.gov/study/NCT00062803) | SR34006 Compared to Vitamin K Antagonist (VKA) in the Treatment of Pulmonary Embolism | Phase 3 | Completed | – | Buenos Aires | 2003-06 – 2005-10 |
+| [NCT00317395](https://clinicaltrials.gov/study/NCT00317395) | Study of Otamixaban Versus Unfractionated Heparin (UFH) and Eptifibatide in Non-ST Elevation Acute Coronary Syndrome | Phase 2 | Completed | 3241 | Sanofi-Aventis Administrative Office | 2006-06 – 2009-03 |
+| [NCT02981472](https://clinicaltrials.gov/study/NCT02981472) | A Study of the Safety and Pharmacokinetics of Apixaban Versus Vitamin K Antagonist (VKA) or Low Molecular Weight Heparin (LMWH) in Pediatric Subjects… | Phase 2 | Completed | 192 | Local Institution | 2017-01-19 – 2021-10-18 |
+| [NCT00715455](https://clinicaltrials.gov/study/NCT00715455) | Feasibility and Safety Study Comparing REG1 Anticoagulation System With Unfractionated Heparin in Elective PCI | Phase 2 | Completed | 26 | H. Italiano | 2007-10 – 2008-10 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-heparin-1 -->
+
 ## Información de Mercado en Argentina
 
 <!-- licenses:begin -->
@@ -89,6 +111,24 @@ Los productos de estos datos corresponden a formulaciones tópicas (gel), no a p
 > **Corrección de verificación (2026-12-01)**: Texto original: «Ambas autorizaciones están vigentes y corresponden a formulaciones tópicas (gel), no a presentaciones sistémicas.» Se quitaron las cifras y los estados fijos de los productos (verificación 2026-12-01) porque cambian con la actualización semanal del listado de medicamentos de PAMI; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de la información de mercado. El estado del registro en ANMAT no está incluido en estos datos. Fuente: [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv).
 
 <!-- review:end ar-lic-20261201s-heparin-1 -->
+
+<!-- review:begin ar-lf-20261225-heparin-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Heparin los datos contienen 2 producto(s): 2 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Craveri | 1 |
+| Laboratorio | Siegfried | 1 |
+| Marca comercial | HEPATRIET | 1 |
+| Marca comercial | CYCLOPARIN | 1 |
+| Principio activo o asociación | heparina sódica | 2 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 2 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-heparin-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -122,6 +162,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
 | 2026-12-01 | «ambas vigentes, gel» → formulaciones tópicas (gel); estado en la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 2 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

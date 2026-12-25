@@ -76,6 +76,22 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [17870625](https://pubmed.ncbi.nlm.nih.gov/17870625/) | 2008 | Comparativo aleatorizado | Eur J Pain | Analgesia epidural (bupivacaína y morfina) frente a crioanalgesia intercostal en dolor poscutoracotomía (107 pacientes). |
 | [16967674](https://pubmed.ncbi.nlm.nih.gov/16967674/) | 2006 | Revisión | J Calif Dent Assoc | Uso de fármacos orales, infusiones e inyecciones en el diagnóstico diferencial del dolor orofacial. |
 
+<!-- review:begin ar-lt-20261225-morfina_clorhidrato-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Morfina Clorhidrato como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02300194](https://clinicaltrials.gov/study/NCT02300194) | Randomized, Double-blind, Placebo, Controlled Cross Over Design Topical Morphine for Analgesia in Pediatric Procedures | Phase 4 | Withdrawn | 0 | Hospital General de Niños Pedro de Elizalde | 2014-12 – 2020-04 |
+| [NCT00505414](https://clinicaltrials.gov/study/NCT00505414) | A Study to Evaluate the Effectiveness and Safety of CG5503 (Tapentadol) in the Treatment of Chronic Tumor Related Pain Compared With Placebo and Morph… | Phase 3 | Terminated | 136 | 054003 · 054012 · 054022 y 6 centro(s) más | 2007-06 – 2009-05 |
+| [NCT07657468](https://clinicaltrials.gov/study/NCT07657468) | Phase II, Randomized, Double-blind, Placebo-controlled Clinical Trial to Evaluate the Efficacy and Safety of Omega-3 Fatty Acids as an Adjunct to Morp… | Phase 2 | Not Yet Recruiting | 40 | National University of La Rioja | 2026-06-15 – 2026-10-31 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-morfina_clorhidrato-1 -->
+
 ## Información de Mercado en Argentina
 
 Los productos de estos datos son de un solo principio activo; las cifras actualizadas y el estado de cada producto están en el resumen rápido y en la tabla de esta sección.
@@ -99,6 +115,28 @@ Los productos de estos datos son de un solo principio activo; las cifras actuali
 La tabla muestra 5 de los 17 productos de este medicamento en los datos (listado de medicamentos para entidades de PAMI); el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-morfina_clorhidrato-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Morfina Clorhidrato los datos contienen 17 producto(s): 17 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Soubeiran Chobe | 12 |
+| Laboratorio | Rospaw | 5 |
+| Marca comercial | NEOCALMANS | 7 |
+| Marca comercial | NEOCALMANS RETARD | 4 |
+| Marca comercial | G.N.O. 30 MG | 3 |
+| Marca comercial | G.N.O. 60 MG | 2 |
+| Marca comercial | NEOCALMANS IT | 1 |
+| Principio activo o asociación | morfina,clorhidrato | 16 |
+| Principio activo o asociación | morfina,sulfato | 1 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 17 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-morfina_clorhidrato-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -127,6 +165,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-12-01 | «comercializado, 17 vigentes» → monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 17 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

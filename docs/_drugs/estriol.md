@@ -99,6 +99,27 @@ Entre los productos de estos datos figura también ORGESTRIOL óvulos x 10 (8412
 
 <!-- review:end ar-lic-20261201s-estriol-1 -->
 
+<!-- review:begin ar-lf-20261225-estriol-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Estriol los datos contienen 6 producto(s): 6 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Temis-Lostaló | 2 |
+| Laboratorio | Beta | 2 |
+| Laboratorio | Aspen Pharma | 2 |
+| Marca comercial | COLPOESTRIOL | 2 |
+| Marca comercial | ORGESTRIOL | 2 |
+| Marca comercial | MENOCLIM | 1 |
+| Marca comercial | MENOCLIM CREMA | 1 |
+| Principio activo o asociación | estriol | 6 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 6 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-estriol-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones Farmacológicas / Farmacología:** el estriol actúa sobre los receptores de estrógenos alfa (ESR1) y beta (ESR2). No se dispone de interacciones con otros fármacos con nivel de gravedad asignado.
@@ -128,6 +149,7 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 | Fecha de verificación | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | «sexta vigente; las seis vigentes» → ORGESTRIOL óvulos también en los datos; monofármaco; cifras en el resumen rápido y la tabla | Corregido | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 6 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
 
 <!-- review:end log -->
 

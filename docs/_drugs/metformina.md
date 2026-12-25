@@ -71,6 +71,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin ar-lt-20261225-metformina-1 -->
+
+## Ensayos Clínicos Registrados en Argentina
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Metformina como intervención y que tienen al menos un centro de investigación en Argentina. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Argentina. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Argentina | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT00386100](https://clinicaltrials.gov/study/NCT00386100) | A Type 2 Diabetes Study of the Longer-Term Glycemic Effect of AVANDAMET vs. Metformin | Phase 4 | Completed | 688 | GSK Investigational Site | 2006-10 – 2009-09 |
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT00679939](https://clinicaltrials.gov/study/NCT00679939) | Study In Postmenopausal Women With Type 2 Diabetes Looking At Approved Diabetes Drugs And How They Affect Bone Health | Phase 4 | Completed | 226 | GSK Investigational Site | 2008-04-21 – 2010-09-16 |
+| [NCT00592969](https://clinicaltrials.gov/study/NCT00592969) | Efficacy and Safety of Metformin Plus Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 4 | Completed | 164 | Novo Nordisk Investigational Site | 2003-12-03 – 2004-11-02 |
+| [NCT01817777](https://clinicaltrials.gov/study/NCT01817777) | An Open Study to Evaluate Whether Pack Size Affects Compliance of Metformin Treatment in Subjects With Type II Diabetes | Phase 4 | Terminated | 31 | GSK Investigational Site | 2013-05 – 2014-02 |
+| [NCT00679679](https://clinicaltrials.gov/study/NCT00679679) | Metformin and Lifestyle Intervention in Women With Polycystic Ovary Syndrome | Phase 4 | Completed | 30 | Hospital Privado de Córdoba | 2003-01 – 2005-12 |
+| [NCT00856284](https://clinicaltrials.gov/study/NCT00856284) | Efficacy and Safety of Alogliptin Plus Metformin Compared to Glipizide Plus Metformin in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 2639 | Mar del Plata | 2009-03 – 2012-10 |
+| [NCT00860288](https://clinicaltrials.gov/study/NCT00860288) | Efficacy and Long-Term Safety of Vildagliptin as Add-on Therapy to Metformin in Patients With Type 2 Diabetes | Phase 2/3 | Completed | 1988 | Instituto de Investigaciones Biomedicas · Grupo Colaborative Rosario · Grupo Medico Alem y 3 centro(s) más | 2009-02 – 2011-03 |
+| [NCT00121667](https://clinicaltrials.gov/study/NCT00121667) | Study Assessing Saxagliptin Treatment In Type 2 Diabetic Subjects Who Are Not Controlled With Metformin Alone | Phase 3 | Completed | 1462 | Local Institution | 2005-08 – 2010-02 |
+| [NCT00968812](https://clinicaltrials.gov/study/NCT00968812) | CANagliflozin Treatment And Trial Analysis-Sulfonylurea (CANTATA-SU) SGLT2 Add-on to Metformin Versus Glimepiride | Phase 3 | Completed | 1452 | Buenos Aires · Mar del Plata · Rosario | 2009-09 – 2013-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Argentina AND AREA[StudyType]INTERVENTIONAL). Se encontraron 42 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end ar-lt-20261225-metformina-1 -->
+
 ## Información de Mercado en Argentina
 
 Hay al menos 20 autorizaciones (la lista puede ser parcial); los productos recogidos en estos datos son en parte de un solo principio activo y en parte asociaciones (con vildagliptina, sitagliptina, glimepirida, glibenclamida o pioglitazona) (los datos solo incluyen una parte de los productos; las cifras están en el resumen rápido). Las principales:
@@ -94,6 +119,34 @@ Hay al menos 20 autorizaciones (la lista puede ser parcial); los productos recog
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 
 <!-- licenses:end -->
+
+<!-- review:begin ar-lf-20261225-metformina-1 -->
+
+## Resumen de Hechos del Listado de PAMI en Argentina
+
+Esta tabla la genera un programa a partir del listado de medicamentos de PAMI que se usa en este informe. Para Metformina los datos contienen 20 producto(s): 20 en el listado vigente y 0 que ya no figuran en él. Las cifras de la tabla cuentan solo los productos del listado vigente y los valores de la columna «Valor» se copian del texto original de PAMI, sin traducir. Estos datos son del listado de cobertura de PAMI, no del registro de ANMAT; el estado del registro en ANMAT no está incluido.
+
+| Categoría | Valor (texto original de PAMI) | Productos en el listado vigente |
+|------|------|------|
+| Laboratorio | Temis-Lostaló | 3 |
+| Laboratorio | Denver Farma | 3 |
+| Laboratorio | Craveri | 3 |
+| Laboratorio | Gador | 2 |
+| Laboratorio | Microsules Arg. | 2 |
+| Laboratorio | Lazar | 2 |
+| Laboratorio | otros 5 valor(es) | 5 |
+| Marca comercial | METFORMIN TEMIS | 3 |
+| Marca comercial | GLUCOGOOD | 3 |
+| Marca comercial | DIABESIL AP 850 | 2 |
+| Marca comercial | REDUGLUC | 2 |
+| Marca comercial | ISLOTIN | 2 |
+| Marca comercial | MEDOBIS | 2 |
+| Marca comercial | otros 6 valor(es) | 6 |
+| Principio activo o asociación | metformina | 20 |
+
+Fuente: listado de medicamentos para entidades de PAMI según los datos usados en este informe; recuento sobre 20 producto(s) del listado vigente en Argentina. El programa recalcula la tabla cada vez que cambia el listado. Consultado el 2026-12-25
+
+<!-- review:end ar-lf-20261225-metformina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -122,6 +175,8 @@ A continuación, el registro de verificación de esta página: afirmaciones cont
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
 | 2026-12-01 | «las 20 listadas» → sin cifra; también asociaciones | Corregido (revisado el 2026-12-01; versión anterior conservada en el registro) | [PAMI – Listado de precios de medicamentos para entidades (datos abiertos; CSV gavade_20261105_024225, PVP PAMI al 05/11/2026)](https://datos.pami.org.ar/dataset/b7a2600f-94e0-48ba-8042-0cd4b556423b/resource/59b035cf-09b3-4058-b06b-8e49b99fa698/download/gavade_20261105_024225.csv); [PAMI – Medicamentos para entidades (ficha del conjunto de datos)](https://datos.pami.org.ar/api/3/action/package_show?id=medicamentos-para-entidades) |
+| 2026-12-25 | Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s)) | Sección con fuentes añadida | [PAMI — Vademécum / medicamentos para entidades](https://www.pami.org.ar/vademecum) |
+| 2026-12-25 | Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuentes añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
