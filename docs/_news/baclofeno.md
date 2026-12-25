@@ -36,6 +36,16 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 
 ## Noticias relacionadas (50)
 
+### [Prevenir el tabaquismo mediante clases en la escuela.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ITGlkX25CRjBFZlRRQnljUzF1clQ2S0dWdC0zeHZQRWNYRGhSRG51Q1Y3RU5LX0pDZ19qYTdwcl81bGpIV01yWEdDRmlybTlwOEdRWnZjNm90WWtvckRGTmF3VTROWmFNczZ0QjhRZFdRU1U?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ITGlkX25CRjBFZlRRQnljUzF1clQ2S0dWdC0zeHZQRWNYRGhSRG51Q1Y3RU5LX0pDZ19qYTdwcl81bGpIV01yWEdDRmlybTlwOEdRWnZjNm90WWtvckRGTmF3VTROWmFNczZ0QjhRZFdRU1U?oc=5)
+
+---
+
 ### [Sabor a chicle y algodón de azúcar: preocupa la nueva cara de la adicción a la nicotina - Montevideo Portal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXhFSkIza2FwZ2t4dXM5LVp1MFB6bW1sR1pUMml3RGxqUmVvUk1Rcl9CaHFjVXdmZWh0QVd3TW9JLXVJTXlud3E5eVlUUWNxLU9tTlRRUXJYdGhhVnRhQkstSXdVZ3B4NXhFVERvWlVBT3YyRGl2N1ZTbDh5di1FcmRQY2c5alBIZ294WFUteVZRTnBSLTlNSFhpU1luSnFJY21ldmdaSGFQVTYyVGE1dTVwclRBUFdPVXoySGVPUnNHSmhRY25OdDUxSmtqYkR4WXZSWTZnUdIB-wFBVV95cUxPQ3g4amRtbVhybmRLTDc5XzdyLW1wWWdBcXQwU1U1NTFRTHRBbVRvejNVUktOWFdzUFlHWi0tcFFfU3J2dEQ2cU9IQjNIZDk3S3FyTmpxbDZmWWdRalhQVnZmS1BVQ2VaQW9VVnk5Y2ZnN1ZJWWdzSjRFVFQzUUlyb1F5VHA5X0MteE1CQ3FaaVdRTmc5a19Ed2VwdmJ1ZGcydGRjN0VDQWxOVHloUzFNSEExT2RqNVc1dnAyNFdxQkZLZ2NpckY0VDYxZ21JbnkwY2FFV1JyVnZjb01xX2pHWEVBNThKckJMcHJtckNoVFF2QlZKYi1Zd3NvMA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">adicción a la nicotina</span>
@@ -523,16 +533,6 @@ Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95
 <span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajdiYzc5clBVc05MWm4wTzd4dnhLU1g4UFc5TlhJNnEyZ3BpazU2eDEyTWNXSjVYSjVTcUN3VmxzeDNIb1VrQVQ1SnR6WHhjbWZhY1d2Zmt5VzNEcGJ4X2liblFuSGRmOC04aU8wLWZlS04talZSd1ZyTlFENDB5RnhzVVpMZmhBY1ZqVXRwclZJU1NxZXRZMVJSVmJhbVExRkpaTkhneHJueHNuajRSc2M3TGNKOHNqUk5GbXY0SS1laEpvVVZYUw?oc=5)
-
----
-
-### [El consumo de medicamentos para el TDAH en España se dispara tras la pandemia: cerca de duplicarse en sólo cinco años - El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
-
-2026-12-08 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Español](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEYtajd5bV9VY3NKZ0o0NUpEN21pcl9XczZjeTNfSkw3dktld3ZnZ2RIM3JqdC1ldm5vNC0ySGVpSHk4REJkZVh6TE1pbzR4QURVNVpoekV6enFPcEJtaEktdFlWLUphNE0yNDFmVV9wU0VMek04aVMzQWxxYl9MY1EtY1AwTTRGeWVNRVRFQmFEMWRNQ2xQOUFsS1R5QUpHWjkzWTltZmpCVnZ5MlV4YTdlRHVyVmhQUUFfb0RZUG9rWHI2WXdVRHdpaF9UQ3RoQ0dUQ3dKNGdXSUFVaklVaGZtdXJ4R0Q5aE0tSGVUVHpLaGtVaFHSAfsBQVVfeXFMTjBSMk1uMlZfRmNEMjVVOHdFWGZvNnpEeE1mVGtvVUJHSU1FRTZYeFJZX0NYMERleHZQQnBNeFpmNFNacmdtb0M3UWdQZkpJRURpcm50OFR4TTh6M1BPamRiM2k0dGh5cEYzd0tqVDh6LTQ5U1BfN3ZVVGRhZ2hmeUZ6TzhiU0twLXQ0NEtCb3BGaV94Ym5KaDIxWFZ2ZmotNjBDU29fNmZmVkhhUFRhOHNSUXc3Q3RNZWNsOG9udTBXcmxWSkxNZGVvRVNxQ2pCR2oxWUozTWpFM3NjQVFBUXJPYUUxb0xkbUlOTXByc0JfUkxCcURJWHN1cXM?oc=5)
 
 ---
 

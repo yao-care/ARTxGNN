@@ -192,6 +192,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 
 ---
 
+### [Ansiedad y adicción: el receptor cerebral que se investiga](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
+
+---
+
 ### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
@@ -269,6 +279,16 @@ Fuente: [https://www.infocop.es/](https://news.google.com/rss/articles/CBMisgFBV
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [www.caib.es](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ3Z5UHVocHA1RnJNdFg4Sk5HbnVWWWxUUVZVdkNsbTRMZlA2RWIxQU55aXoxWWhyeWNnb2ZkNmlQN3VkMGxLUW5BY2owalAzd3RLeHZJRENqZWp4MTRpcXNNWmpiNEc3NDJubmJhQmdrREk2bjUyUW4yaDVMU3hhbnNiOVhRZXk3eWlsa05HSnJLU3VhLWZGOUN5VWRmUm9EamVSZUZyU0NvLWJ4ZUZGeEJBUlVPV0sydjR6Vmk2VkY4WFRGQU90MlgtUm14QXFQSl9PeDFycWJzT3Bs?oc=5)
+
+---
+
+### [Ansiedad y depresión pueden llevar a comportamientos que atenten contra la vida](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
 
 ---
 
@@ -432,6 +452,16 @@ Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMitwFBVV95cUxN
 
 ---
 
+### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
+
+---
+
 ### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEw1YWczdkY1UWhBVzdFT0dHam5rNHpPZmFoOE9RQU02ZDZVMFQwOC1RMDdwMGxvLVp5WUVQc1BHZ0FTVlB3TFduMWRrczZQYjlIeTBVSy1xUkllN3VCS3laaDdpNzJXLTZhenlCQUlUXzZsMnY3Z0oxNkdxTWJCMk85WGRZaGVzWHd3TUx6a1Z4a2_SAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
 
 2026-12-19 <span class="news-indication-tag">ansiedad</span>
@@ -502,16 +532,6 @@ Fuente: [Univision](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnB5ZnB
 
 ---
 
-### [Seis de cada 10 hospitalizados por ansiedad y depresión en Puebla tienen entre 10 y 29 años - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
-
----
-
 ### [Los amores imposibles de Xuxa: la ansiedad de Van Damme, el contrato de Michael Jackson y el temor de John-John Kennedy - La Nación](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOajNQY0xGSU5iYkc2amZjS0wzVFZwSkNFNGRUbEEzZmo4Y19kRlhyWGo2Yjl1b3JmSHlKVGJ5ZGZHeWNpeXNuTXlTckFBaXVsTE5MZjY0MHBLTGZtWTk4YXZmVEdOODlFUUdkN2dTZDYxVUNKeTQ5RnFJcExqeFJIU1pabURCclRsNlZEcC1Ba080YmQtUnBtNlBrZWJoS2NnejBfUy1VQjRYNmR4OEVfWXU4N3hXbEV1OUszUjhzeUswNndvNFp1bkVuZVBLX1R6bVF1cWpKMlc4NmlubDl6dklXOTI?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ansiedad</span>
@@ -519,26 +539,6 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOajNQY0xGSU5iYkc2amZjS0wzVFZwSkNFNGRUbEEzZmo4Y19kRlhyWGo2Yjl1b3JmSHlKVGJ5ZGZHeWNpeXNuTXlTckFBaXVsTE5MZjY0MHBLTGZtWTk4YXZmVEdOODlFUUdkN2dTZDYxVUNKeTQ5RnFJcExqeFJIU1pabURCclRsNlZEcC1Ba080YmQtUnBtNlBrZWJoS2NnejBfUy1VQjRYNmR4OEVfWXU4N3hXbEV1OUszUjhzeUswNndvNFp1bkVuZVBLX1R6bVF1cWpKMlc4NmlubDl6dklXOTI?oc=5)
-
----
-
-### [Guía para padres: qué dicen los psicólogos sobre evitar la ansiedad por los regalos de fin de año con Bluey - TyC Sports](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN3JLTGhabnFZNVlSRjlNY1hvUFZ6M0h2bXNIS21kNkZFZ0QycVRaMVZKYkVQb3J6d0lhYkNySnFVbTJoMHFkbmV6Q1ZOOGZVMXF6R0t4MzNfVElQbGZuNmRnRTEyc0FnXzZ2ak5xVzVnUjZXY3pmeURfMkZOX2N4MkwtTXl1dk9paV9naUhKLXVCVHd3Mm1WbkxjUGlTWndic04yUkRIVTBqV0VXUnVtenRjR3RBa0VKWDNRbVNPYUkwRW92M01qU0F1QlNtTU1kZkZXN195SV9LRkdQUDNUTVJ4VTBXNFJi?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [TyC Sports](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN3JLTGhabnFZNVlSRjlNY1hvUFZ6M0h2bXNIS21kNkZFZ0QycVRaMVZKYkVQb3J6d0lhYkNySnFVbTJoMHFkbmV6Q1ZOOGZVMXF6R0t4MzNfVElQbGZuNmRnRTEyc0FnXzZ2ak5xVzVnUjZXY3pmeURfMkZOX2N4MkwtTXl1dk9paV9naUhKLXVCVHd3Mm1WbkxjUGlTWndic04yUkRIVTBqV0VXUnVtenRjR3RBa0VKWDNRbVNPYUkwRW92M01qU0F1QlNtTU1kZkZXN195SV9LRkdQUDNUTVJ4VTBXNFJi?oc=5)
-
----
-
-### [Horóscopo de Sagitario viernes 18 de diciembre: bajá la ansiedad - La Nación](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGhiZi1qWEVWQWN2OGpIRHhOMDRrLXpVeGJUZExUd3pmQ2JlR0RUZUY5QzlCLWNrQ3ZWa09JZ09WQng1aW1Gelc0SGFsUFNLVWstY3NabXlCbEx1aXMtRENzMDE5VTBPU09kNy11YUhia1pqWnVxY3FDbU1BOVRUS0Q1OHN1QnkxYnV1N3hsc0w0enFuUzR0QWZRWjMxbl9zY29QX0pmLVNoLTJBdHMxN0pEZDJHX3VLVXpMSUxZWVVsSDhj?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGhiZi1qWEVWQWN2OGpIRHhOMDRrLXpVeGJUZExUd3pmQ2JlR0RUZUY5QzlCLWNrQ3ZWa09JZ09WQng1aW1Gelc0SGFsUFNLVWstY3NabXlCbEx1aXMtRENzMDE5VTBPU09kNy11YUhia1pqWnVxY3FDbU1BOVRUS0Q1OHN1QnkxYnV1N3hsc0w0enFuUzR0QWZRWjMxbl9zY29QX0pmLVNoLTJBdHMxN0pEZDJHX3VLVXpMSUxZWVVsSDhj?oc=5)
 
 ---
 

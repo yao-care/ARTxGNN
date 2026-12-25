@@ -175,6 +175,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 
 ---
 
+### [Ansiedad y adicción: el receptor cerebral que se investiga](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
+
+---
+
 ### [Los psicólogos explican: "El estrés solo es un problema de gestión del tiempo, pero la ansiedad aparece cuando te complicas la vida"](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTy1EaUl4RzExcjBWeXcwdUtmZHBodXVmWE9LRm1oQmFpYUJlOGtUOUdXRjNNSVNRcFhWZ0paVklpUlVtaUo2bERhOW1ZaTdXWlg3ZWFmMFB2MUx5VWZLUjl5NTVaSTBWYmt0UWRQbXo5d3dqOFJPbG5NZkFvd01VUkV2OVZkY1M0UXBjTHBqblBXZzR4TUN6N1l1N0paV1RYWjZQQW9jZ3BBYlRfdTN5c3FCY2kxdEZSeG5DaGRILThEbkJOOG5IaTVmTdIB0AFBVV95cUxNN2FsOXNXbzBVTXBuVG1jUHRYZEpRVHpwYUVINGdjVVZHY2J0dkloMnFjSDViUUt0NENSdGdKTFdsclNsSXY5N1FPNGk4d3RpSU9CdnJnLVNaYlk1X3JDa3BwLU1LUWxwanNtV0R6Skg1OUNyV0s0RnM2SnduU0ZILXNUa284MWJqZ2d2X1hTa2lCZzVyQVJnaUd0ODM4YUJoelJsaU1ZTnU5WjNCX3ItekxuUXg0dnowX3BpcVhFVWRqLVpVOE9FY0UxLVRZOEtM?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ansiedad</span>
@@ -212,6 +222,16 @@ Fuente: [https://www.infocop.es/](https://news.google.com/rss/articles/CBMisgFBV
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [www.caib.es](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ3Z5UHVocHA1RnJNdFg4Sk5HbnVWWWxUUVZVdkNsbTRMZlA2RWIxQU55aXoxWWhyeWNnb2ZkNmlQN3VkMGxLUW5BY2owalAzd3RLeHZJRENqZWp4MTRpcXNNWmpiNEc3NDJubmJhQmdrREk2bjUyUW4yaDVMU3hhbnNiOVhRZXk3eWlsa05HSnJLU3VhLWZGOUN5VWRmUm9EamVSZUZyU0NvLWJ4ZUZGeEJBUlVPV0sydjR6Vmk2VkY4WFRGQU90MlgtUm14QXFQSl9PeDFycWJzT3Bs?oc=5)
+
+---
+
+### [Ansiedad y depresión pueden llevar a comportamientos que atenten contra la vida](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Meganoticias.mx](https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEotSFFoNmM0LW5SZ3BlNGpudFUxdDlkYm0zcTc0RVd1T2psYnFOTlgyRUEtQXJEMW81MVpFYlFSR3MzNlE5UlN3c2pNQzRNNzJEX2ZLZURLNk1EVHdSU2REN0JrQkRYNEJmZThQb1hwcVpvamhVcVZDS1lfdVBzSmhOLVZXM0p3X19SbW9kcjdGUlh5eXNhRnJ0RWRDVHZydlFpeW9ZYmF4RU5ONURKWVh1emZVdktCb1h4QUhWeWd3QWloQXBaNFJQT25pbTg?oc=5)
 
 ---
 
@@ -325,6 +345,16 @@ Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMitwFBVV95cUxN
 
 ---
 
+### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
+
+---
+
 ### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEw1YWczdkY1UWhBVzdFT0dHam5rNHpPZmFoOE9RQU02ZDZVMFQwOC1RMDdwMGxvLVp5WUVQc1BHZ0FTVlB3TFduMWRrczZQYjlIeTBVSy1xUkllN3VCS3laaDdpNzJXLTZhenlCQUlUXzZsMnY3Z0oxNkdxTWJCMk85WGRZaGVzWHd3TUx6a1Z4a2_SAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
 
 2026-12-19 <span class="news-indication-tag">ansiedad</span>
@@ -382,16 +412,6 @@ Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMihAJBVV95cUx
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Univision](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnB5ZnBxWGxnQTYtTkpZQTI1YXVkZGM4T3Qyd0RGU1NOWUd5M1ZWUEVUMTFtWFNOZ3FIOHBQZXNBdjIwQ1FINWRhalZCWmZMNjBHc3dnMlZVU0wyLUVBMWhZUDFpLTVrckFhMVYwbmxYejZkLXFsN0E4ckk5dXZ3MFVSZjhtaUhEZDhMcURkU0VDOFFueFM1eDZOX3ZEUldhYmlfdjZJWVdvNjBUcjFLTGhkNHZidGRKSzF4ZDZGZjZnWlo2c0I0QlVB?oc=5)
-
----
-
-### [Seis de cada 10 hospitalizados por ansiedad y depresión en Puebla tienen entre 10 y 29 años - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
 
 ---
 
@@ -455,6 +475,16 @@ Fuente: [Vía País](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNFRVak
 
 ---
 
+### [Seis de cada 10 hospitalizados por ansiedad y depresión en Puebla tienen entre 10 y 29 años - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
+
+---
+
 ### [Psicólogos expertos coinciden: "El estrés solo es un problema de gestión de tiempo, pero la ansiedad aparece cuando te complicas la vida" - Bebés y Más](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS0N5U2RKRUdlSkJFWm5EQ1BJVnM4VTlaMnQ2VEtKTXo4T0FjaEFEWllrbm9PSVhNU3RRNkk1WFZmdXFBNzFQSjFwaWtzaENoTF92eWx5WUxCMmJQV1ZPZzBMcHl0cnJ6R1picUNxclZ5Y1Fva0NUbFNLZndicmtTRlFob0VnLVowV3BYYl9BN1U1WXZQb0NuOW1za25FYVkzWWZWT0dzNlNfMUdFS0trLS00RWYyQnZldWxSUUpsN2I1aEFzaXpYNXlWS3lBZU9jNWdWTjVKc1gwdlZqNmYyMDNTWVBZZ9IB6wFBVV95cUxNdGt1anVFclJRTE94RjI2cGFXQ2FrRTZIMTdMT0lyV3lTUDdkMGZxekwwUzcyR2N0N1l3QlpzNTdvX0M1TFcyQ1dIOVYxX3dqa244elZsZ21mT3JGY0tjNzk5b3ZnSDZrZDg3ZVNZOW9NYTRqSXNOck50WFlDb2lXVUVjWTRYVEFBMXltY1dNeVpHSzVhakhiSmcxeENzVmJCNXBHeUJrYVFHdXBSaEdfRGNtLVY1Q0l5eTNkVl9KNGl2YjZxLWhEM2JLa2RrTW1IZXpJMGtXaFYyeURBRF8xZFV5LWhJcllpc3dB?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ansiedad</span>
@@ -502,36 +532,6 @@ Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOMlhIa0N
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [El Debate](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzRmQUVFZXJCTlBIVGtCRDVrOVF2d240MmJROFY2TnJCWkFEb3lLUU90VS05U3Bpa3RUd1pEY2tfTmlCZjR5dU9FYmMwX2NKeWE2ZW1Hd3hwSkFuU0FGMzlUQzg5ekdzRm9oeDNNZ2gyNmZndkZldk82UHgyQzhnMzVoN2dOTi1QdDhjWW9KX0M3czg1N25fcFBJWVZoVi05SEtBZFNsaTdDOVNXN01BRTFZZzd6YXRLNzhqMTJ3VnZxTjRZQXBUc1RLWUhZTEpNTTVCX2tSRTdpZmRyc08tNnBn0gHnAUFVX3lxTFB5RGJiSnNxSEYwWG1KVkhRUXMtb19EemlPRGxiQXk5eW9haUdQTEtjX3lTOUZUOVZmSmUwLWh4LVZkUExxVC0yZ0Z5UEhPLWlPLWRXMXlKRlVGbmRrRkhFUjltR0JwdkJCd08yOUFYX3VQanJ4VmdsMXJFa1B4Yk5DUGtpMk8yS2xDTzJ5eUt1NlF2NS1mUkE0YW90N0lXVFVWVlRaQ3pXeWo2XzJuYWExV3dEbjNaNWtJVjl0ZWF6eUt4S1R1bW5ZalE5T3BQV2NvSS12bEhCX2k5elE5MjkxZ080S2ZWZw?oc=5)
-
----
-
-### [Ansiedad en mujeres: síntomas frecuentes y cuándo pedir ayuda, según Mayo Clinic y el NIMH - Soy Carmín](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGNpLWpDcDd5eUs4UFZVNFBrREhkMWxZWE52Q0NNV2RaSC13SElweFZqcUxteUtpd0trNnBtd0wwa3RwdVhJS1JqZjMxMDBwUlJVTzV0cjQwUzhmeEVnaFZrYTVnSjJQRjBTTWZQYnFZMlJTdzlYeW4wN2pGOG9OLUpxVlRMTnFVeVVsdnBYOTNsQmY3czlIeG1wb0Fnd1I2LXFzd3FBNi14VWo0MzNvcjRjT1BxaWlUaEtSZ0hEQ3hJUEt4aEFhcFEtWnkzbzllaHZFb0JB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Soy Carmín](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGNpLWpDcDd5eUs4UFZVNFBrREhkMWxZWE52Q0NNV2RaSC13SElweFZqcUxteUtpd0trNnBtd0wwa3RwdVhJS1JqZjMxMDBwUlJVTzV0cjQwUzhmeEVnaFZrYTVnSjJQRjBTTWZQYnFZMlJTdzlYeW4wN2pGOG9OLUpxVlRMTnFVeVVsdnBYOTNsQmY3czlIeG1wb0Fnd1I2LXFzd3FBNi14VWo0MzNvcjRjT1BxaWlUaEtSZ0hEQ3hJUEt4aEFhcFEtWnkzbzllaHZFb0JB?oc=5)
-
----
-
-### [Michelle Barrass dice que las operaciones le han dejado con una ansiedad terrible y que sigue preocupada por el futuro 👉 https://bbc.in/4jU7lz2](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWmhsTkNEY0FGbjN5NFlsNE5WRUJiNG1HSkhpd245X2tRSi1vVWhjOHhSYVdWTnVvUzlOSm96OUhmck1lTndjV3lQU3BaaXotRmlmNWhxQVAyS3Q5aEJnNEJLTGZiWU14RUpNelRJVm0xTUYyaURCQThFTWlSejhtUVNxX2QxTTdSY1ZrVWZ0czI2SDl3Z1I3Zml2emtQd3B1VGJOZW1MZkVzZE9aTVBhUENjZlZsZWxSbVFVQVhNN1c4aWNxZTc2WDdTR1dwWWRqMTBmcXhraEREZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWmhsTkNEY0FGbjN5NFlsNE5WRUJiNG1HSkhpd245X2tRSi1vVWhjOHhSYVdWTnVvUzlOSm96OUhmck1lTndjV3lQU3BaaXotRmlmNWhxQVAyS3Q5aEJnNEJLTGZiWU14RUpNelRJVm0xTUYyaURCQThFTWlSejhtUVNxX2QxTTdSY1ZrVWZ0czI2SDl3Z1I3Zml2emtQd3B1VGJOZW1MZkVzZE9aTVBhUENjZlZsZWxSbVFVQVhNN1c4aWNxZTc2WDdTR1dwWWRqMTBmcXhraEREZw?oc=5)
-
----
-
-### [¿Tu perro tiembla mucho? ¿Será ansiedad o podría ser algo más? Estas son las causas que debes conocer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYTVsQndieTlZcEh4SWlrUzhtb1NpcElObFFQVWZjRXZ0eWx0LW92TDZ3RmZLd3JOOHVzLUtqOWpwUDJaWmViV0Y4MG5lQUMxc3ZWb0QxVUlhUi02bWwxdnhjNjdtOEhTT3Q1aVY1c3pHT2JRcWJJdlc3WnpydnJzTTBCOVBhdDYydVJvT1J1RG16aWhTQl9kbDhMZ29nZUptSGs0Mnd0ZTdhRGcxV24xUnZqNGFmU0dxX3NVbnMtSERKUHFYN29DUVg0ZHZCa2wwUVdvWg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Bunko.pet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYTVsQndieTlZcEh4SWlrUzhtb1NpcElObFFQVWZjRXZ0eWx0LW92TDZ3RmZLd3JOOHVzLUtqOWpwUDJaWmViV0Y4MG5lQUMxc3ZWb0QxVUlhUi02bWwxdnhjNjdtOEhTT3Q1aVY1c3pHT2JRcWJJdlc3WnpydnJzTTBCOVBhdDYydVJvT1J1RG16aWhTQl9kbDhMZ29nZUptSGs0Mnd0ZTdhRGcxV24xUnZqNGFmU0dxX3NVbnMtSERKUHFYN29DUVg0ZHZCa2wwUVdvWg?oc=5)
 
 ---
 
