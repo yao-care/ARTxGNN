@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Prasugrel
@@ -43,6 +43,46 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 
 ## Noticias relacionadas (50)
 
+### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - El Diario](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXZ2TXFtOUtrOE40Z04xT1FsZkN3MFJ4a2ZhRmlFQ1NpMm9ueEppNENYTHhEY2pPSmpKR3U5dkZIeWlTSVVnVTNPeUdJYU4yTjBpcjA5X3hTQ0FfOGpSQk4zU2phRnhlVGVpZTd0MHh4MURMNFdNdndneWlqeVJYOGIwUmhodGpsZmdvSFVFVEZaSHpLSjBqQnFxS2pmX2RqSm9tdGlURHJUYnA4RjFEdndLSmRWNzQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [El Diario - Bolivia](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXZ2TXFtOUtrOE40Z04xT1FsZkN3MFJ4a2ZhRmlFQ1NpMm9ueEppNENYTHhEY2pPSmpKR3U5dkZIeWlTSVVnVTNPeUdJYU4yTjBpcjA5X3hTQ0FfOGpSQk4zU2phRnhlVGVpZTd0MHh4MURMNFdNdndneWlqeVJYOGIwUmhodGpsZmdvSFVFVEZaSHpLSjBqQnFxS2pmX2RqSm9tdGlURHJUYnA4RjFEdndLSmRWNzQ?oc=5)
+
+---
+
+### [La Lepra, entre los diez clubes más caros del fútbol argentino: el dato que sorprende - MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa3g3UlBrbTkzWV94OGNKOGNNQmNwN1otQmd5UFV4OE9NVHkzaDkyajJBb211alRHV2VERFVaRFBxVENvNUEtM1FRM0F3SzZNRGM5UlNld1p2ZTRlMjlqUU5VVGFnRzhsUXlHel81Q2R5UXpNSmVZcnZKRmwyTU1nVnloMTZBOFpkUWJPM3MyZmJSRHlpVXZKclhwRzRMcEE1bXdtOUg0eGRzSEg4cnlCTUJ3YWM0dm94VnhhT2hKYTU1TzE2alctYTIxWDREWGdLM25UbkhjMG1kSzhqQ2tZemhaQXdYOGtD?oc=5)
+
+2026-12-25 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa3g3UlBrbTkzWV94OGNKOGNNQmNwN1otQmd5UFV4OE9NVHkzaDkyajJBb211alRHV2VERFVaRFBxVENvNUEtM1FRM0F3SzZNRGM5UlNld1p2ZTRlMjlqUU5VVGFnRzhsUXlHel81Q2R5UXpNSmVZcnZKRmwyTU1nVnloMTZBOFpkUWJPM3MyZmJSRHlpVXZKclhwRzRMcEE1bXdtOUg0eGRzSEg4cnlCTUJ3YWM0dm94VnhhT2hKYTU1TzE2alctYTIxWDREWGdLM25UbkhjMG1kSzhqQ2tZemhaQXdYOGtD?oc=5)
+
+---
+
+### [Luis el Gallo comparte cena de Nochebuena con enfermos de lepra en Nigua - Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+2026-12-25 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+---
+
+### [La Lepra cerró dos refuerzos: un delantero del ascenso y un lateral de Unión - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+---
+
 ### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraña</span>
@@ -50,6 +90,26 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+---
+
+### [OPS abordará el estigma y los desafíos para eliminar la lepra en las Américas](https://news.google.com/rss/articles/CBMie0FVX3lxTFBod1U4ZlBfUkJYMXBpeXNteG92Yk5kUzBURlhjbXFCbXZPeE9YeHpNLTNBRlRZdjlrYmJtMVltTmwyMXQxZ1N2dXhVUHFHQ19KSDhhOG5BOWxGT0dhb3phTzN5aVlBbk5PVkd6cXMzU3JFa1c4OVlSRnppcw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [diariosalud.do](https://news.google.com/rss/articles/CBMie0FVX3lxTFBod1U4ZlBfUkJYMXBpeXNteG92Yk5kUzBURlhjbXFCbXZPeE9YeHpNLTNBRlRZdjlrYmJtMVltTmwyMXQxZ1N2dXhVUHFHQ19KSDhhOG5BOWxGT0dhb3phTzN5aVlBbk5PVkd6cXMzU3JFa1c4OVlSRnppcw?oc=5)
+
+---
+
+### [Mercado de pases en Mendoza: trueque de Godoy Cruz y refuerzos de la Lepra - Ciudadano News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGhjZjdEUlJaa1JTVFJfaXhjOTlsY3FFcEJyZnFOZU40cmZydUN6bG85dThWcmUtOGtKcGR6UE93SHFBRzVKQ01CYjBtbDBMTnNpY3FsblE5Zm9qWll6SkVXYzlZNDZZaHlyTm1xTkpXQ2JiT2ZYTFZ0ZTAzNDk1VXVqRDBYTUkwUWdfRDFjclBJN0cyYU5tLW5TN3ZtdjhhNHVkRXlpcFJScnRab0hVS210SWYyNHBXRG03Wg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [Ciudadano News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGhjZjdEUlJaa1JTVFJfaXhjOTlsY3FFcEJyZnFOZU40cmZydUN6bG85dThWcmUtOGtKcGR6UE93SHFBRzVKQ01CYjBtbDBMTnNpY3FsblE5Zm9qWll6SkVXYzlZNDZZaHlyTm1xTkpXQ2JiT2ZYTFZ0ZTAzNDk1VXVqRDBYTUkwUWdfRDFjclBJN0cyYU5tLW5TN3ZtdjhhNHVkRXlpcFJScnRab0hVS210SWYyNHBXRG03Wg?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVmN5QjZ2R
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
-
----
-
-### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVVDZUxTS1NFZ2M0NkVVU1RSMFZqUW5VcC0xdDZYbkFMMXpWWmtaVGtFT3B4Z3FneVFCcVpkZTNXd0ROSFFvNlNGXzVwV254X1dzX2YwQk0wNEI4VHhlcDVQSnBfMWM0V05hSTdwc2NnNnJEQVE4bWJGMC1vRnFaeDI1LU5CSUlERHNKNG9FeFI5dFZTZ3BZQm52NEpmOVVqSV85SFhYV2puYWx5Uk4tTWRSQ1lkTVV2R3lvbGNXdjFtQdIBxwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVVDZUxTS1NFZ2M0NkVVU1RSMFZqUW5VcC0xdDZYbkFMMXpWWmtaVGtFT3B4Z3FneVFCcVpkZTNXd0ROSFFvNlNGXzVwV254X1dzX2YwQk0wNEI4VHhlcDVQSnBfMWM0V05hSTdwc2NnNnJEQVE4bWJGMC1vRnFaeDI1LU5CSUlERHNKNG9FeFI5dFZTZ3BZQm52NEpmOVVqSV85SFhYV2puYWx5Uk4tTWRSQ1lkTVV2R3lvbGNXdjFtQdIBxwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ?oc=5)
-
----
-
-### [El Tomba, el Lobo y la Lepra ya saben cuándo comienza el Apertura 2027 - Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
-
-2026-12-10 <span class="news-indication-tag">lepra</span>
-
-<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
-
-Fuente: [Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
-
----
-
-### [Fue campeón en Boca, pasó por la Lepra, manejó Uber y entrena pibes en Laferrere - Mendoza Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXlMWlhPR1dYV2puZmFNeEY0b09XdDhlV3dORDVwOV9WTHdTaGVhWXN1WVJHeUtFNXAzb1ZyeXVJWE9kTFFiZEx1R2I5S1k2d2EzQkVKb0NBTGdHNGRrZkJUXzJSaW0ySGwtOVVmWU5vWWd2b0ZQcDQ3ckhodWptSFF5bDJVclNPcHB3UWU3eTJpa1llT0Yta2ZqdlBfV0VWSVZhOERLUWE2eUVBQUlmUjJtcGZYd0E3TmRybU1yUnnSAcABQVVfeXFMTkF5TFpYT0dXWFdqbmZhTXhGNG9PV3Q4ZVd3TkQ1cDlfVkx3U2hlYVlzdVlSR3lLRTVwM29Wcnl1SVhPZExRYmRMdUdiOUtZNndhM0JFSm9DQUxnRzRka2ZCVF8yUmltMkhsLTlVZllOb1lndm9GUHA0N3JIaHVqbUhReWwyVXJTT3Bwd1FlN3kyaWtZZU9GLWtmanZQX1dFVklWYThES1FhNnlFQUFJZlIybXBmWHdBN05kcm1NclJ5?oc=5)
-
-2026-12-10 <span class="news-indication-tag">lepra</span>
-
-<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
-
-Fuente: [Mendoza Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXlMWlhPR1dYV2puZmFNeEY0b09XdDhlV3dORDVwOV9WTHdTaGVhWXN1WVJHeUtFNXAzb1ZyeXVJWE9kTFFiZEx1R2I5S1k2d2EzQkVKb0NBTGdHNGRrZkJUXzJSaW0ySGwtOVVmWU5vWWd2b0ZQcDQ3ckhodWptSFF5bDJVclNPcHB3UWU3eTJpa1llT0Yta2ZqdlBfV0VWSVZhOERLUWE2eUVBQUlmUjJtcGZYd0E3TmRybU1yUnnSAcABQVVfeXFMTkF5TFpYT0dXWFdqbmZhTXhGNG9PV3Q4ZVd3TkQ1cDlfVkx3U2hlYVlzdVlSR3lLRTVwM29Wcnl1SVhPZExRYmRMdUdiOUtZNndhM0JFSm9DQUxnRzRka2ZCVF8yUmltMkhsLTlVZllOb1lndm9GUHA0N3JIaHVqbUhReWwyVXJTT3Bwd1FlN3kyaWtZZU9GLWtmanZQX1dFVklWYThES1FhNnlFQUFJZlIybXBmWHdBN05kcm1NclJ5?oc=5)
-
----
-
-### [Atento, Lepra: ya se conoce en qué fecha se sortearán las fases previas de la Libertadores y la Sudamericana - Mendoza Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRUZVTENvX1p2Smd5Y2tseE5ZVHNqSjBNLW9TeXZEdkRaQXlDeFRuV3FveE9aT2cwOVJZUk9IejJndk95LWFKSmM1OFliOTM0amZrWUxUZ9IBUEFVX3lxTE5CVEY5bVE2Wi1fcnRoWDhZYUsxTWRhRHp0bnh5RlhVdThuekxQVndMMnJwUFktek1RNEVLV1ZVS1B2aVNzaXR0aE9oWngtVi1y?oc=5)
-
-2026-12-10 <span class="news-indication-tag">lepra</span>
-
-<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
-
-Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRUZVTENvX1p2Smd5Y2tseE5ZVHNqSjBNLW9TeXZEdkRaQXlDeFRuV3FveE9aT2cwOVJZUk9IejJndk95LWFKSmM1OFliOTM0amZrWUxUZ9IBUEFVX3lxTE5CVEY5bVE2Wi1fcnRoWDhZYUsxTWRhRHp0bnh5RlhVdThuekxQVndMMnJwUFktek1RNEVLV1ZVS1B2aVNzaXR0aE9oWngtVi1y?oc=5)
-
----
-
-### [Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
-
----
-
-### [OSDE deberá cubrir el 70% de un medicamento para una paciente con migraña refractaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [ElSello.Info](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
 
 ---
 

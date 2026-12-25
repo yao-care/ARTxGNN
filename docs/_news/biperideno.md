@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Biperideno
@@ -61,6 +61,16 @@ Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTej
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+---
+
+### [El plan del SES estima 10.400 nuevos casos cardiovasculares y cerebrovasculares al año en Extremadura - La Portada de Extremadura](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWGJCblNmQTVuNnRIVXhzNU5qTVMyWWJjbVgxeW1jSVNaN3Jad1NndmI5cmZMQS1lQU44TmFIWjNzZWNxcjlPeUEwUEMzVFI3aVBfV19IOVc5d2haUDBSU0xGNml2NHNPV0dJRHc2dXpDT2VCMkFXMVVHUVRaaEdES0hPcnFXYVlldVpIR29hZTdzNTRjWFdMXzl2a2V3bTM1cE12dnlsWnY2ZlJNcUx1TEEtMGZCMlFYTEQ5VVh4S0txRGFTcEthRl9KUk9admNyUUNHeHA5UzRFSm44ZjhNUW9Sa0ZFd0tmZUhSUlVyVUs2elpYWldOaUtR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [La Portada de Extremadura](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWGJCblNmQTVuNnRIVXhzNU5qTVMyWWJjbVgxeW1jSVNaN3Jad1NndmI5cmZMQS1lQU44TmFIWjNzZWNxcjlPeUEwUEMzVFI3aVBfV19IOVc5d2haUDBSU0xGNml2NHNPV0dJRHc2dXpDT2VCMkFXMVVHUVRaaEdES0hPcnFXYVlldVpIR29hZTdzNTRjWFdMXzl2a2V3bTM1cE12dnlsWnY2ZlJNcUx1TEEtMGZCMlFYTEQ5VVh4S0txRGFTcEthRl9KUk9admNyUUNHeHA5UzRFSm44ZjhNUW9Sa0ZFd0tmZUhSUlVyVUs2elpYWldOaUtR?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [La Voz de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cU
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
-
----
-
-### [Santi Millán descubre su TDAH gracias a la terapia de sus dos hijos: “Muchas veces no es una hiperactividad física, es mental” - Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
-
-2026-12-18 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi-wFBVV95cUxObFhmTElHQW5rbzFRSEYzakN3UGZnM19kVElmOFpLQkdnNmhvRHdrSmQtSXJQcElyeVFYTXBLT2xobC1BOExKY1VNU254d3BHVTNBT3Q1bVY2aVUzWmltenF2c3J6aXl1dE94Ykd2SEdubGI5Uzk0RFJFLXR0Zm93Zl95bWpUQU85Y2ZHekREa2NZQ3kxOGxJVlU2OWlod0YwZDRjVjk0N3NOeFFEa3lxaUdyNVFQN0NBU2JoTUxUNEI0ckttQURVRFRVWE5PTTBTSTVMT1BMLWNCTm9Gc0VYOFNsZlVnTF9CYURKWGVUTldPb3BKcjF1dkQwUdIBgAJBVV95cUxQWV9aQVVtelJjTG5oOXFOSWJHWjBNcXlMazduQWV2NzhvZW5fMjZlVTEyWnBwbTI5aTdVYk1BYTNhY1hkc25QMzR0Y09HQ3dyeEVHdDBleUdKdGpQOWliaXozMlpTLXhJaHJISmJtai15RlFWX3g2UUEteFdKQ1hwRGxWamxDbXYxV2xqWklabFItQ3lEQnpmb2FhX2pmNVlEN1J2Wmtsdmg5VHEwZXVIRmxpbzFnVUFhQ1cyQkJWVzRQOWswRkJubEo0QXRYQkkzaVVZTWowRFZSUUlKc0hBZG9DN3JsTFZEZEdHLTNpb0ZaQk5WRk42VUpnZld2WXdC?oc=5)
 
 ---
 

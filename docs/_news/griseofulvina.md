@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Griseofulvina. 5 indicaciones predichas."
 permalink: /news/griseofulvina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Griseofulvina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Griseofulvina?">
-<strong>Griseofulvina</strong> tiene actualmente <strong>16 noticias</strong> y 5 indicaciones predichas.
+<strong>Griseofulvina</strong> tiene actualmente <strong>17 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Griseofulvina con la
 <p><a href="{{ '/drugs/griseofulvina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Rescataron a un perro que presentaba "desnutrición extrema y miasis en ambas orejas" - Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">miasis</span>
+
+<span class="news-basis">Relación: “miasis” → indicación predicha «miasis (myiasis)» (L5)</span>
+
+Fuente: [Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
+
+---
 
 ### [San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple en una adolescente - Radio Popular San Luis](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5)
 

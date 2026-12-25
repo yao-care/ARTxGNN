@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 20 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 26 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>26 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (26)
+
+### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - El Diario](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXZ2TXFtOUtrOE40Z04xT1FsZkN3MFJ4a2ZhRmlFQ1NpMm9ueEppNENYTHhEY2pPSmpKR3U5dkZIeWlTSVVnVTNPeUdJYU4yTjBpcjA5X3hTQ0FfOGpSQk4zU2phRnhlVGVpZTd0MHh4MURMNFdNdndneWlqeVJYOGIwUmhodGpsZmdvSFVFVEZaSHpLSjBqQnFxS2pmX2RqSm9tdGlURHJUYnA4RjFEdndLSmRWNzQ?oc=5)
+
+2026-12-25
+
+Fuente: [El Diario - Bolivia](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXZ2TXFtOUtrOE40Z04xT1FsZkN3MFJ4a2ZhRmlFQ1NpMm9ueEppNENYTHhEY2pPSmpKR3U5dkZIeWlTSVVnVTNPeUdJYU4yTjBpcjA5X3hTQ0FfOGpSQk4zU2phRnhlVGVpZTd0MHh4MURMNFdNdndneWlqeVJYOGIwUmhodGpsZmdvSFVFVEZaSHpLSjBqQnFxS2pmX2RqSm9tdGlURHJUYnA4RjFEdndLSmRWNzQ?oc=5)
+
+---
+
+### [La Lepra, entre los diez clubes más caros del fútbol argentino: el dato que sorprende - MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa3g3UlBrbTkzWV94OGNKOGNNQmNwN1otQmd5UFV4OE9NVHkzaDkyajJBb211alRHV2VERFVaRFBxVENvNUEtM1FRM0F3SzZNRGM5UlNld1p2ZTRlMjlqUU5VVGFnRzhsUXlHel81Q2R5UXpNSmVZcnZKRmwyTU1nVnloMTZBOFpkUWJPM3MyZmJSRHlpVXZKclhwRzRMcEE1bXdtOUg0eGRzSEg4cnlCTUJ3YWM0dm94VnhhT2hKYTU1TzE2alctYTIxWDREWGdLM25UbkhjMG1kSzhqQ2tZemhaQXdYOGtD?oc=5)
+
+2026-12-25
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa3g3UlBrbTkzWV94OGNKOGNNQmNwN1otQmd5UFV4OE9NVHkzaDkyajJBb211alRHV2VERFVaRFBxVENvNUEtM1FRM0F3SzZNRGM5UlNld1p2ZTRlMjlqUU5VVGFnRzhsUXlHel81Q2R5UXpNSmVZcnZKRmwyTU1nVnloMTZBOFpkUWJPM3MyZmJSRHlpVXZKclhwRzRMcEE1bXdtOUg0eGRzSEg4cnlCTUJ3YWM0dm94VnhhT2hKYTU1TzE2alctYTIxWDREWGdLM25UbkhjMG1kSzhqQ2tZemhaQXdYOGtD?oc=5)
+
+---
+
+### [Luis el Gallo comparte cena de Nochebuena con enfermos de lepra en Nigua - Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+2026-12-25
+
+Fuente: [Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+---
+
+### [La Lepra cerró dos refuerzos: un delantero del ascenso y un lateral de Unión - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+2026-12-24
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+---
+
+### [OPS abordará el estigma y los desafíos para eliminar la lepra en las Américas](https://news.google.com/rss/articles/CBMie0FVX3lxTFBod1U4ZlBfUkJYMXBpeXNteG92Yk5kUzBURlhjbXFCbXZPeE9YeHpNLTNBRlRZdjlrYmJtMVltTmwyMXQxZ1N2dXhVUHFHQ19KSDhhOG5BOWxGT0dhb3phTzN5aVlBbk5PVkd6cXMzU3JFa1c4OVlSRnppcw?oc=5)
+
+2026-12-24
+
+Fuente: [diariosalud.do](https://news.google.com/rss/articles/CBMie0FVX3lxTFBod1U4ZlBfUkJYMXBpeXNteG92Yk5kUzBURlhjbXFCbXZPeE9YeHpNLTNBRlRZdjlrYmJtMVltTmwyMXQxZ1N2dXhVUHFHQ19KSDhhOG5BOWxGT0dhb3phTzN5aVlBbk5PVkd6cXMzU3JFa1c4OVlSRnppcw?oc=5)
+
+---
+
+### [Mercado de pases en Mendoza: trueque de Godoy Cruz y refuerzos de la Lepra - Ciudadano News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGhjZjdEUlJaa1JTVFJfaXhjOTlsY3FFcEJyZnFOZU40cmZydUN6bG85dThWcmUtOGtKcGR6UE93SHFBRzVKQ01CYjBtbDBMTnNpY3FsblE5Zm9qWll6SkVXYzlZNDZZaHlyTm1xTkpXQ2JiT2ZYTFZ0ZTAzNDk1VXVqRDBYTUkwUWdfRDFjclBJN0cyYU5tLW5TN3ZtdjhhNHVkRXlpcFJScnRab0hVS210SWYyNHBXRG03Wg?oc=5)
+
+2026-12-24
+
+Fuente: [Ciudadano News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGhjZjdEUlJaa1JTVFJfaXhjOTlsY3FFcEJyZnFOZU40cmZydUN6bG85dThWcmUtOGtKcGR6UE93SHFBRzVKQ01CYjBtbDBMTnNpY3FsblE5Zm9qWll6SkVXYzlZNDZZaHlyTm1xTkpXQ2JiT2ZYTFZ0ZTAzNDk1VXVqRDBYTUkwUWdfRDFjclBJN0cyYU5tLW5TN3ZtdjhhNHVkRXlpcFJScnRab0hVS210SWYyNHBXRG03Wg?oc=5)
+
+---
 
 ### [La Lepra, el Lobo y el Tomba, ante un martes clave: los sorteos de la AFA que marcarán su camino en 2027 - Sitio Andino](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdUWEswb1dJV1NqdnJkLWgxbHV1LUtSTVhsTzBJaUI5Y3BhREo3TkREcHQ3N3hadE1DTFhxclRVbkFWcFE2NjI3RlQ3bmpXNXJkMFZjeWNoZ0JNSGZUNzFzd3E2NUpndWNtRDUxM3pUYnppcU85V0FqdlAySjZiaVhjMGkwSzN4YWRaQktjVG1NWDRiQWswdGhhRHh5a2Z3YTIyam1jVDhKLTVFcUk5R193OVlmVTQyeTRNWG5XUEhRdDdzM3E1c3I2aVpidkhtaEIxbjdHZVE5RUV30gHiAUFVX3lxTFBxemxubEREMEdiajA4OWZuQXFDby1neGtrcjN3UFUtRGpuN3haRzR4LXRKaUxHUlExd0RRN3AxVG9Ya21OU0d3T1pfRzRqbWhFOXhPcXE5S1A0N2owUy1zT3dFaWJmbWpRa2wzQnFid1ZhX18tNVFRUW1RZm9FenNDZC1pV2FvSmRfRmktYXhUempiVXBBVHRETHFNd09wUlBNb3FHOWR6emRwYWF3aVczaldWQ0owaDI4RTdJTTZlRWliTHZlMl8zcWxOUHEzTm1zQkdISTgzWFRmOHYyWmt4cnc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amantadina. 4 indicaciones predichas."
 permalink: /news/amantadina/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Amantadina
@@ -55,6 +55,16 @@ Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTej
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+---
+
+### [El plan del SES estima 10.400 nuevos casos cardiovasculares y cerebrovasculares al año en Extremadura - La Portada de Extremadura](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWGJCblNmQTVuNnRIVXhzNU5qTVMyWWJjbVgxeW1jSVNaN3Jad1NndmI5cmZMQS1lQU44TmFIWjNzZWNxcjlPeUEwUEMzVFI3aVBfV19IOVc5d2haUDBSU0xGNml2NHNPV0dJRHc2dXpDT2VCMkFXMVVHUVRaaEdES0hPcnFXYVlldVpIR29hZTdzNTRjWFdMXzl2a2V3bTM1cE12dnlsWnY2ZlJNcUx1TEEtMGZCMlFYTEQ5VVh4S0txRGFTcEthRl9KUk9admNyUUNHeHA5UzRFSm44ZjhNUW9Sa0ZFd0tmZUhSUlVyVUs2elpYWldOaUtR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [La Portada de Extremadura](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWGJCblNmQTVuNnRIVXhzNU5qTVMyWWJjbVgxeW1jSVNaN3Jad1NndmI5cmZMQS1lQU44TmFIWjNzZWNxcjlPeUEwUEMzVFI3aVBfV19IOVc5d2haUDBSU0xGNml2NHNPV0dJRHc2dXpDT2VCMkFXMVVHUVRaaEdES0hPcnFXYVlldVpIR29hZTdzNTRjWFdMXzl2a2V3bTM1cE12dnlsWnY2ZlJNcUx1TEEtMGZCMlFYTEQ5VVh4S0txRGFTcEthRl9KUk9admNyUUNHeHA5UzRFSm44ZjhNUW9Sa0ZFd0tmZUhSUlVyVUs2elpYWldOaUtR?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Fuente: [Itón Gadol](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQjI5b
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTBCd1lXTWo3bkVSRU9jcUNCRG9ZSXNaU3BoSk14MzcxWnkxVnAtUkprVWZ1bUdpZnF0MHNrS2ZwUXd3cW5jRVNzZjlxRzFWZHdOd0ktZ2V5bHN2Y1B2Q1g1ZHdCeW80TXMyYm9rdVZrODRPLWljQmtMSnhNNzM1a1ZsMkdlQnJQNjVTa29UcUlRYUxRZXhoVkFvdUlQWWxhSXpFM3MtY2ZkN3pDLUZMZlk2QQ?oc=5)
-
----
-
-### [El fantasma de la inflación, la maquinita y el plan platita: el video hecho con IA con el que Milei festejó la inflación de 1,5%](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWHdkN3Q2ZGtBQ0hjWkNZZnBVVFEzTE5Wek8zZkw1ZjRNcmZuWnZNQUNhOWd5MEtvM0NjMUYxamNVam55d3dMOHFNRHJ2U256QmtUV0NuV0tEbC1Jbkpzb2psMjJOVjBaNXNrWW5CUHQwTm1SVUsxeWc5dUJUYzkxZUdjeE0wcU5nT2ZaR0NKNkVFLUxPRndZVnh6ZGt5eDFRc3Z2MnRHREN6SGVTQ2hrMXJCb1dUUVZMTDkzZDJfWHRJY1BJWjZYZ2luZzlBM1JxbHlGQlk5elJJWXJOX0xwN2ZON0FXb1dORWhGUkh4N3VGb1B5OXNRU29QeDB0d9IBmAJBVV95cUxPMkRQSElnVWJGeUtRTGRqNTMzZ1RSQW1ZYlhWWjYxOGJEYWs0eEg1LWRydjVSa0YyY1ZidFd1c2JpVkNWZ2Rodzh0SGtEUnJaM3c5WVV6SHJ3aWp2VDc5am54MndkSW5tUU5rRHBpTUFBay04WXVYQ0tqVjN2Qk41S1BzM21TNkJpOW03b1l4eE5Rd2t5ajFkaENyU3pEbGVyS2tkSVFFWlFKMWx0RktiTk9LaTdGYU9NZ1dzQWZDbmFvV25EWWc2ZnBhV3ZNQ0x4dlVWLVVjQW1QX0tfaVA0Z3ZHTndvQTIyZU1kbFF2UGUwdFhZRHh6RVJSUE52V2tHMVN3andaUVhoMjZ1YVR0R0l2ZXlKLXpq?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWHdkN3Q2ZGtBQ0hjWkNZZnBVVFEzTE5Wek8zZkw1ZjRNcmZuWnZNQUNhOWd5MEtvM0NjMUYxamNVam55d3dMOHFNRHJ2U256QmtUV0NuV0tEbC1Jbkpzb2psMjJOVjBaNXNrWW5CUHQwTm1SVUsxeWc5dUJUYzkxZUdjeE0wcU5nT2ZaR0NKNkVFLUxPRndZVnh6ZGt5eDFRc3Z2MnRHREN6SGVTQ2hrMXJCb1dUUVZMTDkzZDJfWHRJY1BJWjZYZ2luZzlBM1JxbHlGQlk5elJJWXJOX0xwN2ZON0FXb1dORWhGUkh4N3VGb1B5OXNRU29QeDB0d9IBmAJBVV95cUxPMkRQSElnVWJGeUtRTGRqNTMzZ1RSQW1ZYlhWWjYxOGJEYWs0eEg1LWRydjVSa0YyY1ZidFd1c2JpVkNWZ2Rodzh0SGtEUnJaM3c5WVV6SHJ3aWp2VDc5am54MndkSW5tUU5rRHBpTUFBay04WXVYQ0tqVjN2Qk41S1BzM21TNkJpOW03b1l4eE5Rd2t5ajFkaENyU3pEbGVyS2tkSVFFWlFKMWx0RktiTk9LaTdGYU9NZ1dzQWZDbmFvV25EWWc2ZnBhV3ZNQ0x4dlVWLVVjQW1QX0tfaVA0Z3ZHTndvQTIyZU1kbFF2UGUwdFhZRHh6RVJSUE52V2tHMVN3andaUVhoMjZ1YVR0R0l2ZXlKLXpq?oc=5)
 
 ---
 

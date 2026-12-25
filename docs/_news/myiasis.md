@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miasis (myiasis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miasis (myiasis). 11 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre miasis (myiasis). 12 noticias, 2 medicamentos relacionados."
 permalink: /news/myiasis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre miasis (myiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miasis (myiasis)?">
-<strong>miasis (myiasis)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
+<strong>miasis (myiasis)</strong> tiene actualmente <strong>12 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «miasis» y enumera po
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Rescataron a un perro que presentaba "desnutrición extrema y miasis en ambas orejas" - Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
+
+2026-12-23
+
+Fuente: [Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
+
+---
 
 ### [Gusano barrenador: se disparan los casos de miasis humana en México; Veracruz concentra las infecciones - Alcanzando el Conocimiento](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOWRCZjhXUWFGUDRBb1Bvb1JhRUVGeDVtMzFaX1QzbUFjTVB6TllaNlNISEZScU9WWTMwV1ViMGJ5MHhXek00SDJQelhFWFYzdGVkcEktNm9nWGJxLWZkSHVhWkZtRVdtY2pOeFlzMW05Vi1TVV90UThxeVFudHF3eXNPb2tCSE5qUG4tMTFHXzZWdGdGU01FcnYzQXR1bmw2MHpmMzA0ODVOWmMwV3NhTE42R2hpSVdKbFNuMjdLYzBpTkxYUVFnbGRlQWZWNFZfTkxkLThuUTNGcENBOVE?oc=5)
 
