@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
+
+### [Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
+
+---
 
 ### [UNAB y Hospital Barros Luco conmemoraron Día Mundial del Sida - Noticias UNAB](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTg0ZXY0SWxqNFRydi1rekdjd3BJX2lfc3VzczVneEhvYkswMVVTQ0UwWnZKejVNeklRSUFwWnotM2VQRVhIR1VFOEpmTzBBMkJhM002dDJYZXNtaEU3bXoyQi1GZEJSMU9GLU12MVRnTk1nVWd3bmtYTWpfYjB0WmJqRklZQnZzaG1mVHcydVZSYUJFb1l3R1hIRXNVTjNvOGE0VnVRWk5MaXR6SHdKd01NeXQtLV9tUi0xeWxOVFdfTjZmMUxzMmR1Zi1RRDc1WlNzUng3RQ?oc=5)
 

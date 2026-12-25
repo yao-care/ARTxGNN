@@ -161,6 +161,18 @@
       "count": 2
     }
   ],
+  "/drugs/arginina/": [
+    {
+      "url": "/news/arginina/",
+      "title": "Noticias sobre Arginina",
+      "count": 2
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre Gastroparesia (gastroparesis)",
+      "count": 2
+    }
+  ],
   "/drugs/aripiprazol/": [
     {
       "url": "/news/aripiprazol/",
@@ -255,13 +267,13 @@
       "count": 50
     },
     {
-      "url": "/news/pla2g6-associated-neurodegeneration/",
-      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
       "count": 50
     }
   ],
@@ -525,12 +537,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 25
+      "count": 28
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2354,12 +2366,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/vulvar-neoplasm/",

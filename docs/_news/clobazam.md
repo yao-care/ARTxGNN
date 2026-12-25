@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (28)
+
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory, AS Monaco - Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
+
+---
+
+### [SpaceX’s $50 Billion Arizona Data Center Faces Fresh Scrutiny as AG Kris Mayes Fires Back: ‘Be Transparent and Answer Our Questions’](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z3c3T3VRdktDTmhILW51UEpJWF9LRHFMc3d3b0lRNXFsLTBqYTlQV045THhJVTRpRzNIVzlvWTJEbHpTYnV6a2MtWkVzYlQwWmMzOWtPc1F2N2NtQVlaM1NTaEhHY1NvTGpPbkdJbC1pR0txbTlNSzRuQ2JJcWJjdWd3aTlFOVdyUzZTTVl2OHRBZUt6eHg2c2xLRjRVa195WmRkaElXZjVmLU44N3p4ODY4bjBnOENBanI2MDctcWwxdEgxeVBiUUtkYmtIZWJOek5Ta2IzTkV3NGxJRHpENVFycTVmdjl2TC1nZ2NHTTR2SS1abG4wNTRNX1ZxaFVfSnJUdjNtMHRHLWVyMHBOUVg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z3c3T3VRdktDTmhILW51UEpJWF9LRHFMc3d3b0lRNXFsLTBqYTlQV045THhJVTRpRzNIVzlvWTJEbHpTYnV6a2MtWkVzYlQwWmMzOWtPc1F2N2NtQVlaM1NTaEhHY1NvTGpPbkdJbC1pR0txbTlNSzRuQ2JJcWJjdWd3aTlFOVdyUzZTTVl2OHRBZUt6eHg2c2xLRjRVa195WmRkaElXZjVmLU44N3p4ODY4bjBnOENBanI2MDctcWwxdEgxeVBiUUtkYmtIZWJOek5Ta2IzTkV3NGxJRHpENVFycTVmdjl2TC1nZ2NHTTR2SS1abG4wNTRNX1ZxaFVfSnJUdjNtMHRHLWVyMHBOUVg?oc=5)
+
+---
+
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «síndrome epiléptico relacionado con infección febril (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+---
 
 ### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2FCbkJqZFc1aVRYOTFKZ2R1SXppZkxkZV8zLUxKaDJaZWdPQ2RuRVFrZnRzVmQxaHBhVGdZU3ZBLXVQLU1QNllMZi1NUjUza0hHcjMzMDRVUGdUS2l6WktaM1NRemdnYnZtZ3FwNXNvaEJxWVg1bEo2UlloWlRiOVNkY1RFb3VxbTlfSzJoSnFVeHdDMGF6TzlhaFhnS09RV2JlWVpLbHpQZGhtTjBnRndDY1dGWU92bFRtc1BFTlM1SkZ3YUE?oc=5)
 

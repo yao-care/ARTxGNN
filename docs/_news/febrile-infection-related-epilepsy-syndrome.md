@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 19 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 22 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>22 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (22)
+
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory, AS Monaco - Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
+
+2026-12-24
+
+Fuente: [Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
+
+---
+
+### [SpaceX’s $50 Billion Arizona Data Center Faces Fresh Scrutiny as AG Kris Mayes Fires Back: ‘Be Transparent and Answer Our Questions’](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z3c3T3VRdktDTmhILW51UEpJWF9LRHFMc3d3b0lRNXFsLTBqYTlQV045THhJVTRpRzNIVzlvWTJEbHpTYnV6a2MtWkVzYlQwWmMzOWtPc1F2N2NtQVlaM1NTaEhHY1NvTGpPbkdJbC1pR0txbTlNSzRuQ2JJcWJjdWd3aTlFOVdyUzZTTVl2OHRBZUt6eHg2c2xLRjRVa195WmRkaElXZjVmLU44N3p4ODY4bjBnOENBanI2MDctcWwxdEgxeVBiUUtkYmtIZWJOek5Ta2IzTkV3NGxJRHpENVFycTVmdjl2TC1nZ2NHTTR2SS1abG4wNTRNX1ZxaFVfSnJUdjNtMHRHLWVyMHBOUVg?oc=5)
+
+2026-12-23
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z3c3T3VRdktDTmhILW51UEpJWF9LRHFMc3d3b0lRNXFsLTBqYTlQV045THhJVTRpRzNIVzlvWTJEbHpTYnV6a2MtWkVzYlQwWmMzOWtPc1F2N2NtQVlaM1NTaEhHY1NvTGpPbkdJbC1pR0txbTlNSzRuQ2JJcWJjdWd3aTlFOVdyUzZTTVl2OHRBZUt6eHg2c2xLRjRVa195WmRkaElXZjVmLU44N3p4ODY4bjBnOENBanI2MDctcWwxdEgxeVBiUUtkYmtIZWJOek5Ta2IzTkV3NGxJRHpENVFycTVmdjl2TC1nZ2NHTTR2SS1abG4wNTRNX1ZxaFVfSnJUdjNtMHRHLWVyMHBOUVg?oc=5)
+
+---
+
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+2026-12-22
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+---
 
 ### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2FCbkJqZFc1aVRYOTFKZ2R1SXppZkxkZV8zLUxKaDJaZWdPQ2RuRVFrZnRzVmQxaHBhVGdZU3ZBLXVQLU1QNllMZi1NUjUza0hHcjMzMDRVUGdUS2l6WktaM1NRemdnYnZtZ3FwNXNvaEJxWVg1bEo2UlloWlRiOVNkY1RFb3VxbTlfSzJoSnFVeHdDMGF6TzlhaFhnS09RV2JlWVpLbHpQZGhtTjBnRndDY1dGWU92bFRtc1BFTlM1SkZ3YUE?oc=5)
 

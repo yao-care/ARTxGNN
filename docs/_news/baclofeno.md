@@ -36,6 +36,56 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 
 ## Noticias relacionadas (50)
 
+### [TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
+
+---
+
+### [Santi Millán revela que sus dos hijos heredaron su TDAH](https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5)
+
+---
+
+### [Carolina Molina explica qué es el TDAH, cómo identificar sus señales y la importancia de un diagnóstico profesional - CAMBIO Colombia](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORHY3SzJ2Tk1hWk1yWE1CYnZVdFJ1WWJVbGc1VXlxbVRJMDR4SXdhejhSTk8ydVZXa2laNmZaSGVVc3NRTUdRTzJSN3prUmV1TGRRQm9rMzRKbG1fM1B2ODlmbFhYYm56RUJlYWRCUUNnM2JTSnZqV1U3czNod0pMdFZHY2JlQnQycEpZbURZSmFCZmVNc2JZWjdWUFpJUWxyNVF6Ml9COGhCaE5Qck9Wck1yVG1xYjloeGdVeXJvY2l1ZVczWkx5cTM5TXVPbGNOTTZnMkxvazV0TlBuY3JOTEJWUkE0YldHdXBpMWJzd3dYZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [CAMBIO Colombia](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORHY3SzJ2Tk1hWk1yWE1CYnZVdFJ1WWJVbGc1VXlxbVRJMDR4SXdhejhSTk8ydVZXa2laNmZaSGVVc3NRTUdRTzJSN3prUmV1TGRRQm9rMzRKbG1fM1B2ODlmbFhYYm56RUJlYWRCUUNnM2JTSnZqV1U3czNod0pMdFZHY2JlQnQycEpZbURZSmFCZmVNc2JZWjdWUFpJUWxyNVF6Ml9COGhCaE5Qck9Wck1yVG1xYjloeGdVeXJvY2l1ZVczWkx5cTM5TXVPbGNOTTZnMkxvazV0TlBuY3JOTEJWUkE0YldHdXBpMWJzd3dYZw?oc=5)
+
+---
+
+### [Ignacio Navarro, neuropediatra, sobre el TDAH y la Navidad: "La decisión de suspender la medicación en vacaciones debe individualizarse con cada paciente”](https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0NEZm81QjBFWnV2OGtPVGVjUVB5TWlJTTdqbnIzMjdsTFdNaHdVanZMQkV3YTBLUUJjbDZpd0hWTkR2RFJNTVAxcU94ei1zR2NyZlE2LVRZWTJ5d1BKb09naUpTU3JWWTg4RVhpRWVsWnU0OG4zYl9VMktkRkVBSjREc1NUZFZlb0NDSGloWFBWQ3V1VUhKZF8zMWhCY180MG5HUXZSRk5lLXdzbGVPNG5iQXJJTnNqZHlFUk9nWlZ1NXlCMGE3V2lXcW85NHZJUnBRbFd4UFlidFJveFBMTW80UU96LUdUeHlkM3pRS1RaVlpyOS1mWTA0ZW9PaDV3VmRnSlpWNUg4MmwwLUdPZzJhRVNBSUs1LUHSAZ8CQVVfeXFMTlh4MDBORk5LOUI4S0pmdnNMT2xiLUoyWExxTWdKbGxJdzRORXJQWmM1cmEtNXN6YWdsSVJzSHJ2V0pHMTkxc0k4eXZQWF84NHRGZHRHYmtyZmIzVkUya2EtUG9SN2RUb0tIckVMVHZNb0Y1ZXo1cWctU1pCdTBpVmdyUnlKd2NxN243dHZKRXNTOGJ1bUxMckVZaThwakdqaGdjWHJ1ZmdnN1RrUi1TbG55Y3FxNnQ1aVQzRkxjcllhWHlTdlE4SHRVcHRtUGVCU1psdUxORU56aHlPNzNWN2dscVNObEQwaWo2V0dQY3BZd0pHZXJIU1V3TEl2TFF5bkl6U1Z0a1F3RWdnVmp2WmRVaU9xWmVrYVBqa1VVOHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0NEZm81QjBFWnV2OGtPVGVjUVB5TWlJTTdqbnIzMjdsTFdNaHdVanZMQkV3YTBLUUJjbDZpd0hWTkR2RFJNTVAxcU94ei1zR2NyZlE2LVRZWTJ5d1BKb09naUpTU3JWWTg4RVhpRWVsWnU0OG4zYl9VMktkRkVBSjREc1NUZFZlb0NDSGloWFBWQ3V1VUhKZF8zMWhCY180MG5HUXZSRk5lLXdzbGVPNG5iQXJJTnNqZHlFUk9nWlZ1NXlCMGE3V2lXcW85NHZJUnBRbFd4UFlidFJveFBMTW80UU96LUdUeHlkM3pRS1RaVlpyOS1mWTA0ZW9PaDV3VmRnSlpWNUg4MmwwLUdPZzJhRVNBSUs1LUHSAZ8CQVVfeXFMTlh4MDBORk5LOUI4S0pmdnNMT2xiLUoyWExxTWdKbGxJdzRORXJQWmM1cmEtNXN6YWdsSVJzSHJ2V0pHMTkxc0k4eXZQWF84NHRGZHRHYmtyZmIzVkUya2EtUG9SN2RUb0tIckVMVHZNb0Y1ZXo1cWctU1pCdTBpVmdyUnlKd2NxN243dHZKRXNTOGJ1bUxMckVZaThwakdqaGdjWHJ1ZmdnN1RrUi1TbG55Y3FxNnQ1aVQzRkxjcllhWHlTdlE4SHRVcHRtUGVCU1psdUxORU56aHlPNzNWN2dscVNObEQwaWo2V0dQY3BZd0pHZXJIU1V3TEl2TFF5bkl6U1Z0a1F3RWdnVmp2WmRVaU9xWmVrYVBqa1VVOHc?oc=5)
+
+---
+
+### [Yoar Corres, psiquiatra especializado en TDAH: "Tu marcapasos temporal va a otro ritmo, no es torpeza ni falta de interés" y señala la pieza que une diez conductas del trastorno - La Razón](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTRWUTd3ZW9fN1UwZWxNZG5qSUQwSlpydFdBZ01qTEYxOGpwbXFKQTUyMDhKS3ZWOEpZaW5UWXRIWnRUUXI2Q0FJUVNTX2pfRnBPYVpyQjFRUkZsMk94VGFQYmcxaDlSZlM5LWNaSWg2Y1V2UlY5RWlLdDA3anBoUHdwOE41OUxFdVZydVZLVmVzby1ISzZTclg1bEVjcmliV0hlblBabUtrUnNKLWVnOFk4aWVMRm45V1JhbDlwLWd1LUpPVGhtWEc5bVVOM3c2SVF3S09Pd0xqSUlaWTg2aUhtSjZnYk9ZaXdQQVVLWkRYS1N6S2NDb3d2MW44Vm14aWdjdFlaLUpvMHl3bXAzSlRHdjBMZ1ZOOTM0WGU2NWFEbTdtaTVfc0FuN3E1dW5HMTMxWlhhcEN2VHc2UGfSAdICQVVfeXFMTmwxXzRTc1FNSC1HQ2lURFVXTjdLLWN4MzFIZ1k5T1lKLWJ2Q2FHdHJLNzQwLU1uai05YVdWRnVzcnZqRnd2WGJyNms2TG1Bc040YjB4Vmw3NmJ0cXdGYnhNWHl3T1haM2FoUDZydC1fRnFaTXlSclNBb2paX3otZDNYaHMyVVpQWXdsSG5wc0g3MElaOGNFMUVBRlNjZ001aC1fTXZDUVZjYXlsY2Fpd1JWLWIzdmdLTkYxVW9abkFIdnJmTGJwU0o5NWo2SUd4cVhxRnloWER5MTB2S0lSd25fRUppN0xyNHNuMGFIbVhHeV95Tk9Zb3dSak40VU9rN3pOblZKZklkTW5ycjdJeHdLZXlkc1QyQndnWnBveFFMWkY2cl9oNDJ4TXhTV0ZhVlJaNk0yc0J3ankwaWhVOHJ1b1htZ210MFZBRXJLc3dRVEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTRWUTd3ZW9fN1UwZWxNZG5qSUQwSlpydFdBZ01qTEYxOGpwbXFKQTUyMDhKS3ZWOEpZaW5UWXRIWnRUUXI2Q0FJUVNTX2pfRnBPYVpyQjFRUkZsMk94VGFQYmcxaDlSZlM5LWNaSWg2Y1V2UlY5RWlLdDA3anBoUHdwOE41OUxFdVZydVZLVmVzby1ISzZTclg1bEVjcmliV0hlblBabUtrUnNKLWVnOFk4aWVMRm45V1JhbDlwLWd1LUpPVGhtWEc5bVVOM3c2SVF3S09Pd0xqSUlaWTg2aUhtSjZnYk9ZaXdQQVVLWkRYS1N6S2NDb3d2MW44Vm14aWdjdFlaLUpvMHl3bXAzSlRHdjBMZ1ZOOTM0WGU2NWFEbTdtaTVfc0FuN3E1dW5HMTMxWlhhcEN2VHc2UGfSAdICQVVfeXFMTmwxXzRTc1FNSC1HQ2lURFVXTjdLLWN4MzFIZ1k5T1lKLWJ2Q2FHdHJLNzQwLU1uai05YVdWRnVzcnZqRnd2WGJyNms2TG1Bc040YjB4Vmw3NmJ0cXdGYnhNWHl3T1haM2FoUDZydC1fRnFaTXlSclNBb2paX3otZDNYaHMyVVpQWXdsSG5wc0g3MElaOGNFMUVBRlNjZ001aC1fTXZDUVZjYXlsY2Fpd1JWLWIzdmdLTkYxVW9abkFIdnJmTGJwU0o5NWo2SUd4cVhxRnloWER5MTB2S0lSd25fRUppN0xyNHNuMGFIbVhHeV95Tk9Zb3dSak40VU9rN3pOblZKZklkTW5ycjdJeHdLZXlkc1QyQndnWnBveFFMWkY2cl9oNDJ4TXhTV0ZhVlJaNk0yc0J3ankwaWhVOHJ1b1htZ210MFZBRXJLc3dRVEE?oc=5)
+
+---
+
 ### [Prevenir el tabaquismo mediante clases en la escuela.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ITGlkX25CRjBFZlRRQnljUzF1clQ2S0dWdC0zeHZQRWNYRGhSRG51Q1Y3RU5LX0pDZ19qYTdwcl81bGpIV01yWEdDRmlybTlwOEdRWnZjNm90WWtvckRGTmF3VTROWmFNczZ0QjhRZFdRU1U?oc=5)
 
 2026-12-24 <span class="news-indication-tag">tabaquismo</span>
@@ -483,56 +533,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2
 <span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
 
 Fuente: [Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
-
----
-
-### [Galicia alcanza mínimos históricos en el consumo de alcohol y reduce el tabaquismo por debajo de la media estatal - Diario de Santiago](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcERkSEFpQzlONENKQXlsY0xXN2drM3JPTDVUZEh3Z2NaWC1iOVpNak5SdVV4VmtzMkFZc0t5VU10dVB1eHBmS2hfWmRkS3p4OF9OZXVGemZPeGVMM3NvUHdZYy1hNFB4b2FJMFRMUW5jZlJ3amxfSXJtemIyVWFnVXhDOHVLaGxHR3YtLTlnVHFxTUNfZW5wc0JkcmczSEl0bXF4dW1EUmxnRUlvZXpjZWtrNVEzWF8yTWtaV1FvVHB3R1FhY3ctQ3Z1TFE0QzJ0YVpKZ1ZyUFF1aXcwWkhnRXFiUzhCZnJyTnc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tabaquismo</span>
-
-<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
-
-Fuente: [Diario de Santiago](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcERkSEFpQzlONENKQXlsY0xXN2drM3JPTDVUZEh3Z2NaWC1iOVpNak5SdVV4VmtzMkFZc0t5VU10dVB1eHBmS2hfWmRkS3p4OF9OZXVGemZPeGVMM3NvUHdZYy1hNFB4b2FJMFRMUW5jZlJ3amxfSXJtemIyVWFnVXhDOHVLaGxHR3YtLTlnVHFxTUNfZW5wc0JkcmczSEl0bXF4dW1EUmxnRUlvZXpjZWtrNVEzWF8yTWtaV1FvVHB3R1FhY3ctQ3Z1TFE0QzJ0YVpKZ1ZyUFF1aXcwWkhnRXFiUzhCZnJyTnc?oc=5)
-
----
-
-### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
-
----
-
-### [Médicos británicos comparan peligros de redes sociales en los jóvenes con los del tabaquismo - Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tabaquismo</span>
-
-<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
-
-Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNzl4WGpwZE1KX2RIMHNGdy1YXzlmNEJwQkJVOHBySVZqdWJQUmp2UVB6R0lET3RoVHNoaVF6Vl9oZklwbmpsNlBGVjdWcTVxa0o5akRKYjVYR3Q5ZXdDZFNMM1VRVDVwZzRVMHhMV2VEamZDSWN5YW5WbllwejdtaXFFVm9HRzhnNzFhV3VMZUs5dWdkYXlQbW9IOGFOdVU3ejJzb3UtZGxoRkt2TVZqOUVBS19xVDRLbzM5aDRVSXFGMmI0ZHBkV05mYTAtbFJCS3JxMkNEN2I4WDg?oc=5)
-
----
-
-### [Las familias con TDAH reclaman más profesionales y recursos terapéuticos en Segovia - El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
-
----
-
-### [Bolsas de nicotina bajo investigación para reducir los daños del tabaquismo - El Sol de México](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajdiYzc5clBVc05MWm4wTzd4dnhLU1g4UFc5TlhJNnEyZ3BpazU2eDEyTWNXSjVYSjVTcUN3VmxzeDNIb1VrQVQ1SnR6WHhjbWZhY1d2Zmt5VzNEcGJ4X2liblFuSGRmOC04aU8wLWZlS04talZSd1ZyTlFENDB5RnhzVVpMZmhBY1ZqVXRwclZJU1NxZXRZMVJSVmJhbVExRkpaTkhneHJueHNuajRSc2M3TGNKOHNqUk5GbXY0SS1laEpvVVZYUw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tabaquismo</span>
-
-<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajdiYzc5clBVc05MWm4wTzd4dnhLU1g4UFc5TlhJNnEyZ3BpazU2eDEyTWNXSjVYSjVTcUN3VmxzeDNIb1VrQVQ1SnR6WHhjbWZhY1d2Zmt5VzNEcGJ4X2liblFuSGRmOC04aU8wLWZlS04talZSd1ZyTlFENDB5RnhzVVpMZmhBY1ZqVXRwclZJU1NxZXRZMVJSVmJhbVExRkpaTkhneHJueHNuajRSc2M3TGNKOHNqUk5GbXY0SS1laEpvVVZYUw?oc=5)
 
 ---
 
