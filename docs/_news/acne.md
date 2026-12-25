@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre acné (acne). 18 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre acné (acne). 20 noticias, 9 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre acné (acne)?">
-<strong>acné (acne)</strong> tiene actualmente <strong>18 noticias</strong> y 9 medicamentos relacionados.
+<strong>acné (acne)</strong> tiene actualmente <strong>20 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Esta página reúne las últimas noticias de salud sobre «acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (20)
+
+### [Susana Megan se somete a un tratamiento para solucionar su melasma y enseña su cara con brotes de acné](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5)
+
+2026-12-24
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5)
+
+---
+
+### [Almirall vende Azelex, una crema para el acné, por 30 millones de dólares - MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5)
+
+2026-12-24
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5) · [Bolsamania](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5) · [Bolsamania](https://news.google.com/rss/articles/CBMiugFBVV95cUxPblJRWi1pS2JKNGZLbDN2c1FZVFM5emw3TjRZaWstQnJob3IyRlV5ak9PMDdVSC0tV1BrUHBnbGtIMXJhRXdUaTJCVmN3aDI2TTdvZ2VxbmxicjJ6elh3ODU1b3E0bkVEOWdfdXRfMmVYcFB1Wktpa1pvTDkxREM2TnNqejQzMVVhbW5QbndEVVVFYmd5YzJqeXNjOFM2Qk01VU1URFpqejZoQ0RJVnA3R3VHamNqVmpUVnc?oc=5)
+
+---
 
 ### [Acné juvenil: salud pública y acceso a tratamiento - Periodismo Público](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTVEa0NaNUhoR0ZZMWkzWEdyemF5Q0hsdXM3bUR5a1RYeUJvQlBxLWxmTWRuMGo5U2RYUXhzS2QyOUYzcHFLM2trSW0yRVlRVnU0bkZQbHhJelpiZ0Nac2hHSmItdG83clJyaFhMMlc2N3FxRVg1cXVRRzliOXktaHRaaU8yZw?oc=5)
 

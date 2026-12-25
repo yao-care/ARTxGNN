@@ -1,7 +1,967 @@
 {
-  "generated": "2026-12-24T21:57:30.940620+00:00",
-  "count": 1202,
+  "generated": "2026-12-25T02:24:31.885246+00:00",
+  "count": 1215,
   "news": [
+    {
+      "id": "896deb3874ad",
+      "title": "Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.",
+      "published": "2026-12-25T01:14:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "urticaria por frío",
+          "related_drugs": [
+            {
+              "slug": "clofedanol",
+              "name": "Clofedanol",
+              "url": "/drugs/clofedanol/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1506c338c34d",
+      "title": "Dormir a diferentes horas cada día podría estar relacionado con ansiedad y depresión",
+      "published": "2026-12-24T19:30:01+00:00",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFJidE82SU42aHJuNTJ1TW9ncTZtMTNrVDR1SGN5NFJwWVZMLUhQamlDbG8wSmFzMm0xNEV1SU05d1hRb1hJOXh1NTAxMGJ3d2l1dEFXZER4ay00TElBczluYm9PdGRLUEpRLVY4amdKMUprQzV1Sm92d0hVYzRlWHBxVElXVnpBWmVzR0VsZjhXaVI1OHRnQVFmUWlkcTFYR1lSZVVQYTd6cTV4bENuU2dCcERFRU1xWFFlbmhIN3Z2QnMzbnRSZHMwZ0lLN2J1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4faa8e62a57e",
+      "title": "Nochebuena en vilo en La Habana: ansiedad y confusión por rumores de un ataque de EE.UU. contra el régimen...",
+      "published": "2026-12-24T17:19:04+00:00",
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRVdwamE1a1VMelh5SlBmaG5BNGJnMlNXQml4RW1oUWR4QlBKdE8zTEhSR0RlTGtXclVQUV9Cc2pzNFFDUUxDNTBoS0VzSUlzUnUxVmNTYlBKdklwWmhrWTJZS3dvT1dNY0tia3duQnlXLW91X3h6dGJDMEpYWUtQZUxDNGh2OFc4YjdLQ2tCWHRfb21YUXIxLUdWQTNpVFRpSEFJekVuMHdDZmZuOWo2VGZWUnRlcldvdzVXOTBsa9IBvwFBVV95cUxNRVdwamE1a1VMelh5SlBmaG5BNGJnMlNXQml4RW1oUWR4QlBKdE8zTEhSR0RlTGtXclVQUV9Cc2pzNFFDUUxDNTBoS0VzSUlzUnUxVmNTYlBKdklwWmhrWTJZS3dvT1dNY0tia3duQnlXLW91X3h6dGJDMEpYWUtQZUxDNGh2OFc4YjdLQ2tCWHRfb21YUXIxLUdWQTNpVFRpSEFJekVuMHdDZmZuOWo2VGZWUnRlcldvdzVXOTBsaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "545cdde26b67",
+      "title": "La depresión y la ansiedad tras la COVID-19 se relaciona con un mayor volumen de materia blanca en el cerebro",
+      "published": "2026-12-24T17:00:02+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDVmejFvVllJbEtfc0NaVERLNWJlWlctTjU4UnJHeW01Tkdnc1Ayajk2N2ltdXRtVEVldzhlUkc1VnBrRWc0N2YwODM0dVFOUUVkQ3J3eVU3VUhhLUM1VTJIcEwwOU1GTDZRLV9UcGZlR3RUNVQweHdlNzNlZHFXX2NiZjhfVHBkWUMxX19Lc3JfckpWcDVQZlpHU09oOGxBUkxNVGdSVi1pUGdLaHpfazRxaHl5clJWTnpDUlVzY3BtTWxuWFh4Z0FUc2IzWUxnLW1lWEJtWXAzZ1R3aXNlWDRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "076dd129dcaa",
+      "title": "Emma Stone cuenta cómo enfrentó la ansiedad y ataques de pánico que tiene desde niña - Soy Carmín",
+      "published": "2026-12-24T16:57:00+00:00",
+      "sources": [
+        {
+          "name": "Soy Carmín",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWpud01lTmRLTzN2SUtEMXE1b1J3XzBXVzlmLXFWeXk0aWNQSWIzUldWaEJHdDl6d3k0SjZjMFFGZXBCaWc3TTNMOERSc3dub0VCQXFTOUJsdG14Ync5OUlSbUVDUGpUaVhVMTJEN1M1R2FHaFNTb2stRUlLYkZUb00zZjVxLVN5aUw0eGpKZGN4OGVBTGxGVkFqZVVFaWZnbTZ6ZDQwWnRPRUFkNGlEdlU1OTVyWHNuV3JOSjJnbUJGY3BfUm50OG5zUDQxZTY5Tmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a4bd5ac41a9",
+      "title": "¿Cómo manejar el estrés y la ansiedad en Navidad y fin de año?",
+      "published": "2026-12-24T16:03:00+00:00",
+      "sources": [
+        {
+          "name": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1FRdmpNV2I3X0lZb19qaDJiTUoyODUwVmNNY2VUbS10RVNDUW9zSTZyU1BzV3BrNHNiWnM0OUJrZi1nOXVzWDVWUVBCZ1doNGgya2ROMy1IVGdOWFVXakV3ZUR1blpHbzNxREZwYlJoQWZDcnV2VTdsZjRVWUcxWnF6WjB6RU8xQlk3TjZNLWM5a01LWjFmRi1pQnBmb0tacVlNOGJ2U0doNjY1WWxOUGhHNXdtNE1GYnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d4dac5a8a4b",
+      "title": "Navidad y Año Nuevo: por qué las fiestas pueden generar angustia y ansiedad en lugar de felicidad y cómo afrontarlas - Net tv | Aire Fresco",
+      "published": "2026-12-24T15:15:00+00:00",
+      "sources": [
+        {
+          "name": "Net tv | Aire Fresco",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMklqRnFYRFBldFpqbkVoZl9GdWFNd044R085LV9wUVFGeGFjNlJNbmU2LUZHTXAyb2pUMjR4cFdDWFZXZS16OGVQSzJ1RTMwb3UtUjd5SXNJWC1CVjdqbFpkVjlKLUlKTGdzd3pOYXphM3g2Qm9rWGtBRFgtQTdJSVkyU1RhMlgtZkhzMXB5VUZIRGhnTEV6VC1TYmFlUTV6UjZsU0E4akR0SVNvTE5IRlpLOGc4ZDlDMEZQR3RjMHRocGI5RGtEU0NfX1MzYnl6WThfWnpCZ09DdDBuYmt4ZENudURHUnRuQ29GTFNzNC1ka0ZQSjROTlJjbnpWX0VWODBBQUZNR2hRUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "395e640bf55d",
+      "title": "Susana Megan se somete a un tratamiento para solucionar su melasma y enseña su cara con brotes de acné",
+      "published": "2026-12-24T14:35:38+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e672c90f510",
+      "title": "Calor, ansiedad y consumos: las otras tensiones que atraviesan el fin de año en el NEA - NEA HOY",
+      "published": "2026-12-24T14:14:21+00:00",
+      "sources": [
+        {
+          "name": "NEA HOY",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa256bFpodzlaZzZXdThCR3JfdnhiUDJ4aGsydVFtT2RTMW9ObjZiY0RKS1Q1RE5tYUxSVDFtZVFoRU5fcDNsYWJNTmxxM2d1c0JrUk1JTXFDc0NpSGdfOGtYM29Ob29tbUk4Nm12VHZtdE5qeldnb1JsZVl3OXJpeko3UTJGQXd4cjVuN3BwWjR3T1ZNenFZYTkxNi1qb01HU3d6WkxvVGVIRFZZdFAtbWIyYnNDdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7f1f4517f54",
+      "title": "Ansiedad, duelos y conflictos familiares: cómo cuidar la salud emocional durante las fiestas",
+      "published": "2026-12-24T14:00:08+00:00",
+      "sources": [
+        {
+          "name": "ADNSUR",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHFJc21fSmVQdUlSVmpQZ1JtUE12My1WM2pvdUxLSDZQcHJfaUdRcXF1Rkllek1neVhBYTFndEtnbG9FQlEzQm1YTGNwVXN2V3hzMVZFTlFsREdQQUdYNW1LcnMzR2JxUnAwZmFpMm5jU29KbGhpcjFGeFFsblk0QlQxVzRlTjdvSjF5RThGQ3VwU0FJdzhIV2JjREVlU3ZhRDZrS243NTQ5TTVRYmh3RlJOTVdBOGx6UnhOTlBVYV9TTUI0dGdQdDYwM0daZWRvam03akphSGpEbVp6SDB2Snk4cEdwaFdVY0laUEhMckZhUHR5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02d739dda2e3",
+      "title": "Ansiedad en Navidad: cómo afrontar el miedo a una crisis - Impacto Castex",
+      "published": "2026-12-24T13:45:03+00:00",
+      "sources": [
+        {
+          "name": "Impacto Castex",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdW8xaFk3dUszZHNqYzhtVVZacG5WQ1hJZVdDbjgwYlAxMWJraXlhTkJxdDJkdlBaN0JqOTBSZUU5WWxESUVKOWtJSGNkZHQxZ1N3dVVoS3BDR1NVRzlHUFNXQUxuTjZTOXJQNlhCcVBQTlhCNDhUemJYWUNFd3VyWDlWM2lLM3k5SFZzeTJlTE1oNWJGWnBpSHJ1WFpFZEtxODNIUHdQbHpodw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6b8a8402e78",
+      "title": "Por qué intentar que los hijos sean felices todo el tiempo puede volverlos más vulnerables a la ansiedad y la frustración en la adultez",
+      "published": "2026-12-24T13:17:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMmpDNUxIWTBRV25DUVREczI4WXZseWIzRkc5alBvQ29FLW5hckVIelFJaGZHM0hqSFlFU1Nwd3h0N0x3QUdnSHBRT003RW5PMVBnZXRxemoxMjJEWE9WUVl0WTAyWEVkaF9uVzQ5VDhjUGREcXBVazc4MGVsTmVUVmFBZ3FaTUFCS0xxdWNwaGR5NmhXQUpVZjg2dUhKZmlfY1ZpeVNYT1prbDJVVE81OWUzQ1VCS1hCbDZ0NW4tYXJWLTF1bUl3M1lvTEM4MEVrWWIwblZ1bmM5ZjZ3RVJmdllmbFJjMWhoX256TXRhTDMyR1VjYmFtaXB4dUhmb0swcFpGVjBuUjnSAaMCQVVfeXFMT0Z1NkVLVm9zYl9Kb2VyZ3RzNS1EV0tUc2FvX2xZZ1d6QWZlcXlEMnIyb0NZMXU4QWlPUlJ5UUZhZkYwRmJRN0d4c05IUTVsNmtfYkpoN0ZUSmhQRFktNENHdXBmRS1HdFBnMFpJbFRWRXdROUJWNnRzU0xjTzh5M1lVSzBEZmFDZHRFcXcwc0FsN0VUYmhVTzN1X21UZlZNNjQwR2Z4LUdxR2tTYXBraEc5cEU1MGg4ZjZCYjY2MXlINnk5YmI0ZXBUTlNrbDItQi1UbGNfelZsV1NDYzVrNmlyRWQtaGdGVkxUcTd6WE03dzBGUGpvd0FtMWtOaUtsWUNNbkFDRmFQUl9vbHZxUWhjeDE0OWNTM0lQZXlGWDVab3Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec565da259af",
+      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
+      "published": "2026-12-24T13:02:39+00:00",
+      "sources": [
+        {
+          "name": "El Periódico",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6864f38b4be4",
+      "title": "Almirall vende Azelex, una crema para el acné, por 30 millones de dólares - MarketScreener España",
+      "published": "2026-12-24T06:22:41+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5"
+        },
+        {
+          "name": "Bolsamania",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5"
+        },
+        {
+          "name": "Bolsamania",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblJRWi1pS2JKNGZLbDN2c1FZVFM5emw3TjRZaWstQnJob3IyRlV5ak9PMDdVSC0tV1BrUHBnbGtIMXJhRXdUaTJCVmN3aDI2TTdvZ2VxbmxicjJ6elh3ODU1b3E0bkVEOWdfdXRfMmVYcFB1Wktpa1pvTDkxREM2TnNqejQzMVVhbW5QbndEVVVFYmd5YzJqeXNjOFM2Qk01VU1URFpqejZoQ0RJVnA3R3VHamNqVmpUVnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c134eafb2d3",
+      "title": "Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos",
+      "published": "2026-12-24T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dd917b92f0e",
+      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
+      "published": "2026-12-23T13:25:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3b9fd877a30",
+      "title": "Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico",
+      "published": "2026-12-23T13:22:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "732b14e14804",
+      "title": "Sabor a chicle y algodón de azúcar: preocupa la nueva cara de la adicción a la nicotina - Montevideo Portal",
+      "published": "2026-12-23T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Montevideo Portal",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXhFSkIza2FwZ2t4dXM5LVp1MFB6bW1sR1pUMml3RGxqUmVvUk1Rcl9CaHFjVXdmZWh0QVd3TW9JLXVJTXlud3E5eVlUUWNxLU9tTlRRUXJYdGhhVnRhQkstSXdVZ3B4NXhFVERvWlVBT3YyRGl2N1ZTbDh5di1FcmRQY2c5alBIZ294WFUteVZRTnBSLTlNSFhpU1luSnFJY21ldmdaSGFQVTYyVGE1dTVwclRBUFdPVXoySGVPUnNHSmhRY25OdDUxSmtqYkR4WXZSWTZnUdIB-wFBVV95cUxPQ3g4amRtbVhybmRLTDc5XzdyLW1wWWdBcXQwU1U1NTFRTHRBbVRvejNVUktOWFdzUFlHWi0tcFFfU3J2dEQ2cU9IQjNIZDk3S3FyTmpxbDZmWWdRalhQVnZmS1BVQ2VaQW9VVnk5Y2ZnN1ZJWWdzSjRFVFQzUUlyb1F5VHA5X0MteE1CQ3FaaVdRTmc5a19Ed2VwdmJ1ZGcydGRjN0VDQWxOVHloUzFNSEExT2RqNVc1dnAyNFdxQkZLZ2NpckY0VDYxZ21JbnkwY2FFV1JyVnZjb01xX2pHWEVBNThKckJMcHJtckNoVFF2QlZKYi1Zd3NvMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "adicción a la nicotina",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aec93e6f7cda",
+      "title": "La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.",
+      "published": "2026-12-23T08:10:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "agrandamiento de la próstata",
+          "related_drugs": [
+            {
+              "slug": "bencidamina",
+              "name": "Bencidamina",
+              "url": "/drugs/bencidamina/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "822a534c53fa",
+      "title": "Una investigación española identifica una nueva vía para reducir la gravedad de la anafilaxia - Somos Pacientes",
+      "published": "2026-12-23T07:15:41+00:00",
+      "sources": [
+        {
+          "name": "Somos Pacientes",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3lkazlwQ2JqLU9UT2JZZENoeUVsbWtUckRzQXlRb2tjSlE5cEQ2TTFWTGNmWlV0X0RSUEJ5ZkwzclNDUEJBdTJwNi10TVVqYzh2TTY1U3pQdU9LbmYyTElxXy0wX1YyWVFOVGdqcU9UVlRoaUc5TU5mSDZDQmZfSEY1Y0JpQ3p4My02Vi1GOU5Edk5CZHFQUksxOGIwcnFMb2lMUU1qTUdCUXQ2OTNrLU5ycDdBQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "056cb16c2cd1",
+      "title": "¡Adiós calvicie! Presentan el peine inteligente que hace crecer el cabello mucho mejor y más rápido que el mi - La Lista",
+      "published": "2026-12-23T00:43:41+00:00",
+      "sources": [
+        {
+          "name": "La Lista",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNSUXBXS2ZuZ0pOQVl5cWZXMDY3ODJvc0NSSnBMRTA5Sl9JeXdUUmhra3BDam9VOHFOeE45NElEOGxHRXd5Q1Noemt3SmlKTEVDU05sZ0dKTnpRX0hfNk5XZ3NpcWxObEtZcXFXaHJZQXZQYWVfSFFieGROVmd4Zy1lZXVsWTRlNXBPN241ODNZV09Ja2ozWmc4TUdIcjI5OUZvRnJLR19wX193cjFVeEJPN3JId2NZWk5HTkhsQWV5TGhJNXo5WWdtNHJQLWdEWE0zNFJNZkNIVnc4b3hxUdIB8AFBVV95cUxQLU9ySV93Ym0zLWpzcmZZLUpaTzNzTTVRY3N6d29CSUZmdXE1R3N3eEQzY0pCV3lrX0N2UUZ4YldYZ0FjTEtJOF9DX1l2SU11MUtpeFVWWmZpSF93UU9NaWdnckhjS21FdTkxZ1ozcE1OQmNQN3hpbU83aVptX0t3QkNnc2cwYUVPeE5aS1JXZzhpVUgzUFpRcmhwd3RsTTRnTjNyMm1rWGF1LXB4WUZqWXRsRHJITUhzSjJCdm1rOG5QZUNna28tZWNieUxJR1p6U2MzeTQ3YXE1dDU1c2JJODZPcU0tTTI2RE55aWZqN2I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "calvicie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1199bc36b8ae",
+      "title": "AEPNAA busca que más comunidades aprueben medidas escolares frente a la anafilaxia en 2027",
+      "published": "2026-12-22T12:24:53+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17d25ef58efe",
+      "title": "AEPNAA se marca como objetivo para 2027 que más CCAA avancen hacia escuelas seguras frente a la anafilaxia",
+      "published": "2026-12-22T12:21:49+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOckxZMDZpa2lqUXlMNHNDUXNRNlpiZ0xrb3pwaklpTk9ueTRKaDJYcGk1WElneTBlQWVDX0ZWVHBkRWRlRmoxT3lHR0JzVDdLQmJjM1FMVUphTVZaVkliSjlBMnRWUFVWTkdLMmNkWmRrSGtzZGFuS0NtR012ZVl6QmRzNkNsc0tiaXFaOXFfQ3l5bjdpeGFGaGJkbVNQZlBlR2RLOFhRVEJNcFYtSkZUaWl0aEZSUm5tZGJJYVUxTlZNS0pRbmdwa1Y2NTFiYmxVZG5CUTAwUl90eEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "147ebe1ad82a",
+      "title": "Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario",
+      "published": "2026-12-22T06:55:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Veterinario",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c9d83e301f",
+      "title": "Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»",
+      "published": "2026-12-21T16:30:02+00:00",
+      "sources": [
+        {
+          "name": "Telva",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4555c6468cf6",
+      "title": "Un paciente será indemnizado: el SAS reconoce fallos tras una intervención en el menisco que provocó una artritis por infección",
+      "published": "2026-12-21T10:29:59+00:00",
+      "sources": [
+        {
+          "name": "lavozdelsur.es",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1ZDS0FlbjBRRlFXdTBkd0dlZTljTGxBSUVpcXhPMUhOcVd6X01UNnJDMGRiWmpXWFRxTFEtMm94dHJrQmc0ajJBcFhxVEE3Y01xU09ESll3NC1lUFNCSU1RSTdMYW5vVWp4dWpIX0xuMjBTbV9yRFdnTFRSLUZWenRMa0NiSTRNamp0cHhUei02N2RjQnhaUGVxWFpNajAwWHd5OHVSankxbjdhdmJEUTFBU18zSnFZeE9sczRDcG5uYlpaUzZ5a1NTQ3RDdFY4OUIxb1hzSUpBR2lWWXpPSm9vc2pjV3pod2t3Qk14SDVXRTJoQ3VuVmV5MnBVRXhtckR6RDNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "41f368ee49f9",
+      "title": "El tabaco y la postmenopausia elevan el riesgo de sufrir un aneurisma cerebral - El Norte de Castilla",
+      "published": "2026-12-21T06:17:37+00:00",
+      "sources": [
+        {
+          "name": "El Norte de Castilla",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e06672f8374",
+      "title": "El Clínico de Valladolid lidera un estudio sobre 'stents' que ha revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla",
+      "published": "2026-12-21T05:46:53+00:00",
+      "sources": [
+        {
+          "name": "El Norte de Castilla",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c2cde588d0a",
+      "title": "Hito en el NOA: médicos de Jujuy concretaron una cirugía exitosa por aneurisma cerebral - Somos Jujuy",
+      "published": "2026-12-19T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "Somos Jujuy",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpYSlZpQ3M5MlZGaE1lWjhpVUJSdXpEbEpocDhPaFpNZGJBLVF4aFlXbGpuLURfal94RUJKMTlHeDVzTVhGNS1Mb3hUZVZGMm8xQjRfS3hTOE9LcW1uZkJTYlhLeHJDQ0UwNEkwalZUYzBTbGZuaGhYSkVhVGVuaHVYQzZZRHFZOHhkdG9Bc1dDS3lBUmdGUWR0emlXWWt3cW9lOU1aQU1iWnc5THAtZVQxWlJLWm0y0gG-AUFVX3lxTE1mUEoyTUFrMHFfNHJDSlJfVWdpNGtQdnlvWlRPeWF6THRRSTRMY3AyM1E4ODNZQXVQTEVNMVg1LVNXZ01BWTFDcWE5RTM5QVA0dE5TTm1ZOFBFTmNlejg3WEgzVzBQWFhIdXRfSkRNOWpqUTJiQ2o1dHlMQ09ZVk5FMEFTWm9VTHduRWg4dG1RWkI5Rk5lY1dKOU5vWjBYeGZVWUtFLWZnT3YwQnRyX2pCYVpjRHRHZEFfLWlrOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b508cacbe665",
+      "title": "Jujuy realizó por primera vez en el NOA una compleja cirugía invasiva por aneurisma cerebral - Página Central Jujuy",
+      "published": "2026-12-18T22:14:53+00:00",
+      "sources": [
+        {
+          "name": "Página Central Jujuy",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0VjOGc3R19Bdzl5MXdvUFo1R0JLYjhVU3A0dXI5aGxWTmVqQm5zSWZYX0NhTHplX1VNalZpUEs1ck5LazY3R2s3SnBsYkxnd3Q3RHpXeUtPWmJqekszMGY2eV9oOG1rRThjQ2tnNTNzT2tzQVdsTzZWSXJkMGpDWTJxN1preUp2NHZ0MllvRjk3ek1UZ0E1UkxabVBBVFVVcDVIekp1TEVNNTBXeUowRmVfN3ZXMVR0Nm05S0JFYlVuVlVOVkM4MnJ3ZzTSAdIBQVVfeXFMTzNSMXhUU0VSdTNZMjFWYWlkRi01NzhJTC1NWkJpVHdfRmVnWFU3dGVmOXhUaFBCSWt6U0JyV3FhQlNLRlZ5WXJLa3RJZ3F5dm9NYTlFTXFWTnJCRmtDNnFVTlMxb2xkQ1hjX3dVRW5JYjZrQk9KT1lFbDBabHJlWnBWbTdOdVFJZVdYYkdEdUdOMkxNaHpkZ29kRmtDd1NBSnhCUDBycDFocTVXS3NDZ3pocE1nU3BVQTY0dnk0c0pPQkVMSWk5OV9NU1NJYWF5SjVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7c3190cee2c",
+      "title": "Por primera vez en el NOA, en Jujuy se realizó una intervención por aneurisma cerebral - Todo Jujuy",
+      "published": "2026-12-18T22:03:19+00:00",
+      "sources": [
+        {
+          "name": "Todo Jujuy",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVNBd0pnZ2RjMWQ0MFNiNHUwb2ppU05DbnRRb2cwcHNpNW9hOWRWU1hNeXdmSGFldXB1N2NGT0FPeVZKRDVRSEQ1MVYwWEtMVXhXSk1ySE5WRGU4MlZCaTBCenlzS3pqX1BBcTB5Wm9lMml5b254TTU5T1VTWnotaW1sbXd0T3lyS2dnSEMzNEg0WFFONWNpWkxnU3pwWk4xQ0NISzhLQVJwc09XcS1jcVowVWVVZ9IBuwFBVV95cUxOY29yTDlhM3VybzB5X3Y1SzFQX2g3dEtsTUxrdU13Zl9rQWMtUy1pM09pVXVMQmU1eVRfNnBSbXVTOFhlSkV2VFB2VVBUbGwyVnQ1NFhhTUxxbnlKU20xamhDVHdOX2JOV19SUmNRdUtTV2xQYVJGN1JQVjR6S2RLUEhMeFhLQUJmUHVaTHBIMWFoTFVzUzBmTnVKMUNnZFVKREdDUnBJQ01BaVc4eWhVYU9pWkJfNmhYcjdF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d74b0c971cbd",
+      "title": "Avance en la salud pública: médicos del Hospital Pablo Soria operaron un aneurisma cerebral sin abrir el cráneo - La Voz de Jujuy",
+      "published": "2026-12-18T15:01:40+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Jujuy",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLTl2TkhnOTVIUzg0OTY3VDJpODhvRGlGQ1hjMVBFcVFjQW5TUFdQempNZDNPMUVoMzZUSFFVWWMxZ2R6MHZGLXFGZmJkZUFxSnpJTEs5bVoyY05RNlpqZWQ1a3ZsQVBoODYyZW5xbVNRdjBucE4xeFZjZHNHWFR6emZianlqdUtjVUVsYk9USHhlWVN4bG80Z2tXTjlfN0hSOVdHbnhVcEhvRm96OFA3TkN1S1lYT2o0WVQxRlBzSG9Ud1d0QzFwSmV0NHptMDdYQWdjaG5FZGVvbVRmNUx4NjFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "cffdb3955173",
       "title": "El QKUK anuncia que impidió la administración de un medicamento sospechoso en Oncología",
@@ -29,25 +989,6 @@
               "url": "/drugs/clobetasol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ec565da259af",
-      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
-      "published": "2026-12-24T13:02:39+00:00",
-      "sources": [
-        {
-          "name": "El Periódico",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
         }
       ]
     },
@@ -416,36 +1357,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aec93e6f7cda",
-      "title": "La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.",
-      "published": "2026-12-23T08:10:57+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "benign prostatic hyperplasia",
-          "keyword": "agrandamiento de la próstata",
-          "related_drugs": [
-            {
-              "slug": "bencidamina",
-              "name": "Bencidamina",
-              "url": "/drugs/bencidamina/"
-            },
-            {
-              "slug": "isoxsuprina",
-              "name": "Isoxsuprina",
-              "url": "/drugs/isoxsuprina/"
             }
           ]
         }
@@ -1158,56 +2069,6 @@
       ]
     },
     {
-      "id": "4d4dac5a8a4b",
-      "title": "Navidad y Año Nuevo: por qué las fiestas pueden generar angustia y ansiedad en lugar de felicidad y cómo afrontarlas - Net tv | Aire Fresco",
-      "published": "2026-12-24T15:15:00+00:00",
-      "sources": [
-        {
-          "name": "Net tv | Aire Fresco",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMklqRnFYRFBldFpqbkVoZl9GdWFNd044R085LV9wUVFGeGFjNlJNbmU2LUZHTXAyb2pUMjR4cFdDWFZXZS16OGVQSzJ1RTMwb3UtUjd5SXNJWC1CVjdqbFpkVjlKLUlKTGdzd3pOYXphM3g2Qm9rWGtBRFgtQTdJSVkyU1RhMlgtZkhzMXB5VUZIRGhnTEV6VC1TYmFlUTV6UjZsU0E4akR0SVNvTE5IRlpLOGc4ZDlDMEZQR3RjMHRocGI5RGtEU0NfX1MzYnl6WThfWnpCZ09DdDBuYmt4ZENudURHUnRuQ29GTFNzNC1ka0ZQSjROTlJjbnpWX0VWODBBQUZNR2hRUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6e672c90f510",
-      "title": "Calor, ansiedad y consumos: las otras tensiones que atraviesan el fin de año en el NEA - NEA HOY",
-      "published": "2026-12-24T14:14:21+00:00",
-      "sources": [
-        {
-          "name": "NEA HOY",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa256bFpodzlaZzZXdThCR3JfdnhiUDJ4aGsydVFtT2RTMW9ObjZiY0RKS1Q1RE5tYUxSVDFtZVFoRU5fcDNsYWJNTmxxM2d1c0JrUk1JTXFDc0NpSGdfOGtYM29Ob29tbUk4Nm12VHZtdE5qeldnb1JsZVl3OXJpeko3UTJGQXd4cjVuN3BwWjR3T1ZNenFZYTkxNi1qb01HU3d6WkxvVGVIRFZZdFAtbWIyYnNDdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "922ae271c7cc",
       "title": "Herramienta digital para identificar migraña",
       "published": "2026-12-24T14:13:22+00:00",
@@ -1348,31 +2209,6 @@
       ]
     },
     {
-      "id": "02d739dda2e3",
-      "title": "Ansiedad en Navidad: cómo afrontar el miedo a una crisis - Impacto Castex",
-      "published": "2026-12-24T13:45:03+00:00",
-      "sources": [
-        {
-          "name": "Impacto Castex",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdW8xaFk3dUszZHNqYzhtVVZacG5WQ1hJZVdDbjgwYlAxMWJraXlhTkJxdDJkdlBaN0JqOTBSZUU5WWxESUVKOWtJSGNkZHQxZ1N3dVVoS3BDR1NVRzlHUFNXQUxuTjZTOXJQNlhCcVBQTlhCNDhUemJYWUNFd3VyWDlWM2lLM3k5SFZzeTJlTE1oNWJGWnBpSHJ1WFpFZEtxODNIUHdQbHpodw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8b6f3bde8ed9",
       "title": "🔴 Murió un histórico arquero de la Premier League tras una dura batalla contra el cáncer - La 100",
       "published": "2026-12-24T13:42:31+00:00",
@@ -1397,31 +2233,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b6b8a8402e78",
-      "title": "Por qué intentar que los hijos sean felices todo el tiempo puede volverlos más vulnerables a la ansiedad y la frustración en la adultez",
-      "published": "2026-12-24T13:17:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMmpDNUxIWTBRV25DUVREczI4WXZseWIzRkc5alBvQ29FLW5hckVIelFJaGZHM0hqSFlFU1Nwd3h0N0x3QUdnSHBRT003RW5PMVBnZXRxemoxMjJEWE9WUVl0WTAyWEVkaF9uVzQ5VDhjUGREcXBVazc4MGVsTmVUVmFBZ3FaTUFCS0xxdWNwaGR5NmhXQUpVZjg2dUhKZmlfY1ZpeVNYT1prbDJVVE81OWUzQ1VCS1hCbDZ0NW4tYXJWLTF1bUl3M1lvTEM4MEVrWWIwblZ1bmM5ZjZ3RVJmdllmbFJjMWhoX256TXRhTDMyR1VjYmFtaXB4dUhmb0swcFpGVjBuUjnSAaMCQVVfeXFMT0Z1NkVLVm9zYl9Kb2VyZ3RzNS1EV0tUc2FvX2xZZ1d6QWZlcXlEMnIyb0NZMXU4QWlPUlJ5UUZhZkYwRmJRN0d4c05IUTVsNmtfYkpoN0ZUSmhQRFktNENHdXBmRS1HdFBnMFpJbFRWRXdROUJWNnRzU0xjTzh5M1lVSzBEZmFDZHRFcXcwc0FsN0VUYmhVTzN1X21UZlZNNjQwR2Z4LUdxR2tTYXBraEc5cEU1MGg4ZjZCYjY2MXlINnk5YmI0ZXBUTlNrbDItQi1UbGNfelZsV1NDYzVrNmlyRWQtaGdGVkxUcTd6WE03dzBGUGpvd0FtMWtOaUtsWUNNbkFDRmFQUl9vbHZxUWhjeDE0OWNTM0lQZXlGWDVab3Nn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
             }
           ]
         }
@@ -1460,31 +2271,6 @@
         {
           "name": "Yahoo en Español Vida y Estilo",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0Y0dVluMmVvbXFZeVZSdm80SjlZcE5abTY2VkZBZHliS3h3OW9iQ0xYUGlObzRlTDdMd0RIZlhVQW1aSnRhY2wzVmFHOFVaN2dmc3VlR1ltdElEbTNXNU51cmJqQzlHQnc1VVhuczlONGNjTm5vc0RfNmxqOXZaSzZJcFpQZVMwYU45elF1WmFMdUNIWmpJdGdvWDlNZUk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7f1f4517f54",
-      "title": "Ansiedad, duelos y conflictos familiares: cómo cuidar la salud emocional durante las fiestas",
-      "published": "2026-12-24T11:55:09+00:00",
-      "sources": [
-        {
-          "name": "ADNSUR",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHFJc21fSmVQdUlSVmpQZ1JtUE12My1WM2pvdUxLSDZQcHJfaUdRcXF1Rkllek1neVhBYTFndEtnbG9FQlEzQm1YTGNwVXN2V3hzMVZFTlFsREdQQUdYNW1LcnMzR2JxUnAwZmFpMm5jU29KbGhpcjFGeFFsblk0QlQxVzRlTjdvSjF5RThGQ3VwU0FJdzhIV2JjREVlU3ZhRDZrS243NTQ5TTVRYmh3RlJOTVdBOGx6UnhOTlBVYV9TTUI0dGdQdDYwM0daZWRvam03akphSGpEbVp6SDB2Snk4cEdwaFdVY0laUEhMckZhUHR5?oc=5"
         }
       ],
       "keywords": [
@@ -1621,25 +2407,6 @@
               "url": "/drugs/lactulose/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a3b9fd877a30",
-      "title": "Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico",
-      "published": "2026-12-23T13:22:00+00:00",
-      "sources": [
-        {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVd5ODlwM21DZk9JT0VvcE9VQVZPRGpUa3lCNmxwZU9tZFg3My1NamhpRzNiMWdBV19HblV0ZXU4a3ZKYzVLWm9ZeURRZXZ3OEgyMHhXOVBzOW44aDR3Z2FDQjRLd00yWWdaUy1UaDNmbFk0NDdwR2VhZGxZTFBfMVhNd0s1dXc5OWZ4QXc3Y2I5SnI3eno1TlNVT1JJVTIyckY3U21Mb2N5ZElYX2V0WDdibHp1QU1wYk1LbVl6dDFOdmvSAb4BQVVfeXFMUFRlQk1sZ0t5b2prU1RtR2hGUk5zVXMwUXpyTGF3M2RZbTg4bmVWUzZmNkJzTFlVWXVSZlpIYjE2T3ZBUWZBSE5CYTVGSUE1TkE0LWdXYWk3dlVmb05KT2xVdmY2Y2xXMGpuNWEwckthbVozMDlQbzZpNE9PdER1TmRBTVpTbXVGM3A2NE5kaUVwazZ5TWtCdUFTRDFITVV6WW84M1NzWDlFVE5ZSzNGNkxyd0dwQzBsSzZaVjNxZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
         }
       ]
     },
@@ -1848,76 +2615,6 @@
               "slug": "yohimbina",
               "name": "Yohimbina",
               "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "056cb16c2cd1",
-      "title": "¡Adiós calvicie! Presentan el peine inteligente que hace crecer el cabello mucho mejor y más rápido que el mi - La Lista",
-      "published": "2026-12-23T00:43:41+00:00",
-      "sources": [
-        {
-          "name": "La Lista",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNSUXBXS2ZuZ0pOQVl5cWZXMDY3ODJvc0NSSnBMRTA5Sl9JeXdUUmhra3BDam9VOHFOeE45NElEOGxHRXd5Q1Noemt3SmlKTEVDU05sZ0dKTnpRX0hfNk5XZ3NpcWxObEtZcXFXaHJZQXZQYWVfSFFieGROVmd4Zy1lZXVsWTRlNXBPN241ODNZV09Ja2ozWmc4TUdIcjI5OUZvRnJLR19wX193cjFVeEJPN3JId2NZWk5HTkhsQWV5TGhJNXo5WWdtNHJQLWdEWE0zNFJNZkNIVnc4b3hxUdIB8AFBVV95cUxQLU9ySV93Ym0zLWpzcmZZLUpaTzNzTTVRY3N6d29CSUZmdXE1R3N3eEQzY0pCV3lrX0N2UUZ4YldYZ0FjTEtJOF9DX1l2SU11MUtpeFVWWmZpSF93UU9NaWdnckhjS21FdTkxZ1ozcE1OQmNQN3hpbU83aVptX0t3QkNnc2cwYUVPeE5aS1JXZzhpVUgzUFpRcmhwd3RsTTRnTjNyMm1rWGF1LXB4WUZqWXRsRHJITUhzSjJCdm1rOG5QZUNna28tZWNieUxJR1p6U2MzeTQ3YXE1dDU1c2JJODZPcU0tTTI2RE55aWZqN2I?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvicie",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -2184,75 +2881,6 @@
       ]
     },
     {
-      "id": "4555c6468cf6",
-      "title": "Un paciente será indemnizado: el SAS reconoce fallos tras una intervención en el menisco que provocó una artritis por infección",
-      "published": "2026-12-21T10:29:59+00:00",
-      "sources": [
-        {
-          "name": "lavozdelsur.es",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1ZDS0FlbjBRRlFXdTBkd0dlZTljTGxBSUVpcXhPMUhOcVd6X01UNnJDMGRiWmpXWFRxTFEtMm94dHJrQmc0ajJBcFhxVEE3Y01xU09ESll3NC1lUFNCSU1RSTdMYW5vVWp4dWpIX0xuMjBTbV9yRFdnTFRSLUZWenRMa0NiSTRNamp0cHhUei02N2RjQnhaUGVxWFpNajAwWHd5OHVSankxbjdhdmJEUTFBU18zSnFZeE9sczRDcG5uYlpaUzZ5a1NTQ3RDdFY4OUIxb1hzSUpBR2lWWXpPSm9vc2pjV3pod2t3Qk14SDVXRTJoQ3VuVmV5MnBVRXhtckR6RDNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "41f368ee49f9",
-      "title": "El tabaco y la postmenopausia elevan el riesgo de sufrir un aneurisma cerebral - El Norte de Castilla",
-      "published": "2026-12-21T06:17:37+00:00",
-      "sources": [
-        {
-          "name": "El Norte de Castilla",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e06672f8374",
-      "title": "El Clínico de Valladolid lidera un estudio sobre 'stents' que ha revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla",
-      "published": "2026-12-21T05:46:53+00:00",
-      "sources": [
-        {
-          "name": "El Norte de Castilla",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "75c61cdfcb29",
       "title": "Más allá de un catarro: cómo el virus respiratorio sincitial (VRS) descompensa a los mayores de 60 años",
       "published": "2026-12-21T04:40:26+00:00",
@@ -2348,31 +2976,6 @@
       ]
     },
     {
-      "id": "3c2cde588d0a",
-      "title": "Hito en el NOA: médicos de Jujuy concretaron una cirugía exitosa por aneurisma cerebral - Somos Jujuy",
-      "published": "2026-12-19T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "Somos Jujuy",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpYSlZpQ3M5MlZGaE1lWjhpVUJSdXpEbEpocDhPaFpNZGJBLVF4aFlXbGpuLURfal94RUJKMTlHeDVzTVhGNS1Mb3hUZVZGMm8xQjRfS3hTOE9LcW1uZkJTYlhLeHJDQ0UwNEkwalZUYzBTbGZuaGhYSkVhVGVuaHVYQzZZRHFZOHhkdG9Bc1dDS3lBUmdGUWR0emlXWWt3cW9lOU1aQU1iWnc5THAtZVQxWlJLWm0y0gG-AUFVX3lxTE1mUEoyTUFrMHFfNHJDSlJfVWdpNGtQdnlvWlRPeWF6THRRSTRMY3AyM1E4ODNZQXVQTEVNMVg1LVNXZ01BWTFDcWE5RTM5QVA0dE5TTm1ZOFBFTmNlejg3WEgzVzBQWFhIdXRfSkRNOWpqUTJiQ2o1dHlMQ09ZVk5FMEFTWm9VTHduRWg4dG1RWkI5Rk5lY1dKOU5vWjBYeGZVWUtFLWZnT3YwQnRyX2pCYVpjRHRHZEFfLWlrOHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a72883607ed1",
       "title": "\"Amo mi vida\"; Natalia busca recursos para importar medicamento contra un cáncer raro - Su Médico",
       "published": "2026-12-19T20:44:00+00:00",
@@ -2462,81 +3065,6 @@
               "slug": "yohimbina",
               "name": "Yohimbina",
               "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b508cacbe665",
-      "title": "Jujuy realizó por primera vez en el NOA una compleja cirugía invasiva por aneurisma cerebral - Página Central Jujuy",
-      "published": "2026-12-18T22:14:53+00:00",
-      "sources": [
-        {
-          "name": "Página Central Jujuy",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0VjOGc3R19Bdzl5MXdvUFo1R0JLYjhVU3A0dXI5aGxWTmVqQm5zSWZYX0NhTHplX1VNalZpUEs1ck5LazY3R2s3SnBsYkxnd3Q3RHpXeUtPWmJqekszMGY2eV9oOG1rRThjQ2tnNTNzT2tzQVdsTzZWSXJkMGpDWTJxN1preUp2NHZ0MllvRjk3ek1UZ0E1UkxabVBBVFVVcDVIekp1TEVNNTBXeUowRmVfN3ZXMVR0Nm05S0JFYlVuVlVOVkM4MnJ3ZzTSAdIBQVVfeXFMTzNSMXhUU0VSdTNZMjFWYWlkRi01NzhJTC1NWkJpVHdfRmVnWFU3dGVmOXhUaFBCSWt6U0JyV3FhQlNLRlZ5WXJLa3RJZ3F5dm9NYTlFTXFWTnJCRmtDNnFVTlMxb2xkQ1hjX3dVRW5JYjZrQk9KT1lFbDBabHJlWnBWbTdOdVFJZVdYYkdEdUdOMkxNaHpkZ29kRmtDd1NBSnhCUDBycDFocTVXS3NDZ3pocE1nU3BVQTY0dnk0c0pPQkVMSWk5OV9NU1NJYWF5SjVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a7c3190cee2c",
-      "title": "Por primera vez en el NOA, en Jujuy se realizó una intervención por aneurisma cerebral - Todo Jujuy",
-      "published": "2026-12-18T22:03:19+00:00",
-      "sources": [
-        {
-          "name": "Todo Jujuy",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVNBd0pnZ2RjMWQ0MFNiNHUwb2ppU05DbnRRb2cwcHNpNW9hOWRWU1hNeXdmSGFldXB1N2NGT0FPeVZKRDVRSEQ1MVYwWEtMVXhXSk1ySE5WRGU4MlZCaTBCenlzS3pqX1BBcTB5Wm9lMml5b254TTU5T1VTWnotaW1sbXd0T3lyS2dnSEMzNEg0WFFONWNpWkxnU3pwWk4xQ0NISzhLQVJwc09XcS1jcVowVWVVZ9IBuwFBVV95cUxOY29yTDlhM3VybzB5X3Y1SzFQX2g3dEtsTUxrdU13Zl9rQWMtUy1pM09pVXVMQmU1eVRfNnBSbXVTOFhlSkV2VFB2VVBUbGwyVnQ1NFhhTUxxbnlKU20xamhDVHdOX2JOV19SUmNRdUtTV2xQYVJGN1JQVjR6S2RLUEhMeFhLQUJmUHVaTHBIMWFoTFVzUzBmTnVKMUNnZFVKREdDUnBJQ01BaVc4eWhVYU9pWkJfNmhYcjdF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d74b0c971cbd",
-      "title": "Avance en la salud pública: médicos del Hospital Pablo Soria operaron un aneurisma cerebral sin abrir el cráneo - La Voz de Jujuy",
-      "published": "2026-12-18T15:01:40+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Jujuy",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLTl2TkhnOTVIUzg0OTY3VDJpODhvRGlGQ1hjMVBFcVFjQW5TUFdQempNZDNPMUVoMzZUSFFVWWMxZ2R6MHZGLXFGZmJkZUFxSnpJTEs5bVoyY05RNlpqZWQ1a3ZsQVBoODYyZW5xbVNRdjBucE4xeFZjZHNHWFR6emZianlqdUtjVUVsYk9USHhlWVN4bG80Z2tXTjlfN0hSOVdHbnhVcEhvRm96OFA3TkN1S1lYT2o0WVQxRlBzSG9Ud1d0QzFwSmV0NHptMDdYQWdjaG5FZGVvbVRmNUx4NjFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
             }
           ]
         }
@@ -2867,41 +3395,6 @@
               "slug": "rivaroxabán",
               "name": "Rivaroxabán",
               "url": "/drugs/rivaroxabán/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5dd917b92f0e",
-      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
-      "published": "2026-12-23T13:25:28+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -7227,76 +7720,6 @@
       ]
     },
     {
-      "id": "b2c9d83e301f",
-      "title": "Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»",
-      "published": "2026-12-21T16:30:02+00:00",
-      "sources": [
-        {
-          "name": "Telva",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9738f6cc3f9f",
       "title": "El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales - Gaceta Médica",
       "published": "2026-12-21T10:12:26+00:00",
@@ -8134,41 +8557,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "147ebe1ad82a",
-      "title": "Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario",
-      "published": "2026-12-22T06:55:00+00:00",
-      "sources": [
-        {
-          "name": "Diario Veterinario",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

@@ -59,7 +59,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/agomelatina/": [
@@ -203,8 +203,8 @@
     },
     {
       "url": "/news/nicotine-dependence/",
-      "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 14
+      "title": "Noticias sobre adicción a la nicotina (nicotine dependence)",
+      "count": 15
     }
   ],
   "/drugs/bencidamina/": [
@@ -567,6 +567,18 @@
       "count": 1
     }
   ],
+  "/drugs/clofedanol/": [
+    {
+      "url": "/news/clofedanol/",
+      "title": "Noticias sobre Clofedanol",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
+      "count": 1
+    }
+  ],
   "/drugs/clomipramina/": [
     {
       "url": "/news/clomipramina/",
@@ -663,7 +675,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/clozapina/": [
@@ -692,7 +704,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/desogestrel/",
@@ -806,6 +818,18 @@
     {
       "url": "/news/nephrotic-syndrome/",
       "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/dimenhydrinate/": [
+    {
+      "url": "/news/dimenhydrinate/",
+      "title": "Noticias sobre Dimenhydrinate",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre urticaria por frío (cold urticaria)",
       "count": 1
     }
   ],
@@ -1120,7 +1144,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/ginseng/",
@@ -1285,12 +1309,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 44
+      "count": 48
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 23
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 27
     },
     {
       "url": "/news/headache-disorder/",
@@ -1350,12 +1374,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/ketorolac/": [
@@ -1425,12 +1449,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/lidocaina/": [
@@ -1507,7 +1531,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/mebendazol/",
@@ -1623,7 +1647,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/midodrine/": [
@@ -2043,14 +2067,14 @@
       "count": 50
     },
     {
-      "url": "/news/fibromyalgia/",
-      "title": "Noticias sobre fibromialgia (fibromyalgia)",
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
       "count": 27
     },
     {
-      "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 23
+      "url": "/news/fibromyalgia/",
+      "title": "Noticias sobre fibromialgia (fibromyalgia)",
+      "count": 27
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2091,7 +2115,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre acné (acne)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/rifampicin/",
@@ -2190,12 +2214,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 33
+      "count": 37
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 23
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 27
     },
     {
       "url": "/news/common-cold/",

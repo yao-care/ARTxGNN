@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>33 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>37 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (37)
+
+### [Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
+
+---
 
 ### [El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
 
@@ -49,6 +59,36 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
+
+---
+
+### [Una investigación española identifica una nueva vía para reducir la gravedad de la anafilaxia - Somos Pacientes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3lkazlwQ2JqLU9UT2JZZENoeUVsbWtUckRzQXlRb2tjSlE5cEQ2TTFWTGNmWlV0X0RSUEJ5ZkwzclNDUEJBdTJwNi10TVVqYzh2TTY1U3pQdU9LbmYyTElxXy0wX1YyWVFOVGdqcU9UVlRoaUc5TU5mSDZDQmZfSEY1Y0JpQ3p4My02Vi1GOU5Edk5CZHFQUksxOGIwcnFMb2lMUU1qTUdCUXQ2OTNrLU5ycDdBQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3lkazlwQ2JqLU9UT2JZZENoeUVsbWtUckRzQXlRb2tjSlE5cEQ2TTFWTGNmWlV0X0RSUEJ5ZkwzclNDUEJBdTJwNi10TVVqYzh2TTY1U3pQdU9LbmYyTElxXy0wX1YyWVFOVGdqcU9UVlRoaUc5TU5mSDZDQmZfSEY1Y0JpQ3p4My02Vi1GOU5Edk5CZHFQUksxOGIwcnFMb2lMUU1qTUdCUXQ2OTNrLU5ycDdBQQ?oc=5)
+
+---
+
+### [AEPNAA busca que más comunidades aprueben medidas escolares frente a la anafilaxia en 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5)
+
+---
+
+### [AEPNAA se marca como objetivo para 2027 que más CCAA avancen hacia escuelas seguras frente a la anafilaxia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOckxZMDZpa2lqUXlMNHNDUXNRNlpiZ0xrb3pwaklpTk9ueTRKaDJYcGk1WElneTBlQWVDX0ZWVHBkRWRlRmoxT3lHR0JzVDdLQmJjM1FMVUphTVZaVkliSjlBMnRWUFVWTkdLMmNkWmRrSGtzZGFuS0NtR012ZVl6QmRzNkNsc0tiaXFaOXFfQ3l5bjdpeGFGaGJkbVNQZlBlR2RLOFhRVEJNcFYtSkZUaWl0aEZSUm5tZGJJYVUxTlZNS0pRbmdwa1Y2NTFiYmxVZG5CUTAwUl90eEU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOckxZMDZpa2lqUXlMNHNDUXNRNlpiZ0xrb3pwaklpTk9ueTRKaDJYcGk1WElneTBlQWVDX0ZWVHBkRWRlRmoxT3lHR0JzVDdLQmJjM1FMVUphTVZaVkliSjlBMnRWUFVWTkdLMmNkWmRrSGtzZGFuS0NtR012ZVl6QmRzNkNsc0tiaXFaOXFfQ3l5bjdpeGFGaGJkbVNQZlBlR2RLOFhRVEJNcFYtSkZUaWl0aEZSUm5tZGJJYVUxTlZNS0pRbmdwa1Y2NTFiYmxVZG5CUTAwUl90eEU?oc=5)
 
 ---
 

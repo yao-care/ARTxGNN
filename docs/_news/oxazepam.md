@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxazepam. 1 indicaciones predichas."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Oxazepam
@@ -35,6 +35,56 @@ Esta página combina las indicaciones predichas por IA para Oxazepam con las úl
 
 ## Noticias relacionadas (50)
 
+### [Dormir a diferentes horas cada día podría estar relacionado con ansiedad y depresión](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFJidE82SU42aHJuNTJ1TW9ncTZtMTNrVDR1SGN5NFJwWVZMLUhQamlDbG8wSmFzMm0xNEV1SU05d1hRb1hJOXh1NTAxMGJ3d2l1dEFXZER4ay00TElBczluYm9PdGRLUEpRLVY4amdKMUprQzV1Sm92d0hVYzRlWHBxVElXVnpBWmVzR0VsZjhXaVI1OHRnQVFmUWlkcTFYR1lSZVVQYTd6cTV4bENuU2dCcERFRU1xWFFlbmhIN3Z2QnMzbnRSZHMwZ0lLN2J1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Debate](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFJidE82SU42aHJuNTJ1TW9ncTZtMTNrVDR1SGN5NFJwWVZMLUhQamlDbG8wSmFzMm0xNEV1SU05d1hRb1hJOXh1NTAxMGJ3d2l1dEFXZER4ay00TElBczluYm9PdGRLUEpRLVY4amdKMUprQzV1Sm92d0hVYzRlWHBxVElXVnpBWmVzR0VsZjhXaVI1OHRnQVFmUWlkcTFYR1lSZVVQYTd6cTV4bENuU2dCcERFRU1xWFFlbmhIN3Z2QnMzbnRSZHMwZ0lLN2J1?oc=5)
+
+---
+
+### [Nochebuena en vilo en La Habana: ansiedad y confusión por rumores de un ataque de EE.UU. contra el régimen...](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRVdwamE1a1VMelh5SlBmaG5BNGJnMlNXQml4RW1oUWR4QlBKdE8zTEhSR0RlTGtXclVQUV9Cc2pzNFFDUUxDNTBoS0VzSUlzUnUxVmNTYlBKdklwWmhrWTJZS3dvT1dNY0tia3duQnlXLW91X3h6dGJDMEpYWUtQZUxDNGh2OFc4YjdLQ2tCWHRfb21YUXIxLUdWQTNpVFRpSEFJekVuMHdDZmZuOWo2VGZWUnRlcldvdzVXOTBsa9IBvwFBVV95cUxNRVdwamE1a1VMelh5SlBmaG5BNGJnMlNXQml4RW1oUWR4QlBKdE8zTEhSR0RlTGtXclVQUV9Cc2pzNFFDUUxDNTBoS0VzSUlzUnUxVmNTYlBKdklwWmhrWTJZS3dvT1dNY0tia3duQnlXLW91X3h6dGJDMEpYWUtQZUxDNGh2OFc4YjdLQ2tCWHRfb21YUXIxLUdWQTNpVFRpSEFJekVuMHdDZmZuOWo2VGZWUnRlcldvdzVXOTBsaw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [CiberCuba](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRVdwamE1a1VMelh5SlBmaG5BNGJnMlNXQml4RW1oUWR4QlBKdE8zTEhSR0RlTGtXclVQUV9Cc2pzNFFDUUxDNTBoS0VzSUlzUnUxVmNTYlBKdklwWmhrWTJZS3dvT1dNY0tia3duQnlXLW91X3h6dGJDMEpYWUtQZUxDNGh2OFc4YjdLQ2tCWHRfb21YUXIxLUdWQTNpVFRpSEFJekVuMHdDZmZuOWo2VGZWUnRlcldvdzVXOTBsa9IBvwFBVV95cUxNRVdwamE1a1VMelh5SlBmaG5BNGJnMlNXQml4RW1oUWR4QlBKdE8zTEhSR0RlTGtXclVQUV9Cc2pzNFFDUUxDNTBoS0VzSUlzUnUxVmNTYlBKdklwWmhrWTJZS3dvT1dNY0tia3duQnlXLW91X3h6dGJDMEpYWUtQZUxDNGh2OFc4YjdLQ2tCWHRfb21YUXIxLUdWQTNpVFRpSEFJekVuMHdDZmZuOWo2VGZWUnRlcldvdzVXOTBsaw?oc=5)
+
+---
+
+### [La depresión y la ansiedad tras la COVID-19 se relaciona con un mayor volumen de materia blanca en el cerebro](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDVmejFvVllJbEtfc0NaVERLNWJlWlctTjU4UnJHeW01Tkdnc1Ayajk2N2ltdXRtVEVldzhlUkc1VnBrRWc0N2YwODM0dVFOUUVkQ3J3eVU3VUhhLUM1VTJIcEwwOU1GTDZRLV9UcGZlR3RUNVQweHdlNzNlZHFXX2NiZjhfVHBkWUMxX19Lc3JfckpWcDVQZlpHU09oOGxBUkxNVGdSVi1pUGdLaHpfazRxaHl5clJWTnpDUlVzY3BtTWxuWFh4Z0FUc2IzWUxnLW1lWEJtWXAzZ1R3aXNlWDRB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDVmejFvVllJbEtfc0NaVERLNWJlWlctTjU4UnJHeW01Tkdnc1Ayajk2N2ltdXRtVEVldzhlUkc1VnBrRWc0N2YwODM0dVFOUUVkQ3J3eVU3VUhhLUM1VTJIcEwwOU1GTDZRLV9UcGZlR3RUNVQweHdlNzNlZHFXX2NiZjhfVHBkWUMxX19Lc3JfckpWcDVQZlpHU09oOGxBUkxNVGdSVi1pUGdLaHpfazRxaHl5clJWTnpDUlVzY3BtTWxuWFh4Z0FUc2IzWUxnLW1lWEJtWXAzZ1R3aXNlWDRB?oc=5)
+
+---
+
+### [Emma Stone cuenta cómo enfrentó la ansiedad y ataques de pánico que tiene desde niña - Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWpud01lTmRLTzN2SUtEMXE1b1J3XzBXVzlmLXFWeXk0aWNQSWIzUldWaEJHdDl6d3k0SjZjMFFGZXBCaWc3TTNMOERSc3dub0VCQXFTOUJsdG14Ync5OUlSbUVDUGpUaVhVMTJEN1M1R2FHaFNTb2stRUlLYkZUb00zZjVxLVN5aUw0eGpKZGN4OGVBTGxGVkFqZVVFaWZnbTZ6ZDQwWnRPRUFkNGlEdlU1OTVyWHNuV3JOSjJnbUJGY3BfUm50OG5zUDQxZTY5Tmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWpud01lTmRLTzN2SUtEMXE1b1J3XzBXVzlmLXFWeXk0aWNQSWIzUldWaEJHdDl6d3k0SjZjMFFGZXBCaWc3TTNMOERSc3dub0VCQXFTOUJsdG14Ync5OUlSbUVDUGpUaVhVMTJEN1M1R2FHaFNTb2stRUlLYkZUb00zZjVxLVN5aUw0eGpKZGN4OGVBTGxGVkFqZVVFaWZnbTZ6ZDQwWnRPRUFkNGlEdlU1OTVyWHNuV3JOSjJnbUJGY3BfUm50OG5zUDQxZTY5Tmc?oc=5)
+
+---
+
+### [¿Cómo manejar el estrés y la ansiedad en Navidad y fin de año?](https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1FRdmpNV2I3X0lZb19qaDJiTUoyODUwVmNNY2VUbS10RVNDUW9zSTZyU1BzV3BrNHNiWnM0OUJrZi1nOXVzWDVWUVBCZ1doNGgya2ROMy1IVGdOWFVXakV3ZUR1blpHbzNxREZwYlJoQWZDcnV2VTdsZjRVWUcxWnF6WjB6RU8xQlk3TjZNLWM5a01LWjFmRi1pQnBmb0tacVlNOGJ2U0doNjY1WWxOUGhHNXdtNE1GYnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1FRdmpNV2I3X0lZb19qaDJiTUoyODUwVmNNY2VUbS10RVNDUW9zSTZyU1BzV3BrNHNiWnM0OUJrZi1nOXVzWDVWUVBCZ1doNGgya2ROMy1IVGdOWFVXakV3ZUR1blpHbzNxREZwYlJoQWZDcnV2VTdsZjRVWUcxWnF6WjB6RU8xQlk3TjZNLWM5a01LWjFmRi1pQnBmb0tacVlNOGJ2U0doNjY1WWxOUGhHNXdtNE1GYnc?oc=5)
+
+---
+
 ### [Navidad y Año Nuevo: por qué las fiestas pueden generar angustia y ansiedad en lugar de felicidad y cómo afrontarlas - Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMklqRnFYRFBldFpqbkVoZl9GdWFNd044R085LV9wUVFGeGFjNlJNbmU2LUZHTXAyb2pUMjR4cFdDWFZXZS16OGVQSzJ1RTMwb3UtUjd5SXNJWC1CVjdqbFpkVjlKLUlKTGdzd3pOYXphM3g2Qm9rWGtBRFgtQTdJSVkyU1RhMlgtZkhzMXB5VUZIRGhnTEV6VC1TYmFlUTV6UjZsU0E4akR0SVNvTE5IRlpLOGc4ZDlDMEZQR3RjMHRocGI5RGtEU0NfX1MzYnl6WThfWnpCZ09DdDBuYmt4ZENudURHUnRuQ29GTFNzNC1ka0ZQSjROTlJjbnpWX0VWODBBQUZNR2hRUQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">ansiedad</span>
@@ -52,6 +102,16 @@ Fuente: [Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMiigJBVV95
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [NEA HOY](https://news.google.com/rss/articles/CBMitgFBVV95cUxOa256bFpodzlaZzZXdThCR3JfdnhiUDJ4aGsydVFtT2RTMW9ObjZiY0RKS1Q1RE5tYUxSVDFtZVFoRU5fcDNsYWJNTmxxM2d1c0JrUk1JTXFDc0NpSGdfOGtYM29Ob29tbUk4Nm12VHZtdE5qeldnb1JsZVl3OXJpeko3UTJGQXd4cjVuN3BwWjR3T1ZNenFZYTkxNi1qb01HU3d6WkxvVGVIRFZZdFAtbWIyYnNDdw?oc=5)
+
+---
+
+### [Ansiedad, duelos y conflictos familiares: cómo cuidar la salud emocional durante las fiestas](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHFJc21fSmVQdUlSVmpQZ1JtUE12My1WM2pvdUxLSDZQcHJfaUdRcXF1Rkllek1neVhBYTFndEtnbG9FQlEzQm1YTGNwVXN2V3hzMVZFTlFsREdQQUdYNW1LcnMzR2JxUnAwZmFpMm5jU29KbGhpcjFGeFFsblk0QlQxVzRlTjdvSjF5RThGQ3VwU0FJdzhIV2JjREVlU3ZhRDZrS243NTQ5TTVRYmh3RlJOTVdBOGx6UnhOTlBVYV9TTUI0dGdQdDYwM0daZWRvam03akphSGpEbVp6SDB2Snk4cEdwaFdVY0laUEhMckZhUHR5?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [ADNSUR](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHFJc21fSmVQdUlSVmpQZ1JtUE12My1WM2pvdUxLSDZQcHJfaUdRcXF1Rkllek1neVhBYTFndEtnbG9FQlEzQm1YTGNwVXN2V3hzMVZFTlFsREdQQUdYNW1LcnMzR2JxUnAwZmFpMm5jU29KbGhpcjFGeFFsblk0QlQxVzRlTjdvSjF5RThGQ3VwU0FJdzhIV2JjREVlU3ZhRDZrS243NTQ5TTVRYmh3RlJOTVdBOGx6UnhOTlBVYV9TTUI0dGdQdDYwM0daZWRvam03akphSGpEbVp6SDB2Snk4cEdwaFdVY0laUEhMckZhUHR5?oc=5)
 
 ---
 
@@ -92,16 +152,6 @@ Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVE5xcU
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0Y0dVluMmVvbXFZeVZSdm80SjlZcE5abTY2VkZBZHliS3h3OW9iQ0xYUGlObzRlTDdMd0RIZlhVQW1aSnRhY2wzVmFHOFVaN2dmc3VlR1ltdElEbTNXNU51cmJqQzlHQnc1VVhuczlONGNjTm5vc0RfNmxqOXZaSzZJcFpQZVMwYU45elF1WmFMdUNIWmpJdGdvWDlNZUk?oc=5)
-
----
-
-### [Ansiedad, duelos y conflictos familiares: cómo cuidar la salud emocional durante las fiestas](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHFJc21fSmVQdUlSVmpQZ1JtUE12My1WM2pvdUxLSDZQcHJfaUdRcXF1Rkllek1neVhBYTFndEtnbG9FQlEzQm1YTGNwVXN2V3hzMVZFTlFsREdQQUdYNW1LcnMzR2JxUnAwZmFpMm5jU29KbGhpcjFGeFFsblk0QlQxVzRlTjdvSjF5RThGQ3VwU0FJdzhIV2JjREVlU3ZhRDZrS243NTQ5TTVRYmh3RlJOTVdBOGx6UnhOTlBVYV9TTUI0dGdQdDYwM0daZWRvam03akphSGpEbVp6SDB2Snk4cEdwaFdVY0laUEhMckZhUHR5?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [ADNSUR](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHFJc21fSmVQdUlSVmpQZ1JtUE12My1WM2pvdUxLSDZQcHJfaUdRcXF1Rkllek1neVhBYTFndEtnbG9FQlEzQm1YTGNwVXN2V3hzMVZFTlFsREdQQUdYNW1LcnMzR2JxUnAwZmFpMm5jU29KbGhpcjFGeFFsblk0QlQxVzRlTjdvSjF5RThGQ3VwU0FJdzhIV2JjREVlU3ZhRDZrS243NTQ5TTVRYmh3RlJOTVdBOGx6UnhOTlBVYV9TTUI0dGdQdDYwM0daZWRvam03akphSGpEbVp6SDB2Snk4cEdwaFdVY0laUEhMckZhUHR5?oc=5)
 
 ---
 
@@ -482,56 +532,6 @@ Fuente: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWmhsTkNE
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [Bunko.pet](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYTVsQndieTlZcEh4SWlrUzhtb1NpcElObFFQVWZjRXZ0eWx0LW92TDZ3RmZLd3JOOHVzLUtqOWpwUDJaWmViV0Y4MG5lQUMxc3ZWb0QxVUlhUi02bWwxdnhjNjdtOEhTT3Q1aVY1c3pHT2JRcWJJdlc3WnpydnJzTTBCOVBhdDYydVJvT1J1RG16aWhTQl9kbDhMZ29nZUptSGs0Mnd0ZTdhRGcxV24xUnZqNGFmU0dxX3NVbnMtSERKUHFYN29DUVg0ZHZCa2wwUVdvWg?oc=5)
-
----
-
-### [Sofía Solá, la hija de Maru Botana, habló de sus ataques de ansiedad y reveló por qué no podía usar shorts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2dGbXZCc0ZBV09UVWt6YWdfVVprenFQdkdNOUQtSWkyTHhKRF9VTjRNQVBlM3VsZlJtUEh3UHU3dEJhTUQ2N1hNaWg2ekZZdkVlRW50czN3dEVaZU4tZHc0Y2JtOVQtZE1VRll2RjJKZjVrRDhTdXI4VkpKUVJHMnVFREwzYXVRYkhOVGtILW5VNWhZd2k5X05lRG5hOEFkcDZHcGtWWGZqSm5qc05KVkZadmx4NHo1d3hpNGxSSGV0TzBSaUYyeTNOc1J0QWo2RFU5UzVvS2w3a2xzRHFtclU4RHYwUFlLVkHSAf4BQVVfeXFMUFk3VkVCNVQ4TkRrSF9MWkNfd2tOSF9jOS1RdlpJcUlwWXA5ZWhmaHlXcGhBNmp1U25GUE5ITUMzMUtla2h3bDM1MHkzX0lCdnRkWFNxYjRfY0k5Ukh5LUdIRE5FbkRQQXptbmp5NEJ1V0tTZnlnLWg1c3RKT3Q0OWl5OWtsSmswUkF6NkxQcUVxbFBNLWlNcXVsQnNDNnBWam5TMl9fNGJiTUtwaGt2Y2tyejB6a1F5Q3Y0cXNaSDFYTDNscjNoUGM3RC1lWHI4WlJDVGViXzhHaTU5YWZIY1hEVHplZWVZM3NZLXJ0bUpHcFc2c1ByR1U4a3RCb1E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [eltrecetv](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2dGbXZCc0ZBV09UVWt6YWdfVVprenFQdkdNOUQtSWkyTHhKRF9VTjRNQVBlM3VsZlJtUEh3UHU3dEJhTUQ2N1hNaWg2ekZZdkVlRW50czN3dEVaZU4tZHc0Y2JtOVQtZE1VRll2RjJKZjVrRDhTdXI4VkpKUVJHMnVFREwzYXVRYkhOVGtILW5VNWhZd2k5X05lRG5hOEFkcDZHcGtWWGZqSm5qc05KVkZadmx4NHo1d3hpNGxSSGV0TzBSaUYyeTNOc1J0QWo2RFU5UzVvS2w3a2xzRHFtclU4RHYwUFlLVkHSAf4BQVVfeXFMUFk3VkVCNVQ4TkRrSF9MWkNfd2tOSF9jOS1RdlpJcUlwWXA5ZWhmaHlXcGhBNmp1U25GUE5ITUMzMUtla2h3bDM1MHkzX0lCdnRkWFNxYjRfY0k5Ukh5LUdIRE5FbkRQQXptbmp5NEJ1V0tTZnlnLWg1c3RKT3Q0OWl5OWtsSmswUkF6NkxQcUVxbFBNLWlNcXVsQnNDNnBWam5TMl9fNGJiTUtwaGt2Y2tyejB6a1F5Q3Y0cXNaSDFYTDNscjNoUGM3RC1lWHI4WlJDVGViXzhHaTU5YWZIY1hEVHplZWVZM3NZLXJ0bUpHcFc2c1ByR1U4a3RCb1E?oc=5)
-
----
-
-### [Sofía Solá, la hija de Maru Botana, se sinceró sobre sus complejos físicos y cómo impactaron en su salud mental: "Tuve ansiedad y ataques"](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0UtS2xHYzIxQ1ZESWNrUWlwTnNLdlVBVDNUdmd0Z1l6Y0tzUTZJSV82VExzLVJtRG5NUC1QSzgyaDFaUnZPZDJVX1c5ejJWNVpvaTBhQ2h0aURSSC1MSzFpeU1vRU55RlZWZExoekRMMmJfd1hXXzJWQ3BMLW1ySmJvLXIxRkxWNWUxX0RVYmlVTEcyQXlNTExHNnIyRVdGRkRyLVRvU1phbzZZTzBudUNZNzQwNGVNb2RMS0JMY2xmWUhFT1BqNDJvZlF0bFgzc2xqS0thWdIB3AFBVV95cUxQRXRWTHFMVk5IOWVHSWNnWUpRV1hQYXMtV3dzUC1ITWYxSFZiQUtSWHVsdF82NGJRcWJzSnpiUzk5N2VrOU9DTVN3WkFUSjRMWnFpQnd3N3FlSnlINlpRajVVZWQ0cFRfN1Z0S0xsb2xwcF9kSUVwSDNfU29HYS1tN213eTRkdWJNa3VVaUJ2QmlSS3Jpbk0tRkJGeEFzZXZpenVHeUxjYmY2RXBZbW54T2R6YURHTEVMbGQ5RFhjN21hVE1kMU1OdDF4UEZ6STMxRWdTUkdUYnZYbFBx?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0UtS2xHYzIxQ1ZESWNrUWlwTnNLdlVBVDNUdmd0Z1l6Y0tzUTZJSV82VExzLVJtRG5NUC1QSzgyaDFaUnZPZDJVX1c5ejJWNVpvaTBhQ2h0aURSSC1MSzFpeU1vRU55RlZWZExoekRMMmJfd1hXXzJWQ3BMLW1ySmJvLXIxRkxWNWUxX0RVYmlVTEcyQXlNTExHNnIyRVdGRkRyLVRvU1phbzZZTzBudUNZNzQwNGVNb2RMS0JMY2xmWUhFT1BqNDJvZlF0bFgzc2xqS0thWdIB3AFBVV95cUxQRXRWTHFMVk5IOWVHSWNnWUpRV1hQYXMtV3dzUC1ITWYxSFZiQUtSWHVsdF82NGJRcWJzSnpiUzk5N2VrOU9DTVN3WkFUSjRMWnFpQnd3N3FlSnlINlpRajVVZWQ0cFRfN1Z0S0xsb2xwcF9kSUVwSDNfU29HYS1tN213eTRkdWJNa3VVaUJ2QmlSS3Jpbk0tRkJGeEFzZXZpenVHeUxjYmY2RXBZbW54T2R6YURHTEVMbGQ5RFhjN21hVE1kMU1OdDF4UEZ6STMxRWdTUkdUYnZYbFBx?oc=5)
-
----
-
-### [Los psicólogos coinciden: la presión por ser feliz en Navidad puede generarnos más estrés y ansiedad](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm45YVduWTl0ZmZTLTY5RWZWVk9tS28zb2hPOFpZODJLSlV3NnFhU1hPaWRyWUdUVU9weFFlUU91RjgtckNRT2dXcVBkOXpvcUxZbEpvV2xBYlAtQXo5V3BSQTB2ZUpDcUh1RnpoVTdSQ242V1FueG1nRDdxc25pcFc4UmYwT1lvUDdHS2thcHVmSlZTcHBzSmRwcFZSdnVYckUxM3NJd0RaZWZTOHB2UWNWZ9IBuAFBVV95cUxPQWdZeF9ncVNQZjdoaWp6ZHFVTlkwaXV5NVBQUDNkWTJPcDVQX2tZQl9LTDJvOGd0OFBzUE4zZVB4UHNMQjZ5WHAtajc1VnRvblJ2N0d0UE5fd1FZQ2thYi1YY2FHc0U4am9sUFdCTkM4TWFuQzFkRDNycHk2bDBYYmp6RURYX014aGpNbFlwOERNWWJtdFJCd1loazVqYUVfZ2VVMXRrazhoR3NVOGdENlY0UUJNMGY3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Vitónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm45YVduWTl0ZmZTLTY5RWZWVk9tS28zb2hPOFpZODJLSlV3NnFhU1hPaWRyWUdUVU9weFFlUU91RjgtckNRT2dXcVBkOXpvcUxZbEpvV2xBYlAtQXo5V3BSQTB2ZUpDcUh1RnpoVTdSQ242V1FueG1nRDdxc25pcFc4UmYwT1lvUDdHS2thcHVmSlZTcHBzSmRwcFZSdnVYckUxM3NJd0RaZWZTOHB2UWNWZ9IBuAFBVV95cUxPQWdZeF9ncVNQZjdoaWp6ZHFVTlkwaXV5NVBQUDNkWTJPcDVQX2tZQl9LTDJvOGd0OFBzUE4zZVB4UHNMQjZ5WHAtajc1VnRvblJ2N0d0UE5fd1FZQ2thYi1YY2FHc0U4am9sUFdCTkM4TWFuQzFkRDNycHk2bDBYYmp6RURYX014aGpNbFlwOERNWWJtdFJCd1loazVqYUVfZ2VVMXRrazhoR3NVOGdENlY0UUJNMGY3?oc=5)
-
----
-
-### [Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5)
-
----
-
-### [Terapia somática: conectar la mente y el cuerpo para ayudar a concentrarse y reducir el estrés y la ansiedad - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN0tLZXNnZlJici1YMHNZUGo0UlVMd0RGTnNMWlRlVG9GWnQ0cWxVVTFDWkg5SG95U2NrelF0M2drbDB5WDR4b3BoV01jM29Td1pYbjlaUnowSGZuSzJsWnplWjM1VmU4VHhsc2w1Q2VqRDFqNEhtMzN6dllaYkcxbkYxQUJVSTNQaHBDMXJoZEFGa2lSMnZQRlg0ek5ZNXN5bTBDcXBmOHhiNnNhQUVYeXpQOGlxNWRCM3dIN3hwd0cwaXgtMUhxR3NfN0tSQkNTUktzVzlBRWNfaFpTWk90TWVtWDF2VDFubGtKSnlR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN0tLZXNnZlJici1YMHNZUGo0UlVMd0RGTnNMWlRlVG9GWnQ0cWxVVTFDWkg5SG95U2NrelF0M2drbDB5WDR4b3BoV01jM29Td1pYbjlaUnowSGZuSzJsWnplWjM1VmU4VHhsc2w1Q2VqRDFqNEhtMzN6dllaYkcxbkYxQUJVSTNQaHBDMXJoZEFGa2lSMnZQRlg0ek5ZNXN5bTBDcXBmOHhiNnNhQUVYeXpQOGlxNWRCM3dIN3hwd0cwaXgtMUhxR3NfN0tSQkNTUktzVzlBRWNfaFpTWk90TWVtWDF2VDFubGtKSnlR?oc=5)
 
 ---
 
