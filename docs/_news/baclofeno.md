@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofeno. 2 indicaciones predichas."
 permalink: /news/baclofeno/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Baclofeno
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ocho clínicas privadas de TDAH suman £682 millones en ingresos](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
+
+---
 
 ### [TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
 
@@ -523,16 +533,6 @@ Fuente: [RTVE.es](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdia
 <span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
-
----
-
-### [Médicos comparan peligros de redes sociales en niños con los del tabaquismo - Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tabaquismo</span>
-
-<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
-
-Fuente: [Periódico Zócalo](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLW05RHE5X0NmYnE3LVZoSjhvS0RmMTdrdmhTNHZNRll5c2xISmNIWElHa2pUcDFaOWhIWHFJam1fZDVmNGVPUm0xZThIWWdGZ0otWUpXVzY3N21YZ0hfSU5iMUhIRGFodFhxRVJQd1Z2QmFSelFPS3k1RVVYb21ZSFV6d0x1N0RkeEdBTm5WR3pDN3p1MDlXbms1SmlIaXpvQTVheQ?oc=5)
 
 ---
 

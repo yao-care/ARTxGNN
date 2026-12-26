@@ -1,7 +1,1110 @@
 {
-  "generated": "2026-12-26T02:55:40.472989+00:00",
-  "count": 1286,
+  "generated": "2026-12-26T09:04:38.965003+00:00",
+  "count": 1288,
   "news": [
+    {
+      "id": "917ad22753a4",
+      "title": "Ocho clínicas privadas de TDAH suman £682 millones en ingresos",
+      "published": "2026-12-25T23:46:36+00:00",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca6d775d8594",
+      "title": "TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México",
+      "published": "2026-12-25T21:30:54+00:00",
+      "sources": [
+        {
+          "name": "Fast Company México",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07162a90512f",
+      "title": "Santi Millán revela que sus dos hijos heredaron su TDAH",
+      "published": "2026-12-25T14:46:40+00:00",
+      "sources": [
+        {
+          "name": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77150bd68a04",
+      "title": "Carolina Molina explica qué es el TDAH, cómo identificar sus señales y la importancia de un diagnóstico profesional - CAMBIO Colombia",
+      "published": "2026-12-25T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "CAMBIO Colombia",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORHY3SzJ2Tk1hWk1yWE1CYnZVdFJ1WWJVbGc1VXlxbVRJMDR4SXdhejhSTk8ydVZXa2laNmZaSGVVc3NRTUdRTzJSN3prUmV1TGRRQm9rMzRKbG1fM1B2ODlmbFhYYm56RUJlYWRCUUNnM2JTSnZqV1U3czNod0pMdFZHY2JlQnQycEpZbURZSmFCZmVNc2JZWjdWUFpJUWxyNVF6Ml9COGhCaE5Qck9Wck1yVG1xYjloeGdVeXJvY2l1ZVczWkx5cTM5TXVPbGNOTTZnMkxvazV0TlBuY3JOTEJWUkE0YldHdXBpMWJzd3dYZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b0fa19bed13",
+      "title": "Ignacio Navarro, neuropediatra, sobre el TDAH y la Navidad: \"La decisión de suspender la medicación en vacaciones debe individualizarse con cada paciente”",
+      "published": "2026-12-25T03:45:00+00:00",
+      "sources": [
+        {
+          "name": "Vozpopuli",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0NEZm81QjBFWnV2OGtPVGVjUVB5TWlJTTdqbnIzMjdsTFdNaHdVanZMQkV3YTBLUUJjbDZpd0hWTkR2RFJNTVAxcU94ei1zR2NyZlE2LVRZWTJ5d1BKb09naUpTU3JWWTg4RVhpRWVsWnU0OG4zYl9VMktkRkVBSjREc1NUZFZlb0NDSGloWFBWQ3V1VUhKZF8zMWhCY180MG5HUXZSRk5lLXdzbGVPNG5iQXJJTnNqZHlFUk9nWlZ1NXlCMGE3V2lXcW85NHZJUnBRbFd4UFlidFJveFBMTW80UU96LUdUeHlkM3pRS1RaVlpyOS1mWTA0ZW9PaDV3VmRnSlpWNUg4MmwwLUdPZzJhRVNBSUs1LUHSAZ8CQVVfeXFMTlh4MDBORk5LOUI4S0pmdnNMT2xiLUoyWExxTWdKbGxJdzRORXJQWmM1cmEtNXN6YWdsSVJzSHJ2V0pHMTkxc0k4eXZQWF84NHRGZHRHYmtyZmIzVkUya2EtUG9SN2RUb0tIckVMVHZNb0Y1ZXo1cWctU1pCdTBpVmdyUnlKd2NxN243dHZKRXNTOGJ1bUxMckVZaThwakdqaGdjWHJ1ZmdnN1RrUi1TbG55Y3FxNnQ1aVQzRkxjcllhWHlTdlE4SHRVcHRtUGVCU1psdUxORU56aHlPNzNWN2dscVNObEQwaWo2V0dQY3BZd0pHZXJIU1V3TEl2TFF5bkl6U1Z0a1F3RWdnVmp2WmRVaU9xWmVrYVBqa1VVOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            },
+            {
+              "slug": "biperideno",
+              "name": "Biperideno",
+              "url": "/drugs/biperideno/"
+            },
+            {
+              "slug": "bupropión",
+              "name": "Bupropión",
+              "url": "/drugs/bupropión/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "896deb3874ad",
+      "title": "Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.",
+      "published": "2026-12-25T01:14:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "urticaria por frío",
+          "related_drugs": [
+            {
+              "slug": "clofedanol",
+              "name": "Clofedanol",
+              "url": "/drugs/clofedanol/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fe7df3373f7",
+      "title": "Hallazgo del CONICET: un fármaco digestivo debilita a un tumor cerebral agresivo",
+      "published": "2026-12-24T17:01:00+00:00",
+      "sources": [
+        {
+          "name": "iProfesional",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazlaNzZKV0ZFT3FDVGMxQVFIdTJ5dERsa1J5aHpoOHN1UTZZeGtabGtwSjVMSkEtUzZtOTdrQkhFa0t0OVdqSTJxa0d6NG5XYWVYVEsxUUMyN3h1WXZPeGhDZDNraUx6XzdQT3E5QlRiOXpmc0dIWVlhdW9EUmp1YTFkQ3FjX2VGSlpJc2d5MTlUMFlwTnk3X1hqUnVHM3F6ejZJc3lzZ0FWTDc1VExiQ1hEQ291emh4cHAtby130gHDAUFVX3lxTE12RlN1bGlteU1wOXlIYl9ZY2J1cnJXWjhvcG9yLV9SbGp6UnMwZVFrZXNNX2tVdTJBVy1LRnhsQlJuQW16c0R6eFJ0VWFTSGRIX1J5dEFMVXdhM1B5bG83cnh3ckJSUTlSdndzUE1pTDVLMDRxQ2FTUDBTZ0RuOWN4TnFpNEVHTWp3VTlnODNWUUxkaDZuMGtDMDNhRktMLU50U1dRVHlNRmxyNkphU0VhMHRYV2NISm1QYnUzWm43Q2REdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "395e640bf55d",
+      "title": "Susana Megan se somete a un tratamiento para solucionar su melasma y enseña su cara con brotes de acné",
+      "published": "2026-12-24T14:35:38+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6864f38b4be4",
+      "title": "Almirall vende Azelex, una crema para el acné, por 30 millones de dólares - MarketScreener España",
+      "published": "2026-12-24T06:22:41+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5"
+        },
+        {
+          "name": "Bolsamania",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5"
+        },
+        {
+          "name": "Bolsamania",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblJRWi1pS2JKNGZLbDN2c1FZVFM5emw3TjRZaWstQnJob3IyRlV5ak9PMDdVSC0tV1BrUHBnbGtIMXJhRXdUaTJCVmN3aDI2TTdvZ2VxbmxicjJ6elh3ODU1b3E0bkVEOWdfdXRfMmVYcFB1Wktpa1pvTDkxREM2TnNqejQzMVVhbW5QbndEVVVFYmd5YzJqeXNjOFM2Qk01VU1URFpqejZoQ0RJVnA3R3VHamNqVmpUVnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c134eafb2d3",
+      "title": "Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos",
+      "published": "2026-12-24T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dd917b92f0e",
+      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
+      "published": "2026-12-23T13:25:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "732b14e14804",
+      "title": "Sabor a chicle y algodón de azúcar: preocupa la nueva cara de la adicción a la nicotina - Montevideo Portal",
+      "published": "2026-12-23T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Montevideo Portal",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXhFSkIza2FwZ2t4dXM5LVp1MFB6bW1sR1pUMml3RGxqUmVvUk1Rcl9CaHFjVXdmZWh0QVd3TW9JLXVJTXlud3E5eVlUUWNxLU9tTlRRUXJYdGhhVnRhQkstSXdVZ3B4NXhFVERvWlVBT3YyRGl2N1ZTbDh5di1FcmRQY2c5alBIZ294WFUteVZRTnBSLTlNSFhpU1luSnFJY21ldmdaSGFQVTYyVGE1dTVwclRBUFdPVXoySGVPUnNHSmhRY25OdDUxSmtqYkR4WXZSWTZnUdIB-wFBVV95cUxPQ3g4amRtbVhybmRLTDc5XzdyLW1wWWdBcXQwU1U1NTFRTHRBbVRvejNVUktOWFdzUFlHWi0tcFFfU3J2dEQ2cU9IQjNIZDk3S3FyTmpxbDZmWWdRalhQVnZmS1BVQ2VaQW9VVnk5Y2ZnN1ZJWWdzSjRFVFQzUUlyb1F5VHA5X0MteE1CQ3FaaVdRTmc5a19Ed2VwdmJ1ZGcydGRjN0VDQWxOVHloUzFNSEExT2RqNVc1dnAyNFdxQkZLZ2NpckY0VDYxZ21JbnkwY2FFV1JyVnZjb01xX2pHWEVBNThKckJMcHJtckNoVFF2QlZKYi1Zd3NvMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "adicción a la nicotina",
+          "related_drugs": [
+            {
+              "slug": "baclofeno",
+              "name": "Baclofeno",
+              "url": "/drugs/baclofeno/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aec93e6f7cda",
+      "title": "La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.",
+      "published": "2026-12-23T08:10:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "agrandamiento de la próstata",
+          "related_drugs": [
+            {
+              "slug": "bencidamina",
+              "name": "Bencidamina",
+              "url": "/drugs/bencidamina/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d96b567ec995",
+      "title": "Alopecia: lo que no cabe en la foto del antes y el después - La Razón",
+      "published": "2026-12-22T16:40:03+00:00",
+      "sources": [
+        {
+          "name": "La Razón",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1199bc36b8ae",
+      "title": "AEPNAA busca que más comunidades aprueben medidas escolares frente a la anafilaxia en 2027",
+      "published": "2026-12-22T12:24:53+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17d25ef58efe",
+      "title": "AEPNAA se marca como objetivo para 2027 que más CCAA avancen hacia escuelas seguras frente a la anafilaxia",
+      "published": "2026-12-22T12:21:49+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOckxZMDZpa2lqUXlMNHNDUXNRNlpiZ0xrb3pwaklpTk9ueTRKaDJYcGk1WElneTBlQWVDX0ZWVHBkRWRlRmoxT3lHR0JzVDdLQmJjM1FMVUphTVZaVkliSjlBMnRWUFVWTkdLMmNkWmRrSGtzZGFuS0NtR012ZVl6QmRzNkNsc0tiaXFaOXFfQ3l5bjdpeGFGaGJkbVNQZlBlR2RLOFhRVEJNcFYtSkZUaWl0aEZSUm5tZGJJYVUxTlZNS0pRbmdwa1Y2NTFiYmxVZG5CUTAwUl90eEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "147ebe1ad82a",
+      "title": "Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario",
+      "published": "2026-12-22T06:55:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Veterinario",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaxia",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c9d83e301f",
+      "title": "Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»",
+      "published": "2026-12-21T16:30:02+00:00",
+      "sources": [
+        {
+          "name": "Telva",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41f368ee49f9",
+      "title": "El tabaco y la postmenopausia elevan el riesgo de sufrir un aneurisma cerebral - El Norte de Castilla",
+      "published": "2026-12-21T06:17:37+00:00",
+      "sources": [
+        {
+          "name": "El Norte de Castilla",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e06672f8374",
+      "title": "El Clínico de Valladolid lidera un estudio sobre 'stents' que ha revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla",
+      "published": "2026-12-21T05:46:53+00:00",
+      "sources": [
+        {
+          "name": "El Norte de Castilla",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "713e8f1f6d35",
+      "title": "Los psicólogos expertos lo explican: \"Las personas con ansiedad suelen compartir tres rasgos de personalidad\" - Bebés y Más",
+      "published": "2026-12-20T15:01:16+00:00",
+      "sources": [
+        {
+          "name": "Bebés y Más",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjlOUnpEa1I1NEtSekVHOEZRNXFrMXhnZk84dERHQ0lNRjI0bjc3RUdDWkhFMzJ0Q0ZDMklOY3AtN2JmbzBrbWs4eVIybW1lUUxmWlNLSFFFRWxNTlNwMEJYcUdFTllPXzNla0FVV3FsTzIxck5COE9mZGFKcno5NXlMSEMxVFBySXlxX3JIelhBSm5Sb3h5QXp2MXQxQTVMSjhmRkNyTGlWOHZYYWRtQko0R2ZvOVFKejR6UXFJSDbSAcYBQVVfeXFMTVJaaXVSS2RYSFNfNlE3RE9hMWZCTTFhZUc1OHAyQ3VhMjZ0bWVGN19kcWhQVFJoSl9UTE9LLUt6ZEZVNEFXckZnR1YtVW1SUDZUcnBoSVlIdDZRTEJuT3Zsd0tUN1ZkQVl1MVR4Nmd6c1VHcEplZVBRd0ZPLWJPcjBJUDNzSHg5REx6WWg2a2c4cktjOVJ4VUMtdnRrbFQtcU5BZFk4ZWlLTm9McHlLVFVpMmVCa3Q5WkFQVzZyMzFLY05UNmVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51b9ca177625",
+      "title": "Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia",
+      "published": "2026-12-20T04:01:46+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetina",
+              "name": "Atomoxetina",
+              "url": "/drugs/atomoxetina/"
+            },
+            {
+              "slug": "clonidina",
+              "name": "Clonidina",
+              "url": "/drugs/clonidina/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "fentanilo",
+              "name": "Fentanilo",
+              "url": "/drugs/fentanilo/"
+            },
+            {
+              "slug": "lacosamida",
+              "name": "Lacosamida",
+              "url": "/drugs/lacosamida/"
+            },
+            {
+              "slug": "meperidina",
+              "name": "Meperidina",
+              "url": "/drugs/meperidina/"
+            },
+            {
+              "slug": "metadona",
+              "name": "Metadona",
+              "url": "/drugs/metadona/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "tizanidina",
+              "name": "Tizanidina",
+              "url": "/drugs/tizanidina/"
+            },
+            {
+              "slug": "ziprasidona",
+              "name": "Ziprasidona",
+              "url": "/drugs/ziprasidona/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c2cde588d0a",
+      "title": "Hito en el NOA: médicos de Jujuy concretaron una cirugía exitosa por aneurisma cerebral - Somos Jujuy",
+      "published": "2026-12-19T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "Somos Jujuy",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpYSlZpQ3M5MlZGaE1lWjhpVUJSdXpEbEpocDhPaFpNZGJBLVF4aFlXbGpuLURfal94RUJKMTlHeDVzTVhGNS1Mb3hUZVZGMm8xQjRfS3hTOE9LcW1uZkJTYlhLeHJDQ0UwNEkwalZUYzBTbGZuaGhYSkVhVGVuaHVYQzZZRHFZOHhkdG9Bc1dDS3lBUmdGUWR0emlXWWt3cW9lOU1aQU1iWnc5THAtZVQxWlJLWm0y0gG-AUFVX3lxTE1mUEoyTUFrMHFfNHJDSlJfVWdpNGtQdnlvWlRPeWF6THRRSTRMY3AyM1E4ODNZQXVQTEVNMVg1LVNXZ01BWTFDcWE5RTM5QVA0dE5TTm1ZOFBFTmNlejg3WEgzVzBQWFhIdXRfSkRNOWpqUTJiQ2o1dHlMQ09ZVk5FMEFTWm9VTHduRWg4dG1RWkI5Rk5lY1dKOU5vWjBYeGZVWUtFLWZnT3YwQnRyX2pCYVpjRHRHZEFfLWlrOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ec33c3310bac",
       "title": "La última gota - EL PAÍS",
@@ -308,36 +1411,6 @@
       ]
     },
     {
-      "id": "1fe7df3373f7",
-      "title": "Hallazgo del CONICET: un fármaco digestivo debilita a un tumor cerebral agresivo",
-      "published": "2026-12-24T17:01:00+00:00",
-      "sources": [
-        {
-          "name": "iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazlaNzZKV0ZFT3FDVGMxQVFIdTJ5dERsa1J5aHpoOHN1UTZZeGtabGtwSjVMSkEtUzZtOTdrQkhFa0t0OVdqSTJxa0d6NG5XYWVYVEsxUUMyN3h1WXZPeGhDZDNraUx6XzdQT3E5QlRiOXpmc0dIWVlhdW9EUmp1YTFkQ3FjX2VGSlpJc2d5MTlUMFlwTnk3X1hqUnVHM3F6ejZJc3lzZ0FWTDc1VExiQ1hEQ291emh4cHAtby130gHDAUFVX3lxTE12RlN1bGlteU1wOXlIYl9ZY2J1cnJXWjhvcG9yLV9SbGp6UnMwZVFrZXNNX2tVdTJBVy1LRnhsQlJuQW16c0R6eFJ0VWFTSGRIX1J5dEFMVXdhM1B5bG83cnh3ckJSUTlSdndzUE1pTDVLMDRxQ2FTUDBTZ0RuOWN4TnFpNEVHTWp3VTlnODNWUUxkaDZuMGtDMDNhRktMLU50U1dRVHlNRmxyNkphU0VhMHRYV2NISm1QYnUzWm43Q2REdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "77f5bf07283c",
       "title": "¡Imagínese! / Esquizofrenia de temporada - El Sol de México",
       "published": "2026-12-24T14:35:51+00:00",
@@ -633,41 +1706,6 @@
       ]
     },
     {
-      "id": "5dd917b92f0e",
-      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
-      "published": "2026-12-23T13:25:28+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1a198260f546",
       "title": "No todo problema prostático es cáncer: conocé las diferencias y la importancia de los controles - Diario Huarpe",
       "published": "2026-12-23T09:00:13+00:00",
@@ -692,36 +1730,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aec93e6f7cda",
-      "title": "La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.",
-      "published": "2026-12-23T08:10:57+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "benign prostatic hyperplasia",
-          "keyword": "agrandamiento de la próstata",
-          "related_drugs": [
-            {
-              "slug": "bencidamina",
-              "name": "Bencidamina",
-              "url": "/drugs/bencidamina/"
-            },
-            {
-              "slug": "isoxsuprina",
-              "name": "Isoxsuprina",
-              "url": "/drugs/isoxsuprina/"
             }
           ]
         }
@@ -1136,91 +2144,6 @@
       ]
     },
     {
-      "id": "ca6d775d8594",
-      "title": "TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México",
-      "published": "2026-12-25T21:30:54+00:00",
-      "sources": [
-        {
-          "name": "Fast Company México",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6aa100f2e5d6",
       "title": "Los detalles del nuevo plan de vivienda público-privado para la clase media - Diario El Sol Mendoza",
       "published": "2026-12-25T18:30:00+00:00",
@@ -1401,91 +2324,6 @@
       ]
     },
     {
-      "id": "07162a90512f",
-      "title": "Santi Millán revela que sus dos hijos heredaron su TDAH",
-      "published": "2026-12-25T14:46:40+00:00",
-      "sources": [
-        {
-          "name": "BeritaJejaring.co.id",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "76e754a1b04d",
       "title": "Cuánto cuesta ver la serie de Harry Potter: qué incluye cada plan de HBO Max - TyC Sports",
       "published": "2026-12-25T12:08:41+00:00",
@@ -1615,176 +2453,6 @@
               "slug": "rasagilina",
               "name": "Rasagilina",
               "url": "/drugs/rasagilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "77150bd68a04",
-      "title": "Carolina Molina explica qué es el TDAH, cómo identificar sus señales y la importancia de un diagnóstico profesional - CAMBIO Colombia",
-      "published": "2026-12-25T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "CAMBIO Colombia",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORHY3SzJ2Tk1hWk1yWE1CYnZVdFJ1WWJVbGc1VXlxbVRJMDR4SXdhejhSTk8ydVZXa2laNmZaSGVVc3NRTUdRTzJSN3prUmV1TGRRQm9rMzRKbG1fM1B2ODlmbFhYYm56RUJlYWRCUUNnM2JTSnZqV1U3czNod0pMdFZHY2JlQnQycEpZbURZSmFCZmVNc2JZWjdWUFpJUWxyNVF6Ml9COGhCaE5Qck9Wck1yVG1xYjloeGdVeXJvY2l1ZVczWkx5cTM5TXVPbGNOTTZnMkxvazV0TlBuY3JOTEJWUkE0YldHdXBpMWJzd3dYZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7b0fa19bed13",
-      "title": "Ignacio Navarro, neuropediatra, sobre el TDAH y la Navidad: \"La decisión de suspender la medicación en vacaciones debe individualizarse con cada paciente”",
-      "published": "2026-12-25T03:45:00+00:00",
-      "sources": [
-        {
-          "name": "Vozpopuli",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0NEZm81QjBFWnV2OGtPVGVjUVB5TWlJTTdqbnIzMjdsTFdNaHdVanZMQkV3YTBLUUJjbDZpd0hWTkR2RFJNTVAxcU94ei1zR2NyZlE2LVRZWTJ5d1BKb09naUpTU3JWWTg4RVhpRWVsWnU0OG4zYl9VMktkRkVBSjREc1NUZFZlb0NDSGloWFBWQ3V1VUhKZF8zMWhCY180MG5HUXZSRk5lLXdzbGVPNG5iQXJJTnNqZHlFUk9nWlZ1NXlCMGE3V2lXcW85NHZJUnBRbFd4UFlidFJveFBMTW80UU96LUdUeHlkM3pRS1RaVlpyOS1mWTA0ZW9PaDV3VmRnSlpWNUg4MmwwLUdPZzJhRVNBSUs1LUHSAZ8CQVVfeXFMTlh4MDBORk5LOUI4S0pmdnNMT2xiLUoyWExxTWdKbGxJdzRORXJQWmM1cmEtNXN6YWdsSVJzSHJ2V0pHMTkxc0k4eXZQWF84NHRGZHRHYmtyZmIzVkUya2EtUG9SN2RUb0tIckVMVHZNb0Y1ZXo1cWctU1pCdTBpVmdyUnlKd2NxN243dHZKRXNTOGJ1bUxMckVZaThwakdqaGdjWHJ1ZmdnN1RrUi1TbG55Y3FxNnQ1aVQzRkxjcllhWHlTdlE4SHRVcHRtUGVCU1psdUxORU56aHlPNzNWN2dscVNObEQwaWo2V0dQY3BZd0pHZXJIU1V3TEl2TFF5bkl6U1Z0a1F3RWdnVmp2WmRVaU9xWmVrYVBqa1VVOHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
             }
           ]
         }
@@ -2326,31 +2994,6 @@
       ]
     },
     {
-      "id": "713e8f1f6d35",
-      "title": "Los psicólogos expertos lo explican: \"Las personas con ansiedad suelen compartir tres rasgos de personalidad\" - Bebés y Más",
-      "published": "2026-12-20T15:01:16+00:00",
-      "sources": [
-        {
-          "name": "Bebés y Más",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjlOUnpEa1I1NEtSekVHOEZRNXFrMXhnZk84dERHQ0lNRjI0bjc3RUdDWkhFMzJ0Q0ZDMklOY3AtN2JmbzBrbWs4eVIybW1lUUxmWlNLSFFFRWxNTlNwMEJYcUdFTllPXzNla0FVV3FsTzIxck5COE9mZGFKcno5NXlMSEMxVFBySXlxX3JIelhBSm5Sb3h5QXp2MXQxQTVMSjhmRkNyTGlWOHZYYWRtQko0R2ZvOVFKejR6UXFJSDbSAcYBQVVfeXFMTVJaaXVSS2RYSFNfNlE3RE9hMWZCTTFhZUc1OHAyQ3VhMjZ0bWVGN19kcWhQVFJoSl9UTE9LLUt6ZEZVNEFXckZnR1YtVW1SUDZUcnBoSVlIdDZRTEJuT3Zsd0tUN1ZkQVl1MVR4Nmd6c1VHcEplZVBRd0ZPLWJPcjBJUDNzSHg5REx6WWg2a2c4cktjOVJ4VUMtdnRrbFQtcU5BZFk4ZWlLTm9McHlLVFVpMmVCa3Q5WkFQVzZyMzFLY05UNmVR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "518af9f35203",
       "title": "World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'",
       "published": "2026-12-20T08:45:29+00:00",
@@ -2370,86 +3013,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "51b9ca177625",
-      "title": "Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia",
-      "published": "2026-12-20T04:01:46+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetina",
-              "name": "Atomoxetina",
-              "url": "/drugs/atomoxetina/"
-            },
-            {
-              "slug": "clonidina",
-              "name": "Clonidina",
-              "url": "/drugs/clonidina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "fentanilo",
-              "name": "Fentanilo",
-              "url": "/drugs/fentanilo/"
-            },
-            {
-              "slug": "lacosamida",
-              "name": "Lacosamida",
-              "url": "/drugs/lacosamida/"
-            },
-            {
-              "slug": "meperidina",
-              "name": "Meperidina",
-              "url": "/drugs/meperidina/"
-            },
-            {
-              "slug": "metadona",
-              "name": "Metadona",
-              "url": "/drugs/metadona/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidina",
-              "name": "Tizanidina",
-              "url": "/drugs/tizanidina/"
-            },
-            {
-              "slug": "ziprasidona",
-              "name": "Ziprasidona",
-              "url": "/drugs/ziprasidona/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -4059,36 +4622,6 @@
       ]
     },
     {
-      "id": "896deb3874ad",
-      "title": "Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.",
-      "published": "2026-12-25T01:14:41+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cold urticaria",
-          "keyword": "urticaria por frío",
-          "related_drugs": [
-            {
-              "slug": "clofedanol",
-              "name": "Clofedanol",
-              "url": "/drugs/clofedanol/"
-            },
-            {
-              "slug": "dimenhydrinate",
-              "name": "Dimenhydrinate",
-              "url": "/drugs/dimenhydrinate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1506c338c34d",
       "title": "Dormir a diferentes horas cada día podría estar relacionado con ansiedad y depresión",
       "published": "2026-12-24T19:30:01+00:00",
@@ -4239,36 +4772,6 @@
       ]
     },
     {
-      "id": "395e640bf55d",
-      "title": "Susana Megan se somete a un tratamiento para solucionar su melasma y enseña su cara con brotes de acné",
-      "published": "2026-12-24T14:35:38+00:00",
-      "sources": [
-        {
-          "name": "Telecinco",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6e672c90f510",
       "title": "Calor, ansiedad y consumos: las otras tensiones que atraviesan el fin de año en el NEA - NEA HOY",
       "published": "2026-12-24T14:14:21+00:00",
@@ -4369,79 +4872,6 @@
       ]
     },
     {
-      "id": "6864f38b4be4",
-      "title": "Almirall vende Azelex, una crema para el acné, por 30 millones de dólares - MarketScreener España",
-      "published": "2026-12-24T06:22:41+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener España",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5"
-        },
-        {
-          "name": "Bolsamania",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5"
-        },
-        {
-          "name": "Bolsamania",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblJRWi1pS2JKNGZLbDN2c1FZVFM5emw3TjRZaWstQnJob3IyRlV5ak9PMDdVSC0tV1BrUHBnbGtIMXJhRXdUaTJCVmN3aDI2TTdvZ2VxbmxicjJ6elh3ODU1b3E0bkVEOWdfdXRfMmVYcFB1Wktpa1pvTDkxREM2TnNqejQzMVVhbW5QbndEVVVFYmd5YzJqeXNjOFM2Qk01VU1URFpqejZoQ0RJVnA3R3VHamNqVmpUVnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c134eafb2d3",
-      "title": "Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos",
-      "published": "2026-12-24T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a3b9fd877a30",
       "title": "Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico",
       "published": "2026-12-23T13:22:00+00:00",
@@ -4457,31 +4887,6 @@
           "name": "arthritis",
           "keyword": "artritis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "732b14e14804",
-      "title": "Sabor a chicle y algodón de azúcar: preocupa la nueva cara de la adicción a la nicotina - Montevideo Portal",
-      "published": "2026-12-23T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "Montevideo Portal",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXhFSkIza2FwZ2t4dXM5LVp1MFB6bW1sR1pUMml3RGxqUmVvUk1Rcl9CaHFjVXdmZWh0QVd3TW9JLXVJTXlud3E5eVlUUWNxLU9tTlRRUXJYdGhhVnRhQkstSXdVZ3B4NXhFVERvWlVBT3YyRGl2N1ZTbDh5di1FcmRQY2c5alBIZ294WFUteVZRTnBSLTlNSFhpU1luSnFJY21ldmdaSGFQVTYyVGE1dTVwclRBUFdPVXoySGVPUnNHSmhRY25OdDUxSmtqYkR4WXZSWTZnUdIB-wFBVV95cUxPQ3g4amRtbVhybmRLTDc5XzdyLW1wWWdBcXQwU1U1NTFRTHRBbVRvejNVUktOWFdzUFlHWi0tcFFfU3J2dEQ2cU9IQjNIZDk3S3FyTmpxbDZmWWdRalhQVnZmS1BVQ2VaQW9VVnk5Y2ZnN1ZJWWdzSjRFVFQzUUlyb1F5VHA5X0MteE1CQ3FaaVdRTmc5a19Ed2VwdmJ1ZGcydGRjN0VDQWxOVHloUzFNSEExT2RqNVc1dnAyNFdxQkZLZ2NpckY0VDYxZ21JbnkwY2FFV1JyVnZjb01xX2pHWEVBNThKckJMcHJtckNoVFF2QlZKYi1Zd3NvMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "adicción a la nicotina",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            }
-          ]
         }
       ]
     },
@@ -4591,181 +4996,6 @@
       ]
     },
     {
-      "id": "1199bc36b8ae",
-      "title": "AEPNAA busca que más comunidades aprueben medidas escolares frente a la anafilaxia en 2027",
-      "published": "2026-12-22T12:24:53+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17d25ef58efe",
-      "title": "AEPNAA se marca como objetivo para 2027 que más CCAA avancen hacia escuelas seguras frente a la anafilaxia",
-      "published": "2026-12-22T12:21:49+00:00",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOckxZMDZpa2lqUXlMNHNDUXNRNlpiZ0xrb3pwaklpTk9ueTRKaDJYcGk1WElneTBlQWVDX0ZWVHBkRWRlRmoxT3lHR0JzVDdLQmJjM1FMVUphTVZaVkliSjlBMnRWUFVWTkdLMmNkWmRrSGtzZGFuS0NtR012ZVl6QmRzNkNsc0tiaXFaOXFfQ3l5bjdpeGFGaGJkbVNQZlBlR2RLOFhRVEJNcFYtSkZUaWl0aEZSUm5tZGJJYVUxTlZNS0pRbmdwa1Y2NTFiYmxVZG5CUTAwUl90eEU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "147ebe1ad82a",
-      "title": "Nuevas recomendaciones para tratar las reacciones alérgicas y la anafilaxia en perros y gatos - Diario Veterinario",
-      "published": "2026-12-22T06:55:00+00:00",
-      "sources": [
-        {
-          "name": "Diario Veterinario",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVg5cG5XdS1NLUxiMTlZN3FxQVVuZHJORUt6aU5JYVpHbDNNcWtOOW93ZF9lWkVweWxiMVJ1TkdLODhHRVNMaExJbEoyX1NDXzA2aE5RMzl4UTduWk5XVlAyTllYZVZ5NzJMTTRJNHBYUDBiN3JGcnJsSTFnLXFaTGpXWi1pbEpabjZSWVl1Umlmd1dZRVFhcjVKVDI1WkZ1RC1UTDV5aTVOdFE4QXV3Mg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaxia",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b2c9d83e301f",
-      "title": "Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»",
-      "published": "2026-12-21T16:30:02+00:00",
-      "sources": [
-        {
-          "name": "Telva",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartán",
-              "name": "Candesartán",
-              "url": "/drugs/candesartán/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamida",
-              "name": "Dorzolamida",
-              "url": "/drugs/dorzolamida/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosina",
-              "name": "Tamsulosina",
-              "url": "/drugs/tamsulosina/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4555c6468cf6",
       "title": "Un paciente será indemnizado: el SAS reconoce fallos tras una intervención en el menisco que provocó una artritis por infección",
       "published": "2026-12-21T10:29:59+00:00",
@@ -4781,81 +5011,6 @@
           "name": "arthritis",
           "keyword": "artritis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "41f368ee49f9",
-      "title": "El tabaco y la postmenopausia elevan el riesgo de sufrir un aneurisma cerebral - El Norte de Castilla",
-      "published": "2026-12-21T06:17:37+00:00",
-      "sources": [
-        {
-          "name": "El Norte de Castilla",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e06672f8374",
-      "title": "El Clínico de Valladolid lidera un estudio sobre 'stents' que ha revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla",
-      "published": "2026-12-21T05:46:53+00:00",
-      "sources": [
-        {
-          "name": "El Norte de Castilla",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3c2cde588d0a",
-      "title": "Hito en el NOA: médicos de Jujuy concretaron una cirugía exitosa por aneurisma cerebral - Somos Jujuy",
-      "published": "2026-12-19T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "Somos Jujuy",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpYSlZpQ3M5MlZGaE1lWjhpVUJSdXpEbEpocDhPaFpNZGJBLVF4aFlXbGpuLURfal94RUJKMTlHeDVzTVhGNS1Mb3hUZVZGMm8xQjRfS3hTOE9LcW1uZkJTYlhLeHJDQ0UwNEkwalZUYzBTbGZuaGhYSkVhVGVuaHVYQzZZRHFZOHhkdG9Bc1dDS3lBUmdGUWR0emlXWWt3cW9lOU1aQU1iWnc5THAtZVQxWlJLWm0y0gG-AUFVX3lxTE1mUEoyTUFrMHFfNHJDSlJfVWdpNGtQdnlvWlRPeWF6THRRSTRMY3AyM1E4ODNZQXVQTEVNMVg1LVNXZ01BWTFDcWE5RTM5QVA0dE5TTm1ZOFBFTmNlejg3WEgzVzBQWFhIdXRfSkRNOWpqUTJiQ2o1dHlMQ09ZVk5FMEFTWm9VTHduRWg4dG1RWkI5Rk5lY1dKOU5vWjBYeGZVWUtFLWZnT3YwQnRyX2pCYVpjRHRHZEFfLWlrOHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebral",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            }
-          ]
         }
       ]
     },

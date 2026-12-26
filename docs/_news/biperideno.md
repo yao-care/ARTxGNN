@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Biperideno
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ocho clínicas privadas de TDAH suman £682 millones en ingresos](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
+
+---
 
 ### [TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Letra P](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhRQllEN
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
-
----
-
-### [Afirman que el plan económico de Milei todavía no logró moneda, confianza ni reservas](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlhTQ0NfYUpJR2Nfdnc4bG5mMmg5TE1zUTR0b1draW5ESW5TSHBlcnBFeERVbVhVS0lDT1hCYnBiUDFHVFowX2pzQWcxaUhhV3VuRkp5anF6VDBaQXpKT2lOUmtKdllNZmJrX2tKMzRVU0hReERQdXkxNFcyTGpYdGlkcXBoM1oxRWExeUcxZE0xb3IyLVBRZVVGRW9nbnFUanBXR3hNNlVQNVhuSldFbENaUGhWQTktWHc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [LA17](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlhTQ0NfYUpJR2Nfdnc4bG5mMmg5TE1zUTR0b1draW5ESW5TSHBlcnBFeERVbVhVS0lDT1hCYnBiUDFHVFowX2pzQWcxaUhhV3VuRkp5anF6VDBaQXpKT2lOUmtKdllNZmJrX2tKMzRVU0hReERQdXkxNFcyTGpYdGlkcXBoM1oxRWExeUcxZE0xb3IyLVBRZVVGRW9nbnFUanBXR3hNNlVQNVhuSldFbENaUGhWQTktWHc?oc=5)
 
 ---
 
