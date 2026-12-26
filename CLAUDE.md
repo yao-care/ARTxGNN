@@ -219,6 +219,25 @@ noindex 不補、再跑 0 頁；另以拿掉市場／安全性／結論段的 ac
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
 
+## 證據包補收 flunarizina、sumatriptán 的 DL 預測（2026-12-26）
+
+`scripts/check_dl_coverage.py` 擋下兩個證據包：寫 0 個預測，DL 預測檔卻有 ≥0.99 的高分預測
+（本站頁名是西班牙文，DL 預測檔的鍵是 DrugBank 英文藥名）。`resolve_dl_drug` 的對應逐筆確認都是同一個分子，
+照原規則補收（`scripts/batch_collect_bundles.py --patch-empty`），沒有要列進 `config/dl_coverage_exclusions.json` 的：
+
+| 證據包 | DrugBank ID | DL 藥名 | 補收的預測 | 分數 |
+|---|---|---|---|---|
+| flunarizina | DB04841 | Flunarizine | migraine disorder | 0.9912 |
+| sumatriptán | DB00669 | Sumatriptan | migraine with brainstem aura | 0.9974 |
+
+兩筆補收後都被 `known_use_filter` 判為已知用途（偏頭痛本來就是這兩個藥的已知用途，kept 0 筆），
+**沒有可發布的新預測**：頁面維持「Solo usos conocidos」、等級 N/A、`predicted_indications` 空，
+衍生檔（drug_stats、drugs.json、search-index、FHIR）都不變，所以這一輪不重產報告、不改頁面。
+補收後的證據包經 data-overlay 推進 Release。
+
+驗證：`--patch-empty` 命中 2／處理 2／剩餘 0；`check_dl_coverage.py` exit 0；`check_seo_docs.py` exit 0；
+`full_check.sh ARTxGNN` checker 0／skipped 0／row-status 0。
+
 ## 在地試驗表與程式產生的在地事實表（2026-12-25）
 
 用戶 2026-12-25 決定（ThTxGNN 試點後逐站推）：沒有可程式取得的在地仿單全文庫的站，藥物頁差異化做兩樣。
