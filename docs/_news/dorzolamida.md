@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>41 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>42 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <li><strong>Indicaciones predichas (7)</strong>:<ul>
 <li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 insuficiencia cardiaca congestiva</span></li>
 <li>acute pulmonary heart disease</li>
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (42)
+
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+---
 
 ### [John Cena continúa recibiendo tratamiento contra la calvicie - Primera Hora](https://news.google.com/rss/articles/CBMivgFBVV95cUxOazRfbkNILUpoUU9kRkh2dU5HZnFGVUw0QjhjeXFMWW12OTZmWTQwdFd2eHBwcDhFUkdSbGE0QzMwUlpCTnN2SE1UY1dITk5SeEJwT2FETzd4MHM4Q2NGbUNCNGUzWVhSQ09WOEJXVlJqYUlEbHVxd0tGb2NRMnNVWDl4azFFelZyUm9Gcm01LUc3TmFjUDZLSm9LZDg1Y3ZCbzlJOHJRR3lCTzlxYVB0TTAwSDJIYUlodmtOS01R?oc=5)
 
@@ -68,6 +78,16 @@ Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNS
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
+### [John Cena comparte actualización de su lucha contra la calvicie: “Cambió por completo el curso de mi vida” - People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
 
 ---
 
@@ -438,16 +458,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2NTcVJoS
 <span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5)
-
----
-
-### [¿Menos cabello tras los 50? Qué es la alopecia, por qué ocurre y trucos para disimularla - Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWVhcFRKanA1VWtULTVXczdTU1F3ekxScl9QLUFpWmdXSXIwN3FmTVdtelhfVWhoTkZDTnBOR01FZy00M1Mxc3FuTU9kZlJ4UWNBMzRyUHZwdl8wdUw2WWV2VXBrclctX2dra2NEWVdzTHYyNlpDVmNPaWxCWUJ0RmVvS1B4Q1VRZVdxYTlDaG1Cak1RYWZmT05fUHRQTndrR0d0VTNSaGZycmRwYzBvNWxMUU1kYlNWbUE2d0tFUTlMcFdKdTVmVjBhVF9sbUdMTVE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWVhcFRKanA1VWtULTVXczdTU1F3ekxScl9QLUFpWmdXSXIwN3FmTVdtelhfVWhoTkZDTnBOR01FZy00M1Mxc3FuTU9kZlJ4UWNBMzRyUHZwdl8wdUw2WWV2VXBrclctX2dra2NEWVdzTHYyNlpDVmNPaWxCWUJ0RmVvS1B4Q1VRZVdxYTlDaG1Cak1RYWZmT05fUHRQTndrR0d0VTNSaGZycmRwYzBvNWxMUU1kYlNWbUE2d0tFUTlMcFdKdTVmVjBhVF9sbUdMTVE?oc=5)
 
 ---
 

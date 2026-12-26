@@ -54,6 +54,16 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092
 
 ---
 
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+---
+
 ### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
@@ -141,6 +151,16 @@ Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNS
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
+### [John Cena comparte actualización de su lucha contra la calvicie: “Cambió por completo el curso de mi vida” - People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVmN5QjZ2R
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
-
----
-
-### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVVDZUxTS1NFZ2M0NkVVU1RSMFZqUW5VcC0xdDZYbkFMMXpWWmtaVGtFT3B4Z3FneVFCcVpkZTNXd0ROSFFvNlNGXzVwV254X1dzX2YwQk0wNEI4VHhlcDVQSnBfMWM0V05hSTdwc2NnNnJEQVE4bWJGMC1vRnFaeDI1LU5CSUlERHNKNG9FeFI5dFZTZ3BZQm52NEpmOVVqSV85SFhYV2puYWx5Uk4tTWRSQ1lkTVV2R3lvbGNXdjFtQdIBxwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVVDZUxTS1NFZ2M0NkVVU1RSMFZqUW5VcC0xdDZYbkFMMXpWWmtaVGtFT3B4Z3FneVFCcVpkZTNXd0ROSFFvNlNGXzVwV254X1dzX2YwQk0wNEI4VHhlcDVQSnBfMWM0V05hSTdwc2NnNnJEQVE4bWJGMC1vRnFaeDI1LU5CSUlERHNKNG9FeFI5dFZTZ3BZQm52NEpmOVVqSV85SFhYV2puYWx5Uk4tTWRSQ1lkTVV2R3lvbGNXdjFtQdIBxwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ?oc=5)
-
----
-
-### [Lee Yoon-seok se quita el peluquín y muestra su calvicie: "Empezó a los 30"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
 
 ---
 

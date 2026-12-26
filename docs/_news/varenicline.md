@@ -54,6 +54,16 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092
 
 ---
 
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+---
+
 ### [Colpensiones advirtió cómo solucionar dolor de cabeza que se avecina para miles de colombianos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
 
 2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
@@ -161,6 +171,16 @@ Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNS
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
+### [John Cena comparte actualización de su lucha contra la calvicie: “Cambió por completo el curso de mi vida” - People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Forbes España](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVV
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
-
----
-
-### [En Argentina, 4,3 millones de personas viven con migraña](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpISnp0UElwSVFXVW45VGc4TEhpY001ZjRyeUlnVG1TR2w2QUYxT0p0bUZibEdIU3ZGemtfY1ZVVmZsc1N4TTVIZjQ5c2hSbzhoQTRRLUVQNmEzSHM1Q0tsUC1pNG9seE9ZaGNYb1J6MWxfZWtia2hGRUhURHd4VzQxV2FKcnRnaTNsbEJmNDhGYzZMbWIzV0J4UGtlejVVOXc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpISnp0UElwSVFXVW45VGc4TEhpY001ZjRyeUlnVG1TR2w2QUYxT0p0bUZibEdIU3ZGemtfY1ZVVmZsc1N4TTVIZjQ5c2hSbzhoQTRRLUVQNmEzSHM1Q0tsUC1pNG9seE9ZaGNYb1J6MWxfZWtia2hGRUhURHd4VzQxV2FKcnRnaTNsbEJmNDhGYzZMbWIzV0J4UGtlejVVOXc?oc=5)
-
----
-
-### [Migraña: señales de alerta y cuándo buscar atención médica](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV9vY0xvQkx0WVhtZU9Cb0NNd085Smh4dXJCRHdkcWVNd2VOUHNZQkxfQVRYbVVSb0NfZzVfemcwZnZnRHJwbWZkNHVOM0hqN3JUTXFtcVowcVczYm5DcGVrWXp6OGlkQXU3UDhFejByd2pQczlicmxCVEIwOEJtTHQ4d0ZwZmlmY2YtYjZCRFQyU3AyYkxKZkVpSTZDR1XSAZMBQVVfeXFMTzlueC16Yi1nLV9VY1NUSGZjakViMU13MnhEVjNwc2JxcFBna2J5NG52Q0dfUGl6M2FWM0NhSWlaV01VRDU5YVVsVkZfbGo3TXNyWVo0VVE2SjlPS3RfVGJJdm1EeVZDMGJCMWJGLVR3VTU5TFNycEstQzJ4NVNEUk9mQm5uZFN0TG12VFFIejZqTFVr?oc=5)
 
 ---
 

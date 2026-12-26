@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
 <li>Trastorno de migraña (migraine disorder)</li>
 <li>migraña con aura de tronco encefálico (migraine with brainstem aura)</li>
 <li>Raynaud disease</li>
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+---
+
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
 
 ---
 
@@ -121,6 +131,16 @@ Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNS
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
+### [John Cena comparte actualización de su lucha contra la calvicie: “Cambió por completo el curso de mi vida” - People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQV9Bb1
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
-
----
-
-### [Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
-
----
-
-### [Más allá de la genética: cómo el diagnóstico médico y los hábitos diarios ayudan a frenar la alopecia masculina - El Economista](https://news.google.com/rss/articles/CBMipwJBVV95cUxPejcxOXQ3Xzl2ZWxrQ19MU2VwaTBlZXRpN2d0TlBJNnZQYllDU2ZRdi12dkt5TVdXbFNSRTJKYm1ieDNwZHdEUUJCVjAxMHRBSmZNZldQZWM3TVJwX09UelEwVlRTaXd5VEZZdXpHUGxXQkRBRXdHSWRDMDdsbDVxX0FnYW1ZRnM1MHJLWnJBbjdQTjFxUjR6cFVGcTRRVUpIdGU2aVNEZ2Y1Y2N2RW1FcFpibl9TT0Z5TFg4QkR3UkJ3djZtZEIyYUk5TGNIbGNXakVRYVZGcHhtd3FQXzVFMFIyb0t6c204b3Y0a0xoTFlsU0s2bTdGbnhfSFhOQWV0ZGdkV05vdGhocW4tb3pWdXRENXptX3N3NHF3SE1DbmdDUjQ2TFFN0gGSAkFVX3lxTFBHSDlyMngyMW94cF9wUzdtQUY5cnRTa3p0b2RtZjlDTjRLRWN2d24wTXJNUzBjM2lWZkUwcmhuM3B1LTFlM2piZTZQWFAzOGVXZmpoeHJrRTBYb3dVYTJlWUVCVXBsUnJJVjh6VUFrd2VISGNzdjI4Nk1Iams0NnZKNjREX0N2b1VaMFA3NTdNLXJOdV93b3d3MDJ5NlBoVl9MeVpuVm53UWhhQThQcEVvdGZRRHhkbkp5UHFUeDJ0UDlsbWllcmZZbUYyYUhiWUFueVYwb2RZdXducDJhZE1iOFdEeEpDOVoxRW9SM1AzSVVRYWducHZDZFBaVmZhT3R1M1NGZ3JrTG5HRHIya2pYbmc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [El Economista](https://news.google.com/rss/articles/CBMipwJBVV95cUxPejcxOXQ3Xzl2ZWxrQ19MU2VwaTBlZXRpN2d0TlBJNnZQYllDU2ZRdi12dkt5TVdXbFNSRTJKYm1ieDNwZHdEUUJCVjAxMHRBSmZNZldQZWM3TVJwX09UelEwVlRTaXd5VEZZdXpHUGxXQkRBRXdHSWRDMDdsbDVxX0FnYW1ZRnM1MHJLWnJBbjdQTjFxUjR6cFVGcTRRVUpIdGU2aVNEZ2Y1Y2N2RW1FcFpibl9TT0Z5TFg4QkR3UkJ3djZtZEIyYUk5TGNIbGNXakVRYVZGcHhtd3FQXzVFMFIyb0t6c204b3Y0a0xoTFlsU0s2bTdGbnhfSFhOQWV0ZGdkV05vdGhocW4tb3pWdXRENXptX3N3NHF3SE1DbmdDUjQ2TFFN0gGSAkFVX3lxTFBHSDlyMngyMW94cF9wUzdtQUY5cnRTa3p0b2RtZjlDTjRLRWN2d24wTXJNUzBjM2lWZkUwcmhuM3B1LTFlM2piZTZQWFAzOGVXZmpoeHJrRTBYb3dVYTJlWUVCVXBsUnJJVjh6VUFrd2VISGNzdjI4Nk1Iams0NnZKNjREX0N2b1VaMFA3NTdNLXJOdV93b3d3MDJ5NlBoVl9MeVpuVm53UWhhQThQcEVvdGZRRHhkbkp5UHFUeDJ0UDlsbWllcmZZbUYyYUhiWUFueVYwb2RZdXducDJhZE1iOFdEeEpDOVoxRW9SM1AzSVVRYWducHZDZFBaVmZhT3R1M1NGZ3JrTG5HRHIya2pYbmc?oc=5)
 
 ---
 
