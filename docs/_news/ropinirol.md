@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ropinirol. 10 indicaciones predichas."
 permalink: /news/ropinirol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Ropinirol
@@ -54,6 +54,16 @@ Fuente: [Fast Company México](https://news.google.com/rss/articles/CBMicEFVX3lx
 
 ---
 
+### [Parricidio en La Plata: un hombre fue asesinado de varias cuchilladas por su hijo, que padece esquizofrenia - La Nación](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5)
+
+---
+
 ### [Santi Millán revela que sus dos hijos heredaron su TDAH](https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaUNXUi1zeVNMcjlzZFMzYS11ZkR6aGZuVjEyRnZ4aXJUTXA3cGtRYlVhcEczR2w1SlkwUG5MOVVPU0RQeXNVWFhtTm1ReDdyTGNEQXU0WVEwT0g5YnphQmJIVGNuSEpMZFowMG9LaHU?oc=5)
 
 2026-12-25 <span class="news-indication-tag">TDAH</span>
@@ -91,6 +101,26 @@ Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0NEZm8
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTRWUTd3ZW9fN1UwZWxNZG5qSUQwSlpydFdBZ01qTEYxOGpwbXFKQTUyMDhKS3ZWOEpZaW5UWXRIWnRUUXI2Q0FJUVNTX2pfRnBPYVpyQjFRUkZsMk94VGFQYmcxaDlSZlM5LWNaSWg2Y1V2UlY5RWlLdDA3anBoUHdwOE41OUxFdVZydVZLVmVzby1ISzZTclg1bEVjcmliV0hlblBabUtrUnNKLWVnOFk4aWVMRm45V1JhbDlwLWd1LUpPVGhtWEc5bVVOM3c2SVF3S09Pd0xqSUlaWTg2aUhtSjZnYk9ZaXdQQVVLWkRYS1N6S2NDb3d2MW44Vm14aWdjdFlaLUpvMHl3bXAzSlRHdjBMZ1ZOOTM0WGU2NWFEbTdtaTVfc0FuN3E1dW5HMTMxWlhhcEN2VHc2UGfSAdICQVVfeXFMTmwxXzRTc1FNSC1HQ2lURFVXTjdLLWN4MzFIZ1k5T1lKLWJ2Q2FHdHJLNzQwLU1uai05YVdWRnVzcnZqRnd2WGJyNms2TG1Bc040YjB4Vmw3NmJ0cXdGYnhNWHl3T1haM2FoUDZydC1fRnFaTXlSclNBb2paX3otZDNYaHMyVVpQWXdsSG5wc0g3MElaOGNFMUVBRlNjZ001aC1fTXZDUVZjYXlsY2Fpd1JWLWIzdmdLTkYxVW9abkFIdnJmTGJwU0o5NWo2SUd4cVhxRnloWER5MTB2S0lSd25fRUppN0xyNHNuMGFIbVhHeV95Tk9Zb3dSak40VU9rN3pOblZKZklkTW5ycjdJeHdLZXlkc1QyQndnWnBveFFMWkY2cl9oNDJ4TXhTV0ZhVlJaNk0yc0J3ankwaWhVOHJ1b1htZ210MFZBRXJLc3dRVEE?oc=5)
+
+---
+
+### [¡Imagínese! / Esquizofrenia de temporada - El Sol de México](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkxCLWNFYzNHQ3lmVjlnTGMwQkxwTUVSellmLW94NFU1eU8tZExLUlNPSFR2bTYyVlZaQXRRVGgyNFFuZE1vZElzTkUyajFBclZVMEpyZ1diWnpNdURtYlF5YktqQU9UYlVaN25CelVwZ2w5ZHBQQ3pOQ292MkRYVk5uX2YtdkxuRjRRTWZzRDNGUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkxCLWNFYzNHQ3lmVjlnTGMwQkxwTUVSellmLW94NFU1eU8tZExLUlNPSFR2bTYyVlZaQXRRVGgyNFFuZE1vZElzTkUyajFBclZVMEpyZ1diWnpNdURtYlF5YktqQU9UYlVaN25CelVwZ2w5ZHBQQ3pOQ292MkRYVk5uX2YtdkxuRjRRTWZzRDNGUQ?oc=5)
+
+---
+
+### [Una terapia de ARNm reduce la hiperactividad inducida en ratones en un estudio sobre esquizofrenia](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV9
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
 
 Fuente: [RTVE.es](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdiakpWQ2Q1ZTBYQzh6a0tScXNzdXFBSzI1Tmtrc0M1UC1JOHJMcWRQVC1acmFjaGlzcHFVTmZnVGF2Mm1DeDl1OFQtdmlRZEdLdjFiZmxRaF96aDBYUEpmTjJ1T1pWV2lrdndwMUdaQVh4cEJ3Y21YWk5Cc2tlMVpYT2JBQ0VUQXp4cVY0dEx4cTY2eGdHN3M?oc=5)
-
----
-
-### [Bolojan acusa al PSD de esquizofrenia política / Cuando se enfrenta a algo difícil, el PSD huye. Eso es lo que ha hecho cada vez hasta ahora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Informat.ro](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBRckpKRVc0X3lpNkdTR3hNQllhbzNsU3hCd3Rsam9PMTkzQWlsa3A5TnNwS2tVTmI0RFNiSFFCc3lnX3pQQ3NIemNLOHZvLWRiWFN0QjhaeXhhT3JXU1Fmc2xya1RoV28wVG82alk0SHdmY1VFeW92U0ZpTVFwb1h5bUU0QU04ZjJZVmNNWEltV1JpUTVvcnVfMkJ2NGpzTmo5ak4zb0lNdw?oc=5)
-
----
-
-### [JuanPa Zurita revela que tiene TDAH y cómo afecta su relación con Macarena Achaga - TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMitgFBVV95cUxORXY1RGd4SWJGZ0VPdmd5MFVFdXBBc2xnd0paZFVvb2xmTXZiSHdmMGJXYVRFYnVKNm9Scm9jZGE2em9uQ0xJcmFIUTB6UldLS2dvaENLSkJkUmR5NEUzenJWb2kwQnFKYV9Hb1Fxc1lGS0w0WFI4czc2a1VqNHBMbjVWLUk2NnhwYnpmUXBlU1MtUWEzSW90UzdFbzZIczVwckFUSC1valFya2xBaE44V2daQjBIUQ?oc=5)
-
----
-
-### [Las familias con TDAH reclaman más profesionales y recursos terapéuticos en Segovia - El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RGVnktcHpPTGRqZzhnb2JSNDJmUmhZN2V1RWJ6TzJkUkw2SDNyQ2d5ZUFfYkNSWEhMeXRxTTljWDRkSmRDbTdNWkQ0eF8tWm5ZZmp3RnROUVZscFV4MGFvSkpkX2JxZlJqOUt6a3hzLXlFaWdBNmdWMVozeWxmNEFhLUV0SlRoZHI3RjFsUGl1RWVRVnlWc3lJWEZNWVJjanBQQ1Y2RVJFNnFxMnhmMG02b0kzTTFWMl9Cejc2SURVSnl4RW50RjZn0gHPAUFVX3lxTE1hazZ1WXc5MEJoUVZCQ3RTRVhNSk1kQ0s0SkEyMTRsTGlGSEdNdDhHakxGb1QwcnloV3hxb25zSGRPQ0Mxck1Va1ZFbnR5MzVKbDVFQzVJVy10TGhSTUJZdnhXZ0wtNU5QSk9zRUU5aG4tQnR0S1pqc3loUUMzMnkzZ1liNVhzd1JfWnJ2UFpzZlBPR2RESlpNclBNQU5VaTJKbDRuUm5pd0xzNW56eDNiVUM2bXZlenZUM0RtOEtwWWdtNU01dnZWbFlPeWgzYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Varenicline. 10 indicaciones predichas."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Varenicline
@@ -151,6 +151,16 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNSUXBXS2ZuZ0pOQVl5cWZXMDY3ODJvc0NSSnBMRTA5Sl9JeXdUUmhra3BDam9VOHFOeE45NElEOGxHRXd5Q1Noemt3SmlKTEVDU05sZ0dKTnpRX0hfNk5XZ3NpcWxObEtZcXFXaHJZQXZQYWVfSFFieGROVmd4Zy1lZXVsWTRlNXBPN241ODNZV09Ja2ozWmc4TUdIcjI5OUZvRnJLR19wX193cjFVeEJPN3JId2NZWk5HTkhsQWV5TGhJNXo5WWdtNHJQLWdEWE0zNFJNZkNIVnc4b3hxUdIB8AFBVV95cUxQLU9ySV93Ym0zLWpzcmZZLUpaTzNzTTVRY3N6d29CSUZmdXE1R3N3eEQzY0pCV3lrX0N2UUZ4YldYZ0FjTEtJOF9DX1l2SU11MUtpeFVWWmZpSF93UU9NaWdnckhjS21FdTkxZ1ozcE1OQmNQN3hpbU83aVptX0t3QkNnc2cwYUVPeE5aS1JXZzhpVUgzUFpRcmhwd3RsTTRnTjNyMm1rWGF1LXB4WUZqWXRsRHJITUhzSjJCdm1rOG5QZUNna28tZWNieUxJR1p6U2MzeTQ3YXE1dDU1c2JJODZPcU0tTTI2RE55aWZqN2I?oc=5)
+
+---
+
+### [Minoxidil oral: de antihipertensivo a posible blockbuster de la alopecia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcV
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Diario Noticias De La Calle de Misiones](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzlVTDZTcjhfUDVxRlZJdGNuM1FOTGhyRTVhMzY5UHdIdk4xQUFacmQwSDd5M1prdFpTSUxVVUhNTjE5T0p3NXBKVnlhQlpLbHlqcEtRQm1iYjFRcU5XaFpkUU9TZ25ldEtWaHc4YkFIUmNONjNIZENRNGZxUGV4Mko0OE53RnNJT1lVTHcwZGM1U1FwSGxiVXRYaHpPS3FjM05EX0RLWjhnLUVOREs3WlJFeFAyNWRhNWVWVklRbzZESktBa0Z6a1BBUTh3RmdEa2NIWl9YRkp4cFdXTDBVaWZkMmlONVHSAewBQVVfeXFMTmpIRlZyUXR2OUdtTmotSkIteXBjcVotUWdmR3hOUUl0V1JfR1ZmTlBNTENVZnh1eGY5ZjVmVFZWLTJTYzdLazdUcUJJclNuRmtGUVdab09FQ1VUUW9EMkIyN3E0SGpZbzFwT2luOEkyWklhOHRJUVJiV01od2xMQXJTVHM1bG03WUlMZzUzcFlFa3JKbjNadHY5SHdvaHg3cG5DYXdpajdxWVcySW4tZm15c3BnVFI1eENydG1jaWNfZ0dMVE93VWI1M2R3UU00YU5abFg0M0YtYzhnV3BTaVJtX0NkZXN1UXVzbHY?oc=5)
-
----
-
-### [Más de 4 millones de argentinos viven con migraña y la mayoría demora una década en recibir tratamiento](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TWVEX1hLanNoVWxMU1VzaEQ4NDdtM2RDMkw1WUxmRUlpUDFSRlV0ZnpyR2JmLUVaT0NtWFQ4cVhKcXJNaGJ4OHdOZ29tSW93dlpmWjJPWTVaTVUta0lMVHJkZ2c4cWZTcWJaSjZuNEoySGJsVjNHRFE1cnBfQjFLNElGN2F4UWUtQ2xfWW9wWE5ZMGNTak5xdXhrLUhhc3FCMDhVZWtGSVZuX0psblFkY25KUnZzdmE4eVhNNkxkM2hTMVB1OHI1TEhCRlpTZmkzc2JnNzVtbjYwZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Perfil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TWVEX1hLanNoVWxMU1VzaEQ4NDdtM2RDMkw1WUxmRUlpUDFSRlV0ZnpyR2JmLUVaT0NtWFQ4cVhKcXJNaGJ4OHdOZ29tSW93dlpmWjJPWTVaTVUta0lMVHJkZ2c4cWZTcWJaSjZuNEoySGJsVjNHRFE1cnBfQjFLNElGN2F4UWUtQ2xfWW9wWE5ZMGNTak5xdXhrLUhhc3FCMDhVZWtGSVZuX0psblFkY25KUnZzdmE4eVhNNkxkM2hTMVB1OHI1TEhCRlpTZmkzc2JnNzVtbjYwZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>37 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>38 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (38)
+
+### [El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">resfriado común</span>
+
+<span class="news-basis">Relación: “resfriado común” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+---
 
 ### [Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
 

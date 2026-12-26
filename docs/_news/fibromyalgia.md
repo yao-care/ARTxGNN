@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fibromialgia (fibromyalgia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fibromialgia (fibromyalgia). 27 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre fibromialgia (fibromyalgia). 28 noticias, 3 medicamentos relacionados."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>27 noticias</strong> y 3 medicamentos relacionados.
+<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>28 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «fibromialgia» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
 
 ### [Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
 
@@ -55,6 +55,14 @@ Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U
 2026-12-22
 
 Fuente: [La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0xrWlg1LUlPaVN4UDAyeWk3bkFfak9SVGRCY2tyUjB6RzBnM0UyOUxoSjdRcnlZeUstNHpqbVp3RVlHQzRFTDNCcVFIdWR5WDVzRFhDUERJVGh4RUl5UUNjUjJNdTBTN2YxYXVaRGt2dXVwbnFOY3l1U25VaFNVZmRPaUlJYnVObV9JQ3A5Xy0xVEFpVnVuOUdQRDFUdDRNLWFHWklkbS1XTW1KVl9iUkJHYmxCN1hpQk5iV2Yyck5PbFhpbFQ1MG5pUFQxSU10ZTA5ZzNyT3JZdlhLdWFiQkJpSXl0MGhDaDAzVkd1TkN6bUZPZE5Bc1RUVDE3WXRrTjdZdjROWUFOck5pUk1j0gGUAkFVX3lxTE84ZW04YzlzN3docU1kbVRialprQTRCbUstLUp0N0VTMm5jVHNnSERKSVhQUnpIak1qUzlFOXFzdUNhdE42ZzRyOEpzNWt3OTNJQVZIV0xXaldlcFBUR0VKREZtbTFrR2VXVTlVa0p4V3g1WVpWd19xUVNteFIxTTNQdEsyWVJ1OVY4NFNSbGItYmdiNllJNlAtUEJ6ZHVOY1A1NUxBUHVST0wxRzh2SFk3MTFRS0JxRmZQbElrZXdFZWxnTFlTcWhBMFJsX0dpVVp1YkJKaUgxZVJBc1JZdUk0T3J4dXZ0eGFxc0JVbS1STFBqRVhVNEZOdEJfTEFxRGhtaDJDTXdjRTBvbjRRSkxENzZFSg?oc=5)
+
+---
+
+### [El Gobierno de Castilla-La Mancha apoya a Fibroreal con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - Gobierno de Castilla-La Mancha](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5)
+
+2026-12-22
+
+Fuente: [Gobierno de Castilla-La Mancha](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5)
 
 ---
 

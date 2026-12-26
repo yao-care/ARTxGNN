@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amiodarona. 9 indicaciones predichas."
 permalink: /news/amiodarona/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Amiodarona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amiodarona?">
-<strong>Amiodarona</strong> tiene actualmente <strong>29 noticias</strong> y 9 indicaciones predichas.
+<strong>Amiodarona</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina las indicaciones predichas por IA para Amiodarona con las �
 <p><a href="{{ '/drugs/amiodarona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (35)
+
+### [La última gota - EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUQ?oc=5)
+
+---
+
+### [Magia y humor sin palabras en el Principal de Palma con 'Gota' - Ultima Hora](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9BZjNUU1NwWkNad1lmejI1dUk3WjRYZ0N2WG1fWWtodHNvN3cxU1VCVFdwRjhiTENjNUdMTk1VUkxpdnhLOTNXWDVEY21ScDVjaU5EaHRFLUE1MjhzN2lkMms1S1JBYVF5VUVvaHg5U1NFTE8tYUotbjhFMTJlZmUzdFhvcThjRXI5Q2kzb2xtQVdmNE9DN0dYYU91Qmotd0E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9BZjNUU1NwWkNad1lmejI1dUk3WjRYZ0N2WG1fWWtodHNvN3cxU1VCVFdwRjhiTENjNUdMTk1VUkxpdnhLOTNXWDVEY21ScDVjaU5EaHRFLUE1MjhzN2lkMms1S1JBYVF5VUVvaHg5U1NFTE8tYUotbjhFMTJlZmUzdFhvcThjRXI5Q2kzb2xtQVdmNE9DN0dYYU91Qmotd0E?oc=5)
+
+---
+
+### [Oberá: DÍAS SIN UNA GOTA DE AGUA. 43°](https://news.google.com/rss/articles/CBMifkFVX3lxTE5yQ2JBcmtkNlVRVXZxakN6QWNjRW1HZHhkMC14eXBYcXRkTG5XSTZ2eWRoMWM3Y2ZCbXJJcGtnY1NqRE4zQzZBTEtZQ2gtNUNuTU0wcGozTzhQNnkzcmhJZUw1UEdTTDlpVmRlSXRfM3UxWTQ1d2k0azNkNkdqdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [INFOBER](https://news.google.com/rss/articles/CBMifkFVX3lxTE5yQ2JBcmtkNlVRVXZxakN6QWNjRW1HZHhkMC14eXBYcXRkTG5XSTZ2eWRoMWM3Y2ZCbXJJcGtnY1NqRE4zQzZBTEtZQ2gtNUNuTU0wcGozTzhQNnkzcmhJZUw1UEdTTDlpVmRlSXRfM3UxWTQ1d2k0azNkNkdqdw?oc=5)
+
+---
+
+### [Papá Noel recibe a decenas de niños y niñas en La Gota - HOY Navalmoral](https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2NZNXRMX2kxZEJ1SktkQnNNeXBuczB6SnVfc3dpUGhqSmRfOGdsTno4R1ZpaHBFblhGd3FyREgydjQwV21rNU9lRlB3RjRYU3BzQWdtUUptb1VPRWZXWjE0azVxSVNMMHpjSTZ3WHNHWVZ6cTBxcGFiSjQwMjU4YXpQZW1nU3ZhQjhUSVlZYmk1QUJ50gGaAUFVX3lxTFBvbW9wLUN5OHNYblFmcEFLc1Z6S2NaX1A0QXM1b2FRX0ltR3VXbElXOHNTWmVEaXY4ZnNwN0Fka3hIM0paREZFdWNYaWE0aHN5ZFdOX0k0YXpDN1VRWV9tRnNoaGJ5MGE1VTdQNFFVY09WcUl4dGxhZHBOSXFOZVAyYkNIa1ZPWnlRSnkteW52WURNNDVKOGRSN3c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [HOY Navalmoral](https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2NZNXRMX2kxZEJ1SktkQnNNeXBuczB6SnVfc3dpUGhqSmRfOGdsTno4R1ZpaHBFblhGd3FyREgydjQwV21rNU9lRlB3RjRYU3BzQWdtUUptb1VPRWZXWjE0azVxSVNMMHpjSTZ3WHNHWVZ6cTBxcGFiSjQwMjU4YXpQZW1nU3ZhQjhUSVlZYmk1QUJ50gGaAUFVX3lxTFBvbW9wLUN5OHNYblFmcEFLc1Z6S2NaX1A0QXM1b2FRX0ltR3VXbElXOHNTWmVEaXY4ZnNwN0Fka3hIM0paREZFdWNYaWE0aHN5ZFdOX0k0YXpDN1VRWV9tRnNoaGJ5MGE1VTdQNFFVY09WcUl4dGxhZHBOSXFOZVAyYkNIa1ZPWnlRSnkteW52WURNNDVKOGRSN3c?oc=5)
+
+---
+
+### [¿La gota concomitante empeora la actividad de la artritis reumatoide?](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVYxdFAyT2k1Q1M0NmtqOXdGODIxdGtwQVVKRzd2LUZXdU85TE5QVEw1RnhiZXlqUEZZZmhxdHpZSlJidmxtSms3UUxBNV91bWpJdGQ2cXEwWEMwdi16NllIbndpMXlDWEJZZ0J1NVg4RUpGY3JzMHJhZ3RBUVptdEZnUDNmcVZ5aG0wYW5ZbU5MMUpOQ0pVck1xOS1rY0Jfd2kzMFA4OUJCYUJoU2FiQmpkSExTb3pScDBYQ3RtaXVaTzd3RFNqNTl0bkRBMTV0aUt6VEtaOVNaQlNJaHJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artritis</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVYxdFAyT2k1Q1M0NmtqOXdGODIxdGtwQVVKRzd2LUZXdU85TE5QVEw1RnhiZXlqUEZZZmhxdHpZSlJidmxtSms3UUxBNV91bWpJdGQ2cXEwWEMwdi16NllIbndpMXlDWEJZZ0J1NVg4RUpGY3JzMHJhZ3RBUVptdEZnUDNmcVZ5aG0wYW5ZbU5MMUpOQ0pVck1xOS1rY0Jfd2kzMFA4OUJCYUJoU2FiQmpkSExTb3pScDBYQ3RtaXVaTzd3RFNqNTl0bkRBMTV0aUt6VEtaOVNaQlNJaHJB?oc=5)
+
+---
+
+### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTXRHMXhkU1V4Q2JCN19BX1hCQmxuY3ZlUkxKcUFsUl9QMC0tZDRLOUVqNWxFckpXb1pvR1pOMXpXUXNhaUFMOTFDUVozdUJuaXFwbTRDMzQ1UTh6eVZyTHM4Qi1jMEJ1WnRxWFF0LW9oZ1U1eS1wdHFaNW1HSlJfUEUwNEpqak1FN0ZVdUg3RS1odk9faEZfek1yaHJNajM5c3lnUlFTWmpxM2VsWjNqTWNZblB6R0hULWRfR1NaMFI5Z2JUcTcyTEE4R0J1Sy1VLVk4S0pYZ2tOZm42b0ZSQmJRSjJpZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTXRHMXhkU1V4Q2JCN19BX1hCQmxuY3ZlUkxKcUFsUl9QMC0tZDRLOUVqNWxFckpXb1pvR1pOMXpXUXNhaUFMOTFDUVozdUJuaXFwbTRDMzQ1UTh6eVZyTHM4Qi1jMEJ1WnRxWFF0LW9oZ1U1eS1wdHFaNW1HSlJfUEUwNEpqak1FN0ZVdUg3RS1odk9faEZfek1yaHJNajM5c3lnUlFTWmpxM2VsWjNqTWNZblB6R0hULWRfR1NaMFI5Z2JUcTcyTEE4R0J1Sy1VLVk4S0pYZ2tOZm42b0ZSQmJRSjJpZw?oc=5)
+
+---
 
 ### [ICIGA–UNSA PARTICIPA EN EL CIERRE DEL PROYECTO “GOTA A GOTA, SOSTENIBILIDAD QUE BROTA” JUNTO A LAS UGEL AREQUIPA SUR Y NORTE](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZE82SGdTRHFMbUpTNi1FODlQeVgweHllRks2NzNnU3ZHUTZReGtxN19ja3hDVkxod0lnY09HaU14Y1VubS1LXzgyV29GNEp1YjFYaVhDSGtHNXViMXBwenRTOVZReXZQS2M4VVRqMVNRZTBva1EwWDVrQ1psalRkNXRlMVZEeVN4MFhQeGpMQ3N4bkZjWnRUZ0lpTVN1VjllcGJn?oc=5)
 

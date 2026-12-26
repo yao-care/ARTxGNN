@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Dexketoprofen
@@ -141,6 +141,16 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [La Comarca de Puertollano](https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0xrWlg1LUlPaVN4UDAyeWk3bkFfak9SVGRCY2tyUjB6RzBnM0UyOUxoSjdRcnlZeUstNHpqbVp3RVlHQzRFTDNCcVFIdWR5WDVzRFhDUERJVGh4RUl5UUNjUjJNdTBTN2YxYXVaRGt2dXVwbnFOY3l1U25VaFNVZmRPaUlJYnVObV9JQ3A5Xy0xVEFpVnVuOUdQRDFUdDRNLWFHWklkbS1XTW1KVl9iUkJHYmxCN1hpQk5iV2Yyck5PbFhpbFQ1MG5pUFQxSU10ZTA5ZzNyT3JZdlhLdWFiQkJpSXl0MGhDaDAzVkd1TkN6bUZPZE5Bc1RUVDE3WXRrTjdZdjROWUFOck5pUk1j0gGUAkFVX3lxTE84ZW04YzlzN3docU1kbVRialprQTRCbUstLUp0N0VTMm5jVHNnSERKSVhQUnpIak1qUzlFOXFzdUNhdE42ZzRyOEpzNWt3OTNJQVZIV0xXaldlcFBUR0VKREZtbTFrR2VXVTlVa0p4V3g1WVpWd19xUVNteFIxTTNQdEsyWVJ1OVY4NFNSbGItYmdiNllJNlAtUEJ6ZHVOY1A1NUxBUHVST0wxRzh2SFk3MTFRS0JxRmZQbElrZXdFZWxnTFlTcWhBMFJsX0dpVVp1YkJKaUgxZVJBc1JZdUk0T3J4dXZ0eGFxc0JVbS1STFBqRVhVNEZOdEJfTEFxRGhtaDJDTXdjRTBvbjRRSkxENzZFSg?oc=5)
+
+---
+
+### [El Gobierno de Castilla-La Mancha apoya a Fibroreal con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - Gobierno de Castilla-La Mancha](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Gobierno de Castilla-La Mancha](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUN
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Memo.com.ar](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXbS1uUjlQZ0dHemFmVEJuclBvQzA1cll1QTBpWDFrYWRDMjRkZ2FHR1g0cEpOWW9oaEJWY0JrN1VfVFpzU3g3Y2lBcmJtSlBkbnNKMFRReWpEOEpuaFBkbUhkSl9KN3FXODNSNDFoNTlxNzNuZDdyV1A5Z25TMjAxNVZKa1JUOGNSY3NMQ0ZFTmJoMUJFSkdvam5RejczYjEyTDBnaHB1MmxUaHpGdlFhUGVjWk1nTHpWUXJR0gHDAUFVX3lxTE13Vm96VHE3dHZXd2w4YkpydmFYT2lBMUxCdkhBRGNjVTFLdnJGN2dhbkFHSjVFRmIzbzBreEswc0hSRWdsbVhVX3hJenlEblRxc0pmcTFRT3lfSElMRDZncm9jWmVkXzVVYW4tbXlpTEI1WXJvOF9IeUFzTlVRa05lUW1iOTZoTDdnMGhiamdGOVdoQWNDUXg5RHNZWUEtWHdYS0hnSnY4aEM2Y0Z5R1FhaVVQTWhmTGZfbUZOc2tSZXpKWQ?oc=5)
-
----
-
-### [Una entrerriana representó al país en una alianza mundial sobre migraña y cefaleas - La voz 90.1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclk1VE1WTS1nUlZsVFJOWVNabUhQOTM5eVJoWXJEbnhULWpmZUlmb2t5YXpuWHRvNUJzTU9sNG0wVWpzTC1Bc1ppWnFvbXVQcTJpY3VsNEdXZjVmTmdxdnlzTDJvR3VyaDNnd2drLU5oVGRoeTdiQ2haempFaXByQTZJMFdfLU5EVGlLZDE1VXNpMUs4US1jYmtIRkw2TGE4SjJOLUp2dmk4QzhJTndMLXNvck13Y1ZD0gGyAUFVX3lxTE9mcWdzXzlVWDdMUC13aW5abE1GQUVxeTdTWllNVGdzV3htLUhKUmpGS3lqWlFUc3FhVmJMa0ppUVhxTGkxZW8wbWRQWXVmcmZfWXZRNF9oLU5ObzV5Znl0V1dzWFhqSVY2TkJ0VlZ4Z28tLVFmSkFRZXJzOXBtSlpJa3dad05EVVVOMjhtdzZFUXROckFlbS1QN3IwN3ZEb0pmR1ptSjdiYXNWLXpLYmFDWFE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclk1VE1WTS1nUlZsVFJOWVNabUhQOTM5eVJoWXJEbnhULWpmZUlmb2t5YXpuWHRvNUJzTU9sNG0wVWpzTC1Bc1ppWnFvbXVQcTJpY3VsNEdXZjVmTmdxdnlzTDJvR3VyaDNnd2drLU5oVGRoeTdiQ2haempFaXByQTZJMFdfLU5EVGlLZDE1VXNpMUs4US1jYmtIRkw2TGE4SjJOLUp2dmk4QzhJTndMLXNvck13Y1ZD0gGyAUFVX3lxTE9mcWdzXzlVWDdMUC13aW5abE1GQUVxeTdTWllNVGdzV3htLUhKUmpGS3lqWlFUc3FhVmJMa0ppUVhxTGkxZW8wbWRQWXVmcmZfWXZRNF9oLU5ObzV5Znl0V1dzWFhqSVY2TkJ0VlZ4Z28tLVFmSkFRZXJzOXBtSlpJa3dad05EVVVOMjhtdzZFUXROckFlbS1QN3IwN3ZEb0pmR1ptSjdiYXNWLXpLYmFDWFE?oc=5)
 
 ---
 

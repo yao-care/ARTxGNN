@@ -1,7 +1,1140 @@
 {
-  "generated": "2026-12-25T22:45:50.750473+00:00",
-  "count": 1272,
+  "generated": "2026-12-26T02:55:40.472989+00:00",
+  "count": 1286,
   "news": [
+    {
+      "id": "ec33c3310bac",
+      "title": "La última gota - EL PAÍS",
+      "published": "2026-12-26T02:30:00+00:00",
+      "sources": [
+        {
+          "name": "EL PAÍS",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            },
+            {
+              "slug": "nitrofurantoína",
+              "name": "Nitrofurantoína",
+              "url": "/drugs/nitrofurantoína/"
+            },
+            {
+              "slug": "rivaroxabán",
+              "name": "Rivaroxabán",
+              "url": "/drugs/rivaroxabán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82592085d454",
+      "title": "Analía Franchín recordó la operación que atravesó y reveló su fobia a la anestesia: “Me daba terror no volver”",
+      "published": "2026-12-26T00:10:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1RFZXYyVHRZOU1ObzBrV3MyY1JUNnJ2bC1UQjZyV1NHZVM1SW5UcnQ3UE1kMXlFUDk3R09rd20yOVlTY3F6LUtfdzg1TVI0Ymg3YU1lcFdTRlhIdmc1SS11QkJTeG9aYVktY08yaV9MdUo5OXd4NzRLRkNpU0tjeksxNXhFMlZCRURpdlJMSkZKMnZ1ZGVyT2ZqQzRCWWsyNEhfOW1JSGpCZ1NjUkxYWk43UmlSQzhMMGliWWE5M3V4WF9HSjR6RVBDWjk1UThpS3RmRjVIcmRYc05iSFd4SElFTWZPcDDSAYICQVVfeXFMTmE2MUp1LTdXa3FrYzVrR0w4MEZWUDNFV3YtbVpxLU1WdE5IOUZ6X1FSSjQwN1lvZVJkaTRmXzlJQ1o5dV9PMFY1NTUwTFJybFZ2aDViMURKTGcwLUFzNFVRNGNYOFUzYk1RVVg1Z2lZZVVRbUtwSDJBLURpXy1xMG1zdnVrX21BMkZZcFJMME1Ud1FvSUw5MVd5M0xSa2lhR2ZYRFhObHM1TjRrUGFQSzhUdXNvSkdpYVdraEhLdTNGZ25TY2Y0NFRJdkp2TnVuSDZYbVkxb1dwdFZZUU9Fc0tPUG94ekx0V3BwaHBGN0o1SjY1SFlPQ1BqQjhjN3dnRkVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4647c16389d4",
+      "title": "Magia y humor sin palabras en el Principal de Palma con 'Gota' - Ultima Hora",
+      "published": "2026-12-25T23:02:39+00:00",
+      "sources": [
+        {
+          "name": "Ultima Hora",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW9BZjNUU1NwWkNad1lmejI1dUk3WjRYZ0N2WG1fWWtodHNvN3cxU1VCVFdwRjhiTENjNUdMTk1VUkxpdnhLOTNXWDVEY21ScDVjaU5EaHRFLUE1MjhzN2lkMms1S1JBYVF5VUVvaHg5U1NFTE8tYUotbjhFMTJlZmUzdFhvcThjRXI5Q2kzb2xtQVdmNE9DN0dYYU91Qmotd0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            },
+            {
+              "slug": "nitrofurantoína",
+              "name": "Nitrofurantoína",
+              "url": "/drugs/nitrofurantoína/"
+            },
+            {
+              "slug": "rivaroxabán",
+              "name": "Rivaroxabán",
+              "url": "/drugs/rivaroxabán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "529619a8188b",
+      "title": "Oberá: DÍAS SIN UNA GOTA DE AGUA. 43°",
+      "published": "2026-12-25T22:11:08+00:00",
+      "sources": [
+        {
+          "name": "INFOBER",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yQ2JBcmtkNlVRVXZxakN6QWNjRW1HZHhkMC14eXBYcXRkTG5XSTZ2eWRoMWM3Y2ZCbXJJcGtnY1NqRE4zQzZBTEtZQ2gtNUNuTU0wcGozTzhQNnkzcmhJZUw1UEdTTDlpVmRlSXRfM3UxWTQ1d2k0azNkNkdqdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            },
+            {
+              "slug": "nitrofurantoína",
+              "name": "Nitrofurantoína",
+              "url": "/drugs/nitrofurantoína/"
+            },
+            {
+              "slug": "rivaroxabán",
+              "name": "Rivaroxabán",
+              "url": "/drugs/rivaroxabán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a91ff3369ea",
+      "title": "Parricidio en La Plata: un hombre fue asesinado de varias cuchilladas por su hijo, que padece esquizofrenia - La Nación",
+      "published": "2026-12-25T21:29:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70aec86dc43c",
+      "title": "Un agente de policía móvil dona plaquetas para salvar a un paciente en estado crítico con hemorragia cerebral.",
+      "published": "2026-12-25T11:01:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHZ4RzdqX1N2cXlmWVAxeUpZaFRYOFBiMEpiWWNBaHc5Y3lUaUhORTB0X1NEdzFnMGlVcUVMcGFhTUpja29pdGVWSjFLd1ktaThuOEpEMzRXN1pVYVYxRGZkQTF4bUhEVVQyOUIxTWVpV2thVktycHVURXc1SXNRdVlTUHU1ZkNDckhFTDZBY1dLcnR4bWlVOHdRNFZrTTJvUzNJeTdRcVoyM2NP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartán",
+              "name": "Telmisartán",
+              "url": "/drugs/telmisartán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f0e7f8b7fe4",
+      "title": "Papá Noel recibe a decenas de niños y niñas en La Gota - HOY Navalmoral",
+      "published": "2026-12-25T10:48:48+00:00",
+      "sources": [
+        {
+          "name": "HOY Navalmoral",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2NZNXRMX2kxZEJ1SktkQnNNeXBuczB6SnVfc3dpUGhqSmRfOGdsTno4R1ZpaHBFblhGd3FyREgydjQwV21rNU9lRlB3RjRYU3BzQWdtUUptb1VPRWZXWjE0azVxSVNMMHpjSTZ3WHNHWVZ6cTBxcGFiSjQwMjU4YXpQZW1nU3ZhQjhUSVlZYmk1QUJ50gGaAUFVX3lxTFBvbW9wLUN5OHNYblFmcEFLc1Z6S2NaX1A0QXM1b2FRX0ltR3VXbElXOHNTWmVEaXY4ZnNwN0Fka3hIM0paREZFdWNYaWE0aHN5ZFdOX0k0YXpDN1VRWV9tRnNoaGJ5MGE1VTdQNFFVY09WcUl4dGxhZHBOSXFOZVAyYkNIa1ZPWnlRSnkteW52WURNNDVKOGRSN3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            },
+            {
+              "slug": "nitrofurantoína",
+              "name": "Nitrofurantoína",
+              "url": "/drugs/nitrofurantoína/"
+            },
+            {
+              "slug": "rivaroxabán",
+              "name": "Rivaroxabán",
+              "url": "/drugs/rivaroxabán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5561b7d11ada",
+      "title": "El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.",
+      "published": "2026-12-25T03:18:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "resfriado común",
+          "related_drugs": [
+            {
+              "slug": "metadona",
+              "name": "Metadona",
+              "url": "/drugs/metadona/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbina",
+              "name": "Yohimbina",
+              "url": "/drugs/yohimbina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fe7df3373f7",
+      "title": "Hallazgo del CONICET: un fármaco digestivo debilita a un tumor cerebral agresivo",
+      "published": "2026-12-24T17:01:00+00:00",
+      "sources": [
+        {
+          "name": "iProfesional",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazlaNzZKV0ZFT3FDVGMxQVFIdTJ5dERsa1J5aHpoOHN1UTZZeGtabGtwSjVMSkEtUzZtOTdrQkhFa0t0OVdqSTJxa0d6NG5XYWVYVEsxUUMyN3h1WXZPeGhDZDNraUx6XzdQT3E5QlRiOXpmc0dIWVlhdW9EUmp1YTFkQ3FjX2VGSlpJc2d5MTlUMFlwTnk3X1hqUnVHM3F6ejZJc3lzZ0FWTDc1VExiQ1hEQ291emh4cHAtby130gHDAUFVX3lxTE12RlN1bGlteU1wOXlIYl9ZY2J1cnJXWjhvcG9yLV9SbGp6UnMwZVFrZXNNX2tVdTJBVy1LRnhsQlJuQW16c0R6eFJ0VWFTSGRIX1J5dEFMVXdhM1B5bG83cnh3ckJSUTlSdndzUE1pTDVLMDRxQ2FTUDBTZ0RuOWN4TnFpNEVHTWp3VTlnODNWUUxkaDZuMGtDMDNhRktMLU50U1dRVHlNRmxyNkphU0VhMHRYV2NISm1QYnUzWm43Q2REdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77f5bf07283c",
+      "title": "¡Imagínese! / Esquizofrenia de temporada - El Sol de México",
+      "published": "2026-12-24T14:35:51+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkxCLWNFYzNHQ3lmVjlnTGMwQkxwTUVSellmLW94NFU1eU8tZExLUlNPSFR2bTYyVlZaQXRRVGgyNFFuZE1vZElzTkUyajFBclZVMEpyZ1diWnpNdURtYlF5YktqQU9UYlVaN25CelVwZ2w5ZHBQQ3pOQ292MkRYVk5uX2YtdkxuRjRRTWZzRDNGUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec565da259af",
+      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
+      "published": "2026-12-24T13:02:39+00:00",
+      "sources": [
+        {
+          "name": "El Periódico",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3f2382919aef",
+      "title": "¿La gota concomitante empeora la actividad de la artritis reumatoide?",
+      "published": "2026-12-24T11:26:15+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVYxdFAyT2k1Q1M0NmtqOXdGODIxdGtwQVVKRzd2LUZXdU85TE5QVEw1RnhiZXlqUEZZZmhxdHpZSlJidmxtSms3UUxBNV91bWpJdGQ2cXEwWEMwdi16NllIbndpMXlDWEJZZ0J1NVg4RUpGY3JzMHJhZ3RBUVptdEZnUDNmcVZ5aG0wYW5ZbU5MMUpOQ0pVck1xOS1rY0Jfd2kzMFA4OUJCYUJoU2FiQmpkSExTb3pScDBYQ3RtaXVaTzd3RFNqNTl0bkRBMTV0aUt6VEtaOVNaQlNJaHJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            },
+            {
+              "slug": "nitrofurantoína",
+              "name": "Nitrofurantoína",
+              "url": "/drugs/nitrofurantoína/"
+            },
+            {
+              "slug": "rivaroxabán",
+              "name": "Rivaroxabán",
+              "url": "/drugs/rivaroxabán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cacb7e2a338b",
+      "title": "Una terapia de ARNm reduce la hiperactividad inducida en ratones en un estudio sobre esquizofrenia",
+      "published": "2026-12-24T10:40:00+00:00",
+      "sources": [
+        {
+          "name": "https://fomoera.com/",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "orfenadrina",
+              "name": "Orfenadrina",
+              "url": "/drugs/orfenadrina/"
+            },
+            {
+              "slug": "pramipexol",
+              "name": "Pramipexol",
+              "url": "/drugs/pramipexol/"
+            },
+            {
+              "slug": "ropinirol",
+              "name": "Ropinirol",
+              "url": "/drugs/ropinirol/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "selegilina",
+              "name": "Selegilina",
+              "url": "/drugs/selegilina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4588b84c4351",
+      "title": "Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores",
+      "published": "2026-12-24T09:25:17+00:00",
+      "sources": [
+        {
+          "name": "Merca2.es",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTXRHMXhkU1V4Q2JCN19BX1hCQmxuY3ZlUkxKcUFsUl9QMC0tZDRLOUVqNWxFckpXb1pvR1pOMXpXUXNhaUFMOTFDUVozdUJuaXFwbTRDMzQ1UTh6eVZyTHM4Qi1jMEJ1WnRxWFF0LW9oZ1U1eS1wdHFaNW1HSlJfUEUwNEpqak1FN0ZVdUg3RS1odk9faEZfek1yaHJNajM5c3lnUlFTWmpxM2VsWjNqTWNZblB6R0hULWRfR1NaMFI5Z2JUcTcyTEE4R0J1Sy1VLVk4S0pYZ2tOZm42b0ZSQmJRSjJpZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarona",
+              "name": "Amiodarona",
+              "url": "/drugs/amiodarona/"
+            },
+            {
+              "slug": "carboximetilcisteína",
+              "name": "Carboximetilcisteína",
+              "url": "/drugs/carboximetilcisteína/"
+            },
+            {
+              "slug": "nitrofurantoína",
+              "name": "Nitrofurantoína",
+              "url": "/drugs/nitrofurantoína/"
+            },
+            {
+              "slug": "rivaroxabán",
+              "name": "Rivaroxabán",
+              "url": "/drugs/rivaroxabán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c0dd5cdd944",
+      "title": "Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia",
+      "published": "2026-12-24T04:00:52+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3eae0424c6e3",
+      "title": "Qué es la fibromialgia y por qué afecta más a las mujeres - Medios AZ",
+      "published": "2026-12-23T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medios AZ",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "709cf26b28d0",
+      "title": "Millones, divorcios y fobia a los medios: la vida oculta y hermética de Mary Kate y Ashley Olsen - Big Bang! News",
+      "published": "2026-12-23T16:35:00+00:00",
+      "sources": [
+        {
+          "name": "Big Bang! News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetina",
+              "name": "Fluoxetina",
+              "url": "/drugs/fluoxetina/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dd917b92f0e",
+      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
+      "published": "2026-12-23T13:25:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a198260f546",
+      "title": "No todo problema prostático es cáncer: conocé las diferencias y la importancia de los controles - Diario Huarpe",
+      "published": "2026-12-23T09:00:13+00:00",
+      "sources": [
+        {
+          "name": "Diario Huarpe",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aec93e6f7cda",
+      "title": "La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.",
+      "published": "2026-12-23T08:10:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "agrandamiento de la próstata",
+          "related_drugs": [
+            {
+              "slug": "bencidamina",
+              "name": "Bencidamina",
+              "url": "/drugs/bencidamina/"
+            },
+            {
+              "slug": "isoxsuprina",
+              "name": "Isoxsuprina",
+              "url": "/drugs/isoxsuprina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84b4d33badcb",
+      "title": "Minoxidil oral: de antihipertensivo a posible blockbuster de la alopecia",
+      "published": "2026-12-22T23:01:07+00:00",
+      "sources": [
+        {
+          "name": "PMFarma",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartán",
+              "name": "Candesartán",
+              "url": "/drugs/candesartán/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamida",
+              "name": "Dorzolamida",
+              "url": "/drugs/dorzolamida/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosina",
+              "name": "Tamsulosina",
+              "url": "/drugs/tamsulosina/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d37a1ce99ab",
+      "title": "Derrapó en su motocicleta por el pavimento mojado y sufrió una hemorragia cerebral - Contacto Hoy",
+      "published": "2026-12-22T20:29:31+00:00",
+      "sources": [
+        {
+          "name": "Contacto Hoy",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartán",
+              "name": "Telmisartán",
+              "url": "/drugs/telmisartán/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39c235a6b719",
+      "title": "San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple en una adolescente - Radio Popular San Luis",
+      "published": "2026-12-22T17:40:00+00:00",
+      "sources": [
+        {
+          "name": "Radio Popular San Luis",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "hidatidosis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "239f99ca59b3",
+      "title": "Histórico: San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple - Agencia de Noticias San Luis",
+      "published": "2026-12-22T13:19:00+00:00",
+      "sources": [
+        {
+          "name": "Agencia de Noticias San Luis",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmFPbTA2bjl5QXlnRWFqRkp6SXU0R3h1WWt2Rm9PWk85TWlvVDk2OVFXX2xFWE11TldHeHA4a3FMUkpQQW15aFoyRldMdHRkd3N0RHJUbk9GMXdwWVotVnFJc2gyZE92YzFnQ2xldmtSdmI3aUI5bGg2UkszUnR3Z0tOaV9nZDV5RE8tbjdBeWY5UW9SQXVBM2tHRkpNOGtxU1ZGQy15OFVNTTlYRHd1eDV2SXRUb1prcGFLdVlzOVpnU3l0WEpCeXFuejY1NUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "hidatidosis",
+          "related_drugs": [
+            {
+              "slug": "griseofulvina",
+              "name": "Griseofulvina",
+              "url": "/drugs/griseofulvina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e4ef6c56e63",
+      "title": "El Gobierno de Castilla-La Mancha apoya a Fibroreal con una chocolatada solidaria para visibilizar la fibromialgia y contribuir a sus terapias - Gobierno de Castilla-La Mancha",
+      "published": "2026-12-22T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Gobierno de Castilla-La Mancha",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzFrOTNzYlBvbG84M3V3OFJNSGgtZmVZRTJWbGViUjZRV2lnWHN4dXc3UU5UQUJqbnVya2cyRU5qc2tJNTJSemxuUWl2UVhYeEZpU2pWYWp6Y2kxREZ4ZF9DYnZmOHZBbzR0bG45YXlEZ1IxemdRcXhNck9qelQtVFRxenFCbHhoVzdlQmRFVnBZMmNsWHhNaGZLSFo0WFc5b2VEMEhUazd2MkNPeW9pUi0zOFFHeVhCeUI2LUhKZEVIUUtScFVTUlNaaW5vSi12R2dJb2hBU09FaUVkT0ZNZ3Y2ZV9RTFY0U1gyZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7049ebbce7d",
+      "title": "Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia",
+      "published": "2026-12-22T04:55:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Enfermedad ocular",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e0c320fd46a",
+      "title": "Una limpiadora con fibromialgia logra la incapacidad absoluta con el 100% de la pensión después de que la Seguridad Social intentara dejar fuera del juicio el cáncer de mama que le detectaron durante el proceso - Noticias Trabajo",
+      "published": "2026-12-21T13:16:18+00:00",
+      "sources": [
+        {
+          "name": "Noticias Trabajo",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZnp6WWo5TXFXNlpUNE5IYmlIVk44V1lkbGJrRmRvNHhpLUlGa1l6bWZTa3FUSWt5SWhrUjBmSllNLVBRejY1b0FaM003d2Joc0swcTRoM05SbUdSNi1XcW5EenBYUG16OGZzcm1QYXNFLUNEU1ZNWnRKOWlrOFp4aVFQWlJQVURTQ2RUbzRiWmtxRXlBdWI1bGRzTUE5TjI1aHpSU2h1ZWVqX1pOQndVcXp0cWE2dElXUG9HY1RlVVR5ZE5zTkM3QjVvbFFnczN5eTQ4QjItY2FKM1duYXViZGcyb25VYThRZW9DX3RRTzBxN3BUYlNJY0tKUFRxZ0xtdHY3VkFSQmx5TFEwUkFTUE1BTjlOaXU4V19PVm1ObTM1LTJ2emFVMFZMNWRmMU9mUDFsLVlSVjd0d1I2T01QSzJtMmx5STY1MmRLaTNRaklKRUlJRjVzMUdjVkdlR0ZFa0hGeDdHNEdKcEtmcWxoU0xxX1FoWlHSAfwCQVVfeXFMT3B4akY2YmJwQ2RlMG93Y1BWZkVMLWwyMmN6M1FiTzlsM2ZWMGduV3MxdnVIa2J3SnJuNDFUZGpGTGVTbGRYUUJaT05BV1hCUmZxdDhsb29MLVlnb2toaUQzbVJfQ3hKbmsyX0UtcmxlQkFQVlhyaER4VGh1RHFwNTQ1dHB4Yk55QzBNUjltQ1hmMm5jUFNHZTh4QjFhVXdkcFpoMGhCYWtrOVU2YmZvaEwxVXQxNW5paGxtUXRhQXo4WVJqYWJjLUJOSGJxTzNXNG5rRDVJZVVTdzhKQWgtMmZIRnU2LXo5NFU4dGVPb0hQV2lUZ0M0MEIzX2E0a1hUV2ZiN0gyWGxhdVFOM1UyLTk4bTBvT2JnNlNNTmZIaHJnS1YtTjdDb0MzSGpzd0dkbktGOUdqeDd3THhDaURPT3FKeG1iUnJsUWVVNHl6c2NmRXk1bnNjR3dmaUxDNFVXZktXRE85bmd6aVJMelR4eWlqNVpsLXBLckVPZWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "762364db5910",
+      "title": "Artritis reumatoide: 40 años de avances médicos transforman el pronóstico y evitan la incapacidad - Medicina y Salud Pública",
+      "published": "2026-12-20T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "artritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "532d08326c6b",
+      "title": "Qué es la fibromialgia, cuáles son sus síntomas y por qué se presenta con más frecuencia en mujeres - La Nación",
+      "published": "2026-12-20T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbdf4f87e18c",
+      "title": "Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco",
+      "published": "2026-12-19T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "Quadratín Tabasco",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4225a3443993",
+      "title": "Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia",
+      "published": "2026-12-19T09:08:00+00:00",
+      "sources": [
+        {
+          "name": "SoriaNoticias",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaína",
+              "name": "Procaína",
+              "url": "/drugs/procaína/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ca6d775d8594",
       "title": "TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México",
@@ -818,36 +1951,6 @@
       ]
     },
     {
-      "id": "1fe7df3373f7",
-      "title": "Hallazgo del CONICET: un fármaco digestivo debilita a un tumor cerebral agresivo",
-      "published": "2026-12-24T17:01:00+00:00",
-      "sources": [
-        {
-          "name": "iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazlaNzZKV0ZFT3FDVGMxQVFIdTJ5dERsa1J5aHpoOHN1UTZZeGtabGtwSjVMSkEtUzZtOTdrQkhFa0t0OVdqSTJxa0d6NG5XYWVYVEsxUUMyN3h1WXZPeGhDZDNraUx6XzdQT3E5QlRiOXpmc0dIWVlhdW9EUmp1YTFkQ3FjX2VGSlpJc2d5MTlUMFlwTnk3X1hqUnVHM3F6ejZJc3lzZ0FWTDc1VExiQ1hEQ291emh4cHAtby130gHDAUFVX3lxTE12RlN1bGlteU1wOXlIYl9ZY2J1cnJXWjhvcG9yLV9SbGp6UnMwZVFrZXNNX2tVdTJBVy1LRnhsQlJuQW16c0R6eFJ0VWFTSGRIX1J5dEFMVXdhM1B5bG83cnh3ckJSUTlSdndzUE1pTDVLMDRxQ2FTUDBTZ0RuOWN4TnFpNEVHTWp3VTlnODNWUUxkaDZuMGtDMDNhRktMLU50U1dRVHlNRmxyNkphU0VhMHRYV2NISm1QYnUzWm43Q2REdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "30582952e680",
       "title": "Yoar Corres, psiquiatra especializado en TDAH: \"Tu marcapasos temporal va a otro ritmo, no es torpeza ni falta de interés\" y señala la pieza que une diez conductas del trastorno - La Razón",
       "published": "2026-12-24T15:14:20+00:00",
@@ -954,25 +2057,6 @@
               "url": "/drugs/arginina/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ec565da259af",
-      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
-      "published": "2026-12-24T13:02:39+00:00",
-      "sources": [
-        {
-          "name": "El Periódico",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
         }
       ]
     },
@@ -1121,41 +2205,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e7049ebbce7d",
-      "title": "Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia",
-      "published": "2026-12-22T04:55:00+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Enfermedad ocular",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
             }
           ]
         }
@@ -3393,41 +4442,6 @@
       ]
     },
     {
-      "id": "5dd917b92f0e",
-      "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
-      "published": "2026-12-23T13:25:28+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a3b9fd877a30",
       "title": "Experiencias adversas en la infancia pueden desencadenar artritis en la edad adulta - IM Médico",
       "published": "2026-12-23T13:22:00+00:00",
@@ -3466,36 +4480,6 @@
               "slug": "baclofeno",
               "name": "Baclofeno",
               "url": "/drugs/baclofeno/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aec93e6f7cda",
-      "title": "La hematuria debida al agrandamiento de la próstata (5-6 veces su tamaño normal) requiere embolización en el hombre.",
-      "published": "2026-12-23T08:10:57+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTNJZHZobTVVbzNXdU83M1IySDBOZmEzSEl2RVZQNHFsNWkwWTh5dXlxYUdTd1JZREh0alpDbFk0dXVuVGVvaFF1TUtBYV9Qb3Q3RFEzeXRQajBSaUhROHZmTG13T0E5dGt3TEtrdXN4U2FDRkxaQmhEOHlwZkR2MF9EWjdLX0ZpbW5Rc3VmbHJhMG5VdWppSDlBcG1ZSHduMFVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "benign prostatic hyperplasia",
-          "keyword": "agrandamiento de la próstata",
-          "related_drugs": [
-            {
-              "slug": "bencidamina",
-              "name": "Bencidamina",
-              "url": "/drugs/bencidamina/"
-            },
-            {
-              "slug": "isoxsuprina",
-              "name": "Isoxsuprina",
-              "url": "/drugs/isoxsuprina/"
             }
           ]
         }
@@ -6119,41 +7103,6 @@
       ]
     },
     {
-      "id": "9c0dd5cdd944",
-      "title": "Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia",
-      "published": "2026-12-24T04:00:52+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7b09d015d7ee",
       "title": "ICIGA–UNSA PARTICIPA EN EL CIERRE DEL PROYECTO “GOTA A GOTA, SOSTENIBILIDAD QUE BROTA” JUNTO A LAS UGEL AREQUIPA SUR Y NORTE",
       "published": "2026-12-23T22:12:49+00:00",
@@ -6228,41 +7177,6 @@
               "slug": "rivaroxabán",
               "name": "Rivaroxabán",
               "url": "/drugs/rivaroxabán/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3eae0424c6e3",
-      "title": "Qué es la fibromialgia y por qué afecta más a las mujeres - Medios AZ",
-      "published": "2026-12-23T22:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medios AZ",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVpPb2U1TmtTQTB4S2ZOTlJtSGRaWldCV3l0N09leTdfSFgtSEI4WG1Mc040NXBSYjVfeG1UWkZyckRNWno5TUk2UmUxWWtOSGlyTmNEeXBmajU3ZkxsRDdhMkpkeHZlbWhQMkRjMWN2eElwdW5vZ2RtcmJ1bGNOTEl2eUtRR2pjTXBnT29NcVAxeHg2ZFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -6509,121 +7423,6 @@
       ]
     },
     {
-      "id": "1a198260f546",
-      "title": "No todo problema prostático es cáncer: conocé las diferencias y la importancia de los controles - Diario Huarpe",
-      "published": "2026-12-23T09:00:13+00:00",
-      "sources": [
-        {
-          "name": "Diario Huarpe",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3d37a1ce99ab",
-      "title": "Derrapó en su motocicleta por el pavimento mojado y sufrió una hemorragia cerebral - Contacto Hoy",
-      "published": "2026-12-22T20:29:31+00:00",
-      "sources": [
-        {
-          "name": "Contacto Hoy",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartán",
-              "name": "Telmisartán",
-              "url": "/drugs/telmisartán/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "39c235a6b719",
-      "title": "San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple en una adolescente - Radio Popular San Luis",
-      "published": "2026-12-22T17:40:00+00:00",
-      "sources": [
-        {
-          "name": "Radio Popular San Luis",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "echinococcus granulosus infectious disease",
-          "keyword": "hidatidosis",
-          "related_drugs": [
-            {
-              "slug": "griseofulvina",
-              "name": "Griseofulvina",
-              "url": "/drugs/griseofulvina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "239f99ca59b3",
-      "title": "Histórico: San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple - Agencia de Noticias San Luis",
-      "published": "2026-12-22T13:19:00+00:00",
-      "sources": [
-        {
-          "name": "Agencia de Noticias San Luis",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmFPbTA2bjl5QXlnRWFqRkp6SXU0R3h1WWt2Rm9PWk85TWlvVDk2OVFXX2xFWE11TldHeHA4a3FMUkpQQW15aFoyRldMdHRkd3N0RHJUbk9GMXdwWVotVnFJc2gyZE92YzFnQ2xldmtSdmI3aUI5bGg2UkszUnR3Z0tOaV9nZDV5RE8tbjdBeWY5UW9SQXVBM2tHRkpNOGtxU1ZGQy15OFVNTTlYRHd1eDV2SXRUb1prcGFLdVlzOVpnU3l0WEpCeXFuejY1NUU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "echinococcus granulosus infectious disease",
-          "keyword": "hidatidosis",
-          "related_drugs": [
-            {
-              "slug": "griseofulvina",
-              "name": "Griseofulvina",
-              "url": "/drugs/griseofulvina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7cf7f1b11305",
       "title": "Muere mexicano bajo custodia de ICE por hemorragia cerebral; SRE exige aclarar las circunstancias - Radio Fórmula",
       "published": "2026-12-22T02:10:47+00:00",
@@ -6694,58 +7493,6 @@
       ]
     },
     {
-      "id": "4e0c320fd46a",
-      "title": "Una limpiadora con fibromialgia logra la incapacidad absoluta con el 100% de la pensión después de que la Seguridad Social intentara dejar fuera del juicio el cáncer de mama que le detectaron durante el proceso - Noticias Trabajo",
-      "published": "2026-12-21T13:16:18+00:00",
-      "sources": [
-        {
-          "name": "Noticias Trabajo",
-          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNZnp6WWo5TXFXNlpUNE5IYmlIVk44V1lkbGJrRmRvNHhpLUlGa1l6bWZTa3FUSWt5SWhrUjBmSllNLVBRejY1b0FaM003d2Joc0swcTRoM05SbUdSNi1XcW5EenBYUG16OGZzcm1QYXNFLUNEU1ZNWnRKOWlrOFp4aVFQWlJQVURTQ2RUbzRiWmtxRXlBdWI1bGRzTUE5TjI1aHpSU2h1ZWVqX1pOQndVcXp0cWE2dElXUG9HY1RlVVR5ZE5zTkM3QjVvbFFnczN5eTQ4QjItY2FKM1duYXViZGcyb25VYThRZW9DX3RRTzBxN3BUYlNJY0tKUFRxZ0xtdHY3VkFSQmx5TFEwUkFTUE1BTjlOaXU4V19PVm1ObTM1LTJ2emFVMFZMNWRmMU9mUDFsLVlSVjd0d1I2T01QSzJtMmx5STY1MmRLaTNRaklKRUlJRjVzMUdjVkdlR0ZFa0hGeDdHNEdKcEtmcWxoU0xxX1FoWlHSAfwCQVVfeXFMT3B4akY2YmJwQ2RlMG93Y1BWZkVMLWwyMmN6M1FiTzlsM2ZWMGduV3MxdnVIa2J3SnJuNDFUZGpGTGVTbGRYUUJaT05BV1hCUmZxdDhsb29MLVlnb2toaUQzbVJfQ3hKbmsyX0UtcmxlQkFQVlhyaER4VGh1RHFwNTQ1dHB4Yk55QzBNUjltQ1hmMm5jUFNHZTh4QjFhVXdkcFpoMGhCYWtrOVU2YmZvaEwxVXQxNW5paGxtUXRhQXo4WVJqYWJjLUJOSGJxTzNXNG5rRDVJZVVTdzhKQWgtMmZIRnU2LXo5NFU4dGVPb0hQV2lUZ0M0MEIzX2E0a1hUV2ZiN0gyWGxhdVFOM1UyLTk4bTBvT2JnNlNNTmZIaHJnS1YtTjdDb0MzSGpzd0dkbktGOUdqeDd3THhDaURPT3FKeG1iUnJsUWVVNHl6c2NmRXk1bnNjR3dmaUxDNFVXZktXRE85bmd6aVJMelR4eWlqNVpsLXBLckVPZWE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cd32f70880da",
       "title": "Se realizó en nuestra ciudad la charla de concientización sobre fibromialgia - La Dorrego",
       "published": "2026-12-20T16:11:42+00:00",
@@ -6753,76 +7500,6 @@
         {
           "name": "La Dorrego",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb21mb0VqWmZBM1hLeUFvdjFiTXRaMmJONnZ2T2FObF9vZWwtZjBuc2I3VHBpbHhZcmFJOUMwZ3VGcXFuX1RFenVrTGZVTTcyUEJCb1hTc2lCT1lJYlc3R2FoYUJWZlMxS1BOMThLN0JxYnk3TTB2LWZScW9wQV9xcXF3NVpkMnlIZnl2bnBhS3dta05sZVk1cVc1djdlOHdiempTNDZ1Rm4wbGk0NzNmb2x4MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "532d08326c6b",
-      "title": "Qué es la fibromialgia, cuáles son sus síntomas y por qué se presenta con más frecuencia en mujeres - La Nación",
-      "published": "2026-12-20T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYjhKdGdJTmVtV3QxQjVmaHdkNHFhM1FleXJsaWVtY0NIMFVKVV9vWU9BUkVRaTI4ajdMdmhuT3gyc3k5STIzaTdvSmt6Ym0tNEZiekRTQjUzbzNpZ2l3dUZ5NlVtVFpiQTNOSERHQm42ZTB4RTlCN2lUVElldHRlLXoxQ3dPSWVEMzB3eE0tc1BuM3FMQi1mNGJvaHcyS1hkdHFJRGowblFQQzNDQXhkc3ZOM19hZGY3NnJZLVJKcDJhZHpwMmNIODBLVGFBZ1dySHAtb1pMWEFETlRHT0hjOFN3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fbdf4f87e18c",
-      "title": "Depresión, fibromialgia y presión alta, secuelas de la violencia a mujeres - Quadratín Tabasco",
-      "published": "2026-12-19T22:15:00+00:00",
-      "sources": [
-        {
-          "name": "Quadratín Tabasco",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3dyQ3UtZVNxZzRZdEJTMGc3WTJ0TDdDYVdCbl9faElZb3U1SnVPcFFJYU5TUVJnVDNmMWYzRDg3VFg1X0JwWXlPX1NDTl82U0hrb3ZzWmdUY29sUHRId1IzajRGMHh5a2dqZi1wdVU1WTM1MkhQUG1fbC1WdkRTM1JwT09Vb2RJUHVORUFxdzNMcGpoZG1oMk5lTzlteEFzQnlRRHk4U21vOEE1RnR5cEpB?oc=5"
         }
       ],
       "keywords": [
@@ -10170,60 +10847,6 @@
               "url": "/drugs/clobetasol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "4225a3443993",
-      "title": "Un estudio en Castilla y León alerta del impacto laboral de la fibromialgia",
-      "published": "2026-12-19T09:08:00+00:00",
-      "sources": [
-        {
-          "name": "SoriaNoticias",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1iTXAzbEREelk3QmxmX1NnTUJNb1AzNl83dzkxcFYyMjlqWHVwVUEtdmJ4cFViLVV4dW84TGlaOWMyenBlaFhzLWFUMnZjZHNKWnRkSmpuenl6Qml5RWZxTUNKV1hteVp4RjNxaG9QS3VHc2x4MTJRT1ZIdUJTWXFZWlZDN05RaTRwM3NMT00zTFNzSFF2TjZ6a0dvaDFTOEppZFlzZ0tlM2RaNE5vZzYtYXZaWldCcTJ3Yy15cFhOS0k1Wmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaína",
-              "name": "Procaína",
-              "url": "/drugs/procaína/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "762364db5910",
-      "title": "Artritis reumatoide: 40 años de avances médicos transforman el pronóstico y evitan la incapacidad - Medicina y Salud Pública",
-      "published": "2026-12-19T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "artritis",
-          "related_drugs": []
         }
       ]
     },
@@ -45305,36 +45928,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "709cf26b28d0",
-      "title": "Millones, divorcios y fobia a los medios: la vida oculta y hermética de Mary Kate y Ashley Olsen - Big Bang! News",
-      "published": "2026-12-04T14:59:00+00:00",
-      "sources": [
-        {
-          "name": "Big Bang! News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZXbk5ITk9zODlidUFQX0h2ZW1jMXpVNWp3WDYtT3B2SFdFb2Zoay1QcVI4ckcwRU5ZUWFLY0szQ2pobEZDTFYxaXUzTll3WGZQdmJGUERKamNvLVNZWC1uUENBMTB1czh2OHJzNjhmU2t0VEN0MTZ4ZXNxbHVlQzFYQlhRb1FCWWdLR3YxejFlVkFxLWpzR3dwVTdscnRBR3hDTHRSZUxVSloyZDZuNjducUIySXfSAbwBQVVfeXFMTjJxU3VWQlZldWVubDVwYVRpT2Y2YXFsWE9xSzVsdWp4b05xeWlKYUJ0OWNWYWd4cEc2OThfMzFLZnNaZGtNNzB3czRFRDRJUkRfR2ZsQnRlN1hxMFNRajRFTkxwUlZqSkdBV0duQ1RWbDRlNU5IcFpTY1BZVUdwX204X1ZNX0xwaE1UVVpQZ1VYX2p3d1ZfWEtqcHBpV2RKWko4Z3R3cFJrZjdvUTRHXzZzX1NDNklDZHRQMVg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetina",
-              "name": "Fluoxetina",
-              "url": "/drugs/fluoxetina/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }

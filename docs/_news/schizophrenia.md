@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 22 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 25 noticias, 5 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>22 noticias</strong> y 5 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>25 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (25)
+
+### [Parricidio en La Plata: un hombre fue asesinado de varias cuchilladas por su hijo, que padece esquizofrenia - La Nación](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5)
+
+2026-12-25
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5)
+
+---
+
+### [¡Imagínese! / Esquizofrenia de temporada - El Sol de México](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkxCLWNFYzNHQ3lmVjlnTGMwQkxwTUVSellmLW94NFU1eU8tZExLUlNPSFR2bTYyVlZaQXRRVGgyNFFuZE1vZElzTkUyajFBclZVMEpyZ1diWnpNdURtYlF5YktqQU9UYlVaN25CelVwZ2w5ZHBQQ3pOQ292MkRYVk5uX2YtdkxuRjRRTWZzRDNGUQ?oc=5)
+
+2026-12-24
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkxCLWNFYzNHQ3lmVjlnTGMwQkxwTUVSellmLW94NFU1eU8tZExLUlNPSFR2bTYyVlZaQXRRVGgyNFFuZE1vZElzTkUyajFBclZVMEpyZ1diWnpNdURtYlF5YktqQU9UYlVaN25CelVwZ2w5ZHBQQ3pOQ292MkRYVk5uX2YtdkxuRjRRTWZzRDNGUQ?oc=5)
+
+---
+
+### [Una terapia de ARNm reduce la hiperactividad inducida en ratones en un estudio sobre esquizofrenia](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
+
+2026-12-24
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQ3pCQTNjOTF5UHMteEtaaVMwVVdLMm93Y01ZQkttWVhuTGlxcXpnUkJMOFlUQ1Rfdk5XZXQ1ZTFnQnNXMVBJUXcxVWRQd0RWREwwVjBIMUR5Z2c5SEhLamNISQ?oc=5)
+
+---
 
 ### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
 

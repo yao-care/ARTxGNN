@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Loxoprofen. 2 indicaciones predichas."
 permalink: /news/loxoprofen/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Loxoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Loxoprofen?">
-<strong>Loxoprofen</strong> tiene actualmente <strong>8 noticias</strong> y 2 indicaciones predichas.
+<strong>Loxoprofen</strong> tiene actualmente <strong>9 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Loxoprofen con las �
 <p><a href="{{ '/drugs/loxoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
 
 ### [Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
 
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Loxoprofen con las �
 <span class="news-basis">Relación: “artritis” → indicación original</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
+
+---
+
+### [¿La gota concomitante empeora la actividad de la artritis reumatoide?](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVYxdFAyT2k1Q1M0NmtqOXdGODIxdGtwQVVKRzd2LUZXdU85TE5QVEw1RnhiZXlqUEZZZmhxdHpZSlJidmxtSms3UUxBNV91bWpJdGQ2cXEwWEMwdi16NllIbndpMXlDWEJZZ0J1NVg4RUpGY3JzMHJhZ3RBUVptdEZnUDNmcVZ5aG0wYW5ZbU5MMUpOQ0pVck1xOS1rY0Jfd2kzMFA4OUJCYUJoU2FiQmpkSExTb3pScDBYQ3RtaXVaTzd3RFNqNTl0bkRBMTV0aUt6VEtaOVNaQlNJaHJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">artritis</span> <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “artritis” → indicación original</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVYxdFAyT2k1Q1M0NmtqOXdGODIxdGtwQVVKRzd2LUZXdU85TE5QVEw1RnhiZXlqUEZZZmhxdHpZSlJidmxtSms3UUxBNV91bWpJdGQ2cXEwWEMwdi16NllIbndpMXlDWEJZZ0J1NVg4RUpGY3JzMHJhZ3RBUVptdEZnUDNmcVZ5aG0wYW5ZbU5MMUpOQ0pVck1xOS1rY0Jfd2kzMFA4OUJCYUJoU2FiQmpkSExTb3pScDBYQ3RtaXVaTzd3RFNqNTl0bkRBMTV0aUt6VEtaOVNaQlNJaHJB?oc=5)
 
 ---
 
@@ -68,7 +78,7 @@ Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1
 
 ### [Artritis reumatoide: 40 años de avances médicos transforman el pronóstico y evitan la incapacidad - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGtFdnEtQVRXYXg0NmZkeHR2RGlfVmh3dVNoempnVFFzVDhxMURhMkdtcmhrbXZxcVlQT1p4dGd4M1RnRGVod1BCM0M1cmN2dGdMOE10dVVuQjU5WUhMMGFla0M1M2NFNm0zQ2ZKZ2xKRlk2MS1TSVlEdmtUWEtRdlBFcjV3X1JmWm1lUmd4MlNQdUpxM3BQRmpJdEI4TlpzRGZUQXhTb0FDZ2JqQzBPUEMteWZIUnIyVDJDS21tM0Z2LVZuVUh6aC0xZEMtMVFCX0Q4ejA5T0hweFRES2pJZk1zQlFNT0g3c2MxNHZ3c9IB9AFBVV95cUxQRGxnOTFfTWhVcmQzMmgtTEFMbEtGSy0wVHU0UGNzY002Q2ljM2xWNkVna1Z2YzJTbldTRnVRQ251Ukt1WHpyY0IxY1lEMlgwZG1uM3k4WEl4UmhfV0FxMFhQSjJsUmdDRkhmRHJIc0g1aDFHTEJRNlZKcXZGNmhibHdFWVBDSVVLVFVnRHpYYTRBdHcycGItNVFxSllmM041SElWbFJOaHQzUDBhYlkzQlBCem9Va1FsejBmYjltN2xTX3JnTFVmQ1kxNTMzd1hUc0h6VU5IVENoeEVHbVZ3alNnaUt1UnJhcEFKa0RXZWxmQjhN?oc=5)
 
-2026-12-19 <span class="news-indication-tag">artritis</span>
+2026-12-20 <span class="news-indication-tag">artritis</span>
 
 <span class="news-basis">Relación: “artritis” → indicación original</span>
 
