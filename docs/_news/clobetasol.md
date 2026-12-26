@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasol. 1 indicaciones predichas."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Clobetasol
@@ -505,6 +505,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYT
 
 ---
 
+### [Vacunas de ARNm: Una nueva esperanza para prevenir la recurrencia del cáncer de vejiga.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5)
+
+---
+
 ### [VIDEO | El mensaje de Adamari López tras dar positivo a prueba de detección de cáncer de colon - La iguana TV](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q3QwS2hLVVVteG8wTEdIclZseHV3NDg3aXBnTnhzb0VBZ2h6LVI1Wl9NZDdveDByWGQtZkVMXzNqc2t6azdKYld3X2ZzNE1RazNuNHkteWJBdm00T2NwSTJXNVpUWklabUVQMld2WjlFQTQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -522,16 +532,6 @@ Fuente: [La iguana TV](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q3Qw
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Remolacha](https://news.google.com/rss/articles/CBMiggFBVV95cUxOazAzOUhLSlZJeGRreEltNG1CVjNURHQxUkRoeHhUZkFmUkN2LTVqR1o4NG1RLWdIYnhDWWU1YzluQTVFRVdMSmc2Tm9LZDQ2cTRYeDlpWk9YU3dWYjZyUHJmbDI0RTBNbkY1ZHp3TXhxZGlZNDNVMHRhSFdKRGR4ODdB0gGHAUFVX3lxTE9iMWhpUzFmRnk4c3VZZHJPbFFCMlpZaDR4ZS1hTlhzMWVVMEpnUGpLeUk4a3RKNGpPaUFMc1d1RXdmWjBiZUVZb192ektIV1ZYaTdxTE9QQnl5c1Q3cWRLaWhFQXZWeWl6YVFVWEZVcHQwa21veGJpWE5yajlHV1lyVnItZUg3cw?oc=5) · [Meridiano.net](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWhlZWpiOTdIR3RiN2R2VHc3bS05ckozdkQ5WmNKanQxeE1lVVFfVW9zcmM3LXpLMkxRTkUtdDl0b0wyWWxIY1FrS3k0alBDeGtiMTRaZ3dCYjVoT3FRR2xfSE4wbDdNQ3lJWGJLS180U0J0NWw1NzlzSVpaUzFPVmEzYzZmWEI5cmVpakZDcmhZN0tzbU9ZNmg3S1BrN1Z6Vnk5QjFXOVRWY0plZEHSAbMBQVVfeXFMUGR3MldGOV96WmNITnZTQUZhYWE4c1lYdjhacGhod2FjWXRzTzdMT2h2dlIycVBzRlIyYWh1QXMzZ2lSZmtYU3FCRnY3bVpqR1ozODdfRFp0TzBwOEpDcGcxMkZlQjY3OUQ5bUU2Sk40NGJoQ3AzQkhTZVlseFE5bGNpTWxjbGtEZDlUM1A4T0xHRzNJVTFQMFF0YUNzVzItczZUYVJwWGlLczJnODNFdy0zbUk?oc=5)
-
----
-
-### [La Comisión de Asuntos de los Presos y Club de Presos Palestinos: Grave deterioro de la salud del detenido administrativo Shadi Hassasneh tras diagnóstico de cáncer - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubzVtMGdhT0Eyc2VYUE4tRmpNYlBGelA2aGNYa3phZDk4eTU5S0dYcU01eFpfNWxmcWFkaTFkclU4UFFwRTNFbXQyWWk4b3c?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubzVtMGdhT0Eyc2VYUE4tRmpNYlBGelA2aGNYa3phZDk4eTU5S0dYcU01eFpfNWxmcWFkaTFkclU4UFFwRTNFbXQyWWk4b3c?oc=5)
 
 ---
 

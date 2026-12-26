@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sinusitis"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sinusitis. 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre sinusitis. 5 noticias, 2 medicamentos relacionados."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre sinusitis
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sinusitis?">
-<strong>sinusitis</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>sinusitis</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «sinusitis» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [HRA incorpora nueva técnica quirúrgica para la sinusitis crónica](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
+
+2026-12-24
+
+Fuente: [Jornada](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
+
+---
 
 ### [Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
 

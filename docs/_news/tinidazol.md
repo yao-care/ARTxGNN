@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (34)
+
+### [Por primera vez: Puerto Rico podría cerrar el año con menos de 300 casos nuevos de VIH/sida - El Nuevo Día](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [El Nuevo Día](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5)
+
+---
 
 ### [Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
 

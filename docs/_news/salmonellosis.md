@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre salmonela (salmonellosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre salmonela (salmonellosis). 44 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre salmonela (salmonellosis). 50 noticias, 4 medicamentos relacionados."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre salmonela (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre salmonela (salmonellosis)?">
-<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>44 noticias</strong> y 4 medicamentos relacionados.
+<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>50 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,79 @@ Esta página reúne las últimas noticias de salud sobre «salmonela» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (50)
+
+### [Encienden alertas por salmonela en carne de res; Chihuahua figura entre las regiones con muestras contaminadas - Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5)
+
+2026-12-26
+
+Fuente: [Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5)
+
+---
+
+### [Detectan carne de res contaminada con salmonela en varias ciudades de México y encuentran bacterias resistentes a antibióticos - El Imparcial](https://news.google.com/rss/articles/CBMigwJBVV95cUxNajduZlJNcTB3UDNxc1dIckR6bTJGdmFyYXp0ZFFZQUZKWDBDTjJ4LVlBdFotNVRnTjl2cV90Ump6RExaWWRvcEhYb2daWW9MVkhPQlRaSERJUmZXRFRHbmFXdzVQNm9hNEgzRk9yWjhZek1PWHllRWp3MWstQjYxQ0pCMDQ5cHZ3ajUtRzgtWmo2ZnZnUHU3ZWhQN1g3ZlgzYk9tM3RESmprUEhqeWZ6VTJVeFNvQVp1MVNLa1Z2R3hVc2JsOWJfeWxGMTN1ZkZJSmpNUWZqV2JQY1VmeGdENHYtcWd6dTFZSmVSVHlQUUxOMEtpMnBzX2tjcUx6Z3Fpamx30gGeAkFVX3lxTE5RdUIybFJHaUtYeFVFSERKbHlJQzNhUzBHRXp3UGF2SWctZ0p2ZFV0Mm9aR3YxOU16STJDSEE2ZERqSVZFWnFEdVRSWmpDZ2RtYi1PTkNTLS00VmFRLU1HZ0FXeXdkQTlFOG5RdTljZkltVmt2R0pjNmhla1JHRmUzNHdfd18xNWJrclF1U1lxMHRRQTRKTmxOTTVBS05CTmtWM0VZQjZsc1k3ekhnRV9id01iODBNRTVuZlFWbnJjbDNzb1Y4bjFpNDlSMXl6djJWMHduYnc0SnI2d2VLU2M4WUhqdHVGQVJ2enFiV2tLQmVjQ1Mtc2xTN2pwdHpheDJfd3pYT05hQXNZVFJyM05OSzNmVGY1ZzNpaGxORWc?oc=5)
+
+2026-12-26
+
+Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMigwJBVV95cUxNajduZlJNcTB3UDNxc1dIckR6bTJGdmFyYXp0ZFFZQUZKWDBDTjJ4LVlBdFotNVRnTjl2cV90Ump6RExaWWRvcEhYb2daWW9MVkhPQlRaSERJUmZXRFRHbmFXdzVQNm9hNEgzRk9yWjhZek1PWHllRWp3MWstQjYxQ0pCMDQ5cHZ3ajUtRzgtWmo2ZnZnUHU3ZWhQN1g3ZlgzYk9tM3RESmprUEhqeWZ6VTJVeFNvQVp1MVNLa1Z2R3hVc2JsOWJfeWxGMTN1ZkZJSmpNUWZqV2JQY1VmeGdENHYtcWd6dTFZSmVSVHlQUUxOMEtpMnBzX2tjcUx6Z3Fpamx30gGeAkFVX3lxTE5RdUIybFJHaUtYeFVFSERKbHlJQzNhUzBHRXp3UGF2SWctZ0p2ZFV0Mm9aR3YxOU16STJDSEE2ZERqSVZFWnFEdVRSWmpDZ2RtYi1PTkNTLS00VmFRLU1HZ0FXeXdkQTlFOG5RdTljZkltVmt2R0pjNmhla1JHRmUzNHdfd18xNWJrclF1U1lxMHRRQTRKTmxOTTVBS05CTmtWM0VZQjZsc1k3ekhnRV9id01iODBNRTVuZlFWbnJjbDNzb1Y4bjFpNDlSMXl6djJWMHduYnc0SnI2d2VLU2M4WUhqdHVGQVJ2enFiV2tLQmVjQ1Mtc2xTN2pwdHpheDJfd3pYT05hQXNZVFJyM05OSzNmVGY1ZzNpaGxORWc?oc=5)
+
+---
+
+### [¿Detectaron salmonela en carne molida de Veracruz? - Azteca Veracruz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3ZfUXRGTmRRUXdoYUxDbmEtU0E4YTFReDMxQ0VxcDNYYVhsNXNGMjRrQlpMd1BQQ1lza3hPRnc0V0trVGQ5ZjA5djE2d280cmRMN2FQZzhTRGRjdnlwUWtKYjVicUd5dXdNcElBTlpYVmllczRFTlhTemVMMWgxV2Z3MDJ1X3h3OW1SRjNYX3BOeEs2?oc=5)
+
+2026-12-26
+
+Fuente: [Azteca Veracruz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3ZfUXRGTmRRUXdoYUxDbmEtU0E4YTFReDMxQ0VxcDNYYVhsNXNGMjRrQlpMd1BQQ1lza3hPRnc0V0trVGQ5ZjA5djE2d280cmRMN2FQZzhTRGRjdnlwUWtKYjVicUd5dXdNcElBTlpYVmllczRFTlhTemVMMWgxV2Z3MDJ1X3h3OW1SRjNYX3BOeEs2?oc=5)
+
+---
+
+### [Detectan salmonela en casi 3 de cada 10 muestras de carne molida en México - La Silla Rota](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhUck9oYV93elZEVG1BTE1BaW5CSGcycDNVemVVU3lEbVdzTnU4X00xeFlJWk5PZE5NQWgxVWcwVmZSQ3BPaXJBTlFRdVJKUXFOeHNhR1dxNHktdWtEWG1PREVJS21hWGt1QTh3SlFMdGpzZnhMSXBNNzNCZUh5cHZhRnRpdDlHeU51dmJFOGlXWVc4SUJHRHh6UDAweVd3YjZMRWNKNTlVM2E2V0hvaEhfaU9LaWJkVW01N0t2UTFsUldDVFFV?oc=5)
+
+2026-12-25
+
+Fuente: [La Silla Rota](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhUck9oYV93elZEVG1BTE1BaW5CSGcycDNVemVVU3lEbVdzTnU4X00xeFlJWk5PZE5NQWgxVWcwVmZSQ3BPaXJBTlFRdVJKUXFOeHNhR1dxNHktdWtEWG1PREVJS21hWGt1QTh3SlFMdGpzZnhMSXBNNzNCZUh5cHZhRnRpdDlHeU51dmJFOGlXWVc4SUJHRHh6UDAweVd3YjZMRWNKNTlVM2E2V0hvaEhfaU9LaWJkVW01N0t2UTFsUldDVFFV?oc=5)
+
+---
+
+### [Salmonela en carne molida de res en México: ¿En qué ciudades se detectó?](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTlHdG90MzQ4WnVDeTBTdzRhU1Z2ZGdTeHRpTWFIM2g3ek1WRzktNlRuMFJlc2ZOZENjd3Uzb3dNNDIwT2ViLWVtRm53MmxmWVAwUFg3dHE1MFdVY0NtRHdCeW5VemF1U1huNkpCM1NwVTZRNGlDZXRYZXJ3LXVUS1RmZmdPTTR2THRpUVZVWUsxNkRVSFl6QmlqMWVFckhHSUszT3h5bFYwV3RQdWg1V0g4dVc1YXExQmR4NA?oc=5)
+
+2026-12-25
+
+Fuente: [Debate](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTlHdG90MzQ4WnVDeTBTdzRhU1Z2ZGdTeHRpTWFIM2g3ek1WRzktNlRuMFJlc2ZOZENjd3Uzb3dNNDIwT2ViLWVtRm53MmxmWVAwUFg3dHE1MFdVY0NtRHdCeW5VemF1U1huNkpCM1NwVTZRNGlDZXRYZXJ3LXVUS1RmZmdPTTR2THRpUVZVWUsxNkRVSFl6QmlqMWVFckhHSUszT3h5bFYwV3RQdWg1V0g4dVc1YXExQmR4NA?oc=5)
+
+---
+
+### [Detectan salmonela en muestras de carne molida vendida en Pachuca - Criterio Hidalgo](https://news.google.com/rss/articles/CBMitAFBVV95cUxObHFRZDh2U1VFLVZmYnhUdE90ejRHRXpEbkdoVDRpQ0ZvWElVbWk2eWJ2YlRkM2NzVnhLa3VLM2FyYk10MWtTRkJOMVFMM1ZjMnlFOVZMMmplOWZnZTlHZzBqSk8yQ3ZTcDZibjViQjdVVjBXcUZpQ0ExZEZsbVFycGgydy1PQ3BkR0plYUVPZV9pMWJuc2l0T2c3aFczYjUzWk5fVXFZWGFkb2NiejFrUTBZMlo?oc=5)
+
+2026-12-25
+
+Fuente: [Criterio Hidalgo](https://news.google.com/rss/articles/CBMitAFBVV95cUxObHFRZDh2U1VFLVZmYnhUdE90ejRHRXpEbkdoVDRpQ0ZvWElVbWk2eWJ2YlRkM2NzVnhLa3VLM2FyYk10MWtTRkJOMVFMM1ZjMnlFOVZMMmplOWZnZTlHZzBqSk8yQ3ZTcDZibjViQjdVVjBXcUZpQ0ExZEZsbVFycGgydy1PQ3BkR0plYUVPZV9pMWJuc2l0T2c3aFczYjUzWk5fVXFZWGFkb2NiejFrUTBZMlo?oc=5)
+
+---
+
+### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+2026-12-25
+
+Fuente: [Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+---
+
+### [Salmonela en 30% de la carne molida de res en México: detectan riesgo en 27 ciudades - Columna Digital](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnlmajM5b09VOHY0Nk9jMkhGQ0llZDhuRWtURjRXSndBaV9VOUlEeERjZTV5Q2s0cWJGemlrY2tOSTRmZXpIOTJUUWVESUNyMjBuTjZ1Z1UwUnBuc2l0Nmc0TDFHUWthOUlrSzBTZ3Q2TG5Rdl9Ccl9SNnhjaXlHeXhXdTVlY0JjbC1IaUJVUlUwRE9RY0lJ?oc=5)
+
+2026-12-25
+
+Fuente: [Columna Digital](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnlmajM5b09VOHY0Nk9jMkhGQ0llZDhuRWtURjRXSndBaV9VOUlEeERjZTV5Q2s0cWJGemlrY2tOSTRmZXpIOTJUUWVESUNyMjBuTjZ1Z1UwUnBuc2l0Nmc0TDFHUWthOUlrSzBTZ3Q2TG5Rdl9Ccl9SNnhjaXlHeXhXdTVlY0JjbC1IaUJVUlUwRE9RY0lJ?oc=5)
+
+---
+
+### [Salmonela en carne molida de res en México; UNAM detecta la bacteria en 30% de muestras - ADN 40](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeE9OdVduanEwUTBUNkdEck5FVnp6d0dkMmZZZ1RkaDdxWks1M21jZXBMMFBHMFNxZWREQlM3cXRUUHpVdl95NjVGMnlyX2UxT0UzajI2eEgwRTFKelhYSDlqUGk1d1RiOWF5Njk4WDBBTGZFY3hHNzllWldTQjRqTzUyUEM0NWE2SDlCVGFXdzlhOTJzdkhaQm5zSlpJMEFQTnpscDd6X0RQRmdxY3M1RzdvSFM1TUc2a1MzT1Z3?oc=5)
+
+2026-12-25
+
+Fuente: [ADN 40](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeE9OdVduanEwUTBUNkdEck5FVnp6d0dkMmZZZ1RkaDdxWks1M21jZXBMMFBHMFNxZWREQlM3cXRUUHpVdl95NjVGMnlyX2UxT0UzajI2eEgwRTFKelhYSDlqUGk1d1RiOWF5Njk4WDBBTGZFY3hHNzllWldTQjRqTzUyUEM0NWE2SDlCVGFXdzlhOTJzdkhaQm5zSlpJMEFQTnpscDd6X0RQRmdxY3M1RzdvSFM1TUc2a1MzT1Z3?oc=5)
+
+---
 
 ### [Mango precortado sería el origen de un brote mortal de salmonela - Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
 
@@ -360,30 +432,6 @@ Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMirAFBVV95cUxOQlB
 2026-12-03
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5)
-
----
-
-### [Cómo actuar ante la alerta sanitaria por salmonela - Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
-
-2026-12-02
-
-Fuente: [Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
-
----
-
-### [Cómo hacer en casa una mayonesa saludable y sin riesgo de salmonela - El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5)
-
-2026-12-02
-
-Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5)
-
----
-
-### [Salud advierte sobre presencia de salmonela en pollo empanizado - Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
-
-2026-11-30
-
-Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
 
 ---
 
