@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tropicamida. 3 indicaciones predichas."
 permalink: /news/tropicamida/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Tropicamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tropicamida?">
-<strong>Tropicamida</strong> tiene actualmente <strong>10 noticias</strong> y 3 indicaciones predichas.
+<strong>Tropicamida</strong> tiene actualmente <strong>11 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Tropicamida con las 
 <p><a href="{{ '/drugs/tropicamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
 
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Tropicamida con las 
 <span class="news-basis">Relación: “colon irritable” → indicación predicha «irritable bowel syndrome» (L5)</span>
 
 Fuente: [TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
+
+---
+
+### [El uso de antibióticos en la infancia podría aumentar el riesgo de síndrome de intestino irritable en adultos jóvenes - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQelNHdkYxbnZRZjFlOTFaamlpcHAtcDlYa2dkT2MwUy1xN00wV3N2RV94bkRnTldhQlhzbm9nQm9iY0E4ZFpmdzA3cW94SzNrWjlxMXRTSGg1Q1hUZlRPR2N3RnBBQmp3bkhRTWE0RDJzQUJDNXQwLXZpMjBrZGE4T0JsY1hoYVBSYU5JZmZnSExoeDJsTnpWQjdlT0FuXzB5Mm9wVTFWa0ZLeDBzVkczck1NVXJfYkRuMVdhX01kdFU4VVF0ZDZSMmxNUzg0RTUyOEZicktJMzhXTmo1TW9OQWh5OUtJSTRadGYyc3hGWmVrODh2Ry1J0gH8AUFVX3lxTE9paEtBTkRTb1RiRk9ZZDlxMzJja043d2dqMEFmY283WlR3dTFKZV9tUDJ1TGt0aTdCbXpBM0dhWUdvMi1JZ0pDaUN1Z0ZvSU9ReHd2Wm0xRldPZXBNQ052d2EtU1Z3VlFJNkZFY0N5OWZReW9Eb1drU05pamdjbXFqM0YtbGFjWUNvY0FfdUx3d2RsZUdXNXktcEdzTXpfWk9OTGxncEtKWUNTeHh0ZkF0Q1NiTURJTTBTZEV1aGctRF81clVEQzNXY2NsS01YYWMwVU5wa0M5azVMejAyVUhqTEJROFdPYzU3NjZLb1Y0cHdaRGN1VFliaTdueQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">intestino irritable</span>
+
+<span class="news-basis">Relación: “intestino irritable” → indicación predicha «irritable bowel syndrome» (L5)</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQelNHdkYxbnZRZjFlOTFaamlpcHAtcDlYa2dkT2MwUy1xN00wV3N2RV94bkRnTldhQlhzbm9nQm9iY0E4ZFpmdzA3cW94SzNrWjlxMXRTSGg1Q1hUZlRPR2N3RnBBQmp3bkhRTWE0RDJzQUJDNXQwLXZpMjBrZGE4T0JsY1hoYVBSYU5JZmZnSExoeDJsTnpWQjdlT0FuXzB5Mm9wVTFWa0ZLeDBzVkczck1NVXJfYkRuMVdhX01kdFU4VVF0ZDZSMmxNUzg0RTUyOEZicktJMzhXTmo1TW9OQWh5OUtJSTRadGYyc3hGWmVrODh2Ry1J0gH8AUFVX3lxTE9paEtBTkRTb1RiRk9ZZDlxMzJja043d2dqMEFmY283WlR3dTFKZV9tUDJ1TGt0aTdCbXpBM0dhWUdvMi1JZ0pDaUN1Z0ZvSU9ReHd2Wm0xRldPZXBNQ052d2EtU1Z3VlFJNkZFY0N5OWZReW9Eb1drU05pamdjbXFqM0YtbGFjWUNvY0FfdUx3d2RsZUdXNXktcEdzTXpfWk9OTGxncEtKWUNTeHh0ZkF0Q1NiTURJTTBTZEV1aGctRF81clVEQzNXY2NsS01YYWMwVU5wa0M5azVMejAyVUhqTEJROFdPYzU3NjZLb1Y0cHdaRGN1VFliaTdueQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre infarto cerebral (stroke disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre infarto cerebral (stroke disorder). 10 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre infarto cerebral (stroke disorder). 11 noticias, 2 medicamentos relacionados."
 permalink: /news/stroke-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre infarto cerebral (stroke disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre infarto cerebral (stroke disorder)?">
-<strong>infarto cerebral (stroke disorder)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
+<strong>infarto cerebral (stroke disorder)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «infarto cerebral» y 
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Dave Keuning, guitarrista de The Killers, será operado del corazón tras el infarto cerebral que sufrió en noviembre - El Club Del Rock](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRTVXUU91OWFLb1NJVldzMHdtTGszcHc0eU5vcUpxS0xLWTA1V2l3YkIxOExMMXc1S0dxWVlWV21URmhFeTM5OUp2RVFEeEEyRXpDcGRoMldJRi1KVG5hYk51WXBJVnJNU01CaGlOLTIxdkZSeVlYVk9XWEctb2tadjEtWFhXbmJlN3Y3LXlZZHlRLVRzU0JYVVZBS3NUREl2VWh5UzdrSjJiMlBFVWQ4UDRGWDRaQlB2TGk5aXl6ZmJzOXNEQ1BnWXJ2MU9USEY3ZlhWLTVaUlZzeERKTWM2RV9LMA?oc=5)
+
+2026-12-24
+
+Fuente: [El Club Del Rock](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRTVXUU91OWFLb1NJVldzMHdtTGszcHc0eU5vcUpxS0xLWTA1V2l3YkIxOExMMXc1S0dxWVlWV21URmhFeTM5OUp2RVFEeEEyRXpDcGRoMldJRi1KVG5hYk51WXBJVnJNU01CaGlOLTIxdkZSeVlYVk9XWEctb2tadjEtWFhXbmJlN3Y3LXlZZHlRLVRzU0JYVVZBS3NUREl2VWh5UzdrSjJiMlBFVWQ4UDRGWDRaQlB2TGk5aXl6ZmJzOXNEQ1BnWXJ2MU9USEY3ZlhWLTVaUlZzeERKTWM2RV9LMA?oc=5)
+
+---
 
 ### [Hijo de “El Charro” Lomelí sufrió un infarto cerebral; está hospitalizado y requiere de apoyo - La Silla Rota](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjJ0dHMzTWU5NERXX0s0QzJBUEx6NmdoaVUtd2dYLW1vX0FaeTZBRDMyQ1BHWHhTNDJGRkdUWGg2MGYxeE16aFhYWElkWGdGY09FVENXOHJaN3lGbWEtcVBfWnRSWnpDaFRhYjV1Mk1sWWM0bGdFX0VjeWg2M0dFNXlkT21fU2NkemR1c2hUYnNWNHZaZHVGeDNVREhoQ0daX3NhU3ZQa3RFamkxMkJCaHFNQm1UNk5yYzNDUUNYcGZyUG5mcFJ2eC1pSVFnQmxQVWdsbk5KTTNXQ0lPWW5oSmpOVThzMjNEbkE?oc=5)
 

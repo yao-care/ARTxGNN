@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre isquemia (ischemic disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre isquemia (ischemic disease). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre isquemia (ischemic disease). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/ischemic-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre isquemia (ischemic disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre isquemia (ischemic disease)?">
-<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «isquemia» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
+
+2026-12-22
+
+Fuente: [Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
+
+---
 
 ### [Isquemia mesentérica aguda 2027: jornada en Barcelona - Noticias Endovasculares](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXRpWXJzRnRRb1hKM05sOTB0cm5jLUd0b0R2SENkZTZ6aXh1Ny1IdlRYaG1UUWRILUVyOWNyUTFwSk5mZjNZYkg5QWJMb2RtTW9uWVNzZGJzTThEczVGY01ra3FFVldodFRJcERoMXU0Q0h6MDF5bG4yUlVfeDJoUDlURGNKSE1iYmh5Qnk0RmlUUU0?oc=5)
 

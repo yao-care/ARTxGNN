@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Prasugrel
@@ -42,6 +42,46 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Qué dijo el representante de Álex Arce sobre el interés de River por el goleador de la Lepra - MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
+
+---
+
+### [Altas, bajas y negociaciones de la Lepra, el Tomba y el Lobo - El Editor Mendoza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUdmY3BhaWxhSDQ5X2c5LUpTUE1kT3Ezb1NBOTE3OV94R0xibF92MExoNmhLVEJLT1hUUXB2aEZiU3NlNHIxX0xNdEF3ejdxek5FamFMSU5PVFhKbEN4dkQ5YWZkYld5WEdLTm5FNTdwUVB1WUFja09GdFNsMUI4ZVZpSnEyc1FhR2NndWVERURMcVd6c1hGblA0b0hHUFNnbHlBN1hVR1RYZUNNRzhNWDYtNnhmSFQ3dkkwMWYyci05Q0ZPUWo5UGl3N3ZldktJWWfSAdcBQVVfeXFMT2p2bGRHVjRLZ2dsSTViWVZ1dEtaVURNWkl1OHBLNkFpaDZGbGNqRF94SlNmSGdYSDQ3MnVWNVdEVXVJeWNlX2JDYy1BcVNISFh5bEs2NmtwaHp1TGtldzVBeTU4eHgtWVdhb2ZSSmZJR2dRTWJHck9JUlJXZ0NGbFlWMnNJckIzelJrOVRDQ2ZRUzdQTy1CeDZDMlZoWDJSTTljOHlwdHRIRmFod2hJT1VkZXVzZ3l1dnQxeWRUcF9yRXlGa0RHd3N2dGpERF9Lb2hycFhBUms?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [El Editor Mendoza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUdmY3BhaWxhSDQ5X2c5LUpTUE1kT3Ezb1NBOTE3OV94R0xibF92MExoNmhLVEJLT1hUUXB2aEZiU3NlNHIxX0xNdEF3ejdxek5FamFMSU5PVFhKbEN4dkQ5YWZkYld5WEdLTm5FNTdwUVB1WUFja09GdFNsMUI4ZVZpSnEyc1FhR2NndWVERURMcVd6c1hGblA0b0hHUFNnbHlBN1hVR1RYZUNNRzhNWDYtNnhmSFQ3dkkwMWYyci05Q0ZPUWo5UGl3N3ZldktJWWfSAdcBQVVfeXFMT2p2bGRHVjRLZ2dsSTViWVZ1dEtaVURNWkl1OHBLNkFpaDZGbGNqRF94SlNmSGdYSDQ3MnVWNVdEVXVJeWNlX2JDYy1BcVNISFh5bEs2NmtwaHp1TGtldzVBeTU4eHgtWVdhb2ZSSmZJR2dRTWJHck9JUlJXZ0NGbFlWMnNJckIzelJrOVRDQ2ZRUzdQTy1CeDZDMlZoWDJSTTljOHlwdHRIRmFod2hJT1VkZXVzZ3l1dnQxeWRUcF9yRXlGa0RHd3N2dGpERF9Lb2hycFhBUms?oc=5)
+
+---
+
+### [“Fue una conversación informal”: el representante de Álex Arce aclaró qué hay entre River y el goleador de la Lepra - Futbol para Todos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkkwTW5INzJPcHZQdS0zeWJEbUhDclB1UFl5NVd1WVZ0aUM5N2J4U3hVci1zLXl5blhHVTRpaUdwREwyYng4Z0dUWWRqN3YyVzV6TjVKMnNtYUV1RmNqamlhdU55RVAtMG4zeTVSRkUwQVZVNXZJTWM3Z0xnQ2xNdVpQVnd2NS1kN3piWEFSYVZzQ3dWeUFySlZkWnctTWR6NXExalBYRUxoLTA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [Futbol para Todos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkkwTW5INzJPcHZQdS0zeWJEbUhDclB1UFl5NVd1WVZ0aUM5N2J4U3hVci1zLXl5blhHVTRpaUdwREwyYng4Z0dUWWRqN3YyVzV6TjVKMnNtYUV1RmNqamlhdU55RVAtMG4zeTVSRkUwQVZVNXZJTWM3Z0xnQ2xNdVpQVnd2NS1kN3piWEFSYVZzQ3dWeUFySlZkWnctTWR6NXExalBYRUxoLTA?oc=5)
+
+---
+
+### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Relación: “lepra” → indicación predicha «leprosy» (L5)</span>
+
+Fuente: [Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+---
 
 ### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - El Diario](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXZ2TXFtOUtrOE40Z04xT1FsZkN3MFJ4a2ZhRmlFQ1NpMm9ueEppNENYTHhEY2pPSmpKR3U5dkZIeWlTSVVnVTNPeUdJYU4yTjBpcjA5X3hTQ0FfOGpSQk4zU2phRnhlVGVpZTd0MHh4MURMNFdNdndneWlqeVJYOGIwUmhodGpsZmdvSFVFVEZaSHpLSjBqQnFxS2pmX2RqSm9tdGlURHJUYnA4RjFEdndLSmRWNzQ?oc=5)
 
@@ -500,46 +540,6 @@ Fuente: [Diario Noticias De La Calle de Misiones](https://news.google.com/rss/ar
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Perfil](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYTlvd3F4TWVEX1hLanNoVWxMU1VzaEQ4NDdtM2RDMkw1WUxmRUlpUDFSRlV0ZnpyR2JmLUVaT0NtWFQ4cVhKcXJNaGJ4OHdOZ29tSW93dlpmWjJPWTVaTVUta0lMVHJkZ2c4cWZTcWJaSjZuNEoySGJsVjNHRFE1cnBfQjFLNElGN2F4UWUtQ2xfWW9wWE5ZMGNTak5xdXhrLUhhc3FCMDhVZWtGSVZuX0psblFkY25KUnZzdmE4eVhNNkxkM2hTMVB1OHI1TEhCRlpTZmkzc2JnNzVtbjYwZw?oc=5)
-
----
-
-### [“La migraña no se ve, pero discapacita”: las señales de alerta detrás de un dolor de cabeza que obliga a frenar](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkhJTWtmTWg2ZnRhUmhicTc5Zy14NzhvWVBXTWl2elNROE5WeXhVREZTSVVCVEVvT0NDbHVna0ZjV3p2d3UzekxhZDdILUZaLVUta01ZTm1tbEFWUFYtNDJkWHRVTll2eWJid1JycjFWT2FMZE9nYmR2MHRsN1k1RG5BTGZVTjROdEJPR3VJYTR4bFV0R1ZNS1JHRWVSZHA0REVKRDBscEZwS0Rhc2g3aXJLeVpRMU9kZFpJZHRYWHNnMWVpUC11dWYySFdOMnNDcU4wVUt0YkwtcnVLSEVNbGttZ9IB_gFBVV95cUxQLW1ZclZmc0hDZElUSElZVTlTMlgxWHFVelIyNFAzNjZHWFM4eTBTc01lYVROZXgwU0c3QkhhcWkwZmdmVThlMmkwbUxIcnJtU1lHakROV3RLOFFCSW9lZlFTaWlyQlRDcTVnYkE5cXoyMHNaTTRfeVdnTzVJdGZlczBPTlN3NUQ0cWlDWFo0eFpTQ1VrdUlkRkdIeDhHZjJfdzZFVnRBT1c3MFdoR2ZxTGxzYVpSQ2dsWDNkT3BjeEtocDdlVlpDaGZjbjBPcWhiRmdaa3lmYzhrRWtjcVpFZ0xVcmVJem5rQjVOb21PdmFJRGhtREdZelNvMVpXQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkhJTWtmTWg2ZnRhUmhicTc5Zy14NzhvWVBXTWl2elNROE5WeXhVREZTSVVCVEVvT0NDbHVna0ZjV3p2d3UzekxhZDdILUZaLVUta01ZTm1tbEFWUFYtNDJkWHRVTll2eWJid1JycjFWT2FMZE9nYmR2MHRsN1k1RG5BTGZVTjROdEJPR3VJYTR4bFV0R1ZNS1JHRWVSZHA0REVKRDBscEZwS0Rhc2g3aXJLeVpRMU9kZFpJZHRYWHNnMWVpUC11dWYySFdOMnNDcU4wVUt0YkwtcnVLSEVNbGttZ9IB_gFBVV95cUxQLW1ZclZmc0hDZElUSElZVTlTMlgxWHFVelIyNFAzNjZHWFM4eTBTc01lYVROZXgwU0c3QkhhcWkwZmdmVThlMmkwbUxIcnJtU1lHakROV3RLOFFCSW9lZlFTaWlyQlRDcTVnYkE5cXoyMHNaTTRfeVdnTzVJdGZlczBPTlN3NUQ0cWlDWFo0eFpTQ1VrdUlkRkdIeDhHZjJfdzZFVnRBT1c3MFdoR2ZxTGxzYVpSQ2dsWDNkT3BjeEtocDdlVlpDaGZjbjBPcWhiRmdaa3lmYzhrRWtjcVpFZ0xVcmVJem5rQjVOb21PdmFJRGhtREdZelNvMVpXQQ?oc=5)
-
----
-
-### [La migraña, una afección que suele ser mal tratada y que afecta a uno de cada diez argentinos - El nuevo rojense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1BGS0hwMHB6QlhvS2dOSEQ1OThQWlgxZHRtRU5yUlE1MkVYVmhKUk1MT0dEcE1qMlY3NllaX1JoXzFsTjhlU3JoQl9kTVhVcDBmaGhwVXZLczh4MTBneWR3N1BRR3k5anl5NGU3TFpER2ZhWlZvRm5FbzBUSU9HclJrcm1pRmhneGdiWnZMcndTWktBYUJjNWdkSlpVT1g1SzFDZUY2dlRQWVZsTGp4dURXQlpDWVVNenE3VjA0Slg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [El nuevo rojense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1BGS0hwMHB6QlhvS2dOSEQ1OThQWlgxZHRtRU5yUlE1MkVYVmhKUk1MT0dEcE1qMlY3NllaX1JoXzFsTjhlU3JoQl9kTVhVcDBmaGhwVXZLczh4MTBneWR3N1BRR3k5anl5NGU3TFpER2ZhWlZvRm5FbzBUSU9HclJrcm1pRmhneGdiWnZMcndTWktBYUJjNWdkSlpVT1g1SzFDZUY2dlRQWVZsTGp4dURXQlpDWVVNenE3VjA0Slg?oc=5)
-
----
-
-### [La Fundación contra la Hipertensión Pulmonar concede nuevas aportaciones para impulsar los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVmN5QjZ2RV83YXlmdVI4Um5MZFRHbGJZY082cktpV2RodmNGU2ZsYmFDZFNYczhELTNUZ3FlWDYzWU0tbVJEaF9IdklURTFwRWRNTy1kUEdqMEUyeEtNRnl1OUhxOVA1ZnRJQjRBT0lrakFtVzY2Qml0cE9xSkdfalhERWRPSGtPSlh0NzYtYlFXeHQwRFVpOG9oWWVqTHNCSkl5SHM1X29hY2h5aXFYMlN1ampMajBuSGZKdm1IamxzWG5hNlFvazdrdDdUb3J1eGF6b18tMDBKMVNoNVYtZEZHeGYwQ1lUS3NGS3dfWmlNQjlpNHRHNHAwYlpQM3FsX2400gGeAkFVX3lxTE5udmNINGY4Y0NKQWJPdGNzcVA5N3dac3A4WHBma3pyU19DMTk4VnVabHZtNjRMTkVvRjA0OWJHUXdINVFKYzF4bmtUYjRJRXFjZ2lydVJqc2JadDIwN3ZNMkRFMU01OEM3alpiNGRPMUY3SWJFUmhFZ2plY3Q3RVVtM3RIWllxMUhSeGVsaFFlMGNqd0Z4eGZmZmh6OURuelJETjIxT241SXVKeTkzVk1wZ25MWnRMUXplM2ozQWVTZGNFaHF2VTdOMExuSk8xZWhMYktIYnVJR01VTnRka3JpNC0xbGpzdEVsRFg3bDJEb2I5TlBpdGhqb2d4N0xzc0ZRTkZBenYyMEE0eE9oUnBFMk9wM2NQWVpkcVhLeEE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVmN5QjZ2RV83YXlmdVI4Um5MZFRHbGJZY082cktpV2RodmNGU2ZsYmFDZFNYczhELTNUZ3FlWDYzWU0tbVJEaF9IdklURTFwRWRNTy1kUEdqMEUyeEtNRnl1OUhxOVA1ZnRJQjRBT0lrakFtVzY2Qml0cE9xSkdfalhERWRPSGtPSlh0NzYtYlFXeHQwRFVpOG9oWWVqTHNCSkl5SHM1X29hY2h5aXFYMlN1ampMajBuSGZKdm1IamxzWG5hNlFvazdrdDdUb3J1eGF6b18tMDBKMVNoNVYtZEZHeGYwQ1lUS3NGS3dfWmlNQjlpNHRHNHAwYlpQM3FsX2400gGeAkFVX3lxTE5udmNINGY4Y0NKQWJPdGNzcVA5N3dac3A4WHBma3pyU19DMTk4VnVabHZtNjRMTkVvRjA0OWJHUXdINVFKYzF4bmtUYjRJRXFjZ2lydVJqc2JadDIwN3ZNMkRFMU01OEM3alpiNGRPMUY3SWJFUmhFZ2plY3Q3RVVtM3RIWllxMUhSeGVsaFFlMGNqd0Z4eGZmZmh6OURuelJETjIxT241SXVKeTkzVk1wZ25MWnRMUXplM2ozQWVTZGNFaHF2VTdOMExuSk8xZWhMYktIYnVJR01VTnRka3JpNC0xbGpzdEVsRFg3bDJEb2I5TlBpdGhqb2d4N0xzc0ZRTkZBenYyMEE0eE9oUnBFMk9wM2NQWVpkcVhLeEE?oc=5)
-
----
-
-### [Mujer fue al médico por dolor de cabeza, le dijeron que era perimenopausia y le recetaron algo para la migraña: ahora no sabe cuánto le queda de vida](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
 
 ---
 

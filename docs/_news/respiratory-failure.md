@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre insuficiencia respiratoria (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (7)
+
+### [Evacuaron en lancha a un hombre con insuficiencia respiratoria - El Diario de Carlos Paz](https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tyT2tHaWgyNlg1OUFKdXd1Z2xqV3dwUVdmUU50UlJmaEtfdm1vY2hFQlZYQkdMNE9aYTJyU2VqWlZkcTQwb2pTaS11NkpCLU1aQWRsNXBET3M3eTQxMVJzMXpQeThZSmxxaHVDcklMaXBYZS05bW5scEd0bjFhZ21SMVptNlRDU2NQc2pmeXFEbGJuRmo3YUdlQVJkX3RtT2Frai1SRmJKOGJ3N3U5bGFvNVFnRnJsaDhPcGd4RTJPRm53S0xsVG1DV2E?oc=5)
+
+2026-12-26
+
+Fuente: [El Diario de Carlos Paz](https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tyT2tHaWgyNlg1OUFKdXd1Z2xqV3dwUVdmUU50UlJmaEtfdm1vY2hFQlZYQkdMNE9aYTJyU2VqWlZkcTQwb2pTaS11NkpCLU1aQWRsNXBET3M3eTQxMVJzMXpQeThZSmxxaHVDcklMaXBYZS05bW5scEd0bjFhZ21SMVptNlRDU2NQc2pmeXFEbGJuRmo3YUdlQVJkX3RtT2Frai1SRmJKOGJ3N3U5bGFvNVFnRnJsaDhPcGd4RTJPRm53S0xsVG1DV2E?oc=5)
+
+---
+
+### [La reanimación oportuna salva a un bebé prematuro con insuficiencia respiratoria grave.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSy0ybHNMOHB3NmVvbk93c2QzTnVDMFJ4eTVsSFFsRTVfemJVTUZoYTRsS3NkQVRjM0tTTkRzTmwwRHdmR21XT05KRV9QdENFREZydUQ5cG9DT3V5ejUxbkRGM0o3b3l1djVZZXFCRXFsa3VFbFVCTU1iWldwejI5Tg?oc=5)
+
+2026-12-26
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSy0ybHNMOHB3NmVvbk93c2QzTnVDMFJ4eTVsSFFsRTVfemJVTUZoYTRsS3NkQVRjM0tTTkRzTmwwRHdmR21XT05KRV9QdENFREZydUQ5cG9DT3V5ejUxbkRGM0o3b3l1djVZZXFCRXFsa3VFbFVCTU1iWldwejI5Tg?oc=5)
+
+---
+
+### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+2026-12-26
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+---
 
 ### [Advertencia: El virus sincitial respiratorio (VSR) puede causar neumonía e insuficiencia respiratoria grave.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVllwUjZPZjJvakJkdlRwMFNLNEhMZHczRXNEZFhyMlVib3dEZThrTUxfbGdOMHdmUXI1NXk4UW0ycGp4U29JOFpRUUdmaGdmOVVMZXd1Z3lZczhBX1g1dGltbGFmUkdaLVpqbmtFS0xHOWtfLVRxSDVkd0dlOE0?oc=5)
 

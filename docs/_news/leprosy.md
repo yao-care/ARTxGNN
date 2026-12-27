@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 26 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 30 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>26 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>30 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (30)
+
+### [Qué dijo el representante de Álex Arce sobre el interés de River por el goleador de la Lepra - MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
+
+2026-12-26
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
+
+---
+
+### [Altas, bajas y negociaciones de la Lepra, el Tomba y el Lobo - El Editor Mendoza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUdmY3BhaWxhSDQ5X2c5LUpTUE1kT3Ezb1NBOTE3OV94R0xibF92MExoNmhLVEJLT1hUUXB2aEZiU3NlNHIxX0xNdEF3ejdxek5FamFMSU5PVFhKbEN4dkQ5YWZkYld5WEdLTm5FNTdwUVB1WUFja09GdFNsMUI4ZVZpSnEyc1FhR2NndWVERURMcVd6c1hGblA0b0hHUFNnbHlBN1hVR1RYZUNNRzhNWDYtNnhmSFQ3dkkwMWYyci05Q0ZPUWo5UGl3N3ZldktJWWfSAdcBQVVfeXFMT2p2bGRHVjRLZ2dsSTViWVZ1dEtaVURNWkl1OHBLNkFpaDZGbGNqRF94SlNmSGdYSDQ3MnVWNVdEVXVJeWNlX2JDYy1BcVNISFh5bEs2NmtwaHp1TGtldzVBeTU4eHgtWVdhb2ZSSmZJR2dRTWJHck9JUlJXZ0NGbFlWMnNJckIzelJrOVRDQ2ZRUzdQTy1CeDZDMlZoWDJSTTljOHlwdHRIRmFod2hJT1VkZXVzZ3l1dnQxeWRUcF9yRXlGa0RHd3N2dGpERF9Lb2hycFhBUms?oc=5)
+
+2026-12-26
+
+Fuente: [El Editor Mendoza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUdmY3BhaWxhSDQ5X2c5LUpTUE1kT3Ezb1NBOTE3OV94R0xibF92MExoNmhLVEJLT1hUUXB2aEZiU3NlNHIxX0xNdEF3ejdxek5FamFMSU5PVFhKbEN4dkQ5YWZkYld5WEdLTm5FNTdwUVB1WUFja09GdFNsMUI4ZVZpSnEyc1FhR2NndWVERURMcVd6c1hGblA0b0hHUFNnbHlBN1hVR1RYZUNNRzhNWDYtNnhmSFQ3dkkwMWYyci05Q0ZPUWo5UGl3N3ZldktJWWfSAdcBQVVfeXFMT2p2bGRHVjRLZ2dsSTViWVZ1dEtaVURNWkl1OHBLNkFpaDZGbGNqRF94SlNmSGdYSDQ3MnVWNVdEVXVJeWNlX2JDYy1BcVNISFh5bEs2NmtwaHp1TGtldzVBeTU4eHgtWVdhb2ZSSmZJR2dRTWJHck9JUlJXZ0NGbFlWMnNJckIzelJrOVRDQ2ZRUzdQTy1CeDZDMlZoWDJSTTljOHlwdHRIRmFod2hJT1VkZXVzZ3l1dnQxeWRUcF9yRXlGa0RHd3N2dGpERF9Lb2hycFhBUms?oc=5)
+
+---
+
+### [“Fue una conversación informal”: el representante de Álex Arce aclaró qué hay entre River y el goleador de la Lepra - Futbol para Todos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkkwTW5INzJPcHZQdS0zeWJEbUhDclB1UFl5NVd1WVZ0aUM5N2J4U3hVci1zLXl5blhHVTRpaUdwREwyYng4Z0dUWWRqN3YyVzV6TjVKMnNtYUV1RmNqamlhdU55RVAtMG4zeTVSRkUwQVZVNXZJTWM3Z0xnQ2xNdVpQVnd2NS1kN3piWEFSYVZzQ3dWeUFySlZkWnctTWR6NXExalBYRUxoLTA?oc=5)
+
+2026-12-26
+
+Fuente: [Futbol para Todos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkkwTW5INzJPcHZQdS0zeWJEbUhDclB1UFl5NVd1WVZ0aUM5N2J4U3hVci1zLXl5blhHVTRpaUdwREwyYng4Z0dUWWRqN3YyVzV6TjVKMnNtYUV1RmNqamlhdU55RVAtMG4zeTVSRkUwQVZVNXZJTWM3Z0xnQ2xNdVpQVnd2NS1kN3piWEFSYVZzQ3dWeUFySlZkWnctTWR6NXExalBYRUxoLTA?oc=5)
+
+---
+
+### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+2026-12-26
+
+Fuente: [Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+---
 
 ### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - El Diario](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXZ2TXFtOUtrOE40Z04xT1FsZkN3MFJ4a2ZhRmlFQ1NpMm9ueEppNENYTHhEY2pPSmpKR3U5dkZIeWlTSVVnVTNPeUdJYU4yTjBpcjA5X3hTQ0FfOGpSQk4zU2phRnhlVGVpZTd0MHh4MURMNFdNdndneWlqeVJYOGIwUmhodGpsZmdvSFVFVEZaSHpLSjBqQnFxS2pmX2RqSm9tdGlURHJUYnA4RjFEdndLSmRWNzQ?oc=5)
 
