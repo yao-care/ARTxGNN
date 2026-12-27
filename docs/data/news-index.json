@@ -1,7 +1,542 @@
 {
-  "generated": "2026-12-27T19:38:36.034226+00:00",
-  "count": 1341,
+  "generated": "2026-12-27T23:43:26.594194+00:00",
+  "count": 1339,
   "news": [
+    {
+      "id": "59f1b990e218",
+      "title": "De la prevención al tratamiento: nuevas directrices para abordar la Covid persistente",
+      "published": "2026-12-27T10:00:02+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "covid persistente",
+          "related_drugs": [
+            {
+              "slug": "aciclovir",
+              "name": "Aciclovir",
+              "url": "/drugs/aciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14b735c04cc0",
+      "title": "Detectan Salmonela en carne molida de res en México",
+      "published": "2026-12-26T23:19:13+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXFDS2hLTUxRd3VCQkFTR1FjN3hZb1FTbXNMRV9FVjFQUXFiY0pnanVsRmZFWTVCeEJNSmx1ekVYOUNFV1Nsa0JTMzM5UjZGRS1mVFBpck9iR1locXYyWlVJX01GNkVjQTF4aG1uMmtuZTNFR1hHeVVtOHZRcUJWWGhiYzNSX250dlpMb2pZX05LZnNuNUVJ0gGLAUFVX3lxTFBMMEMwLXNzWmhONEh5ZlEtQWQxakVNYVdjYnVXam5mdU9yTndwdkl4Y0dsODZxdlR1ejBza0JHQUNIcFJlWHFUT2dUeERhSE5mTU5jdDJjeE5ZaWl2MXZ2TkdRWmJXWmFjUmJUajFiNVozT3NlWDlENXVzUTVkQlN2NjNTWjZ1OTZzVVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2539867f13b1",
+      "title": "Salmonela en 3 de cada 10 carnes molidas de res en México: UNAM",
+      "published": "2026-12-26T17:42:23+00:00",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVVuMHhOTXo1ZjRYZldCWHhVTWZhU00yT05HTVB6VUR3WmtEN3ZCN0wtTmJpc3k2TXlLeHg3WFZtYTdpNkRwQ1VtYVRlQndKRWU4c1BreWVSeXBfMnQxdWJRUDJESW1SVHpXd0xaRlBvSDdKX3FoY19kR0h2eEtYbnI5VGpCU05qVUZoOUgySUM4T25OS0w4UllPTkVfYncxbC1MTThHR2lSQ1lRY080bFI1bGhyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94ce3cc366ec",
+      "title": "DETECTAN SALMONELA EN CARNE DE RES COMERCIALIZADA EN VERACRUZ Y OTRAS 12 REGIONES DE MÉXICO - El Buen Tono",
+      "published": "2026-12-26T17:04:21+00:00",
+      "sources": [
+        {
+          "name": "El Buen Tono",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTA0ZHVjamlWVHRvb0pqMTYzaDVWVXp4dUgwd3dPVUNVRDY4aHEwV0xPRTJOejhIbzdrM24xMERDbG02YW9iQ1NJTklGWnAzSFk5Z3ZwZDgyN2Rtd0hOcG1EZmRUakhPMS1JU1FtWmFfcE9McnV3NE92bDZiYjZXNGo5OEFIemRMTjZLT251ZDBXTU03UXJFLThCRElCdk9OampYNDdvT0laQzh3amsybktRTE1qa0xlLUNESVBlTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c013ec0d3962",
+      "title": "Detectan carne de res contaminada con salmonela en varias ciudades de México y encuentran bacterias resistentes a antibióticos - El Imparcial",
+      "published": "2026-12-26T13:52:41+00:00",
+      "sources": [
+        {
+          "name": "El Imparcial",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNajduZlJNcTB3UDNxc1dIckR6bTJGdmFyYXp0ZFFZQUZKWDBDTjJ4LVlBdFotNVRnTjl2cV90Ump6RExaWWRvcEhYb2daWW9MVkhPQlRaSERJUmZXRFRHbmFXdzVQNm9hNEgzRk9yWjhZek1PWHllRWp3MWstQjYxQ0pCMDQ5cHZ3ajUtRzgtWmo2ZnZnUHU3ZWhQN1g3ZlgzYk9tM3RESmprUEhqeWZ6VTJVeFNvQVp1MVNLa1Z2R3hVc2JsOWJfeWxGMTN1ZkZJSmpNUWZqV2JQY1VmeGdENHYtcWd6dTFZSmVSVHlQUUxOMEtpMnBzX2tjcUx6Z3Fpamx30gGeAkFVX3lxTE5RdUIybFJHaUtYeFVFSERKbHlJQzNhUzBHRXp3UGF2SWctZ0p2ZFV0Mm9aR3YxOU16STJDSEE2ZERqSVZFWnFEdVRSWmpDZ2RtYi1PTkNTLS00VmFRLU1HZ0FXeXdkQTlFOG5RdTljZkltVmt2R0pjNmhla1JHRmUzNHdfd18xNWJrclF1U1lxMHRRQTRKTmxOTTVBS05CTmtWM0VZQjZsc1k3ekhnRV9id01iODBNRTVuZlFWbnJjbDNzb1Y4bjFpNDlSMXl6djJWMHduYnc0SnI2d2VLU2M4WUhqdHVGQVJ2enFiV2tLQmVjQ1Mtc2xTN2pwdHpheDJfd3pYT05hQXNZVFJyM05OSzNmVGY1ZzNpaGxORWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cc5f1b5b5ca",
+      "title": "Encienden alertas por salmonela en carne de res; Chihuahua figura entre las regiones con muestras contaminadas - Entre Líneas - Noticias de Chihuahua",
+      "published": "2026-12-26T12:20:43+00:00",
+      "sources": [
+        {
+          "name": "Entre Líneas - Noticias de Chihuahua",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f46d5567749c",
+      "title": "Detectan salmonela en casi 3 de cada 10 muestras de carne molida en México - La Silla Rota",
+      "published": "2026-12-25T17:55:52+00:00",
+      "sources": [
+        {
+          "name": "La Silla Rota",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhUck9oYV93elZEVG1BTE1BaW5CSGcycDNVemVVU3lEbVdzTnU4X00xeFlJWk5PZE5NQWgxVWcwVmZSQ3BPaXJBTlFRdVJKUXFOeHNhR1dxNHktdWtEWG1PREVJS21hWGt1QTh3SlFMdGpzZnhMSXBNNzNCZUh5cHZhRnRpdDlHeU51dmJFOGlXWVc4SUJHRHh6UDAweVd3YjZMRWNKNTlVM2E2V0hvaEhfaU9LaWJkVW01N0t2UTFsUldDVFFV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2380b116b4c1",
+      "title": "Salmonela en carne molida de res en México: ¿En qué ciudades se detectó?",
+      "published": "2026-12-25T16:32:24+00:00",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTlHdG90MzQ4WnVDeTBTdzRhU1Z2ZGdTeHRpTWFIM2g3ek1WRzktNlRuMFJlc2ZOZENjd3Uzb3dNNDIwT2ViLWVtRm53MmxmWVAwUFg3dHE1MFdVY0NtRHdCeW5VemF1U1huNkpCM1NwVTZRNGlDZXRYZXJ3LXVUS1RmZmdPTTR2THRpUVZVWUsxNkRVSFl6QmlqMWVFckhHSUszT3h5bFYwV3RQdWg1V0g4dVc1YXExQmR4NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b03648a73e2a",
+      "title": "Detectan salmonela en muestras de carne molida vendida en Pachuca - Criterio Hidalgo",
+      "published": "2026-12-25T02:46:45+00:00",
+      "sources": [
+        {
+          "name": "Criterio Hidalgo",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHFRZDh2U1VFLVZmYnhUdE90ejRHRXpEbkdoVDRpQ0ZvWElVbWk2eWJ2YlRkM2NzVnhLa3VLM2FyYk10MWtTRkJOMVFMM1ZjMnlFOVZMMmplOWZnZTlHZzBqSk8yQ3ZTcDZibjViQjdVVjBXcUZpQ0ExZEZsbVFycGgydy1PQ3BkR0plYUVPZV9pMWJuc2l0T2c3aFczYjUzWk5fVXFZWGFkb2NiejFrUTBZMlo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dbec36257b3",
+      "title": "Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza",
+      "published": "2026-12-25T02:23:21+00:00",
+      "sources": [
+        {
+          "name": "Quinta Fuerza",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5864ae08bfdd",
+      "title": "Salmonela en carne molida de res en México; UNAM detecta la bacteria en 30% de muestras - ADN 40",
+      "published": "2026-12-25T00:35:31+00:00",
+      "sources": [
+        {
+          "name": "ADN 40",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeE9OdVduanEwUTBUNkdEck5FVnp6d0dkMmZZZ1RkaDdxWks1M21jZXBMMFBHMFNxZWREQlM3cXRUUHpVdl95NjVGMnlyX2UxT0UzajI2eEgwRTFKelhYSDlqUGk1d1RiOWF5Njk4WDBBTGZFY3hHNzllWldTQjRqTzUyUEM0NWE2SDlCVGFXdzlhOTJzdkhaQm5zSlpJMEFQTnpscDd6X0RQRmdxY3M1RzdvSFM1TUc2a1MzT1Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02f4798b2197",
+      "title": "Vacunas de ARNm: Una nueva esperanza para prevenir la recurrencia del cáncer de vejiga.",
+      "published": "2026-12-23T02:46:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5ec79ea68a6",
+      "title": "CEIP MONTAÑA PELADA - Cadena 100",
+      "published": "2026-12-21T07:24:38+00:00",
+      "sources": [
+        {
+          "name": "Cadena 100",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVG1RZk5mMXRKRHZjeGx0djNvOHpaVDEwVUhiN3Rva19Kdm0yMVo2a01yYVJJNkdwalVHYzJWUWVKUVEyemJTRzJTTWl2NXhOMUZscGtNQVNEUWtSenk2RVF2RVVpQU4xMXg1M3NtU3Y5MVpfRmJWblFSdWhiQUw0a0ZxcTg2ektPQlNiRW1mUHcwNnlvQklLRlFhRFo2aC03OUp2YkdpOUZsUkFoSi11S2xCeG43NTh4WG9BazhlbTZ0NmVQeHpqSGI3cWp5U0pDTHNLb3hMSEVDUGpv0gHiAUFVX3lxTFAwMXVaUE9pcUtaRzBBS2w5eUFuR0t1cmI2MWktMm1zblU2TzFaUVZrRi1wekhqTkJQMEo5LVZXamZSZURObjJTTkpUS1l3aC1URFhSdzRab2paTW1mQkEwcFRhT0wzSUtpamg0TFhLTXFzcFFYWlFsOFpTN1Mxekh6dVJrSU1TSjduNlVQQ0dhYmNzQVdDaU51c1dfX1Zpa2RXWmpxRXgza2FWV3hCWVgtbEZBLXBWSWhiRnRjeUZSYncwZk1iN0xWUWN0RW5ERXU4bVJHUndEMmxMYTRNeFZ6eUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "pelada",
+          "related_drugs": [
+            {
+              "slug": "flumethasone",
+              "name": "Flumethasone",
+              "url": "/drugs/flumethasone/"
+            },
+            {
+              "slug": "hidrocortisona",
+              "name": "Hidrocortisona",
+              "url": "/drugs/hidrocortisona/"
+            },
+            {
+              "slug": "prednisolona",
+              "name": "Prednisolona",
+              "url": "/drugs/prednisolona/"
+            },
+            {
+              "slug": "prednisona",
+              "name": "Prednisona",
+              "url": "/drugs/prednisona/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4ade8bb0ba7",
+      "title": "La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León",
+      "published": "2026-12-21T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "Diario de Castilla y León",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacina",
+              "name": "Amikacina",
+              "url": "/drugs/amikacina/"
+            },
+            {
+              "slug": "cilastatín",
+              "name": "Cilastatín",
+              "url": "/drugs/cilastatín/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "916016900c92",
       "title": "Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM - Antena San Luis",
@@ -962,31 +1497,6 @@
       ]
     },
     {
-      "id": "59f1b990e218",
-      "title": "De la prevención al tratamiento: nuevas directrices para abordar la Covid persistente",
-      "published": "2026-12-27T10:00:02+00:00",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "covid persistente",
-          "related_drugs": [
-            {
-              "slug": "aciclovir",
-              "name": "Aciclovir",
-              "url": "/drugs/aciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5e09d583ef58",
       "title": "Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.",
       "published": "2026-12-27T09:08:13+00:00",
@@ -1097,206 +1607,6 @@
       ]
     },
     {
-      "id": "14b735c04cc0",
-      "title": "Detectan Salmonela en carne molida de res en México",
-      "published": "2026-12-26T23:19:13+00:00",
-      "sources": [
-        {
-          "name": "eltiempomx.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXFDS2hLTUxRd3VCQkFTR1FjN3hZb1FTbXNMRV9FVjFQUXFiY0pnanVsRmZFWTVCeEJNSmx1ekVYOUNFV1Nsa0JTMzM5UjZGRS1mVFBpck9iR1locXYyWlVJX01GNkVjQTF4aG1uMmtuZTNFR1hHeVVtOHZRcUJWWGhiYzNSX250dlpMb2pZX05LZnNuNUVJ0gGLAUFVX3lxTFBMMEMwLXNzWmhONEh5ZlEtQWQxakVNYVdjYnVXam5mdU9yTndwdkl4Y0dsODZxdlR1ejBza0JHQUNIcFJlWHFUT2dUeERhSE5mTU5jdDJjeE5ZaWl2MXZ2TkdRWmJXWmFjUmJUajFiNVozT3NlWDlENXVzUTVkQlN2NjNTWjZ1OTZzVVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2539867f13b1",
-      "title": "Salmonela en 3 de cada 10 carnes molidas de res en México: UNAM",
-      "published": "2026-12-26T17:42:23+00:00",
-      "sources": [
-        {
-          "name": "Debate",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVVuMHhOTXo1ZjRYZldCWHhVTWZhU00yT05HTVB6VUR3WmtEN3ZCN0wtTmJpc3k2TXlLeHg3WFZtYTdpNkRwQ1VtYVRlQndKRWU4c1BreWVSeXBfMnQxdWJRUDJESW1SVHpXd0xaRlBvSDdKX3FoY19kR0h2eEtYbnI5VGpCU05qVUZoOUgySUM4T25OS0w4UllPTkVfYncxbC1MTThHR2lSQ1lRY080bFI1bGhyZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "94ce3cc366ec",
-      "title": "DETECTAN SALMONELA EN CARNE DE RES COMERCIALIZADA EN VERACRUZ Y OTRAS 12 REGIONES DE MÉXICO - El Buen Tono",
-      "published": "2026-12-26T17:04:21+00:00",
-      "sources": [
-        {
-          "name": "El Buen Tono",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTA0ZHVjamlWVHRvb0pqMTYzaDVWVXp4dUgwd3dPVUNVRDY4aHEwV0xPRTJOejhIbzdrM24xMERDbG02YW9iQ1NJTklGWnAzSFk5Z3ZwZDgyN2Rtd0hOcG1EZmRUakhPMS1JU1FtWmFfcE9McnV3NE92bDZiYjZXNGo5OEFIemRMTjZLT251ZDBXTU03UXJFLThCRElCdk9OampYNDdvT0laQzh3amsybktRTE1qa0xlLUNESVBlTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c013ec0d3962",
-      "title": "Detectan carne de res contaminada con salmonela en varias ciudades de México y encuentran bacterias resistentes a antibióticos - El Imparcial",
-      "published": "2026-12-26T13:52:41+00:00",
-      "sources": [
-        {
-          "name": "El Imparcial",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNajduZlJNcTB3UDNxc1dIckR6bTJGdmFyYXp0ZFFZQUZKWDBDTjJ4LVlBdFotNVRnTjl2cV90Ump6RExaWWRvcEhYb2daWW9MVkhPQlRaSERJUmZXRFRHbmFXdzVQNm9hNEgzRk9yWjhZek1PWHllRWp3MWstQjYxQ0pCMDQ5cHZ3ajUtRzgtWmo2ZnZnUHU3ZWhQN1g3ZlgzYk9tM3RESmprUEhqeWZ6VTJVeFNvQVp1MVNLa1Z2R3hVc2JsOWJfeWxGMTN1ZkZJSmpNUWZqV2JQY1VmeGdENHYtcWd6dTFZSmVSVHlQUUxOMEtpMnBzX2tjcUx6Z3Fpamx30gGeAkFVX3lxTE5RdUIybFJHaUtYeFVFSERKbHlJQzNhUzBHRXp3UGF2SWctZ0p2ZFV0Mm9aR3YxOU16STJDSEE2ZERqSVZFWnFEdVRSWmpDZ2RtYi1PTkNTLS00VmFRLU1HZ0FXeXdkQTlFOG5RdTljZkltVmt2R0pjNmhla1JHRmUzNHdfd18xNWJrclF1U1lxMHRRQTRKTmxOTTVBS05CTmtWM0VZQjZsc1k3ekhnRV9id01iODBNRTVuZlFWbnJjbDNzb1Y4bjFpNDlSMXl6djJWMHduYnc0SnI2d2VLU2M4WUhqdHVGQVJ2enFiV2tLQmVjQ1Mtc2xTN2pwdHpheDJfd3pYT05hQXNZVFJyM05OSzNmVGY1ZzNpaGxORWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cc5f1b5b5ca",
-      "title": "Encienden alertas por salmonela en carne de res; Chihuahua figura entre las regiones con muestras contaminadas - Entre Líneas - Noticias de Chihuahua",
-      "published": "2026-12-26T12:20:43+00:00",
-      "sources": [
-        {
-          "name": "Entre Líneas - Noticias de Chihuahua",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9e2fcf25ce3d",
       "title": "¿Detectaron salmonela en carne molida de Veracruz? - Azteca Veracruz",
       "published": "2026-12-26T01:07:31+00:00",
@@ -1304,86 +1614,6 @@
         {
           "name": "Azteca Veracruz",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3ZfUXRGTmRRUXdoYUxDbmEtU0E4YTFReDMxQ0VxcDNYYVhsNXNGMjRrQlpMd1BQQ1lza3hPRnc0V0trVGQ5ZjA5djE2d280cmRMN2FQZzhTRGRjdnlwUWtKYjVicUd5dXdNcElBTlpYVmllczRFTlhTemVMMWgxV2Z3MDJ1X3h3OW1SRjNYX3BOeEs2?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f46d5567749c",
-      "title": "Detectan salmonela en casi 3 de cada 10 muestras de carne molida en México - La Silla Rota",
-      "published": "2026-12-25T17:55:52+00:00",
-      "sources": [
-        {
-          "name": "La Silla Rota",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhUck9oYV93elZEVG1BTE1BaW5CSGcycDNVemVVU3lEbVdzTnU4X00xeFlJWk5PZE5NQWgxVWcwVmZSQ3BPaXJBTlFRdVJKUXFOeHNhR1dxNHktdWtEWG1PREVJS21hWGt1QTh3SlFMdGpzZnhMSXBNNzNCZUh5cHZhRnRpdDlHeU51dmJFOGlXWVc4SUJHRHh6UDAweVd3YjZMRWNKNTlVM2E2V0hvaEhfaU9LaWJkVW01N0t2UTFsUldDVFFV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2380b116b4c1",
-      "title": "Salmonela en carne molida de res en México: ¿En qué ciudades se detectó?",
-      "published": "2026-12-25T16:32:24+00:00",
-      "sources": [
-        {
-          "name": "Debate",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTlHdG90MzQ4WnVDeTBTdzRhU1Z2ZGdTeHRpTWFIM2g3ek1WRzktNlRuMFJlc2ZOZENjd3Uzb3dNNDIwT2ViLWVtRm53MmxmWVAwUFg3dHE1MFdVY0NtRHdCeW5VemF1U1huNkpCM1NwVTZRNGlDZXRYZXJ3LXVUS1RmZmdPTTR2THRpUVZVWUsxNkRVSFl6QmlqMWVFckhHSUszT3h5bFYwV3RQdWg1V0g4dVc1YXExQmR4NA?oc=5"
         }
       ],
       "keywords": [
@@ -1446,86 +1676,6 @@
               "slug": "yohimbina",
               "name": "Yohimbina",
               "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b03648a73e2a",
-      "title": "Detectan salmonela en muestras de carne molida vendida en Pachuca - Criterio Hidalgo",
-      "published": "2026-12-25T02:46:45+00:00",
-      "sources": [
-        {
-          "name": "Criterio Hidalgo",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHFRZDh2U1VFLVZmYnhUdE90ejRHRXpEbkdoVDRpQ0ZvWElVbWk2eWJ2YlRkM2NzVnhLa3VLM2FyYk10MWtTRkJOMVFMM1ZjMnlFOVZMMmplOWZnZTlHZzBqSk8yQ3ZTcDZibjViQjdVVjBXcUZpQ0ExZEZsbVFycGgydy1PQ3BkR0plYUVPZV9pMWJuc2l0T2c3aFczYjUzWk5fVXFZWGFkb2NiejFrUTBZMlo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7dbec36257b3",
-      "title": "Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza",
-      "published": "2026-12-25T02:23:21+00:00",
-      "sources": [
-        {
-          "name": "Quinta Fuerza",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
             }
           ]
         }
@@ -1613,36 +1763,6 @@
       ]
     },
     {
-      "id": "02f4798b2197",
-      "title": "Vacunas de ARNm: Una nueva esperanza para prevenir la recurrencia del cáncer de vejiga.",
-      "published": "2026-12-23T02:46:49+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b361110bb889",
       "title": "Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?",
       "published": "2026-12-23T00:48:36+00:00",
@@ -1667,46 +1787,6 @@
               "slug": "imipenem",
               "name": "Imipenem",
               "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c4ade8bb0ba7",
-      "title": "La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León",
-      "published": "2026-12-21T06:30:00+00:00",
-      "sources": [
-        {
-          "name": "Diario de Castilla y León",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
             }
           ]
         }
@@ -3785,46 +3865,6 @@
         {
           "name": "Columna Digital",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnlmajM5b09VOHY0Nk9jMkhGQ0llZDhuRWtURjRXSndBaV9VOUlEeERjZTV5Q2s0cWJGemlrY2tOSTRmZXpIOTJUUWVESUNyMjBuTjZ1Z1UwUnBuc2l0Nmc0TDFHUWthOUlrSzBTZ3Q2TG5Rdl9Ccl9SNnhjaXlHeXhXdTVlY0JjbC1IaUJVUlUwRE9RY0lJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5864ae08bfdd",
-      "title": "Salmonela en carne molida de res en México; UNAM detecta la bacteria en 30% de muestras - ADN 40",
-      "published": "2026-12-25T00:35:31+00:00",
-      "sources": [
-        {
-          "name": "ADN 40",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeE9OdVduanEwUTBUNkdEck5FVnp6d0dkMmZZZ1RkaDdxWks1M21jZXBMMFBHMFNxZWREQlM3cXRUUHpVdl95NjVGMnlyX2UxT0UzajI2eEgwRTFKelhYSDlqUGk1d1RiOWF5Njk4WDBBTGZFY3hHNzllWldTQjRqTzUyUEM0NWE2SDlCVGFXdzlhOTJzdkhaQm5zSlpJMEFQTnpscDd6X0RQRmdxY3M1RzdvSFM1TUc2a1MzT1Z3?oc=5"
         }
       ],
       "keywords": [
@@ -8245,46 +8285,6 @@
               "slug": "clobetasol",
               "name": "Clobetasol",
               "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c5ec79ea68a6",
-      "title": "CEIP MONTAÑA PELADA - Cadena 100",
-      "published": "2026-12-21T07:24:38+00:00",
-      "sources": [
-        {
-          "name": "Cadena 100",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVG1RZk5mMXRKRHZjeGx0djNvOHpaVDEwVUhiN3Rva19Kdm0yMVo2a01yYVJJNkdwalVHYzJWUWVKUVEyemJTRzJTTWl2NXhOMUZscGtNQVNEUWtSenk2RVF2RVVpQU4xMXg1M3NtU3Y5MVpfRmJWblFSdWhiQUw0a0ZxcTg2ektPQlNiRW1mUHcwNnlvQklLRlFhRFo2aC03OUp2YkdpOUZsUkFoSi11S2xCeG43NTh4WG9BazhlbTZ0NmVQeHpqSGI3cWp5U0pDTHNLb3hMSEVDUGpv0gHiAUFVX3lxTFAwMXVaUE9pcUtaRzBBS2w5eUFuR0t1cmI2MWktMm1zblU2TzFaUVZrRi1wekhqTkJQMEo5LVZXamZSZURObjJTTkpUS1l3aC1URFhSdzRab2paTW1mQkEwcFRhT0wzSUtpamg0TFhLTXFzcFFYWlFsOFpTN1Mxekh6dVJrSU1TSjduNlVQQ0dhYmNzQVdDaU51c1dfX1Zpa2RXWmpxRXgza2FWV3hCWVgtbEZBLXBWSWhiRnRjeUZSYncwZk1iN0xWUWN0RW5ERXU4bVJHUndEMmxMYTRNeFZ6eUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "pelada",
-          "related_drugs": [
-            {
-              "slug": "flumethasone",
-              "name": "Flumethasone",
-              "url": "/drugs/flumethasone/"
-            },
-            {
-              "slug": "hidrocortisona",
-              "name": "Hidrocortisona",
-              "url": "/drugs/hidrocortisona/"
-            },
-            {
-              "slug": "prednisolona",
-              "name": "Prednisolona",
-              "url": "/drugs/prednisolona/"
-            },
-            {
-              "slug": "prednisona",
-              "name": "Prednisona",
-              "url": "/drugs/prednisona/"
             }
           ]
         }
@@ -53176,41 +53176,6 @@
       ]
     },
     {
-      "id": "8149be8b919b",
-      "title": "Casos de cólera y fiebre tifoidea en Filipinas en 2026 - Atlas Global de Riesgo",
-      "published": "2026-11-27T20:42:33+00:00",
-      "sources": [
-        {
-          "name": "Atlas Global de Riesgo",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXFSMjhfXzFiOE1xWnY0VDF3TWk1NmFYMF9CRWJlNko3ZHV2RzludWdoWjVQQ21GOWhKb2tGZDhpZGRSSmd5OTZ6OXBkczNWemE5S1BPQXY2b2lnSFZEWE9EWTVFWnBOYmxUYlZBMko4VzNMSHFqbU5Ea1pjZTUzaU1VWW5VaUZlZW9J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "fiebre tifoidea",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fc77563242d3",
       "title": "La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables - Valencia Plaza",
       "published": "2026-12-03T11:17:45+00:00",
@@ -53770,36 +53735,6 @@
               "slug": "ciclosporina",
               "name": "Ciclosporina",
               "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7eb5313fd206",
-      "title": "El diagnóstico de cáncer que sorprendió a Jonathan Frakes, estrella de ‘Star Trek’: así logró detectarlo a tiempo",
-      "published": "2026-11-27T21:03:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOFd4MTZSSGxXOENqa0pzSEZraWxLRFFJeHRtQTRtVHRSMXc1RERlMW1IQkY2V0d2a1VLbVBHN2xfa3pXWVk5YVBDeDFSQ0pPY1Nmbjl5bnM3SVZQOXlRajVpbVJiX2RpbjVkNUVvandfNmtDZjFFNnhDTjJYQnU4LVRLazJKSmFacVRVdWdlOGVhLUJzYzJ5NjFCRldvU0c0dW9PUGV3b1ZlLW1UZ296cmhxaFJRekoybHVISzVzeDNybWlacWlpeENFS3JWVmFTeGs2b2xPa1Z4N2h5NVdvSnZlZElleUxPNlNDRnAzcUtIbTDSAY4CQVVfeXFMUEZTRHo3MGRHd19BNkFBdHY0cUFVNG96MHpIa1psRjF1R3VRTGxCRkRhdG9kNUFWSzFTM0FkTlFOdXNxZFJ5RFpNMVdEWldiTzdUM2h0ZVk2eXV6Y2ktV3dMVWRRby1IWC1RS1ZkbktlbXB2VkVGNV9neEl3dkFDU25PTEtMeWc3QmxUMHlUNzdGNmkwTEk0UExzN3pqZ2N2c3VFZmFoSk1mcUQ0MGdPUk02bzRSSVVGcjVTRGVkX0FzbmFJVWVtcTZUc1lvWDh2MVA5NS1CQW9WWUNBdEJaZjc2bTN5bzhLcUx4VnRfdm5TNl9MQU1aYmlod3FQWjBuUFZoazJucDB0bmdRQW5B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
             }
           ]
         }
