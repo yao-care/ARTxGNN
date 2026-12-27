@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Aciclovir. 10 indicaciones predichas."
 permalink: /news/aciclovir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Aciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Aciclovir?">
-<strong>Aciclovir</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Aciclovir</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Aciclovir con las ú
 <p><a href="{{ '/drugs/aciclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [De la prevención al tratamiento: nuevas directrices para abordar la Covid persistente](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">covid persistente</span>
+
+<span class="news-basis">Relación: “covid persistente” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5)
+
+---
 
 ### [Publicada una nueva guía científica que recomienda vacunas, mascarillas y ventilación para prevenir la covid persistente](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZlEwckdadzBxTWktTG1MbnNUNVJXUHgwcW9pSXVKU2JjWVppdTgweE5xYmJ2MVNHQWdWY0VLbDlJNk8yNU8zd28zU09TS3djT3dNc0NPNFZ1eU1CTzBTcEFVekpzajRCS0ViRXdvSDZsQTl0d3hoVWV6SDNFbVlneFJPNzhqVkl1NmlqZlJsLVZCZWo0MWZXVVI4Q21JbF84X2w0NGZHaV9PWHN3N0pYaDVyQmxnVVJZRVBxWGREM0ROQ0NMbk9pOVRRcUl3YjVLdVFEbmYtenFuSnFLZmhrTlRJSUdCVUpvc3VXaQ?oc=5)
 

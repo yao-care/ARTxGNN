@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatín. 9 indicaciones predichas."
 permalink: /news/cilastatín/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Cilastatín
@@ -43,13 +43,33 @@ Esta página combina las indicaciones predichas por IA para Cilastatín con las 
 
 ## Noticias relacionadas (50)
 
-### [Encienden alertas por salmonela en carne de res; Chihuahua figura entre las regiones con muestras contaminadas - Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5)
+### [Detectan Salmonela en carne molida de res en México](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXFDS2hLTUxRd3VCQkFTR1FjN3hZb1FTbXNMRV9FVjFQUXFiY0pnanVsRmZFWTVCeEJNSmx1ekVYOUNFV1Nsa0JTMzM5UjZGRS1mVFBpck9iR1locXYyWlVJX01GNkVjQTF4aG1uMmtuZTNFR1hHeVVtOHZRcUJWWGhiYzNSX250dlpMb2pZX05LZnNuNUVJ0gGLAUFVX3lxTFBMMEMwLXNzWmhONEh5ZlEtQWQxakVNYVdjYnVXam5mdU9yTndwdkl4Y0dsODZxdlR1ejBza0JHQUNIcFJlWHFUT2dUeERhSE5mTU5jdDJjeE5ZaWl2MXZ2TkdRWmJXWmFjUmJUajFiNVozT3NlWDlENXVzUTVkQlN2NjNTWjZ1OTZzVVE?oc=5)
 
 2026-12-26 <span class="news-indication-tag">salmonela</span>
 
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
-Fuente: [Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5)
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXFDS2hLTUxRd3VCQkFTR1FjN3hZb1FTbXNMRV9FVjFQUXFiY0pnanVsRmZFWTVCeEJNSmx1ekVYOUNFV1Nsa0JTMzM5UjZGRS1mVFBpck9iR1locXYyWlVJX01GNkVjQTF4aG1uMmtuZTNFR1hHeVVtOHZRcUJWWGhiYzNSX250dlpMb2pZX05LZnNuNUVJ0gGLAUFVX3lxTFBMMEMwLXNzWmhONEh5ZlEtQWQxakVNYVdjYnVXam5mdU9yTndwdkl4Y0dsODZxdlR1ejBza0JHQUNIcFJlWHFUT2dUeERhSE5mTU5jdDJjeE5ZaWl2MXZ2TkdRWmJXWmFjUmJUajFiNVozT3NlWDlENXVzUTVkQlN2NjNTWjZ1OTZzVVE?oc=5)
+
+---
+
+### [Salmonela en 3 de cada 10 carnes molidas de res en México: UNAM](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVVuMHhOTXo1ZjRYZldCWHhVTWZhU00yT05HTVB6VUR3WmtEN3ZCN0wtTmJpc3k2TXlLeHg3WFZtYTdpNkRwQ1VtYVRlQndKRWU4c1BreWVSeXBfMnQxdWJRUDJESW1SVHpXd0xaRlBvSDdKX3FoY19kR0h2eEtYbnI5VGpCU05qVUZoOUgySUM4T25OS0w4UllPTkVfYncxbC1MTThHR2lSQ1lRY080bFI1bGhyZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Debate](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVVuMHhOTXo1ZjRYZldCWHhVTWZhU00yT05HTVB6VUR3WmtEN3ZCN0wtTmJpc3k2TXlLeHg3WFZtYTdpNkRwQ1VtYVRlQndKRWU4c1BreWVSeXBfMnQxdWJRUDJESW1SVHpXd0xaRlBvSDdKX3FoY19kR0h2eEtYbnI5VGpCU05qVUZoOUgySUM4T25OS0w4UllPTkVfYncxbC1MTThHR2lSQ1lRY080bFI1bGhyZw?oc=5)
+
+---
+
+### [DETECTAN SALMONELA EN CARNE DE RES COMERCIALIZADA EN VERACRUZ Y OTRAS 12 REGIONES DE MÉXICO - El Buen Tono](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTA0ZHVjamlWVHRvb0pqMTYzaDVWVXp4dUgwd3dPVUNVRDY4aHEwV0xPRTJOejhIbzdrM24xMERDbG02YW9iQ1NJTklGWnAzSFk5Z3ZwZDgyN2Rtd0hOcG1EZmRUakhPMS1JU1FtWmFfcE9McnV3NE92bDZiYjZXNGo5OEFIemRMTjZLT251ZDBXTU03UXJFLThCRElCdk9OampYNDdvT0laQzh3amsybktRTE1qa0xlLUNESVBlTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [El Buen Tono](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTA0ZHVjamlWVHRvb0pqMTYzaDVWVXp4dUgwd3dPVUNVRDY4aHEwV0xPRTJOejhIbzdrM24xMERDbG02YW9iQ1NJTklGWnAzSFk5Z3ZwZDgyN2Rtd0hOcG1EZmRUakhPMS1JU1FtWmFfcE9McnV3NE92bDZiYjZXNGo5OEFIemRMTjZLT251ZDBXTU03UXJFLThCRElCdk9OampYNDdvT0laQzh3amsybktRTE1qa0xlLUNESVBlTQ?oc=5)
 
 ---
 
@@ -60,6 +80,16 @@ Fuente: [Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/arti
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMigwJBVV95cUxNajduZlJNcTB3UDNxc1dIckR6bTJGdmFyYXp0ZFFZQUZKWDBDTjJ4LVlBdFotNVRnTjl2cV90Ump6RExaWWRvcEhYb2daWW9MVkhPQlRaSERJUmZXRFRHbmFXdzVQNm9hNEgzRk9yWjhZek1PWHllRWp3MWstQjYxQ0pCMDQ5cHZ3ajUtRzgtWmo2ZnZnUHU3ZWhQN1g3ZlgzYk9tM3RESmprUEhqeWZ6VTJVeFNvQVp1MVNLa1Z2R3hVc2JsOWJfeWxGMTN1ZkZJSmpNUWZqV2JQY1VmeGdENHYtcWd6dTFZSmVSVHlQUUxOMEtpMnBzX2tjcUx6Z3Fpamx30gGeAkFVX3lxTE5RdUIybFJHaUtYeFVFSERKbHlJQzNhUzBHRXp3UGF2SWctZ0p2ZFV0Mm9aR3YxOU16STJDSEE2ZERqSVZFWnFEdVRSWmpDZ2RtYi1PTkNTLS00VmFRLU1HZ0FXeXdkQTlFOG5RdTljZkltVmt2R0pjNmhla1JHRmUzNHdfd18xNWJrclF1U1lxMHRRQTRKTmxOTTVBS05CTmtWM0VZQjZsc1k3ekhnRV9id01iODBNRTVuZlFWbnJjbDNzb1Y4bjFpNDlSMXl6djJWMHduYnc0SnI2d2VLU2M4WUhqdHVGQVJ2enFiV2tLQmVjQ1Mtc2xTN2pwdHpheDJfd3pYT05hQXNZVFJyM05OSzNmVGY1ZzNpaGxORWc?oc=5)
+
+---
+
+### [Encienden alertas por salmonela en carne de res; Chihuahua figura entre las regiones con muestras contaminadas - Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Entre Líneas - Noticias de Chihuahua](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkpnbnB3SWJFZFN4VGtZRjlDRmVkQ0d3cXJGUkdRdHc1Ri1meEtXZ1NMMkdleWpDdUdQUlQ3ZzA0djR0b3c5ckpYaU1VaEdDb3V0cFlQRlpoV3Q3eDNVWkN5aWgzRHlpQndIc2JObmdDRTJxT3p6WWJQZ2QwOEpPRWkxSVd4eUNuREtrdk9hWlpmcHRIalg3Snc0YXl1YTYtR3phNGNmVzd3WmRKaEdCY0tlZHhtWGRyRWhSa3pjeURrQ244RzFvNjlaOGhfbnloSEI4?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gF
 <span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Perspectiva Sur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmJkSHlZVmt1bUdmZHh5dkVMaGhNc2ZlNl9Zb2xyUERRMU5hVGNTcTB3TWV3eGxkMDA5aTc0Z1BSRTVvNEpHUTJCUTZ2RHZVNWFELXdiSGJpZmNIMEVCQnU4TXFqM1UtaGVsSUdNSEtXY0tJT0ROb2ptdnhnZXJ4cDBuaW0wRWM2YVFBNFR2X2xGclJ0ZTdCUXBlNEpwMWoxUnNRQXZnaVpkOTFEX1hlc0pkaU1aLUoyMnJfMTBJX2I3ckNFVnppMng1UQ?oc=5)
-
----
-
-### [Amplían a más productos y a más marcas la alerta por la presencia de salmonela en huevos de gallina - Tercera Información](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYjVVdnlsMTNSMWVmSTJEOEJBdkdEYThiYUVnMnFaY2xEcmNFVjlVWVcwa0RGZmd2WF8yV05Cb2Q1S2tGZnhkekpPRW8tMEhtaUpVQnk4ZDlsSzIzS1RSMUZHNlFhNjBZVkw4ajFxTXE0cmVxY1dJcGQyYWJpYzljNTNUYy0xN3BhdzFGd2xlVDFDYVdTNlNVTkZuTU9YSEM1akF1LTBFZzlOeEpPU056WjE4NEp5dklaTG8zaG1STGQ3T2IwOWRSXzNwejAzTjV5a3NZelNDaFdUNFNTOWl0VDBFSU1LZ09BSWlHajBQRC1VakRiWE9mMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Tercera Información](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYjVVdnlsMTNSMWVmSTJEOEJBdkdEYThiYUVnMnFaY2xEcmNFVjlVWVcwa0RGZmd2WF8yV05Cb2Q1S2tGZnhkekpPRW8tMEhtaUpVQnk4ZDlsSzIzS1RSMUZHNlFhNjBZVkw4ajFxTXE0cmVxY1dJcGQyYWJpYzljNTNUYy0xN3BhdzFGd2xlVDFDYVdTNlNVTkZuTU9YSEM1akF1LTBFZzlOeEpPU056WjE4NEp5dklaTG8zaG1STGQ3T2IwOWRSXzNwejAzTjV5a3NZelNDaFdUNFNTOWl0VDBFSU1LZ09BSWlHajBQRC1VakRiWE9mMA?oc=5)
-
----
-
-### [Fuerte concentración de salmonelosis en Salta Capital - Infonoa Salta](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmdXNmhfTk5DSjlERFJKRndzU0sxXzY4VEFqSHhPb3Q1R01yTzNiNDFwY0FOOWp3aWdFTnk2RWdkSnJvVG41ZVVHTENSNmhUS2VJRHdHUjNGYk9wbHFVMjJFdTNaeU9wRDh6bG9TMlNxVkZxcUx6MFMxNVVialVyS291R0hneE9oekHSAY8BQVVfeXFMTWdaMGF6U1NEdnpodUpTRFZpUjg5M3FVU19ZTGhpTkRJbXBWN3NHQ1lVSlBDMzdzMHJ4UDRjQ2ZlOFFlMlZkX0twekZab3luVk9jQnV6dWNJUHNvX1lBZjVJWUE2bTRnWDV6ZEJPSmV1NE03QTBqRk51Wkg3UVpTXzFLSW9wX0U4RV9pREd5MDA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">salmonelosis</span>
-
-<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmdXNmhfTk5DSjlERFJKRndzU0sxXzY4VEFqSHhPb3Q1R01yTzNiNDFwY0FOOWp3aWdFTnk2RWdkSnJvVG41ZVVHTENSNmhUS2VJRHdHUjNGYk9wbHFVMjJFdTNaeU9wRDh6bG9TMlNxVkZxcUx6MFMxNVVialVyS291R0hneE9oekHSAY8BQVVfeXFMTWdaMGF6U1NEdnpodUpTRFZpUjg5M3FVU19ZTGhpTkRJbXBWN3NHQ1lVSlBDMzdzMHJ4UDRjQ2ZlOFFlMlZkX0twekZab3luVk9jQnV6dWNJUHNvX1lBZjVJWUE2bTRnWDV6ZEJPSmV1NE03QTBqRk51Wkg3UVpTXzFLSW9wX0U4RV9pREd5MDA?oc=5)
-
----
-
-### [Salmonelosis: cómo se contagia, por qué puede complicarse y qué evitar en las fiestas y el calor - Que Pasa Salta](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUdIBzgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">salmonelosis</span>
-
-<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Que Pasa Salta](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUdIBzgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUQ?oc=5)
 
 ---
 

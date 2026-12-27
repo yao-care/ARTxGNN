@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,35 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (36)
+
+### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
+
+---
 
 ### [Por primera vez: Puerto Rico podría cerrar el año con menos de 300 casos nuevos de VIH/sida - El Nuevo Día](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5)
 
-2026-12-26 <span class="news-indication-tag">sida</span>
+2026-12-27 <span class="news-indication-tag">sida</span>
 
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [El Nuevo Día](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5)
+
+---
+
+### [El Magdalena registró 598 notificaciones de VIH/Sida - hoy diario del magdalena](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUlveU1VdC1LWGk1NWc1V2M3MU82VVI1SjR4bEFWTFNlbklPVTVvWm5pQWlKb2pBekRRWHc1clA4Yk1IWEk4and5OHRsZnNxaXlpWVhQVUhTb3o2QlY5aUpwMFcwelo0TUxjdFNpckd4RWZxcFB4ZTh1RTVMbHlZc0pDNHJ3YnhJbzBqUGR5eG1TTWN6QTNrcTZQR2ZXVm9GWUhaZTd3N2llQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [hoy diario del magdalena](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUlveU1VdC1LWGk1NWc1V2M3MU82VVI1SjR4bEFWTFNlbklPVTVvWm5pQWlKb2pBekRRWHc1clA4Yk1IWEk4and5OHRsZnNxaXlpWVhQVUhTb3o2QlY5aUpwMFcwelo0TUxjdFNpckd4RWZxcFB4ZTh1RTVMbHlZc0pDNHJ3YnhJbzBqUGR5eG1TTWN6QTNrcTZQR2ZXVm9GWUhaZTd3N2llQQ?oc=5)
 
 ---
 

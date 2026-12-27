@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 33 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 35 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>33 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>35 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (35)
+
+### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
+
+2026-12-27
+
+Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
+
+---
 
 ### [Por primera vez: Puerto Rico podría cerrar el año con menos de 300 casos nuevos de VIH/sida - El Nuevo Día](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5)
 
-2026-12-26
+2026-12-27
 
 Fuente: [El Nuevo Día](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5)
+
+---
+
+### [El Magdalena registró 598 notificaciones de VIH/Sida - hoy diario del magdalena](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUlveU1VdC1LWGk1NWc1V2M3MU82VVI1SjR4bEFWTFNlbklPVTVvWm5pQWlKb2pBekRRWHc1clA4Yk1IWEk4and5OHRsZnNxaXlpWVhQVUhTb3o2QlY5aUpwMFcwelo0TUxjdFNpckd4RWZxcFB4ZTh1RTVMbHlZc0pDNHJ3YnhJbzBqUGR5eG1TTWN6QTNrcTZQR2ZXVm9GWUhaZTd3N2llQQ?oc=5)
+
+2026-12-27
+
+Fuente: [hoy diario del magdalena](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUlveU1VdC1LWGk1NWc1V2M3MU82VVI1SjR4bEFWTFNlbklPVTVvWm5pQWlKb2pBekRRWHc1clA4Yk1IWEk4and5OHRsZnNxaXlpWVhQVUhTb3o2QlY5aUpwMFcwelo0TUxjdFNpckd4RWZxcFB4ZTh1RTVMbHlZc0pDNHJ3YnhJbzBqUGR5eG1TTWN6QTNrcTZQR2ZXVm9GWUhaZTd3N2llQQ?oc=5)
 
 ---
 
