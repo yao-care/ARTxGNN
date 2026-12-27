@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rotigotina. 10 indicaciones predichas."
 permalink: /news/rotigotina/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Rotigotina
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Rotigotina con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Por qué aumentan los diagnósticos de autismo y TDAH? Un estudio de 2,2 millones de menores aporta una pista](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [DUPLOS.CL](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
+
+---
+
+### [Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Teletrece](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5)
+
+---
+
+### [Un estudio masivo explica por qué cada vez hay más diagnósticos de autismo y TDAH - La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
+
+---
 
 ### [Ocho clínicas privadas de TDAH suman £682 millones en ingresos](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbk
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [COPE](https://news.google.com/rss/articles/CBMiswJBVV95cUxNN1VGU0ZzdlNTcHJMdEJsazM4RVZVVERVdEdUNWNqT05MWnl3Nnpsemh0SlVfWVFlbEV0MGd3ZTlfWGx2MDIwZXVJUmlha2phOVRNUjVtWUdIbW5hVDFtUVdrV0tHbjZEWkdDMFRiTEFROGdmaUZ1b1BnNmFoSXcycDdxcktTakNrMm9XTmlYd1RHaFVScmlkRVo5Uk1Kczg2UjFjUWc1Z3RfT1ZxM0s0UlNNT1Q4R1AwZDY2Qkc0d180dWJJcGhRcGZ5MTRmOHBEdG1Ma0ZGZElRNHJhZWlYcndCTFdpMTZmeE9pRFpVaHZMVXVtZGdabG12NXByMk1pbUdNby1NcXRWalZ2Y29mQkprcTdYYi1vNDFVTG5CRXRxVlJqdU0zaUhBaEdpYm8tU1Fj0gGzAkFVX3lxTE03VUZTRnN2U1Nwckx0QmxrMzhFVlVURFV0R1Q1Y2pPTkxaeXc2emx6aHRKVV9ZUWVsRXQwZ3dlOV9YbHYwMjBldUlSaWFramE5VE1SNW1ZR0htbmFUMW1RV2tXS0duNkRaR0MwVGJMQVE4Z2ZpRnVvUGc2YWhJdzJwN3FyS1NqQ2syb1dOaVh3VEdoVVJyaWRFWjlSTUpzODZSMWNRZzVndF9PVnEzSzRSU01PVDhHUDBkNjZCRzR3XzR1YklwaFFwZnkxNGY4cER0bUxrRkZkSVE0cmFlaVhyd0JMV2kxNmZ4T2lEWlVodkxVdW1kZ1psbXY1cHIyTWltR01vLU1xdFZqVnZjb2ZCSmtxN1hiLW80MVVMbkJFdHFWUmp1TTNpSEFoR2liby1TUWM?oc=5)
-
----
-
-### [Mujeres con TDAH sin diagnosticar: una vida con antidepresivos creyendo que el problema era ella - Artículo 14](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjdFTW9hVy1yN2hYbzd1aENZb2o3b05mWm1wbmRhcTRTdlNUWEQtd1FyNE1zdG9FdEJFNHpjbGZJaTg4RlhkWFA5VHFOdkh6YkNhaS0xUXFPZTkzWVNnTXVXX3Y3c1A2c1BVZFF4UW9kYlZjTkYwWlBTVEtuMzduak45VTB1VGR5S08yN2ZrQmFVTW55bGRZeXNiS243UXBuVEZERGpCc05JcjhPNmtqV3RiUlJmZExLYVNXUjBicnBMQ2tBc1kxbzl1U2trZDJCOWVPa0JmbDc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjdFTW9hVy1yN2hYbzd1aENZb2o3b05mWm1wbmRhcTRTdlNUWEQtd1FyNE1zdG9FdEJFNHpjbGZJaTg4RlhkWFA5VHFOdkh6YkNhaS0xUXFPZTkzWVNnTXVXX3Y3c1A2c1BVZFF4UW9kYlZjTkYwWlBTVEtuMzduak45VTB1VGR5S08yN2ZrQmFVTW55bGRZeXNiS243UXBuVEZERGpCc05JcjhPNmtqV3RiUlJmZExLYVNXUjBicnBMQ2tBc1kxbzl1U2trZDJCOWVPa0JmbDc?oc=5)
-
----
-
-### [CDHEC emite recomendación contra Educación de Coahuila por baja de menor con TDAH en Torreón - El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
-
-2026-12-12 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
-
----
-
-### [Acelerados: edtech de Misiones con IA para TDAH y TEA - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VHZGxJR2M5Z3NJLXlSanlQU3N1aldKbXBYdVlwenpYSUxOeTFjcGZaNnQ0bjJ6YzVILVRYb2RpV3VrcHJrcGhSMkdHTnVpN1dETkl3dFFtTldrRk5RRTRJQ2k0dXRfN0tRZ3ItWUtrYmg2SUJ4R01qOW5WcmgtZHNyZHNUWngwMDVN?oc=5)
-
-2026-12-12 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VHZGxJR2M5Z3NJLXlSanlQU3N1aldKbXBYdVlwenpYSUxOeTFjcGZaNnQ0bjJ6YzVILVRYb2RpV3VrcHJrcGhSMkdHTnVpN1dETkl3dFFtTldrRk5RRTRJQ2k0dXRfN0tRZ3ItWUtrYmg2SUJ4R01qOW5WcmgtZHNyZHNUWngwMDVN?oc=5)
 
 ---
 

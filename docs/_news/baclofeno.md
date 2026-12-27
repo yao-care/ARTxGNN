@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofeno. 2 indicaciones predichas."
 permalink: /news/baclofeno/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Baclofeno
@@ -35,6 +35,36 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Por qué aumentan los diagnósticos de autismo y TDAH? Un estudio de 2,2 millones de menores aporta una pista](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [DUPLOS.CL](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
+
+---
+
+### [Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Teletrece](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5)
+
+---
+
+### [Un estudio masivo explica por qué cada vez hay más diagnósticos de autismo y TDAH - La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
+
+---
 
 ### [Ocho clínicas privadas de TDAH suman £682 millones en ingresos](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5)
 
@@ -503,36 +533,6 @@ Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjdF
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
-
----
-
-### [Acelerados: edtech de Misiones con IA para TDAH y TEA - El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VHZGxJR2M5Z3NJLXlSanlQU3N1aldKbXBYdVlwenpYSUxOeTFjcGZaNnQ0bjJ6YzVILVRYb2RpV3VrcHJrcGhSMkdHTnVpN1dETkl3dFFtTldrRk5RRTRJQ2k0dXRfN0tRZ3ItWUtrYmg2SUJ4R01qOW5WcmgtZHNyZHNUWngwMDVN?oc=5)
-
-2026-12-12 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VHZGxJR2M5Z3NJLXlSanlQU3N1aldKbXBYdVlwenpYSUxOeTFjcGZaNnQ0bjJ6YzVILVRYb2RpV3VrcHJrcGhSMkdHTnVpN1dETkl3dFFtTldrRk5RRTRJQ2k0dXRfN0tRZ3ItWUtrYmg2SUJ4R01qOW5WcmgtZHNyZHNUWngwMDVN?oc=5)
-
----
-
-### [Altas capacidades y TDAH: niños que necesitan aprender de otra manera](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdiakpWQ2Q1ZTBYQzh6a0tScXNzdXFBSzI1Tmtrc0M1UC1JOHJMcWRQVC1acmFjaGlzcHFVTmZnVGF2Mm1DeDl1OFQtdmlRZEdLdjFiZmxRaF96aDBYUEpmTjJ1T1pWV2lrdndwMUdaQVh4cEJ3Y21YWk5Cc2tlMVpYT2JBQ0VUQXp4cVY0dEx4cTY2eGdHN3M?oc=5)
-
-2026-12-12 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [RTVE.es](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHpIVDdiakpWQ2Q1ZTBYQzh6a0tScXNzdXFBSzI1Tmtrc0M1UC1JOHJMcWRQVC1acmFjaGlzcHFVTmZnVGF2Mm1DeDl1OFQtdmlRZEdLdjFiZmxRaF96aDBYUEpmTjJ1T1pWV2lrdndwMUdaQVh4cEJ3Y21YWk5Cc2tlMVpYT2JBQ0VUQXp4cVY0dEx4cTY2eGdHN3M?oc=5)
-
----
-
-### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">obesidad</span> <span class="news-indication-tag">tabaquismo</span>
-
-<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 
 ---
 

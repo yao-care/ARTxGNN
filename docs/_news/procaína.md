@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaína. 10 indicaciones predichas."
 permalink: /news/procaína/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Procaína
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procaína con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer - Noticias de Navarra](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRUZEZvYjA3WHlDYzhHU2RVRXhQTDlINXNkME5fOFhlbWZoT1VwNmpya0FkX05YeTg1em5HcFJEaDZJUWxmdUlyZjJib1pzVHZUVncxYWptam8wYWVfWFZZZXRwYUdPTktWR1g5UnVyNUlLSWFlSF9jM1dMYnVlMXZxc2xVYzc4cmdxX2hLYTFtYnp6N2lWUHlPS2tTa3VqSlNva1BENUtPT0FDQlROR01PODZyb3p3bkhMaGpHMlgwNm52UEd0NXFza9IB0AFBVV95cUxOMTNrRTN5ZE56d0RZRE9GamtaODFBZzdoSVctUU9VUXNfZ2lFZFVhX0xrWjJKVEk2MFRfR2tMQ3RmbFdUVGNHTjV6U0FtTzMyZGdHY2pJTm5VRTREakI0Z3V4QjdwTElLVFNlbVRLQkMwQlJmT2JLcWlqakVxbVBlQjNLT3BOSkVOS2lzOS1uQkdab3cwMXhiR01OZU9uY0c0NXlYUVNVYWV3RDh0dU5xMkNYc0wzUmo0SWd5QzhIZXk4QnU3U084ZWE3bGxnV0xG?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRUZEZvYjA3WHlDYzhHU2RVRXhQTDlINXNkME5fOFhlbWZoT1VwNmpya0FkX05YeTg1em5HcFJEaDZJUWxmdUlyZjJib1pzVHZUVncxYWptam8wYWVfWFZZZXRwYUdPTktWR1g5UnVyNUlLSWFlSF9jM1dMYnVlMXZxc2xVYzc4cmdxX2hLYTFtYnp6N2lWUHlPS2tTa3VqSlNva1BENUtPT0FDQlROR01PODZyb3p3bkhMaGpHMlgwNm52UEd0NXFza9IB0AFBVV95cUxOMTNrRTN5ZE56d0RZRE9GamtaODFBZzdoSVctUU9VUXNfZ2lFZFVhX0xrWjJKVEk2MFRfR2tMQ3RmbFdUVGNHTjV6U0FtTzMyZGdHY2pJTm5VRTREakI0Z3V4QjdwTElLVFNlbVRLQkMwQlJmT2JLcWlqakVxbVBlQjNLT3BOSkVOS2lzOS1uQkdab3cwMXhiR01OZU9uY0c0NXlYUVNVYWV3RDh0dU5xMkNYc0wzUmo0SWd5QzhIZXk4QnU3U084ZWE3bGxnV0xG?oc=5)
+
+---
 
 ### [Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMixAFBVV95cUxPd
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Página|12](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlpjVXNIV3Q5T1NPUlhFbEx3ZFd1SW15SWhJX0JRQXFic3BpcFprcXV0T2hiRnpSeWhaTlRVQXBhSVVBNGFOcmZVM1JlVUN0bDBJUVB2Z3YyXzdyamRQaTQ2cW9BVE9uNUlvdHF0c1FaOEZSbzhfNUcySGFZdzhCRTlmUElJZmFuSVRrd0RuRlJHQnYyejg5ZjVJLXAzTFAtOHZZakxNWGJ2N09ZYWR6ZQ?oc=5)
-
----
-
-### [Las duras palabras de Lady Gaga sobre la fibromialgia: "Todo el lado derecho de mi cuerpo está sufriendo espasmos. Me duele la cara" - Cadena 100](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkhKdTJMSHlpQnAxb0I0V1hiWGFUNTh3UFh0VjJYWVJiQ0t2eDhSVnk2YkVJLTBJbDM2ZGVMMkZLT0xwV2otN2VxTXotMmE5eDhOZGRsNmZOOHctWGNySi02d3dXVUxmd3NfUnhjVjNLSU1iSFo1NWVPUTc5N3FpckxqY09VblRCdWl4X3V2T2RnUDZfTTEySXBtZ2hkR1VobHRoTDk0bUg3bUw4RTZmeU1vSDVoaG1sWHRZY0tTQ2ZBdWEzV19yT1l4RXRxVDNGSG42R19BSkhwVEw5M2JjMm0tSjN2VE9kVFlhc3J0Z1E4SXfSAfgBQVVfeXFMTjduT1ZtcjBWUUZSdFZuTFlYWVU4QzZ4S21UYS14b05NSWhRUXJPN2lyX0FBZHZsR3ZqcGdiT29pRl9DWV94ZWVNZUtFbFBScF9VVXVhTHFfakp1RHpjMTIxOHNLamNvb0dwaXluWWdfUmhfTXRIRnEybmQ4YmRFMTFqbkdZZkpYLXJ4WFpfSXNFYjFkaDQ3YlA2MU5OMjZlYjIzTDZMU1pGdmZwS054SW96d09NSWdlQU9PRXExYmxaRTlKM2MwSDVtR3ZEeWVtMHBfd21fNUJBVThRZnZBSHlnY3VRZFdSZ195YklaUUg5bUtsd3ctRmM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWkhKdTJMSHlpQnAxb0I0V1hiWGFUNTh3UFh0VjJYWVJiQ0t2eDhSVnk2YkVJLTBJbDM2ZGVMMkZLT0xwV2otN2VxTXotMmE5eDhOZGRsNmZOOHctWGNySi02d3dXVUxmd3NfUnhjVjNLSU1iSFo1NWVPUTc5N3FpckxqY09VblRCdWl4X3V2T2RnUDZfTTEySXBtZ2hkR1VobHRoTDk0bUg3bUw4RTZmeU1vSDVoaG1sWHRZY0tTQ2ZBdWEzV19yT1l4RXRxVDNGSG42R19BSkhwVEw5M2JjMm0tSjN2VE9kVFlhc3J0Z1E4SXfSAfgBQVVfeXFMTjduT1ZtcjBWUUZSdFZuTFlYWVU4QzZ4S21UYS14b05NSWhRUXJPN2lyX0FBZHZsR3ZqcGdiT29pRl9DWV94ZWVNZUtFbFBScF9VVXVhTHFfakp1RHpjMTIxOHNLamNvb0dwaXluWWdfUmhfTXRIRnEybmQ4YmRFMTFqbkdZZkpYLXJ4WFpfSXNFYjFkaDQ3YlA2MU5OMjZlYjIzTDZMU1pGdmZwS054SW96d09NSWdlQU9PRXExYmxaRTlKM2MwSDVtR3ZEeWVtMHBfd21fNUJBVThRZnZBSHlnY3VRZFdSZ195YklaUUg5bUtsd3ctRmM?oc=5)
 
 ---
 

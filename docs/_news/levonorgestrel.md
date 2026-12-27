@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>20 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>21 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
+
+### [Excesos de Navidad pueden reflejarse en el rostro con hinchazón, acné y sequedad - RCC Media](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTllGVFlLTkJibC03QWVNUzhPMWJTaFBfbGFyeTh2QVZSMXZOTmp6Z0VMRlAwT1Nrd1FjRzRma09SejVfWUlKWkxyUGdEUXgzX2NTM2NaZFJJYVJmVTFReHhDanZGX0tmTDhQVWJyUmxndTY0QkpuQ2R4ejMzaUt3d3NQN1pvcEpVOWk1WjBLTnRxVlNJ0gGcAUFVX3lxTE1tNnBXWHpvNktkdXRQekVNTW1CbVVWX3lENkxISVBmTnNPMGJVQldoOGx5NGtzdGdTemJIemVCMXgxYXUzZnh5RmQyWElpTmV0M1Q1S0lrUGZ6QlZhSzRWajdWTjVZdzBQb1BRYk42cExTWnBlbWlXMzdPOU92WkNfZk1UNWZIUjRTb0poZE5RZU51TVBNOGNpZ0dteQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [RCC Media](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTllGVFlLTkJibC03QWVNUzhPMWJTaFBfbGFyeTh2QVZSMXZOTmp6Z0VMRlAwT1Nrd1FjRzRma09SejVfWUlKWkxyUGdEUXgzX2NTM2NaZFJJYVJmVTFReHhDanZGX0tmTDhQVWJyUmxndTY0QkpuQ2R4ejMzaUt3d3NQN1pvcEpVOWk1WjBLTnRxVlNJ0gGcAUFVX3lxTE1tNnBXWHpvNktkdXRQekVNTW1CbVVWX3lENkxISVBmTnNPMGJVQldoOGx5NGtzdGdTemJIemVCMXgxYXUzZnh5RmQyWElpTmV0M1Q1S0lrUGZ6QlZhSzRWajdWTjVZdzBQb1BRYk42cExTWnBlbWlXMzdPOU92WkNfZk1UNWZIUjRTb0poZE5RZU51TVBNOGNpZ0dteQ?oc=5)
+
+---
 
 ### [Susana Megan se somete a un tratamiento para solucionar su melasma y enseña su cara con brotes de acné](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5)
 

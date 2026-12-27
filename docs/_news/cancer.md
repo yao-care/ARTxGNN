@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 2 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre cáncer (cancer)
@@ -32,6 +32,14 @@ Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera p
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+2026-12-27
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+---
 
 ### [Venció al cáncer y en menos de un año cruzó el Atlántico solo: “Incluso ante la adversidad se pueden fijar metas”](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUW1ObGt5bjE3YV8tLU1fVW9GYVNxTlJNTXB4TWJVaHN6cE1Ga0p4alZwLVYweVlDU0FZN3FaMlQ1bmhScWxlT3dLaUFNX1pvcXlKSVZ0S1E4MDNUOHluUTlKOXhzaWJtLXloRlhNWG9wQnpTRU9JRktBUkNaM1A3QnpXSi1hQzZmRE1WMFhhUVBjUWVrOEVvRV9RcDNWSDRTTG9qWWFUSHM5Q2xUVlRTV0tLVlZkejF0ZTBXZ3BrbUdkLXpFNmIxdGI3X2ZOeFpJaWpLSmlWVG9zOFNickl3eThzYzdVelI2V1N6U9IBhwJBVV95cUxOVGFCRnB3SWRMOXdUN3l0YlZtOUc1LXYycmtTOWFJcFlmUHBLNlBWeUl3c0JidUVTTFUxakRlVnF0OU5BeTJwZ29jYWtUYnM0RElzcVI2VHQ4Ulg0M2RoaVpIZFJGeEVoanpfdDByOU9EMkpmU2tIbzV6UmJFVHpSTWRFaUxFX1UybS1XYWRPc1dQSG5HSnUwS19uU0ZXUFpXNklpcTlrTl9uWDJzRXZEN1hRRFI3ZmJYREctSVFvSTJNbGxqLXpYbG9YZk1ZbkF1azE1VV94NHAxbjZoMjBTelA1VnFRS1pIX3pkWFZWaURGTDU1b3c5dVJYS0xOUTlOUndla21Bcw?oc=5)
 
@@ -422,14 +430,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOV
 2026-12-22
 
 Fuente: [La iguana TV](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q3QwS2hLVVVteG8wTEdIclZseHV3NDg3aXBnTnhzb0VBZ2h6LVI1Wl9NZDdveDByWGQtZkVMXzNqc2t6azdKYld3X2ZzNE1RazNuNHkteWJBdm00T2NwSTJXNVpUWklabUVQMld2WjlFQTQ?oc=5)
-
----
-
-### [Adamari López da positivo en prueba de cáncer](https://news.google.com/rss/articles/CBMiggFBVV95cUxOazAzOUhLSlZJeGRreEltNG1CVjNURHQxUkRoeHhUZkFmUkN2LTVqR1o4NG1RLWdIYnhDWWU1YzluQTVFRVdMSmc2Tm9LZDQ2cTRYeDlpWk9YU3dWYjZyUHJmbDI0RTBNbkY1ZHp3TXhxZGlZNDNVMHRhSFdKRGR4ODdB0gGHAUFVX3lxTE9iMWhpUzFmRnk4c3VZZHJPbFFCMlpZaDR4ZS1hTlhzMWVVMEpnUGpLeUk4a3RKNGpPaUFMc1d1RXdmWjBiZUVZb192ektIV1ZYaTdxTE9QQnl5c1Q3cWRLaWhFQXZWeWl6YVFVWEZVcHQwa21veGJpWE5yajlHV1lyVnItZUg3cw?oc=5)
-
-2026-12-22
-
-Fuente: [Remolacha](https://news.google.com/rss/articles/CBMiggFBVV95cUxOazAzOUhLSlZJeGRreEltNG1CVjNURHQxUkRoeHhUZkFmUkN2LTVqR1o4NG1RLWdIYnhDWWU1YzluQTVFRVdMSmc2Tm9LZDQ2cTRYeDlpWk9YU3dWYjZyUHJmbDI0RTBNbkY1ZHp3TXhxZGlZNDNVMHRhSFdKRGR4ODdB0gGHAUFVX3lxTE9iMWhpUzFmRnk4c3VZZHJPbFFCMlpZaDR4ZS1hTlhzMWVVMEpnUGpLeUk4a3RKNGpPaUFMc1d1RXdmWjBiZUVZb192ektIV1ZYaTdxTE9QQnl5c1Q3cWRLaWhFQXZWeWl6YVFVWEZVcHQwa21veGJpWE5yajlHV1lyVnItZUg3cw?oc=5) · [Meridiano.net](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWhlZWpiOTdIR3RiN2R2VHc3bS05ckozdkQ5WmNKanQxeE1lVVFfVW9zcmM3LXpLMkxRTkUtdDl0b0wyWWxIY1FrS3k0alBDeGtiMTRaZ3dCYjVoT3FRR2xfSE4wbDdNQ3lJWGJLS180U0J0NWw1NzlzSVpaUzFPVmEzYzZmWEI5cmVpakZDcmhZN0tzbU9ZNmg3S1BrN1Z6Vnk5QjFXOVRWY0plZEHSAbMBQVVfeXFMUGR3MldGOV96WmNITnZTQUZhYWE4c1lYdjhacGhod2FjWXRzTzdMT2h2dlIycVBzRlIyYWh1QXMzZ2lSZmtYU3FCRnY3bVpqR1ozODdfRFp0TzBwOEpDcGcxMkZlQjY3OUQ5bUU2Sk40NGJoQ3AzQkhTZVlseFE5bGNpTWxjbGtEZDlUM1A4T0xHRzNJVTFQMFF0YUNzVzItczZUYVJwWGlLczJnODNFdy0zbUk?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre artritis (arthritis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre artritis (arthritis). 9 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre artritis (arthritis). 8 noticias, 2 medicamentos relacionados."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre artritis (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre artritis (arthritis)?">
-<strong>artritis (arthritis)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
+<strong>artritis (arthritis)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «artritis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (8)
 
 ### [Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5)
 
@@ -94,14 +94,6 @@ Fuente: [Chilevisión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVlNn
 2026-12-09
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
-
----
-
-### [La reumatóloga de Valdecilla Natalia Palmou, premiada por su trabajo contra la artritis infantil - El Diario Montañés](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGJrZ3FtVmd4TUhyUjVlZDlwdE5EbkprQWphemdZYU5xOWdCQmJycnpvUFNiQnlrNFN0bm9VQlhFTi00ZmpiZHdWSl9OUkF4cUVWZjA3YXhrLW4tNi1oTEN6cm1UY0cyY2sxZ0lsaUNzUHZpVTNwOE5waDNfcm9BZ0tDMmZuaDBtcmt2ZzlzeEstVEwyRUFPWUhMOEx5cDlZbEtwdExZTndSRWsyQWMzV1o4SUg1M1p2YzZCcDd1djRrWTRLcWU4?oc=5)
-
-2026-11-27
-
-Fuente: [El Diario Montañés](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGJrZ3FtVmd4TUhyUjVlZDlwdE5EbkprQWphemdZYU5xOWdCQmJycnpvUFNiQnlrNFN0bm9VQlhFTi00ZmpiZHdWSl9OUkF4cUVWZjA3YXhrLW4tNi1oTEN6cm1UY0cyY2sxZ0lsaUNzUHZpVTNwOE5waDNfcm9BZ0tDMmZuaDBtcmt2ZzlzeEstVEwyRUFPWUhMOEx5cDlZbEtwdExZTndSRWsyQWMzV1o4SUg1M1p2YzZCcDd1djRrWTRLcWU4?oc=5)
 
 ---
 

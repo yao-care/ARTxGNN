@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>48 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer - Noticias de Navarra](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRUZEZvYjA3WHlDYzhHU2RVRXhQTDlINXNkME5fOFhlbWZoT1VwNmpya0FkX05YeTg1em5HcFJEaDZJUWxmdUlyZjJib1pzVHZUVncxYWptam8wYWVfWFZZZXRwYUdPTktWR1g5UnVyNUlLSWFlSF9jM1dMYnVlMXZxc2xVYzc4cmdxX2hLYTFtYnp6N2lWUHlPS2tTa3VqSlNva1BENUtPT0FDQlROR01PODZyb3p3bkhMaGpHMlgwNm52UEd0NXFza9IB0AFBVV95cUxOMTNrRTN5ZE56d0RZRE9GamtaODFBZzdoSVctUU9VUXNfZ2lFZFVhX0xrWjJKVEk2MFRfR2tMQ3RmbFdUVGNHTjV6U0FtTzMyZGdHY2pJTm5VRTREakI0Z3V4QjdwTElLVFNlbVRLQkMwQlJmT2JLcWlqakVxbVBlQjNLT3BOSkVOS2lzOS1uQkdab3cwMXhiR01OZU9uY0c0NXlYUVNVYWV3RDh0dU5xMkNYc0wzUmo0SWd5QzhIZXk4QnU3U084ZWE3bGxnV0xG?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRUZEZvYjA3WHlDYzhHU2RVRXhQTDlINXNkME5fOFhlbWZoT1VwNmpya0FkX05YeTg1em5HcFJEaDZJUWxmdUlyZjJib1pzVHZUVncxYWptam8wYWVfWFZZZXRwYUdPTktWR1g5UnVyNUlLSWFlSF9jM1dMYnVlMXZxc2xVYzc4cmdxX2hLYTFtYnp6N2lWUHlPS2tTa3VqSlNva1BENUtPT0FDQlROR01PODZyb3p3bkhMaGpHMlgwNm52UEd0NXFza9IB0AFBVV95cUxOMTNrRTN5ZE56d0RZRE9GamtaODFBZzdoSVctUU9VUXNfZ2lFZFVhX0xrWjJKVEk2MFRfR2tMQ3RmbFdUVGNHTjV6U0FtTzMyZGdHY2pJTm5VRTREakI0Z3V4QjdwTElLVFNlbVRLQkMwQlJmT2JLcWlqakVxbVBlQjNLT3BOSkVOS2lzOS1uQkdab3cwMXhiR01OZU9uY0c0NXlYUVNVYWV3RDh0dU5xMkNYc0wzUmo0SWd5QzhIZXk4QnU3U084ZWE3bGxnV0xG?oc=5)
+
+---
 
 ### [Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
 

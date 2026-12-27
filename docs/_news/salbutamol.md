@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>38 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>39 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
+
+### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer - Noticias de Navarra](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRUZEZvYjA3WHlDYzhHU2RVRXhQTDlINXNkME5fOFhlbWZoT1VwNmpya0FkX05YeTg1em5HcFJEaDZJUWxmdUlyZjJib1pzVHZUVncxYWptam8wYWVfWFZZZXRwYUdPTktWR1g5UnVyNUlLSWFlSF9jM1dMYnVlMXZxc2xVYzc4cmdxX2hLYTFtYnp6N2lWUHlPS2tTa3VqSlNva1BENUtPT0FDQlROR01PODZyb3p3bkhMaGpHMlgwNm52UEd0NXFza9IB0AFBVV95cUxOMTNrRTN5ZE56d0RZRE9GamtaODFBZzdoSVctUU9VUXNfZ2lFZFVhX0xrWjJKVEk2MFRfR2tMQ3RmbFdUVGNHTjV6U0FtTzMyZGdHY2pJTm5VRTREakI0Z3V4QjdwTElLVFNlbVRLQkMwQlJmT2JLcWlqakVxbVBlQjNLT3BOSkVOS2lzOS1uQkdab3cwMXhiR01OZU9uY0c0NXlYUVNVYWV3RDh0dU5xMkNYc0wzUmo0SWd5QzhIZXk4QnU3U084ZWE3bGxnV0xG?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRUZEZvYjA3WHlDYzhHU2RVRXhQTDlINXNkME5fOFhlbWZoT1VwNmpya0FkX05YeTg1em5HcFJEaDZJUWxmdUlyZjJib1pzVHZUVncxYWptam8wYWVfWFZZZXRwYUdPTktWR1g5UnVyNUlLSWFlSF9jM1dMYnVlMXZxc2xVYzc4cmdxX2hLYTFtYnp6N2lWUHlPS2tTa3VqSlNva1BENUtPT0FDQlROR01PODZyb3p3bkhMaGpHMlgwNm52UEd0NXFza9IB0AFBVV95cUxOMTNrRTN5ZE56d0RZRE9GamtaODFBZzdoSVctUU9VUXNfZ2lFZFVhX0xrWjJKVEk2MFRfR2tMQ3RmbFdUVGNHTjV6U0FtTzMyZGdHY2pJTm5VRTREakI0Z3V4QjdwTElLVFNlbVRLQkMwQlJmT2JLcWlqakVxbVBlQjNLT3BOSkVOS2lzOS1uQkdab3cwMXhiR01OZU9uY0c0NXlYUVNVYWV3RDh0dU5xMkNYc0wzUmo0SWd5QzhIZXk4QnU3U084ZWE3bGxnV0xG?oc=5)
+
+---
 
 ### [El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
 
