@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flunitrazepam. 8 indicaciones predichas."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Flunitrazepam
@@ -272,6 +272,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 
 ---
 
+### [Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5)
+
+---
+
 ### [Ansiedad y adicción: el receptor cerebral que se investiga](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ansiedad</span>
@@ -529,16 +539,6 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWGMzU2
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkU3aVBaSjVlMXVQWGxkcThHWi10cXA3RkJUUG82bVJjREF0UkRwOUpLYWpkYjM1VW83TzE1aU5tX3dGQlhkNGx2OHFPWHhNMzlHZjhSYVFfN2RpZ0VKSUlNVDRaZUYybWpwdy1RSHFOSXAxaEJTQW1HV1dZOThYME9rMHdnellhbXUxaWg2YTE0c2FzNTBlckhiMDE0dmlrWU91MkhhMUZ4NFZ4bGlxbFNTeGltWWs?oc=5)
-
----
-
-### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
-
-2026-12-19 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [MILENIO](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
 
 ---
 

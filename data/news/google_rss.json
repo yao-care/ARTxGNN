@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T13:56:49.678307+00:00",
+  "fetched_at": "2026-12-27T14:23:12.868799+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -24,16 +24,6 @@
       }
     },
     {
-      "id": "1bc6f96d47b5",
-      "title": "El creciente consumo de medicamentos para bajar de peso hace que la temporada festiva se presente muy diferente. Enlace en comentarios.👇 - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkgweU5QTFE2Yk4yclFTblBSVlY0RElmQWZxMHNDdXJWUTRiNEdhbG5RWVgzcjM1V0RtMVNDSFJ4cHlYZlBPWElNSjBSU25ZSzR5dGdSNW5VTXVqTGR0ZHJBcnJRSmtld3BQc3RDWjhrQnpodWdYemc5VVZNejN1VlJHclNoLW04MHBsZU1QOGtKV2tUYkNmTWNiVEF4RFVmb0R1Z2c4MGhTS0FMMXByZ05kUHZjQXFUZFhYV1FzN2hzcEE5blNlYW1wSlNsWmtVbXZmNnp4b2N3QQ?oc=5",
-      "published": "2026-12-26T19:28:19+00:00",
-      "source": {
-        "name": "Facebook",
-        "url": "https://www.facebook.com"
-      }
-    },
-    {
       "id": "db0bd3b3f6f9",
       "title": "La Provincia presentó el primer lote de su propia mifepristona - Provincia de Buenos Aires |",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2ZnYmhWZ19wOG9OQWE0M1Nla2NsbVp1RDVoV3NSRlhwUGI5bDY3aTlDb0lCeGFURUxPWFM0TEFhbFB0RGloWHpFTlYxQ3lmZUJpOWZOZzBRU0t5NVg3Rzk5LVBjWGxQUzBaR202RnA1ZFV3eGJxMlpMeDE2UU1Md21rbnE2R3FwcDJPUVBTOS1nNGl2WmpxSEdtRGNrOGpHQmM2dnF2UEZlVUhhcVlpSkJRc04?oc=5",
@@ -41,6 +31,16 @@
       "source": {
         "name": "Provincia de Buenos Aires |",
         "url": "https://www.gba.gob.ar"
+      }
+    },
+    {
+      "id": "1bc6f96d47b5",
+      "title": "El creciente consumo de medicamentos para bajar de peso hace que la temporada festiva se presente muy diferente. Enlace en comentarios.👇 - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkgweU5QTFE2Yk4yclFTblBSVlY0RElmQWZxMHNDdXJWUTRiNEdhbG5RWVgzcjM1V0RtMVNDSFJ4cHlYZlBPWElNSjBSU25ZSzR5dGdSNW5VTXVqTGR0ZHJBcnJRSmtld3BQc3RDWjhrQnpodWdYemc5VVZNejN1VlJHclNoLW04MHBsZU1QOGtKV2tUYkNmTWNiVEF4RFVmb0R1Z2c4MGhTS0FMMXByZ05kUHZjQXFUZFhYV1FzN2hzcEE5blNlYW1wSlNsWmtVbXZmNnp4b2N3QQ?oc=5",
+      "published": "2026-12-26T19:28:19+00:00",
+      "source": {
+        "name": "Facebook",
+        "url": "https://www.facebook.com"
       }
     },
     {
@@ -94,16 +94,6 @@
       }
     },
     {
-      "id": "eef77de72bd4",
-      "title": "Medicamentos PAMI: cómo funcionará el nuevo requisito de DNI y quiénes podrán retirarlos - Diario Río Negro",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeExaZjZhUlNYd1o1U1ROMTVaYVM0cl9nR09WMG5yQ2tIYURrQ2ZBYmVNRUVpc25RN0JZTmE0bW84UlRFb0lpdDlOckdGZW9fSzh5cEZNdktKQ29TMXBlMmkwQXRiM0NRdjBlbmowNFhEWXh5U084eGFRdHNoWUhxLTVYVFNON0pMMmIwb0JDX1AtQlU0TlV5djR5YnpmZ2NJRHJiazJsTDVrTEtDb0lQc2hNVFE0NGVOZGVF?oc=5",
-      "published": "2026-12-26T14:29:00+00:00",
-      "source": {
-        "name": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar"
-      }
-    },
-    {
       "id": "eba201a255d5",
       "title": "El Gobierno refuerza el presupuesto de Salud para garantizar medicamentos, vacunas y el funcionamiento de hospitales de alta complejidad - Argentina.gob.ar",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVG1aazhUR2tKSkQwMkdibk9hMUROUmM5U3JPdHBRWVJXa1lHd25CYjBjT3RKVmJRejJLcUJlM3lKNmcwcjNyTGY4T2kwLU5neDF5d2pkeDNPU2VZUnN3NnQwaDlVNTc2N29xZnpubTVTOWNob3pUR0YyNkVFRDNKSGJnakxzeHZiY0FYR2NLZF9aTG5qRTh3U0twTkNpSHNiYWNlZE5yajZXaWJiZVpXRE1tZE0yQzdqekFnUXJFWDRMUQ?oc=5",
@@ -111,6 +101,16 @@
       "source": {
         "name": "Argentina.gob.ar",
         "url": "https://www.argentina.gob.ar"
+      }
+    },
+    {
+      "id": "eef77de72bd4",
+      "title": "Medicamentos PAMI: cómo funcionará el nuevo requisito de DNI y quiénes podrán retirarlos - Diario Río Negro",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeExaZjZhUlNYd1o1U1ROMTVaYVM0cl9nR09WMG5yQ2tIYURrQ2ZBYmVNRUVpc25RN0JZTmE0bW84UlRFb0lpdDlOckdGZW9fSzh5cEZNdktKQ29TMXBlMmkwQXRiM0NRdjBlbmowNFhEWXh5U084eGFRdHNoWUhxLTVYVFNON0pMMmIwb0JDX1AtQlU0TlV5djR5YnpmZ2NJRHJiazJsTDVrTEtDb0lQc2hNVFE0NGVOZGVF?oc=5",
+      "published": "2026-12-26T14:29:00+00:00",
+      "source": {
+        "name": "Diario Río Negro",
+        "url": "https://www.rionegro.com.ar"
       }
     },
     {
@@ -254,16 +254,6 @@
       }
     },
     {
-      "id": "0cd8b9b52086",
-      "title": "Atención jubilados: PAMI cambia la forma de retirar medicamentos en las farmacias en 2027 - Clarin.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT1pkOF90bE1LWllNRGhVeWZ3d1lEOEtjVTJVVmIwMUxNUTU0SVd5WnNmQkRxUWtEMmREQndYQzV6ajhUQW9PUFhrSlFGZkVPUnFxLXhwVEFHV0RfZjlGdUY4UTJxMU5KQ09Jd3VNdjRnUGR6QllmZVhRQUdEa1hwZnV3UkhDQjBZSWhoU3pxVS1oRUYycGhqWkU5TDI4VGFwNUZiUE1YRm5mT3FHVnE0X2VKcXRyWmVrMVU0RXNheHBGUU5DZjI2VG9IZFpNZw?oc=5",
-      "published": "2026-12-24T11:00:08+00:00",
-      "source": {
-        "name": "Clarin.com",
-        "url": "https://www.clarin.com"
-      }
-    },
-    {
       "id": "372d777547ef",
       "title": "Salud Municipal concretó una jornada de acceso gratuito a medicamentos destinados a tratamientos de enfermedades crónicas - comodoro.gov.ar",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMGdUY3NVWDdTam9JNWlWclhfOTJRZzBnR2JfLWYtV1RJNm5HbUU2N2NBTGgtTGphUXRRV3hBV01uZ20zOGUtVjVmZGRITXRpTVByaHlxWk80TndZM2RjZnMtWkdQNjJYN0NtelRYQjc1aWZaNnp3M09CRUpnZWVIRnB6SW9Zcld0UTdPY2RnUXhwZEU2ZlVta2xUZ24xdG1NNGVZUG1OUldOMENPQ3Rkc0x3bERaY1UzR19xWVpKUzdvV0ZrYVF5OGxZWXVDREtFb0NmX0poMlRORHVlcktidXhPb0RZcUZGWjhnRTVyR0dqWkk?oc=5",
@@ -281,16 +271,6 @@
       "source": {
         "name": "Chequeado",
         "url": "https://chequeado.com"
-      }
-    },
-    {
-      "id": "663cb66b07fd",
-      "title": "Cuba aprobó un medicamento nasal contra el Alzheimer: qué falta demostrar - El Argentino Diario",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTAzN2lKUXM5VFBlQTFmOGdoOHZBZkR3Vlc1MnJSekZUVHY2OUU2Z01xb0RGcXlhQ2R5Mm51Qk5fY01kZTI1WHJDSHN0WWNWTF9wbENQXzVtTExXdHprNmlkOGNHbUxpVXRpdElxb1h0RUJxLXdlZWR5NUM0T1gyaDBzTlBWZ1owYXRGbFE1cGRVSmlsNjFRZWo5NFBISl9ld0VLSDY2N29mMEVOOXFNbXRqNjFJejhp?oc=5",
-      "published": "2026-12-26T17:27:07+00:00",
-      "source": {
-        "name": "El Argentino Diario",
-        "url": "https://elargentino.com.ar"
       }
     },
     {
@@ -314,6 +294,16 @@
       }
     },
     {
+      "id": "663cb66b07fd",
+      "title": "Cuba aprobó un medicamento nasal contra el Alzheimer: qué falta demostrar - El Argentino Diario",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTAzN2lKUXM5VFBlQTFmOGdoOHZBZkR3Vlc1MnJSekZUVHY2OUU2Z01xb0RGcXlhQ2R5Mm51Qk5fY01kZTI1WHJDSHN0WWNWTF9wbENQXzVtTExXdHprNmlkOGNHbUxpVXRpdElxb1h0RUJxLXdlZWR5NUM0T1gyaDBzTlBWZ1owYXRGbFE1cGRVSmlsNjFRZWo5NFBISl9ld0VLSDY2N29mMEVOOXFNbXRqNjFJejhp?oc=5",
+      "published": "2026-12-26T17:27:07+00:00",
+      "source": {
+        "name": "El Argentino Diario",
+        "url": "https://elargentino.com.ar"
+      }
+    },
+    {
       "id": "98330ce9807c",
       "title": "PROFARSE no se detiene: Río Negro produce medicamentos durante todo el año - Gobierno de Río Negro",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGk5WXV2RXEyUk5DU2Z3b2lxSGdpRThMTHRwN3RIcFAxOUJ2QS1ORkVSZVVtSHBDTkY1OUF5SjNGS0MwYWxicnJLUFdxdjNEckdhUTlQdWNLWVNPZFNlVV92YktER2hYMnE4a0ZBcXl6VVNOeHdtcmVMNUpaOXZrSlVEOFFBTUxKVFRYLUtkU1RteC0yMkoycEJRWGRoWEd2WVh3Z1k1UWhhS0JMZmc3Yjhn?oc=5",
@@ -321,6 +311,16 @@
       "source": {
         "name": "Gobierno de Río Negro",
         "url": "https://rionegro.gov.ar"
+      }
+    },
+    {
+      "id": "6ee1ecdf66ca",
+      "title": "Ciencia cordobesa: en una sola cápsula se pueden unificar todos los remedios que debe tomar un paciente - La Voz del Interior",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzVQcEJ1YWVDZHFFVGUwMXBqSFpsVVMyMHJHemotU1JONGh4MWkyUU9OTmdpZUdpdkQ3NVlldWlVN21NUmdNMjRaZVpRcnpnb2JLQy1XMjhFLUNNdjFaYkJWY3liV1lYMjdfSmpsMjhWSnE3ZDhBVlE0Y0dNa24zOFBOeUpfMWhlbURjdzFBb19jLUllVTZXZ3ZnLVNmNnduQTh1THVRLVZuMTVzX1A5U2t0QzV1eXNadUk5b0o4NDFSX2JTMTViYkJwMFhOeFJHR0dV?oc=5",
+      "published": "2026-12-25T21:32:31+00:00",
+      "source": {
+        "name": "La Voz del Interior",
+        "url": "https://www.lavoz.com.ar"
       }
     },
     {
@@ -444,6 +444,16 @@
       }
     },
     {
+      "id": "33890017b102",
+      "title": "Buenos Aires presentó su primer lote de 100.000 comprimidos de mifepristona - Mercurio Noticias",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTy1ROFVjT2k0a21IcmxQX0MyVTdZT1NuT3gyV1lSZEZ1LU1Ja0Vob3VpRDFsb0dBSUJiU1d5R2M2NFIwSUlwckhRVXR2eUdtajBDZFd6ZlRIdkFmT3lJQVdpVVUtTW9rQUlIV041akVhY0R1dzRta1NmSDIxbS1QeHFuRGlPdXhzRm8xakQ5dFYxd2Z5QkFGSTNhd191WE1rc0FoMTY2MXRVeHZENDJrRFBjVUVZRDNLbk9zU0RYZzdSeFJyem9iemdn?oc=5",
+      "published": "2026-12-26T19:31:00+00:00",
+      "source": {
+        "name": "Mercurio Noticias",
+        "url": "https://www.mercurionoticias.com.ar"
+      }
+    },
+    {
       "id": "b07c1c18f9c3",
       "title": "Córdoba rechaza la restricción de medicamentos esenciales dispuesto por Nación y advierte sobre el impacto en el Primer Nivel de Atención – prensa.cba.gov.ar - Prensa Cba",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS1NkOTRIVW5xWVFlUkgtd09HUVhkTkFaZ0ZZRXVfcnJMdTFUczdmYmZJLUxtbFYxbGlzU1pmbDZoYkNtREp6NmlMNmdLNHFIWU5MXzU0MURfdEZJVVNaZ0JTdm1FaTJSZVBkTmtNZTUzbzdkYVpzbkVmODc0OHhhUjEzTURIclF6ZDVhUXFKNE9fMF9MemNHZkV6aUNaWFBoeGJVTFc5MGhiR2JyMzdQN1djbExZVFVPMVhPVlBwVUw1eUlINTdjb1g4ckZkSTY1Y25veFJJMjRIdDZiOVREQ3c1cDYzU1lOQ1kwd0RpVjJjVDBDay1v?oc=5",
@@ -454,16 +464,6 @@
       }
     },
     {
-      "id": "611585245ed6",
-      "title": "Fondo Nacional de Recursos: qué es, qué cubre y cómo se accede a sus tratamientos - Diario La R",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS00wbm1KZkt2S3U3a3dNakwtRjhqQm1HMm04TFIzSHpDU1hJblZkZU9ZNTlsZWdGcmRUSGNneFpmN0dVcWZFcS1nYzRUdGE3WlNvc0hSZkxPUlZUc3hXYUNiMFFvWUdSeTZ4UjFfWDl4LVVxRmdTRmEtaWg4NC1YVWc0cVFYQUN4SG54bTB4aWJlclZ0UUNFaUllZ2pmN0NxN2Flejd6SDM4OTZBR0ZjX29lYWx4OThGSnc?oc=5",
-      "published": "2026-12-27T03:50:39+00:00",
-      "source": {
-        "name": "Diario La R",
-        "url": "https://grupormultimedio.com"
-      }
-    },
-    {
       "id": "09d0263a6dbf",
       "title": "Ajuste en medicamentos: el caso del Programa Remediar - datos a octubre 2026 - Centro CEPA",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXR4STBQMDA4RkFSaUV3VVRKLVM5VGtEVXI2azEwazV1NWdudDl6TnRGTjRZcXlJbzdSaEE0VmRXQUJEaWxzMllwb1JsWTk0bktEcE4tLWsxbEZjclRFZjQzWm56emRsVE9yUUdXeGRwTFV3SlhSZy1rOHFwRi13TEVjbzRBeWZxTmxCQ2dPYnNkWk44SE5PeFhyMHljZk9sYXJ2a05xRjhqcUFLcjVaRmdoZ3VCZWFWMFlXMjVMcGc?oc=5",
@@ -471,6 +471,16 @@
       "source": {
         "name": "Centro CEPA",
         "url": "https://centrocepa.com.ar"
+      }
+    },
+    {
+      "id": "611585245ed6",
+      "title": "Fondo Nacional de Recursos: qué es, qué cubre y cómo se accede a sus tratamientos - Diario La R",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS00wbm1KZkt2S3U3a3dNakwtRjhqQm1HMm04TFIzSHpDU1hJblZkZU9ZNTlsZWdGcmRUSGNneFpmN0dVcWZFcS1nYzRUdGE3WlNvc0hSZkxPUlZUc3hXYUNiMFFvWUdSeTZ4UjFfWDl4LVVxRmdTRmEtaWg4NC1YVWc0cVFYQUN4SG54bTB4aWJlclZ0UUNFaUllZ2pmN0NxN2Flejd6SDM4OTZBR0ZjX29lYWx4OThGSnc?oc=5",
+      "published": "2026-12-27T03:50:39+00:00",
+      "source": {
+        "name": "Diario La R",
+        "url": "https://grupormultimedio.com"
       }
     },
     {
@@ -527,7 +537,7 @@
       "id": "25fff2bf90dd",
       "title": "Falsos medicamentos - Comunidad de Madrid |",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56YmN6RmpNdGhrUFBoRTAzTGhJSWNjVmJXVnQ3QUdiaGJ4cWVzTWRnZXRVVFEycU5FVWhIcERPZ19faWppSU1Jbk9qRzJ0WlVwUnpJc1Bxa3NjSjBibjhQS1RRVm0?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
+      "published": "2026-12-17T13:22:02+00:00",
       "source": {
         "name": "Comunidad de Madrid |",
         "url": "https://www.comunidad.madrid"
@@ -544,16 +554,6 @@
       }
     },
     {
-      "id": "2801d6c3c1a7",
-      "title": "El PAMI cambia la forma de retirar medicamentos a partir de enero 2027: cuál es el nuevo requisito - Info del Estero",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3BXbnVXaVpTQVpueDhtLVRlcVNvUGVuVHB5NF9SUnJIcjlyRmV5bEdHcW5RekZ5dlJoVWVnaF9CLXd6UklVRDB5aVBWVF9lalNBZFJheFlfbVM5M3Qyc1c4aGZjX294ZEdtZVJOVWk0em1sOXR6RWZOMFhXa1hSSWZ6Z2hON2tabzdKRlBXN2xMLW00Q2RwR0VtdUQ1cW9mNk9mNTluRTRKaFJUd0NGTzIxSWI2dHVFUGgyeHlYSkItZw?oc=5",
-      "published": "2026-12-26T00:54:31+00:00",
-      "source": {
-        "name": "Info del Estero",
-        "url": "https://infodelestero.com"
-      }
-    },
-    {
       "id": "d78a4627d4d8",
       "title": "Acceso a medicamentos antihipertensivos: cómo abordar los cuellos de botella en la cadena de suministro (en inglés) - Pan American Health Organization (PAHO)",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHRFQmtVRjhWR1AtT2l1ZzEwS2ZkbUJNVERzTnVIWlJ4LU1hUFU0T3BvUjZIVS0tbk5PeGpjcDdwLW9ON1lCZC1lNUJkbFRhN2N2bzlESm9NOUVrek5OWm8tVFdIVEpMczBnQ204SW85Yk5nZHlhcGp5ZTBnS1E1VHVUWURzMUpuNXR6dzBrUVFVWGJqSk1lNnhzRERYOHlaRV9vbks5UWdGMDlFbXpxRWJuRm5FZFpXekFJ?oc=5",
@@ -561,6 +561,16 @@
       "source": {
         "name": "Pan American Health Organization (PAHO)",
         "url": "https://www.paho.org"
+      }
+    },
+    {
+      "id": "2801d6c3c1a7",
+      "title": "El PAMI cambia la forma de retirar medicamentos a partir de enero 2027: cuál es el nuevo requisito - Info del Estero",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3BXbnVXaVpTQVpueDhtLVRlcVNvUGVuVHB5NF9SUnJIcjlyRmV5bEdHcW5RekZ5dlJoVWVnaF9CLXd6UklVRDB5aVBWVF9lalNBZFJheFlfbVM5M3Qyc1c4aGZjX294ZEdtZVJOVWk0em1sOXR6RWZOMFhXa1hSSWZ6Z2hON2tabzdKRlBXN2xMLW00Q2RwR0VtdUQ1cW9mNk9mNTluRTRKaFJUd0NGTzIxSWI2dHVFUGgyeHlYSkItZw?oc=5",
+      "published": "2026-12-26T00:54:31+00:00",
+      "source": {
+        "name": "Info del Estero",
+        "url": "https://infodelestero.com"
       }
     },
     {
@@ -604,6 +614,16 @@
       }
     },
     {
+      "id": "fabd259b0994",
+      "title": "Alejandra Pérez, 20 años con una rara enfermedad neuromuscular: 'Yo tenía una vida y ahora hago lo que puedo' - El Periódico",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVpuZjdWOE9NcFhiaE1nanhGdXNPNVJoNWlvMndIZU9iYUpwMzhyNUVCNUlDUHA2ZWR0a2ZqQzlfWnQtMEsyNGM4MXMtbDhMcHVoR2FkLXZjU2pZMmNMYXNZUWN3T0ozSGVKandPM1NIblo5Z0JSYmVMVU1vU01DUnY1TDR5UC1QZE1mbDV3OTFxYm1WWDU3aWRfVWJtbkZIMlNpdWg1cnpKM3ZDQWY0MDBnVWk?oc=5",
+      "published": "2026-12-27T14:00:24+00:00",
+      "source": {
+        "name": "El Periódico",
+        "url": "https://www.elperiodico.com"
+      }
+    },
+    {
       "id": "b49ed74d8423",
       "title": "El Ministro de Salud Pública coordinó con Nación el circuito de provisión para medicamentos de alto costo - Gobierno de la Provincia de Salta, Argentina",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeklOdDJlNGR4aXM3N3gzdDlzTFQ2U3hoM0xaaTNlaFBsbk40QWxrWVRmYzJDQlhvS0d3aTBPZjZZaHBoa0s2UkZzb08zRmlURnJTUURjR0NsV1ltNVpEb0ZQTGFraHBQY0VBemIxSmNoajY4blFQYzAwTDg4dEtQN3NOOENCa2ZhWExGZWx2VUpwbWJWeGd4VVIyOVlFcGQyM2ZHRlJkUFR4TzhkT0xVODliY2ZsV2dKWGhUUXhuUGhQbWlrMk9hN2Q5dkZLdDhFMzBueUZYTUNMYktHSWtLd2p1c0o3Wnpp?oc=5",
@@ -611,16 +631,6 @@
       "source": {
         "name": "Gobierno de la Provincia de Salta, Argentina",
         "url": "https://www.salta.gob.ar"
-      }
-    },
-    {
-      "id": "05004994ac6a",
-      "title": "Operativo Tesãi Ñepytyvõ y Jupigui: Salud y sanidad militar acercan servicios de salud a familias afectadas por inundaciones - Ministerio de Salud Publica y Bienestar Social",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMXVFMXQ2SWs2WVBSV0dmYnRyNWZvbGw3blVXMk5oaHBQYWFmSVAtRWxvaFFSQ3Zrd21ha0Q3T2tCWkczd2N0eUppS2ZqclR0bGEwMndyR1hUM2M0ejI2V0x1bmJ5LVotUmVYRTNIUXJ2akF5eXYxd3NyV1NDREhmRWFsVEV6SHpqcF9ETHdyeWw4RW5CY3hCQWkxZXprRW1qTDc5c1A4RkR3aFBIa0FDelNBNzVFR3NEWVJtZUFuRDRGR0kxLU9GU2tfNGJoaGd1My1KMUtETmM1c3JTLXZzNWZKOEZJTjRuNjAyRURhZTcwal8zTkU1UVk3YWRNZlZ1U2lOeTYxSk5iRGd4UlE?oc=5",
-      "published": "2026-12-22T14:23:42+00:00",
-      "source": {
-        "name": "Ministerio de Salud Publica y Bienestar Social",
-        "url": "https://www.mspbs.gov.py"
       }
     },
     {
@@ -634,13 +644,13 @@
       }
     },
     {
-      "id": "152b32d15c05",
-      "title": "“Compartir lo que tenemos”: cómo una isla bloqueada se convirtió en potencia médica - Diario Socialista",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRktJX1p1dFZ1dHB2MkcxXzRkZ3B4NWxkT0pvTTFGbXJBWUxoTU1lRmJNMDdtUDF5cHFoa0dITWZQUmdQeGZXc21KMDYyR0hqNzJISHgwSk95ZzdZYjZpaXFmODBvdTRMTzJkY3dFcE4zdnZuMXI1VDN2cnhlblZlRjlxRkoxRzYwWURFN0kxSmtVRHltUHBSbGZ3Y1dacHk2bGVFdVlMdzVvN0RrWHZiRXZRTUx2cFhaQVZ4TzJB?oc=5",
-      "published": "2026-12-27T06:04:15+00:00",
+      "id": "05004994ac6a",
+      "title": "Operativo Tesãi Ñepytyvõ y Jupigui: Salud y sanidad militar acercan servicios de salud a familias afectadas por inundaciones - Ministerio de Salud Publica y Bienestar Social",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMXVFMXQ2SWs2WVBSV0dmYnRyNWZvbGw3blVXMk5oaHBQYWFmSVAtRWxvaFFSQ3Zrd21ha0Q3T2tCWkczd2N0eUppS2ZqclR0bGEwMndyR1hUM2M0ejI2V0x1bmJ5LVotUmVYRTNIUXJ2akF5eXYxd3NyV1NDREhmRWFsVEV6SHpqcF9ETHdyeWw4RW5CY3hCQWkxZXprRW1qTDc5c1A4RkR3aFBIa0FDelNBNzVFR3NEWVJtZUFuRDRGR0kxLU9GU2tfNGJoaGd1My1KMUtETmM1c3JTLXZzNWZKOEZJTjRuNjAyRURhZTcwal8zTkU1UVk3YWRNZlZ1U2lOeTYxSk5iRGd4UlE?oc=5",
+      "published": "2026-12-22T14:23:42+00:00",
       "source": {
-        "name": "Diario Socialista",
-        "url": "https://diariosocialista.net"
+        "name": "Ministerio de Salud Publica y Bienestar Social",
+        "url": "https://www.mspbs.gov.py"
       }
     },
     {
@@ -661,6 +671,16 @@
       "source": {
         "name": "EL PAÍS",
         "url": "https://elpais.com"
+      }
+    },
+    {
+      "id": "152b32d15c05",
+      "title": "“Compartir lo que tenemos”: cómo una isla bloqueada se convirtió en potencia médica - Diario Socialista",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRktJX1p1dFZ1dHB2MkcxXzRkZ3B4NWxkT0pvTTFGbXJBWUxoTU1lRmJNMDdtUDF5cHFoa0dITWZQUmdQeGZXc21KMDYyR0hqNzJISHgwSk95ZzdZYjZpaXFmODBvdTRMTzJkY3dFcE4zdnZuMXI1VDN2cnhlblZlRjlxRkoxRzYwWURFN0kxSmtVRHltUHBSbGZ3Y1dacHk2bGVFdVlMdzVvN0RrWHZiRXZRTUx2cFhaQVZ4TzJB?oc=5",
+      "published": "2026-12-27T06:04:15+00:00",
+      "source": {
+        "name": "Diario Socialista",
+        "url": "https://diariosocialista.net"
       }
     },
     {
@@ -784,16 +804,6 @@
       }
     },
     {
-      "id": "cbbc54ab4115",
-      "title": "Salud pública: el 90 % de los efectores públicos santafesinos ya utiliza la receta electrónica - Gobierno de Santa Fe",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXc1RVR2xDbnF3U1IyMFdiY3ZlcnIwcXVISU12ZVU0TEpXckZTcEczaWMybVpEV0l2VDNBS1U2S0dxUEJLa0t4dmIxWGtrT2dvQ2RwMnNPNWRacHpqTE5zVg?oc=5",
-      "published": "2026-06-29T07:00:00+00:00",
-      "source": {
-        "name": "Gobierno de Santa Fe",
-        "url": "https://www.santafe.gov.ar"
-      }
-    },
-    {
       "id": "f4b7165025be",
       "title": "PARQUE DE LA SALUD: LA FARMACIA DEL MATERNO NEONATAL ELABORA MEDICAMENTOS A MEDIDA PARA CADA BEBÉ - misiones.gob.ar",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlYxV2xBQTE0NDFtM1UxcUNoOUtncTFXTTJUQTQtamw4dVBOWEhObkNFYkdNSnlhSUZvMWJDVmtKSzdaUVZRTXZLN2Ywd0U4U1VjdHRzaWVNekw5VUptc0xrQXB5ZFBtN052ZEdIM2t3VnExZFNXa3dxVkJkRHFYY1RQeXpyTFdJUGdabDE0YVhSTkFpZG5KT0xBU1pCZF9nQ3QxblBlbE1oeTNnTEpvMXJXNG5EWmVxSExSaV9R?oc=5",
@@ -801,6 +811,16 @@
       "source": {
         "name": "misiones.gob.ar",
         "url": "https://misiones.gob.ar"
+      }
+    },
+    {
+      "id": "cbbc54ab4115",
+      "title": "Salud pública: el 90 % de los efectores públicos santafesinos ya utiliza la receta electrónica - Gobierno de Santa Fe",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXc1RVR2xDbnF3U1IyMFdiY3ZlcnIwcXVISU12ZVU0TEpXckZTcEczaWMybVpEV0l2VDNBS1U2S0dxUEJLa0t4dmIxWGtrT2dvQ2RwMnNPNWRacHpqTE5zVg?oc=5",
+      "published": "2026-06-29T07:00:00+00:00",
+      "source": {
+        "name": "Gobierno de Santa Fe",
+        "url": "https://www.santafe.gov.ar"
       }
     },
     {
@@ -864,16 +884,6 @@
       }
     },
     {
-      "id": "c7a4dc7058dc",
-      "title": "La «potencia médica» que se vacía: Cuba tiene 34.000 médicos menos que en 2021 y solo la mitad de los... - CiberCuba",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTdGUXBMR3V3TGVpVnhjTFYzZWI2Y0l1SzVyVWtNTUxTX3JVME5XbTlWQU1KM2ppWlhkUGZvNmM3dGNxSDl2SWMtTlNucmY4RVpDYms0aGFGQTIxQjF0THNyV3M4SlhJdUJjejdHWWp3NXFOS183d2FUaFJBaFE5WlJSM05faHR5ZzBGWUhyeGVBQ2hySDBTLW40bjA4UXdsOUdONmxLdF9DZThDRERubmMwZWM2U0E2b2FpcGxEWkVHX19w0gHEAUFVX3lxTE5FN0ZRcExHdXdMZWlWeGNMVjNlYjZjSXVLNXJVa01NTFNfclUwTldtOVZBTUozamlaWGRQZm82Yzd0Y3FIOXZJYy1OU25yZjhFWkNiazRoYUZBMjFCMXRMc3JXczhKWEl1QmN6N0dZanc1cU5LXzd3YVRoUkFoUTlaUlIzTl9odHlnMEZZSHJ4ZUFDaHJIMFMtbjRuMDhRd2w5R042bEt0X0NlOENERG5uYzBlYzZTQTZvYWlwbERaRUdfX3A?oc=5",
-      "published": "2026-12-26T19:35:18+00:00",
-      "source": {
-        "name": "CiberCuba",
-        "url": "https://www.cibercuba.com"
-      }
-    },
-    {
       "id": "3b73f0fbb363",
       "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién - CardioTeca",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5",
@@ -881,6 +891,16 @@
       "source": {
         "name": "CardioTeca",
         "url": "https://www.cardioteca.com"
+      }
+    },
+    {
+      "id": "c7a4dc7058dc",
+      "title": "La «potencia médica» que se vacía: Cuba tiene 34.000 médicos menos que en 2021 y solo la mitad de los... - CiberCuba",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTdGUXBMR3V3TGVpVnhjTFYzZWI2Y0l1SzVyVWtNTUxTX3JVME5XbTlWQU1KM2ppWlhkUGZvNmM3dGNxSDl2SWMtTlNucmY4RVpDYms0aGFGQTIxQjF0THNyV3M4SlhJdUJjejdHWWp3NXFOS183d2FUaFJBaFE5WlJSM05faHR5ZzBGWUhyeGVBQ2hySDBTLW40bjA4UXdsOUdONmxLdF9DZThDRERubmMwZWM2U0E2b2FpcGxEWkVHX19w0gHEAUFVX3lxTE5FN0ZRcExHdXdMZWlWeGNMVjNlYjZjSXVLNXJVa01NTFNfclUwTldtOVZBTUozamlaWGRQZm82Yzd0Y3FIOXZJYy1OU25yZjhFWkNiazRoYUZBMjFCMXRMc3JXczhKWEl1QmN6N0dZanc1cU5LXzd3YVRoUkFoUTlaUlIzTl9odHlnMEZZSHJ4ZUFDaHJIMFMtbjRuMDhRd2w5R042bEt0X0NlOENERG5uYzBlYzZTQTZvYWlwbERaRUdfX3A?oc=5",
+      "published": "2026-12-26T19:35:18+00:00",
+      "source": {
+        "name": "CiberCuba",
+        "url": "https://www.cibercuba.com"
       }
     },
     {
@@ -981,26 +1001,6 @@
       "source": {
         "name": "PRENSA GOBIERNO DE MENDOZA",
         "url": "https://prensa.mendoza.gob.ar"
-      }
-    },
-    {
-      "id": "abcd03b2c975",
-      "title": "Enlicitida recibe el visto bueno como tratamiento de la hipercolesterolemia primaria y dislipidemia mixta - Farmacosalud",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeHRQREN0Q2c1WDFYRzktc2V3SDJ3eTItWUdCM3VUSmdZbmtJLVdpdHNvUlVlWkJ3SnlPdUpjRDdyNkE3QlN4T0g0NGJZZll0VzVCRno0MWUwSFVzdGVKOUtDellJNGRzaGhwR0FvSUJPSmx6MmhtOUJyY18teXpDSjNxU1RPTlY3NVB1YXlfc0N4Wk1EMXFCX3NJOHdVZWNEWXI3U2tSUkJ6Q2FQTE1SbVFTU3g3OWJTTnMtVkUxQXppWFhFRThSUjNJWQ?oc=5",
-      "published": "2026-12-26T00:01:00+00:00",
-      "source": {
-        "name": "Farmacosalud",
-        "url": "https://farmacosalud.com"
-      }
-    },
-    {
-      "id": "ec565da259af",
-      "title": "Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXZkelRJYkhITm9zWUY1WjBQQnNFZlJZUDBaTnRkUzZDdk56N2l2NzJwdHFuZG9jQWJLaU12b2VlV2d4SGgzN1h6R1hiOF9sa0FNY0VuQnpNVENHVS10NkF3WTMxMTJxSDJZUEtCcG1mWTVfU1ktcnVic3BpSFk1VXp6b0pVUlQ1djNTbDFlX05SaFo5Y2gwR0gtajJHMThZVzY0TE1pSXVKWmF3QzF2ZEhMTE0tM3pxcGfSAboBQVVfeXFMTzRjN2ttVjFibE9udi0tMjhzRFZKUGJ3TVZYejctVTVXZXMwU082NFBWSDItOHdqMWg3X0hpVl9xaHlaMTh4bkJ3aEpCTlBTLXNmUmVyWXNMTHRHd1V5RnFERXd5T1hlZm4wam12WGRDZzlmbUFieDhMV1lFcXBxZ2hrRzBRQWdoX25GV3g3WnFxR2kwdE5uM2lJQ3h1aE5KbGpmb21kMS1xQXlsM0xXVjVRdXM5Z1hZWG1n?oc=5",
-      "published": "2026-12-24T13:02:39+00:00",
-      "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com"
       }
     }
   ]

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxazepam. 1 indicaciones predichas."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Oxazepam
@@ -252,6 +252,16 @@ Fuente: [ADNSUR](https://news.google.com/rss/articles/CBMihgJBVV95cUxPQXpVakNGaW
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNREZlYTZDSVVfWXZDeGhJemI1MmRtRUJjbFU0czRyRUt0Z3F4Uy1RaTBzN0tORVNSa05ab2p3VWF5Sl9uSVNEY2M2U24xeXEyQ2UzMnJfbWRWVGc3c3c3bW82c01rZUFHMkE5eFhyTmE5VEw0c1BmTjhrZVU1aWs5MGhtRkt6SjROd25xcFQ2aGhULXhsZ3JwczJzMUNaRTJFSFF6enUzV3lsSkVxWFV4VGVJeE9JWHI2OGRIODJON3JLclNjcFJyVEZkZXY0SkhwWkl1THFlWEVMQUFOVy1ZNk81bmo?oc=5)
+
+---
+
+### [Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Fuente: [TyC Sports](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN3JLTG
 <span class="news-basis">Relación: “ansiedad” → indicación original</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGhiZi1qWEVWQWN2OGpIRHhOMDRrLXpVeGJUZExUd3pmQ2JlR0RUZUY5QzlCLWNrQ3ZWa09JZ09WQng1aW1Gelc0SGFsUFNLVWstY3NabXlCbEx1aXMtRENzMDE5VTBPU09kNy11YUhia1pqWnVxY3FDbU1BOVRUS0Q1OHN1QnkxYnV1N3hsc0w0enFuUzR0QWZRWjMxbl9zY29QX0pmLVNoLTJBdHMxN0pEZDJHX3VLVXpMSUxZWVVsSDhj?oc=5)
-
----
-
-### [Síndrome de fin de año: por qué diciembre dispara la ansiedad, el estrés y el agotamiento emocional - El Sol - El Sol de San Juan](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVENJTjVmSkJ3dzJHTV9LQUZrN3hhRHlYWEx1dUowSzhFTWxiZy13R1hqbkw5OEhHaHVoeTNJUGVGUkZ2SnY5c0htb3g5S1lDZTlmSFV4MmZiNzZtaGhwaTBzemEtLTRJdlQ4X3lJQnc0UWFBRFR4UXp3V19PUXlGSVRWU19YNGJfclkyYWhpV3dBemsxaHUwVDhMYVZtcFBQMUZ0M0RHNGp3MWFzeThDOUdZVFZqY0UxRnJSUXdnbWtsMWNrZUk0VTdMemR2dzNDMDRWYVlxdndzcXZFalc1OdIB5gFBVV95cUxPTzQ2RHBmODZwT25XNUNsM1R4SWw4WFVldDlZc09Hc1NGdndWZjBjR1RIbUdmeU5SQThCSFhrcUhobnZqWF9KNHNyNFR6WEx1cFpjQ2l5VGUtejRPSE8ybW1lLXFyTUdpbFlzT2szbHFoUjNkMVVITnRfa19YN1RoMFpNdHFDeW1CRTZ5MGR2VVRucC12R2FNNXdGaGFxcUpFRWtjTkZmbmJBR2VtQkxJVExVUE1rTjQ1dVNEX2VQUS1adk1aVTN1a1lkd2NqaXhwY2cxQnVwZXN4OG5wUG16WDVQU05ndw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación original</span>
-
-Fuente: [El Sol de San Juan](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVENJTjVmSkJ3dzJHTV9LQUZrN3hhRHlYWEx1dUowSzhFTWxiZy13R1hqbkw5OEhHaHVoeTNJUGVGUkZ2SnY5c0htb3g5S1lDZTlmSFV4MmZiNzZtaGhwaTBzemEtLTRJdlQ4X3lJQnc0UWFBRFR4UXp3V19PUXlGSVRWU19YNGJfclkyYWhpV3dBemsxaHUwVDhMYVZtcFBQMUZ0M0RHNGp3MWFzeThDOUdZVFZqY0UxRnJSUXdnbWtsMWNrZUk0VTdMemR2dzNDMDRWYVlxdndzcXZFalc1OdIB5gFBVV95cUxPTzQ2RHBmODZwT25XNUNsM1R4SWw4WFVldDlZc09Hc1NGdndWZjBjR1RIbUdmeU5SQThCSFhrcUhobnZqWF9KNHNyNFR6WEx1cFpjQ2l5VGUtejRPSE8ybW1lLXFyTUdpbFlzT2szbHFoUjNkMVVITnRfa19YN1RoMFpNdHFDeW1CRTZ5MGR2VVRucC12R2FNNXdGaGFxcUpFRWtjTkZmbmJBR2VtQkxJVExVUE1rTjQ1dVNEX2VQUS1adk1aVTN1a1lkd2NqaXhwY2cxQnVwZXN4OG5wUG16WDVQU05ndw?oc=5)
 
 ---
 
