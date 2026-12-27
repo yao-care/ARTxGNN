@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre migraña (migraine disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre migraña (migraine disorder). 44 noticias, 26 medicamentos relacionados."
+description: "Noticias de salud sobre migraña (migraine disorder). 45 noticias, 26 medicamentos relacionados."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre migraña (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre migraña (migraine disorder)?">
-<strong>migraña (migraine disorder)</strong> tiene actualmente <strong>44 noticias</strong> y 26 medicamentos relacionados.
+<strong>migraña (migraine disorder)</strong> tiene actualmente <strong>45 noticias</strong> y 26 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ Esta página reúne las últimas noticias de salud sobre «migraña» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (45)
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
 
 ### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
 

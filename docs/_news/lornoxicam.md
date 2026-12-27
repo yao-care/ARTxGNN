@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lornoxicam. 8 indicaciones predichas."
 permalink: /news/lornoxicam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Lornoxicam
@@ -41,6 +41,36 @@ Esta página combina las indicaciones predichas por IA para Lornoxicam con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [“El dolor de cabeza más fuerte que he tenido en mi vida”: Paula Bolatti terminó en un centro médico en plena Navidad - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
+
+---
+
+### [Una emprendedora mostró el insólito reclamo de una clienta en un video con memes y el chat se volvió viral: “Un dolor de cabeza” - La 100](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU1VsR2pNSHV6YlJYeU5RTzV0U2t0Y2FqTUVhcXU1aThVV1hlLW5lVkxLRUVQMDNtY1YxZWlDOWJHbkFtaVM5emtjXzgzQ3dmb1hKVXlZMzd6ZThxRndZSGVkeG1jS1VwYW1jbjFpNmJUdE51MDhucDNXbmpubnF3M0JpWkRWSVJVbnN4YkhGTld1Z1JCUTlKcEw4d0t2Y1Y1S2hodmJpWW93R3hVX0otb2xzOWlHeHlySXV2dkRtaDcwWVFXajJTYkk3VjhsTEc0YU1xV05tTmh0cTR1Wk1udlkwUXRqMTFqb1ZvSjZ3bWdxWjhaZlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La 100](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU1VsR2pNSHV6YlJYeU5RTzV0U2t0Y2FqTUVhcXU1aThVV1hlLW5lVkxLRUVQMDNtY1YxZWlDOWJHbkFtaVM5emtjXzgzQ3dmb1hKVXlZMzd6ZThxRndZSGVkeG1jS1VwYW1jbjFpNmJUdE51MDhucDNXbmpubnF3M0JpWkRWSVJVbnN4YkhGTld1Z1JCUTlKcEw4d0t2Y1Y1S2hodmJpWW93R3hVX0otb2xzOWlHeHlySXV2dkRtaDcwWVFXajJTYkk3VjhsTEc0YU1xV05tTmh0cTR1Wk1udlkwUXRqMTFqb1ZvSjZ3bWdxWjhaZlE?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
 
 ### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
 
@@ -509,36 +539,6 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Relación: “tendinopatía” → indicación predicha «tendinitis» (L5)</span>
 
 Fuente: [Información](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
-
----
-
-### [Dolor de cabeza en verano: cuándo hay que consultar con urgencia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Pronto](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
-
----
-
-### [Un estudio asegura que la migraña frecuente podría dejar una huella inflamatoria en el cráneo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT2NYekkzNDhneWdtX010VURVd2NQRXZpdmpCX3RSVjBOS1oyRHFZT0NiOWtyd3Q2d180dnpHWHZGNXk0UDd3RG9tYXBXaUZhYlpXN2otUEZtYjQxdU9fRFRXWWU0QzVEbjJMSmk1S3kzdGV6aVRrcjM1R01FTDZKd1V2c2x1Nlc5cjZtb21teGdudXUzUG9td3YxMVBCY0pxbXF1cWh3WmF0eV9TdzVvYUdTdGE3WUpzWUlnTy1JODNkTEpreFoyTXR3dTRvR1R6VHBrSTDSAfYBQVVfeXFMUEdvbW5TWnI5VHUwb0ZmZ1JNOTliN1ZtOXpXbUhNbWFFWGNjY0c2RWhxSU5NWU5vdXBDSUxRb05XWEs2Zmp6bHczTC1DVTNwQ3NQSDhVWVU1UG9wdmgtd2c5YjZ3OXZmY1hnaWh4Y3MzbEktZFdiSnczYnBnZHNZQ2ZzSzRRQ0RGeWZBSndFQ0VqQ1VyVlNZQWU4ZHZUekZmcFo1REtVaTROVHRxN1pYakQ3V1cxTXZzWmdwUmF0M3pwWEJVSW9kXzh5cGpYZ0pnYnVXUjhyaWUwSTRtVnE3UmJUbm9fd0h2Tnc5dGN2UjROQ0kyWW1R?oc=5)
-
----
-
-### [Los médicos del Hospital Bach Mai advierten sobre síntomas peligrosos de dolor de cabeza.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MUlKcGtueF92RTFfY0hKVjNDNlROQTRsSnJkY0VHUktwSC1zV05kVUU5aDVTYUN2X2I1X3ZvamFFcXVxSTlnZkFzLWpROE02ZG9PeTBmN2VMSFQ3ZDB2UVFPWVJ3ZG8wWTZfSm43cGRxUGswa0szS1N5TXJCZHZsYUxQaDB5LWtwajhHSkU?oc=5)
 
 ---
 

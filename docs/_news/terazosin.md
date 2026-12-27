@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Terazosin. 10 indicaciones predichas."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Terazosin
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 
 ## Noticias relacionadas (50)
 
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
 ### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraña</span>
@@ -51,6 +61,16 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
+
+---
+
+### [Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxO
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
-
----
-
-### [Crearon un peine para combatir la alopecia: “Aumenta significativamente la eficacia de la restauración capilar” - La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQV9Bb1k3aWVzZFA3NWtMYVF0MlgwVHhwcGFKczljYkJXM1h6TUtqZ0x5VGtoczRVM3M0NUpneFNxRVcyNEFMNlFrUzl2MHowSXJGaWhzMWNNVmQweXBhMWtGUmgwMUg3clc2dXQzeUlqa0w1R2xtRndpaHlVSUxHUTI1WmtPWEZ4N3c0N0VteVJnLUlWY2dwcTZMTEl1Z3A1ZWtDbGJUWUxqdWd1QndWMWstMFJwYmUyZVBXb2I4dEpoZG9KS0hFTzgyTnB2ODN0STJ4MmNpT0dJaWlGVDFzZ0k2TQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQV9Bb1k3aWVzZFA3NWtMYVF0MlgwVHhwcGFKczljYkJXM1h6TUtqZ0x5VGtoczRVM3M0NUpneFNxRVcyNEFMNlFrUzl2MHowSXJGaWhzMWNNVmQweXBhMWtGUmgwMUg3clc2dXQzeUlqa0w1R2xtRndpaHlVSUxHUTI1WmtPWEZ4N3c0N0VteVJnLUlWY2dwcTZMTEl1Z3A1ZWtDbGJUWUxqdWd1QndWMWstMFJwYmUyZVBXb2I4dEpoZG9KS0hFTzgyTnB2ODN0STJ4MmNpT0dJaWlGVDFzZ0k2TQ?oc=5)
-
----
-
-### [¿Es este Lee Yun-seok de 54 años? Impactante imagen por la calvicie: «Mi madre lloró», su actual estado conmovedor [Star Issue]](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSy1QLUJ0dV9BRGNRRmkyTkhaTG4zWkM4dk1mb2labElHNExOLU9wUVFXNU9pR1FaQTNqNWJpQk5lQW1JeWhDWUZBbG9WUE85X3lUOFVTVElsWWJOajBKRkZ4R3BhSmhKNUI5Q2wxRkZnbkhwc0hZ?oc=5)
 
 ---
 

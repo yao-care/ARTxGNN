@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>45 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>46 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (46)
 
 ### [Evacuaron en lancha a un hombre con insuficiencia respiratoria - El Diario de Carlos Paz](https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tyT2tHaWgyNlg1OUFKdXd1Z2xqV3dwUVdmUU50UlJmaEtfdm1vY2hFQlZYQkdMNE9aYTJyU2VqWlZkcTQwb2pTaS11NkpCLU1aQWRsNXBET3M3eTQxMVJzMXpQeThZSmxxaHVDcklMaXBYZS05bW5scEd0bjFhZ21SMVptNlRDU2NQc2pmeXFEbGJuRmo3YUdlQVJkX3RtT2Frai1SRmJKOGJ3N3U5bGFvNVFnRnJsaDhPcGd4RTJPRm53S0xsVG1DV2E?oc=5)
 
@@ -68,6 +68,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSy0ybH
 <span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+---
+
+### [Ana Molina, dermatóloga: «Es habitual que pacientes con dermatitis tengan alopecia o alguna enfermedad autoinmune del cabello» - Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2pFSUhZb3J4N2xwTm5XZUk3XzhJcjFrQzliYTRLcUlSTnA5WHhYZ3k4ZFIxOHRHcG1lUVlqUTRlUXVNOEMyRkVVTVJSdHpNbGxMY3J6RWFWRVQyaHc2Y2hYSk1zQnVmRnVlVmkwazZvSlA0S1NiNVE0cEI3cVVuSXZrNHIxb0FCYWFPZEE2M1dNWmN2c00zaXNKSnIzVlJxMVB3VlhqX0VvVENGTWpabm91aDJiUDdHNmwtZ0c4bkRxZV9FMTBjdEw5bTh5X2llbzFoc1BoY3FOd2NTVkswRzRULUlJbE1HVmtvcktMN0pXNC01WUxtSVJIZ2RNMmViZUJod1JQQkE2cGZzVXlaYjNhY2NlZzNrREg0RXd2QdIBnwJBVV95cUxNSXF4VTY1NXNoUzQ1bDNFcFRjTzdUVldaQWdmWGRub2MtTnNXd1NEZ1daVnhQbktWRzlKcDVtM2Z3SmhIWU01aWF6UjU0XzloSWJyUzFyZDJPRjdSeVc5cTUweFBrYzY1Zk41aUZRR0ZDdjJreHdUYlZGMnRfaElrM0NSMTczTUcwRjRfOGNvSGpxMmNUVmVGaXVXZjZHVzRVejBjaXdEYUdhaTR5WlNmdnU4am5JVlk4R1daQVpfRVJXZzdlbHBtajk3UXZ0R1JzSUxLcDZmQS1LTnJoOGZxc010Z2lPS1ZYVXNlcG1NVFRScTMzdGxvUWpTR0xTckUyLXNMbHlwS3hwRFllUVVzQkpoaGtBRWNBOFRKdDJBTQ?oc=5)
 
 ---
 

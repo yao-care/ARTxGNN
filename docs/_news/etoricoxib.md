@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Etoricoxib. 9 indicaciones predichas."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Etoricoxib
@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Etoricoxib con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [“El dolor de cabeza más fuerte que he tenido en mi vida”: Paula Bolatti terminó en un centro médico en plena Navidad - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
+
+---
+
+### [Una emprendedora mostró el insólito reclamo de una clienta en un video con memes y el chat se volvió viral: “Un dolor de cabeza” - La 100](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU1VsR2pNSHV6YlJYeU5RTzV0U2t0Y2FqTUVhcXU1aThVV1hlLW5lVkxLRUVQMDNtY1YxZWlDOWJHbkFtaVM5emtjXzgzQ3dmb1hKVXlZMzd6ZThxRndZSGVkeG1jS1VwYW1jbjFpNmJUdE51MDhucDNXbmpubnF3M0JpWkRWSVJVbnN4YkhGTld1Z1JCUTlKcEw4d0t2Y1Y1S2hodmJpWW93R3hVX0otb2xzOWlHeHlySXV2dkRtaDcwWVFXajJTYkk3VjhsTEc0YU1xV05tTmh0cTR1Wk1udlkwUXRqMTFqb1ZvSjZ3bWdxWjhaZlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La 100](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU1VsR2pNSHV6YlJYeU5RTzV0U2t0Y2FqTUVhcXU1aThVV1hlLW5lVkxLRUVQMDNtY1YxZWlDOWJHbkFtaVM5emtjXzgzQ3dmb1hKVXlZMzd6ZThxRndZSGVkeG1jS1VwYW1jbjFpNmJUdE51MDhucDNXbmpubnF3M0JpWkRWSVJVbnN4YkhGTld1Z1JCUTlKcEw4d0t2Y1Y1S2hodmJpWW93R3hVX0otb2xzOWlHeHlySXV2dkRtaDcwWVFXajJTYkk3VjhsTEc0YU1xV05tTmh0cTR1Wk1udlkwUXRqMTFqb1ZvSjZ3bWdxWjhaZlE?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
 
 ### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMisAFBVV95cUxONGRkc092cUVWTWNIaGtrdTBSSmt2dElTT1FZR09EZmVzX3E2VXBKa3l5MjlvT3VGRFM2aDFleWRpTldPRlVYVFkwYUlkaWVnV2MwRzMtb3RSdEFmS0JEUFItOW1VZHZKc29sXy1ETmhmYk5nMUNad1FTM2xmaURWTm05T05aTS0tZ2E4dksxa0Ria3IwNUp3MlphMnFnYWtzLTk3cTBQUVJhU3prMjZveg?oc=5)
 
@@ -510,36 +540,6 @@ Fuente: [ElSello.Info](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
 
 Fuente: [La Hora](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmlrUFdKMTQxbWpIX2dGNmJWZGJFcXJYTS0tV0daUUtmSl9EUmhwdktGYVoteTNmMGRoMm9uZGsxQi1tckJhMXQ5NG1Sb05hTW1LdExIUjZSRVhjR3R1cWQyVFJlc3l5ZS1YS1p0eF9vczIzQzY2UHNTVWViNjZxWF9QVEJrZUxib3Y0V09DdjJlYXc3SXZJN3p5a01qQnJ3bmZOVWVPc1Y4VTV3OWxLdEdxc09CLXJqRUVXckJQX3pMaUI2d2FiNjVXRV9fOFpXVGVRWFhvUkxwcnBYVmxn?oc=5)
-
----
-
-### [Prepaga rechazó un medicamento para la migraña y la Justicia ordenó cubrirlo - Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Justicia de Primera](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm1uTUhod2NrOUZNa0NSX2tUcWNGcE9nY0lTaXJGS1pELV9ibUtmWXFHeGV5NGJ0aEtqRk1XQ050WjhUS1VxaDZiYnZyWkdzb2RXNzFJS3FqN1ExcUlnaDgyeWFOOTlWUEVCekJjTWZWRWdOalpFOUpBci1qcE1uOE1SQ3hNMFo3aGxLYlkwcDhXOHRDaVRldGZicEYyR2dQMHBoV3c2NU9HNjE3MWRnRHBvUzdQdVhqT3c?oc=5)
-
----
-
-### [Inesperado dolor de cabeza para Xabi Alonso: Palmer y Rogers, en el foco tras ser expulsados de un hotel](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXZlZ0NoMFItZGNMMDhDTkFlamNZNHlmcHZvMUlkbEttQUpoWFJIb1BhMjhCaXlMSy1wMy14dTk0WkRvRXdud2kweEdnbGNyYi1kYlZIR0FIdDl6akk1eC1oaDY0TElrdkxjdWNXYTBWbXo0WUpHNDRLR0FkU3VkSzY4SkJjYV9QcVQtdkhYU2ZWeGJZSC11ak5VRGZ2Q3RjQU5iWVRmOVZaV0nSAbABQVVfeXFMTUI2WjJ4ZTB0cUg2ckNEMlBwVU1Ec0NKdV9FOG1yMGFzY0JkTkJlLUUwVDNTSV9qT21wb0phQWJubXVnWDVQc3FVUTYxX25rWVF6cjhNNkIwWlRjYUpZdXcxenRBbjFGbkVWQnh6RFU5YnJRcjI1R1Z4bUluMmRlSU5KSXRMY1hGZXIwbDVqLXVOdW5zemRUVXZSVmNKaEdKb0xpRk50a1RfTmhna184RmI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXZlZ0NoMFItZGNMMDhDTkFlamNZNHlmcHZvMUlkbEttQUpoWFJIb1BhMjhCaXlMSy1wMy14dTk0WkRvRXdud2kweEdnbGNyYi1kYlZIR0FIdDl6akk1eC1oaDY0TElrdkxjdWNXYTBWbXo0WUpHNDRLR0FkU3VkSzY4SkJjYV9QcVQtdkhYU2ZWeGJZSC11ak5VRGZ2Q3RjQU5iWVRmOVZaV0nSAbABQVVfeXFMTUI2WjJ4ZTB0cUg2ckNEMlBwVU1Ec0NKdV9FOG1yMGFzY0JkTkJlLUUwVDNTSV9qT21wb0phQWJubXVnWDVQc3FVUTYxX25rWVF6cjhNNkIwWlRjYUpZdXcxenRBbjFGbkVWQnh6RFU5YnJRcjI1R1Z4bUluMmRlSU5KSXRMY1hGZXIwbDVqLXVOdW5zemRUVXZSVmNKaEdKb0xpRk50a1RfTmhna184RmI?oc=5)
-
----
-
-### ["Los mejores tratamientos para la migraña deben poder usarse desde el principio para mejorar la adherencia y evitar la cronificación" - Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5)
 
 ---
 

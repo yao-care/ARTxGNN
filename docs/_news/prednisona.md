@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prednisona. 9 indicaciones predichas."
 permalink: /news/prednisona/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Prednisona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prednisona?">
-<strong>Prednisona</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Prednisona</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Prednisona con las �
 <li><strong>Indicaciones predichas (9)</strong>:<ul>
 <li>Alopecia areata</li>
 <li>alopecia mucinosa</li>
-<li>telogen effluvium</li>
+<li class="indication-matched">telogen effluvium<span class="indication-tag">📰 efluvio telógeno</span></li>
 <li>Quinquaud's folliculitis decalvans</li>
 <li>alopecia antibody deficiency</li>
 <li>hereditary hypotrichosis with recurrent skin vesicles</li>
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Prednisona con las �
 <p><a href="{{ '/drugs/prednisona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
 
 ### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
 
@@ -60,6 +60,16 @@ Fuente: [Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80RE
 <span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L3)</span>
 
 Fuente: [Diario de Arousa](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWjA3SnM4d1hzY1hHZm50RThvWk9RZ3RNcXM0Q2Vubzd1LUxnRzdxNVRaaEtwVGFBZ18zLWl3Y0pNdGZHalVhWUNJc2xjRDJtRU5ZUjlDWm5WRXRZb0J4eDg0Nm9oZ0gybm44UWYxYUFwMHd1UDR1RGtvQVh1UXF5cmdnbWlGenJKd2l6Vk53SUl6clFqNkpON0JGZGtSZmdrdllqbG9rWUpwTFExcmJyMWtDRV9seXhFTUl3LXdJdF80aWdxY3AxYVptT0x4V0ZrOXdhOFBTWjVsVjJm?oc=5)
+
+---
+
+### [Efluvio telógeno asociado a la falta de hierro](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcm1rR21YV25UTFI4Z0s2VERYZlI1alZNVjdrQWctQ01TZkdSM1Fvc2FVYlYzNThEZTY2RmJfVEJjeklaTjZ1b0lMQnlnTy0yWXZGOTdSaHU4eklEbG1DUnZLTU5GaWE2Zjc2M3pRMVN2X1ZyNndMTEpfcjhWYzZ2NkQzMExPMTZfMWlEUVZB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">efluvio telógeno</span>
+
+<span class="news-basis">Relación: “efluvio telógeno” → indicación predicha «telogen effluvium» (L5)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcm1rR21YV25UTFI4Z0s2VERYZlI1alZNVjdrQWctQ01TZkdSM1Fvc2FVYlYzNThEZTY2RmJfVEJjeklaTjZ1b0lMQnlnTy0yWXZGOTdSaHU4eklEbG1DUnZLTU5GaWE2Zjc2M3pRMVN2X1ZyNndMTEpfcjhWYzZ2NkQzMExPMTZfMWlEUVZB?oc=5)
 
 ---
 

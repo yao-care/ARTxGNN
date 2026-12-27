@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 
 ## Noticias relacionadas (50)
 
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
 ### [No es flojera: qué es la procrastinación y cómo puede provocar ansiedad y frustración](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1BwYmw0XzBvdXpSTE1CTFZDMUdLN2FZUmh0bTN6Y283LTF4RTRJMEh3NkNHVUNLUy1JeWxEX3JVd3JPVjBpVHF3SWtGRHA3OUgwaUtEdm1xZ3p2UjNUY3VRc29XeTdfZFpsdmhrSms3eXdQNTd1bW5uVHZXY21jTHotdGdxbjFqX1Q1WjdSY2V0eGVuNDlzY2doaDNIRENqeXg0bHFadzNTWTVZTVpEN0RCcFhYM0lmVmtObWQ0SjE4cFZVNmfSAeABQVVfeXFMT1VFdk5UTm90V3gxU2J4YWlSd2YyZUFrY2prZGQ4TEdSeHV5X0IwWmNhX21ocDFsZW11QUF2REsySGJ1OUpBMDB3UFdCbEVjWDFuYzY5VlU5WTRRMGNsNlFiQy1SSEtNM2RCZWQ5QXhDZDNNUThBRzZRS0NDN1hIbWI3SFc0NFJ4Y0JqdGxfWmM5UFBkQnlGVm1fWFluR090NW0xWDVNZzVJaE92Z3pWRVhDU1NmWDJUcVcyZklkOHBwZlJMYkpmMUhQdmluY2hWSV9HbHVXVDgtS0IxOUtoaFY?oc=5)
 
 2026-12-26 <span class="news-indication-tag">ansiedad</span>
@@ -529,16 +539,6 @@ Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWGMzU29KTHp1eXg4aGRNY2Z3VUx3dThyMmRYU1hBVUh3dDFWMkNaS2pGWlBEVTVveDRsdWhPUDNackZBdVhnaFVvZ3dfLU9YXzJiakVLaHlJMFNFRzdRVVcySjkyOTF2dlludzdocTI4SFFYRDhCWlktNjVESllfaktXQWNPOHJuUXZyZF9iWnVVWjRFZWRJQUNnN0ctRzh4a0JJcmV1SVpPZzIxZmY2MGVhT2FyMWNzajNYQU1WcXYtSThreFhqa1pOdVY?oc=5)
-
----
-
-### [Virgo: astrólogos recomiendan bajar la ansiedad este 19 de diciembre - Aire de Santa Fe](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkU3aVBaSjVlMXVQWGxkcThHWi10cXA3RkJUUG82bVJjREF0UkRwOUpLYWpkYjM1VW83TzE1aU5tX3dGQlhkNGx2OHFPWHhNMzlHZjhSYVFfN2RpZ0VKSUlNVDRaZUYybWpwdy1RSHFOSXAxaEJTQW1HV1dZOThYME9rMHdnellhbXUxaWg2YTE0c2FzNTBlckhiMDE0dmlrWU91MkhhMUZ4NFZ4bGlxbFNTeGltWWs?oc=5)
-
-2026-12-19 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkU3aVBaSjVlMXVQWGxkcThHWi10cXA3RkJUUG82bVJjREF0UkRwOUpLYWpkYjM1VW83TzE1aU5tX3dGQlhkNGx2OHFPWHhNMzlHZjhSYVFfN2RpZ0VKSUlNVDRaZUYybWpwdy1RSHFOSXAxaEJTQW1HV1dZOThYME9rMHdnellhbXUxaWg2YTE0c2FzNTBlckhiMDE0dmlrWU91MkhhMUZ4NFZ4bGlxbFNTeGltWWs?oc=5)
 
 ---
 

@@ -231,16 +231,28 @@
       "count": 2
     }
   ],
+  "/drugs/betametasona/": [
+    {
+      "url": "/news/betametasona/",
+      "title": "Noticias sobre Betametasona",
+      "count": 1
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
+    }
+  ],
   "/drugs/bimatoprost/": [
     {
       "url": "/news/bimatoprost/",
       "title": "Noticias sobre Bimatoprost",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -252,7 +264,7 @@
     {
       "url": "/news/biotina/",
       "title": "Noticias sobre Biotina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dyspepsia/",
@@ -281,12 +293,12 @@
     {
       "url": "/news/bromazepam/",
       "title": "Noticias sobre Bromazepam",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/bromfenac/": [
@@ -375,12 +387,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -440,12 +452,12 @@
     {
       "url": "/news/chlorzoxazone/",
       "title": "Noticias sobre Chlorzoxazone",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -525,12 +537,12 @@
     {
       "url": "/news/clenbuterol/",
       "title": "Noticias sobre Clenbuterol",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/clobazam/": [
@@ -629,12 +641,12 @@
     {
       "url": "/news/clonidina/",
       "title": "Noticias sobre Clonidina",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -646,12 +658,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Noticias sobre Clopidogrel",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/tendinitis/",
@@ -741,6 +753,18 @@
       "count": 2
     }
   ],
+  "/drugs/dexametasona/": [
+    {
+      "url": "/news/dexametasona/",
+      "title": "Noticias sobre Dexametasona",
+      "count": 1
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
+    }
+  ],
   "/drugs/dexketoprofen/": [
     {
       "url": "/news/dexketoprofen/",
@@ -750,7 +774,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/fibromyalgia/",
@@ -760,7 +784,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/tendinitis/",
@@ -784,12 +808,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Noticias sobre Diazoxide",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/diclofenac/": [
@@ -849,12 +873,12 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/respiratory-failure/",
@@ -871,12 +895,12 @@
     {
       "url": "/news/doxazosina/",
       "title": "Noticias sobre Doxazosina",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/duloxetina/": [
@@ -953,12 +977,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1059,12 +1083,17 @@
     {
       "url": "/news/flumethasone/",
       "title": "Noticias sobre Flumethasone",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
       "count": 8
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -1081,7 +1110,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
@@ -1115,12 +1144,12 @@
     {
       "url": "/news/fluticasona/",
       "title": "Noticias sobre Fluticasona",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/fluvoxamina/": [
@@ -1190,12 +1219,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1234,12 +1263,17 @@
     {
       "url": "/news/hidrocortisona/",
       "title": "Noticias sobre Hidrocortisona",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
       "count": 8
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
     }
   ],
   "/drugs/ibuprofeno/": [
@@ -1331,7 +1365,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/indometacina/": [
@@ -1398,12 +1432,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1415,12 +1449,12 @@
     {
       "url": "/news/lacosamida/",
       "title": "Noticias sobre Lacosamida",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1502,12 +1536,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/tendinitis/",
@@ -1555,12 +1589,12 @@
     {
       "url": "/news/memantine/",
       "title": "Noticias sobre Memantine",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1584,12 +1618,12 @@
     {
       "url": "/news/metadona/",
       "title": "Noticias sobre Metadona",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/common-cold/",
@@ -1600,6 +1634,18 @@
       "url": "/news/tourette-syndrome/",
       "title": "Noticias sobre Tourette (tourette syndrome)",
       "count": 2
+    }
+  ],
+  "/drugs/metilfenidato/": [
+    {
+      "url": "/news/metilfenidato/",
+      "title": "Noticias sobre Metilfenidato",
+      "count": 3
+    },
+    {
+      "url": "/news/dysthymic-disorder/",
+      "title": "Noticias sobre distimia (dysthymic disorder)",
+      "count": 3
     }
   ],
   "/drugs/metoclopramida/": [
@@ -1719,12 +1765,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Noticias sobre Naphazoline",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -1772,12 +1818,12 @@
     {
       "url": "/news/nicergolina/",
       "title": "Noticias sobre Nicergolina",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/nitrofurantoína/": [
@@ -1842,12 +1888,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1936,12 +1982,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "Noticias sobre Oxymetazoline",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/oxytetracycline/": [
@@ -2018,7 +2064,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/leprosy/",
@@ -2035,36 +2081,46 @@
     {
       "url": "/news/prednisolona/",
       "title": "Noticias sobre Prednisolona",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
       "count": 8
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
     }
   ],
   "/drugs/prednisona/": [
     {
       "url": "/news/prednisona/",
       "title": "Noticias sobre Prednisona",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
       "count": 8
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
     }
   ],
   "/drugs/pregabalina/": [
     {
       "url": "/news/pregabalina/",
       "title": "Noticias sobre Pregabalina",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/tendinitis/",
@@ -2267,12 +2323,12 @@
     {
       "url": "/news/tamsulosina/",
       "title": "Noticias sobre Tamsulosina",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/telmisartán/": [
@@ -2296,12 +2352,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/tetracycline/": [
@@ -2395,12 +2451,12 @@
     {
       "url": "/news/tizanidina/",
       "title": "Noticias sobre Tizanidina",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2449,16 +2505,28 @@
       "count": 1
     }
   ],
+  "/drugs/triamcinolone/": [
+    {
+      "url": "/news/triamcinolone/",
+      "title": "Noticias sobre Triamcinolone",
+      "count": 1
+    },
+    {
+      "url": "/news/telogen-effluvium/",
+      "title": "Noticias sobre efluvio telógeno (telogen effluvium)",
+      "count": 1
+    }
+  ],
   "/drugs/trimebutina/": [
     {
       "url": "/news/trimebutina/",
       "title": "Noticias sobre Trimebutina",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/tropicamida/": [
@@ -2499,17 +2567,17 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2553,12 +2621,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/common-cold/",

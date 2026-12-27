@@ -161,6 +161,14 @@ Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblVjeT
 
 ---
 
+### [¿Síntomas o enfermedades y cáncer esofagogástrico?](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHBwRXpUQlVBQXJmN3hLOGgxX21DVGpIOU11eENGcjZiczBXcWp2SmM3ejhLeUVIRC1MeW5ZWWdtMmtPNUFtajR2cm82YUFOLXBPYzU2TzZWVllFWHpUcm4teGkzU0JaaFpBYVlVVDBRZnluaE5PeGRMTFBqUnpfZF9SLVBvMlVvVzdwOEMtMDRsYWJDclFjT2tudnhla3dIS1Q1dXllYlZSdk0tajR1MHM2S011Q29xSnBpX1cwX0hKUkZNdDhQcmZ6Yjk3eTVRNUJEd2hjMjE?oc=5)
+
+2026-12-24
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHBwRXpUQlVBQXJmN3hLOGgxX21DVGpIOU11eENGcjZiczBXcWp2SmM3ejhLeUVIRC1MeW5ZWWdtMmtPNUFtajR2cm82YUFOLXBPYzU2TzZWVllFWHpUcm4teGkzU0JaaFpBYVlVVDBRZnluaE5PeGRMTFBqUnpfZF9SLVBvMlVvVzdwOEMtMDRsYWJDclFjT2tudnhla3dIS1Q1dXllYlZSdk0tajR1MHM2S011Q29xSnBpX1cwX0hKUkZNdDhQcmZ6Yjk3eTVRNUJEd2hjMjE?oc=5)
+
+---
+
 ### [Con recursos de carrera contra el cáncer, Grupo Caliente Ayuda dona 25 sillas-cama al IMSS - Grupo Animal](https://news.google.com/rss/articles/CBMisgFBVV95cUxObmUzcExacmRWQkNYbWZmV3J3aFBrOWJCY2trNTlyZ1J1SVFDaUM1c0lRemlZVXpyZWVqWkYzYXdJakNYRGNQMmxBNWd5YnJ4RkhhNV8ta1g5N21jZkZxMmxkT2ZCSG94TVo0WXhwZnQ2TDJOdXVYY1dlMnpKbVo2Yk9JUTNmalNrX2N5VjZYaURZM0dxNnNFd1hzWEpRNTdIZEdIcTZqY0ZNTkE0YVdBYnFn?oc=5)
 
 2026-12-24
@@ -422,14 +430,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYT
 2026-12-23
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5)
-
----
-
-### [VIDEO | El mensaje de Adamari López tras dar positivo a prueba de detección de cáncer de colon - La iguana TV](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q3QwS2hLVVVteG8wTEdIclZseHV3NDg3aXBnTnhzb0VBZ2h6LVI1Wl9NZDdveDByWGQtZkVMXzNqc2t6azdKYld3X2ZzNE1RazNuNHkteWJBdm00T2NwSTJXNVpUWklabUVQMld2WjlFQTQ?oc=5)
-
-2026-12-22
-
-Fuente: [La iguana TV](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q3QwS2hLVVVteG8wTEdIclZseHV3NDg3aXBnTnhzb0VBZ2h6LVI1Wl9NZDdveDByWGQtZkVMXzNqc2t6azdKYld3X2ZzNE1RazNuNHkteWJBdm00T2NwSTJXNVpUWklabUVQMld2WjlFQTQ?oc=5)
 
 ---
 
