@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
 
 ### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <span class="news-basis">Relación: “corazón de atleta” → indicación predicha «hypertrophic cardiomyopathy due to intensive athletic training» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
+
+---
+
+### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMivAFBVV95cUxOYk94ZXRKUHc1TlNielZsazVMSzMzYkJuWWh5S2RkMTRpTktyWnQ2bzhOM0Vxd2xDMW1HREpxaklsb09sU0VGYVE0SEFTX21QUE85NkI3ZFFSSDYxcldNa1VJd29XdTNETEQ3Nll2aldBT2VDVmxrcnh4cmNTbkpDREwyR2wyczEtNE9tejk3b2N5ZGg4Z0xneUQ0M0lTbE52UUFFNDRIaUJxVnFGNkxxbHhiM1Y5LUYtVzlKcQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">corazón de atleta</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “corazón de atleta” → indicación predicha «hypertrophic cardiomyopathy due to intensive athletic training» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMivAFBVV95cUxOYk94ZXRKUHc1TlNielZsazVMSzMzYkJuWWh5S2RkMTRpTktyWnQ2bzhOM0Vxd2xDMW1HREpxaklsb09sU0VGYVE0SEFTX21QUE85NkI3ZFFSSDYxcldNa1VJd29XdTNETEQ3Nll2aldBT2VDVmxrcnh4cmNTbkpDREwyR2wyczEtNE9tejk3b2N5ZGg4Z0xneUQ0M0lTbE52UUFFNDRIaUJxVnFGNkxxbHhiM1Y5LUYtVzlKcQ?oc=5)
 
 ---
 

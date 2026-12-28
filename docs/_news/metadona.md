@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metadona. 7 indicaciones predichas."
 permalink: /news/metadona/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Metadona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metadona?">
-<strong>Metadona</strong> tiene actualmente <strong>36 noticias</strong> y 7 indicaciones predichas.
+<strong>Metadona</strong> tiene actualmente <strong>37 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <p><a href="{{ '/drugs/metadona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
+
+### [Rosario, el dolor de cabeza electoral de Pullaro: sin candidato propio y pendiente de sus socios](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Politicadesantafe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+---
 
 ### [“El dolor de cabeza más fuerte que he tenido en mi vida”: Paula Bolatti terminó en un centro médico en plena Navidad - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
 

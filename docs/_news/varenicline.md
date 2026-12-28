@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Varenicline. 10 indicaciones predichas."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Varenicline
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Varenicline con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Rosario, el dolor de cabeza electoral de Pullaro: sin candidato propio y pendiente de sus socios](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Politicadesantafe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+---
 
 ### [“El dolor de cabeza más fuerte que he tenido en mi vida”: Paula Bolatti terminó en un centro médico en plena Navidad - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Memo.com.ar](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXb
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclk1VE1WTS1nUlZsVFJOWVNabUhQOTM5eVJoWXJEbnhULWpmZUlmb2t5YXpuWHRvNUJzTU9sNG0wVWpzTC1Bc1ppWnFvbXVQcTJpY3VsNEdXZjVmTmdxdnlzTDJvR3VyaDNnd2drLU5oVGRoeTdiQ2haempFaXByQTZJMFdfLU5EVGlLZDE1VXNpMUs4US1jYmtIRkw2TGE4SjJOLUp2dmk4QzhJTndMLXNvck13Y1ZD0gGyAUFVX3lxTE9mcWdzXzlVWDdMUC13aW5abE1GQUVxeTdTWllNVGdzV3htLUhKUmpGS3lqWlFUc3FhVmJMa0ppUVhxTGkxZW8wbWRQWXVmcmZfWXZRNF9oLU5ObzV5Znl0V1dzWFhqSVY2TkJ0VlZ4Z28tLVFmSkFRZXJzOXBtSlpJa3dad05EVVVOMjhtdzZFUXROckFlbS1QN3IwN3ZEb0pmR1ptSjdiYXNWLXpLYmFDWFE?oc=5)
-
----
-
-### [La SEFH presenta la adaptación del Modelo CMO a la atención del paciente con migraña para transformar el seguimiento farmacoterapéutico en la práctica asistencial](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijwJBVV95cUxOcW9Od3NmTGkzeE9rZDdxQmhZQlo4R3V3Q2h4ZkplZDJmamRNbjRPSXF0MmMtSlV3clVKZWlwcm5UQXVhTjBWWGhqRGF2bHk0MUNSbmY3TVZtYnBLbzFxTHZSV3EzR2tiLXNzRUNSNDZwS2l3QmVkaVNBREZxTHpobXFJQ2ZUdEhrYUtuYlVybWFDZFhQQXQ5WXgxTjRZSkhmVmpjSnJSUTdQM1RlaG1RcG94LUdMQXlpR2l3cHBPSFJPWmVLRlNZNVlPSkZ2dUZha2dCNWxacC0xLUtXY1ZNVkNJXzRVSUtiazJmMXhSSHd3OVZHWGxFWXRwVW1aYnFDX2FiNWNkUVA5ODJUbm5v?oc=5)
 
 ---
 

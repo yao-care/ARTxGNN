@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Indacaterol
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Rosario, el dolor de cabeza electoral de Pullaro: sin candidato propio y pendiente de sus socios](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Politicadesantafe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+---
 
 ### [“El dolor de cabeza más fuerte que he tenido en mi vida”: Paula Bolatti terminó en un centro médico en plena Navidad - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPST
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
-
----
-
-### [Se conforma una nueva Asociación Civil para la prevención de la anafilaxia en Entre Ríos](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lornoxicam. 8 indicaciones predichas."
 permalink: /news/lornoxicam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Lornoxicam
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Lornoxicam con las �
 <li>Síndrome de microftalmía colobomatosa-displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
 <li>cefalea (headache disorder)</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinopatía</span></li>
+<li>tendinitis</li>
 <li>idiopathic granulomatous myositis</li>
 </ul></li>
 </ul>
@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Lornoxicam con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Rosario, el dolor de cabeza electoral de Pullaro: sin candidato propio y pendiente de sus socios](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Politicadesantafe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
+
+---
 
 ### [“El dolor de cabeza más fuerte que he tenido en mi vida”: Paula Bolatti terminó en un centro médico en plena Navidad - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtSM1BVck5vR3h6RXkteGZIZHdnN2RWRVVIZHc4bHY1TXFwcTNyUmtPbjBjX3dVZW1HUmthbnZPekxsRmE0eE80T0lnS1hDLTJucUozcjVpVC1kRjlxdWxsc1pwX2VPaUp2UzlNaS1URUQwUHpjY0lraTN4bjVMeUZMNlY4a1VpakJGZHU1VVU2Z1FfY1FHSnVFVDQ2d2ZRaVB5NlJsZ3JVMmZTQjBwbEI?oc=5)
 
@@ -529,16 +539,6 @@ Fuente: [ABC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXZlZ0NoMFItZ
 <span class="news-basis">Relación: “migraña” → indicación predicha «trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFF3Tld6QzFKWFFqTV9WeU8zaGFQV3VqeFhpSjVQTHk3SjVhLURZSUhwdHI0V2YtRHFEMWNyUGlIUFh3TGxPWkhndS0ycFp5WEhVQlNjRl9Pa21BcFNRejBac05uakpwaWN5Y2NTd21GRnlnT2VvSHlwZ1VFUUx5bUhacXFmTUtfbEppdzl6Wno1UVo4WXo5bkN0eGRNeWhHLUY0NFI1Qk9nV05KcjZYOGNhTWZzQjIwNHlXb2RicVprTG5VVlhucnBpd0hsQjFZajFmSlM0bGpSSWU1d0c0UlJMSlBWRzd0YmdlUDhWcUZHVVNzXzRIZDR5VFEwT1Y1TW5JYVJFU3BocmVCWVB5TlE4QVnSAZQCQVVfeXFMT2RRd05XekMxSlhRak1fVnlPM2hhUFd1anhYaUo1UEx5N0o1YS1EWUlIcHRyNFdmLURxRDFjclBpSFBYd0xsT1pIZ3UtMnBaeVhIVUJTY0ZfT2ttQXBTUXowWnNObmpKcGljeWNjU3dtRkZ5Z09lb0h5cGdVRVFMeW1IWnFxZk1LX2xKaXc5elp6NVFaOFl6OW5DdHhkTXloRy1GNDRSNUJPZ1dOSnI2WDhjYU1mc0IyMDR5V29kYnFaa0xuVVZYbnJwaXdIbEIxWWoxZkpTNGxqUkllNXdHNFJSTEpQVkc3dGJnZVA4VnFGR1VTc180SGQ0eVRRME9WNU1uSWFSRVNwaHJlQllQeU5ROEFZ?oc=5)
-
----
-
-### [Investigadores de la CEU UCH mejoran la precisión de la termografía para detectar la tendinopatía rotuliana en deportistas](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tendinopatía</span>
-
-<span class="news-basis">Relación: “tendinopatía” → indicación predicha «tendinitis» (L5)</span>
-
-Fuente: [Información](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmRid1lMTXV2U1BOcFFObExPR0cydlJVbWR3aGNLaEgwdFBhWHQ1bHg4VW5wbm15WVFTdTJYdkxPbUZGR0pueTFhcEx3V0hwOEFmM3JQZWZCYXNSa2VPZTI2RHFKeGJVRGNndHNDRndibF9XckVlVVRxZHRUTnBjNkpDMjdsMVNTZlkzdjRQbTYxME5wbmJDc0J4dzJhS1REcjBqU9IBqgFBVV95cUxQZi1ydnRsSWtoZkxmcFlmT1MzUkJfSDhjMU81RnR5WFpTOUNZU25EUFhkQ1k2NUdyZWNqSTRlZUNsUmpVUk9QTDVoWEJtOU1kN1o2ZTA0c1VzQUJVSjQ0Vk9ZY2RpTjg4X1hkclBMYzVpeElrN0RBcU9xUXc1R3pGZkZGY1hfNFNnMFRKRzQ0YzNsOS14LXhrVXpLOHc3ZFZMaUx1YmVmYXl1Zw?oc=5)
 
 ---
 

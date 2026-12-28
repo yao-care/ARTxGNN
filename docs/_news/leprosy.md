@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lepra (leprosy). 30 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lepra (leprosy). 29 noticias, 1 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lepra (leprosy)?">
-<strong>lepra (leprosy)</strong> tiene actualmente <strong>30 noticias</strong> y 1 medicamentos relacionados.
+<strong>lepra (leprosy)</strong> tiene actualmente <strong>29 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (29)
 
 ### [Qué dijo el representante de Álex Arce sobre el interés de River por el goleador de la Lepra - MDZ Online](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZybTdPSTh4LTVwTThqVUZ5VzRyWVhzOTdKREhSN1VPMnRqWWNabFdDblA5UWRkeTlpamVGY1NWWWZiZURRUHhIcXllT0w4SFQ5ZG16dVAzYVc0RGxFbV9XZ3JlQTZCcUhPMk1HYnFMWWtBaGVtR1Y1UWdKUFBrUExyeEdnWkxwcy1hZVB3TzE3WFFIQ25TVnp6OWNfeWRrZVUycEpDal94dXViaEhPN1BKVlFXdm53M3BhcVVCTS1XZHdhNjFIelMzcTJEZFhua0VLR0dBbDZGN2hnbTRaYQ?oc=5)
 
@@ -261,14 +261,6 @@ Fuente: [ESPN Deportes](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSFh
 2026-12-03
 
 Fuente: [Education International](https://news.google.com/rss/articles/CBMijAJBVV95cUxNeS11aVZjakN0Ylk1WmRudGpTX3E2RUZFMmRpWDI5cS1mQ0lXaV8xX0VUR0ZlRXlGcVMzMmpRcWhVenF1YVoyVWVTWFFxSHJ6U2syeFZabjhUeHhubG9GOEFMZndyZUcwUGJPSk00US1GbzhKZXFoUHBvb21fd0JqZTkyZm14UnRsWkRCZzlCOWRGNnhCaFNaSVlWVmxEZDNDVFlxZTBGMlNZZmpSX0x2dEFteDhBd21MdlhmMTdpUV9WRE5CRWdfZUczcnFhaktBaWdQOWN2Qm80QnNjdDZlZ3hYM1BTdVhZQ1FwQ0VxRUNPQ1pSSFlOdE5ESHIycm1xVGNyNUFIakl4WllW?oc=5)
-
----
-
-### [Confirman que en Pasto no hay casos de la enfermedad de Hansen - HSB Noticias](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjNxUkNqVGR3Ylp4VUpqblU3dXdOcmxBRlI1djZmanM4RlhqbDlSX0NydTE0WE1xbld2WHprR0VWc0ttbTJZNUs3MmtKaVB5RDVkTDEwYlJjUHZHbTBHX2hoaUpJUUhhaXpPSlF2RUNiN3pLSHNleHNsaExHaGprSzB5TV9IMHZyMGdPSEZKWlo1bTNrTTlBeVQtSQ?oc=5)
-
-2026-11-28
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjNxUkNqVGR3Ylp4VUpqblU3dXdOcmxBRlI1djZmanM4RlhqbDlSX0NydTE0WE1xbld2WHprR0VWc0ttbTJZNUs3MmtKaVB5RDVkTDEwYlJjUHZHbTBHX2hoaUpJUUhhaXpPSlF2RUNiN3pLSHNleHNsaExHaGprSzB5TV9IMHZyMGdPSEZKWlo1bTNrTTlBeVQtSQ?oc=5)
 
 ---
 

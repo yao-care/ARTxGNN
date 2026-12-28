@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre covid persistente (sequela of covid-19)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre covid persistente (sequela of covid-19). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre covid persistente (sequela of covid-19). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre covid persistente (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre covid persistente (sequela of covid-19)?">
-<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ Esta página reúne las últimas noticias de salud sobre «covid persistente» y
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (8)
 
 ### [De la prevención al tratamiento: nuevas directrices para abordar la Covid persistente](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5)
 
 2026-12-27
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5)
+
+---
+
+### [Cómo prevenir la covid persistente: las medidas que recomienda una nueva guía científica y las que desaconseja - 20 Minutos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclhSTHNNVldQNmN1WmRhS1BMSHJUSFJiNWhKbDFyOFItMXNQT1hJSlhISWZ1a3JSTjZ3OVBLQkhtR2JZTVRLalh6amt5TFl5OExzN3NwaEJreG5DRklyeVdaYjBzSExBbnhnQnFxRUo5Q2dwekljQWNVRUl3M3JSUDc2T3QyS1FybHQ2STJTWExsZWxTVTJQR21PNXN5RS1pemtTZlRzbmI4Z1kwMWRJVHNlVVlwWnpBdmoyVG04MlJBNnl6QUFPQVc0cU14LUZIZmlFOFhOZldQdFdfWXh0TDRheTA?oc=5)
+
+2026-12-26
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclhSTHNNVldQNmN1WmRhS1BMSHJUSFJiNWhKbDFyOFItMXNQT1hJSlhISWZ1a3JSTjZ3OVBLQkhtR2JZTVRLalh6amt5TFl5OExzN3NwaEJreG5DRklyeVdaYjBzSExBbnhnQnFxRUo5Q2dwekljQWNVRUl3M3JSUDc2T3QyS1FybHQ2STJTWExsZWxTVTJQR21PNXN5RS1pemtTZlRzbmI4Z1kwMWRJVHNlVVlwWnpBdmoyVG04MlJBNnl6QUFPQVc0cU14LUZIZmlFOFhOZldQdFdfWXh0TDRheTA?oc=5)
+
+---
+
+### [Una guía científica señala qué medidas pueden ayudar a prevenir la covid persistente y cuáles desaconseja](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDlrR2RtM1ZDanI4MjA3TVAzQ1ZpNGU1emp2ak1od1FvSE1JT051VUFCN3BiQlE4N2lmWm9MQVhOaEtBRVJpTlZ6X1ZnMnNUQWdtbEpRRmlzOER2b0VKMVBTZE5kOFFEWGxETWRhbExKblNjOURWMHFqQmlZam14VWNocDFYMnF3YTJnTXJYbWVGSDJpU05pSE9VOER5TmJuOTFLamNMNTJIeEVzTVl3TndwNXgzTDFIemI5Rmd6NTBfZXNLaGhXTHNaUUdYT2VRYmUwUjY1UQ?oc=5)
+
+2026-12-25
+
+Fuente: [Servimedia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDlrR2RtM1ZDanI4MjA3TVAzQ1ZpNGU1emp2ak1od1FvSE1JT051VUFCN3BiQlE4N2lmWm9MQVhOaEtBRVJpTlZ6X1ZnMnNUQWdtbEpRRmlzOER2b0VKMVBTZE5kOFFEWGxETWRhbExKblNjOURWMHFqQmlZam14VWNocDFYMnF3YTJnTXJYbWVGSDJpU05pSE9VOER5TmJuOTFLamNMNTJIeEVzTVl3TndwNXgzTDFIemI5Rmd6NTBfZXNLaGhXTHNaUUdYT2VRYmUwUjY1UQ?oc=5)
+
+---
+
+### [¿Qué mantiene el Covid persistente? Un estudio apunta a un posible mecanismo de daño vascular](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVVZU3VFcVBsZmI0U3BMVG9VYzloTUk4ZFJDWTd3YXhnSHJIYnFsUURGTWxHcTlkQzMzNnVuVUQ5WGVfR0pwa3RneS1nUHVDRDhYaVc1VnduNjc0NVd4TDNhQmZHRF9WNlhUbUJtc2xpbGtNRDBaSjFuYUwwWlU1U0laQnJMemd6RjRrSzdSTjNjeHVDQ0xDNnZENFJxcVNxR194cnZaRXhrWWNrNEE0SnBwZFBpR01RNmxkeENyTzFEX3JKM3YxMUlpd09aY05YZFk0ZHF2ai0yMFNV?oc=5)
+
+2026-12-24
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVVZU3VFcVBsZmI0U3BMVG9VYzloTUk4ZFJDWTd3YXhnSHJIYnFsUURGTWxHcTlkQzMzNnVuVUQ5WGVfR0pwa3RneS1nUHVDRDhYaVc1VnduNjc0NVd4TDNhQmZHRF9WNlhUbUJtc2xpbGtNRDBaSjFuYUwwWlU1U0laQnJMemd6RjRrSzdSTjNjeHVDQ0xDNnZENFJxcVNxR194cnZaRXhrWWNrNEE0SnBwZFBpR01RNmxkeENyTzFEX3JKM3YxMUlpd09aY05YZFk0ZHF2ai0yMFNV?oc=5)
 
 ---
 

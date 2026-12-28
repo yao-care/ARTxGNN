@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 24 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 23 noticias, 5 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>24 noticias</strong> y 5 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>23 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (23)
 
 ### [Parricidio en La Plata: un hombre fue asesinado de varias cuchilladas por su hijo, que padece esquizofrenia - La Nación](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5)
 
@@ -217,14 +217,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0
 2026-12-01
 
 Fuente: [Motorpasión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
-
----
-
-### [Tyson Fury clamó a Dios antes de los diagnósticos de esquizofrenia y bipolaridad](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
-
-2026-11-28
-
-Fuente: [Movieguide](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
 
 ---
 

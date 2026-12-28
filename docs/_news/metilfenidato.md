@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metilfenidato. 4 indicaciones predichas."
 permalink: /news/metilfenidato/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Metilfenidato
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metilfenidato?">
-<strong>Metilfenidato</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
+<strong>Metilfenidato</strong> tiene actualmente <strong>4 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Metilfenidato con la
 <p><a href="{{ '/drugs/metilfenidato/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Distimia, el trastorno silencioso que puede normalizar la tristeza - El Porvenir](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXdvLUtXdFNseDFZU1hqV3p5T3dYclc4bTlGT3Njbk5peFB4clR5ME5WWlZOOG5RZXd1Z1J5dGV5cFFOTGc3M1FldllacXVucEQ0bjJvTGMyajJtSEUycC1PLUtGS3R4QjltUU11SGR4OUVUNEFsUnlMZnlLbW1EMG9ubjdDRXFqclhOdFN0bFhlUklVRW9GdzRESW9ORUZoMWlTWGJVb9IBrAFBVV95cUxPSG9HeU9KNmx5MnkzaGx0MmFZaEFRUnRhcVoxaWF5RHM2NS1MT3NDRjl1RGt0V1NIVUtkd1ZfVG9BTTdGbzhzMU81YkxjZlNzajB6aGhZVkFrRHlvemY0emtqVFhndHg4N2RXdHliaTR6WHg4ZFp3LXNBdmMxZzM2SVBzbFlVOHQyLVoxdWM5aG9JVUxadDF4bE1NVlJoWEk0TzdYUHhULW1Vd3p4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">distimia</span>
+
+<span class="news-basis">Relación: “distimia” → indicación predicha «dysthymic disorder» (L5)</span>
+
+Fuente: [El Porvenir](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXdvLUtXdFNseDFZU1hqV3p5T3dYclc4bTlGT3Njbk5peFB4clR5ME5WWlZOOG5RZXd1Z1J5dGV5cFFOTGc3M1FldllacXVucEQ0bjJvTGMyajJtSEUycC1PLUtGS3R4QjltUU11SGR4OUVUNEFsUnlMZnlLbW1EMG9ubjdDRXFqclhOdFN0bFhlUklVRW9GdzRESW9ORUZoMWlTWGJVb9IBrAFBVV95cUxPSG9HeU9KNmx5MnkzaGx0MmFZaEFRUnRhcVoxaWF5RHM2NS1MT3NDRjl1RGt0V1NIVUtkd1ZfVG9BTTdGbzhzMU81YkxjZlNzajB6aGhZVkFrRHlvemY0emtqVFhndHg4N2RXdHliaTR6WHg4ZFp3LXNBdmMxZzM2SVBzbFlVOHQyLVoxdWM5aG9JVUxadDF4bE1NVlJoWEk0TzdYUHhULW1Vd3p4?oc=5)
+
+---
 
 ### [Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM - Antena San Luis](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOXRmSzNTYXpsOUg5eFFWT3N3d3dNUzFBZkhxYVViV2FhM3NKb0UzVnA5MmFHcmhiaWFNR0d1YU9tUU9BVVVkVGlpT1hkdnVMYnV1UmlPT3A3RmR2SXF4SldiWnZaWVNDN1NYcTRCR01HbzVZaFJJ?oc=5)
 

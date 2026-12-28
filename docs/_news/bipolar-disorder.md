@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 16 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre trastorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (15)
 
 ### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
 
@@ -150,14 +150,6 @@ Fuente: [Página|12](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQU
 2026-11-28
 
 Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0VLZ19Lc1ZGcTh5eGt6UmhQOVl5OEg0a0ltT0NGT0N6bFhIcm4zS3ZZV18tZmtuLWRMemNEQVBRelhqeUlvdGhkVzI1Zm5ZWWVZTlIxQTg2bXhaenNmU1ROTWQ1NTJPLTVPZW4xTjY1dk9pMW1QYndwaW9fQzkxU3RBUmR3d01CQmhLWEpPSXU0N1IwS1JQS2dYWko?oc=5)
-
----
-
-### [Tyson Fury clamó a Dios antes de los diagnósticos de esquizofrenia y bipolaridad](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
-
-2026-11-28
-
-Fuente: [Movieguide](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVaU3ZDZHdfUFFoLVAyTnBFdzUtS1BrYWxGZEJZM3ZUdkwzcWlHazUwc285OU01ZjdTMHVJRFREUUxDVmF2MmVmODh2YjVYT0hEVkJSd254N01Pd3A4N242QXI2Qk9iWTgzZGhHX2FhQ3lQY2dxMHVvNG0xZ3lIMTlTREdHa0xobXpSWXJWR2M1MGY2VU5JSGFKdURwQ1hLR0dtMXlNM3hZSFdib1FyVHFKSUVhdExwb2FPU29GTENuYjEzLUJQZDYtVUNDUTg?oc=5)
 
 ---
 
