@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Calcitriol. 5 indicaciones predichas."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Calcitriol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Calcitriol?">
-<strong>Calcitriol</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
+<strong>Calcitriol</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Calcitriol con las �
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (2)
 
 ### [Un estudio en Oberá detectó más casos de déficit de vitamina D en primavera - Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFBQOTBKX3RxbDh5ODdhZDFDQjlIZDNMR25ETTlHVDNqc2w1SXpuR1pYNmxNNFhoUEs2X3o0X2pMWnZqT250LTNhWlFpQlB0SHdNR096dEF5M0lJbDB5LTdzWGQyaWpDY3VBVlhRREYzUkhEX1VoVjJxdDItY0NKczNMclFveW1BZzNDbURGbXJmM0JTajJXNkNvY0ltQmRsU2V3YmFYaXo4RGZzRF9PRl9Md3RfelVpVXRsRW84TXNOYlE?oc=5)
 
@@ -56,16 +56,6 @@ Fuente: [Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxN
 <span class="news-basis">Relación: “déficit de vitamina D” → indicación predicha «Deficiencia de vitamina D obsoleta (obsolete vitamin D deficiency)» (L5)</span>
 
 Fuente: [Qué.es](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnYWY0ZkZ4OW9xaVZ2bW9aUTNhVHVDQ0xpaktXaGg0TFEwSWR3ZmZHTlhYd1otSXdMQW1SUk9VQzZZc2JMdWdQaUQtU1N4b1pEZUtkcEtCOWktSElYV1FRUXV6OU1NYUFBU1V6dHV0SFBLLWc?oc=5)
-
----
-
-### [El déficit de vitamina D podría afectar el sueño de los adultos mayores](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGxWa2M1Xzl4NFZWeXNvMW5mbFp0S2JZTThSblMxT0N4cmVOZ0JWZ0RfRUVMTEVBZTY2VmxvLVZUSHAzNnJRVHJ0dkdhMTVraU1idHUxdXJIU19qMTRQR2F0UFNmZ2RXNzN3dFFXbVk2TzFZdGtCa2pOY3U0OF9zTjFULTlRWlZ1NTg4LWFsck9RZDJMNHdmQ05NZnk0X25xUDNMT9IBqgFBVV95cUxPSDhtS20zNTNobWlfcjlWWTRpbElGRFFMLTRRRnFLNlJfNzRpTE9TRWV3QlBJVW5kdktPLUdtUmNHeGhtQlRsTHJZbnZOLUZqcHFSMmdBMVAzYjBGREExaFRnSjVOeF8yVGZ5VW9oY0paZzdvNVpDdFNTNFVpd0tMREpnN3JQNkJSNjVobWRSRjJsbE5NRnBvdVhhRktjRldJUDBvbVpwU2I1Zw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">déficit de vitamina D</span>
-
-<span class="news-basis">Relación: “déficit de vitamina D” → indicación predicha «Deficiencia de vitamina D obsoleta (obsolete vitamin D deficiency)» (L5)</span>
-
-Fuente: [Memo.com.ar](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGxWa2M1Xzl4NFZWeXNvMW5mbFp0S2JZTThSblMxT0N4cmVOZ0JWZ0RfRUVMTEVBZTY2VmxvLVZUSHAzNnJRVHJ0dkdhMTVraU1idHUxdXJIU19qMTRQR2F0UFNmZ2RXNzN3dFFXbVk2TzFZdGtCa2pOY3U0OF9zTjFULTlRWlZ1NTg4LWFsck9RZDJMNHdmQ05NZnk0X25xUDNMT9IBqgFBVV95cUxPSDhtS20zNTNobWlfcjlWWTRpbElGRFFMLTRRRnFLNlJfNzRpTE9TRWV3QlBJVW5kdktPLUdtUmNHeGhtQlRsTHJZbnZOLUZqcHFSMmdBMVAzYjBGREExaFRnSjVOeF8yVGZ5VW9oY0paZzdvNVpDdFNTNFVpd0tMREpnN3JQNkJSNjVobWRSRjJsbE5NRnBvdVhhRktjRldJUDBvbVpwU2I1Zw?oc=5)
 
 ---
 

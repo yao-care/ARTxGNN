@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bromfenac. 10 indicaciones predichas."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Bromfenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bromfenac?">
-<strong>Bromfenac</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
+<strong>Bromfenac</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Bromfenac con las ú
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Johnson & Johnson adquiere un especialista en enfermedades oculares por 2.200 millones USD - MarketScreener España](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQXzZ0VEdwTzdBVmxfRHRuRFB1RlBxYTZHSWpkaHZFaml0dTRRTEl1RUtTTEVBOXBzbjNYeTVuOWR0eENTT1Q0S0habmdDQWxhcXYzZFBGeUdwekkwUDQwY3Y5MWlycUZpcjVBdTY1UFMxb3dMYTJucndtcnJ6cFJWUDlDYU8zUW5xZUhOTmFhVmJRMll1aVM1NWZNRGl4azdseDRJNHctXy1MNHMyNjZka3JnbzZSTmw0U2tudl9TcVIxTXlybEo3OEVNdzhmanhBWG5PSVpjcTVKZUJU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">enfermedades oculares</span>
+
+<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQXzZ0VEdwTzdBVmxfRHRuRFB1RlBxYTZHSWpkaHZFaml0dTRRTEl1RUtTTEVBOXBzbjNYeTVuOWR0eENTT1Q0S0habmdDQWxhcXYzZFBGeUdwekkwUDQwY3Y5MWlycUZpcjVBdTY1UFMxb3dMYTJucndtcnJ6cFJWUDlDYU8zUW5xZUhOTmFhVmJRMll1aVM1NWZNRGl4azdseDRJNHctXy1MNHMyNjZka3JnbzZSTmw0U2tudl9TcVIxTXlybEo3OEVNdzhmanhBWG5PSVpjcTVKZUJU?oc=5)
+
+---
+
+### [La Asociación de Oftalmología de Hai Phong actualiza sus conocimientos y mejora la calidad del tratamiento de las enfermedades oculares.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXd6bUQ4bjhLalFiRkRLSlJQc2NPODB4ZHo2ZE56TUt3dWlVUHQxY1hEQXFOeU51b1VNdHFWdnMzZVBtUzUzcGRrUlRIUnoxNV82eWxBTXllYUVUMUNYTDJ2eXVaNm9GdzVLdFZ6a21sZ3JpMU42eU9QYjlLZTkxWU90VGl5YllmLS1pTHhfYlhqNWZXTThHUmYyTEtTOUlCM0djbUtHQzRaa0s5NXJXcVozMDZNdjVDU3NpQVF5MTZnZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">enfermedades oculares</span>
+
+<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXd6bUQ4bjhLalFiRkRLSlJQc2NPODB4ZHo2ZE56TUt3dWlVUHQxY1hEQXFOeU51b1VNdHFWdnMzZVBtUzUzcGRrUlRIUnoxNV82eWxBTXllYUVUMUNYTDJ2eXVaNm9GdzVLdFZ6a21sZ3JpMU42eU9QYjlLZTkxWU90VGl5YllmLS1pTHhfYlhqNWZXTThHUmYyTEtTOUlCM0djbUtHQzRaa0s5NXJXcVozMDZNdjVDU3NpQVF5MTZnZw?oc=5)
+
+---
 
 ### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
 
@@ -121,16 +141,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVj
 <span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
 
 Fuente: [Diario Expreso](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV19POHkxQmp6ZjBFRWkybFJDdHhpR3pRYlVqUG0tQ19tX1BDcXU5ZXlLXzlxaWREcnNDZUJ1Y29EN21HMm1fQVZuMTc2YTVPblFvNUZNeWZfRmkyc2Z1aW45bmVJZDZWbUttMTNtWVg3RVRiMVVReGY5SExrRWxINW8xbzhwX3dla053NGJCVVZpcFp1UHVfN19xY1d1LVkxdGRUbjlTYUxmamp3R3RZMW5sc3ppMlBkY1FSaUdLQzZBUEd6Q0xxcFBjR0xDaHROLWoxTW5QaWdwZC1SejF5bkhoZmlZTXhTaDNMUF9fSkNKWGUxTXl3RXNsV3J0NXlM?oc=5) · [Facebook](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzdza3hTLVI5MVpNZGVtRE1yVjI1WUJIWnEydk5zOWNZTTNKd3VTdHNIaVlqckNSLUY2aHRfLW5FU1pOcm9mZHpKVXdpU2pVd3hFNk9qbFBwWldyYzFqa011UXEwaGIzNmZKX1h3WFJXUURtVkRpYUx3UFZjUkZyNnFoREdsa1JtTExaMi1GVHVOZFdxUkdLVFVXSk11X0NRWk5IOVoxSC05X2htRU15VmZocXNKNXlpckh3dVZsU2ltb1B4eVdjdnh3TXZQWE12S3JKZlVjZm9Wc3F6RTZROEZVSVFLTXZKSWc?oc=5)
-
----
-
-### [¿Puedes perder la visión sin sentir dolor? Tres enfermedades oculares que pueden avanzar silenciosamente](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9ZNkFpNHhNay01NHpsVzZqTk01NmZzbElRN29IYWtMRVhpZnh0UVpoR1BiNFNLcVJEMDJxeUJQN25qM3pCbzlEUmg5WmR2b0tQRVVYYnV2bnYyamZidV9jZkZSXzdvYmdDNG04QU1kVUhYZXVWZjRqZnFrSTNOVF9QRkctaVhUSGJoU2lqS21odE5LS05kR2dnX05pWUNXdzZtdHdpVjJEc2lfYjM2ZVctMEM2UjVRTzQwemtTUENVeWhpUWdkeEZKbTBSN3E3NVE?oc=5)
-
-2026-11-28 <span class="news-indication-tag">enfermedades oculares</span>
-
-<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
-
-Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9ZNkFpNHhNay01NHpsVzZqTk01NmZzbElRN29IYWtMRVhpZnh0UVpoR1BiNFNLcVJEMDJxeUJQN25qM3pCbzlEUmg5WmR2b0tQRVVYYnV2bnYyamZidV9jZkZSXzdvYmdDNG04QU1kVUhYZXVWZjRqZnFrSTNOVF9QRkctaVhUSGJoU2lqS21odE5LS05kR2dnX05pWUNXdzZtdHdpVjJEc2lfYjM2ZVctMEM2UjVRTzQwemtTUENVeWhpUWdkeEZKbTBSN3E3NVE?oc=5)
 
 ---
 

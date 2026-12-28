@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Etoricoxib con las �
 
 ## Noticias relacionadas (50)
 
+### [Un dolor de cabeza menos para Liga Gian Franco Allala rescindio los seis meses restantes de contrato](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampnUFdaNHpPWktRNlFOMllWck1kTWdKcklzLU50b0V4WDRrMC1fb0dqaXFnM0s5QmRwc25HM3EzeUU0Yjdud2kweTJlS1F3M1F0dmNpemxFY1R0c2hfZVBLdlRIaW9wREVTaTNFMmh1T25NR09MekVka3ZiY29UcVI5dWxZdHJFNU00Zm5rTDVDWmw5b015S0g5QkVyaHphWGdmc0MwZ00tcmtleTdDUl9TamxRUDlwTEo5aUNURHc4MUV5Z2xOM3BkdU5rMDlHTFV1QkFUSDd4RzJDdTZSZEJtcmk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [futbolecuador.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampnUFdaNHpPWktRNlFOMllWck1kTWdKcklzLU50b0V4WDRrMC1fb0dqaXFnM0s5QmRwc25HM3EzeUU0Yjdud2kweTJlS1F3M1F0dmNpemxFY1R0c2hfZVBLdlRIaW9wREVTaTNFMmh1T25NR09MekVka3ZiY29UcVI5dWxZdHJFNU00Zm5rTDVDWmw5b015S0g5QkVyaHphWGdmc0MwZ00tcmtleTdDUl9TamxRUDlwTEo5aUNURHc4MUV5Z2xOM3BkdU5rMDlHTFV1QkFUSDd4RzJDdTZSZEJtcmk?oc=5)
+
+---
+
+### [La cefalea en trueno requiere atención urgente](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “cefalea” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [www.consumer.es](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+---
+
 ### [Rosario, el dolor de cabeza electoral de Pullaro: sin candidato propio y pendiente de sus socios](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
@@ -520,26 +540,6 @@ Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxO
 <span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
 
 Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVVDZUxTS1NFZ2M0NkVVU1RSMFZqUW5VcC0xdDZYbkFMMXpWWmtaVGtFT3B4Z3FneVFCcVpkZTNXd0ROSFFvNlNGXzVwV254X1dzX2YwQk0wNEI4VHhlcDVQSnBfMWM0V05hSTdwc2NnNnJEQVE4bWJGMC1vRnFaeDI1LU5CSUlERHNKNG9FeFI5dFZTZ3BZQm52NEpmOVVqSV85SFhYV2puYWx5Uk4tTWRSQ1lkTVV2R3lvbGNXdjFtQdIBxwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ?oc=5)
-
----
-
-### [Migraña: una enfermedad silenciosa que afecta a más de 4,3 millones de personas en la Argentina - La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Nueva Provincia](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUFLcHctNmxJMkdobWJ1UFpKQjBQOVcxVkdCWklBa3lrcG5jbE10XzU1LUYzN2dpUDd3M1Zqa0dEVmQtb3NXdFNjTHRSNFN4OTg0NnUyR2EwcGxfZXFjUnMwdF9wenZINzl6aUFhVF91c2hsazQyaWFmRXFtSzhjS2VXVnZXWVJLNU9iX3RucEJwTlFIRHVKaUdIMFdDb0RGVWk1S0hMXzNsaUZyWS13ZFZQMm1ORE5QdU45UG11SXFPXzN1dWxYUTFOM1NHRDBHNzEyVzNZcnUxUQ?oc=5)
-
----
-
-### [OSDE deberá cubrir el 70% de un medicamento para una paciente con migraña refractaria](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [ElSello.Info](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGo5UGx5ZmRONVBIa2ZNM2NMZzVhWVRfTzR1ZEdldVg3dGhHbEJaemFUOTRLVXRDd1ZSVTNvVUZqTERGSDZfNFFkUmg1RHNfcVRBSC1aQ0RjWVdUcm9jcVlKYmk5THA1QUlpQ0RhZ2NnSzF4UFQ5aVNaSHE2SnlZOG9ZdnBwZTVpcGVuOTVvQURhdTdxTk93T1BHSUc2LUpHaW02RnU5dXRWLXZQaWtNVXBDXzVzc21o?oc=5)
 
 ---
 

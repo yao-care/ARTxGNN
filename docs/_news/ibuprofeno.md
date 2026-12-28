@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ibuprofeno. 7 indicaciones predichas."
 permalink: /news/ibuprofeno/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Ibuprofeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ibuprofeno?">
-<strong>Ibuprofeno</strong> tiene actualmente <strong>1 noticias</strong> y 7 indicaciones predichas.
+<strong>Ibuprofeno</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ibuprofeno con las �
 <p><a href="{{ '/drugs/ibuprofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [La pregunta clave en estos días de virus y resfriados: ¿ibuprofeno o paracetamol? - 20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Ibuprofeno</span>
+
+<span class="news-basis">Relación: “ibuprofeno” → la noticia menciona este medicamento</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
+
+---
 
 ### [Ibuprofeno y naproxeno: cuál tiene mayor efecto, cuánto dura y qué riesgos debes conocer - El Debate](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2pwWEVsdWJyaF9mT3ZaeU8wX3Nhek8xa2JlQTZVWWtHOEdBMmhXWTNkd1ZwcUZTRW5IdEtVd3lpeF9ESHZYd0lHNlVvVmRsQmJiV0VZZFFabXFveTJjMEZROWwyODVISTJSbUhzT18xbGdTSTRiaWZBUGJBMXl0bW90TUFnVHR4NG5ObWs4SmxmSmwtN3NETEVZR0M4UFBLWHg5aDlPZW52WXkwV1JCRzQtWWpKRDZrTWtqUDRHUVZoak5Odl9DSlhEVlM5RjV0RDBqQllyeHNseGgwNnVoUEpn0gHnAUFVX3lxTFA2YlpwQkhKMTJUdHIzYVdBdXBsaDZRTFN2ckNzOUtobS1HNFZvLW5tZk1kUkl6X2xHX0ZNczlZSFhBQlpDZjRBdnBXOU5ZbWcxczVxc1ZWek9TLVpWckk3alFSWDJXcmotdkhfcUtzZXZsQjU5aktyV0NMUTFkMEJiUlYyTkFsSk1aM1VJN09wam9pYjZxNXJvbUhIellfOWhoTUJRdmNIakM3WU1JR3Q4bFF3cmVHdG9sMFFVR3c4X2NZazFMZ2VQWm1wSEZQQ2xXNjZUOFhfc1BRcEVwODB3bEd5RjNhVQ?oc=5)
 

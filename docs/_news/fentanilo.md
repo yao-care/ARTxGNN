@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fentanilo. 2 indicaciones predichas."
 permalink: /news/fentanilo/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Fentanilo
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fentanilo?">
-<strong>Fentanilo</strong> tiene actualmente <strong>3 noticias</strong> y 2 indicaciones predichas.
+<strong>Fentanilo</strong> tiene actualmente <strong>4 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Fentanilo con las ú
 <p><a href="{{ '/drugs/fentanilo/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Fentanilo: ANMAT suspendió laboratorio presidido por exfuncionario de Mauricio Macri](https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXBpdEs3ZGFmOGRjY3k0RmlUSDNPOTh0WjN0aC1uX2lGSFIxUFdKalRZVGp6WnZ6WlpMZ2dBYlltNXduSlhoVi1tVklXbi1xQzRSUUgyZnA1Z0c5NFo2cGI2M2Y3MWwzZllHMUNkc1ZDQ19kTDdSWTBYVE9EODh1UGRJLVRmbkpBdTRoUDdCSEhwc1NscnVhb29zTnQtMEVIZzZYOFRKa2NoLV8zcmFoUWZzamxrenRwNUNoYXM1NA?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [REALPOLITIK](https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXBpdEs3ZGFmOGRjY3k0RmlUSDNPOTh0WjN0aC1uX2lGSFIxUFdKalRZVGp6WnZ6WlpMZ2dBYlltNXduSlhoVi1tVklXbi1xQzRSUUgyZnA1Z0c5NFo2cGI2M2Y3MWwzZllHMUNkc1ZDQ19kTDdSWTBYVE9EODh1UGRJLVRmbkpBdTRoUDdCSEhwc1NscnVhb29zTnQtMEVIZzZYOFRKa2NoLV8zcmFoUWZzamxrenRwNUNoYXM1NA?oc=5)
+
+---
 
 ### [Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
 

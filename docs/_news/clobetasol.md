@@ -305,6 +305,16 @@ Fuente: [El Tequeño](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWliQ
 
 ---
 
+### [¿Síntomas o enfermedades y cáncer esofagogástrico?](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmdSRmRtZXVOcU9VSlBodWF0bEFpVEpQWWhWWFFKT0szMjNvdGdWSWNSUUdxOERKWlFmNm50RGh4N2x0WmhqeUowZkNGWWtxMGlkR3ZuVG9iQXRMSDZiU0UwSUF1T3FHX3UwNDk5QTEyY0J0cXI2NVdSRGt3M2RvT2ZVUTRsRjVIRnl4RWFLZzZHRi1Hc3djckpNa2dxOVIx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmdSRmRtZXVOcU9VSlBodWF0bEFpVEpQWWhWWFFKT0szMjNvdGdWSWNSUUdxOERKWlFmNm50RGh4N2x0WmhqeUowZkNGWWtxMGlkR3ZuVG9iQXRMSDZiU0UwSUF1T3FHX3UwNDk5QTEyY0J0cXI2NVdSRGt3M2RvT2ZVUTRsRjVIRnl4RWFLZzZHRi1Hc3djckpNa2dxOVIx?oc=5)
+
+---
+
 ### [Conoce a Noah, un niño que lucha contra un tumor cerebral y cómo ayudarlo - Telemundo Miami (51)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlRyNmpuMVctZk9ramRPS1gyWDBLSVhXcDhrbS13bjA1MnVuYmpCaG5lS3BkdHlvZW5tNnlndDJlZ3dCZ0FvWFlXRktHVnFMYUtYczRwTkwxc2gwNEd3WWpFUnRubU41cUFReGtfX183dlJJVjBvcFQ3Q0NTN0FXX1FXQm5qSWJxQllPRWxaWDFiNVNLNEZxZDdHQ0ZVUE14MDAtWnJrRzVBNjhTZGQ2NWVQY1JaMzZ5bzlJYXFFaUpWUdIBygFBVV95cUxNWGpnQmw0WXJEUDR6Ni1uV1N0UDhoSTVYa1VhbXBCUllOWERfb3h3YjFKdVQ5eHUxUE1mcnQ0NjA3c0RRX09wMklPdm02Wkx2NG9aRVVWblRrSXdkUnJIdXI2eXNLU2lZTWl1MDZUUzRzQ3QyMEpxNGQ4Q0x2dE54NkhnY0xfN0hTdGh4WDdnczdCM0dSSDBVMlBTUzBPY0VraVZsQmo1M1FRN0EzZFk1aGplQXNjZ0QxWWlHZWFVdkNqVUJRS3ROWFJB?oc=5)
 
 2026-12-24 <span class="news-indication-tag">tumor</span>
@@ -522,16 +532,6 @@ Fuente: [Unión de Educadores de la Provincia de Córdoba](https://news.google.c
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPczZQekE4dTN3WHRCQ2lGRzZaemVvSklkNUhvM2VVUTN1aWc0aDJ1cGZkRG1qV0kzOUlUSGpIenYyS09EU0IxTkxiN3h6WHZUSkhNNy0teGN0NnJDQVNoY0JuYXdUQkFhU0toSzZhMktBX2FIbC1xY3hOQ0lvSERWU0tWT2t3LXJtcEh0ODNIZXFsTFNyRmZoZWx6b1FzUXljdW1tZFY4QmFQemNqSHoyNFluUHR5RnJRb3hUSTFSOXlDZ1huaDRkVk5NLW1lQdIB0wFBVV95cUxOX294azJsaFdUakJoeXlheDdCLXlHdmFTT1F1cFJyclpST2VNTHZuY2pQMXl3V1RhWHdEUjBTb2ZOUlYxQllaTHZTb2xNTWZlSE1qZnVfaUxRVWFEckJsblBkWWZJWkdwN2luUEdLRF9zMnRmV1BOT3ZuQUZlRUlWNVIxTWktUDRhSWwtc3F2Y05DdG5kb3lPeWFjUEktbncyM19GVld6b1NrU3Y2ajJyVWNSTnBKSzh1SXZMTVRkNENYOWR4ZS1MSXp4SlJWV3ltZWNF?oc=5)
-
----
-
-### [Sheynnis Palacios dona su cabello para una mujer con cáncer](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OSldyMlVPcXk2U0ZpOHR2a3ZXb3VvWUtEaDhYR1lhb1dHTGNFWWR2cjdXTmRydmk4bEVF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OSldyMlVPcXk2U0ZpOHR2a3ZXb3VvWUtEaDhYR1lhb1dHTGNFWWR2cjdXTmRydmk4bEVF?oc=5)
 
 ---
 

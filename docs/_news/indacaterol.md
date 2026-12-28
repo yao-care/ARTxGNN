@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 
 ## Noticias relacionadas (50)
 
+### [Un dolor de cabeza menos para Liga Gian Franco Allala rescindio los seis meses restantes de contrato](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampnUFdaNHpPWktRNlFOMllWck1kTWdKcklzLU50b0V4WDRrMC1fb0dqaXFnM0s5QmRwc25HM3EzeUU0Yjdud2kweTJlS1F3M1F0dmNpemxFY1R0c2hfZVBLdlRIaW9wREVTaTNFMmh1T25NR09MekVka3ZiY29UcVI5dWxZdHJFNU00Zm5rTDVDWmw5b015S0g5QkVyaHphWGdmc0MwZ00tcmtleTdDUl9TamxRUDlwTEo5aUNURHc4MUV5Z2xOM3BkdU5rMDlHTFV1QkFUSDd4RzJDdTZSZEJtcmk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [futbolecuador.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampnUFdaNHpPWktRNlFOMllWck1kTWdKcklzLU50b0V4WDRrMC1fb0dqaXFnM0s5QmRwc25HM3EzeUU0Yjdud2kweTJlS1F3M1F0dmNpemxFY1R0c2hfZVBLdlRIaW9wREVTaTNFMmh1T25NR09MekVka3ZiY29UcVI5dWxZdHJFNU00Zm5rTDVDWmw5b015S0g5QkVyaHphWGdmc0MwZ00tcmtleTdDUl9TamxRUDlwTEo5aUNURHc4MUV5Z2xOM3BkdU5rMDlHTFV1QkFUSDd4RzJDdTZSZEJtcmk?oc=5)
+
+---
+
+### [La cefalea en trueno requiere atención urgente](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “cefalea” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [www.consumer.es](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+---
+
 ### [Rosario, el dolor de cabeza electoral de Pullaro: sin candidato propio y pendiente de sus socios](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnhyRDNFZHhfUVMyM0tvSnFTYWF5WmRreEpMekVuZExvTlY2Z0tEaTVLWjRyNXRsYWdhN25rczYwTDBsTWpRcjBEQnVkdGdTcEdpT3lTT0pLd3RzRXM5a2J5S1RubkcwUjY2UGZraWd0Sm5rdndNVl9fNUdycUlzNjhfaDZNdkItTndyM0lrV1lVYnhQRkg3UGpQLVNkUVpDMzM0dG84c1ZnZGk3VXhEOV9XazFDY3hOV2pIaE80X3pVejQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">dolor de cabeza</span>
@@ -521,26 +541,6 @@ Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Xornal21](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnkxWkFRendLdVB1TGZqcGVBclE5clZ1TkVEaGxIV2dPWHpaY3JXYjNUb1pDQmdBMUxRV3l1S2hnRnFESDJJV2VYc1p5QUF0Y0pjVkhOWTJxVkN1VGhYMDF4QU5jaHItandmc2wtZ2h2T2tIeGJRWkJsTXBUR01YeERncGJLNDhUMGRVbXJBQUtka3RJeEE?oc=5)
-
----
-
-### [Ley Matías Colaprete: impulsan capacitaciones y un nuevo proyecto para concientizar sobre la anafilaxia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPSTBIUnZoZlMwdXZ5SzVhV0VMRmVWbVJCOUs0WUZjeHV3T1I3dlQ0eEFHdGcyS3huRXBQUFFYUEIxa19NOENfVEdFd1prYW1Nb0lUNW5DaWl0VGpZMjFFWkxNbFNuRWJNTjVISXJ0UFYzYWxrRmFkSWVoNzF2Q1l2c2dvZTd5UFdqX0xNN1hiRTJJdlFFdzFtOFBfZG1PQUcwQ1pZcU5EVG0zTkZnaFN4V0dPTl9xRlRIa1p6NVJiZEw0YjMxNVhzdzktenR5aHFwTtIBzgFBVV95cUxPS2ZSRE82MktLVEJ4NkFSdVR6SzVIRG1PbU45OFJNWGNqc1Z5bG5YQ0swM2RCMFdOZ2p4bDZfWDkwYmNoMmQ2WTY2TEtlRWJ6WlpjWk04X3pBZkt1NnZud0swc1JRNlF6QVRseDhRX3ZHS1NXT1JXVGF6dV9pZ3FTWkY2elpLVEpKaEZqZ1htVm0wRDRidEt0cFZsbWhlWU51aHNIa1FRdWdxMnZDUjBvUWROVjlfd0llUjEwdUMyaU04ZFc3WC1OMm5VNV9RZw?oc=5)
-
----
-
-### [Ley Matias Colaprete: concientización y prevención ante la anafilaxia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
 
 ---
 
