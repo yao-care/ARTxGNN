@@ -99,11 +99,11 @@ Se registran al menos 20 autorizaciones vigentes de losartán como monofármaco;
 
 | Número de Autorización | Nombre del Producto | Presentación | Laboratorio | Estado |
 |------|------|------|------|------|
-| 51036 | FENSARTAN | 50 mg comp.x 60 | Elea | Vigente |
-| 48966 | TACARDIA | 100 mg comp.x 28 | Richmond | Vigente |
-| 51679 | LOSARTAN PFIZER | 100 mg comp.rec.x 30 | Pfizer | Vigente |
-| 31012 | TEMISARTAN | 50 mg comp.x 30 | Temis-Lostaló | Vigente |
-| 49974 | LOSACOR | 50 mg comp.rec.x 60 | Roemmers | Vigente |
+| 15987 | LOSACOR | 50 mg comp.rec.x 30 | Roemmers | Vigente |
+| 16399 | NITEN | comp.x 15 | Teva Argentina | Vigente |
+| 16400 | NITEN | comp.x 30 | Teva Argentina | Vigente |
+| 17001 | PAXON | 50 mg comp.rec.x 28 | Gador | Vigente |
+| 20535 | TACARDIA | 50 mg comp.x 30 | Richmond | Vigente |
 
 La tabla muestra 5 de los 20 productos recopilados de este medicamento en los datos (listado de medicamentos para entidades de PAMI); los datos solo incluyen una parte de los productos y la lista puede estar incompleta; el estado del registro en ANMAT no está incluido en estos datos.
 

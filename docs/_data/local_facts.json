@@ -21,13 +21,13 @@
   "items_current": 1538
  },
  "reviews": {
-  "records": 1041,
+  "records": 1042,
   "pages": 367,
   "public_pages_with_records": 359,
   "by_action": {
    "correct": 238,
    "mechanism": 271,
-   "section": 532
+   "section": 533
   }
  },
  "fhir": {
@@ -196,148 +196,148 @@
  },
  "recent_reviews": [
   {
+   "t": "Losartán",
+   "u": "/drugs/losartán/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 2 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
    "t": "Zolpidem",
    "u": "/drugs/zolpidem/",
-   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 16 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Zolmitriptán",
+   "u": "/drugs/zolmitriptán/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Ziprasidona",
    "u": "/drugs/ziprasidona/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Yohimbina",
+   "u": "/drugs/yohimbina/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Warfarin",
    "u": "/drugs/warfarin/",
-   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Vincamina",
+   "u": "/drugs/vincamina/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Vilanterol",
    "u": "/drugs/vilanterol/",
-   "s": "Ensayos registrados en Argentina: 11 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 5 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Varenicline",
    "u": "/drugs/varenicline/",
-   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 3 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Vancomicina",
    "u": "/drugs/vancomicina/",
-   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 2 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Valsartán",
    "u": "/drugs/valsartán/",
-   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Tropicamida",
    "u": "/drugs/tropicamida/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 3 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Trimetoprima",
    "u": "/drugs/trimetoprima/",
-   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 17 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Trimebutina",
    "u": "/drugs/trimebutina/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 16 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Trifluoperazina",
+   "u": "/drugs/trifluoperazina/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 1 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Triamcinolone",
    "u": "/drugs/triamcinolone/",
-   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 5 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Tretinoína",
+   "u": "/drugs/tretinoína/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 8 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Trazodone",
+   "u": "/drugs/trazodone/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 4 producto(s) vigente(s))",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 8 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Tramadol",
    "u": "/drugs/tramadol/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s))",
+   "d": "2026-12-28"
   },
   {
    "t": "Topiramato",
    "u": "/drugs/topiramato/",
-   "s": "Ensayos registrados en Argentina: 3 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Tobramicina",
-   "u": "/drugs/tobramicina/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Tiotropio",
-   "u": "/drugs/tiotropio/",
-   "s": "Ensayos registrados en Argentina: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "Ensayos registrados en Argentina: 10 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Telmisartán",
-   "u": "/drugs/telmisartán/",
-   "s": "Ensayos registrados en Argentina: 7 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Tamsulosina",
-   "u": "/drugs/tamsulosina/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Tadalafil",
-   "u": "/drugs/tadalafil/",
-   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Sulfasalazina",
-   "u": "/drugs/sulfasalazina/",
-   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Sulfametoxazol",
-   "u": "/drugs/sulfametoxazol/",
-   "s": "Ensayos registrados en Argentina: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Simvastatin",
-   "u": "/drugs/simvastatin/",
-   "s": "Ensayos registrados en Argentina: 4 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Sertralina",
-   "u": "/drugs/sertralina/",
-   "s": "Ensayos registrados en Argentina: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
-   "d": "2026-12-25"
+   "s": "Resumen de hechos del listado de PAMI en Argentina (recuento sobre 20 producto(s) vigente(s))",
+   "d": "2026-12-28"
   }
  ],
  "recent_licence_reviews": [
