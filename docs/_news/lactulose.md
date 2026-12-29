@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lactulose. 8 indicaciones predichas."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lactulose?">
-<strong>Lactulose</strong> tiene actualmente <strong>7 noticias</strong> y 8 indicaciones predichas.
+<strong>Lactulose</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Esta página combina las indicaciones predichas por IA para Lactulose con las ú
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (8)</strong>:<ul>
 <li>Nefropatía aguda por uratos (acute urate nephropathy)</li>
-<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 piedras en el riñón</span></li>
+<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 cálculos renales</span></li>
 <li>obstructive jaundice</li>
 <li>bile duct disease</li>
 <li>biliary tract disease</li>
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Lactulose con las ú
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Modelo de aprendizaje automático clasifica subtipos de cáncer de vías biliares con solo 20 mediciones de ARN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG10TXpiOEdWRXNRNEN6cUhrbEZDd2J2dmZ4dHRpMjNhTzFOOE9rMTlqSUpqSUM5OC1uWUdEbUxILVAwMVlIMGNLQmdJckZ6U1dKRzg5WGZ0ZWlpME1aVmF0OFh3MlpqY0pjenFjVmx6YlhkUnJOTFNSdlNTX2dXOUJoOXNPaU9wSXBaM2lFNGZwMVE0eTdCX0ZYQjJFNVBUQ2pDQVhFMUtRT3JkUFpNNnJNMUNwcE5QNjlmaWsxNUN4SHNRZzJwVF9CZFlfbF85SzNUbmRIYTVPMVU?oc=5)
 
@@ -99,16 +99,6 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMz
 <span class="news-basis">Relación: “cáncer de vías biliares” → indicación predicha «bile duct neoplasm» (L5)</span>
 
 Fuente: [Consenso Salud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTFqbnZqbUVENzRqTmpJbVZzWUlobWdSU0RwcGt6dU9VZk9YcE5na2txanplNTRDTkdzX25DcmlIRzQ5QU1CYjByTEx5cnhDdWFzS1B1UWJlUVRYcGJhcjZjdGFkRHE2WW94WHpxVjJGQ3RiMnZVMjlUWmd5YjIteUdqTHlxZXR4WmNxRVFxLWRUZEhhZUc5dmZLQ1p1eXZLN0VONi13RjE5UUNUbE5na0EtdEtZZkdPZlpMclZvTjRLVV90eWJDSjBFOGJOek92YlB3dg?oc=5)
-
----
-
-### [Osakidetza pagará 30.000 euros a un paciente por confundir una pancreatitis con piedras en el riñón - El Correo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFViTEptaEc5SWFSUmhQNWVzcW81aGFzRm15QmlVanRheTVpVU92N211c25pVjFRbi1IbWVibnRoakduRF8tYk1OalRaQmhDOWctVXp6S3dnTXIzeU1OMlNONVA2YWlRRWhQM3VCbzJEcHRCdHVDYlQ4LW9GZkZXOHNXMzFIRHc1VGZXRS1oa1pXWWhyeV9faWFCdnRpYk9wYWUyMUMzYXB3ZmIwYTNFSG0ySzQ3c3hGRXAtd2p30gHDAUFVX3lxTE96QXZURjQzVEstZVFjSHJac2NNS1YyeWVfRXJPSjV3bXhDRk5NeTRCbG1RanpkcC1UTlV2dXZfNHd1ZWYzSlAzakFaMnM4V2JUTnZWZjFCZk5USGFMcVpyRnNmYmY1VWg2a1JSZmpDT1VlWFMydTlfek5DdlVmSktMWVlSX3FMWlFYcjJ5eXNhYmRDMDdRTzhZQkxXUXBnbHp0bWZEZ1dzYUdDVVQ2YUh0WTQ0Z1B6SWVtYWhsRzVIYWpWdw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">piedras en el riñón</span>
-
-<span class="news-basis">Relación: “piedras en el riñón” → indicación predicha «nephrolithiasis» (L5)</span>
-
-Fuente: [El Correo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFViTEptaEc5SWFSUmhQNWVzcW81aGFzRm15QmlVanRheTVpVU92N211c25pVjFRbi1IbWVibnRoakduRF8tYk1OalRaQmhDOWctVXp6S3dnTXIzeU1OMlNONVA2YWlRRWhQM3VCbzJEcHRCdHVDYlQ4LW9GZkZXOHNXMzFIRHc1VGZXRS1oa1pXWWhyeV9faWFCdnRpYk9wYWUyMUMzYXB3ZmIwYTNFSG0ySzQ3c3hGRXAtd2p30gHDAUFVX3lxTE96QXZURjQzVEstZVFjSHJac2NNS1YyeWVfRXJPSjV3bXhDRk5NeTRCbG1RanpkcC1UTlV2dXZfNHd1ZWYzSlAzakFaMnM4V2JUTnZWZjFCZk5USGFMcVpyRnNmYmY1VWg2a1JSZmpDT1VlWFMydTlfek5DdlVmSktMWVlSX3FMWlFYcjJ5eXNhYmRDMDdRTzhZQkxXUXBnbHp0bWZEZ1dzYUdDVVQ2YUh0WTQ0Z1B6SWVtYWhsRzVIYWpWdw?oc=5)
 
 ---
 

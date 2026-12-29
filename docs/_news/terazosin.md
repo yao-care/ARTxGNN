@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Terazosin. 10 indicaciones predichas."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Terazosin
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Podría el microbioma ofrecer pistas sobre la alopecia?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
+
+---
 
 ### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [El nuevo rojense](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQ
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [www.diarioadn.co](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0Q2UjVzUTJTWGZpZEpsWWEzSTJtdzVINmNGSzdsYl9ic0hUM0NpVWxQYmtzeVBNTll6a0ZrY3V2c0JIMHRzWDdYNG5hQ1U4WE5HQ3hTdnNsZ3BKcWNUc0RjZWw2Z0g4ZG5OdVI2Nzd3WUN0aXJlTWNsSzNzMkVJTXl1ZW5qNGFSanJmNEdoeHJaVU8tMWVRNmtMUm1nSEZFM0cxbGM4M2NmQjZ5bnUzQ3NJVVJmUVVpdkkySWdyc0J2VHp0U2h5Tkt1YUtVVWkzemFB?oc=5)
-
----
-
-### [Lee Yoon-seok se quita el peluquín y muestra su calvicie: "Empezó a los 30"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SQXYtanhVSnZrUUk0aFhnbzF3R0tOcjFEaHFZNVBSWVU5cENQeG5KWDBFZHNLdjA3aDh1XzBzbXgxZXRpSlB5UWVPbWgyaUtaQnpOemtSWFFjY0ZxdmRaZnBR?oc=5)
 
 ---
 

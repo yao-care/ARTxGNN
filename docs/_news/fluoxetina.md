@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluoxetina. 8 indicaciones predichas."
 permalink: /news/fluoxetina/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Fluoxetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluoxetina?">
-<strong>Fluoxetina</strong> tiene actualmente <strong>24 noticias</strong> y 8 indicaciones predichas.
+<strong>Fluoxetina</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Fluoxetina con las �
 <p><a href="{{ '/drugs/fluoxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (23)
 
 ### [Analía Franchín recordó la operación que atravesó y reveló su fobia a la anestesia: “Me daba terror no volver”](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1RFZXYyVHRZOU1ObzBrV3MyY1JUNnJ2bC1UQjZyV1NHZVM1SW5UcnQ3UE1kMXlFUDk3R09rd20yOVlTY3F6LUtfdzg1TVI0Ymg3YU1lcFdTRlhIdmc1SS11QkJTeG9aYVktY08yaV9MdUo5OXd4NzRLRkNpU0tjeksxNXhFMlZCRURpdlJMSkZKMnZ1ZGVyT2ZqQzRCWWsyNEhfOW1JSGpCZ1NjUkxYWk43UmlSQzhMMGliWWE5M3V4WF9HSjR6RVBDWjk1UThpS3RmRjVIcmRYc05iSFd4SElFTWZPcDDSAYICQVVfeXFMTmE2MUp1LTdXa3FrYzVrR0w4MEZWUDNFV3YtbVpxLU1WdE5IOUZ6X1FSSjQwN1lvZVJkaTRmXzlJQ1o5dV9PMFY1NTUwTFJybFZ2aDViMURKTGcwLUFzNFVRNGNYOFUzYk1RVVg1Z2lZZVVRbUtwSDJBLURpXy1xMG1zdnVrX21BMkZZcFJMME1Ud1FvSUw5MVd5M0xSa2lhR2ZYRFhObHM1TjRrUGFQSzhUdXNvSkdpYVdraEhLdTNGZ25TY2Y0NFRJdkp2TnVuSDZYbVkxb1dwdFZZUU9Fc0tPUG94ekx0V3BwaHBGN0o1SjY1SFlPQ1BqQjhjN3dnRkVB?oc=5)
 
@@ -269,16 +269,6 @@ Fuente: [El Líbero](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zUXBmRj
 <span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
 
 Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVy1XN25HOGY0OE1ldy1INXVNTDl2VGRZTXpFamtQYTFIUXd3cDhlLUdhRy10ZzZEUjdWcGJ2SWkyYlR5djZYaFY0OEtqeGNZcnRnNkxHbVNuUW1UUGNuUXRoSERWWU95aW9wb3lGY2hsNllGUmN1YVlEX1BHbUFaVnh5ODZxRFBrNUVZTzY2REZXeWR5aXhLWEMzQTF4VVAxY01HbGRnNFRaRUFuWFI2UkpYdW9jYXdTbHNqeEFSSjkzclBxMW9mdU91UHZRbko1VDRjZmNmLTc3UXlvMExmM0tHclE?oc=5)
-
----
-
-### [Gustavo Petro respaldó a Nelfy Melo, que se defendió de las acusaciones de Angie Rodríguez por supuesta ilegalidad en sus títulos académicos: "Fobia social”](https://news.google.com/rss/articles/CBMiowJBVV95cUxNZkhrSld1ejZ5bGtPZEJVZmxaYkl6UVpQQUVwejdJeHBuQnB4bHVSclI1dWxqbC1tZk1ucGZZdHRYZ3hLa1ZidUxzUXF4aDdxX2hxdXkwWEVHb3hvSWdvbWc3dGhTR0JFcXF5UkJTd1FzZXRNYm5EcnRDVVdLQUZRbFBCZzliTnlQM1pyYUw3LWtlaWpDcmlBZHZPWkhhZnp4YVJzLVE0VGxlbGZOOTgwVjVlUWdBVXZtWWZqeEswUkozZWZNWlRacTBqY3l3MWZmd2l6S0V4SmxVZFVuYUxkVWxlblNJU3ppRUVkSDc1MWZGd1lDdFJXVHN2SnQ5Wll5eko3aUlrMVhmWjNIODZZcUdMcVg4ZDBzcXlNUGkzY2Y5M1HSAb4CQVVfeXFMT0I4ekhtOUY1REZTMVdodzl1X0Z5WW55YUhpZ1E5ZGlqVDFjS00xaWRQVzdqd3owVGtGNllCYU5LYkVJcDFienNmSnFSTGh5aVc0dkozM2xCUUFHMFhKSk05UjdLOEhQN2dhSy1NQjUwVmhNa25FTzRKcnBDVmFDal8yVWZnRnM2NkNjNmNGak5lYXc0Z2JpQVVhbHlDa25hTGlqNDQyeGIxdml2eGZldkkwT1ZxUDhyN240RldITFQ4UUMwSUIySTVGaG9wSnR1MmI0ai1zRENHbmxQU1h0SE1rME1jTlR2X3RlOG5jUzJ4cDZuRXdGS0hGTHdORXhuR2Y2V2dPVmpZZWk3TWZBNGFsNXpJSTlqdDdwVlRucUNmS3ZGSGdDOTlzeHlYQ2h0bTRrRzJoOHg3ZGdmVGd3?oc=5)
-
-2026-11-28 <span class="news-indication-tag">fobia</span>
-
-<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMiowJBVV95cUxNZkhrSld1ejZ5bGtPZEJVZmxaYkl6UVpQQUVwejdJeHBuQnB4bHVSclI1dWxqbC1tZk1ucGZZdHRYZ3hLa1ZidUxzUXF4aDdxX2hxdXkwWEVHb3hvSWdvbWc3dGhTR0JFcXF5UkJTd1FzZXRNYm5EcnRDVVdLQUZRbFBCZzliTnlQM1pyYUw3LWtlaWpDcmlBZHZPWkhhZnp4YVJzLVE0VGxlbGZOOTgwVjVlUWdBVXZtWWZqeEswUkozZWZNWlRacTBqY3l3MWZmd2l6S0V4SmxVZFVuYUxkVWxlblNJU3ppRUVkSDc1MWZGd1lDdFJXVHN2SnQ5Wll5eko3aUlrMVhmWjNIODZZcUdMcVg4ZDBzcXlNUGkzY2Y5M1HSAb4CQVVfeXFMT0I4ekhtOUY1REZTMVdodzl1X0Z5WW55YUhpZ1E5ZGlqVDFjS00xaWRQVzdqd3owVGtGNllCYU5LYkVJcDFienNmSnFSTGh5aVc0dkozM2xCUUFHMFhKSk05UjdLOEhQN2dhSy1NQjUwVmhNa25FTzRKcnBDVmFDal8yVWZnRnM2NkNjNmNGak5lYXc0Z2JpQVVhbHlDa25hTGlqNDQyeGIxdml2eGZldkkwT1ZxUDhyN240RldITFQ4UUMwSUIySTVGaG9wSnR1MmI0ai1zRENHbmxQU1h0SE1rME1jTlR2X3RlOG5jUzJ4cDZuRXdGS0hGTHdORXhuR2Y2V2dPVmpZZWk3TWZBNGFsNXpJSTlqdDdwVlRucUNmS3ZGSGdDOTlzeHlYQ2h0bTRrRzJoOHg3ZGdmVGd3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cálculos renales (nephrolithiasis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cálculos renales (nephrolithiasis). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cálculos renales (nephrolithiasis). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre cálculos renales (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cálculos renales (nephrolithiasis)?">
-<strong>cálculos renales (nephrolithiasis)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>cálculos renales (nephrolithiasis)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «cálculos renales» y
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (3)
 
 ### [¿Por qué los adultos mayores y las personas con diabetes deben tomar precauciones especiales contra los cálculos renales en climas fríos?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkVVMExRb2ZaM25qUUJ2Z0NQRGpjc1I0MXh0TlRqanozRXlsZkpNMS1pNUN0XzRkQjFyNW13dTJVb0RuU09ZMjRHOVdkYllJQlg0UGtiT21FZElmcmJGdTBOTWpnbkl4Wm43TGRCNS1mWDZQMER4YW9yRl9DV3J5SnFFY1Q1YnRxMGlYa0lBNnNjVXhBdnNXcWhYcFMwcWtZSFhwQXRBRlM?oc=5)
 
@@ -53,14 +53,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGUzc3BRc
 2026-12-18
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEYtQlMzNmppX1VKbGdrTlpuM0FvRzdvZm51dk1qNVRpTGhnYjFBeGt2bnI4Rkd1YUxZaG94WFF3MXRwZ2lubTNrZkpPZHVIRlJtZDR4dXUzUkpKSkdoMUk0N0VSaWo0Z2NSQUF0c2hHNkw1WkVQZk56STk4SzlSTW1jZEk0SEp2eWJfMTFocThTVUF6dzdHRV9SeV9tcGJDRHM3SXVObXpwT2psWXA2eg?oc=5)
-
----
-
-### [Osakidetza pagará 30.000 euros a un paciente por confundir una pancreatitis con piedras en el riñón - El Correo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFViTEptaEc5SWFSUmhQNWVzcW81aGFzRm15QmlVanRheTVpVU92N211c25pVjFRbi1IbWVibnRoakduRF8tYk1OalRaQmhDOWctVXp6S3dnTXIzeU1OMlNONVA2YWlRRWhQM3VCbzJEcHRCdHVDYlQ4LW9GZkZXOHNXMzFIRHc1VGZXRS1oa1pXWWhyeV9faWFCdnRpYk9wYWUyMUMzYXB3ZmIwYTNFSG0ySzQ3c3hGRXAtd2p30gHDAUFVX3lxTE96QXZURjQzVEstZVFjSHJac2NNS1YyeWVfRXJPSjV3bXhDRk5NeTRCbG1RanpkcC1UTlV2dXZfNHd1ZWYzSlAzakFaMnM4V2JUTnZWZjFCZk5USGFMcVpyRnNmYmY1VWg2a1JSZmpDT1VlWFMydTlfek5DdlVmSktMWVlSX3FMWlFYcjJ5eXNhYmRDMDdRTzhZQkxXUXBnbHp0bWZEZ1dzYUdDVVQ2YUh0WTQ0Z1B6SWVtYWhsRzVIYWpWdw?oc=5)
-
-2026-11-28
-
-Fuente: [El Correo](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFViTEptaEc5SWFSUmhQNWVzcW81aGFzRm15QmlVanRheTVpVU92N211c25pVjFRbi1IbWVibnRoakduRF8tYk1OalRaQmhDOWctVXp6S3dnTXIzeU1OMlNONVA2YWlRRWhQM3VCbzJEcHRCdHVDYlQ4LW9GZkZXOHNXMzFIRHc1VGZXRS1oa1pXWWhyeV9faWFCdnRpYk9wYWUyMUMzYXB3ZmIwYTNFSG0ySzQ3c3hGRXAtd2p30gHDAUFVX3lxTE96QXZURjQzVEstZVFjSHJac2NNS1YyeWVfRXJPSjV3bXhDRk5NeTRCbG1RanpkcC1UTlV2dXZfNHd1ZWYzSlAzakFaMnM4V2JUTnZWZjFCZk5USGFMcVpyRnNmYmY1VWg2a1JSZmpDT1VlWFMydTlfek5DdlVmSktMWVlSX3FMWlFYcjJ5eXNhYmRDMDdRTzhZQkxXUXBnbHp0bWZEZ1dzYUdDVVQ2YUh0WTQ0Z1B6SWVtYWhsRzVIYWpWdw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)?">
-<strong>miocardiopatía hipertrófica (hypertrophic cardiomyopathy)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>miocardiopatía hipertrófica (hypertrophic cardiomyopathy)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía hiper
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica” - El Globalfarma](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5)
 
@@ -69,14 +69,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV1
 2026-12-12
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
-
----
-
-### [Tratamiento de la miocardiopatía hipertrófica paso a paso: cuántos pacientes mejoran con cada opción](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmNOYjJDUDJVTDFoSGR4bllOOXlueDFOSm1aTW5CQlA5VjhMZVdKUnZBMGpZams1LWFPMFQtMTdlSjBYT0FpdWlFUzZZNnJORkxiWFhMNy0xLUQ3dDlPdGtFV29pY3lDVE9KUWg0QlhJQkd0WW9TNXUtRjZ1RUJlN1o4bldwVzBYY09DZnR5TkpIZXNDTndMbnZ0eXg2T21FcFBvaWlNV0t5bHIybzFXUGhn?oc=5)
-
-2026-11-28
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmNOYjJDUDJVTDFoSGR4bllOOXlueDFOSm1aTW5CQlA5VjhMZVdKUnZBMGpZams1LWFPMFQtMTdlSjBYT0FpdWlFUzZZNnJORkxiWFhMNy0xLUQ3dDlPdGtFV29pY3lDVE9KUWg0QlhJQkd0WW9TNXUtRjZ1RUJlN1o4bldwVzBYY09DZnR5TkpIZXNDTndMbnZ0eXg2T21FcFBvaWlNV0t5bHIybzFXUGhn?oc=5)
 
 ---
 

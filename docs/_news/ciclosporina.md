@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ciclosporina. 7 indicaciones predichas."
 permalink: /news/ciclosporina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Ciclosporina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ciclosporina?">
-<strong>Ciclosporina</strong> tiene actualmente <strong>27 noticias</strong> y 7 indicaciones predichas.
+<strong>Ciclosporina</strong> tiene actualmente <strong>28 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ciclosporina con las
 <p><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Profesora de inicial lucha por su vida tras sufrir aneurisma cerebral: familia denuncia falta de equipos y materiales para operarla](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDRBT3FzLWNfd1VpQTdNUlo5UU9NaDNBT2hSUl9lSmZfRmVIdXlvS095OW1QRk5pcVNBbUhfV1hJcnZkT2twRVR1WDVsTzBhTmVfeUltV210Z28yaUtsYnJOc2ZtVkFuSnNMRG1rWmxaWXllc2h1bGdpSzVoMUpuZm45UDlhVE1MazctU0lESmpHQ0w2aHpabmVzVU5hS2x2UllyMzlfZkV3RFlJVlFkeElvVC1nYjFQcHRGNUtfR1BFTnc0YUlzcUxuQl91Z3l4NlhqUVdzVHhHb2xfUnpuSHRQQVJVS3VaTkZVQ0lwNk1uaWJjdUZWal9PT080S0HSAZMCQVVfeXFMTnMzLWt2XzcxcGNIN24tX3U3RlRZRFhydkZBUkNpZG1uSlh3bVB6azFwSHFJbmQ0ZnZYdlJVRmNIcWIzQmVteC1RVW5EXzVuaU5NQjhyS2U5RUxRajdWbV9YY3QzZ0pBc0hGNEtISUw4ajJNaDU0VkJ0TGs3RkYwdEVHOTJGdElPLVFzcndaelBzZ1VvYzZYemdnc3ZoOWFpUWk1a3l2RzNXV0JmQnVWLWdISUd3a0wzdUYyR0NjRmFwaUxvMW9BQWtFYktUcDBFVGd2VW5CbjkwaW5SQlU0NlU5bDVkVjR3bkJxc1VjdllZTk52clh1V1Q3Q25MdU9WaUV2R0QzYnM0aVlqTmlGYTlGUzg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Trome.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDRBT3FzLWNfd1VpQTdNUlo5UU9NaDNBT2hSUl9lSmZfRmVIdXlvS095OW1QRk5pcVNBbUhfV1hJcnZkT2twRVR1WDVsTzBhTmVfeUltV210Z28yaUtsYnJOc2ZtVkFuSnNMRG1rWmxaWXllc2h1bGdpSzVoMUpuZm45UDlhVE1MazctU0lESmpHQ0w2aHpabmVzVU5hS2x2UllyMzlfZkV3RFlJVlFkeElvVC1nYjFQcHRGNUtfR1BFTnc0YUlzcUxuQl91Z3l4NlhqUVdzVHhHb2xfUnpuSHRQQVJVS3VaTkZVQ0lwNk1uaWJjdUZWal9PT080S0HSAZMCQVVfeXFMTnMzLWt2XzcxcGNIN24tX3U3RlRZRFhydkZBUkNpZG1uSlh3bVB6azFwSHFJbmQ0ZnZYdlJVRmNIcWIzQmVteC1RVW5EXzVuaU5NQjhyS2U5RUxRajdWbV9YY3QzZ0pBc0hGNEtISUw4ajJNaDU0VkJ0TGs3RkYwdEVHOTJGdElPLVFzcndaelBzZ1VvYzZYemdnc3ZoOWFpUWk1a3l2RzNXV0JmQnVWLWdISUd3a0wzdUYyR0NjRmFwaUxvMW9BQWtFYktUcDBFVGd2VW5CbjkwaW5SQlU0NlU5bDVkVjR3bkJxc1VjdllZTk52clh1V1Q3Q25MdU9WaUV2R0QzYnM0aVlqTmlGYTlGUzg?oc=5)
+
+---
 
 ### [El tabaco y la postmenopausia elevan el riesgo de sufrir un aneurisma cerebral - El Norte de Castilla](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5)
 

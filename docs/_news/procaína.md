@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaína. 10 indicaciones predichas."
 permalink: /news/procaína/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Procaína
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procaína con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un estudio identifica nuevos biomarcadores para diagnosticar y evaluar la gravedad de la anafilaxia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
+
+---
 
 ### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Infocielo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3J
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Xornal21](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnkxWkFRendLdVB1TGZqcGVBclE5clZ1TkVEaGxIV2dPWHpaY3JXYjNUb1pDQmdBMUxRV3l1S2hnRnFESDJJV2VYc1p5QUF0Y0pjVkhOWTJxVkN1VGhYMDF4QU5jaHItandmc2wtZ2h2T2tIeGJRWkJsTXBUR01YeERncGJLNDhUMGRVbXJBQUtka3RJeEE?oc=5)
-
----
-
-### [González de Echávarri, neurólogo: "La fibromialgia no es algo que la gente se invente; hay una alteración" - El Confidencial](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEptcERZSzJUdmNHaVUyQVU4cjBHa2VqRjRNRko5Vm9XVjBERHR5c3lnWXBsUjUzTG4wV2s4d1FhUWk3UzNVcjhlczRJd3dCeE1nV1Y0NVJGWGhCSV9fbFU3QWNhSXA4NUxHemE2SlhaazFpdW5mVjBnaVhGRWNxVUlvSXdQRjdLYmJFMVJTT3lvbXA1UkMwZEdWVXc0RzFEWlM5VUJPeGdGaDFiR3ViVHR1Y0lVSmk0R2h3YThzdTM4LUdD?oc=5)
-
-2026-12-06 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEptcERZSzJUdmNHaVUyQVU4cjBHa2VqRjRNRko5Vm9XVjBERHR5c3lnWXBsUjUzTG4wV2s4d1FhUWk3UzNVcjhlczRJd3dCeE1nV1Y0NVJGWGhCSV9fbFU3QWNhSXA4NUxHemE2SlhaazFpdW5mVjBnaVhGRWNxVUlvSXdQRjdLYmJFMVJTT3lvbXA1UkMwZEdWVXc0RzFEWlM5VUJPeGdGaDFiR3ViVHR1Y0lVSmk0R2h3YThzdTM4LUdD?oc=5)
 
 ---
 

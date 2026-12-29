@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>21 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>22 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
+
+### [Una mujer compra crema para el acné en la peluquería y le sale acné en la cara.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXRnRnk5QzZ5NE8tTk9yOXYtNEpKNlVRNlRsMlB1bzBuWEE4endOTlFhakt2UkRycnlCTG96cGExbUlaS2hldUg3Y0p5b3NuVVpoOUJZejR3ZVMzR0Y2R0VucVdDbzluOUYwZ0JFU1FvVGlFMXpJVUhCUHUtVXNZMTRuNUQ2X3M?oc=5)
+
+2026-12-28 <span class="news-indication-tag">acné</span>
+
+<span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXRnRnk5QzZ5NE8tTk9yOXYtNEpKNlVRNlRsMlB1bzBuWEE4endOTlFhakt2UkRycnlCTG96cGExbUlaS2hldUg3Y0p5b3NuVVpoOUJZejR3ZVMzR0Y2R0VucVdDbzluOUYwZ0JFU1FvVGlFMXpJVUhCUHUtVXNZMTRuNUQ2X3M?oc=5)
+
+---
 
 ### [Excesos de Navidad pueden reflejarse en el rostro con hinchazón, acné y sequedad - RCC Media](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTllGVFlLTkJibC03QWVNUzhPMWJTaFBfbGFyeTh2QVZSMXZOTmp6Z0VMRlAwT1Nrd1FjRzRma09SejVfWUlKWkxyUGdEUXgzX2NTM2NaZFJJYVJmVTFReHhDanZGX0tmTDhQVWJyUmxndTY0QkpuQ2R4ejMzaUt3d3NQN1pvcEpVOWk1WjBLTnRxVlNJ0gGcAUFVX3lxTE1tNnBXWHpvNktkdXRQekVNTW1CbVVWX3lENkxISVBmTnNPMGJVQldoOGx5NGtzdGdTemJIemVCMXgxYXUzZnh5RmQyWElpTmV0M1Q1S0lrUGZ6QlZhSzRWajdWTjVZdzBQb1BRYk42cExTWnBlbWlXMzdPOU92WkNfZk1UNWZIUjRTb0poZE5RZU51TVBNOGNpZ0dteQ?oc=5)
 
@@ -59,13 +69,13 @@ Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJ
 
 ---
 
-### [Almirall vende Azelex, una crema para el acné, por 30 millones de dólares - MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5)
+### [Almirall vende Azelex, una crema para el acné, por 30 millones de dólares](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">acné</span>
 
 <span class="news-basis">Relación: “acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
 
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5) · [Bolsamania](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5) · [Bolsamania](https://news.google.com/rss/articles/CBMiugFBVV95cUxPblJRWi1pS2JKNGZLbDN2c1FZVFM5emw3TjRZaWstQnJob3IyRlV5ak9PMDdVSC0tV1BrUHBnbGtIMXJhRXdUaTJCVmN3aDI2TTdvZ2VxbmxicjJ6elh3ODU1b3E0bkVEOWdfdXRfMmVYcFB1Wktpa1pvTDkxREM2TnNqejQzMVVhbW5QbndEVVVFYmd5YzJqeXNjOFM2Qk01VU1URFpqejZoQ0RJVnA3R3VHamNqVmpUVnc?oc=5)
+Fuente: [Bolsamania](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5)
 
 ---
 

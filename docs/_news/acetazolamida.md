@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (16)
 
 ### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJFTVlJdThSTkFra01zZnd5OUo3Qk54MFpLczlkQko5b2padFBTektCc1Rqay0yLURlR09SV0tSREhjZUNzTUN2WFBDWW14UjI3cWdRSnpCOGZuc2F0S0lPYThFRkpnSjZZOUgyTl9sQkJ1LXNvVEctX1pBUDVOcEhnUFJqb19nVkNSSWtyNnFFTTNRYloxaTBJN0pXU09zRW14S2k1RS1GU2F0QWVCYlhRaXp3X1VUTThtSnR2RnVlX0lm?oc=5)
 
@@ -201,16 +201,6 @@ Fuente: [Cedars-Sinai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZi
 <span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
-
----
-
-### [Tratamiento de la miocardiopatía hipertrófica paso a paso: cuántos pacientes mejoran con cada opción](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmNOYjJDUDJVTDFoSGR4bllOOXlueDFOSm1aTW5CQlA5VjhMZVdKUnZBMGpZams1LWFPMFQtMTdlSjBYT0FpdWlFUzZZNnJORkxiWFhMNy0xLUQ3dDlPdGtFV29pY3lDVE9KUWg0QlhJQkd0WW9TNXUtRjZ1RUJlN1o4bldwVzBYY09DZnR5TkpIZXNDTndMbnZ0eXg2T21FcFBvaWlNV0t5bHIybzFXUGhn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
-
-<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmNOYjJDUDJVTDFoSGR4bllOOXlueDFOSm1aTW5CQlA5VjhMZVdKUnZBMGpZams1LWFPMFQtMTdlSjBYT0FpdWlFUzZZNnJORkxiWFhMNy0xLUQ3dDlPdGtFV29pY3lDVE9KUWg0QlhJQkd0WW9TNXUtRjZ1RUJlN1o4bldwVzBYY09DZnR5TkpIZXNDTndMbnZ0eXg2T21FcFBvaWlNV0t5bHIybzFXUGhn?oc=5)
 
 ---
 
