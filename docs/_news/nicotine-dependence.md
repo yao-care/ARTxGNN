@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 17 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
+
+2026-12-29
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
+
+---
 
 ### [Prevenir el tabaquismo mediante clases en la escuela.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ITGlkX25CRjBFZlRRQnljUzF1clQ2S0dWdC0zeHZQRWNYRGhSRG51Q1Y3RU5LX0pDZ19qYTdwcl81bGpIV01yWEdDRmlybTlwOEdRWnZjNm90WWtvckRGTmF3VTROWmFNczZ0QjhRZFdRU1U?oc=5)
 

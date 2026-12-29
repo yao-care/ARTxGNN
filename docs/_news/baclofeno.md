@@ -36,6 +36,16 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 
 ## Noticias relacionadas (50)
 
+### [Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
+
+---
+
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -523,16 +533,6 @@ Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXJJR
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMirwFBVV95cUxPckU4RWwwVlVXaHdyV0hlZ1A4UEw3WXcyeWJQTUlvYmg2R0Y1QnFacDR1WHdnMC05LWNsOUhaUU1ST3dzR2VwWXlOX0djaWd3NFZJNWp6MXdUNTBOb2xjbU9PQ2t2blJLS2lvR01wWUZVMHVVWUt4dlprem5ocU16YWZVRjV1bEJ1Ul9ybW9MMXRsNnE5R3N3ZkZJNTJJWmczd0VBNEdNNmRpWmdLV1pv?oc=5)
-
----
-
-### [Rafa Guerrero, psicólogo: "Los niños nacidos en diciembre tienen un 39% más de probabilidad de ser diagnosticados con TDAH que aquellos nacidos en enero" - Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbkxmRGlEMDg3MXVDbDVfN0E1bzhFcndEaVAzY3pSR1hocTNfSjBVMWhLc0VqbWJIQTJBOFdjbUQyMlVzRVFHbHV6LVZtYk1yYnliSjRsc1JRV3ItVWVIcmNsUEgtZWlGZm9yX3VKZFFSd0o2R0wwZ0wxU2VLbkRycm50NU5GbEExTU1tM1hLWXcyV09iNVZsek83ejVpck5uQk5qdVloZ29fYjVFTzhyeFdyVDBvT0o1cm9RRDdNbFNRbWlqVXA5c3JfMGZIalAzTWpjWGVGRXk0Yk93ekYzbTlmVU1iR2Fq0gHuAUFVX3lxTE93SVZzYlBkbVV2MlFWOU9FeUhoRkVUVEQ2NjI2aVVjWlQ4cWtwQnFEMlk0emdUNHNqYzZLN0t5b29DV2JPcTE5QjJYenFBT2tyMUxkbnJ0QVJpM2NyeGhIeDRlejg5V2VlV0g1WlVpSERfUzRNUnprU2VfTTZsOHd4cmk3Sjc3cHFUQ0VON0VXR2pYV1p3dnh4X3oyLWw1cXVzU2N0czN3MGlfYmRBQmRSU1Fzd0lvUkVZZGJ3VkVIZkF4QTQ5RmdSVnpSUzRJYlVCenNBMWowb1lRM2tYNTlvbTItRUVHcHhIM05XM3c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbkxmRGlEMDg3MXVDbDVfN0E1bzhFcndEaVAzY3pSR1hocTNfSjBVMWhLc0VqbWJIQTJBOFdjbUQyMlVzRVFHbHV6LVZtYk1yYnliSjRsc1JRV3ItVWVIcmNsUEgtZWlGZm9yX3VKZFFSd0o2R0wwZ0wxU2VLbkRycm50NU5GbEExTU1tM1hLWXcyV09iNVZsek83ejVpck5uQk5qdVloZ29fYjVFTzhyeFdyVDBvT0o1cm9RRDdNbFNRbWlqVXA5c3JfMGZIalAzTWpjWGVGRXk0Yk93ekYzbTlmVU1iR2Fq0gHuAUFVX3lxTE93SVZzYlBkbVV2MlFWOU9FeUhoRkVUVEQ2NjI2aVVjWlQ4cWtwQnFEMlk0emdUNHNqYzZLN0t5b29DV2JPcTE5QjJYenFBT2tyMUxkbnJ0QVJpM2NyeGhIeDRlejg5V2VlV0g1WlVpSERfUzRNUnprU2VfTTZsOHd4cmk3Sjc3cHFUQ0VON0VXR2pYV1p3dnh4X3oyLWw1cXVzU2N0czN3MGlfYmRBQmRSU1Fzd0lvUkVZZGJ3VkVIZkF4QTQ5RmdSVnpSUzRJYlVCenNBMWowb1lRM2tYNTlvbTItRUVHcHhIM05XM3c?oc=5)
 
 ---
 

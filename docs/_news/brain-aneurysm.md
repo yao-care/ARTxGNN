@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre aneurisma cerebral (brain aneurysm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 28 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 27 noticias, 1 medicamentos relacionados."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre aneurisma cerebral (brain aneurysm)?">
-<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>28 noticias</strong> y 1 medicamentos relacionados.
+<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «aneurisma cerebral» 
 </ul>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (27)
 
 ### [Profesora de inicial lucha por su vida tras sufrir aneurisma cerebral: familia denuncia falta de equipos y materiales para operarla](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDRBT3FzLWNfd1VpQTdNUlo5UU9NaDNBT2hSUl9lSmZfRmVIdXlvS095OW1QRk5pcVNBbUhfV1hJcnZkT2twRVR1WDVsTzBhTmVfeUltV210Z28yaUtsYnJOc2ZtVkFuSnNMRG1rWmxaWXllc2h1bGdpSzVoMUpuZm45UDlhVE1MazctU0lESmpHQ0w2aHpabmVzVU5hS2x2UllyMzlfZkV3RFlJVlFkeElvVC1nYjFQcHRGNUtfR1BFTnc0YUlzcUxuQl91Z3l4NlhqUVdzVHhHb2xfUnpuSHRQQVJVS3VaTkZVQ0lwNk1uaWJjdUZWal9PT080S0HSAZMCQVVfeXFMTnMzLWt2XzcxcGNIN24tX3U3RlRZRFhydkZBUkNpZG1uSlh3bVB6azFwSHFJbmQ0ZnZYdlJVRmNIcWIzQmVteC1RVW5EXzVuaU5NQjhyS2U5RUxRajdWbV9YY3QzZ0pBc0hGNEtISUw4ajJNaDU0VkJ0TGs3RkYwdEVHOTJGdElPLVFzcndaelBzZ1VvYzZYemdnc3ZoOWFpUWk1a3l2RzNXV0JmQnVWLWdISUd3a0wzdUYyR0NjRmFwaUxvMW9BQWtFYktUcDBFVGd2VW5CbjkwaW5SQlU0NlU5bDVkVjR3bkJxc1VjdllZTk52clh1V1Q3Q25MdU9WaUV2R0QzYnM0aVlqTmlGYTlGUzg?oc=5)
 
@@ -245,14 +245,6 @@ Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMi9wJBVV95cUxPLUFo
 2026-11-30
 
 Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcGpfblo2NEtBYmdnQ3B5YmN5X0ZXMWkxYmp5V1dfb1hxdmNJZXNNelhhNkV1MlE2S1lobmhSNlpaLUtqTm5aRHFOb25lVmNSdVpfWVE0a3l3c21YX1ZFY2R1OHA0aG5XbXRoTUkyM0JVUGN0?oc=5)
-
----
-
-### [ISSSTE realiza por primera vez cirugía para tratar aneurisma cerebral roto en hospital de Acapulco - Sociedad Noticias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDdOUWlvLWJZbkJHRzVMZjRKU1AtNlpzNkdpWDNaWXE1WVg5TG9aaUFtNkVsRGVVTzUzOElMR0ZUdWhibXd5RGhqY004M05iMFI4bEhWQkQwc0xCQVNvOTJST2x1Tnk2R1JCdGV6aWZuemZFYVNiYWpOZUtkd1JfRGE4OFJ5TmswZndQUGhlN29GOUZxS2xLV0pwcjJVRThOd2NVcDJVR1hSRDRZbFgzdzlJbnhkTEVSRnl5T1AydEJBVW9BeEtsQnREY2YwLTFpaVBua1NfWQ?oc=5)
-
-2026-11-29
-
-Fuente: [Sociedad Noticias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDdOUWlvLWJZbkJHRzVMZjRKU1AtNlpzNkdpWDNaWXE1WVg5TG9aaUFtNkVsRGVVTzUzOElMR0ZUdWhibXd5RGhqY004M05iMFI4bEhWQkQwc0xCQVNvOTJST2x1Tnk2R1JCdGV6aWZuemZFYVNiYWpOZUtkd1JfRGE4OFJ5TmswZndQUGhlN29GOUZxS2xLV0pwcjJVRThOd2NVcDJVR1hSRDRZbFgzdzlJbnhkTEVSRnl5T1AydEJBVW9BeEtsQnREY2YwLTFpaVBua1NfWQ?oc=5)
 
 ---
 

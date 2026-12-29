@@ -52,6 +52,16 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1
 
 ---
 
+### [La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
+
+---
+
 ### [Denuncian que colegio se niega a matricular a un alumno de 15 años con TDAH - Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -529,16 +539,6 @@ Fuente: [COPE](https://news.google.com/rss/articles/CBMiswJBVV95cUxNN1VGU0ZzdlNT
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjdFTW9hVy1yN2hYbzd1aENZb2o3b05mWm1wbmRhcTRTdlNUWEQtd1FyNE1zdG9FdEJFNHpjbGZJaTg4RlhkWFA5VHFOdkh6YkNhaS0xUXFPZTkzWVNnTXVXX3Y3c1A2c1BVZFF4UW9kYlZjTkYwWlBTVEtuMzduak45VTB1VGR5S08yN2ZrQmFVTW55bGRZeXNiS243UXBuVEZERGpCc05JcjhPNmtqV3RiUlJmZExLYVNXUjBicnBMQ2tBc1kxbzl1U2trZDJCOWVPa0JmbDc?oc=5)
-
----
-
-### [CDHEC emite recomendación contra Educación de Coahuila por baja de menor con TDAH en Torreón - El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
-
-2026-12-12 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [El Siglo de Torreón](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGY2dGZRczMxdF9DcTQ5Q2R3WEpKc2d2X3hpNkdhcUctSkc0UTJrUmVYMnlaVXdIemVTbnBqX1BBSVF4R1k2YW1QbEh6ZEdLNTBfTHVOdk9CNm4tRmlCMU9DQkM1Sk02TVhtWlhIeXd3R3lqV2IxZndJRHBaNGdyazJYX0t4d3dESF9COTZpMTc0RzljYmNjZE8tMl80VV9kZ2xnREdiZTM2UENwS0JmMHdSV3JNakUtMmtMZXdXaUFRTTZtMWFtLTFabVVXcld5MUlhSmNaNFFwVVRhTW9v?oc=5)
 
 ---
 

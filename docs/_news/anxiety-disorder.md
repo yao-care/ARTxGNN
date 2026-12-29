@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre trastornos de ansiedad (anxiety disorder)"
+title: "Noticias sobre trastorno de ansiedad (anxiety disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastornos de ansiedad (anxiety disorder). 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno de ansiedad (anxiety disorder). 4 noticias, 3 medicamentos relacionados."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-29
 ---
 
-# Noticias sobre trastornos de ansiedad (anxiety disorder)
+# Noticias sobre trastorno de ansiedad (anxiety disorder)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre trastornos de ansiedad (anxiety disorder)?">
-<strong>trastornos de ansiedad (anxiety disorder)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre trastorno de ansiedad (anxiety disorder)?">
+<strong>trastorno de ansiedad (anxiety disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «trastornos de ansiedad» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «trastorno de ansiedad» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «trastornos de ansieda
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
+
+2026-12-28
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
+
+---
 
 ### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 23 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 22 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>23 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>22 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (22)
 
 ### [Analía Franchín recordó la operación que atravesó y reveló su fobia a la anestesia: “Me daba terror no volver”](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1RFZXYyVHRZOU1ObzBrV3MyY1JUNnJ2bC1UQjZyV1NHZVM1SW5UcnQ3UE1kMXlFUDk3R09rd20yOVlTY3F6LUtfdzg1TVI0Ymg3YU1lcFdTRlhIdmc1SS11QkJTeG9aYVktY08yaV9MdUo5OXd4NzRLRkNpU0tjeksxNXhFMlZCRURpdlJMSkZKMnZ1ZGVyT2ZqQzRCWWsyNEhfOW1JSGpCZ1NjUkxYWk43UmlSQzhMMGliWWE5M3V4WF9HSjR6RVBDWjk1UThpS3RmRjVIcmRYc05iSFd4SElFTWZPcDDSAYICQVVfeXFMTmE2MUp1LTdXa3FrYzVrR0w4MEZWUDNFV3YtbVpxLU1WdE5IOUZ6X1FSSjQwN1lvZVJkaTRmXzlJQ1o5dV9PMFY1NTUwTFJybFZ2aDViMURKTGcwLUFzNFVRNGNYOFUzYk1RVVg1Z2lZZVVRbUtwSDJBLURpXy1xMG1zdnVrX21BMkZZcFJMME1Ud1FvSUw5MVd5M0xSa2lhR2ZYRFhObHM1TjRrUGFQSzhUdXNvSkdpYVdraEhLdTNGZ25TY2Y0NFRJdkp2TnVuSDZYbVkxb1dwdFZZUU9Fc0tPUG94ekx0V3BwaHBGN0o1SjY1SFlPQ1BqQjhjN3dnRkVB?oc=5)
 
@@ -206,14 +206,6 @@ Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVRLWU
 2026-11-30
 
 Fuente: [El Líbero](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zUXBmRjJ2U2VlT2l0S3hZRC1GdHFqYjhDejItTDc1d1F5RDZFa00zU0NETi1kOEhZRzRTQ195UXFJQUFBSTFMQTQ4RnlYbUYyUUF2RlkySDd5VGJIcGJSM1k0a19Gci1GZ3c?oc=5)
-
----
-
-### [“Los gatos y su fobia a los veterinarios" - Si no me crees, compruébalo - La rosa de los vientos - Onda Cero](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVy1XN25HOGY0OE1ldy1INXVNTDl2VGRZTXpFamtQYTFIUXd3cDhlLUdhRy10ZzZEUjdWcGJ2SWkyYlR5djZYaFY0OEtqeGNZcnRnNkxHbVNuUW1UUGNuUXRoSERWWU95aW9wb3lGY2hsNllGUmN1YVlEX1BHbUFaVnh5ODZxRFBrNUVZTzY2REZXeWR5aXhLWEMzQTF4VVAxY01HbGRnNFRaRUFuWFI2UkpYdW9jYXdTbHNqeEFSSjkzclBxMW9mdU91UHZRbko1VDRjZmNmLTc3UXlvMExmM0tHclE?oc=5)
-
-2026-11-29
-
-Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVy1XN25HOGY0OE1ldy1INXVNTDl2VGRZTXpFamtQYTFIUXd3cDhlLUdhRy10ZzZEUjdWcGJ2SWkyYlR5djZYaFY0OEtqeGNZcnRnNkxHbVNuUW1UUGNuUXRoSERWWU95aW9wb3lGY2hsNllGUmN1YVlEX1BHbUFaVnh5ODZxRFBrNUVZTzY2REZXeWR5aXhLWEMzQTF4VVAxY01HbGRnNFRaRUFuWFI2UkpYdW9jYXdTbHNqeEFSSjkzclBxMW9mdU91UHZRbko1VDRjZmNmLTc3UXlvMExmM0tHclE?oc=5)
 
 ---
 

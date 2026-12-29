@@ -30,8 +30,8 @@ Esta página combina las indicaciones predichas por IA para Flunitrazepam con la
 <li>Trastorno de migraña (migraine disorder)</li>
 <li>migraña con aura de tronco encefálico (migraine with brainstem aura)</li>
 <li class="indication-matched">anxiety<span class="indication-tag">📰 ansiedad</span></li>
-<li>anxiety disorder</li>
-<li class="indication-matched">alcohol withdrawal delirium<span class="indication-tag">📰 delirium tremens</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 trastorno de ansiedad</span></li>
+<li>alcohol withdrawal delirium</li>
 <li>agoraphobia</li>
 <li>tortícolis paroxística benigna de la infancia (benign paroxysmal torticollis of infancy)</li>
 <li>atrophoderma vermiculata</li>
@@ -119,6 +119,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMizwFBVV95cUxONGlaS2xVW
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMilwJBVV95cUxNa0pmQWp6YWpWUkZVS3JMMFZhRUFsbHU4VW51M2RVUDVoZVFTb2Zsbi1jNVNJamEzTXZkMnFxeWE4SE1PZDFTTzRRMFFXTkp1STJsUUJIaFZLRkdDUS1pcWRLRFItRE9Eam9SX2NsNUxVQWVra1dOZXFnY296UkFvdThHcGV0dW9sVE5jUGZzMW5wcmI1WDc2TUhrdGVSaVVEMHZNLTZ3TS1oWGZmRHBXSnE3UzRSX19OYkNsU0lscjh2ejJSM1NtMGZURG1BckFmLVFlRlpzdGh0OFhXazVZU0tVRy1pY3ctQjZ2bzRWdHpKNFZNRGZqbkUzbnVaT1JwNktxc2RrZndNaGNNTUw4WWIwNnE4eWvSAasCQVVfeXFMTXYyVDBtMERsejVmQ0FaYnRwOFg4YTAwU080WTRQalJ2SUJwVzJfVWNnN05fbzFlN191UDJKb0ZHUUF3Q0pSN2hWSVlfSXJvcDR2cFJyY0lIV1JXWnFRNVVHZ18yRUFkMmc4cEtJczNhejBYNXZjaWVvU2ZEbTZWa1h6OEFUbmVyTWxoSzJPcU1VRVQwSjdzWWlCdldwMUd0Z2hvMG1zNGk5YkRzblpkSTltOXlpWHYtS3BBLU5wSVh6aFJiMGJuSFFmRVJ4c25pUWlfMEZjQkdPSC1hUHpLZ2VqbkJmYkp4bWl3bVBIY2FCeDNaOWNaZzFwTUFhN0Q2OFBQOWNIOTBfRHJDeElPajU5OFd1Q1p0Z1JNZGFmaHJfVzNfLTA0N0I4UUk?oc=5)
+
+---
+
+### [La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastorno de ansiedad” → indicación predicha «anxiety disorder» (L5); “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
-
----
-
-### [La lucidez del delirio en Delirium tremens, de Javier Vásquez](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
-
-2026-12-20 <span class="news-indication-tag">delirium tremens</span>
-
-<span class="news-basis">Relación: “delirium tremens” → indicación predicha «alcohol withdrawal delirium» (L5)</span>
-
-Fuente: [ProyContra](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0xHUS1TU21yODMxRkV6X3U4NVBOMFA3QVRMd1BFbGRNLXRaWkxTdjFJaHZTUXFHbXhrRnRGWE80U1ZySHI0NEVmNmlVUWdXaFpKbklzZGl4Q1ZFUktIclRIMUZENF96MFV6VkhDM3Y4MHNEZ1E2Mi1SSHBnSVdnYy1hQ0VUOFVSUHFvbnI0WldRYzUxdlJ4c2FLOA?oc=5)
 
 ---
 

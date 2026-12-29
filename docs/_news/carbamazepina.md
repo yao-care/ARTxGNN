@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carbamazepina. 3 indicaciones predichas."
 permalink: /news/carbamazepina/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Carbamazepina
@@ -36,6 +36,16 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un estudio reveló que fumar no solo causa cáncer de pulmón](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFZoTTduQ3dBUFBvQ1FybW1tS2lMUmw2VFNLOEc2ZUdjT3J0d29UUGFhVUFGQlROZFdGY0RtNWVFbXpFVHFnUUFBNXdYYWcwOUlid2p6LVhBNHNCdjlobnJNc2pJU0o2M2NqVXRWcHprSGdZY3oyTi01eU82VlNFVDhNbjFOWlFpbV9jQ0d6Y00zYWxnVzZTdGZmZGRKdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [InfoYa](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFZoTTduQ3dBUFBvQ1FybW1tS2lMUmw2VFNLOEc2ZUdjT3J0d29UUGFhVUFGQlROZFdGY0RtNWVFbXpFVHFnUUFBNXdYYWcwOUlid2p6LVhBNHNCdjlobnJNc2pJU0o2M2NqVXRWcHprSGdZY3oyTi01eU82VlNFVDhNbjFOWlFpbV9jQ0d6Y00zYWxnVzZTdGZmZGRKdw?oc=5)
+
+---
 
 ### [Fumar no solo causa cáncer de pulmón: también favorece mutaciones genéticas que ayudan al crecimiento de los tumores](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNXZrdFU1Q012Z0dQV2pIUmktcTkzT0U2VnJ6MUMtdzMwb29scTBsM1cxdjlUOUtSQS0xaWttNDNBMGhWTm9lMHlLN2FZWGZaeC1qN2w0dkhBcHliOTk1UEZFd0NDejBjUUVlM1hoYzFjZjZ3Z216ei1yb2hUTm5XUGplVkhQREJxQndDdHlXSU5hNHB1MGRWc3VXTFZZdGFoOGNSc19zREdGWnRBT2tydms1OTBQVDE3c2lmaHYxYmxKQ1otbG5jVGdzaEtZQm5iX0lGQ3BlOURDSURQNE9ZcmZLSlJtclF3T0p5Q0RnNEE2RnY0SVBRLdIBkwJBVV95cUxQVE9TR3hvOEtoUWJsbTZGeWlVY2dhVXRKRUVYT0FTcEZ4YXdrZ1M4blVHT19VeDFwaEM1NTY4ZUliMGZtYXVmeTRaVXdVUXdzNmR4c0hCbmRTcjZDclJwRFlYY0NLTm9hN0FQblBMS1JJMF82WWtOQlZubE1rQ0d4TGFtNkFjeVUzdENJUEFkMldoVU80eGpiaXdzdDhYQ3FNcVNqY0lCVTNIRVpNcjU0UVB3YUxwYW9fV1J1eXA1Mk9JOF9GOFpkZ1FYemEzLWlEdlcwd2xlcXZIanRfbHBtZC0tZm5zeFNHcFF5QXdFUkNpb3dhRHAtcVQ0b05EZWg1SWRCQlZ5ZVZ2bXFNYmVnclhKUQ?oc=5)
 
@@ -524,16 +534,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiigJBVV95cUxNX0hTYV9DU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Unión de Educadores de la Provincia de Córdoba](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUG92aFp3S3cwQzZiYjJBMV9hbVUwS2c1V24teFJwc00tSW9Pcmd0UjFOVWFJbzltQTRhblpwUkk2RS1GQlNaVDBLSEZNNWJWdlV0SHQ3eVN4Nm9SRmZTdTRsM1lFMENGazlZbm82ay1vQ3ZhZTZaMnpmNVNXdTJaUlktWmdneXh4blZUVXNGMHc0ZzhObk12Q1R0blFEQS13Slh0NkNyVkk?oc=5)
-
----
-
-### [¿Cómo afecta la Luna llena fría en Cáncer a los signos del zodíaco? Guía para la superluna del 23 de diciembre de 2026](https://news.google.com/rss/articles/CBMizgFBVV95cUxPczZQekE4dTN3WHRCQ2lGRzZaemVvSklkNUhvM2VVUTN1aWc0aDJ1cGZkRG1qV0kzOUlUSGpIenYyS09EU0IxTkxiN3h6WHZUSkhNNy0teGN0NnJDQVNoY0JuYXdUQkFhU0toSzZhMktBX2FIbC1xY3hOQ0lvSERWU0tWT2t3LXJtcEh0ODNIZXFsTFNyRmZoZWx6b1FzUXljdW1tZFY4QmFQemNqSHoyNFluUHR5RnJRb3hUSTFSOXlDZ1huaDRkVk5NLW1lQdIB0wFBVV95cUxOX294azJsaFdUakJoeXlheDdCLXlHdmFTT1F1cFJyclpST2VNTHZuY2pQMXl3V1RhWHdEUjBTb2ZOUlYxQllaTHZTb2xNTWZlSE1qZnVfaUxRVWFEckJsblBkWWZJWkdwN2luUEdLRF9zMnRmV1BOT3ZuQUZlRUlWNVIxTWktUDRhSWwtc3F2Y05DdG5kb3lPeWFjUEktbncyM19GVld6b1NrU3Y2ajJyVWNSTnBKSzh1SXZMTVRkNENYOWR4ZS1MSXp4SlJWV3ltZWNF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPczZQekE4dTN3WHRCQ2lGRzZaemVvSklkNUhvM2VVUTN1aWc0aDJ1cGZkRG1qV0kzOUlUSGpIenYyS09EU0IxTkxiN3h6WHZUSkhNNy0teGN0NnJDQVNoY0JuYXdUQkFhU0toSzZhMktBX2FIbC1xY3hOQ0lvSERWU0tWT2t3LXJtcEh0ODNIZXFsTFNyRmZoZWx6b1FzUXljdW1tZFY4QmFQemNqSHoyNFluUHR5RnJRb3hUSTFSOXlDZ1huaDRkVk5NLW1lQdIB0wFBVV95cUxOX294azJsaFdUakJoeXlheDdCLXlHdmFTT1F1cFJyclpST2VNTHZuY2pQMXl3V1RhWHdEUjBTb2ZOUlYxQllaTHZTb2xNTWZlSE1qZnVfaUxRVWFEckJsblBkWWZJWkdwN2luUEdLRF9zMnRmV1BOT3ZuQUZlRUlWNVIxTWktUDRhSWwtc3F2Y05DdG5kb3lPeWFjUEktbncyM19GVld6b1NrU3Y2ajJyVWNSTnBKSzh1SXZMTVRkNENYOWR4ZS1MSXp4SlJWV3ltZWNF?oc=5)
 
 ---
 
