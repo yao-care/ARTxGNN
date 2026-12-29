@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Yohimbina con las ú
 
 ## Noticias relacionadas (50)
 
+### [Dos farmacéuticas revelan qué tomar con gripe o catarro tras las subidas de precio de Frenadol - Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
+
+---
+
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -63,6 +73,16 @@ Fuente: [futbolecuador.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 
 ---
 
+### [La cefalea en trueno requiere atención urgente - Consumer Eroski](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “cefalea” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Consumer Eroski](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+
+---
+
 ### [Denuncian que colegio se niega a matricular a un alumno de 15 años con TDAH - Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -70,16 +90,6 @@ Fuente: [futbolecuador.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Diario HOY – En Paraguay y el Mundo](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2tiaUMwU25hMzFpQU50Vi1PdWtVMExndkM0My0zOXlqX1FqWjlvX1BKWFcza0Voc0VWakxyMDQ5WTBxbXVjLW1GRWZ5TXVBZWdZNGZxZFR0alljQXRVNDZDSWRXaUNnSXBUZnlRQ01ydlBWWjg1QU9rMURVbXBFMnVQeEFvN0ZsTTNRcWV4Yjl4dHVCeUVtYWZ0MFIwVjBzUHhnVk1MN0dpYjBjcUdpY2xFbGFMQWtOYVFMSQ?oc=5)
-
----
-
-### [La cefalea en trueno requiere atención urgente](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cefalea</span>
-
-<span class="news-basis">Relación: “cefalea” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [www.consumer.es](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
 
 ---
 
@@ -120,6 +130,16 @@ Fuente: [Politicadesantafe](https://news.google.com/rss/articles/CBMiwwFBVV95cUx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5)
+
+---
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
 
 ---
 
@@ -183,6 +203,16 @@ Fuente: [Teletrece](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3h
 
 ---
 
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+---
+
 ### [Un estudio masivo explica por qué cada vez hay más diagnósticos de autismo y TDAH - La Tercera](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">TDAH</span>
@@ -233,6 +263,16 @@ Fuente: [CAMBIO Colombia](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR
 
 ---
 
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
 ### [Ignacio Navarro, neuropediatra, sobre el TDAH y la Navidad: "La decisión de suspender la medicación en vacaciones debe individualizarse con cada paciente”](https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0NEZm81QjBFWnV2OGtPVGVjUVB5TWlJTTdqbnIzMjdsTFdNaHdVanZMQkV3YTBLUUJjbDZpd0hWTkR2RFJNTVAxcU94ei1zR2NyZlE2LVRZWTJ5d1BKb09naUpTU3JWWTg4RVhpRWVsWnU0OG4zYl9VMktkRkVBSjREc1NUZFZlb0NDSGloWFBWQ3V1VUhKZF8zMWhCY180MG5HUXZSRk5lLXdzbGVPNG5iQXJJTnNqZHlFUk9nWlZ1NXlCMGE3V2lXcW85NHZJUnBRbFd4UFlidFJveFBMTW80UU96LUdUeHlkM3pRS1RaVlpyOS1mWTA0ZW9PaDV3VmRnSlpWNUg4MmwwLUdPZzJhRVNBSUs1LUHSAZ8CQVVfeXFMTlh4MDBORk5LOUI4S0pmdnNMT2xiLUoyWExxTWdKbGxJdzRORXJQWmM1cmEtNXN6YWdsSVJzSHJ2V0pHMTkxc0k4eXZQWF84NHRGZHRHYmtyZmIzVkUya2EtUG9SN2RUb0tIckVMVHZNb0Y1ZXo1cWctU1pCdTBpVmdyUnlKd2NxN243dHZKRXNTOGJ1bUxMckVZaThwakdqaGdjWHJ1ZmdnN1RrUi1TbG55Y3FxNnQ1aVQzRkxjcllhWHlTdlE4SHRVcHRtUGVCU1psdUxORU56aHlPNzNWN2dscVNObEQwaWo2V0dQY3BZd0pHZXJIU1V3TEl2TFF5bkl6U1Z0a1F3RWdnVmp2WmRVaU9xWmVrYVBqa1VVOHc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">TDAH</span>
@@ -260,6 +300,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aU
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTRWUTd3ZW9fN1UwZWxNZG5qSUQwSlpydFdBZ01qTEYxOGpwbXFKQTUyMDhKS3ZWOEpZaW5UWXRIWnRUUXI2Q0FJUVNTX2pfRnBPYVpyQjFRUkZsMk94VGFQYmcxaDlSZlM5LWNaSWg2Y1V2UlY5RWlLdDA3anBoUHdwOE41OUxFdVZydVZLVmVzby1ISzZTclg1bEVjcmliV0hlblBabUtrUnNKLWVnOFk4aWVMRm45V1JhbDlwLWd1LUpPVGhtWEc5bVVOM3c2SVF3S09Pd0xqSUlaWTg2aUhtSjZnYk9ZaXdQQVVLWkRYS1N6S2NDb3d2MW44Vm14aWdjdFlaLUpvMHl3bXAzSlRHdjBMZ1ZOOTM0WGU2NWFEbTdtaTVfc0FuN3E1dW5HMTMxWlhhcEN2VHc2UGfSAdICQVVfeXFMTmwxXzRTc1FNSC1HQ2lURFVXTjdLLWN4MzFIZ1k5T1lKLWJ2Q2FHdHJLNzQwLU1uai05YVdWRnVzcnZqRnd2WGJyNms2TG1Bc040YjB4Vmw3NmJ0cXdGYnhNWHl3T1haM2FoUDZydC1fRnFaTXlSclNBb2paX3otZDNYaHMyVVpQWXdsSG5wc0g3MElaOGNFMUVBRlNjZ001aC1fTXZDUVZjYXlsY2Fpd1JWLWIzdmdLTkYxVW9abkFIdnJmTGJwU0o5NWo2SUd4cVhxRnloWER5MTB2S0lSd25fRUppN0xyNHNuMGFIbVhHeV95Tk9Zb3dSak40VU9rN3pOblZKZklkTW5ycjdJeHdLZXlkc1QyQndnWnBveFFMWkY2cl9oNDJ4TXhTV0ZhVlJaNk0yc0J3ankwaWhVOHJ1b1htZ210MFZBRXJLc3dRVEE?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GS
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
-
----
-
-### [Dolor de cabeza: cuándo preocuparse y por qué evitar la automedicación - Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
-
-Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0d3SC1zUTF6blJNX3BiN0R6eHFPcnJsVlQ0QmJidmtNeFBsaE9ORlU2aVdOd2NqZmF0NktMcjhJUHd0V3ozZXRWb0FSbHJsYUU3SktOZmFUWk1QT1NiV2Z1NW5QQjVzNHRkcWNhMU9yRVhZakxKcUJLRXNHQmYyRWk0M2V2TktEcDBDODFITnpjbHVjSE9xMkNlVDJ1dG1sTDlYY3ptd3h1VjNnNlo3QlMxNNIBqwFBVV95cUxNN2NJb09Ja0VlWXVhdEJaWUp6bExfcExvN1pVa1NGS3NuUEU0VWJYVDFHZ0dJRVFxb0U2SHh2aUNDeHRHc3hHNzdZOWd0dFlRaDBaWHZjVnJ1Rm1XRlZFanVyOGQ4X09YOXBVZkUzckRGOGNDNndMUDJXTmE1Sm1NZGtNUnNUenI3MTB4QmFJdnhiRzh0dUQxSlNwMk9MTS15akhwa1poUnNvbDg?oc=5)
-
----
-
-### [Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
-
----
-
-### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
-
----
-
-### [TDAH en adultos: las señales que pueden pasar inadvertidas y cómo se llega al diagnóstico - Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Canal 9 Televida](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2RHc0RMNEM1T1JERUI3amg1MnR2NGJta1FNOTRTWjhrV3lxVU0yYi1RcFI3bFkyUHRoNzU2c1FBdzRnNDVQTklUSE9CUkphNWRWYmhMNlFpbTVzMXV4azZ6M1FoUUliZjdxYWJ1bFA1eHdud2lva29jWDdjd3JzXzhybHFXQ0RISHV0Y2lzV211Z0FYV01SeTVDNktxWlhBaE53TTRxajZDSHZVTjlaZ0lPU0w3d1JVTl9TeDYxb3F0bXlrNUM3Y09zelNVNUNQQkVrYg?oc=5)
-
----
-
-### [Una terapia digital con evidencia clínica amplía las opciones de entrenamiento parental en niños con TDAH - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemU4NXhRa29xS1NVUlhYNWtfa2dUN1YyODJIWVRFVTNPUllJZFh2WHFBZGJJNzctUGdaUFZNUjVneGtwR0xaZUdtYVZneXBBb0Nib1hrYjJweWI3UjloemhFbWItS2dlNGVyRUFuVDQtZGdPRlhub0JzYWxoUzgwTlg0X0lzZl9oZUFxZGwtNWdDOGNJRVhRUHdBaUVLREZDM3hJeW1nanBmSWZFVVRrQ0VHRDY5bk5wSmZtd0ZadDPSAbsBQVVfeXFMTllKQTAxVXFHZEs0YUc0QkNvRGYxeEZsWFppR2VfQmVRR0tBZmY3YnJmZjlhZnNVdXpKNHJpcU1zM1czMkI0QWQ2Qy0zU3FVWUh3M0hJTThpTXhtVTJsd0tRSXduMTAzSGNFXzZJNTNPRTJCRUx6eFZ0bUhGOWY1NmREX1d6THpXUkwwLVRKN2U4UE1qM1BlS2tCZEQ4Qk0yOGNCczJwdzdCeWNFTHd3dFNjbXFzdFh3UWpGYw?oc=5)
 
 ---
 

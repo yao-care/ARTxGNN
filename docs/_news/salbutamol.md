@@ -31,7 +31,7 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <li>enfermedad de la cavidad nasal (nasal cavity disease)</li>
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafiláctico</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilaxia</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 catarro</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 </div>
 
 ## Noticias relacionadas (41)
+
+### [Dos farmacéuticas revelan qué tomar con gripe o catarro tras las subidas de precio de Frenadol - Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
+
+---
 
 ### [Un estudio identifica nuevos biomarcadores para diagnosticar y evaluar la gravedad de la anafilaxia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
 
@@ -439,16 +449,6 @@ Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
-
----
-
-### [Tragedia por shock anafiláctico tras comer pizza - Il Mattino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">shock anafiláctico</span>
-
-<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXRSeWJWaWkwTllZeE14SV9wLUpkU0lwTWVGRmRQM2h4Y21XckwycGVYbS1HeVFTT3NSUXFJZkUyUG1Zb25OZjZiMjBPWTJQZjVPTU5vekdwX1pBS1E4MzVITTJXNDFHQWdFaUp6aThtVndLOXdHMEpYYnU1d2JoSFhXV2RKeTBiTGRXT1I0ZXlXd0nSAZgBQVVfeXFMTjVpbzd6UXJYX2lJbi1SeWt4YnJGNW9NTzU4ak1hU1ljZVVxc014WDRlMUgtV194VE04aTBFRWliYTQtVUg4bUsxcDFSaXR4R0NjcjhOWndacFJjbEE3ZHpndnNQLVFwSm1paVlFd1lrSzVkdXp2aWtoVF80a005OGExb3RJbms4dzh0UlRyVmFsTG1tcVpDTGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metadona. 7 indicaciones predichas."
 permalink: /news/metadona/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Metadona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metadona?">
-<strong>Metadona</strong> tiene actualmente <strong>39 noticias</strong> y 7 indicaciones predichas.
+<strong>Metadona</strong> tiene actualmente <strong>40 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <p><a href="{{ '/drugs/metadona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (40)
+
+### [Dos farmacéuticas revelan qué tomar con gripe o catarro tras las subidas de precio de Frenadol - Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
+
+---
 
 ### [Un dolor de cabeza menos para Liga Gian Franco Allala rescindio los seis meses restantes de contrato](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampnUFdaNHpPWktRNlFOMllWck1kTWdKcklzLU50b0V4WDRrMC1fb0dqaXFnM0s5QmRwc25HM3EzeUU0Yjdud2kweTJlS1F3M1F0dmNpemxFY1R0c2hfZVBLdlRIaW9wREVTaTNFMmh1T25NR09MekVka3ZiY29UcVI5dWxZdHJFNU00Zm5rTDVDWmw5b015S0g5QkVyaHphWGdmc0MwZ00tcmtleTdDUl9TamxRUDlwTEo5aUNURHc4MUV5Z2xOM3BkdU5rMDlHTFV1QkFUSDd4RzJDdTZSZEJtcmk?oc=5)
 
@@ -51,13 +61,13 @@ Fuente: [futbolecuador.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUx
 
 ---
 
-### [La cefalea en trueno requiere atención urgente](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+### [La cefalea en trueno requiere atención urgente - Consumer Eroski](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cefalea</span>
 
 <span class="news-basis">Relación: “cefalea” → indicación predicha «headache disorder» (L5)</span>
 
-Fuente: [www.consumer.es](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
+Fuente: [Consumer Eroski](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWxJZnNPVVBWcWZKcGtUMFBtX1NkMFpaQnRtM1Q2am1ySi1jZ0JyX3JVSTVLbF9HcFhyME1UUVlBcTFPRmlpWHpTWU80N1VEd0xzZjd6eVluendfYmFmcTRDS3MzQzRsRXdGeGVjQ3ZlRjhzYkM5OFljSVZLbTBYdjRoMHlrMGRrZ2p0eHBjbGFSdw?oc=5)
 
 ---
 

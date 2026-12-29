@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [Casi 486.000 personas recibieron respuesta por medicamentos pendientes: así avanza el Plan de Choque en Salud](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOWFoX2pTejRXVTdVM3BOTFZlS2xUSjNkQXBtV2JYZk9zQkZwcGswN0ZRZmJTNUItZ1c2Mi1fQ2RPbWxvOW5DcG5Ga1VWaWNrYW5YRXhPX0c1R0VIdll1QnlmLWh4NGZhZm1CSk83MnVpbDQzX2V6OTBJc05xUy1FTm9iaFJxTkxQYzRJTlFLcWFTcG9hMS1tQi1GeGtkZnNpdmhTUjBScnE0T2ZOR3lDV0dzYUVRV2xRVkVNUEZrNnI2N1kyLXNObnp1RENIQmZxdDBEQ0F3WC1wV3VtRGRTVkdtTDYwUktJbDYxRXZRaEvSAfYBQVVfeXFMUDFZV0p3T3REMlJ3MWlFYmVqdTdYdzFTd3p1YkU0cUpqUnhRbUoyblZNNVUwS0R4cTRvNklDMlBsejlzc3p0eFVUTFVaSzBSbE43cThGbzZWUTY3eWtXRnR3U2tpMVJnM3VrQTh4anRpNTB2V0FVOHk0UG41YlBwNDRmd0F5Vzh3RGpDM3Bzek9uU184MTJOLVptc2MzTXk0djQwNjVKN19rWGM1SlhBc0hkeUx6aUhTMUI4VkJMZWtyX3NJWDFuYXV2VUp5enFmTXN5aXlGUlNvTHI1czE4QUJmcVlsMDJqX0Z3U2p3VThELTF6Z0hB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Portafolio.co](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOWFoX2pTejRXVTdVM3BOTFZlS2xUSjNkQXBtV2JYZk9zQkZwcGswN0ZRZmJTNUItZ1c2Mi1fQ2RPbWxvOW5DcG5Ga1VWaWNrYW5YRXhPX0c1R0VIdll1QnlmLWh4NGZhZm1CSk83MnVpbDQzX2V6OTBJc05xUy1FTm9iaFJxTkxQYzRJTlFLcWFTcG9hMS1tQi1GeGtkZnNpdmhTUjBScnE0T2ZOR3lDV0dzYUVRV2xRVkVNUEZrNnI2N1kyLXNObnp1RENIQmZxdDBEQ0F3WC1wV3VtRGRTVkdtTDYwUktJbDYxRXZRaEvSAfYBQVVfeXFMUDFZV0p3T3REMlJ3MWlFYmVqdTdYdzFTd3p1YkU0cUpqUnhRbUoyblZNNVUwS0R4cTRvNklDMlBsejlzc3p0eFVUTFVaSzBSbE43cThGbzZWUTY3eWtXRnR3U2tpMVJnM3VrQTh4anRpNTB2V0FVOHk0UG41YlBwNDRmd0F5Vzh3RGpDM3Bzek9uU184MTJOLVptc2MzTXk0djQwNjVKN19rWGM1SlhBc0hkeUx6aUhTMUI4VkJMZWtyX3NJWDFuYXV2VUp5enFmTXN5aXlGUlNvTHI1czE4QUJmcVlsMDJqX0Z3U2p3VThELTF6Z0hB?oc=5)
+
+---
+
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -531,16 +541,6 @@ Fuente: [Olé](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjJ4MVViTEhH
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Bache3000](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGI1T0I4ZmQ5TktmMEtuamFoUzlraGNZMkRVU3JDZk1pNFI2Q2ZMd3JPaU15WWY0MkQ3cmphRVJMZ1lVV2FTZ3F6c3R4emJlbExRYks5SDBuMFMyME1QQk83SWwyZmVFQ1dwTDY5RnEtVk5zVEtrWXAyZGtZdlYwVmQ1VXJpTFlnV0NyRjNKNW5ReWQ2OV83SndmV2Y3WXNHQ2hleWtkcHJHaVJST21XcFJJc1Zod1NKdVdBc243ZmQ1Q0RzNDZRMHRBanRzbVZN?oc=5)
-
----
-
-### [Crecen las denuncias por el derrame de PECOM y cuestionan el plan de contingencia - El Patagónico](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2pibHp3VGhXZnd2SmdQa2xUODB1NWNxbGhBZDk4YnNxb01jLVFNTng1T29Ea3lGLXdVS0dacTFkRnpyNHROc0d2cW1ZR3pHdjNhNG40d1FkQXNKcVRhc2F1dWdib0c0ZlhESlU3R20yUW9jVHVKeC1KNnZIOEk0Y2VLQVJ1RHg0b1pKMENHZHpIRTlKenNYWHVMcW1IQUFDZjRSRERMV2dERlFmX1E?oc=5)
-
-2026-12-20 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [El Patagónico](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2pibHp3VGhXZnd2SmdQa2xUODB1NWNxbGhBZDk4YnNxb01jLVFNTng1T29Ea3lGLXdVS0dacTFkRnpyNHROc0d2cW1ZR3pHdjNhNG40d1FkQXNKcVRhc2F1dWdib0c0ZlhESlU3R20yUW9jVHVKeC1KNnZIOEk0Y2VLQVJ1RHg0b1pKMENHZHpIRTlKenNYWHVMcW1IQUFDZjRSRERMV2dERlFmX1E?oc=5)
 
 ---
 

@@ -132,6 +132,16 @@ Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2
 
 ---
 
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
 ### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
 
 2026-12-27 <span class="news-indication-tag">migraña</span>
@@ -149,6 +159,16 @@ Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1BwYmw0XzBvdXpSTE1CTFZDMUdLN2FZUmh0bTN6Y283LTF4RTRJMEh3NkNHVUNLUy1JeWxEX3JVd3JPVjBpVHF3SWtGRHA3OUgwaUtEdm1xZ3p2UjNUY3VRc29XeTdfZFpsdmhrSms3eXdQNTd1bW5uVHZXY21jTHotdGdxbjFqX1Q1WjdSY2V0eGVuNDlzY2doaDNIRENqeXg0bHFadzNTWTVZTVpEN0RCcFhYM0lmVmtObWQ0SjE4cFZVNmfSAeABQVVfeXFMT1VFdk5UTm90V3gxU2J4YWlSd2YyZUFrY2prZGQ4TEdSeHV5X0IwWmNhX21ocDFsZW11QUF2REsySGJ1OUpBMDB3UFdCbEVjWDFuYzY5VlU5WTRRMGNsNlFiQy1SSEtNM2RCZWQ5QXhDZDNNUThBRzZRS0NDN1hIbWI3SFc0NFJ4Y0JqdGxfWmM5UFBkQnlGVm1fWFluR090NW0xWDVNZzVJaE92Z3pWRVhDU1NmWDJUcVcyZklkOHBwZlJMYkpmMUhQdmluY2hWSV9HbHVXVDgtS0IxOUtoaFY?oc=5)
+
+---
+
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
 
 ---
 
@@ -222,6 +242,16 @@ Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRjhHY
 
 ---
 
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
 ### [Dormir a diferentes horas cada día podría estar relacionado con ansiedad y depresión](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFJidE82SU42aHJuNTJ1TW9ncTZtMTNrVDR1SGN5NFJwWVZMLUhQamlDbG8wSmFzMm0xNEV1SU05d1hRb1hJOXh1NTAxMGJ3d2l1dEFXZER4ay00TElBczluYm9PdGRLUEpRLVY4amdKMUprQzV1Sm92d0hVYzRlWHBxVElXVnpBWmVzR0VsZjhXaVI1OHRnQVFmUWlkcTFYR1lSZVVQYTd6cTV4bENuU2dCcERFRU1xWFFlbmhIN3Z2QnMzbnRSZHMwZ0lLN2J1?oc=5)
 
 2026-12-24 <span class="news-indication-tag">ansiedad</span>
@@ -289,6 +319,16 @@ Fuente: [Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMiigJBVV95
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [NEA HOY](https://news.google.com/rss/articles/CBMitgFBVV95cUxOa256bFpodzlaZzZXdThCR3JfdnhiUDJ4aGsydVFtT2RTMW9ObjZiY0RKS1Q1RE5tYUxSVDFtZVFoRU5fcDNsYWJNTmxxM2d1c0JrUk1JTXFDc0NpSGdfOGtYM29Ob29tbUk4Nm12VHZtdE5qeldnb1JsZVl3OXJpeko3UTJGQXd4cjVuN3BwWjR3T1ZNenFZYTkxNi1qb01HU3d6WkxvVGVIRFZZdFAtbWIyYnNDdw?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWZSQ
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [TN](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQUJpcUFYSkc3eWVod1VuX3ZmRVlGb2xXN19najJZOFhGaHhlaUpiUFpRRFlrQ0l0Uk5qbE1pX0E4aFhNS2VpYnpuUjVYUmxlS0F6eGlLREt4bi1kMWl4aWd0THFIcjFDNEVROHA0N2ExM0tUcExOakJlSTRUQ25BYTl1ckc5amh1Y2NJOWppdUZEWUkxbC1XNmxaSE1zZE8xZEY2ZWJ1OHhYX1NlWUJLWmx4SDJpTzJBeml5TlFuVXd2eGF6R3VpZUJ6cDdXT2VHME5YR1QwNFJsTnBxeTdaUFVpYlAyNGZ4MG1CddIBgAJBVV95cUxOWDlJQTYwTW43ME5BMTEyQkJscE82MTNGT2FuLWVhRjgxZ0ZQMHF6TFk1RVc5ZFBBSzVMM3podExRYzRlZklIbGV0cGx5dmlvRlRHS3VTYlBLdW5BN0RfZE1jVmRzZGRTb1poRnVUOU1QNnFMdHBFSmFEbUZzc1RGRXFHdTNUYzBIZXJtNG5lbEJSSm1BLU1xemJic0VsVjJyeFl0SjVELS04dm42Yk50RnJkZHZvMksyM2VzOG51YUJZejNJZHUtZHFNOURoLWpOMGNPeU5rbWVzTk5wOFNJVlp1ZlV0ZWNSMWwzZGNzdXp0OGExUVNIaDM0dEl6eV9D?oc=5)
-
----
-
-### [Tristeza o ansiedad en estas fiestas decembrinas; así puedes pedir apoyo en la Línea de la Vida - Su Médico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVkdHSER2MThoZnJLd1ZXUXJ2TW9YX1J6ZW1vSkoyTFltT3k3N2dBbmU5dWhjN0ZQN0ZzdFFiTVVZenlLdVROS21ZME1ZbFNURlM4YUFESDdYXzBhdDVxTmh4YUNlYy00T1N3Z3Q3ZG1oQUlpNmFMUDJYVDZIeU1aRHRtTm9JTUFrV09sMl9ISmEzNURTSWRNbmZ3UkoyOC1vaGdObGd5Rm9ob082X0FKc2hWbnBYR1U5dFRQck82Q2NHeXhBLUoxRmQtOFc4aDdUWWUteHVYOGpoaWlXU2ptbk9jR1FHem8?oc=5)
-
-2026-12-21 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Su Médico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVkdHSER2MThoZnJLd1ZXUXJ2TW9YX1J6ZW1vSkoyTFltT3k3N2dBbmU5dWhjN0ZQN0ZzdFFiTVVZenlLdVROS21ZME1ZbFNURlM4YUFESDdYXzBhdDVxTmh4YUNlYy00T1N3Z3Q3ZG1oQUlpNmFMUDJYVDZIeU1aRHRtTm9JTUFrV09sMl9ISmEzNURTSWRNbmZ3UkoyOC1vaGdObGd5Rm9ob082X0FKc2hWbnBYR1U5dFRQck82Q2NHeXhBLUoxRmQtOFc4aDdUWWUteHVYOGpoaWlXU2ptbk9jR1FHem8?oc=5)
-
----
-
-### [El apoyo familiar, el mejor escudo frente a la ansiedad y la depresión de los adolescentes trans y no binarios - Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObF9IV3BsakdSaUt0bUFFYWkydl9tOUJjV0EwVTNXeVJmTkVYTFBpVzZkU2o2NXpXd1BOTy1xWnBwMHNpQ1BUWVRYX0tZbXE1czNIdEdDMzk3REdVSV9RLWxuN3IyLTZPbHBEM3Y5am5XcFlSdTR1bTkyWjNRSDdsWExVclQ2RTVHaEFNY0lVY1JIRU5mWjk1WFR6NlRLdmtJaE5HaXNPakZLSHpKWnRDZGlOODRQM0p5UTNyX2huLXBhOGd4empzUw?oc=5) · [EL PAÍS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPemQwUldVNEYzR3hKUG1peTlYdTEtWDBHaUJSa0RiUlZBSlhDb19ta1B2bUJMaFRFOU1RUGZ3dnpOdVc3NWwyenE5alZTcHZRUnE2NFlvRm85OHZDcHQwLThpa0twM0IyM2dmcWxwYWdwUC03U3NNMjh5S1ZpZWxfLUxUX211RExjaVlVd3FFbjlYTUJBQXFhUDducDhqX3FFUDRMZ3VxVDdfWmx0MkRSV3dBUUtRaHRrTFQ2b1paMV9SalBLMjRQUmUwc2lXam1sbFZlQXBTRVpGMEdKRFg2TXFNMmVLMHdmcVVUZFZJSdIBgwJBVV95cUxPc3V6UVF2STZ1NVprUVJ5ZHhGb1lLNU5kOFk0anJpcjVLRDlzRHZtY0FKQml2X1B6bEw0bk5tSnliNzd3REc3OE1zZ2FNLVI2dmI0ZGlvbFJxMXo3T0hhNWR4cXZzUmZ6dlB6ZFRRNDFxZTdsdm1oNFhEUnNCdkRCMklJUnB1R2ZqMmdMZFZGR0pLSy1DbW5uVFR3OW5FX1AzQWdJVlV4WGZ2ZDFrRzJHLXJ5cG1SRjdkTHVkYzZJTWVVRm5WWVhRNGZRM0wteWVKbk42eXNzMlJhYk92cmJPWU1md1M2T1dGS1J4Q3VmM3A5c1FYR19pRWlPMHpHak1VNzJN?oc=5)
-
----
-
-### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
-
-2026-12-21 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
-
----
-
-### [Un neurólogo y un paciente desmontan los mitos de la migraña: "Considerarla un dolor de cabeza es como decir que una neumonía es un ataque de tos"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hidatidosis (echinococcus granulosus infectious disease). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hidatidosis (echinococcus granulosus infectious disease). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/echinococcus-granulosus-infectious-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre hidatidosis (echinococcus granulosus infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hidatidosis (echinococcus granulosus infectious disease)?">
-<strong>hidatidosis (echinococcus granulosus infectious disease)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>hidatidosis (echinococcus granulosus infectious disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «hidatidosis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (4)
 
 ### [San Luis realizó por primera vez una cirugía de hidatidosis cerebral múltiple en una adolescente - Radio Popular San Luis](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXpUM1RuNjBjMGNES2ZRekFrc05xUEpHZC1UblZ3VVMzYXVjTmZDVWh5RXNEaUNoYWFFTFc1NUpCb1FiSHpTcVZqaF9QaUtBWlJSWlk0T2lkdmlsRGY3T2EwWi1La25mOW5JZmVRVHVDbkRKXzVYOXdFbUYzOWVMOF9ZajdQMkhEd19SZDFnZ1h4SS1kb3RNUHE1TVA4ZnRaMHVZTVdOc2dJeTlfZTFEVGZvZEw5cTJrb2J0bDNvNld4bFNxUGtDanVMLVFKclhjYnVkbEpKbmdJbWNuWVHSAdsBQVVfeXFMTllERFkzZUgxWnRtcDdwNkROYnIwVDhBbGlVcEhBc3o5OWVocktKT0xoTjE4bmhySzhnaVZKUzhRWG14UTlLZWh5b1V3aVYxSG1TRzAtRS1fMXBxZGlTLVc3aGlqTXJXWDRWSkZ2LWg4alBPczM0ZlNEbWZ6WDl4OVJ1XzdPaHQ3amp5UnVGMjByYmNRN2k4NTdaS2p3cGlDSEhJVEJsNUJOTldHdkJDclRsNUJZV0N4LWJ0T1dOSUxiTU13UEJaeEZzT1l6ZHgwazhHRFlFU0tOVWpZ?oc=5)
 
@@ -61,14 +61,6 @@ Fuente: [Fortuna/Perfil](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaE
 2026-12-10
 
 Fuente: [Diario El Huemul](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3RQdkwwbHlhVU4zbGtlSXJVNEk0S0RtMmpTWUhIUHU4Ql9idUl2MDJ1a0xDRE9GVXo4R0l2ZlV6VWhOdGpfT19YVGg2c0xoUkcwaFNKNTZ6c09Zb2IwdUVPWlZ2eXZSNUtuZnY2TGZOTlVRVTZQckRIZ3I3cmFrelZyVUh1VWdfZnY3cE1MNDVhRVFld1ZndlcwbWNjNHA2eFpsNzhVNjJEeks3VzVKZFVJSnRWNmJDaFNROGg2c05KZw?oc=5)
-
----
-
-### [Un quiste hidatídico roto en el hígado de un adolescente de 14 años](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzJvaHRFU1phek5jLUV6cTJQemtQa2VJeTd2SVAzVGZLbmZPSHAwcGV6MFVCS2w1NXpLSU5BbExLWElCZDZGZmRZNDdONkdaY3BFU3JmWEVOMllFemwtajJfLU5HRHBTR05FdHNCU0VydzdYaXlkdTE5QmhfVzl4VlBjWldYOXo3VExGSmlZbk1mY0swdVJBYzFzMzBvMGQ3WTBSMVRCMWM?oc=5)
-
-2026-11-29
-
-Fuente: [Zamin.uz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzJvaHRFU1phek5jLUV6cTJQemtQa2VJeTd2SVAzVGZLbmZPSHAwcGV6MFVCS2w1NXpLSU5BbExLWElCZDZGZmRZNDdONkdaY3BFU3JmWEVOMllFemwtajJfLU5HRHBTR05FdHNCU0VydzdYaXlkdTE5QmhfVzl4VlBjWldYOXo3VExGSmlZbk1mY0swdVJBYzFzMzBvMGQ3WTBSMVRCMWM?oc=5)
 
 ---
 
