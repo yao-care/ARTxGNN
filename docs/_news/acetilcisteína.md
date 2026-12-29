@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetilcisteína. 10 indicaciones predichas."
 permalink: /news/acetilcisteína/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Acetilcisteína
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetilcisteína?">
-<strong>Acetilcisteína</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetilcisteína</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteína con 
 <p><a href="{{ '/drugs/acetilcisteína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (19)
+
+### [La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+---
+
+### [Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5)
+
+---
 
 ### [La Universidad del Aconcagua integrará un proyecto interuniversitario clave de inclusión y accesibilidad junto al CRUP - Universidades Hoy](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQldzQUV4b3l5N2I5MzhHaFJBZE4wUEJ6MWwyLXRRaTQyc3g0dFVhbGJ4X0xYUzdxTWVFNFpkRV9oRXZmR25VVVFwWFRyaVZQMTNVNnptNFBUWFRiYVFyT254Qm9sdGxHamRtZ3MxWEFHZWhOZklhREZ2TnZXNklyaC1GSl9nT1FjRm92UjZzc0NWNDk2TlBucDl4ZDctSG9pMHl0THdYX0ozTjVhamtQenU1M1Q2a2laNUJHWG1GbmtqWmdlZVA1Q0xrQUNUc0t4TWxJZHR1Z0dYZmNnVzF2a1Zua0gycC1raG9Ld1QtbDRfTm12?oc=5)
 

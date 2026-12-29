@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 17 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 16 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (16)
 
 ### [Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
 
@@ -157,14 +157,6 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiyAFBVV95cUx
 2026-12-08
 
 Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMiygFBVV95cUxQazA1bHlVR0E0a19uMzZQY0tqQ3J4WEsybjJ1RWl3OXR0MU9OdmJoYTdBRHhUeTNubHNZNUZCREpwQ2tycGxQUUlTazVRYU81TzFTMVpKX0d6VUtDZjdJMklyM1psTDhOeXlacEJ4bjUtUGhGOUlIdDJtcFp6OVRwR0JWWnZobTB6SW5iWWxnOWV6REQyTEhsd3h2aHRUSk9abFRMR2hPdTBlbi1QNE1VOEZ5Z3ZVeGxRaHlmUlU4aU9jTkh4QlR0c2l3?oc=5)
-
----
-
-### [EPOC y tabaquismo: dejar de fumar es posible y pedir ayuda puede cambiar una vida - La Capital](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUG14WGxhMlVIUnJNaC1BdEMwYUVWYmgyX1IwOUVkNkI5VmE1RHhJV3IxUTlrQ01hRWtiU0JfS2FVODRSV3RuaVpNMTQyM2d1WTFzQldzRHdYeXU4THptOVY1b0hadzF0SHhmU0FRN0pTcEJoQmUtb2hPdFZYWUNPS04tckRPSTVGejVSVmtmQ29GRWg3bi1QWTlGMlRUVUJfcnZ1WnhpX3Ewa1B0ZGpaZUNJaHB5QlNuclVEX2tPaExoRk9aQmfSAcsBQVVfeXFMUDFUQXBmSEtqS0VoNG9IcXFCdXZYZ3N4RU9qY0MySlYyOF9nQmdWUjlJQWdvWXJkcTNldGN0Q09mVWhIam15OUgtaV9KUFY1MDVCY2FBSG0yVXBjUDNXYnMwYmg1bmwtMC1fY3g4UndYNWZqOUJKaU5jSkZNbkM1YTJCZ3VJRkE4MTJCT1FaU01BQVZRQmdpWmVVS2hZaERaN2pOakxsZUNRZ2lZZ1A3S25qNVBDcV9zaWtldDdUWUJsclU1NFNxT2JhWU0?oc=5)
-
-2026-11-29
-
-Fuente: [La Capital](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUG14WGxhMlVIUnJNaC1BdEMwYUVWYmgyX1IwOUVkNkI5VmE1RHhJV3IxUTlrQ01hRWtiU0JfS2FVODRSV3RuaVpNMTQyM2d1WTFzQldzRHdYeXU4THptOVY1b0hadzF0SHhmU0FRN0pTcEJoQmUtb2hPdFZYWUNPS04tckRPSTVGejVSVmtmQ29GRWg3bi1QWTlGMlRUVUJfcnZ1WnhpX3Ewa1B0ZGpaZUNJaHB5QlNuclVEX2tPaExoRk9aQmfSAcsBQVVfeXFMUDFUQXBmSEtqS0VoNG9IcXFCdXZYZ3N4RU9qY0MySlYyOF9nQmdWUjlJQWdvWXJkcTNldGN0Q09mVWhIam15OUgtaV9KUFY1MDVCY2FBSG0yVXBjUDNXYnMwYmg1bmwtMC1fY3g4UndYNWZqOUJKaU5jSkZNbkM1YTJCZ3VJRkE4MTJCT1FaU01BQVZRQmdpWmVVS2hZaERaN2pOakxsZUNRZ2lZZ1A3S25qNVBDcV9zaWtldDdUWUJsclU1NFNxT2JhWU0?oc=5)
 
 ---
 

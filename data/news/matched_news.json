@@ -1,33 +1,580 @@
 {
-  "last_updated": "2026-12-29T08:06:18.072408+00:00",
-  "total_count": 1496,
-  "matched_count": 1375,
+  "last_updated": "2026-12-29T16:28:41.943098+00:00",
+  "total_count": 1499,
+  "matched_count": 1392,
   "news": [
     {
-      "id": "f22e7a7fd3f8",
-      "title": "La carrera oculta tras cada medicamento: plazos, equidad y el valor real de la innovación en España",
-      "published": "2026-12-29T06:00:00+00:00",
-      "summary": "",
+      "id": "d319f9f6bad6",
+      "title": "Sol y piscina: los descuidos que pueden poner en riesgo su visión - El Mundo CR",
+      "published": "2026-12-29T16:09:27+00:00",
+      "summary": "Sol y piscina: los descuidos que pueden poner en riesgo su visión&nbsp;&nbsp;El Mundo CR",
       "sources": [
         {
-          "name": "OkDiario",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2c2ampoSlFGSExNQ3o5dWRSaFo4NC15cHMzQUlaaEhPQzhKOXBsTGlPRnhhWmVQWFB5UkhZVkZoc05MWE9NVEkxaEZzc19FN1pEbFQ5THBsN1VLNHpFX0VGalBoZVE2TVBfQzJSVDU4N1RET1VYOWhJc01Kb2U4UVlZNkZoS2s4bmdUUHNKaU1nX3c5YWIxTGkzSnhEVXBJN2ZQNnFOZXZKY1lnTXRyQ9IBtgFBVV95cUxNb0JXNzBpUkVmTXlZTlpYc2dDZUx4ZHVobDVPVkdxTVQ0c0F4VjhvdlhQTHhtSFlzOU1LUDliMG1qa05IcElTZHdPdWtPRE9DdDZoeWxYbFpqcUhFWVEzSXJreENCbm95cmxxajQtS043d3FuUkFzWWFqRlYyTjZ4ZWhlZkpJQnpGUjB4VG9GTldLN0Fyb0RrQXROS2FhQzdFWXlNX0ZTRGhpX2pVUjMyUjlmN1EyQQ?oc=5"
+          "name": "El Mundo CR",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2NZRGxfa3h0N2NXY0JHd3JHZ0tsY3B6T1k4OFRfS0hQUjlXM1NrQzBwd2VDNy1wd1R1QVhlV3pkQl8tYnZUeUd6UVh1aW1jaC1oREZxMVhJXzVjaldiYXdkUlozYzNVVVdPNjlOYkRjdnVBNnZSUG9uN1VIaDFiX0daaER6WE1zeTRRbXVSZFhaU2tvazQ4dFFqSQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bd427de1945c",
-      "title": "Un hombre de 37 años fue diagnosticado con una hernia discal tras experimentar dolor en la parte baja de la espalda que se irradiaba hacia la pierna.",
-      "published": "2026-12-29T05:14:32+00:00",
-      "summary": "Un hombre de 37 años fue diagnosticado con una hernia discal tras experimentar dolor en la parte baja de la espalda que se irradiaba hacia la pierna.&nbsp;&nbsp;Vietnam.vn",
+      "id": "65d127277d1e",
+      "title": "Vacunas contra el dengue para médicos y enfermeras llegarán en enero del 2027, afirma el ministro de Salud",
+      "published": "2026-12-29T15:51:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGVyQkVpSTVxbGd0anFJbENGdnItWFppZ0J0WWVpOThHb05QR0U1QjBqQk9xYmFBMk1mZ1RuVG5vSEM4NC1zOThEWnZZMWdLQldGOEl1MW1rQzFNQ3JuOEtUenRheEJSbUNiTEp4QXRtQ2VhcjNSMTRjclNLSlUyOFB5LTRpS0daZ0ZlZ003YXRWSkdQTTM3OTgwbC1oVlB2YVZPUEp3?oc=5"
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSHQ2S1puUWpnenAwOF9xR2ZQalc4dVEtRE4tMEhhSmhjZ0VRVGtwaG5oVkhad0R1eFY5UHFDSzRJMXpQazBDYnJMVEw4ZHpIX3ZPUndoZ1J5c1plRTdsbUJlMDRnazkzNDZBVGd3d1JyY1RXd1dOejlKOHJiWWtubWRqaGUyajFOcjl4cjRTbjFvUkhib1JyRW9ONy1Qa3VQZUY2TndHdEZRY3hKSWNINW80eDBmTWs3V2lIRjBRclpWeUdTZWhzTFNlNWxoaVhsdzJISHVkb3pHNE5KLTE00gH6AUFVX3lxTFBROTBjUi10MnRsVjJqMmFUQWVDcF9wY2NkN2t6emNyV3ZVTllRNDF6WXFlZ2JzcUNLM0QyNVV2NDVydlpndHF3aEVtb2FzMmdib2wtQ2pSekVyeFNRdDZPQVlSMHdjMHg1ZDBqVHJTT1lnWGNEME1VdHdKdmpMRktFYktlSFZ1dUs3Qk12T3lUT1k5djZzWV9KRks5dFM4Ulh3b1BqTFlkWFI5OVdXUkw0cExrYWJqV2pOdWFpZjJxbGFyalJPcE5kb0F4d2VTbGtzVTZMaHRjRlcwOW5yU2RhbjNaWnQyTk1MMVduOWswNUhxTnhjMmdqTWc?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "b0df027bbd24",
+      "title": "De una vacuna para salmonella a otra para dermatosis nodular: aval a 8 nuevos fármacos veterinarios en España - Redacción Médica",
+      "published": "2026-12-29T15:33:53+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa0tGNkJfZzFmSF9TMDNVd3dVSVhWejRXcUZGa25WSTRWYkpWLUxUMDhNWDZmTm1QaUI1UjZhYlVPbHN1RlNTMHpPRUlUNENBeXdPWWp0eXdLSlhpc0dnTjlMTTY3Z0tuUDVJRUUtNHdKcUROc2c2R2FhMVhBR2ZNLUxUNDJPX1EyNjh6Zk1QenYyTzR3OTVNeGdxVWlxQVhzUzRYRzREaVJZbm1VRE5XZFNKNnhLeklDTVl1ckFrSGtDZm5ma1d3RHJISURQSDJIQkVpb0owaDlnbzlMblhEd2JJSWkyM0JlNmNwV2wwalBUYWlmZV9TZNIB_gFBVV95cUxQSXp3X0FyeGlUSG1tZ3ctby1EeUxaTkNKeUJqV0lUQWlPSFdsRUlqbFN0aXE0YW51LURvd01vLUwyUlFxQ3VnXzkyUUMwMlpTZTJyeXVleW1JbGV0OEVwS0ZkMkg1WGNxSkxLZUd0amV0bjc3T1BPak1mVVo3ZjdvbUN6ejRhSWhCZzhWTHhkLWdzTGJZRW5fZm5lMjI3QXhmWnVSR0E4ck1wb1ktN1pCemZudzFBMzFYYno4NkdNSHlQQlVCYXZkc0R4RjB3SEdEb1hBVTI1cjdsalg5T2s4cTlURmlrSVFWSlBOX1BleHNMQWNGVGZmVmFMc1dRdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "715b8d41bf67",
+      "title": "ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13",
+      "published": "2026-12-29T15:27:33+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Canal 13",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "drug",
+          "slug": "omeprazol",
+          "keyword": "omeprazol",
+          "name": "Omeprazol",
+          "url": "/drugs/omeprazol/"
+        }
+      ]
+    },
+    {
+      "id": "cfc963fb07b6",
+      "title": "Supervivencia al cáncer alcanza el 70 %: cinco avances médicos que marcarán 2027",
+      "published": "2026-12-29T15:23:42+00:00",
+      "summary": "Supervivencia al cáncer alcanza el 70 %: cinco avances médicos que marcarán 2027&nbsp;&nbsp;surnoticias.com",
+      "sources": [
+        {
+          "name": "surnoticias.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjFSTVE4SGR1T0pQU3hvUGpoWDBhaUtDVXJJUUZ6dXloMXRuRGlMVm1JdFFWanZ1UU5LbDJqMVBmMVFDR0NTV0Y4c2lNZ2hQSThiTUZLWTRKenJmMDBKdktEcDNnYmVoWGRYSEc0WkVFclNZdWZZdzFKd2xIOGxoT0x2US1tTzVDQ2dtYm1iT25XOVo4OXpiRUFsMHFsOWszc19XM0xzLWw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "fd229373fdaf",
+      "title": "Sanidad comunica un desabastecimiento de casi tres semanas que afecta a un conocido tratamiento para la diabetes - Redacción Médica",
+      "published": "2026-12-29T15:16:49+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRUtEdFEyLUlJT2tGU0dRbnlsLUZ3QnVMajdnU0FMNFlmZWtqbTNqTGlfN0FTLWhHMnNFYlRRelJjQm9OOUFvaXVpMGwwSVByUlo4ZEhhTGxwSlVqZzUwYlE5NzJ5VGdRclRXT3JQdFNlTHFuTGZzX09wZkhyYWpHWi1DdTA4ZlRKbm56OHdwNkJnVGJVQnQwdVJTZm5jZlpma1NBYWo3eVlvNkpUQUZrUkdsNzJuY0I4Tmp1SHdOQ0M2UDRsVWhQaVI3dEswRUNzdmtzeVpacndnby03VTIxVXdTcHBTMzNhRmpuQkhhaVQ4LWRaOHNXVWI2NW1McDJHdWZBR2YxMjM2ZTJBWUVfdHVaaGVpNVByQlV0V0xzUdIBpAJBVV95cUxOQ1lnVkpiRFRaLU5Ick4ySGo0T25xYlZuTEYtRF9JMzh2YnFYSmd4Q2V6b0RoVEhEVUZ6LVlzQ2ZxQWU1WTAxLVBiTzVxdWFlNTg3bjRBYVdVMVdIME8wLTdpZWIxSkpoaDZKTnFudC1FQkNFd0RoTkl3WXluV1FKaXhJckhfb0FFZmxFOWN4X1BRdE9OZ0Q3M2o1bGFiaWJWVlhuOVpHbkNscXJPQnM3WjJZeFZINmNYSURnTHBsRE11MndHeHJGZjFJV2pfSUE5Nk4zMVZJRXVGU294a2N1RkozSkFaNnQ3TzYtNFBPeDZFWTR4NHdxNGZrYnBtb2FyVE1McVdzbVBhOFVUSlpSZ2lycC1OaklhUjBpeUpuT2tnelVt?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bfef775111f3",
+      "title": "Estos son los 46 medicamentos financiados por la CIPM en 2026 - El Globalfarma",
+      "published": "2026-12-29T14:46:12+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03MXVCUE1NZzBHWkpnUVI0eGVUazJxUS02UENRb0FzVlNnQzJTQ1A3U1kzVmVVaTktR25rMGhYY1hxTHZqb1J6WnQ5cG9TWjhxeURUZkNrbV9qQmNkRi1tSk9NMlNuakM0NDAzNnF4Z2dMY1daQzBXVHdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ff78d74c7425",
+      "title": "Algoritmo permite a hospitales emular ensayos clínicos sin compartir datos de pacientes",
+      "published": "2026-12-29T14:06:12+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "saluddigital.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFR1YmFfN3hKNFcySHIyOG1KclRNTDF4NFN6MVFMSzJ5dW1QN01YUjBKcm80THVHRElKWGs4QmJDdVg0VldIWkZOS0NHbFNxSWZZRHhtMlMyMlhpaFozZ2h2R1pWR1lISHhFWGdwQlFfMThteDBJNHlBZWdBZ0pkUlZsZDZoclRUbngtMEotTmlOXzNkRkhJVTdGRWNoZGxxTkptalNyLWZBamx3SEFGYUVlMHdGMW1QUEFDSmVkRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c2dee8de8a74",
+      "title": "Nuevo centro de oncología e investigación amplía la oferta de servicios contra el cáncer en Carolina - Medicina y Salud Pública",
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "Nuevo centro de oncología e investigación amplía la oferta de servicios contra el cáncer en Carolina&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbGp4b2l0TXM2YS1WeTdRY0s0QWVDMmNhaVNvcW1xZHFWZDBFak1tZmtOQXVuRjFGdUl2UDBuSmtILVJ6VGI2a1hxOElINV9BdWNXUS1DWXp2dFdGT1VpMFZqMWZVT2ZTYTJGa0ZEd2hJYk9Hb29FYl8wUFNfY3gzTGVTV3d0Q0JJYXlwb0Vta08zdFM1MEhITGwwUHlZXzVRZHAwSTdkRVlGbFBsVUpjSm0xUV9uRC1zY19ZWDFJVm0yM3Nuc2tTeHN0YnRBNl9qa2haSExuT2xUeHczYVhtbGxsMVNwYTBHOHNuOXhuTEZHOHVRVlNSdW8wNVBOZy010gGGAkFVX3lxTE5UYkozam9VWjQ5VWJxNFF6ajRIU3R3a0pRM1JkNktMQVVwa3JvLThtNEdnYWtoZTE3MmRUNkZON1JCam1BR2JZYlRsZ0w0WVdXMGJ5YTdTTUJyazlxMDhjeGpqY0hEdnFFSk1Eang1R0VXcllMZmRsRXZSU0Q3RDFTdC1QdHJRb01wQ18za0lhR0lWWDJPOGd6N2tsc2FyUFp0QlBBbU1zSjRNSld5Wk0yaFFDSktxV3pUMGVmTEpqeW92bjJLRWYtMXgxeVpUYnZNNkctMFZjTnVFNlR6dVJMSXBGNGxLRG1BVk1GdGt5cTBFSnNRam11ZnpQeFl1UG9OdTgySmc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "0d06058b975e",
+      "title": "La escasez de 900 medicamentos pone en alerta a farmacias y pacientes: \"Mucha gente entra y pregunta, ¿tenéis este? Y no lo tenemos\"",
+      "published": "2026-12-29T13:47:27+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "COPE",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPaFpIZ3FTVHlyWnpNMFdmcTZxelhSMl9STGFubTZHRmx4cXJqZGFhaG4yT0tRWWE0T1gtMG5WZk03Rno5dDE4ZkhHd3VNMGtIUHpieVM4cHBqbm9ObFVCWEtkYVY5RF80WG5ZZ3QtU0pLMzdRQTk0OHVsOEFxU2R4aDRaNGtHMlFCYWpPYlVtQU1jaDZCQmtQWUlyY0NFNkRmT280d2F2eWpPc2o5cEE0cVE1a2ZDZWZoLVVHMWota08zcE82N1h5cUZmN2FmT2tDMGQySEhuLXZJV21uSjZVekRVOWtGT2Zwek1nTVNYOWljWVN1dm1jX2FNQ3RmaEtsV1lyQ1I0LTFBZVc0ZEhBWVhnWjBTV2lVMUtN0gGgAkFVX3lxTE1rLV9fV1RiLUltMHRXTFdUNG1scEoxVDhFbURMOUF2Y0ZmbmozVmdKenhkS2FhRkdUZkZ1VkxVYTlIYXJiVzU5NGtSZENvSXBsa3hPRGd5elNrOUZYQ1p5bTBUMEMzWnpMenNwbXpzelR3Z1FXN3NMaWdDaUFUQWdfakRhUzBLNFNrcVBHWjFpNFc5U3hSend0TmdYWHdjd2MzYlF1WDZKU2RWNHNCdS1PR0syd1ctMzNiMFpaWk5USDRrREM3Vml1TWpJS1ZkWmZXM1JnN1BWZGxHbUxBcVBmM3c2aklNdWZYcjdTYmE4M1RiVnJVdW9uWmk3ZHdMbktuTmhMMTlQVDJCaThpVkU4SHlMSEZtWGtiRVdyR09uUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "93c6a24fb828",
+      "title": "Valencia autoriza un contrato de suministro de medicamentos para los centros de la sanidad valenciana - El Globalfarma",
+      "published": "2026-12-29T13:20:41+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1p4M2JXU1JRbnF6aHg0ZElYS19Ba3JOTEpFNWgwRzlZX0ZVRFpyd2cwSXBMc0dhSFpic3UtVVcxVEhBOTlmVFBuMjlMbTlQdjFxUDBFc0lLVmZpb1FVdnhHNE1va2Vyei12X1pJY3JkdmZtUjdCQ0w1T2ZhQzZQTEdsbE5oQmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d460c7009911",
+      "title": "La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas",
+      "published": "2026-12-29T13:03:31+00:00",
+      "summary": "La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas&nbsp;&nbsp;ConSalud",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco"
+        },
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis"
+        }
+      ]
+    },
+    {
+      "id": "560e75c7e3d6",
+      "title": "Cómo se presenta 2027 para la Enfermería oncológica - Diario Enfermero",
+      "published": "2026-12-29T13:02:19+00:00",
+      "summary": "Cómo se presenta 2027 para la Enfermería oncológica&nbsp;&nbsp;Diario Enfermero",
+      "sources": [
+        {
+          "name": "Diario Enfermero",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVnB0VlZIUTVLaU13V21iOEVsNHVzQ0Nhelgtc1VGbUJLY3V6NE8xNkdiUG5TbWVPLVM5XzdZSmdRMlFNR0h6RFNyZzFCRm1oLWw5STdFYV96dVRWWnVZSU5mLXFTUkVyXzM5VVJXRkNTTXg2eHRhU05WRUk1VmRILS1Od0hUZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce43a3101bac",
+      "title": "El tratamiento oportuno como prueba del derecho a la salud - El Economista",
+      "published": "2026-12-29T13:01:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXhWWU9weGs5WmNNcjdKQlVkRmcteXk0SGVkdEtWY3pwLWJ6YklOaFotSFhxYnZSUzNLRzJDRWphdUdFYlpUZkstWjQ2R0o3X0F5eHBlUnQtZjA0OVdKNjZxeVcwb0pabE5YNVh0Vm9Kd2dtdHo0WHE0akhRLXRmUmhaXzNxaGtpY2dFMGpEcHZCenJqYTV6WVZHekFPZFhMRzh1WdIBqgFBVV95cUxQNE5fbEJra016NDBTWjAzSHZvWDVDOHJpNzVjQzJLOUxRU01lMjVzQ3drTG9Zckg1NFZwdThiWUJicFFaRVh1R2NqZEJ4cHdBQXp3OUhXeFRTRFpUcU9Gb0c4NjJXdk5uVTBSZ0NNT21hQkFfbm9iU3k1LVEzSVUxNEFNY2p4MEMxOXEwMS1lRmFvemZOdF9fTldoTngzUHVLb3luWU1aUGZtUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "95e0d1ebfbe1",
+      "title": "Medicamentos, discriminación y barreras de acceso: las alertas de la Defensoría sobre la crisis de salud en el país - El Tiempo",
+      "published": "2026-12-29T12:46:20+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU1paaEVZbFhLeHV4aUN0bjhWTWk3dF9kUVJTWHpKLVNHcGxMcllXMmRnM1pEWjFuWjFkeFJ2aHN1WU5aQkRKT3VCSEJrNlVTX29LZGRFYUQyNFZyelJ2VFpmSG83OVdOTjh0Q2x1VUNJaGF5enB6aDZvcTdUNXJPQUUyVm5IX3FwN19rMkh3WlM2bWswNUdDZ2hpMS1CTHpQX3dsN0FyZXZ6ZW1YcmIxMERqNEhuaExWNEFmbGtLNDJNTDZIenlkZzIyRXVfNVM5MzJxTzFoNlpJSy1HQzN2czFzVXQwOXUzVTdNZHdSR1hwcW1tMnBXR1F4SVFpRlVnWEFGdDFXWG02d9IBjwJBVV95cUxPR1pCZFpPSVdOOENoWEs2N2VGT2tNNGV6TWxjR3FOMU01S1NnYlFUTlVyOTRLVk4yWEV0aEluRC1VQ1JMaFFxS3NxNnZJaVg4dWJkSVduOG9KTjB5NjdDdXNCclNXVTlyY0s0Q0Y4SmhDWlhxLUp2WTNqMHNJNXNQdGI4RENRVFlUbHk2cnl1SGwxWWE1QkRDcjl2QjFQeG5fUkpta2NiQWpOMXZtdlZkTS16Njl0dUdUaDNCcEZiSlpCSW5CRi1KTUlHUTJJbkl1RkpNQUhfcFZuajloeUx1alhPWTgtZldYQ2pKeTlWSkk1QWVUMWhlaEdCWFpQc3dEdW9TVkZxX1ltaGhPVWd3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a057e5badc60",
+      "title": "PAMI elimina los troqueles desde enero de 2027: cómo funciona el nuevo sistema digital en farmacias - La Voz de San Justo",
+      "published": "2026-12-29T12:31:56+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "La Voz de San Justo",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOFd0RnF1aUdKc0s5SmhzMUVYelZlVjVneU52a1RldTd5OXhQa3FBSWtGcjczcFJTRkw3N0pZM21VbFBjLTd1dWRmSzJGek1UNHluQUpGdEVhbFk1VFFmWnhoZV95TmdEMFZ5VzdPY21CZmtTTHRmcDdVbERDNzEtNFNacXdXVWJEQ3BnX2UxNEllbEphTG5zRHhqNkNNbm5DVlFERGJTVUtCV3FTRDRFSW81ZUVRRW9QQ20wTDRrX2c4dzEyTElDczBTYkV0Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9e9e853999ab",
+      "title": "PAMI-cambia-la-forma-de-retirar-medicamentos-desde-enero.htm - Radio Sudamericana",
+      "published": "2026-12-29T12:16:10+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Radio Sudamericana",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ3U2OGY2SW9rTzRsMFN0bm9tWU5pUUpqWmdZeFFuQ1owRUx5ZjlyYXVOa0FBMnBNdlNZd2lIQnd4NXVBZmZ2RzlPSEJIR0lBM1kzTVI0ZUxfc1E3WmtjR0tvT1M4YzNQNFNWX2Q0SlpHTzlYclZmNXMyNC1mZTBqRUpTUFA4UGxDRm9GSUJQbnhVQUwxTTNHd1NsellieWFSZlM1dFhKZGIzdmR2ZVBFVU1QZ0VrZVNESmtlZzlR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fd08b99494d8",
+      "title": "ANMAT pone en marcha una declaración digital anual para establecimientos de medicamentos y tecnología médica",
+      "published": "2026-12-29T12:16:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "https://inteligenciaargentina.ar/",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcnlOX0Y2RWtMa1g2RlBxQWRBZnI4RWpZTGx3bG5vWVQ4c1ZncDVYS2R1OVRWc2p4ODl5SVBoT2JHRDRwQW00ZVFGaVg0YUstNy1uYnprN3l3NmRKclEwX01oSVJiWnBrMGVQUTNlY2ZzSF92NFNqNGs4TjVtV2JuaFJ2Z2szVVpkMVZzQ3VxWnJxY0VwN3NMNU1UTk9hdXVwWUUtcU1RV1g5dXlLSlZpaVlLeXJWSm5haFJKTUh1RHRDQjFpWVVtS2laSmdzRjBjRUFJMXI5Uk94eDhPS3QwNQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ada21172deed",
+      "title": "Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa",
+      "published": "2026-12-29T11:46:38+00:00",
+      "summary": "Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal&nbsp;&nbsp;La Prensa de Reynosa",
+      "sources": [
+        {
+          "name": "La Prensa de Reynosa",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal"
+        }
+      ]
+    },
+    {
+      "id": "f498d9966be0",
+      "title": "🔵⚪️ Senadores impulsan una moción para citar al ministro de Salud, Luis Dyer, y exigir explicaciones sobre la crisis sanitaria, la saturación hospitalaria, el abastecimiento de medicamentos y las medidas frente al fenómeno El Niño. El pedido aún requiere la",
+      "published": "2026-12-29T11:32:43+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwNDBjY3p6T3RYNnRWMklTTmpWWFhHclQ1QVR6ZlktX19ZSkpYMUo3TEE3eGRlbUNqQkJiMmRxb1N6cy1IN3BueTlXaGJDaTJPbUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4c57afa8a48b",
+      "title": "Estos son los nuevos medicamentos veterinarios más relevantes del cierre del año 2026 - Animal’s Health",
+      "published": "2026-12-29T11:25:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Animal’s Health",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejRXOHVQZmJjbGRaeVd2U25NeVdnQlVwR1Z4Qlo5QWNfMmxCVnVGSUFRd0paTmxmNkpBUWVDdkEtYUFxWFcyUUdLS283bkEyaUtMQUZSNXA4SzFSWF9FZi1GMlkwdjktc2k4YTd4RjJqY0FDcGtvQXdnWmhCcm56Qlo0NlpRblJfbGk3dU5ocUE3RFg3dmhmMk5DWkFxOEhYVTNrZk5jcy1KRlhHOUktZtIBtgFBVV95cUxONGZTVllGaDVsb04xSzYtQmV0eVJEcjhvV0Rnb3NGVEhaLXFISjdfMW5TTnZxXzhUM0dHUVczOFZiWnJIZEVEaVVLM0c0UEQ4WG9GZmZVZ0FCZjZ3VEE2OUEydzlUTFFKM0tQcWJPcG5sdU1zdEU0MFlRMDA1MWluQm1Ya2E1UVh5OEJLYmZJcUtXMnhkY2p5T2RaWHJNQS1yb1d3Vm96WUR1Yk5Zc1RQNlhPWUhpUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "367bd9571542",
+      "title": "Un jubilado sanjuanino le ganó una batalla judicial a PAMI por un medicamento oncológico - Diario 13 San Juan",
+      "published": "2026-12-29T11:01:24+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Diario 13 San Juan",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeUw3clVCWldmVmVTUFZ0RVhESlRPN2FDWklFVEpBMnBQb01rSncwWDZMWGdDVGM0QXJZZE02MEV2TlhKWTJQZHZUQjhsZEMzU0sycEgtaklibG05bFpQNFlmZjRjMVBfc3lUNm14U3lJbG4tLVJNbWFteDRMNkRXYWU2a2RYTmdUYUpHY3hoNnY3U0N6M1AwWHZ1ZWdTNW9NTGJVZGgyXzItM3hTVW5vdXBhWjhELTVqVjh2ZkRuOTR3ZU1zOTJSRmEwTUkwdGk5MlZQR19RNkNuZ2FUQUhDWUxaaEk5eEFtdnfSAfgBQVVfeXFMTXhQeFJ6T3dhTlJ5bjR0QjY1ZkhHV2Y3NXpHTzZfRDJ0MGdDV3RUSmFfRVJqY2c4anJiWnh4a1FSNGc5NHptVzZsUS1MMFZqMzBZckxVTHUxZTVPY2dDVFRlWTE4NEYtd2dXQXd6TnE4Vno3ZlBrWVRXTmgzTVhQbTJuODhlUm1XREd2RG5yN241eFFnSFM5SWxQZ1J0R3F4UW5RdTEtVUd2ckF4djlKV0hZbXU0QUhkcHVKaFNPZFNIUFd4MTZGbW8weHZhZUNQWC1nS0paMmtwaUFDOHNlclYzekNaZXdGbmlNRTZSSU1aUF8tWXlsUFk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b2ab9414622",
+      "title": "Aborto legal: sin medicamentos de Nación, 13 provincias los compran con fondos propios y 4 no informan cuántas prácticas realizan",
+      "published": "2026-12-29T11:00:35+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Chequeado",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeG5vN1YxbFhmbV9tSTMwdUtaVzNxaEFQNllBMm1kazVHd3ZiNFY1ak93T1FMX1ZvbU0tRk5HdmdaSUJzaGNPM3h3MTlmY2w4a3hxQ19oVVctRjFVaFU0RjltaEc2cTVNaUMwd1d5UXZUNWJIREtpZ0dIeVluWk5HOF9KVVEwbHV1UlAtaWtvbGJMeUU3ODlEeW9hRGNDaFlvZ1o5QnF5eGk5TUxFNHl6RUNleHhyMW5rSXFteF9wRkJWS2RjTG5pbDlfWDNuWXI1UTFVN2VFakp3cVh4a015dHE5SU05TjZOTkZFUHlwSG1VUVJKRHp3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7d5d90af275d",
+      "title": "Cambios para los afiliados de PAMI: ¿Cómo será el nuevo procedimiento para retirar medicamentos en las farmacias? - Actualidad Jachallera",
+      "published": "2026-12-29T10:15:53+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Actualidad Jachallera",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUk0wM3hTTksyVzVGTmpzbEk3VHgxdFJvd19RRU5FWGlkbVhfR1hYR2N6X3hERlpabTd0OTJlOVdaVGx0UnphejE3a2tBVVE1eGNJbktQdW9tcE5QSVpSR3FxZnJHUUx6OVVqRGFXYzNselh3TjJVY3pJZFE4cjZpN3VwUU43V2NjSzdtdDBDaGFKRHZHQTVFYXdvb2JONkF6eEV3NGpKMjNCMFVlUlFHdUt2RmVUVXdOajRIX1BYUFY2X0FJS2lfSXg1Wlotd2RkQlFSS3Z5SDlNQ2NsYmhTM2Z6YmUzWTl2cFp5TEdwbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "481906d6b0f2",
+      "title": "El Hospital de Badajoz prepara una vacuna personalizada contra el cáncer de pulmón para un paciente extremeño",
+      "published": "2026-12-29T09:53:45+00:00",
+      "summary": "El Hospital de Badajoz prepara una vacuna personalizada contra el cáncer de pulmón para un paciente extremeño&nbsp;&nbsp;Hoy",
+      "sources": [
+        {
+          "name": "Hoy",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXJ5TTJPMnE2NDl1RmV2emk0M1Y3Ynh1M2VTemJKaXRraTJBdExqbkN2amM0c1hpNWZCMEQ2UnRFOV81LU9Cc0FPRTBrZ1llcFQ3Ukp3a2xEb0IyanZOaUNiY2QyVnJQclpIZmp1V1BaX3ZNTmJVX0JNUGZ2SlVYVW9mNFlZUDlKVW9fdmRZV25rTlF0akpEa3NzNnY5TkpERkstXzlZSUozZGMzblHSAbMBQVVfeXFMUG8ydDNZSEhhM2pROG1CbmVWbk9ISjg1eHdyckNWRDBOd2dOQkdzN09wQWNVNXdHeHUxQmlXa2hQTjJtQ05GeEMtdmp2TjV6dXBWMGktbVNpeGk3ZjdpbHhFeklJM2ZROTBqWHVRYVNlWkRISVdzRnk1V1VMcU9uRS04NUlCWVViUW9hUE5nVmdtLTA2bWViS2dxOG9JT0wzZjJWMFhlVzQ4TVpVRURaWXRlbzA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "99a5f46d1ce5",
+      "title": "Sanidad incluye Mounjaro entre los medicamentos con rebaja de enero - Redacción Médica",
+      "published": "2026-12-29T09:49:01+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0JHcjhlZkJjRXJNRG9MQ3V0RFI2VmtOUjB3ZHVSQ05nZUFzYVdveTF0YXBxX0dtdmdIUlplNWp2MGZXMGVBMWl4M2N4S2ZXZVlBbS1LdWZJX1hyRUR0TGNvektVMGlJNmZGRmFwM3JBR21PMEdfLXNvMGFsQnZyVk5CTExQXzg3M2RCeWJqM3FZRWo0b3U3dWt0WS1oZl9sa3pqamR0MHA2aU5KWEJxSWJjNU9vZm5jWWU4c3AzeHdobXNDdW5vZXlEUWVaN3FEMGlqQ3paakMtNy1yLU5uWGlqcjBSVG1FdkHSAe8BQVVfeXFMTV9rcHJVVEV0dmFfUy1jSEhrUzh6WVplSHlCdGZjS2JBdElac3NRYzV2WjRuYmx1WHJFT0piZThvaHJIM2d0cThIREFxcmlydzE3dFl5TDl4VFQxaWRwREQzU3FFcW1NcFRwNmZfUDJOVVNiQWs1U2tYZVBKSUJ3RzdNME53NzRGdm5sZVZTZF9pSnJZLXdHWGdGMEFmWlJNWWZySG83UFA2RFYtSW1WUDJHX0FpdU51a2p4RzhCcFBLcEwyM211dERtU3VNX083UTlfRGNTNUdkUjJPamI5VkRpbktqWUkyNmFfMWF4N2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "00375eb83e7e",
+      "title": "FERO Cáncer impulsa desde el Hospital 12 de Octubre una nueva oncología personalizada - Espacio Diario",
+      "published": "2026-12-29T09:33:40+00:00",
+      "summary": "FERO Cáncer impulsa desde el Hospital 12 de Octubre una nueva oncología personalizada&nbsp;&nbsp;Espacio Diario",
+      "sources": [
+        {
+          "name": "Espacio Diario",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ1YzdTg4OE9IcUVrWWtyRGxUWTBzd0ZQQjBTWDBxaEM5WGVqeTJpZHozdDViRGVUT3VGWWxabnZKWGZJR0dwMjBxRUdfSkVXNEVGUUxDWjRsLTY0OUR3bUxKZTllZHp3VFhUTGcxLXlRMEh1alFvVkFBSFNNWmZLX3hDY3dVSXVXWDF5V2d1MFAtZlBWcG5WcWRTcWdpRU40b3VWVjRkNDBfYnI3UERiei1B?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "94f6cb9f3a4a",
+      "title": "Tiene 82 años y padece cáncer en la piel: logró ganarle un juicio a PAMI para tener la cobertura total de un remedio clave",
+      "published": "2026-12-29T09:26:23+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "0264Noticias",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSTJkTW5reWVZMnJWVTV5SzJBdEpNblhlRTRiOXpROWhTVmpMTjVjSkVCdkFkT1Znd1VTNW1PVnJwTXRSUUtyRk9qdVk2WDQzYlhyRVNzVnZRbzNabzVxckUxSHM5TFJvNUV2LURocS16aEJDS2g0VmNJbm9ETENUOGc0NmNYbm14dDBvWlV3Nm93SXh4MW1pYTducS1XTEtRVWhvSzFKNTdLN0QtbUkyRmJkanhuemhSOGNGSUNJRDdiU1Q4R1lPN0tVRlNzWV9QcGtDUlNkdnlwNmNiSElMaE5UYXNtMDBjMDN6akpCcEVKOWdybk1KWUdkVElxczVmUmVTMVFteExuellp0gGSAkFVX3lxTE9WQ0JNUHk5a0JETjFqLXJYSlBESXpZVlBGai1rLWZtTGwwUGEtVDlDQkFaTnJIbkV1SmJkczJ6YkFGcW9oRm8xNVVIRmtkTHdSM2VCNng1NjJ6TGtLa1FycnFybWk1MUlOem9vcGJWaUx4Vm1icGRIWUxWNWpDSGRBMEU2amJwRWhVZEpwcEtyS05pVUVGSmk1Y1dLMXFPa0NUODRvOEhaWHN6OGJDU05ZMUZmVGhVQXhoajNyZnkxSTVDODNhNW5jTzNycmxYVmlnakNOQXg4a3pEdFcweUZfOGkzd3ZydFNwMkU4eU9TdGROZThyaFg4UVdGMTI5WER3RUhIck9fV2RLNWYxSGdidFE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "b182ed796b2b",
+      "title": "Cádiz solo queda por detrás de Málaga y Sevilla en nuevas certificaciones de calidad sanitaria durante el año 2026 - Portal de Cádiz",
+      "published": "2026-12-29T09:22:39+00:00",
+      "summary": "Cádiz solo queda por detrás de Málaga y Sevilla en nuevas certificaciones de calidad sanitaria durante el año 2026&nbsp;&nbsp;Portal de Cádiz",
+      "sources": [
+        {
+          "name": "Portal de Cádiz",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWGZOTGszVXJubGVJeFBhRWNDMmY3eHJIRkhnOUpZOFBfbHNYdERiSnV3aG5RSmJrUms5OHRqUDF2NXYzY2JLVmNQZmJWVk5PYVR1ZE1RM1pZLW12U3lvMHhvdllOZm9LRExNUWdmNUd4NVFxZ011OFZVb29oODYtaVdhS2ItTnE1MFRKdGhZMU9NX3FDb1EwRFFlUUU0NjVyWWZPaFFoNmZ4YkdvN1BqR29yQXh0Zi1UbllzTzBzVmdoOTU3SnRWN3VzTGtpNkJnRW5kNkQ1NUtmcm5MZDNpY2VHZlp5RU54Tk1TTHMwMlNGTGNEZWQ1Tjh3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4c8296b883cb",
+      "title": "Gripe: los errores más comunes en los primeros días que pueden complicar la recuperación",
+      "published": "2026-12-29T09:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlZOMS1yVGUwRlA5WUVOMnZWbHdmWEFfNzBZVHBtSUxPR3VOUThSMUhBQnNMYi1SLWhvbHp2cGQ4ZmtQbGZkTVJ1cC1wMk03R0NUTkR5a2tBa29wOXdpSzlwdERERjZlWEhwekFIaURsTThsaUlsVkFTT0c5RzhBa084bEZBOElDTTV6U3Vxc0hsZ25wTEx5RjB6N0poelBoYkxjTUtfcjZWY2JoZnJkSkU5bWExUWtGWFlZM3JsVHY5QmRwTUI0XzEzVkE5NjJHOEZv0gHuAUFVX3lxTFBuQV9qbC1NU21uODQwY3p2bERpUmFORzhzRXgwdDFScDNDbFAwNmppTnU3STJ5MlJrT043ejV3ZzFhZE1vMTQ4UTJQQVRQQmlNQUNGdzk2b1pXLTNDUjlNdGh3MC1iZjdYWG1tRzFsejctdU10R1N6b2JSRnkzMFlvWVZKcU9iWnlsclE2Q0gwRnZZQmpiZEFSVTBwS0tFdEVBU2VzMDk1c1JNQWlieDFoaU9uUkNBVENXV0hKcFFoYVVnRmRYTkpLNld6LTFEVzV0N0FQdE5KLThDQkNMcjM4NTc1WmZWZFB6ZGZ5THc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7e40f00c8a36",
+      "title": "Sanidad financia un 33% menos de medicamentos huérfanos en 2026 - El Globalfarma",
+      "published": "2026-12-29T08:33:08+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnJwTjRmdHJXeG5iQ1RLeHlyM0c0YVlRLTU1SUxzWm9nUFNmWFZ4TWVhV1Jhc1d3c29fWUNXXzh4bVVRbm9yMmhvcFNvUHBGM281U21NUmd1WEs1TkNzREMxdEtXV2ctYUhSNHM1NndaVndiUEYzaEN6ZzdSRkV5MVBMRndRX0s1VkFuYURjdDc3UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bb856706e941",
+      "title": "Sandeep Jauhar, cardiólogo: “El ejercicio equivale a los mejores medicamentos que tenemos para tratar la insuficiencia cardíaca... incluso con solo 3.000 pasos al día”",
+      "published": "2026-12-29T08:29:15+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Clarín",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b29d9ac20652",
+      "title": "Farmacia comunitaria: los proyectos que amplían su papel asistencial y social durante el 2026 - El Globalfarma",
+      "published": "2026-12-29T08:28:04+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXRwUE1hYW5YaUloZV9NeGhHVkRRdHF4Z0gwMmZMaW1XTm01VmF3WDBiZFdNVHJDLWxGOVo1NGRKQnhzd0xseFRvM0p0VkJKenVyOF9OUF9zdGZlN3oyTjlET0VfZ0E4bUNOdGoyZzJVNVZUNW1fTEZ5LWpsT05YeFdRYlRvaUIwbzYxd0l5LWtYYlNTOFJ3R3ZzUTdMYno3MDV2Z29ZVFNVN3BrbUlnMW05MzQ4OUZhY0E5RkFlbGhwWWtMNzBV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b6524deef725",
+      "title": "(Entrevista en LA DORREGO) Braghero destacó el trabajo en las escuelas rurales y anticipó que la sala de oncología funcionará en el primer trimestre de 2027 – La Dorrego AM 1470 - La Dorrego",
+      "published": "2026-12-29T08:04:59+00:00",
+      "summary": "(Entrevista en LA DORREGO) Braghero destacó el trabajo en las escuelas rurales y anticipó que la sala de oncología funcionará en el primer trimestre de 2027 – La Dorrego AM 1470&nbsp;&nbsp;La Dorrego",
+      "sources": [
+        {
+          "name": "La Dorrego",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUjctMGZaUTBVdW5EV01UTkZvOEFpRGZnV2NGTWNfcVVreS1pZXMzdFYxUW40NmV2U1lxTXF4RXczNUNQa1FPeVdlNWhMX2FCRkkwZFpGaHJNV0kwaW1xbG93Y3prNVBFQVhDSnV2a1R2OUhncjZXS0V5V3pULTB5d3I5N1JOM3JTRFdhSGVSTTkxUDhtZG5LcTJuS3RNejJCR1JiLUh3cWYzLTgtQlNYQ0V2elRZVV9nQTVBZUFWZEYyQTdQSkYtSFVQRmN6dmdrbUlhcmlPaEJxSGNiNGZVUTU1MmV6Yi03S2tXNFNHNEllWkh2UWpIclBQazBTOTlGUnNpM1RJUTJBX21VTU9YN2xCVXBXMjZZMzVz?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncología"
+        }
+      ]
+    },
+    {
+      "id": "bdda9abb1261",
+      "title": "Farmacity digitaliza la experiencia en farmacia con el lanzamiento de su nueva app",
+      "published": "2026-12-29T07:16:56+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "LatinSpots.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQTZPRTZUNVZXVFl1Snl5Z2Q5UndVRjBJTWtNQ25NQkl3OHhERWNwMjE5dUZtaVBuYU9sZ1d3VGRMczVCdndyMnc0Q2lvc3lfbXNLaFUtRG4tRVVkbG1Kb3NMTHJXcEZkbEhPY1c4UklXUEpzUURKT2hsODUwbFN6VWhTRFd1ank1VUhsc1hsVHhTanFOb3FxSHhzOERISDltQkdLM2duTnpoNlB3ZUFHTkFmVlFkcGNfaGVFUHN4VE8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d04cdc7f2a96",
+      "title": "Canarias deja fuera a la Asociación Española contra el Cáncer en sus ayudas anuales a la infancia - La Provincia",
+      "published": "2026-12-29T07:00:30+00:00",
+      "summary": "Canarias deja fuera a la Asociación Española contra el Cáncer en sus ayudas anuales a la infancia&nbsp;&nbsp;La Provincia",
+      "sources": [
+        {
+          "name": "La Provincia",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDBsN1Y1TlNLVzlJQkxRN2oxNG5oUGtqMEE4VGp4TGZ3bmJVSXpUbTlIbm02Nm9FZWYwMjJsNEZkcVJCVXdGRFFGSkE5RXhrZGp4X1luaVg2Vk9VdnU3NUFoRG5fRE4tZWE0YjJBZHduR0ZSdE5GRFhLN0s3czFVaVBXc1hjdGJxdzhQYUFuaXdiamlXQTMzRlhnRGQyR21CYzBVS1psSUJKX0VEY0hRN0pQb9IBuAFBVV95cUxOY3hEOTVfNTVIdU4zSEMtYnJLekVVekQyczRTNGJ2Und2SUlpeHota1J5VF9UaF9pZF81Vjl6cW1rZG1XTW5yV3Y3d0dhWXRqYzZZX3NfM3V4TlJLMVBTS0k2ak1wcWxDQjZOdHdHTEEwQk9wZ2tzTzBfY292SDZiU3NmYXZzZjAyS2l4N1Z0aS1OZzllWTdGbXNTUW1yLWtPRGR5SmtCZ3dVSlI5bG1ja2o0SENad0Mt?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "a5e04275aa6f",
+      "title": "Dos buenas noticias contra el cáncer para acabar el 2026 con más esperanza - Ara Balears",
+      "published": "2026-12-29T06:46:07+00:00",
+      "summary": "Dos buenas noticias contra el cáncer para acabar el 2026 con más esperanza&nbsp;&nbsp;Ara Balears",
+      "sources": [
+        {
+          "name": "Ara Balears",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0ZTOVRmZVZmQXU5SE1tbFRXd1BMckRJRDJxMF9Ec3kyOXhLamFVLUNLME5PSDBpX1pBaVlKYmN3bTZabHpFdzZFMkNDREVoZm5NeWY5ckloY2FUMkxTQkJFVFpkVnNSbkhkYUZGaHE2Mng0eWdnTXJKLUdVTnQ2d1F5SUs0STJoOFpLWjNOWjg0VnV1?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "497b5f7f35e8",
+      "title": "Solti concede sus primeras becas de investigación en cáncer de mama para impulsar el talento investigador joven - Noroeste Madrid",
+      "published": "2026-12-29T06:31:59+00:00",
+      "summary": "Solti concede sus primeras becas de investigación en cáncer de mama para impulsar el talento investigador joven&nbsp;&nbsp;Noroeste Madrid",
+      "sources": [
+        {
+          "name": "Noroeste Madrid",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUlPVi1oSDR2c1kyZGt1a0lnRXFLTjBwLThOTWhsVDBkQlhzdGNRNWpqN3ZrX3BvVWNpcWRleWVsc3k3Sjk4NjhJM0ZSQnFiQmJfRlczTUZFd2p0R3N6LTNOM2h5S0Q4N2cxWkRUck9HSFBzQmpWdmJWSm5PUjlQTkdvOEVEQ0R1UWc2RlloUjJ6Y1NLMDBjVW8yNzR4ZlBLWW1FR2w4UTNfUFE3bHlGSEwwYmlpRXpuVUFrdWlzRVRkbHFXR0c2VEc2Qkt3ZzJpV29zaEEtd3NGdWZ6OXhKRElGMUZ0QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
     },
     {
       "id": "74569b4e48fa",
@@ -56,25 +603,6 @@
       "matched_keywords": []
     },
     {
-      "id": "5f6041f8d4e7",
-      "title": "Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia",
-      "published": "2026-12-29T04:00:56+00:00",
-      "summary": "Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas»&nbsp;&nbsp;La Voz de Galicia",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabaquismo"
-        }
-      ]
-    },
-    {
       "id": "53c362a8d5ba",
       "title": "Los medicamentos autorizados para el alzhéimer en España y cómo acceder a ellos - 65 y más",
       "published": "2026-12-29T04:00:00+00:00",
@@ -83,19 +611,6 @@
         {
           "name": "65 y más",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNDlIc0pEbHdCeWJhbzhrM01aZUpPLWIwTHNJNEpURFpJSTJET01PR19Pb0JvcUpqTmt5a2xzYWhlekFpb3ZQRmY4WFBWZlhBNHhXNjVSMlJmUzdmV3Juc01maFpXdFFoN0FBUkpPREFNQ0V5UXdpeEg1bHRGMVdCbVQxb3JhdTdwaU9TbDd0bEtLekgxYkVoaUlLeXpNSTVuN09hR3lCV2I3UFJwV0VR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "475c905af8d6",
-      "title": "El Supremo blinda que el precio real de los medicamentos sea confidencial: \"Podría afectar a la capacidad negociadora del país\" - El Español",
-      "published": "2026-12-29T04:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "El Español",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbzRSV2xTMTBSY28xWWhXSVE0UTlvbVdieDRxbEFyNTVrdF9WRHhaMFpTel8wNWl2TUpOd29ONk81ZDFPa1FfTndWYnF1ejhZQnZBQjQtNnpCTUloZU11VTZ1cU9qY2d6dUUwVUxLa3AxOTFzNE1ON29tRDB2a3ppLXRZTXRvWDFudDBaazNzNC11cGpCTDVoVGx6RHhTOG5YSUhjbEZiYjA3MXJ2RDduaEZETWxDMGE1NjZkc0pnSVk0WGNqZVRzbm53b0VVcjlzSXdOT0hqN05JdTNkaGNXb2RpQWlKVFduaURDQ29QRDc4WVg0ZW5JRkE5eWFVc1pvUktRc3dBcWMzUkxaMFHSAZMCQVVfeXFMTXV3bkp0RUNaOVdzN3I2Sy10UTlDaVRTM29tWllsQ1pnclZjalVubzJOaGVSanZXRERTbUx5c3RiUnkxTmxLV0ZuX2FGN25BdEFoSjlMTmdROFMtQ1VjNVRYZEpkelMtcTVxSmowV2dhcDJObG1KbmVUNDBqV2JhNjNGVmxxNlppMXFEaGd1VG9ocmV5NWlyUGZOZWtDdFpmaWc0cGZoN3lVcXZVbTBEdDNQNWoySVhMblh2ZmZOTGdRZ1FKaVdwOG9XSlBHZHlLb3l5dTdFU1NlbFppTmRQMEhLeUZ2RWMyT3ZvTmM0ckptTlBwSTc4RnhMaUNpejZPTDBCUDY2VEJtX01aTTg2X3JLYUU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -127,6 +642,70 @@
       "matched_keywords": []
     },
     {
+      "id": "ba4686792e42",
+      "title": "Operan a Lupillo Rivera por obstrucción intestinal - Periódico AM",
+      "published": "2026-12-29T02:44:09+00:00",
+      "summary": "Operan a Lupillo Rivera por obstrucción intestinal&nbsp;&nbsp;Periódico AM",
+      "sources": [
+        {
+          "name": "Periódico AM",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVJ6eF96RTdqN2pwZVBGcjZldmhTOFFVcWxveW5pUUc5UFBiN2Fzc25lTkhsa0FlbS1CWHduZ25TbUxYbXBhdUE5c2R4SmxOODRKN24wcXFxc0ktS2VIc18yS1d1TmZ5UWR5bFJQYmhPQXJsLUM0ZmhUOXZEbnotRXVtZ2pkbnZzMWk5b0FiTUd4X1pSWlg5WlpNOVJmc2RRTnp2Q1Y5S0EwRkQwUmhtQm9KVmZFWHp5MGk3b3A1d1d1cFB0ZDRB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal"
+        }
+      ]
+    },
+    {
+      "id": "4e97768df440",
+      "title": "Operan con éxito a Lupillo Rivera en San Pedro",
+      "published": "2026-12-29T01:58:40+00:00",
+      "summary": "Operan con éxito a Lupillo Rivera en San Pedro&nbsp;&nbsp;Reforma",
+      "sources": [
+        {
+          "name": "Reforma",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaVV2TS1uWFI5Z2RqZGhwbGE3b1I1V2R5UHgyNWI1NVNPY1c2NXV4b3R4aG1WRUh2OHlaNExlMnB2aXJMZmJkbi1LVC1pWUJkbHRpdFpKTmoybHZHYnk0dUlHdW1kTG1tdnFoc2ZudW0wMjJLcExpbk1TVFlnTHZnRVF5d2loMU0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f28c1f28e1c",
+      "title": "Operarán a Lupillo Rivera por obstrucción intestinal en San Pedro - El Porvenir",
+      "published": "2026-12-29T00:37:00+00:00",
+      "summary": "Operarán a Lupillo Rivera por obstrucción intestinal en San Pedro&nbsp;&nbsp;El Porvenir",
+      "sources": [
+        {
+          "name": "El Porvenir",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVFZS1BqX2o3XzhZaW15cnZwZnd0Uk05VU5EczVBc0VEay1UOTdiZEdkODVLMm5qQjFPOUJMbHdJalRqYzF4VDZOSVJpRkZnZm12ZXpHRFd4ajJpemZEdnFTMDQzaWtmQUNtUEM4TG1VanlWNDBub1BFTFpLd2N5M2RTaHduWEFMNEFobVFlUnNwZWRHUHZGWTBjaFdsYzh2NmQ5UTZ1ONIBrAFBVV95cUxNRXpZWWMwcnJPWHQwY0hxYm9jMUc2d0hsQlV1YkRHMzN5TEMzYkdTUHEteHdSbHlXNWFrUER1aEhVcGFkTUlCY2hmRWxVQTBhdzNwbWp1eWNGWHM2UVNOU2xTY1RYeXBMTndQZDEtcWQ5enQyb1lPN3J4ZlVKdFBScG1JTlI2WU5Jbk5Ia3B0dElqNmxMM2RGLVM5NzQ4X3FoWTE2VmtreGNlRXpD?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal"
+        }
+      ]
+    },
+    {
+      "id": "5d9b8d938127",
+      "title": "Lupillo Rivera es hospitalizado de emergencia en Monterrey y es operado por fuerte dolor abdominal - Dallas News",
+      "published": "2026-12-29T00:31:27+00:00",
+      "summary": "Lupillo Rivera es hospitalizado de emergencia en Monterrey y es operado por fuerte dolor abdominal&nbsp;&nbsp;Dallas News",
+      "sources": [
+        {
+          "name": "Dallas News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ2gzZ0N1LWJtRGR4WW03cWNmLXF5OUVzN1pBWnBZZVEyOGVDcjJnUjA3TlhzU1FhTzNUVlBQVGhwZV9ERFdFYU5QRFppMkVnYmxpaGVvWWdfd3pOVF85Y0dkMmFCZWhkRGkxMEFuNDVoVVQ0T2ZtTVdJcHo1bkpRSll6Z1BVckxZMVU1U0R1QjN5cHpUcWM3MG10M0xnRXpibXFkTk5xZ0xieXh6ZWRhcTdReDNydHJkMUhWcnk4b0dfNVU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "946c680b5c29",
       "title": "Las deudas del Pami complican a las farmacias de La Plata y provocan faltantes de medicamentos - Canal Doce Misiones",
       "published": "2026-12-29T00:10:00+00:00",
@@ -148,32 +727,6 @@
         {
           "name": "Identidad Correntina",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnd0bVZTRG1WOHN2TU9ILW1SenhuNnhqbHBtbEZGS0VfdDkwbG9jQVY5Ykw1TkRiWVZGY0xFWnZlQXB1ejFqTnZOV1daeGFlTU9hLXRuU0dXNHdQTTZLNjB4Nm5zNDMxWWdid0pLeXVhZVBNQ2dBeTZvclEyUXNkbTJoWGdEeDhzTkxRcC1VRk9fWjN0cXpQS1ZCUGd2UEVNdUNudkJ2Ny0zdmlTMlEtVndDZWxmUEpQQmgyLTd4bUtmYXotUkhHUm05UnBfdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1aff40393359",
-      "title": "CSS ofrece orientación farmacéutica especializada a través de la línea 199 - CSS Noticias",
-      "published": "2026-12-28T22:22:35+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CSS Noticias",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzhjR3VHYmFHSVBWd2toT1B6b1lxcU9UeXJqcTR6dm9nbDdsa3QxbXMxS1J2dUx3eUd5S2tJbER4Z2dwekF3Z0E0dUZ2TzdDZ1F5RkJlVnVYR0MwaWpiSkVpaVhUbE8weS1Nd0RzWUc5NTZKYlUzYkZqcUtodUlHWHQxc0J6LURHN3FFYWtCLUdvQlhQa2JrS1l3OWVPdlNCYk9DZFFlaWEzM0RsdExWdkFn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "600586d7f836",
-      "title": "Céline Dion anuncia 'Celine Dion: I Will Go On', el nuevo documental de Prime Video sobre su regreso a los escenarios - KISS FM",
-      "published": "2026-12-28T22:17:17+00:00",
-      "summary": "Céline Dion anuncia 'Celine Dion: I Will Go On', el nuevo documental de Prime Video sobre su regreso a los escenarios&nbsp;&nbsp;KISS FM",
-      "sources": [
-        {
-          "name": "KISS FM",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3JsdGFaaHgxUmliQW5xYVJFNlJMMkVaSmNIRU9Pd3ZKTHNMZU9aQ2dpNy12VXZNcUxCUXNiMFRseUZlMEdzajgzdVk1eXNvbEtHMjhacVRqZTlySk1aZFlILU02U2VyU3VwRmlwOUcxV18yNGxOZjhUT19lQWN0YmJVZ3c0bUtsbkx6M1loSGxyeEtKa0d2Z2ROOG5saWoyVFhURFRQa2NJNjg2ZXJwblhpRDd6UThrVmtsNU5uNHpjOG9NTjFabXNWY1ZiUXVwdEd5ZlNkWUNOVjNSa3pMdQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -205,14 +758,14 @@
       "matched_keywords": []
     },
     {
-      "id": "779dfe851d1b",
-      "title": "Sobrina de Trump bromea sobre su petición para obtener el Premio Nobel de la Paz tras ataques a Cuba - Yahoo en Español Vida y Estilo",
-      "published": "2026-12-28T21:37:01+00:00",
-      "summary": "Sobrina de Trump bromea sobre su petición para obtener el Premio Nobel de la Paz tras ataques a Cuba&nbsp;&nbsp;Yahoo en Español Vida y Estilo",
+      "id": "053aeb34ec53",
+      "title": "Universidad Santo Tomás Talca y Universidad Austral de Chile avanzan en investigación sobre daño renal asociado a la diabetes - Santo Tomás en Línea",
+      "published": "2026-12-28T20:35:44+00:00",
+      "summary": "Universidad Santo Tomás Talca y Universidad Austral de Chile avanzan en investigación sobre daño renal asociado a la diabetes&nbsp;&nbsp;Santo Tomás en Línea",
       "sources": [
         {
-          "name": "Yahoo en Español Vida y Estilo",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVl1cWNBUnpJeVRtbXI5T1Y5Mm5LUElYRWpVRjViTUNrd3BnVmxSYURQeTRsM19mQ2dzSXEzaTNXUVFtVFlRNlNlOFJGUEhSMzd3N0lnMHVQWEFxMlAxTldfZGxpVFpZWTY3M0J2ZHlpOTBkSXpIVk5nRDg0MEZBSXpTUjNkbmR5d2N4SVlVZDhaZ2l4RGo2cA?oc=5"
+          "name": "Santo Tomás en Línea",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaTF2R1R6MS1RdXk3RDZmZVVSbW1lM3AwMlRWY1FhbVMwVVB2RU9CVlRicm5UTWtqeHZtV2kyT3VZZWlDV2ZreXVzcy1QUmpGckhDN2VET0JtMmxXWF96UFBoSzRSa1B5MWV3OFhsa2llZk02SF9KdGljQ0l0QWFkd0RWaHJfTHZYaEQ4SGRkVVBHTlpoT1FyeHRFQnFZSWhmcVdfaE1WRW9mem1ySi1PSHd1XzVYeUFRdm1qX0RDdWRJNWxRcHlubVExc0VWNHdrTmcxSllvR0FmejZ4dkZTQnY5d2IwTzY3bUJqX1ZCX25tZU4tNXJUY3Y0eWdZaEJqaUVXX0pwRlIwTXBjYWZvN1R3UzF1UEk?oc=5"
         }
       ],
       "matched_keywords": []
@@ -257,36 +810,30 @@
       "matched_keywords": []
     },
     {
-      "id": "50234a6726d8",
-      "title": "La ahijada de Sandra Mihanovich le dedicó un emotivo mensaje a Jimena Barón tras su trasplante: “Es un volver a nacer” - Contexto Tucumán",
-      "published": "2026-12-28T18:45:00+00:00",
-      "summary": "La ahijada de Sandra Mihanovich le dedicó un emotivo mensaje a Jimena Barón tras su trasplante: “Es un volver a nacer”&nbsp;&nbsp;Contexto Tucumán",
+      "id": "39f80e9bc7a9",
+      "title": "SAVALnet -",
+      "published": "2026-12-28T18:18:56+00:00",
+      "summary": "SAVALnet -&nbsp;&nbsp;SAVALnet",
       "sources": [
         {
-          "name": "Contexto Tucumán",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU0hMekRnZG81VlNKYTdPLXhRWXVQNDdNTUtFbTJTUThtWGRWZEZnR2ZNdUhHa1Y5Rll2Z0xsQnVfZzhtTEFJNDJhRXBSSGhpMU44bU9KT2MzSVMzeGRvY1NaTy1USVJvMXBaUElXdnJjXzdMQXlGTXpZUE1NSHg3OGNDLVVQWTdBM2x5dE1YVmxUUUp6bGhPNGt0OXlMQ2RDUWtaTTBxRGU3cTZZQ3RKa3VENk5FTmczU2hoYzBjczJsYUFobXJHTmE1QnpRUGdTclhSY0p0dzlxcXp1VElnVHBfUUxUbThRWlNIazhPN1plcm0zUDVN?oc=5"
+          "name": "SAVALnet",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFpHZDZyWjkzNmNMbThBSjRSNmR0djQwT2R3WVJDNFZXYjM5ZEZaY3NYdTJhSUJxWXk0N3dRRDdHUV9yT0wxWnM4ZHBZU04yM2Z3UmQ0eGI5dnc3dnpwWkVxcjdld2FNVjZTNWM0cmhpNjRCN3dubkl5SzJBYlB5RnhBeGNPZWFKNi1ha1A5NFhuRlEzMjdyMVJjcmxLYVc2dWdHdHNpNFlSal9rRDVyVlBhLWhpU2k0Tks1Rnh6eUU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1138b1c0f801",
-      "title": "Un estudio reveló que fumar no solo causa cáncer de pulmón",
-      "published": "2026-12-28T18:00:00+00:00",
-      "summary": "Un estudio reveló que fumar no solo causa cáncer de pulmón&nbsp;&nbsp;InfoYa",
+      "id": "633a64082c30",
+      "title": "THE JETSETTERS: Nueva Banda de Britt Lightning y Tommy London - Rock and Blog",
+      "published": "2026-12-28T18:18:27+00:00",
+      "summary": "THE JETSETTERS: Nueva Banda de Britt Lightning y Tommy London&nbsp;&nbsp;Rock and Blog",
       "sources": [
         {
-          "name": "InfoYa",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFZoTTduQ3dBUFBvQ1FybW1tS2lMUmw2VFNLOEc2ZUdjT3J0d29UUGFhVUFGQlROZFdGY0RtNWVFbXpFVHFnUUFBNXdYYWcwOUlid2p6LVhBNHNCdjlobnJNc2pJU0o2M2NqVXRWcHprSGdZY3oyTi01eU82VlNFVDhNbjFOWlFpbV9jQ0d6Y00zYWxnVzZTdGZmZGRKdw?oc=5"
+          "name": "Rock and Blog",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMnlRLXlPbjVRbk1FWWZUNXNjZlIyc1NIeFFrSnQ0X2ViRFREWG9pZ2xINEhfcUE2MDdnWGs5RHRPTjFpU0E5MlZIY3BTeW5UbkJ4MG91aG10d0c0VDctZDBJNEZodm9BejZPQVpKOFFlWkkyREpPWnozeGp3RTFURkpoenRWSkpFczhYcUp3?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "21816f2bdaca",
@@ -302,14 +849,14 @@
       "matched_keywords": []
     },
     {
-      "id": "f498d9966be0",
-      "title": "🔵⚪️ Senadores impulsan una moción para citar al ministro de Salud, Luis Dyer, y exigir explicaciones sobre la crisis sanitaria, la saturación hospitalaria, el abastecimiento de medicamentos y las medidas frente al fenómeno El Niño. El pedido aún requiere la",
-      "published": "2026-12-28T17:38:33+00:00",
-      "summary": "",
+      "id": "43d241d60d59",
+      "title": "Drama y broma - La Propuesta Digital",
+      "published": "2026-12-28T17:30:38+00:00",
+      "summary": "Drama y broma&nbsp;&nbsp;La Propuesta Digital",
       "sources": [
         {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwNDBjY3p6T3RYNnRWMklTTmpWWFhHclQ1QVR6ZlktX19ZSkpYMUo3TEE3eGRlbUNqQkJiMmRxb1N6cy1IN3BueTlXaGJDaTJPbUE?oc=5"
+          "name": "La Propuesta Digital",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaYlBwcWtELVc1V3NXYk5wdmNONlF6VmljV241dUVDRjFWbGtHV1V4cmpxWTc3SVJBQUhSZVRRemk2WnYwNmRhUkxlVXAza1pRMGpIemlTcw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -328,6 +875,19 @@
       "matched_keywords": []
     },
     {
+      "id": "27a7743b70fa",
+      "title": "Los 10 mejores discos de metal de 2026 - Heavy Mextal",
+      "published": "2026-12-28T17:13:25+00:00",
+      "summary": "Los 10 mejores discos de metal de 2026&nbsp;&nbsp;Heavy Mextal",
+      "sources": [
+        {
+          "name": "Heavy Mextal",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nb2Rnc2EzcS13SzVyMUZOeDJ4Z3FxRGxxNUstbmN6Q2JlNjVhMDRHSzlXOWZtMDUtZlUwRDdVTHlSdjhlQ1JjODNEdnZEcmNxblFqUkdXYmFiTl9kTzl3QWN3ZTNlaWswdE44SVllYzc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "e474879f3591",
       "title": "PAMI cambiará el sistema para retirar medicamentos en las farmacias desde enero - El Diario Sur",
       "published": "2026-12-28T17:00:25+00:00",
@@ -336,19 +896,6 @@
         {
           "name": "El Diario Sur",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlhpRkVyNHhJbDVYMElkdjJKZnVMLTA0WUhhbm1DWDE2QmRyS2JNX2tyUmM2U3p2b2FIVXZUWmVOa096bTlXaWU4SW45bU5LY3VDV1otbnl6cDY2cWFPNzhxNnoyQWR5YzYxdFZKQnZHRTd0N3lkTHEwd2t1R1Rmc1pXWHNsQldjU0E4SUdkcE5NWFJiem5HNnRaTE91dmwybHlydnIwY240SEZVc0MzUDNXSnIzOTds?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ae83a96466a8",
-      "title": "En qué consiste el estudio que se recomienda a quienes fuman o fumaron y cómo se realiza - La Nación",
-      "published": "2026-12-28T17:00:00+00:00",
-      "summary": "En qué consiste el estudio que se recomienda a quienes fuman o fumaron y cómo se realiza&nbsp;&nbsp;La Nación",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM252TlFTZ3kxa2ZWUEVta1ZBSGJkYVNnS012LUVjS0U3bnV4cElHdzRlVE03eWphZ1hLRDh5dnVXbEpKb1IwREJtcGJWbDJXa2ZiaXBFTDNoRGVsQ1ZsRzFsZVVLbWY3aFZEQ01fVWRwZ1VhbU1iUlRPWnQ0N1BvNXVxbEN4NDdNS2VNai1BS0x2U3ZheGVyd25OWDBiREtEbjgxZmNQS0VWdHVkTmc2Z3VzdGtrUV9vMkhSSVVURU1DcmlNLTJVVjN2ZnJnYVMtdnVreQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -367,51 +914,6 @@
       "matched_keywords": []
     },
     {
-      "id": "fefbda2caa2d",
-      "title": "El dilema presupuestario de los fármacos contra la obesidad: por qué solo 7 de 27 países los financian - Redacción Médica",
-      "published": "2026-12-28T16:47:37+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Redacción Médica",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGM2b19faG1ScW02X3JWdWdsR0lkV2Y0RDZMWGFwbVU2cFhMZG1OWjdERUFLUlYzMDlza2hzUHNWSFBVVmg0MEdLUjZ4SXpUZzI4TVJVNDAwOXNtMGVXZ0dJMWFJOU5JMEV5OEsxN3RJQmU1WW9kd3BHdUt2eG51TTBrQ3ZLOUZkNXVOeGlYS2JWQWhWNWhtZmt2QUM4eUt2aGpqNzNQSDZTSnQ0c2ZZNVg0TTRwZ0xURG1wdkthVHhQbEs3WVc0bG5xQzZmYjlnXzN5M2NVaEVYeTJYOExkTXlWRFlfOWV0RDR5TkZ4X0xEWldlRlN2V05xV1g1TGRMRmdwc3RxSdIBjAJBVV95cUxNcThJeFRiWEc3WmU3eGlQY3ZaSHRvR0Jmdk9yTkd0Y3dJNE14d01zR2hQbXd2MUpyMEt3c21GRGF5ZWc5aWJxdzBVRE5KOWRPRTRCNXpqTWlWWlBGMlJnRFVKam5JSW5jeFQ3ZThkZjctTUR4MDlNNnpLR0FYV0t0dS1vNWJKbUZWTUprRl9Ddi1TX2Rpdi1BUTBISEZiQjFfbFNwVnh1QkNfaC1ORlJibmE2QU5ISVhtX3FmM2UwVkpPWGdDcFJoUWstTWdZWFFSRDd0anQtU180YXNDRTlLZHgxc2x1Um1tSFJNSmRfUk1WZm5mLU5faUduLUlLWFFZdXNmcVFTQld5UG5V?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad"
-        }
-      ]
-    },
-    {
-      "id": "b34ba1259511",
-      "title": "¿Duerme 10 horas y aun así se despierta cansado? Estas son algunas posibles causas",
-      "published": "2026-12-28T16:45:00+00:00",
-      "summary": "¿Duerme 10 horas y aun así se despierta cansado? Estas son algunas posibles causas&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVZ4N0llMUEzeTlSSTVPLXU1VDJNSjAzSlJKMENjNmRwOXZ0djMza042aWxaUGliVGp3ZGVRRkVSSmdZcTFuRm9lNnQ4b3NRdW9jc0s4ZWI1VUxpSXN2MnBKZERnZU1FdVoybllTVjZKdW1DM2lMUXU1X0hUSThzNGhVdnJveC1JYUptS29Cam5yWlExbTNKb3YwZUx2ODZZLWdESXdPU3VZNmt1MjcyQkVtQ1N1emZfMGhDVW5va9IB2gFBVV95cUxOVHFYaUN5THhVNngwZjRWQ3ExVi0tNURFTUNoWERYR3QxZ0c3TkQwaUR2Rm9TUUhkbHdyejBRc054UU9Yd3FsOEtnWkxVbnMwSTlxSXM5emNpdjl1NXRuZVlMZk9KSFoxbkNTWmFwSzdRbHNEWnp5YzdjaXZhZ2JvT3d2MW1Fel9OUzB6c1BoanlWYmhwTzJ5THYtSno3NzNweDR5SV9XR01vR3Fhc0NzMThSVE1MUW9tN2pTdzRldG5jY2hoYkJjcHlCRGVyek5VdDExQm5HSDY3dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "896b3335206d",
-      "title": "El crudo aviso de la ahijada de Sandra Mihanovich a Jimena Barón tras su trasplante: “El de Sandra me duró 10 años”",
-      "published": "2026-12-28T16:28:28+00:00",
-      "summary": "El crudo aviso de la ahijada de Sandra Mihanovich a Jimena Barón tras su trasplante: “El de Sandra me duró 10 años”&nbsp;&nbsp;CatamarcaYa",
-      "sources": [
-        {
-          "name": "CatamarcaYa",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1ZLUDJtVU1FZUxWRmdaOFlHUmFuTFZXdjlDZW9XTHF5WU5FRWNPb2ZCOG9BTTVvcl9GMmN1M2FLeDNyWmNvWkR3Vk82QUVvREpsQkUzSVk2Y0Q1QkI4R2M4LVVUblBnWGI4Z0prMTJtb2dVeXY2Wm5OcFF5WUNMZmdhc3BkQ3lxQTZUQktFdmUwa0QzX29TcE5RYWkxVFVVeU9vZU9zYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "9129adfbe920",
       "title": "Gestión de insumos y medicamentos en Entre Ríos - Cuestión Entrerriana",
       "published": "2026-12-28T16:24:21+00:00",
@@ -420,32 +922,6 @@
         {
           "name": "Cuestión Entrerriana",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT3J2Qy1PT1oyUHZYdjNFcGwzMFRNQmxnUFEzZHFsOGVFaGdjS3NBam9nMnhFS2M0S2YyRXZpeGhlV0RvTzJuTE9FV2w1TVoySXdTRkdYM0wwcE5CQVJfdVJZdXlyaDRYaDBadG9MOVNJeTJPWERWMEhfajR6akVWQk80V2Vua0JoWVBVSzdRVENwV1dXelVMa0pmazZWTHNLLWlCbXdpWkFEcjJzbTZqX2VLTnE5Nl9MaTUxSV9aajFpaGhpV05CR0tldjhEQmNDcFZSVHFkVk0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dd5a325502e5",
-      "title": "En diciembre es muy común escuchar en la consulta el deseo de soltar un poquito la rienda: pensar en \"dejar la puya\" o \" no me tomaré la pastilla\" para el control de peso y poder compartir con los amigos y familiares sin sentir límites con el alcohol y la comid",
-      "published": "2026-12-28T16:00:58+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PbF9ZSU03S1dMLXY5VlBBMVowVHZVWTNGTWZ0NVpRMVlZVWJaVlA1NldHRnhNYk1sSHN2RHRoX2dGa2xEZEV6RnFlVGdKdTBra1pBRWR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6bcdd8e6ab72",
-      "title": "PAMI cambiará el retiro de medicamentos y exigirá validar el DNI desde enero - Los Primeros TV",
-      "published": "2026-12-28T15:41:57+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Los Primeros TV",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlJXSTRxSGozTTlNUXBCVnVkYm5JdlVSblg1ekVNSjg3TGFvLUdnV1c5MWpqdTBkbTlBRFFLZjFIalRhemp6ci1taFcwX1gzTzBMWWdWY29td0dhRndUMUVrUlFxMHduVkYtWENibkM4TEIzbzRkTDBpWFdlZ3dSYnFuMU9Xa25hM3dPd0U5V0d1azlnc1hkV2M2MGkyaTNkRmwtdm9WNVV0MF80SkN6Q1VGTm5OWUNCR3dIT1FCTU0zenVWNktCNHJsVUwxWkRuaUE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -464,19 +940,6 @@
       "matched_keywords": []
     },
     {
-      "id": "e881ed6c3dc9",
-      "title": "PAMI: el nuevo requisito para retirar medicamentos en las farmacias desde enero - El Economista - Últimas noticias económicas y financieras",
-      "published": "2026-12-28T15:25:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "El Economista - Últimas noticias económicas y financieras",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEtGLWdNQ2VOQmdGdUQwbzVmMnI4ekRCTzlmVUlBVVhGc3JqTkR4Y0xvN1AwbEZreEJvdC1LamRoVGVIYWF1RW9Ta1Z1N1NVdkktY1BDUFlkSEtCSGxmTHZGaVk1WXU5SmtUaWNoeUtJVHk5YTN5T3JfTVFMT0JlcXYwdnI4bE51UGFkQllIYjlxSnhKX0JZazVIZGwwbGREYnJnNXNHNNIBrAFBVV95cUxOWXloRGM2RHc0eHJsZzFXdnpjSlIwaGotUUpDblpqZXU0aXNXc2dMeWY4NUwwQ2J6aHN0VHJDVFBoSHEwaldxckdoRW81Z1hIOThXTjJoTGFaM2tNc0tueFFsQzNsWFhxekJwTkJHcVN0cjA4Mm51ejdhWWFwS2trMVRrU1FjU29DNHQ4T2hWTXh6aTVneTgwbFM1X1NNaGxZajZXeWpkNk5HSjU1?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "5ba6bb11fe53",
       "title": "ANMAT estableció nuevas reglas para distribuir medicamentos: qué cambia",
       "published": "2026-12-28T15:15:00+00:00",
@@ -490,44 +953,14 @@
       "matched_keywords": []
     },
     {
-      "id": "d88b8b5279e6",
-      "title": "Ceremonia de entrega de premios del segundo concurso \"Centro de salud libre de humo\".",
-      "published": "2026-12-28T08:24:47+00:00",
-      "summary": "Ceremonia de entrega de premios del segundo concurso \"Centro de salud libre de humo\".&nbsp;&nbsp;Vietnam.vn",
+      "id": "a218a3fa2381",
+      "title": "Palestina es una religión, un símbolo - Nuevo Mundo Israelita",
+      "published": "2026-12-28T15:00:16+00:00",
+      "summary": "Palestina es una religión, un símbolo&nbsp;&nbsp;Nuevo Mundo Israelita",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWhXSE9Xa3czX0JRU3FuaWtyajhpeklSTVVVd2ppVWhjMUs2UGJMZzYxRURnU0MwRFVTbmRDZG91RUsyMEpKTExraDBPNVE2aGdfQk1tNnBpeWUyZThpWERWUHFlOFZSVDYyQ1BFUkdRODczb2YydUZ3RjRnSzE1ODQ5bVVrSG1OTF92RS14OA?oc=5"
-        },
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmhPWVBoMElTZllYYTM3cVRuVThrekl2b0x4Z1NsSFY2SkFxaHlIRlBIbGtzbk1fVkJnazRKTEhtU0dfaWh3STlTN0ZKUE1BVlljT3MtMTBoTmwzcG1fZzhHUHlpcW9tbWFoaEdEczRFa1FuLWdLY2dIMGRFRTZMNURTa2JrcGtUYlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8aad81505977",
-      "title": "PAMI cambia el retiro de medicamentos desde enero: cómo funcionará la validación con DNI - Diario Mendoza",
-      "published": "2026-12-28T14:44:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Diario Mendoza",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNE9ZV21YTE14cGx4UHZBcEdvSUhQSGttSXpGemwxMTE1b3dIZDlvcVBXYTNFZExlWVlqaUw3RjZJc2dwdUpTUmlpbmVYVGRIQ3J5dkRESDNjRi1NY3RJZDZETGZYaUN6cEFSb05Dbjhna3Q4Zko1TjdTU2xxMEdibEwzcnluQV9iT1hEaXE5YlNiSGhwSmpKSS1QTkhrcXZFZTJqRjFnSTVFSzhIX0piSUJXVXBueGhZbnfSAb8BQVVfeXFMTnN4Q09ZMEVyMjM1WXRUS2RDY0JjVmhKMEdFRVFFRkVyTE56RENjZUNRSTY4RFhwX0I2RzBVbzg5MFEtMmlvS1FFS2JCejFVeTZGa1pqSXVzQ2w4YjBpUXdYeG9XeWhiQ1BteFp2MXYyZXdhZHVoVkJ1MEFNTmtxVmVldm5uYnhBR2xCOVM0U0d4QUI5TzZrVWxPeGpNRmZQLXdrWXNxWl93cHRETHowSHd0V3BHRmxIeFJFR0s0cVU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d56a929e3eef",
-      "title": "“Es como volver a nacer”: la ahijada de Sandra Mihanovich apoyó a Jimena Barón y habló de su propio trasplante",
-      "published": "2026-12-28T14:13:17+00:00",
-      "summary": "“Es como volver a nacer”: la ahijada de Sandra Mihanovich apoyó a Jimena Barón y habló de su propio trasplante&nbsp;&nbsp;TN",
-      "sources": [
-        {
-          "name": "TN",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX3pzb0xwc0JOTXBhWkhWdnc1NW9CaUd2TGhBUl92VmpNYmt1R3NocVE3VEozNjNmZG9Xb0R3cnRPSThyTzVWUzVJa1dNV3dkekw2d0VUaFhwaHYtNGZXV0VqY3JPWmJJSTh1N04xYjEtbWVoTkd2ZFY5cHE1M3NEOTVjXzVhU0ZzNWV1Zzg2OV9DdWdsV3pUMFRLYm9DcEZLbVpYSFdWNExwYjdwcXYxT29PVTc3cXNYWlhpb1A2ZUhaSldQVXVpWlJ2dExGS3NfbXpsYjlndDJielI3TkZmUWNEaVF1RFMxRDIw0gH_AUFVX3lxTE85cTBzcTVwTVhGS1NsMG83dy1xTTJmZlUyc1dCeHdTSlpzYlVQdjV1ZkE2WWg2ZDB2bDV1TUt4aEpYS3pUOW4zVHZ0Qmo1STFVMjZDVnJlU09oT1BIb2dUREF4Q3plLTMwamx1TWRnNWZOcVNfaFdBVHp1Z3pHNWgxMjBVQ3dWRFZZTVc1WTNjOGxicEt6VkVURnN6Q1BDN0ZnZUhWYUJzSU9LbzBZcDRpRE12OGlKTFZDaGM4QnV2SzNpNkEzUXNIWUsyd1MzYmhHZmZKM2JOUDRuVDZtUW9MOFZLRFZPY0NyQ0N6NHZGWEEzTzlMVFlZN0x2LTZOSQ?oc=5"
+          "name": "Nuevo Mundo Israelita",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xdk0zV01QZTU0OWNCSkRaUVlzM0JyeDJ0TW5ZSFpleTVzVjA5Q3VTMmtTUWxZWUxkczU4c0E4SVNxbmhuMkd4bUhKNmRZbjBySnV1Zy1pTnRwRG96RnBmSE5GOXZGeWZHR0k2Zw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -585,64 +1018,14 @@
       "matched_keywords": []
     },
     {
-      "id": "0f868aa66a15",
-      "title": "La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]",
-      "published": "2026-12-28T12:59:07+00:00",
-      "summary": "La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]&nbsp;&nbsp;스타뉴스",
+      "id": "b79c2794f4a9",
+      "title": "El Hospital Marcial Quiroga consolidó un espacio de formación e innovación en diagnóstico por imágenes - SI SAN JUAN",
+      "published": "2026-12-28T12:22:00+00:00",
+      "summary": "El Hospital Marcial Quiroga consolidó un espacio de formación e innovación en diagnóstico por imágenes&nbsp;&nbsp;SI SAN JUAN",
       "sources": [
         {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "trastorno de ansiedad"
-        },
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad"
-        }
-      ]
-    },
-    {
-      "id": "0f5063a44a2f",
-      "title": "Nofumadores.org reclama endurecer la ley antitabaco y prohibir fumar en terrazas, playas y paradas de transporte",
-      "published": "2026-12-28T12:04:00+00:00",
-      "summary": "Nofumadores.org reclama endurecer la ley antitabaco y prohibir fumar en terrazas, playas y paradas de transporte&nbsp;&nbsp;Servimedia",
-      "sources": [
-        {
-          "name": "Servimedia",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOci1GVnBjdnJ2YkNzdFFURWtpLVBoVHZ5N3A5YnFzaER0dUZvVG96U0JrdEhVSGdET29DU1FwMkNuUm5aZlgwU19GYnI5NUxBYlBXQXZKdGxib0hCSjNTZE93bXVHRWhNcUpmR0tFTDVKTzNWWEJoOFBIczQ3bzJvSjBxd29hUElGYkwwajhIUlZaWEp2dk1CLS1EZFhaLTkxa0JscVpwdmlBODhKYnpSdGttY2pTcUNROEN2U2JSMFJSS2RxdEc4ekFDT0s3SlNJa0dxbnRDY3NnTTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "da78625c53ff",
-      "title": "El trauma navideño del Ozempic se supera con rectitud en la pauta terapéutica y el blindaje de la salud mental - Redacción Médica",
-      "published": "2026-12-28T12:01:46+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Redacción Médica",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ2FTUmx0NzlmdVNnRy1HQklmeUR1M0pyY2QtT1REUVRaZG9rYXlkS0dYY1I2dzR1eGloZ29rQlVXMkgyM0ttaVhFZDRPMlVBLTVPUlVScTJvd3ZxMWZaZ3NDRkRIYjdLNU12TGgySGNLaDg1ejNycWMzNkw4OHZTYjRHTjZ0azNndUhQM3NmRVhlcEtLV0JVcW5Oc24ya05ULVFsUFI0QVpGcXRpRllJX25yS2VkN0g3RGtyeUFTaUNCLTlONUZNUUVwYm1iQjZqWGI1Y0s4eGluZVlWRk1NRVlMV3FhOVBSQVdPbUpEUGZRVXNMc2s4OXgxQ0JRZm_SAYQCQVVfeXFMTzgwcmx5Tm5jNW9SN2ZTd3JWWkhvdzhvM0lLc0Jsay1rOEJQa05pZWRGRnpOLVpfRU9Galg4WmRBSmtzNHZ6M1piZi05U3liR0FIeXVPV2JIbmJrNVhhRmdrZVN1VFd6aVNMazdSOXJPX1dBRWlTMmI0ZnVuNF9KOGk2QVVmTTJhbU8wU1JXaFZyaTAyQVVOamZnRklqeEplSTluWkpFQ1NJVmNGSExnRGQ5TDBlWUNtVU9lUXRkN1RpMDNFUHNHbnJxS3IyZzFYSlF6dkhVaVhydEZFSkhNZTdYUUNyUkZ4UG9uNW9EOEZqSmNKMTJvNWFUSEdBUkg2WDJvTEc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6f55831bf589",
-      "title": "La AEMPS ordena retirar 'Viltalfer' por contener tadalafilo y sildenafilo sin declarar en el etiquetado",
-      "published": "2026-12-28T11:55:16+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUzA2dVl1bEswR2x6b3NlMGItRmQwOTZzOUJKT1NKNXQyckplNVBZbU9IQzR0X2tGT3VWVXZvWlczMEhtR1ZhckdMQzc3LXBCN0ZkNDNqNmZDZmVJWDA0eXdWamk0TTRyZDUyTUk5TDFiWnhKbGdfdEZPYmdTZHhVYm5mOTR6LVBkWG9UQi05QmxpV0ZHalpNZnNKRkhkbmgxZmVITkthaDI5MXo0NDRNcEpwZV9YdTE2c21lMEJqMG1jMDduSlFjME1yMHpPanVjX0xLZ3N2cFFpdk9zOVE?oc=5"
+          "name": "SI SAN JUAN",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa0d4akRtN1E2VURwU0hfVkJhdUl6WDN2cXF4N2F6SEl4N0pHUE1NX0JaWEdHNmV6RkR0NG5PX0p1dzg3d08zdXhKSDIyRm1UU29NZ3V0Zk51cUo2d2NNZVV2a2x6d29SeHlBLWdVOVhoejdKV3RXMEU5a3BVUURXd05FRmdPYjJmbVNhaXEzSVdYbGlKdjBHUVVSNEVKQTh6MFd3STJDdExlR3RjakdocHlsT1hLc0tSUy10b2hsN1BlOVNJWC1UVkFkLXhZLUVnS0wwS0dJdERqRDg5T1ZQTGNDQkEtUWZYN2Y0bU9B0gHuAUFVX3lxTE5rR3hqRG03UTZVRHBTSF9WQmF1SXpYM3ZxcXg3YXpISXg3SkdQTU1fQlpYR0c2ZXpGRHQ0bk9fSnV3ODd3TzN1eEpIMjJGbVRTb01ndXRmTnVxSjZ3Y01lVXZrbHp3b1J4eUEtZ1U5WGh6N0pXdFcwRTlrcFVRRFd3TkVGZ09iMmZtU2FpcTNJV1hsaUp2MEdRVVI0RUpBOHowV3dJMkN0TGVHdGNqR2hweWxPWEtzS1JTLXRvaGw3UGU5U0lYLVRWQWQteFktRWdLTDBLR0l0RGpEODlPVlBMY0NCQS1RZlg3ZjRtT0E?oc=5"
         }
       ],
       "matched_keywords": []
@@ -661,27 +1044,14 @@
       "matched_keywords": []
     },
     {
-      "id": "df8a5dcb84a2",
-      "title": "Central recibe medicamentos e insumos médicos por más de G. 3.019 millones para su red sanitaria - La Nación",
-      "published": "2026-12-28T11:26:15+00:00",
-      "summary": "",
+      "id": "ddaf4f449d4b",
+      "title": "El radar de CardioTeca del 28 de diciembre: 10 novedades de cardiología para la consulta",
+      "published": "2026-12-28T11:53:00+00:00",
+      "summary": "El radar de CardioTeca del 28 de diciembre: 10 novedades de cardiología para la consulta&nbsp;&nbsp;CardioTeca",
       "sources": [
         {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOC16TmJJSFdfQ0I2ZXExMHpxbl9TZUdLSmFmSXRlX0RGSTZ0UE55REc0SlU0c2hBaDJkMU1nenY5V0FlQmY4ZlgzYXI1ZlNyS0RPdDROTEFtdk5kX1ZBVzFuZTFSMXU1VldYWmZiR1djdTVLRC1NZDB6Qi1yMUp4em00V25nMjZrT3o5Q25YaXlGUFRERWJNTkxOVFNQUy1Hb1QweFpSU1k3eDhldUN5MGpVNlVIMzJiTzdURkJUN1pwRS05TVRsb3V3VGlYNFRqNVhpcnBB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "986ad9d536cf",
-      "title": "Por qué Estados Unidos ataca Cuba: la razón de Trump",
-      "published": "2026-12-28T11:21:56+00:00",
-      "summary": "Por qué Estados Unidos ataca Cuba: la razón de Trump&nbsp;&nbsp;Reporteri.net",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yU1ZjbE8zc1lyellaRFhZajJjMDE3UW16M0dKamEyQVJQRk5sUzh3TzJtdVdYcnBkWXYzdnBnWnhtcGdDNnN1SHd2bXhVZE9GNXNRUVpuS2Jhc1ZOR0FLVjFMWTFvUUhfeWRhQTY4elFGLUU3c0luaW15aXplQQ?oc=5"
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3VfNlFlSi0xV29kRWV3YXVOYlJSRVp0cW5xV1ZCZ0ZoTmhRTDNfYTlyMVFXYmJQMTB5WjFBNWwxVEVDWlRhcGxwM2k2dmlFR2VNSWFQOUFvd1dybFdrX2lnNVc3RlEyTkpoRlNybXVLd1RVYzg2OEF4QVdOSF9rajg2d25pWHM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -700,118 +1070,27 @@
       "matched_keywords": []
     },
     {
-      "id": "361e12a9dd4d",
-      "title": "Steven Bartlett, bajo la lupa por sus entrevistas",
-      "published": "2026-12-28T11:07:43+00:00",
-      "summary": "Steven Bartlett, bajo la lupa por sus entrevistas&nbsp;&nbsp;Reporteri.net",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWltcHBvYXdKeVh0YTZtUzRkOUZ6N2c3QXlxNnQzOVZ6NXNEMjhKVmxtcEZhM3BIc3d1T25UOUNYY1FpRnZnNGtURnBSZ0RIUDl1YU1TVW5JYXZaemFlQXRaNjFMcHRiQXU0RnUwMElqX2xPZkpubTBqMUtKWHZsOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5c814de8b28b",
-      "title": "Resumen semanal: AL001 de Alzamend cumple los límites de la fase 2 y se espera que el ensayo de ALZN002 se reanude en 2027",
+      "id": "d5b5447b5f4e",
+      "title": "Resumen semanal: YD Bio obtiene la aprobación de su solicitud de reunión INTERACT y planea servicios vinculados a una fusión",
       "published": "2026-12-28T11:00:00+00:00",
-      "summary": "Resumen semanal: AL001 de Alzamend cumple los límites de la fase 2 y se espera que el ensayo de ALZN002 se reanude en 2027&nbsp;&nbsp;TradingView",
+      "summary": "Resumen semanal: YD Bio obtiene la aprobación de su solicitud de reunión INTERACT y planea servicios vinculados a una fusión&nbsp;&nbsp;TradingView",
       "sources": [
         {
           "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NRGxQVEM5a3Q5dGhieXR6YTV2MlZFbGxub19JQW1ZVjVCQTRVUUxnTVMzUlhueXBwV0FRUF9DZHlWR3lkYmhybUlmeU4yM0tJYS1tTFlTenZpLWhDUDJfOGpaTUVtRE1TVVZTUA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jRWRiZ29Xekd6UG16TjFFUGd4SHJ2WXdxb2VvMGkwbUs5RXcwWEs1NXNOSzRxS1ozSG5KYVE5a2NaVzlwWGo3X3B1LUM3azR2d3AxR1I5b2w3cWRtejBLb29pdFI5YmJJOVZKeQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6309ec987deb",
-      "title": "El Concejo Deliberante autorizará al Municipio a firmar el acuerdo para la compra conjunta de medicamentos - La Nueva Verdad de Rauch",
-      "published": "2026-12-28T10:49:09+00:00",
-      "summary": "",
+      "id": "f441f27dbadd",
+      "title": "Blefaritis, la inflamación de los párpados que puede convertirse en una molestia crónica - Escudo Digital",
+      "published": "2026-12-28T10:33:25+00:00",
+      "summary": "Blefaritis, la inflamación de los párpados que puede convertirse en una molestia crónica&nbsp;&nbsp;Escudo Digital",
       "sources": [
         {
-          "name": "La Nueva Verdad de Rauch",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajJTazM4am9Cb2pKRmxJd1lHZnVVQmpQdGhpNGpLbi1XZkczZ0llTUtXdGhlY19vZXpwV0d3bGltUEdla19QSl9fOUY0MVNHd0ZUT2p0RzJDTEZHQmxCMFVBa3oxOFppLUszNmgtbHZaQTY5cXNwNUEwaDhwR2s4M0xqMnJfVWk3NXJ6R1NBdU9vSFdLVXc4T0xDTGRMSThNWDRycVgzanVwdlBsSGMtbE9fMHZTdHkzNGM2QmJ0S0tmSXNVdWdZNk5fU2ktTlRhc2UwSEVR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "00f1fbbee2d5",
-      "title": "Cerca de 400 centros sanitarios participan en la iniciativa para construir hospitales libres de humo.",
-      "published": "2026-12-28T10:12:52+00:00",
-      "summary": "Cerca de 400 centros sanitarios participan en la iniciativa para construir hospitales libres de humo.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzd4NTdPdGRDbHBvWVdJQ0lXT0QzZlE5RGRPM1RzTktRQy1XSmU0UXFJakFwaEU1UVJsREdxNXR3NnNxZWZ0YVF3dTFQR3RuT2ZHWTI0NVhVRWJtcGd2NmJ2R3I5TzYyMDZ1NUdVaDZrME5fdDU2aDRGbHlRcmR4bG1HT0dLR3luZ0lWb2hyLXcyU2M?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2a9d728136a",
-      "title": "Cuida tu aparato digestivo en Navidad: \"Una comida abundante puntual no va a arruinar nuestra salud\"",
-      "published": "2026-12-28T10:00:02+00:00",
-      "summary": "Cuida tu aparato digestivo en Navidad: \"Una comida abundante puntual no va a arruinar nuestra salud\"&nbsp;&nbsp;ConSalud",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxeU5pS2xySXQ3UUl4aDljZkpLaUYtSlgxQ2xpSm5XOU9mRGFQRkVyX2xvSjNIa0t1Qm52Mk43c1RyUmRvakhhUDVPOXBlMlNuYWxpYTExUnZEemlYU3RUVE9tM0F1Z1Q3QU83UlpQRUtLMHZCS2RLUl9Pb3UxUHM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "00a94b370517",
-      "title": "Diez años de cambio: cómo Philip Morris España está acelerando su visión de un futuro sin humo - El HuffPost",
-      "published": "2026-12-28T08:48:33+00:00",
-      "summary": "Diez años de cambio: cómo Philip Morris España está acelerando su visión de un futuro sin humo&nbsp;&nbsp;El HuffPost",
-      "sources": [
-        {
-          "name": "El HuffPost",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVdYc3FydnVmQk9yN3c5V2N0VFNCbnVwLWtmZEl4QkE1V04zS2JzMkQzZXk3V0docVF1TC1FUVlBX0xvTVVLTE1oc25qcXlsWXp6ODVqVmZJb18zd1d1Z3FjclNaOVFSQlRPVHRSNXdfeGR0UjYteHppNGQtWHhqR0JnMzBKOTVRQlNFMnRPaDRTZ3dJUVByWGtObzRUOVZEdVcwUmpTS1VWcUZWTXJlaDNFRmhFc3Q0bTlPZFp3cUPSAdQBQVVfeXFMTXZna1Y1SFFMelNxbXp1NHItQzBhLUoyMkVKSXBkR0ZSUTJ1SHAzRjZxbmZmYmhnX2t0bmxfWmlOQ0RXbHpYaTVObVZudzEtWmtaUjBaRmxvSjlYWlFHaERtc0hwNkNMdnFqcC02SGwxeVI1ckpJeW9qRkdxVHp0dkxhZEFuVGpBYmF1THZCeEM0UTcyV3Y0S1hnbzZXaTVjbUdnYUNmRVUwM0JFSmFNRHVrV01nWmp4OW9SSFZrYnczcFBibzllekFxWEpER1UtTG00ejY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b0cf70cd5618",
-      "title": "Café y estado de ánimo: mejora temporal, pero puede afectar el sueño y no sustituye el tratamiento - Columna Digital",
-      "published": "2026-12-28T08:00:00+00:00",
-      "summary": "Café y estado de ánimo: mejora temporal, pero puede afectar el sueño y no sustituye el tratamiento&nbsp;&nbsp;Columna Digital",
-      "sources": [
-        {
-          "name": "Columna Digital",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc0twYkt3aFR3RG9hWVlyMGcwWjVNVXl5Y3RFY3JRRlBtVkN4cjZNY3dqMW52emhEWklXbDVjSVRUQlRDbXVUQndCcDYyU0wzanBRTmlyRXdXUUdINHNGTHBHS0phRkZ1RWhQS0ZST19hVFJTUGRpV2VGWUs3NC03SFAzcV9EcmRfM0FJS2pSSzM5aHM4dFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1ddfcb5ead00",
-      "title": "Cómo vivir con una enfermedad pulmonar y cuidar la respiración cada día",
-      "published": "2026-12-28T07:00:00+00:00",
-      "summary": "Cómo vivir con una enfermedad pulmonar y cuidar la respiración cada día&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQakZHanFKbUZxem9NbkZsMTN6ZnZYeDFPVll4TUVnQk43ZWFDTXlKdlVKT0tQMmRyUWRWMUstN0RVZTRQd1pqdHdHd3dIWnJTNzZYQlJ1djdoYVktaG1hRHEzRWM1NUhJQTgyYThST2xlU0FCRlZZWWNHM3VWS0xvMWh0RnVEcDVSOF9tSWVGUWtWM3FTaDJxOXpxczZ6SDlCdWRSejFfNWJNVnJuNzBiOFNyc9IBzgFBVV95cUxOSkJfLXF1aUpPZks4bHVhaXhGRElMV2Q2SXJteUdYbm1LdTI1RDFMLW5QeC1iQzZDTXhYSHdzWHZ0aW1jTmh6YkxnMmdQR0NVTVJPbWlkVFJLN3AweGhPVzUzdE5qQ0UyV1RtNkVYZjZ4WHhiSGs2NWpRVjNuRmh5c252a2ZycDlpOUNkZWEycDdGODZEQUxoZnluS3daWDZwRk04aVNXZmlubExMd3ZEOVFla2dPUXEzNjNxWHhEc0pBT3hqWFdnNWJRQ1MwUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5ca5582bf71d",
-      "title": "Psiquiatría renueva el equipo para realizar la terapia electroconvulsiva en Zamora - La Opinión de Zamora",
-      "published": "2026-12-28T06:00:39+00:00",
-      "summary": "Psiquiatría renueva el equipo para realizar la terapia electroconvulsiva en Zamora&nbsp;&nbsp;La Opinión de Zamora",
-      "sources": [
-        {
-          "name": "La Opinión de Zamora",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUpObDFUR2hLRnBsNTRWWFM0WVpIV0E2NXJVN1RwbnZpNWxsVndDMG9ZZzY0endWV2pCOC03RGI4RjJYNzFsQVpkQmNURGluT3ZnR0s4YWZmajZnNG5wQ3h6MVBHQ0Zwc05zNFZuOHFZMEhMZUdncTAzX0FqMm44UWlTQXB1VWVQbnJxV3lKdlZqNVAzSnd4LWVVSGMwNGdBSWR2N0pnb1ZzeEJ3UFHSAbMBQVVfeXFMTXNYcGNGWXZWNXF1VE9aZUlXQlhVQ05Ud2FKa29HOEdtamc5THZ5bW1XV1UtbjFoNmNxMTBzT1pUWHlJbWtPTXQ2VzJyekRuVmczUjBPUGxjY3pUY3lSZlprZlQyRF9NT2RkVGZKdnZaeWpvbDE1UjJ0c3QtR0NDZVFvWnB0RnhsSUxpamhuYVlOcTI5bTdNT0lGNnJpb1pYWkNRdEdaeW54eDF4VVdNRFBvZzA?oc=5"
+          "name": "Escudo Digital",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU3d4NVViY1l0X193aF9OakxDem1vcUZ0S0h3V1I3TUpvVlE3Sy1PTlJJMkY2Z3BMSWJRNUJicG5CdXZ5QzN0U3RmM0ZMaDR1eUlyTU9CaEdXWWh0RXMtZWVGOFJFbXhVa2Y2M1Q0Yk5ldGFkVTNuLVVueXdTUlgyMmlyZTMtRTQxLWo2aXp2VUNDYm14dm1HVkZTYmhNeExkOWFxekZwRk1yM0xzR3pILVNqQ3ZvX0JlcUtVU3FwM2tkNlJ5VVhldjl2VmtqWlAwRzRxbHhnNWJ3UWR0dl94c29Vbw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -830,43 +1109,23 @@
       "matched_keywords": []
     },
     {
-      "id": "7d0cd22223b2",
-      "title": "Sonsoles, la ahijada de Sandra Mihanovich, habló del trasplante de Jimena Barón: \"No es una vida fácil, la ver...",
-      "published": "2026-12-28T04:01:24+00:00",
-      "summary": "Sonsoles, la ahijada de Sandra Mihanovich, habló del trasplante de Jimena Barón: \"No es una vida fácil, la ver...&nbsp;&nbsp;Caras",
+      "id": "a4a38f244c21",
+      "title": "Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español",
+      "published": "2026-12-28T00:38:42+00:00",
+      "summary": "Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla&nbsp;&nbsp;El Español",
       "sources": [
         {
-          "name": "Caras",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnM0UF9ZVzZuckhMZWxBc251TElkQjQtV0tjVzN0WVNORDI0X3pvb2YzOTZrbTRmMF9yaXZVb0gwa2tRQTRIWFd1Z3lKTTlNdUdqZlJ5V2ZkSHFLMUloZVpYcjktTWlJSU03bWkyY1lnaGxFTVM1TFp4bjJNV3BJUHo2Y2xCTGZvZHhWZURDSGdIdU01R3pSS0lGTnNfMkFQTFA1eUF0bEJDRlYtdldpMNIBtgFBVV95cUxNdS1JcG9KTmFET3NzbGJEMWhIbVM2RllpSm43Wi1uQzB6NlF0TUZ4UldZVXFEMVRyTndCOGZNcjRyZDlOX29QR0NzOGY5aGhEdjlqQ0RLQXVyaWVyazJQZ3diNUJBYTFNQ3R2MHdWTW9QWjlSTjR6cnVkcHRzMGZKZ3ctODRNNFdobWxSY0lMX1lTdmw1TUNMRjhWNlBScTR4TzBjT0NfSzF0MVlOaUUwVERELXlKdw?oc=5"
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c356eec74045",
-      "title": "Más de 60 ajedrecistas participaron en el 2º Torneo Abierto de Ajedrez de Loc Binh.",
-      "published": "2026-12-28T03:17:45+00:00",
-      "summary": "Más de 60 ajedrecistas participaron en el 2º Torneo Abierto de Ajedrez de Loc Binh.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaG05SFNaMFJaV3VBVE5wU0dHeUZ1WHNoSVVqdEN0bDkzdDM2Ymg0bF94OG8wWHp4djhBbWVmbTZENU5lazd3a0RVVm0wTGtRQkRLV3lNM2VoTDlCUXhCdVF4dmI0UWFWenU0TDE2Z25CbW1hRkdrc3BVOG9vNmMzNGZ6cFNqcWlEaUNWNUJlVkpKUy13?oc=5"
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e67613d5d824",
-      "title": "Vivian Blaine, la artista que fracasó en el cine, triunfó en el teatro y se animó a perderlo todo por una causa justa - La Nación",
-      "published": "2026-12-28T03:01:00+00:00",
-      "summary": "Vivian Blaine, la artista que fracasó en el cine, triunfó en el teatro y se animó a perderlo todo por una causa justa&nbsp;&nbsp;La Nación",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTU9XTjV5VEljb0dsUUlNMVl6bHgtek1DbkpIak8wVHNtbVI2OV85WnIyYUstSHFEcF9NaVNvbkFhTzVxWVBoT3ZEZFNYY2did2hBMzFHNkpOb0pLYWk3ZVBwUWdVWERjdE84QWw3R3c0SmM1N2hNZVFCSm1KMTRUcDJHTUZsenBRUkN3ZTVQelJJYUtYYnlFVlItX08ySEZ4ZG9XQmtONjRHRm9fWGFXdlhrVXhicXRUYldsVGRWVVl0VVlYV3FFamI0ZDAtYVJBNlhrRWtIemw5MnBPcERHM20xc3J5aWQ4alpPY3RhSndaU3lTX0lB?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "672fd17598f7",
@@ -890,58 +1149,6 @@
         {
           "name": "La Voz del Interior",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjZCOF9KRDktRWdsUVBIQTlBU2xhazdsQUY4VmxBRWNIX2ZpODNSQS05SFlVQzh6c09kM2JsTjZDRDJmRm54T0I5Z28zcEVvZFNMM29OTmdnT1NjaVJ2aEY0dEk4SG5tT0dKZ280U011b2tMMi0xaUFkWEk5S180WjBISWZ4UTFrbEFlOWRIZEEzX055RXFWUmF2VUtJUW1yOGNXbGpEaXpldXFQWUUxQkx5UFRMX240YjlFV0FJUndXWFlrcWZSVDdMSk1vcm9odDlz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4569ec134971",
-      "title": "Céline Dion anuncia ‘I Will Go On’, un nuevo documental sobre su regreso a los escenarios",
-      "published": "2026-12-27T23:39:19+00:00",
-      "summary": "Céline Dion anuncia ‘I Will Go On’, un nuevo documental sobre su regreso a los escenarios&nbsp;&nbsp;Popelera",
-      "sources": [
-        {
-          "name": "Popelera",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fd3hQMzVRanZJRm10RTBzc04wQWdwbjY4V0JOdGFJSmZuUVNFOHk5aENoa09ydFJWVGU0S3Q4QmNkZEl1c2N3dnRlSjliakc1NTVwMEU2RERTYVE3R3BsUXNfc2NINjUzMFpCV2JWdVBUX0lKaXhSMmFNSUdjQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1ea1b71bf92f",
-      "title": "¿Peligra Detroit? Cade Cunningham se pierde dos semanas más",
-      "published": "2026-12-27T22:33:30+00:00",
-      "summary": "¿Peligra Detroit? Cade Cunningham se pierde dos semanas más&nbsp;&nbsp;HispanosNBA",
-      "sources": [
-        {
-          "name": "HispanosNBA",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcExzQjMxME1OeThTVEZyNS15TzAwQXlPY1lRZExxU3RkTDJ0ZzYwSUlhcHRWQmdTVDdpQXRFQ0hyS013SjRpM1JmMFVYTklpTVRQcWszdDZFNHFVRlJmX0RFVmtFbEhiRGVaNUdyR2R2dkpfbEMxbXFUeHhBbmhZeUgxamQ0bENPNWlPc1pwLVRXRm5l?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "070e9a24e760",
-      "title": "Enfermero factura 117.000 dólares al mes con kits de costura",
-      "published": "2026-12-27T19:35:58+00:00",
-      "summary": "Enfermero factura 117.000 dólares al mes con kits de costura&nbsp;&nbsp;Reporteri.net",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkxxaEgxUE95Rk01MERMX2V5VTg2ei1GRloxYjZJZG1MZWUwSFlieklxS2FsNEEwc3ZoTDQxcGRpampBMER2ck9XOTBXQUNRbEw1OThwdFprQS1QZ01FSUFOVXVINXhuMTZROTk4SFVTRmpzYnFTRXd3enZLYWM3YTNR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ecce2341258c",
-      "title": "Acoramidis: interacciones y el resto del tratamiento",
-      "published": "2026-12-27T18:56:43+00:00",
-      "summary": "Acoramidis: interacciones y el resto del tratamiento&nbsp;&nbsp;CardioTeca",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1VrZzN3SzNadmVad3RJQW9BRTJyMEN5N3FHU1B6cVRyYjN3NXR5VUhvZlNhQlo3SzZQQ3BXOWQwUzVSS1RIOVpEd1JyNlhBdUdzSTBuQ0J5MlZIYndERHNhbnJDV3ZpNVZPY0pDcjFNR1NfdjNfUExJZDg1cXM3Zkk0NFJSUDdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -973,38 +1180,6 @@
       "matched_keywords": []
     },
     {
-      "id": "916016900c92",
-      "title": "Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM - Antena San Luis",
-      "published": "2026-12-27T18:34:50+00:00",
-      "summary": "Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM&nbsp;&nbsp;Antena San Luis",
-      "sources": [
-        {
-          "name": "Antena San Luis",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOXRmSzNTYXpsOUg5eFFWT3N3d3dNUzFBZkhxYVViV2FhM3NKb0UzVnA5MmFHcmhiaWFNR0d1YU9tUU9BVVVkVGlpT1hkdnVMYnV1UmlPT3A3RmR2SXF4SldiWnZaWVNDN1NYcTRCR01HbzVZaFJJ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "dysthymic disorder",
-          "keyword": "distimia"
-        }
-      ]
-    },
-    {
-      "id": "e37cdb14c5f9",
-      "title": "Acoramidis y riñón: la creatinina del primer mes",
-      "published": "2026-12-27T18:25:32+00:00",
-      "summary": "Acoramidis y riñón: la creatinina del primer mes&nbsp;&nbsp;CardioTeca",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmhReFJEakhFR3lWRzVmZFlzQTRYeHExdkZSemFudlBkRi0xc1lDNy12Z19PaHJGNEFxOG1mVTZpZHA1bkRQelB1dHRadWNnc0RFdkxxcTdCU3N1VG56eERTTVB5cDhXV0tOQjAxQmZHbkZkMDgxZ21wNWJfMFZyeS15cDl6MjFwX1BOTzZLczk4X1dmVVNJSEtKdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "0f5336dfa1fb",
       "title": "PAMI cambia el retiro de medicamentos desde el 1° de enero de 2027: cómo funciona la validación digital con DNI - Agencia Noticias Argentinas",
       "published": "2026-12-27T17:28:21+00:00",
@@ -1018,79 +1193,40 @@
       "matched_keywords": []
     },
     {
-      "id": "d4adb207eeae",
-      "title": "Ari Telch reta a golpes a Gustavo Adolfo Infante y le exige conseguir escoltas",
-      "published": "2026-12-27T17:24:01+00:00",
-      "summary": "Ari Telch reta a golpes a Gustavo Adolfo Infante y le exige conseguir escoltas&nbsp;&nbsp;Debate",
+      "id": "42eee8576ea3",
+      "title": "Aprende a protegerte naturalmente de las enfermedades respiratorias",
+      "published": "2026-12-27T16:08:25+00:00",
+      "summary": "Aprende a protegerte naturalmente de las enfermedades respiratorias&nbsp;&nbsp;https://veracruzinforma.com.mx/",
       "sources": [
         {
-          "name": "Debate",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVnFuTnlkU01SLVlwZ1dFeGM1WGNXNi1DN1NhUktla3EtaXZFVV90SWVjYVRVTTlvVnVFZ3VZYjJ2OVhMWnFkbmdROVROU1YtdU80eXFMQTlvUEItQl9XYmp2ZVZwMFNGdEFCMzNBNE9EYnVyTHJKclNZZnEwSUNHU0JnaDdBcU9SYVVuM3V2cEUtSDlhX0pBM1UxbFJFSjh6WS1FclJhaUNRdS1rLUlwR05YRE9vaVFfUmxlNEtqaTg1QVg0amVGT0llclVHQ2c?oc=5"
+          "name": "https://veracruzinforma.com.mx/",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3ZSMlpDUkYtdXJRcEVRZFZ2Qjc2LUh5aDdwbHdOa1lzQTkwT0ZIUWdTZ21GcXN1aEpJdFRELTBtcXNBT0tiQzhHUmlrU0FxY3hzNW9xR1I4dlRxbk4zU1VjOVE5NmpMZjhzQ2JKV0htcDlSTDZVVkhhb0hEZ3FnWWY0ZHhCYWZEa3dwbUVvaWtUcmJIU3JnVG51MGtQMWF1czlZ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0cb5e14cb664",
-      "title": "Cura de heridas en Francia: cambios desde 2027",
-      "published": "2026-12-27T17:00:49+00:00",
-      "summary": "Cura de heridas en Francia: cambios desde 2027&nbsp;&nbsp;Reporteri.net",
+      "id": "301b1cea6d84",
+      "title": "Reportan muy graves a dos víctimas de explosión por pirotecnia en GAM",
+      "published": "2026-12-27T15:57:04+00:00",
+      "summary": "Reportan muy graves a dos víctimas de explosión por pirotecnia en GAM&nbsp;&nbsp;Excélsior",
       "sources": [
         {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Qdkd0TnBlZjA0bXhLd3FoQ3NxdTROTWM4UTdrZ3FPZkNtX0RGLU10Nkx0cVo5MWExOUFsZjM2U3VUel9BdFFaVkZGeWk0SFFYa0JEaERWNHl4Q1F6eE5idEFRRUV3RkJJM1VHejdLdHVwU285X1NN?oc=5"
+          "name": "Excélsior",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkR1LVVrdFQyUzFuTjZyZVdmd1FDdjhFaXJNWG1rblkzbjNOcFdBcnJXMHpIRHZHVVFDOFdMWGdJaEZhdkxwOXpfd25FWEVjaVBkSkhnOUVBdV8tNE5yN1pneVhOWmRsTDZBbkRUVzVfb2NndFJDc3pFTFBlUnRnSTQwR1pERW5waEZwQXYtd0Q3Nlc2UzRma01kajVHLWdUVzg5dm5ZSUdfcHpIQ3VqZ2poNNIBuAFBVV95cUxQMGtPR1VFMDFLMVVxVDJXQVR0Qk9sNWlhZ21kMmZGRTJ4bXBFS01EWklVVERfS0M4cFIzZ3FCWU5mSlNoR2Y0TjhuM3ZFeFJZbGNRLW1WZ2lueE9HNHBRMExNRWhRdzk2Z2R6M2NuVHhNNmFOUjRvM3ItclE0el8wcWtoR2pRZjJ6V0pUNWpweVZkQ2lka0JLcVlpUjRycU1SVHdSRzg3NkItR0l3ZFRjNi04YUxPV3pO?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "eb9707cf74df",
-      "title": "Duro golpe en Detroit: Cade Cunningham estará fuera al menos dos semanas más",
-      "published": "2026-12-27T16:07:27+00:00",
-      "summary": "Duro golpe en Detroit: Cade Cunningham estará fuera al menos dos semanas más&nbsp;&nbsp;Meridiano.net",
+      "id": "f433d869a00b",
+      "title": "Acepta nueve años de cárcel por asaltar, maniatar y retener a dos personas para robarles",
+      "published": "2026-12-27T12:07:00+00:00",
+      "summary": "Acepta nueve años de cárcel por asaltar, maniatar y retener a dos personas para robarles&nbsp;&nbsp;Infobae",
       "sources": [
         {
-          "name": "Meridiano.net",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzZKRFBNU1dmZEZQaWluVnN3YXlFUTBLcFVLWDNoRDNhNElNYmFub1FOeFByR0NEMjVaU2xHTUROanZkNnNVbVhkc3hNNnByTjN3aDBWZVNlLW5DVW84WHJ6OTVmOXNTb2lGd1VDNkQ2bzhjVFVhSGljOTRteEx5clZ4OFplWHdvNUZSRE5VbGM3OGNqeExCZ2w2eTI3emxTdE8zOXFZVVRuRjVhM1FleFd5R3pTWW0tR0FvZzhib1p6RGtIV3fSAcsBQVVfeXFMTlZNNTAxWWdiY2pMSGxUZ2UyeFExNGd4MWY0cjBtVEFqZVhOY0JaSEV1RFI2eENTZms3LWFwUEdNTl9OZi1SV2JXb3R3MXV5VkpnR01qVDgtTzNTRXk3RG1FbkpKT05XM0pOYi1ad1RqMU5QSVdtcEpua2cwYlFOVzhYaGNtbkpYM3N1VmItRENNVEk4QUtLN1BaYnQyNUR6MDA4ckw2eDJtX0tvYTdZNjB3bFg2WmxxTUlHajVFQ1RWeE1FVVRnTWxHZ3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e0dd08c08304",
-      "title": "Cómo influye la alimentación sobre la salud mental: nuevos descubrimientos científicos - Contexto Tucumán",
-      "published": "2026-12-27T15:15:00+00:00",
-      "summary": "Cómo influye la alimentación sobre la salud mental: nuevos descubrimientos científicos&nbsp;&nbsp;Contexto Tucumán",
-      "sources": [
-        {
-          "name": "Contexto Tucumán",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUJqZ0lYa2FJRTQwcWJXVHY0d3VsX3ZMZTNHb0dtd1BaZmNDVThQaW1ZQ05kSnV6SjFTMnNBUGhTVTk2Rl9aTXZ5UzVLcWdiY3YzU3Z6NndBTV9KbXBkWWUwdzZJTjBOMklNNThVYXdfNW15OC1VNVdUOHFwUi1McEswck9iVVlxc0p0bFZlN2p1bzNhZ0dYeGEtUEU3VnBJQ2p3aXVhQkdqSnEyWEpXYTUtQy1kQUNRUHFTeGJ5OFFjZDA4TU40cjlNY3ZPdjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "be68fd2d534b",
-      "title": "Desde Jensen Huang hasta Celine Dion, los mayores fracasos y éxitos profesionales del 2026 - Forbes Argentina",
-      "published": "2026-12-27T13:00:00+00:00",
-      "summary": "Desde Jensen Huang hasta Celine Dion, los mayores fracasos y éxitos profesionales del 2026&nbsp;&nbsp;Forbes Argentina",
-      "sources": [
-        {
-          "name": "Forbes Argentina",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnFNSmdfbm5mY01vM0gzcEVUYWN5b1dFc1VtbTY1T3p0cHcxRkJWbk5lM0RMVTF1ZG90ODhoRF9KcU04LWxqcWpoVnVnVncyZFdPY0N6VHhySHFCRHNmR0NLelczNkJ6X0lmbTFlM2ttREJQVGgxdHZTM2RwUUwxMkVpQl9Qc3FPcTBkNk50bHBfX19raDlhSl9LMUI0djVRMjc4UDQ1OUVTTW5DcHA2cHhraTJGbkhKbGNJcEl3TGzSAcYBQVVfeXFMUGw4djBrQ0RSRkVnQkFwZGN0dmFmb3dLUnc3S2RockhIbDlzX0ptQ20yWjJJMTZhOFNBR0ZreVZtazBreExzNE9vUzZ3bzdKZF9JbXNmLWxMRnNHVnlXVVMwS1BXZTdFcXlJZXlRSnRIT0FtZzJGRGdfeEZ0c2NmczlueEIxdGJVbzRJMUNoMFJnNmlHVU51aHJnRGw4UE8wLTg1U28wYnc3NWJsdVBjcnh0X2p6cHRhMm1DNnE5clc0NU5qWHZn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0bb92e781c1d",
-      "title": "Cuando el paciente llega a la consulta después de hablar con ChatGPT - Diario Sanitario",
-      "published": "2026-12-27T11:39:10+00:00",
-      "summary": "Cuando el paciente llega a la consulta después de hablar con ChatGPT&nbsp;&nbsp;Diario Sanitario",
-      "sources": [
-        {
-          "name": "Diario Sanitario",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yOTBqbnAwM0dyaWRPc1IzUGd2aHBGQUt5NUplWUNyb3dIMkdDNHRRbU1NdzR5SkR0OVdJWERKQnhhTC15UGVkN182Nl9xc3c5T1FjeGNReFk?oc=5"
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTHZHY2Z0ZUVGSW5jak1kcjQ2SHBxU29mMjdUSjZOVmo1TEZEOGZ4RUx5THVDSTdMQ2JwV3ZzcmFPWE9TRFNxNjBzRjlJZU9YUkJpS1hYQVdTcXk2R1BxLURUUkp5NUJ2U3ZiR1REb3hpRkZpMUoxRVpIWl9fckdjOHpPcHFRZU1OUHY4YW5HNko5alozODVwTFRFY1ZIb2pPaTlyS25hV1E5UmhKMzJpeFJOT1JNaDRUeGJHeUl1RW5MdmxQbnYybE5ZX3RaeVlRTTQybS1R0gHwAUFVX3lxTFAyNzNodGZkTDYyY0JQVWdfeGU3NFlfaWpmcTVvbGRISlRNQm1vUDFsYlVnVXBVeHZyWVNfRjFxRHBsN1ZlSGN5bDF3QnJnSmtVdmtoeFZWdFVIYURzZHRIM1g1c011VFhlbG93WjAySE9KT2JubHF2R09BWlpjb0ZXMDBXbW9NT0tVckJ4QldqZmlTMXhKbHJnbkI3M0pVd1pKdzNlWERUd0NRYXdIRUh1U1VYeTktOEk0UFJJbGllVm1ObkZqVkUtalM5REN0QjRWa3RFMnZmcmdKZENJXzgwZFA5ckluTG0xSDJUQ2Nmdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1109,79 +1245,53 @@
       "matched_keywords": []
     },
     {
-      "id": "8877493cac0b",
-      "title": "Día Internacional de Preparación ante Epidemias - Diario La Opinión de Rafaela",
-      "published": "2026-12-27T11:09:17+00:00",
-      "summary": "Día Internacional de Preparación ante Epidemias&nbsp;&nbsp;Diario La Opinión de Rafaela",
+      "id": "6c04e017ee8b",
+      "title": "Así adapta Madrid las urgencias hospitalarias a las necesidades de los pacientes mayores - Estrella Digital",
+      "published": "2026-12-27T09:41:21+00:00",
+      "summary": "Así adapta Madrid las urgencias hospitalarias a las necesidades de los pacientes mayores&nbsp;&nbsp;Estrella Digital",
       "sources": [
         {
-          "name": "Diario La Opinión de Rafaela",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlZOLS12Vnh6ZEg1cVI5SnBVcjcxOXZTNmRoZmVQdXhRSjU3eU94NkJhTXNZdkJnMFNBWHFwSVVQVG5tcmpwREhZZWRLZUM3LWlCVTNTYmgyb3pSYVhxQzZhYXR5UFM3MjFxaWxiT2JhWFlWVjNZMEtOay14SGVYbGJoMFFZOXhxZDM5cC1FTGR4NU1XNkcxNdIBkgFBVV95cUxNN3dYTnN1QVZUNWU5TW9idFB3N0ZlQmRkN0IxOU5yNkhiZXdNR3N5QlhNbU9CYUtudWludXRvVkp6WXJQSGRSWW5wNXlsOFNtRi1EemRvZkE2LWV0Z3I5MEw3ZFc0c0NacjA5UnRuYUYtQkF3ckMybFF3U1RUSTFLbUlsclRSV3RRMkNlbHBoRjRiZw?oc=5"
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWFRdzBJMnBTc0hHSUN1V3VPYlNqd21mTlM4T2M1c3lnNG1xcWpDNWlGako5WkxMT1loeXhQYzY4OUxjN3lXOVZ2ejZxOWdSellZOEFybmZUVXlpVFVFT2FnMEZ4WmZEemxPcFh1WmVvd1lsNm5aT0xEYWxuaXZvd1F6bDNzY3RLZ2d2WTQwanFyY05hYWVMUWc0SjR0SG5ZSUJjaGFZMW9vWC1IWlg1cXZ6U0N4bFdOMUpseFRUM2ZSQjA3ZFM4RDFtZG81ZWQtRXhqY0lwSUZhYWvSAeABQVVfeXFMTXVSM0F0ZnI4SlNqdTl3NXlDOXZTS1RVSVAtaVVwR3p6WnNfLWZKbE5JQW5QX0ZYRmtXTTFEUXQyWU9JQW5NNk1KdEQ5YTJZR1NOUTZ0S0JVV2RLYjNGY0JoZW0weW1yZWpzM3I4OGVISlNEam5ZSTJMZURuNk9mUkhQVkhOZHlIdHB0N2FMRkxOUF9KekRUTzhsWVAwb2lIYklZSlB3UG9VX0w0RXZJeEh4T3JSVnRzUDFERmtrdWUzTm00MzdLYllMOFBVWUN4Q21ELU5pbjRGNHJfSXJBbkQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e20fe9c72876",
-      "title": "Navidades saludables: cómo disfrutar las fiestas cuidando el cuerpo y la mente - Primera Hora",
-      "published": "2026-12-27T11:00:00+00:00",
-      "summary": "Navidades saludables: cómo disfrutar las fiestas cuidando el cuerpo y la mente&nbsp;&nbsp;Primera Hora",
+      "id": "1b31bf46e1e2",
+      "title": "El uso racional del agua potable, una responsabilidad que involucra a todos los barrios de Pergamino - La Opinión | Pergamino",
+      "published": "2026-12-27T08:00:00+00:00",
+      "summary": "El uso racional del agua potable, una responsabilidad que involucra a todos los barrios de Pergamino&nbsp;&nbsp;La Opinión | Pergamino",
       "sources": [
         {
-          "name": "Primera Hora",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd1JGWE05a3pPRFhsSHFXMTNfbk96cFRGY2tGV3c4a0JMbldMT21LTUdLSlNHejdNeWp5MktGYnNWZDdLVzdiZ0toU0JBZ2NYWGt5NnFzUWVUSS1hSzF4QUJ1TWMtcW5MQ05CcDdRc0Jmby1TeXVGM29iLV9hXzRCUW9GZWZnX0h6YVRYSWJsY3pfMXlFek1UM1ZvY3UydDlYZUVYNWd2aW5rRXVER2c2bTMwYjBoTVN6MkQ4WkdQNUx1QXBaZHdtT2xZc0ZOZTN2X01GWTZRWE1XRXhRYkRR?oc=5"
+          "name": "La Opinión | Pergamino",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSmVDOEJINzBrRmVocEliMmpsRmhHd3F0WXQ4VEZrNnd6OUpRNGxNQTN5Y3BybXFtaWRVSmdjanpnaDZCNkpQMkhLc2JTZGEyS1lieU1iZjVTQTY3c3hoRkozbTltUmVGcko4MFN2NXZIdmRsWjJySkJWdmVlZFA0RDVIdGg5SDBWT3JzVzhHNWVTV3RybGdKMUtIN3JIQzNqbmN0bFlRSkFNb2ZWdXJwR245NmtDWnhzaTRXNTd3V2hhZHJHb2JpeFVpSDBEZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "fc35adbe50ba",
-      "title": "Un viaje para compartir el dolor de las víctimas del Agente Naranja.",
-      "published": "2026-12-27T10:37:05+00:00",
-      "summary": "Un viaje para compartir el dolor de las víctimas del Agente Naranja.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0b3952012083",
+      "title": "Fue al centro de salud para que le quitaran un tapón de cera y acabó con el tímpano perforado: proponen que el SESCAM le pague más de 13.000 euros - El Digital de Albacete",
+      "published": "2026-12-27T07:55:31+00:00",
+      "summary": "Fue al centro de salud para que le quitaran un tapón de cera y acabó con el tímpano perforado: proponen que el SESCAM le pague más de 13.000 euros&nbsp;&nbsp;El Digital de Albacete",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SDZaYlZEVzdEM3dCa3FoV1VkYnJCSVhoZFhFQ25ZVU5VV0kza0RDN05ablBmakQwV0k5RzFiekxBS3FzY1h5VDBfcmlPNGJtWDljTGdjX2dYeEU5QllQR0dMekRyME83SWRv?oc=5"
+          "name": "El Digital de Albacete",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQakhnMENuWDlwX3RtY2hVZGc1LU0zY1lRWGpjX2ZoMjRBekJjdzdXUEl2U2ViUGpNa251TFo2Ym1OUjRhcFo0WkZlSTFpMkxfekpIMmdFQXBUM0tXSkVOX3BtaTB5MmZaSHdWMzlxOGNwWDQ2RTJwRXdmV3k2MjlPdG5sS2JNMTRYRUZIQjE2a2RMLUE1UEtWRV82S3d5alVZbEFIc25aa0piN3g0bmJnR2dZWkR5VGNZdHRRTHRvOUU3MEpKZndfekxkWWpWVDhFVXUxWlZobXc5Ty1HbmNmS3d4U1dXcGxQMlFScjdRUEtkbDBIcDY4aDktRmpaYklicnR0SjB3RmNEeTVCM1lMNWVqa2NaanZZalUySzF3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "66d55d098cc4",
-      "title": "Una administrativa de Valencia gana la batalla a la Seguridad Social y consigue la incapacidad permanente total porque no puede estar sentada - Official Press",
-      "published": "2026-12-27T09:13:45+00:00",
-      "summary": "Una administrativa de Valencia gana la batalla a la Seguridad Social y consigue la incapacidad permanente total porque no puede estar sentada&nbsp;&nbsp;Official Press",
+      "id": "f632f4581853",
+      "title": "Tos en invierno: cuándo puedes esperar y cuándo acudir rápido al médico - upday News",
+      "published": "2026-12-27T07:14:54+00:00",
+      "summary": "Tos en invierno: cuándo puedes esperar y cuándo acudir rápido al médico&nbsp;&nbsp;upday News",
       "sources": [
         {
-          "name": "Official Press",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUFYLUlrZUZDSGdJTU1qMzdKX2RkeVZkVGQ0R2ZRYkh0YTVUM1pYLVZtbWZTeW1xZVZKUGZpT3RWbGNMVHNRUThsM0hZUzBIVzJPUlQ0UDU4UHRZUHNGXzZsRDRWZDl2eDVXWFZ0dXNOUFhJbEs0d1NqSVhZTWp6N3hTMGjSAYoBQVVfeXFMTjFjQkQ4bVBzZ21CYmdYcXZEeGhOcGE5NnNic1lDWG9Xc2tDMWdIVVhFc2JEVVVJb1lEdE9feUF0aE9HSHhXVVVFZjJjdGk4WVo2dG1BXzVST3MwQk5ZYzBtUlRrZlNyRFljOUxyMUcxSnpOaUkxdzJzYnQ2NnNpODJJR0xZTmFsVl9B?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "af69c2d5f2bf",
-      "title": "Una funcionaria de València logra la incapacidad total por no poder permanecer sentada y cobrará atrasos desde 2024",
-      "published": "2026-12-27T09:09:17+00:00",
-      "summary": "Una funcionaria de València logra la incapacidad total por no poder permanecer sentada y cobrará atrasos desde 2024&nbsp;&nbsp;Levante-EMV",
-      "sources": [
-        {
-          "name": "Levante-EMV",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHQwbjBPYnJ5ei1JWUx0LUtVSFpNRmo4ZnUyeUNqWmdkS2lvMWlFM1h1bjhJRDJ1STJ1b3YtbFMtcmhqNDVKSk9mUjdTb1VjTFhmc1NOYzlta0YtYW9qeWJTMVI0c29XRHoxc3VRNmxPMEZXTWYxaW9pVGdnWUhTWWtvLUZnRXkyTk1QQklVbVJvZkdyLURfelFuNzhZekNVTWRTT2s5dFZoelHSAbABQVVfeXFMTVZZNmwtanFVM2Ywc3VxQmQzZkxINkFLM05JSzFHaHYwZFpubTA0Z2MxdHpPc3AyTTlYTDYtNFdFa1l2OVpqb1hsemJqQkpTVU9nRXVlQ1g3YWtIYkNRQXRoZUh1TGVYVHVGeUVIcG90NUFmazBicjlSM2k5SzJXWXF6Y3BlT2UwNTNBSEtMY1NaVE85UG9KcnVkN0VLUkZwazR1ZWNKYnV2SjVzVVRiQTY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "301d20712f19",
-      "title": "\"Ann Droid\", la comedia de Filmin que nos reconcilia con la inteligencia artificial - La Razón",
-      "published": "2026-12-27T08:00:16+00:00",
-      "summary": "\"Ann Droid\", la comedia de Filmin que nos reconcilia con la inteligencia artificial&nbsp;&nbsp;La Razón",
-      "sources": [
-        {
-          "name": "La Razón",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFoyU2RzXzM4MjZCNDZ0aXlKaDdOSXBlU19UR25tVWM0T2lDNzZ1eGZ3QkVSNF9NYlFUWndJVU1NSklkTGt2M21ock9zVkxZSmZKYm1icVBndXllek1sQ0pjSFpFMUI2NHBVX2NFaGMxOHNmQkVLVlNDOW40VmFlSEZFdWFpQlRibV9GcWY2QXZmbmtCakJiUU12VnlGM2V5cExsSm9WNnJXMEVTMjlBVnpCSTVsQWNVZzBNdnpMNFpobFplOEFyb1dOVDhHdmFkWmt5U3dyZUthaEpPcnJn0gHzAUFVX3lxTE1DcVpUbDZFdVFyVjhyV1lDc25vMWxvSmU0YVFzQmxMV2wyX3hjMG9wQnlIUHBsX0FMZWFrM3plZXdNXzJIWXJNaU1IdTViMUg5Z0RPSWFTQ1I4dlpNLUotaEVJY3RGdDJVTkxCQmYzZ0c2VThtNHcwWXNsMmR4REZBc0xDdWUteU9vQUo5UjdsWE0xcHBpOVdqdlNob3o0NzJNLXdoczNFX2JXQlBEMTFJMWRjVFBHMzZMbnp4ams5Vl92S2hraURVQTc5VU9ldUpHcjV3OWd4eUNqaElHNDM4SkF5b1BTRHdqN1dxdHRuTVdkdw?oc=5"
+          "name": "upday News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV295NlFrNm82SGp4eGJqYXhJelI4dXJaUEpSeXVpbEdqdWhrNmQyZHVISVo3aUtRVUZFc0hjZ012ay1JT0toRnpLSVh0VzJadENqNkVreC1tTkpxemQwOWh3a0M5eGRVcGZ1VEFaejNWWXJiSUZqdzdENC1YeUJwOXZoM0g4QjI0RW1pVWVDT1ZFaVlCcUlnSndWTVZtSzhWanJlNm9B?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1200,53 +1310,59 @@
       "matched_keywords": []
     },
     {
-      "id": "20e4076ae390",
-      "title": "Los pinganillos como síntoma - EL PAÍS",
-      "published": "2026-12-27T04:30:01+00:00",
-      "summary": "Los pinganillos como síntoma&nbsp;&nbsp;EL PAÍS",
+      "id": "3f05827b520d",
+      "title": "Neurosis y la banda de sonido del fin del mundo - Tiempo Argentino",
+      "published": "2026-12-26T21:51:04+00:00",
+      "summary": "Neurosis y la banda de sonido del fin del mundo&nbsp;&nbsp;Tiempo Argentino",
       "sources": [
         {
-          "name": "EL PAÍS",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNbkVmYkYyY1VNaDlOMGdRdkhCWExybVdVOUdsTHpob2Y3ZmpMSUpMc29idFlNb212RTRFR0FZVG9XMmZlX1JQRlJaQjhuMUdxU21udi1ZaDJlNTgwSW1abDctQ0wwNUtSMVRnNTI2WFhDUF9YX2phOHh0TdIBjwFBVV95cUxQS183TU5ILXcwM2pXa1ZzTmtMcjBESW5HYzhMeFA2ZmpPdTRTd2w5di1uNHJMNnd1N0NjRV9RY2l5MGxacjlUb1NIc1d6TjQteFBkOHN2TDRSRXFsWXF0bGtyMUZRR09JUGRFdHhNY3hlZktQUWc0alVfZm93bW9ya0xxc1Rmd1lEVS0waW11UQ?oc=5"
+          "name": "Tiempo Argentino",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis"
+        }
+      ]
+    },
+    {
+      "id": "222c87d1c102",
+      "title": "Los 15 mejores álbumes de metal de 2026 - Summa Inferno",
+      "published": "2026-12-26T21:14:42+00:00",
+      "summary": "Los 15 mejores álbumes de metal de 2026&nbsp;&nbsp;Summa Inferno",
+      "sources": [
+        {
+          "name": "Summa Inferno",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42ekJkZHdkUWktdzQtNHBsck5FR1VGSi1ycll3Tnl5ejVKTXo2NlctaFZMbl9hbXBEb2ZaOXJRdzZYM3JuNjlnUG96TmVnQ0xIV1hpU3BHUF9iYi0zejhuaWVR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "46665646e5e3",
-      "title": "Ari Telch amenaza con golpear a Gustavo Adolfo Infante y le advierte que se rodee de guaruras",
-      "published": "2026-12-27T02:29:00+00:00",
-      "summary": "Ari Telch amenaza con golpear a Gustavo Adolfo Infante y le advierte que se rodee de guaruras&nbsp;&nbsp;Infobae",
+      "id": "889995d783af",
+      "title": "Hospital General de Itapúa: explotó un petardo en su mano y sus familiares reclamaron que no lo atendieron rápido - ABC Color",
+      "published": "2026-12-26T19:27:00+00:00",
+      "summary": "Hospital General de Itapúa: explotó un petardo en su mano y sus familiares reclamaron que no lo atendieron rápido&nbsp;&nbsp;ABC Color",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1Fkcks0WVhHZ1pobFlFSTN2RkVQRktrcWVMZGZpOUFlY0Y0TnFOZTc4VUwzQTNrNGxSYnltT2FLVzl6U2JDMXV2TG5zVXdIdGZEUEhwVllsTXJYcXdmaWVUMnhnZ0xfQUk2WlJURU01LTN2cENZZXZuLURQdGdZWEtuX1Nyb1VUdDNGZEh4a2hLUTJXWHF6Sm40TEhON05qb2ItbERzUmhIWWxsYWNyZWNCRUdKX2NSX1V5SkhkSTY3cFctTEpZanBiUTVQczRudUHSAewBQVVfeXFMTU4tNkF1TFZram4wOFVDSDduSFphWTNKWTlkT2V3d0I3dERLOHBtWlJod3BaVnhoSEg3YURDV28xZEk5eXNMdzcyVnZlenZMRGhCS0tYSEEzRllpalRGLXZmT1BBNTM1QVUzbUwwMzF1d1ctM1ozZ1ZpTGY0NEhjMHVDMEZha0czU3RGa19FUTBfM2hrX0RyN0lTejg5NDdwMUpzbGtCWEhxbEc1MXl6UFlBUmtwR1FlckVQaXNvY2x3cWdRT053OTR0SmVQVGRzcnJoa0VBWTFCVmV6eGh5dXlCUXg2ZzBWNXZjanc?oc=5"
+          "name": "ABC Color",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSTE1Q0JtTkR3QnB1UlRiTVRjUHFKQ0pEMnExOU9iSHcwa1U5TWZ6MUNZNkxIUm0tc0xuN0tTX0xLbFR4Zm95UFAzOGowbTJDNHFXdFYtb0s3SUx1LXNZS0ttWnBMZHJNZUZPLTVOSDBBZkZhTUN3RFhJM0ViN1RvVjNUUGNOUTQyWmNzaVFFd19vRnpkTHE0azNFaUxSME0xTnFLcUQ3MFkyek1HYnlheWRYbV94Y0dQdnlxTXdkS3B0bndoUXo4THdJTmppZkNITFppaGUwT2hHeDFXUHRfTUZ4T3gtbl85TFZZcXIxSQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c007beef03fe",
-      "title": "Cunningham será baja dos semanas más con Pistons - ESPN Deportes",
-      "published": "2026-12-27T00:16:00+00:00",
-      "summary": "Cunningham será baja dos semanas más con Pistons&nbsp;&nbsp;ESPN Deportes",
+      "id": "faba2438ccc2",
+      "title": "Los chatbots de IA abandonan consejos médicos seguros si el paciente insiste - Estrella Digital",
+      "published": "2026-12-26T16:00:00+00:00",
+      "summary": "Los chatbots de IA abandonan consejos médicos seguros si el paciente insiste&nbsp;&nbsp;Estrella Digital",
       "sources": [
         {
-          "name": "ESPN Deportes",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEt6WTlyLUlQU29kMzhVZExUbjRZT20yVHl3VWgxWWdPM0F3UHpvb0twQkQ3d1Z6a2hUb05Ic3QxZk5keUNfdU1hZWJCTjM2V3FtQi12WEtsXy1iQnhTWDNJTmM2ODBkVXNjeUtEQ3FNQ1k2NldNN0d1VjdvZHNENnU5dlVKZFMwR0ZIT3JqNWRGTUJtTjF3aWl3SHpPNnhOaDY3MEhmVmdFVnQxWHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3c3ee8028812",
-      "title": "Sandra Mihanovich y Jorge Lanata: dos historias que marcaron un antes y un después en la donación de riñón en...",
-      "published": "2026-12-26T19:20:38+00:00",
-      "summary": "Sandra Mihanovich y Jorge Lanata: dos historias que marcaron un antes y un después en la donación de riñón en...&nbsp;&nbsp;Caras",
-      "sources": [
-        {
-          "name": "Caras",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMm9La3VsZkZ2dF9fa29Xa3BPejRkLXpqaGZVeV9sTXpqVWx4c2xodkRmTEJYZVJaMG1HVnBQT0U2bXE3RGRZZlc3d245dzJRWURtSHlzcGZUZG95S3NsM2NCVFlNWXVFMnZKU2Q4UFc5aVo0aklrTGlpYVNZY0w5ZTlkNGFQUDVnQUViMFlCcXlDSGV2bnR0M01sRDlJdGMxb3cyLWVtLWZta3lFcUJ1QkFheXpIVjZUQ09QbHcyOFJmdFhDYVJoVlhpZHhNZm1YME5RWDJkXzY4bURFN2fSAeMBQVVfeXFMTjdXSU1nVjBWZlZWV2VmS2FvRVBwUTFXR1NsZEdRZDVXUk1sNTVxUmdpaEcyQjFYVnZQVGpVYW54VHRaakVvc08wWFVJb3h4TF9UdGNMZV80Mlo1RXNOWUFSWGtrR1FCUmlPRVgtMEp5TU00ekVuNjl5NTFkWThiOGFndGxqSVZiVlBrcWJCaU5IR3BBUHBCcnVBM1lFakZwdEpjSURjTnZSNVpLU2lmNmJYUVdBRkpJdmFlbTQ2Q0tjakI1a0l5QU1RSGRsd2FaMTkxWWZXd2ZiRW9LMWh2Rm85VTA?oc=5"
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2tPU1FwaEJ2MUtFQkVpRzVHa21NMno1a1hqWGprQVhsR2x3aDhBbDN2NWkxcUVteWpBSnUzUUpRMHpEX1dscHhUbjREdFJzTHJpdGs3ek1ZV2RsOTJRNnhVTGEwSEZ6cllScGNyeUFkZXh3VFFjaXZuaWdjWjdrUDVENC1iRTRiWFRhNzJTbkhsb2lKRnV2czI1Umc0THBwRHBwU0lxNDR2Z2JacF85bHBlVENDZExOTDZaV0VTUlltbm03WjBSTGZRVWRLLUZEanV2Q1N4Y1JPYXPSAeABQVVfeXFMTVd3U3RMWkttbnNWNlBVNHZEeUo5Si1XR3piX0htbXBHU0lqbHlSdVFiLVNWR0o2amZEMGRUVDNldUJ1dndNdzBJZndJcVF4SkxaOUVSSzJqTnppZkJpamd5d3ViSlBUY0dxYlctejdrN1B5NFVVYkwyWV9GN1hReFRoQjRRNF9QNS1oZGdHWENJUWc2QldVYkJIbWRlSEZGQWZjT2tsRG41Qk9vN0NTUjJwel9xUUs0NHZFc0EtUzhweWRoQS1oVkpkWGNFLXh6V2VoWEVwX1VMZ2l5eTUzQWE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1265,385 +1381,349 @@
       "matched_keywords": []
     },
     {
-      "id": "2eb154a2217c",
-      "title": "Central recibe medicamentos e insumos médicos por más de G. 3.019 millones - Ministerio de Salud Publica y Bienestar Social",
-      "published": "2026-12-26T03:00:17+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ministerio de Salud Publica y Bienestar Social",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeDM3QmF5Q1kybTM4NnR3VXlybDhPYkJhWExDVDR6ZlRrZnFWRVZPS3lzNTBGNWJHSTlsX2ZlU19td1ZrbmNRQ2psczJOYlpVdXlEZEc5X2djeVBQWHh1SGJjZlFhM3BDaWxpa2FmbG1Zbk95Tm9Td01KbXQ3dUExMTZ2ZjNHQzhVcEFHUDJDTHJIZ3BCN3RjY2NHTXNMNHZ0V212SHNWSnBieUFzYTVTRHJ6QW0yZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "276c15a6c882",
-      "title": "El drama íntimo de Flavio Mendoza antes de debutar en Mar del Plata: “A veces me digo: no hice nada malo para que me pase esto” - La Nación",
-      "published": "2026-12-25T18:54:01+00:00",
-      "summary": "El drama íntimo de Flavio Mendoza antes de debutar en Mar del Plata: “A veces me digo: no hice nada malo para que me pase esto”&nbsp;&nbsp;La Nación",
-      "sources": [
-        {
-          "name": "La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVm5IZzNKWjNzRG9YNk9QeHozb011MG1vb0lOWWdUUTZPblY5NFNieEJERm9XRzhzVWZPV1RJTkMxNm1JeGxfalUxTWVhcEdncjJjS3BqMkNCZUt0MU1nSUwtczhreDhwTnhQWGNCV29zS0N1Q3V0SzdQQmtadzgzM0EyUWtxc2s0d1JJdFNxdERpUVdBSHhFYUhMVHpkWXh3TldnR3hYUjZ3NVUwcXBMLXBkMzNhYko3d0RUWjVnZEhmY2o2U0NJdFE4N3JTcFl5eVZwbzlmM014T1FwX19ZbkxIejZTeTJZSWZ2bU5yOHIyTEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1ee14065a1d5",
-      "title": "Lanzan plataforma de IA para transformar la imagenología, la respuesta a emergencias y la coordinación de la atención hospitalaria",
-      "published": "2026-12-25T16:13:01+00:00",
-      "summary": "Lanzan plataforma de IA para transformar la imagenología, la respuesta a emergencias y la coordinación de la atención hospitalaria&nbsp;&nbsp;https://veracruzinforma.com.mx/",
-      "sources": [
-        {
-          "name": "https://veracruzinforma.com.mx/",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa245X3dXM0xQOG9lY2hiamhESGY2ckZtM0ZGNHp4dFVSakdMY2ZIblZUVlVKWkVDdjBnNGNFQUZ2REFmNndZRTl6bzZLQjNONjJIWS1LcjZkSk50UUJDS0pzSnFCc0tPczR4bEM5MDduYTNPcVh1Um1Genh2NURhb0tpcXh6TGdYVmhzTUttemUyUkNDVmtwMFBsTmhjaGpTVVNVcUR6d0RLMTVVUm5OWXBBSFY3YnppMk4yUFhWLWdTaHB0cmZyYWdDUGFaYTQya1VmTGlldGVFZFl3dDVvYnYyVTJaUkk0QlVXcXBUelhJNmM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b86af0529661",
-      "title": "Estos son los alimentos que protegen la salud ocular y no deberían faltar en tu dieta - 20 Minutos",
-      "published": "2026-12-25T11:00:00+00:00",
-      "summary": "Estos son los alimentos que protegen la salud ocular y no deberían faltar en tu dieta&nbsp;&nbsp;20 Minutos",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSWZ6OC1CQ21iajE0SnNmY0xoMVVpUGxOd0gyTXV1UG42SGQzZzYzNlRyLUlaRDNXaThuaXN0N09VUXBNZWxycENoX1lkSEIyX2JVT1d6amNFQVBjZ21MNjNXZTFKWWJ1NG5xQko4YzJ0ZGJQUUdoNnlGQWVYazV5bjlTV3BmSGctb3pUSW5FS3hTbGRMemkyM08yeDF2V1Y0RmhwTld0NThVSktHMEhyRDJVQ2NhekJoTWpTRlA0UzlSV3BnRkYtOXRwTHR4Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9a85c19d145b",
-      "title": "Qué beneficios tienen las infusiones de hierbas y por qué los expertos advierten sobre su consumo excesivo",
-      "published": "2026-12-25T09:00:00+00:00",
-      "summary": "Qué beneficios tienen las infusiones de hierbas y por qué los expertos advierten sobre su consumo excesivo&nbsp;&nbsp;Infobae",
+      "id": "a258640d59b2",
+      "title": "¿Qué son los GLP-1 y los SGLT2? Los fármacos que la ADA prioriza contra la diabetes y que ayudan a perder peso",
+      "published": "2026-12-26T02:53:00+00:00",
+      "summary": "¿Qué son los GLP-1 y los SGLT2? Los fármacos que la ADA prioriza contra la diabetes y que ayudan a perder peso&nbsp;&nbsp;Infobae",
       "sources": [
         {
           "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN3Q1VWtqcUxGaTdCQm0wcUktNFN5bjhMVnhwYjhWZ19kSl8yeDlOS2FabWtueTdvLV9hZFBESlpDOVdTT1NQZERSdWZlLWU1UUJUNW91SjdjSy0wUDhPaW5mRTl5Ym5WaHZaVFNIR1ZlSTIzbGwzejhtek5kTGlkeUpaRThEdzFwdjQ4WHMwTE9yZ1lnSUZGbFFzM2VOUFMzOW5xNXFVNjdRMU9QLUhLUDhBRWp3Z19wdXZSXzBqa193Y0c5aWtyRE9rTGFaYnpUNE9jTzYycGpCZk96U0l3d3cyR0Qwdmx5dUxjMNIBhwJBVV95cUxOUTk0N3dUeFNrZDFKZDNaREFVWkN3Wkt2akhBa1FlUW81TWNycUctZ2RKTXpwdG5BdV9kT3cwdWg4RlVaNHF4Q1J2c01oQWlpYzdxUVJteTZPaWMxWndPMkxneU5zWWYyMkgzcEVZYWtPTzF4TkR2RmVrSmIwWW9KX3Q0aDZmTXlBRlNfcGwzQVdObHZuc3J4WVhLSEtoOVJlaVVWU2Q3R2ZKLTVIeFNHNTBnclo4bjJQbllBSXFNNEJkMHhCdndhUTk1eTZqOHc2bjBTcDdkbFFNc2tlbU9Tc3NveHRNSHpvejJXUXB6c25teFA0cUlpNFRRWG04SE9CeW5lLTVhYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTndsUzFXdS1qQTFJUkhNSVFya0lOcXdXcHNKZFlGdWhJcTFCT2VtalJpZS13TXl4aUJMSWhGcHlScVowcTdOTG9xWDhEcWVQRU1PNmZNckxKc0VBY2NLX1BzczU2eDhPR0swUEx4MmNlMTZxeHVNTkV6b0dUbWFMRVVFVENkSFJvR3pXdGVRbkd5NVlDRW56Z2JoVGFiSU14ZlA1LWh5ajlMVnlTT2FzaXRVa1YwTjM0Q1VzTHphX1o3ekpMRW0zZ0FsdHR1MHU1bzQyNUUxbEI1MDc5N3lRRzVLNNIB_gFBVV95cUxQS2FtZTZEZWdMM21iMmNyUWE5UmxXS1FaZ25sWThOTGtEdTFrQjdVbk1WcUVqQ3JQT3JiaHUzT2djMk9BLUx1MktQSGU5Z2Jpb3BSNUxWd29iamMtYWtWbFFoZDVUWng4MWhlUV9Ua1NsaGQ1THJ2bmljTmlMSEozMVhBdlA4bXJOVGJPdUNjXzQzOVlVcEFRZExoU3JSUF9FdWk5NHdvRDBVZmZHWFhvWE9IblBuZDFDbDNxU0RQVTU0bVRmdXhhSEg1TDhBT1ZHelhTN2tIdFY4dXVtS3dIUVd3TE1uYXNvTlF1WEp3QmVhclJiQkdka3o1SW40QQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e4824bd518a6",
-      "title": "Campaña solidaria por Elian: la cruzada para reunir $4 millones y transformar la vida de un nene con raíces en Ambato - El Esquiú",
-      "published": "2026-12-25T03:00:00+00:00",
-      "summary": "Campaña solidaria por Elian: la cruzada para reunir $4 millones y transformar la vida de un nene con raíces en Ambato&nbsp;&nbsp;El Esquiú",
+      "id": "33af1e07ba50",
+      "title": "Un regalo de todo corazón: Una oportunidad para seguir viviendo y soñando - Agencia Andina",
+      "published": "2026-12-26T01:22:27+00:00",
+      "summary": "Un regalo de todo corazón: Una oportunidad para seguir viviendo y soñando&nbsp;&nbsp;Agencia Andina",
       "sources": [
         {
-          "name": "El Esquiú",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUlNxQTJsV1VlQi1pckZVQXhJd2tuZkI2MDYzVHZIc3oyZzN3TEVnMG1ieU5YQUZkYjhTb0xyczhWREJtRHVwUlozSzF6Szl6Vm9jTkdWeWU3LTc5WjdJcVVCSW94V09vbENneEQ2dm1Kd29ycHlWWl9RVk1vMVBQVURCUUVkdUFGS3k0di1MZkdHVEw0UnB3MnhnTS02ZlZZekdWdWVTQnYyS3lFV0wtVWZjVEZsa3NheHRSRnBFRnRnSmljOHozb3VxNnJjdlc4cE1BclFPajJGc01Gb3BSdnJmd0ZNNkFOdjhqUFRMNnAwMTNWUGNOdERCVDB2QWVUUEE?oc=5"
+          "name": "Agencia Andina",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNREU0X0NmdHVnVVprOS0yd3h5YlZGdmRfcDZ5Q21jMmhST0p2SUdvOWRPaXg3ZXpzSTZoMzdTWm5vT1dTMU9LS0p4b3pxY05qMVhoWHZJbDdkc0FwMklfY1RNZ0dPTGFTZGpaWUdrQUhHZkZJVlpDU2pPeklmbTdwWjlNYldBd1lnQUN0ZDFhSU9acUNKcTEwei02WkZvdGRoUW9ieFdGb3lFLXU4Smk5U0FxMXlHb3M?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "076dd129dcaa",
-      "title": "Emma Stone cuenta cómo enfrentó la ansiedad y ataques de pánico que tiene desde niña - Soy Carmín",
-      "published": "2026-12-24T16:57:00+00:00",
-      "summary": "Emma Stone cuenta cómo enfrentó la ansiedad y ataques de pánico que tiene desde niña&nbsp;&nbsp;Soy Carmín",
+      "id": "b51bb0bc7a7b",
+      "title": "Se cumple una década de la muerte de George Michael, ícono de Wham!, en Navidad - El Universo",
+      "published": "2026-12-25T17:00:00+00:00",
+      "summary": "Se cumple una década de la muerte de George Michael, ícono de Wham!, en Navidad&nbsp;&nbsp;El Universo",
       "sources": [
         {
-          "name": "Soy Carmín",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWpud01lTmRLTzN2SUtEMXE1b1J3XzBXVzlmLXFWeXk0aWNQSWIzUldWaEJHdDl6d3k0SjZjMFFGZXBCaWc3TTNMOERSc3dub0VCQXFTOUJsdG14Ync5OUlSbUVDUGpUaVhVMTJEN1M1R2FHaFNTb2stRUlLYkZUb00zZjVxLVN5aUw0eGpKZGN4OGVBTGxGVkFqZVVFaWZnbTZ6ZDQwWnRPRUFkNGlEdlU1OTVyWHNuV3JOSjJnbUJGY3BfUm50OG5zUDQxZTY5Tmc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad"
-        }
-      ]
-    },
-    {
-      "id": "6b101c8482e8",
-      "title": "Flavio Mendoza estrena \"7 Auras\" en Mar del Plata: una apuesta al despliegue visual y la acrobacia - El Litoral",
-      "published": "2026-12-24T15:13:49+00:00",
-      "summary": "Flavio Mendoza estrena \"7 Auras\" en Mar del Plata: una apuesta al despliegue visual y la acrobacia&nbsp;&nbsp;El Litoral",
-      "sources": [
-        {
-          "name": "El Litoral",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMDc0b05KUU5henp2b3Y4M3hMMTdrajR6LTdoNmNJaXdON1Q1eHgtUG1qb1NUTFQ1YWp5bWlzWm1LYmtDWEV3Yk9DNVgteDk2Q1hGQU1oSzE2U1FYckdkdVJ0emtQOFhDTHhWRFhqZU0zZzQ4ZVpVczJnbDlTRUJYX01jRmlobWQ5SFBwNEZlZ0VwYl9OQ01qSFllT0pyMEpwS18yLVdGY1pzWFNjX2F3ZkJ1cndLbTRWTUVmUm1nc3FENGZYWWZWWnFuVUlPeV83Y3p0UHM3TXUxTU4wMzRKeHFIdlhxQzdtRm11WWZPNWRGaVhUX3RaZHJFN1haRkhfa3NkNXBWZFhfWGllT0RaWEFNTi1WbWh6RjlEQ0loVWMwZ1lHV3JB?oc=5"
+          "name": "El Universo",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2Eya3hwMEc5TlRpdlR6akd5OUtBeFlxcFVubXdMZ3NrZUtLT2g2bnhyT1lXOUNVUEZLdVFQOUExbVFiQ1ZzOFRFcThha0NXOFF4d0tKN2pHUkJ4QXAzT0VzeXZhbGh6NFlKMFcwaXdmVHdZRTFYeEJfQkhwWHNDcFdfeWgxNzBqcG43Y3VoTFZ6eldPR2dOU2w3MlJLQmpFeXROUnNZNmhzckRPOXNTYUlzblZFODliNEYyWE1xbS14dmx6YlNWaVFvZ9IB3wFBVV95cUxPN2RPTkZyWE9ZOEs1RmEzWU1LRmdNUXJyVzdrd2djXzBLRUN6RXdkb3NZTFVqT3RrdHFJZDI0eFBmUFR5REcxMy1sVFZIMFVkMGdMNjVLSzI2SURYdGNnc3YtdzB3eUY2SDkwM1pxTEFPSmFfdGJzek1jcklxV3dwMWZ4dVhkcWpXMDZlOFhUMURGd2NPZ2E2VktrekNWeF92WFZORm9vdWtjbkwzcjIzaHFaSzJPelJ3UnpsaHo2MzdLRGZfT2lJMXh3OURIc2F4MnJVUTVJM0ZSdFhQYnVR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "38fa13cd6c83",
-      "title": "Desde Jensen Huang hasta Caitlin Clark y Celine Dion: los mayores fracasos y regresos profesionales de 2026 - Forbes Perú",
-      "published": "2026-12-24T14:22:04+00:00",
-      "summary": "Desde Jensen Huang hasta Caitlin Clark y Celine Dion: los mayores fracasos y regresos profesionales de 2026&nbsp;&nbsp;Forbes Perú",
-      "sources": [
-        {
-          "name": "Forbes Perú",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRzFBc0tDV2docGxZVU5TMFJ0M1dvVDExUVh4Vkl4Uk51aDZkOGZxSEZXNUpTTWs0UVRsYnlOTWFhcGlwNXhLN013QWJLVVEzSnphSENUMmxnRjhSOWRLMnU2bG9NQTY5VlhSTEk0clNqQmNHUklQZDNHYnlLTmVrNHBmY2hPZXJWcDRDX0JOYllSLXg1azJ2SWtrVVJEaWwybGJnaDNFSlRSRFBWczhsalpjUGlNM1Fod3dBT1ppZlhMakVRT29EdF91eGdPWFRxVmF6U3dBd3U2ckh1eDhISFA2Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6a68c5e13ecb",
-      "title": "Una madre demandó a OpenAI porque ChatGPT diagnosticó un aborto, desafió a sus médicos y llevó su reducción de antidepresivos a una crisis suicida",
-      "published": "2026-12-24T11:02:00+00:00",
-      "summary": "Una madre demandó a OpenAI porque ChatGPT diagnosticó un aborto, desafió a sus médicos y llevó su reducción de antidepresivos a una crisis suicida&nbsp;&nbsp;Infobae",
+      "id": "f7d2fdc90d2f",
+      "title": "La esposa de Chevy Chase reveló que el actor de “Vacaciones de Navidad” se recupera de un problema cardíaco",
+      "published": "2026-12-25T13:58:00+00:00",
+      "summary": "La esposa de Chevy Chase reveló que el actor de “Vacaciones de Navidad” se recupera de un problema cardíaco&nbsp;&nbsp;Infobae",
       "sources": [
         {
           "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdzF3b1FMcEdQUktkZHNuUzVaRE50dnM1b2FtdWhWVFFHUEZEUEpoTVUyM1B2YkNqODBmRDFPUzc5QUpUVmE4bHk2OGVnUEdCMHBNMHhCM3k5U2d6Uk9Gc3VBM2hwZTVtb082SFJDTEROUUhKWWpwLWc5eDdsbzV2aVBqRXJfU2lTclp6Y0o2RU5Cb2YxRmtGUzNSV0Z5RzRYTmtBaVNHQ2lRRXRZYmVhbXlSN3VrSllpWTFUUExNc2RmSmY3d2JMYURBWmxvbFlad2hudXpZYzQ1ek1KVTNrcFVRQmt2ZFBtRXNvUlNSOXc4SmdZRWFWVG5JTlROYmtnTmxza0pKUndyakZEbWtCWThpeEd6WkVVS2tlSEpBM1NEQdIBvAJBVV95cUxPQVFQa2ZEUXdyX2Z1NGNScFRqVFlWWUR6b29qd3hISDBwWlY5QXBhaXlwZ1U4MHBiZEE3N1h3UHVEclZxdkk2cmNWQ0ttVzdrdTdsalNtcnpBQklHbXptYkNBUWY0OUlicjRkOE0ta21iSXBvbS00SmtUcEVIZGhmZUd1Qk5ySVBhY2lzb2JJOV9POC0ybFBSbGVTSjlSRnlSWnpsZTJCR3RTR0dZcW5ITmx1ZVJJMmtYVm8zT2VJbjFjTkkwenU0QWx3UFd3SHBjWHN2RUFNTHFyMVE0UEh5VXdUUERTNVBtRERqeG9LT0k0S2ktLWxfcENKaC1FM1JGV1QwVzF1WGpVTTNab0xDeE5jME5xbGxhc3NINDViN0dDdW8zYm1Rd2pJOUxqaTlmRVV4VG5CNDJYdEx2?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObW5NT2VfWVpsMXdEMm80SDVYYy1VQkZmdTJwczVWUnlQampmdy1hSHZsOXRiOVJIWUZCVE1hRHNjMHUtVjB3cnp4Z3c3ekhqblNVYy1rS3d4Qkk2Q0V1WC1iaHBWNVp1ZjNDWm5HeTdsZFFRMEU4MmpIWEdZUE5GWklQVDY4cUZpSTJkS2FoNm55R1JSZWh4NXRRT3hmUnR3WVdWOTg4MGFWOXVFRFNKLUN3NTY2dWNmUEw0Q21aU19YamFxSU9ud2lFZHRHanFsZUpTLTFFRUk5OFg4aFBURWotbUJpX3dUYTRjWWxn0gGIAkFVX3lxTE93UUwxa3BtYUJxNlZxem9ZNEFBVHNlN3FWemJ5WDZPb0R0TUpmbHd1dnhlRDZqV25qT2JuaDFjcmVzNGJoWVJlV252bGtRV1FnSm1fWmY5Sm9Vd2V3eElKdE5BZXNZTnVnMzh1UVRicVp3VHVIcng4NzNRQ3lZby1iZnlEVF9fQk1WY00zTzJLZTZUN2xJVllMRDFfYXZPcWhmNHk4eTBZRlh3dWc4Sm9yV0RaNUk5S0M2SWZZZ29IS1FyT2hwcmpnNGRMM09NbkZSZG84MFhWQ0tPQXpGSlZEdWt1eWctWlhFYUxJMFpoRXNOZkU5SUFvNDg0LXNfZm1JZUpwdFhEZg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "311280c4a874",
-      "title": "Clint Eastwood: la historia familiar oculta durante décadas",
-      "published": "2026-12-24T10:44:54+00:00",
-      "summary": "Clint Eastwood: la historia familiar oculta durante décadas&nbsp;&nbsp;Reporteri.net",
+      "id": "fbb56ca248ba",
+      "title": "Se cumplen seis años de la muerte de Diego Armando Maradona - Minuto Fueguino",
+      "published": "2026-12-25T09:09:57+00:00",
+      "summary": "Se cumplen seis años de la muerte de Diego Armando Maradona&nbsp;&nbsp;Minuto Fueguino",
       "sources": [
         {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IZmZ0eXl5SERCUkpzXzNIWkJUWlR3VWt5UUl4cFlBdFhyXzYtSVVKNDNydFZiM0VNZWYtb1JDcDZ1bktNTTZwTU5Oc24xamtJTDFXdWltTGVkVmluTXlyV3k3a3hpdUE5SjZZQndMX2NDRndNRDQxT1lKQ1Z0Zw?oc=5"
+          "name": "Minuto Fueguino",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2g1MFAxa3ZiUTN1Q0JPejY4YUo4YTY1OG1QZ2J5Z3FNNzlSakN3NEFFMml5d2FJejdRNVk4ZS1ZeHMxcnZhNDdpUG1YVzB5QlJaeTdvTk01d2tPZi10TWF6d00yLWIxdEFRWXh4UXpmS2FQMHc1ZXpQVU1oQ2U1dGlMOUFYMHBldm00NGNmblRKZzc5S1V0QmdBSDR3a3ZhdFRTNXJYQU5WYy1IYzV2S01R?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "efbb898990f9",
-      "title": "Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social",
-      "published": "2026-12-24T08:58:46+00:00",
-      "summary": "Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social&nbsp;&nbsp;ConSalud",
+      "id": "0735cb23af0d",
+      "title": "De qué murió George Michael: la causa, diez años después - La Siesta Magazine",
+      "published": "2026-12-25T07:55:00+00:00",
+      "summary": "De qué murió George Michael: la causa, diez años después&nbsp;&nbsp;La Siesta Magazine",
       "sources": [
         {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad"
-        }
-      ]
-    },
-    {
-      "id": "5619282bc2a9",
-      "title": "Una terapia de ARNm reduce a la mitad las crisis en personas con una enfermedad metabólica rara - Fix The News",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Una terapia de ARNm reduce a la mitad las crisis en personas con una enfermedad metabólica rara&nbsp;&nbsp;Fix The News",
-      "sources": [
-        {
-          "name": "Fix The News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzgwR2FEdEhiQ3VYbWcxSXlrZ2xGMkJQQktkQlBCcVpwV2taTHFwODhvbWtwckhOMENrZXdtQlhLcDgxUE1MUjdhZ3Y5Znd6ZXBMNVExdmQ3OVBuWEdYRzNNcS1fbmFTWlZsLW9jaWlnUUpRV1VzTjBaZS1OWjNYdWRvRm90a3E0Z0VuNjB5YUoxenBtSTdzcg?oc=5"
+          "name": "La Siesta Magazine",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNW5IamgxbVpOOV9fZ0F2dnJwdnlyaHgwU2tHUE5pa3NHWkNXY3RXZnY3OFZvRjdwYmUtcUlmWGUwMzctVm9YaGhkM19jU3p3Wko2SUZwQWE0d1NrSWV0Rk5oMU9QdmMydUdWZ3o5TnZRbXF1aDAwdG5jSFBDSjFhYjlCWHp4SUZNRXZNSVlwMVJsUmltWGJDck55cGlkWjBfWmNad9IBqgFBVV95cUxNcGtOXzk0WERpdW1HS2RnYkItUTJJeGU0V3NWZ3F0SUU3Z2hKUGx1RVBtNkxjR19PWjREZlVpVVZyMjhBSFFaazhnVnlUMG8wVmR1MjRmZk5MMUY4eUIySFM3OXc5QkVpUkJhYVk5TmlWSWNlZF9oOEIwVXlPemkzdHVkelZmUGxuTXg4czB3YmVpTmF3NTRZYWhNbFVfWDdkbGVUWkdtRU5rdw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "53c862d406bd",
-      "title": "Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos",
-      "published": "2026-12-24T07:19:49+00:00",
-      "summary": "Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA&nbsp;&nbsp;La Jornada Morelos",
+      "id": "b87e77e6fc8a",
+      "title": "Eficacia de ciprofloxacino en otorrea post-timpanostomía en niños",
+      "published": "2026-12-25T03:03:18+00:00",
+      "summary": "Eficacia de ciprofloxacino en otorrea post-timpanostomía en niños&nbsp;&nbsp;SAVALnet",
       "sources": [
         {
-          "name": "La Jornada Morelos",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5"
+          "name": "SAVALnet",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3BjOVVISjc2LUltQlV3NjJXRDBaNjJjMF9qcmFXOXlDV1JhRUpoNDZ2WDB3QWRwaGU2ZGh0WlFpUEdVYXFuZ1hYSFVIZzRVQVlvSjlKdzk2dVcxUW5oZlp6QkIwWVlqN0l2Y0hwVVh4amQ4U3BSczllNWgtdGVxbWEtQU1qSERoX2xUcHgwamZmaFZ1X00xaTBQQWlsUTUtODRfQWRjZU9EZXVyS3ZXSGpPczNWQ1p0LTI1bGV6TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9ca3258fc192",
+      "title": "Se cumplen 10 años del fallecimiento de George Michael",
+      "published": "2026-12-24T19:47:47+00:00",
+      "summary": "Se cumplen 10 años del fallecimiento de George Michael&nbsp;&nbsp;Xpectro",
+      "sources": [
+        {
+          "name": "Xpectro",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUVkQjFoanBBRFBWR2VpcVNzcmREYzVrYkp4cVFLODJESGxDZWIxVFlsWF9mRy1Wbk9jN0RSakNNcmNqWmdzVXNEcmk5Ml9XRGlmRDI4R25PQlpTa252MDF1UDlSaXUtMXVfOGV1eTUySWN1aTF2eHhwcFZTeUFTLTdydw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "57c7e1fc6f62",
+      "title": "Los 50 Mejores Discos internacionales de 2026 (algún nacional incluido): Lista Completa - Wake & Listen",
+      "published": "2026-12-24T16:00:58+00:00",
+      "summary": "Los 50 Mejores Discos internacionales de 2026 (algún nacional incluido): Lista Completa&nbsp;&nbsp;Wake & Listen",
+      "sources": [
+        {
+          "name": "Wake & Listen",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSXc3bjZsZEd0MDFJWXZDSC1DakJyMkNKdTU4VFJuSnVqaEx0RU1ZNFBFazVyNmpDYlVVbkJ3QTdCU2NtVFhhb2pjY1lFQnRvS0syS2JpXy14VXRlT2xWZWU4ZHk2UnRMa3I3UE83WVFJUXJsOWViTlkzVXBtQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b865ac78460",
+      "title": "La obesidad se asocia al cáncer de estómago más frecuente, según The Lancet - Estrella Digital",
+      "published": "2026-12-24T16:00:00+00:00",
+      "summary": "La obesidad se asocia al cáncer de estómago más frecuente, según The Lancet&nbsp;&nbsp;Estrella Digital",
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "aids",
-          "keyword": "sida"
+          "name": "cancer",
+          "keyword": "cáncer"
+        },
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad"
         }
       ]
     },
     {
-      "id": "4ae315ee8047",
-      "title": "Ansiedad y adicción: el receptor cerebral que se investiga",
-      "published": "2026-12-23T23:43:58+00:00",
-      "summary": "Ansiedad y adicción: el receptor cerebral que se investiga&nbsp;&nbsp;MUNDIARIO",
+      "id": "2db8c6df4b0b",
+      "title": "Investigan la muerte de una menor de 15 años tras ingresar en Psiquiatría - Crónica Balear",
+      "published": "2026-12-24T14:30:00+00:00",
+      "summary": "Investigan la muerte de una menor de 15 años tras ingresar en Psiquiatría&nbsp;&nbsp;Crónica Balear",
       "sources": [
         {
-          "name": "MUNDIARIO",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5"
+          "name": "Crónica Balear",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWnEyQXFiR2N5OUpFeWRtczQ0bTZNZ1VwVU81OFR2RUVKZ3dsNUVPRzdQUlF3X2JjX2VTYW5kUDFpRXViNkJJa3ViUklvLTgxYUU4WVJ5SGZGQWVFbVRFVm9MNWpGc2lpb1EwMmdLdkN1ay0waUpZUmtoZlNrbVhmeWFsM2kxc1BhQ2ZGWmE1dFBWQUNDa3M4VXBJLW1aRkp3MFJqNEUteF9FaXRNd3hqcGtkcm5GcFV0TllYRTJSUHNiWHhDTlNmcGlSVXdNMjExSlFwaTNjcmFJY3RCekU5X0dxWEU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "caf5ac4b82f3",
+      "title": "Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México",
+      "published": "2026-12-24T11:10:12+00:00",
+      "summary": "Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad?&nbsp;&nbsp;El Sol de México",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad"
+          "name": "neurotic disorder",
+          "keyword": "neurosis"
         }
       ]
     },
     {
-      "id": "fc896b56808e",
-      "title": "Las primeras semanas con semaglutida o tirzepatida: náuseas, hambre y cuándo llamar al médico",
-      "published": "2026-12-23T22:16:00+00:00",
-      "summary": "Las primeras semanas con semaglutida o tirzepatida: náuseas, hambre y cuándo llamar al médico&nbsp;&nbsp;CardioTeca",
+      "id": "7555420f9287",
+      "title": "Implementar la vacunación neumocócica gratuita para niños.",
+      "published": "2026-12-24T03:08:38+00:00",
+      "summary": "Implementar la vacunación neumocócica gratuita para niños.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRTJ4b1ZXS2FpYlVmNW5ZZ21lUFZPQ19MUnhTTzdrSWpHcXJydE93XzNtUEZvM1k5YVhFNmpDVDMyS2NRa0xIX1NHLV9qWDF0aWhJc0U5X0hXMmNzazlSVGpVQUMzc1dZMWh1cVBiMGFEaTlKVWVmbkllZEJQOFJFUENudw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "14153438f1f3",
+      "title": "Motociclista pierde la vida tras ser atropellado en la carretera Celaya-Salvatierra; conductor huyó - Noventa Grados",
+      "published": "2026-12-24T01:56:00+00:00",
+      "summary": "Motociclista pierde la vida tras ser atropellado en la carretera Celaya-Salvatierra; conductor huyó&nbsp;&nbsp;Noventa Grados",
+      "sources": [
+        {
+          "name": "Noventa Grados",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVB4bHkxZmkyVTFrX3JwNTVFNUZMTmZMLVdpYUZ4azV1QU1sX3p1TDFXR2ZZOWdDMVBDU012a1Zpd0h2N19MRml4TFRIbWZtcXNjeTZ3MVVPZ29KNXVPVTZUVFpFMEFvaE45ZGVvUEpyakF1dG1EWjdiUWVGaHNNVGlyVU9TOUhaN1VKYmdNdThiMXF1YTlqSEVaWnlNeFBIWlNVZGh0UWtYZXY1SGk0R2tGODN1b003ajRDaS1aeGo4TVlVQlFLc2hYdGN1WEhzRzItaWQ4Uy05NHpN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6e74575ccac4",
+      "title": "La mala dieta se asocia a 7,3 millones de muertes: poca fruta y mucha sal - Estrella Digital",
+      "published": "2026-12-23T16:00:00+00:00",
+      "summary": "La mala dieta se asocia a 7,3 millones de muertes: poca fruta y mucha sal&nbsp;&nbsp;Estrella Digital",
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGF5cVE3YWNMZ0tyT1NaMWIwd1daeU5ZTnFEQ0YwWGowblVlU3JZVVo1YWlMWjVQem92ZzFFR0IzSm00SDJwNE55OEk4c3BYbTFhWEM0aTBvTzJ4bkJWaGZ3NFpicVlvQkg3Q0QxeEEySmprQ0RCSHI2aFg2cjlORUd5bVNVeFlVVlBXSUtqRzg1T3BGN1pCbkVMdTU1Y2N3XzdjZFAtcHo0dHJUUFV6VG9ScGpQTENXX3Etc055RzU4ZVpEbzFjdndDU3ZpcEdma1V6cGNiUEZkN1llTkdmUNIB5gFBVV95cUxQNmdZMWhXMkt3Qlp6M0dDY3VTN2VFMkdoQ3N0Z2FTUmFLRjBrLWpFa2w3OGNOMXhoUjJHcEFGTTFwbkUtdW5aTEljLWtDNURjY242c0oyMXd6UEVOaUVZanhGTWNIb2FzU3BoQzdLTlFCYmw2VEJKYWpsOHpnXzUyQXpFRnhESGk4T2ZSR1ZlTmx3QWRWREdFcDVGTmstRVBLVDBOejRpN1VSM0ZKOWo5eVNBQlpBdXVTUFNwREdCaFJBTm95T25GWWQ3UEJ5d1cxY2ktWXlldnd6N04zd3BNUjl6NDJ3UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "021b66eb5e2b",
+      "title": "¿Una herida en la boca que no cicatriza? Las señales que podrían alertar sobre un cáncer oral - El MorroCotudo",
+      "published": "2026-12-23T15:46:11+00:00",
+      "summary": "¿Una herida en la boca que no cicatriza? Las señales que podrían alertar sobre un cáncer oral&nbsp;&nbsp;El MorroCotudo",
+      "sources": [
+        {
+          "name": "El MorroCotudo",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFZZYkJ5bVVTUTJYTVdoMGRUR3U0LXVvbWtpY3h1ZGdKT1c0NmdjNXZHVzBqZ3hBU1lvelpHeTV1Ui05V1Y2NHpTazcwaFBQNHJfd2FwMHh4LXZ1dkE0WTkwa0lXWFU1UTFYT3FuaVNMakNJZlI3ZG5CQWlUSENoN1BEMjlnSW1nZzFuQnhNanNHQVBoWnlKY3RxMGREVnNMWlNzRkFUajFieWszaldSdFFyU2YyU2pkLXRDVXo1NU96X0lmZ0ZEaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "1a8ac3b06783",
+      "title": "El Hospital General Vinh Long realiza con éxito su primer procedimiento de trombectomía cerebral.",
+      "published": "2026-12-23T13:14:04+00:00",
+      "summary": "El Hospital General Vinh Long realiza con éxito su primer procedimiento de trombectomía cerebral.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTdjYnRGSkVYTEVJWlRIc2hPQzdVNDFnV09sYmlnZ3daR0Z6Q2NYcDVzS0pNWWg0RktvREhZcjE1OEFmS2o1b050MFlBUlBwaFFNSVdGcUxwUW9Fdk0wM3pReFZWa241TnJKZ1hkbWFPSnRoQ3VSWncwUDAyenhwNXU5eFlCSzlYbzllTVZ6YjZqTHc4NHRUdVprb2RVVUh4bWdQNlRpTU1JUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b691c3c1caf2",
+      "title": "Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición) - Fundació Puigvert",
+      "published": "2026-12-23T12:24:56+00:00",
+      "summary": "Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición)&nbsp;&nbsp;Fundació Puigvert",
+      "sources": [
+        {
+          "name": "Fundació Puigvert",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0phR0hoY0FNNEREa0dITVhKaEtiVTk1UHFXdm1kODhmV2NoR3JXVmV4RGd3VDdMLTB5cDZsYnVhZ2xkc0M4a2U4ak5CdkhMaWs4ZXZlczdaeUxLMWt0M3packI4OUM2Q1dpSmdfZVpBV3lwUnhCM3hOZHA0RlUyeHFFcWlObzRKQ0lLeUlubk1sMVgyb1dsMUdVTDdNRkZyMGt3S3dOSFVUSm1nMExzcUk2aWg2R2h6NEE3V0hiT3ZtVmo0anNkSUJrbHNZcGFKM3JSSHNDbTVmV29sNEVLUE1OdTR0Yk9pdldMWG1XWjBLdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "neoplasia"
+        }
+      ]
+    },
+    {
+      "id": "e568ecd225ce",
+      "title": "Sanidad advierte de la escasez de Xenpozyme hasta 2030 - Estrella Digital",
+      "published": "2026-12-23T10:44:59+00:00",
+      "summary": "Sanidad advierte de la escasez de Xenpozyme hasta 2030&nbsp;&nbsp;Estrella Digital",
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUDVhSV9PZUlURFlBREloVFZYOGQ0VDVFWV9RVzZGc2t6UUNkbGdpUjZwSTJabmNHVkNYSGZOZW9QZHlfZkNFSTZDbXdsRlRGWG9lSVp3RmxjMDIyY2xLV0N4YzQ4b3hrbllSRFAtS2MxbTJrbzFYVHI5cUVacFVvQ0JRY0EwYWN5aWNLejZacFptZVY2OE5uYjFTS1dOQTMyM3dVMTNPVUQ5MzB1LW0weVRTVTJWMW05bVJmSWd5emtiUV9OVmFfc9IBzgFBVV95cUxNS1NEdHdNd001UXRic3dQbVNlMVRIQ0JfUzVQNjVNalBjZEZZZWlQWkU0eFdpTzFJV1M1enFNbTU3NENJeVNpR3dDR05qSmhIMjQ5bWlDcllqRDVWRjlVa2pZbC1LQVladHR5SmRuMzB6cU1lNVg5VlZDeE5mR2FVRGcweElUSHhTUHlkaXllVG90cnpFM0dKMWZiY3NaUTY4Yk9mQVhGemJnRkI4WUVZLXVIZFNuUnVwVGVYSVl0LWJtOUVFR1Z5Mm9BT05mdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b101a225cef2",
+      "title": "Primera trombectomía cerebral exitosa en el Hospital General Vinh Long.",
+      "published": "2026-12-23T09:16:30+00:00",
+      "summary": "Primera trombectomía cerebral exitosa en el Hospital General Vinh Long.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbDRRN0IzZXA2a0xDN2x5YzR5eGpaZlNXUXlEbkxqa2VLdE1fQUJvNDVfREFJUFBldUJ1WjUxRE1MeVlId0xzMktDc2JBMGY0c0J0dkhPQU9qbkRLR2IzbndWYUZUWTFIcHd5SEJkeWQydl9mc05GaEFaNmJ3bG01YjZlNl8wVW5tbW0zSl9CeHBCLVUzU3RKQmJaSDQwLVIxV0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "84ae0853e2e1",
+      "title": "El leridano al que le dijeron que solo podía elegir entre morir en casa o en el hospital: “Esto no es una denuncia del Arnau; es explicar que en mi caso no todo está perdido”",
+      "published": "2026-12-23T04:21:14+00:00",
+      "summary": "El leridano al que le dijeron que solo podía elegir entre morir en casa o en el hospital: “Esto no es una denuncia del Arnau; es explicar que en mi caso no todo está perdido”&nbsp;&nbsp;Segre.com",
+      "sources": [
+        {
+          "name": "Segre.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON05kNHNNSEdvWG1qRkgwRFN6M0hFSzVFLUNDWWtFN2VNR1hPRDcwSFJzSzhXSkxLSW1iRWRENjQxZXBiUzNMbUdNVDAyRjZBa2ViNkhYcFh5OEktUVBGbWRZVjc3T2Jjc2ZwTktWQ2plOC0yaFFzTFZnQ2NubVNPc1hwU2NfWWtxSk94dXg3aHJmc19fMjlJMFBlcTE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c10b99cad1e9",
+      "title": "Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir",
+      "published": "2026-12-23T00:03:15+00:00",
+      "summary": "Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir&nbsp;&nbsp;CardioTeca",
       "sources": [
         {
           "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXN6R2VDaXVNZHlCWEhYQWFHZlYyVV9HdVRIZ090Y0xma2ttY0g2Vlc4UW1ldkttaFRZSGR0ZGVpRUR5ZmFLV0Uta1l5NERHM0RZQ0NqbFpQY3ZBLUFMd0o0UnRXUnR0WjJBaGpyYkRpd052VGV5WXlScGliZnRubUJSQUZvVDhhRTFQTzRwbVNDQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c61da91c1313",
-      "title": "Tirzepatida: para qué sirve, cómo se inyecta y efectos secundarios",
-      "published": "2026-12-23T22:14:00+00:00",
-      "summary": "Tirzepatida: para qué sirve, cómo se inyecta y efectos secundarios&nbsp;&nbsp;CardioTeca",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3E0elRCUllFZEFldXVJTVFoTVRlMHJFS1ZDY0Z5eE5ad0M3MGtpY3lVMlpyT2JvNjZQMGFnSTlIVk5YdUlNejN6eS1rME5YdVZTT0NnMEQ4MEZvUG1za0g2NWdCQkZyZW92MWhsaXVsZnl4bXRkQUNkMkpCS29maVEzVEJKM0R1d3UydjZNb1F0dmEyeDd4anRJV1NHbE5xV2dLUTdYMHdRdml2dXlHRDlR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8a073d7813ae",
-      "title": "Pesquisa de José Humberto Urrea Medina, de 45 años - Diario Tijuana",
-      "published": "2026-12-23T02:46:09+00:00",
-      "summary": "Pesquisa de José Humberto Urrea Medina, de 45 años&nbsp;&nbsp;Diario Tijuana",
-      "sources": [
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy due to intensive athletic training",
+          "keyword": "corazón de atleta"
+        },
         {
-          "name": "Diario Tijuana",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1hXSmRrendWdVJMNldoTjJ5ZTNueDBKamg1R1VxTEM3VmMydGx4eEF4aW1kNlo2QzhOdV9jMlRWSEhuQ0psQnVET2kyRURRYWE5OENFbDR5VDlaNXZ2Mm9obnV4eVh2aG1XM1A5UXJrUS14WVFDUWxROF9xTGZCeC02eFZHU2dISEhFTg?oc=5"
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
-      "id": "3b8924702176",
-      "title": "Clint Eastwood: la leyenda de Hollywood murió - Martha Debayle",
-      "published": "2026-12-23T02:12:16+00:00",
-      "summary": "Clint Eastwood: la leyenda de Hollywood murió&nbsp;&nbsp;Martha Debayle",
-      "sources": [
-        {
-          "name": "Martha Debayle",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0tKWlNjVmttVDRLeTZ5YWRFb2ZGd3JIV01YenJ5T19tazlLNmFiRzdpWGRnMlVTVTM3aVdJb0dxVEdDd2t6bUoyTmJqTHZWMXpNVmFBdzFSdDhoRkxtQklsMkd3TXBwZ3BjbkNCcml3VTk4V2tOTnA1dTRRTWlVbjQtXzZYTWdJVjlrM1U2aGRMNHp1Nk9kM1czcG5KWkVWNXUxS3FZc2V4c2ZDclVvR0V3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d4a0714d0c52",
-      "title": "Mosaico gigante donde Aristóteles educó a Alejandro",
-      "published": "2026-12-23T01:07:42+00:00",
-      "summary": "Mosaico gigante donde Aristóteles educó a Alejandro&nbsp;&nbsp;Reporteri.net",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2Q2RWVoVENpSEVzUWZzSDhjZ1UwWTd6N3kxa01idGQyRDJBMGNQbm5UWm1tWUd1OWpyZ3duVkdSN1otd3VsUy1uOUZNX1BnT2xVSHd1ME4wX1dIM3N6YmQwXzNpVFotelJCWHhMTmRBb2g2alZqTVVmM01pTjl2YWZ3VQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "57a08a139772",
-      "title": "¿Ve muchas series y películas? Podría desarrollar el ‘síndrome del protagonista’ según explica doctora en psicología - El Tiempo",
-      "published": "2026-12-22T19:15:59+00:00",
-      "summary": "¿Ve muchas series y películas? Podría desarrollar el ‘síndrome del protagonista’ según explica doctora en psicología&nbsp;&nbsp;El Tiempo",
-      "sources": [
-        {
-          "name": "El Tiempo",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZmsyUnZKMW0wZ2pwYlJPcWNHSkI1OUtSeXBoc1JmVWltQThzSEtUdG82LWRUdldQbUVSbTdSMzF2V1BaR2Vqc0NsNGJSRE1XRnptck5xVXJPTFNnQnZJSEpBNWcya1B2N08zMDlhRllraEhuZ2RaRlhHUlNOZ1p0MFdGTkEzcHM3OGZaQlMzd2hvZE5GTHotTWpVSTRzbnQ4eHZHVDZvbXl5RGxPekxtTmRfYWVVdHhXVDl1dFl3Yi1ZRTVXaVhpaVNMVnVlQ1BOU0ZtbkktOGVYMlJDZXJZa1hpcVR1UnBRR2RVOEMwVEXSAfYBQVVfeXFMUG8xcHlRY2hnTVZBblU2M3J2N3hKeW5xWEVVT25QOTItQzgzaGlfTnJnaHpmSDBZTEdPZGgtWEg3a1BLSWZMd2lvVnBjNXFCSEhkTDdUUlp2YUt1MnpqUVB4TE9BZDh6WHliU1V1LWN0THJ0emRFdWZYdU1JQXMxZlZpbkxUbERlVlAybEhkckRjbWpwSXR6U1pLRnc1dGtFRTlsUkF2bHpvcGVldThKTXVGYzlKbGIyc1RRTHczV05vVUFZenVaZDFhRjlnbDgxWDlaT3R2aW8yTmkxZU5pMVE2Zm9jREloWlhFNHU1V2FXeXk3cWlR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5e742a9ef71f",
-      "title": "Alberto Cormillot advirtió sobre los riesgos de medicalizar los problemas cotidianos: “Una persona puede estar sufriendo sin estar enferma” - Radio Mitre",
-      "published": "2026-12-22T15:56:53+00:00",
-      "summary": "Alberto Cormillot advirtió sobre los riesgos de medicalizar los problemas cotidianos: “Una persona puede estar sufriendo sin estar enferma”&nbsp;&nbsp;Radio Mitre",
-      "sources": [
-        {
-          "name": "Radio Mitre",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbTVjNGg2Ym1uTFg2aV92cVBYYlljR1l4SG5FMUZKa05JSk9sYnlZUUZVZDN6VU5mMVYzY21qWEROeHdfeXo1U1VhUnEtYlg5QWpMcm5WZjkyVG1nYjRvOVBCcks3dXdWYkpJLW4wU2RZWHBhaENqOUxTSHVHQ0lZN3N1NGxJWHl4aTVpc2ZwY3ViSzNwZ080RHVWejRNY1czMDVfRmJvMW9wTlNSMTRGWDkzaFpfc0JITk5rVVZpOThsa3ljRWM4SlNmaFFISGR3NzhRdjBMRnlHbmxySDFpUVFLRmcxcFdyTm5hdHlteVFzSk9oelk4bnVUVGJPalJ5aTZxX0d3YXZsaDZqMUVIVjNMZlBzXzV4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "924931065ca0",
-      "title": "Las distribuidoras eléctricas incorporan la IA para cobrar la luz... no para prevenir cortes",
-      "published": "2026-12-22T12:05:00+00:00",
-      "summary": "Las distribuidoras eléctricas incorporan la IA para cobrar la luz... no para prevenir cortes&nbsp;&nbsp;Urgente24",
-      "sources": [
-        {
-          "name": "Urgente24",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmhKaVRWa1J3NVp1SHJCN3N3SnpvaWhQU3UyU2VrT1dlTEozbmdqR21mVFFXYlA0QXRpVjRkT0Z0T1BBMUFyYlBkSXRSeXVidVl0V0s5TzBNZ3R2bHlTN1RrVjFlM1h3MDd1M3BRZzQya3BLdVc5c0ZQeWQ1djBwakE1MTJ1bEc0S2ZVRWItdmlFOFdCOVpodWkwR1otM2tuajAzVjNUX3FWZUhQZ05qYXgyQ0dRWHPSAbwBQVVfeXFMUHBrTUF5cWx2RmNuNVpGb3FKSFdOTGZBcmRIOHZtbnN3dkNJVzhwa3E0RkhfejRUejYzb0lCd3YwbHV2YkVwdGViRjk1T1dtMERmdDV1c0tFLUJDcGFySnNYUmQ0dVdvTDViR25zWkFTdzlmZDBMMWF2ZlhIZ240YkhZc1IwY19Ta2V6cFRaQVFhalpJcHVGNVpndVZyMDRTWmN2TVNYMUkwdUlNVkplVmRmVXkzamlqeWoxMVg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f73adc17ec8a",
-      "title": "Instituto de Psiquiatría de BC brinda recomendaciones para evitar el trastorno de compras descontroladas por la Navidad - Uniradio Informa",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "Instituto de Psiquiatría de BC brinda recomendaciones para evitar el trastorno de compras descontroladas por la Navidad&nbsp;&nbsp;Uniradio Informa",
-      "sources": [
-        {
-          "name": "Uniradio Informa",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUFXUC04WlpSNnVXd1U3WVBSM0syQ19XV3FzdWx5Mld6M0tEUVRCem91OF9CRjV0NVk4R0NOYlhvVVBFMWliYXo2dVRiUkNtb1hnVVJzQ3dERkJKYzBNYmx0RXdrZ3loeWMzazMxcUdJN1RiemVidThRWXRHOEJOM0MzRUFQMUpKUUVGTnRaS1d6NG85U2w5R2RpZVp6Wm9qU08wMHRqSi1mMjFyMHNva1d6UVRPYjFBMENhVDdEVDhKSXU2WEFYWEJHc0JCamdCU29Pc21WM1BLM2ZpMGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "078db7584710",
-      "title": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico",
-      "published": "2026-12-22T09:00:00+00:00",
-      "summary": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico&nbsp;&nbsp;Infobae",
+      "id": "925209b9d42c",
+      "title": "Un paciente oncológico del Hospital Arnau de Vilanova de Lleida fue enviado “a casa a morir” en dos semanas: el centro abre una investigación tras superar el cáncer y reclamar 32.800 euros",
+      "published": "2026-12-22T19:06:39+00:00",
+      "summary": "Un paciente oncológico del Hospital Arnau de Vilanova de Lleida fue enviado “a casa a morir” en dos semanas: el centro abre una investigación tras superar el cáncer y reclamar 32.800 euros&nbsp;&nbsp;Infobae",
       "sources": [
         {
           "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQklja0lSU196YThBa1NpbDJkX1d3UVhBZnl5QVZRTUF2T0o3SUs3aWU3OGZHQ0V5eEs2b1RManhYeURSRUJySG5zdUdlUVF0R0JBWVBPMjMzczE2bklpTWFTeEpobmNjdF9yN2ZidUt5cmkwTXE1ZUhqLUR2Q0dsaWFwTjBkcmJnWElOd29nUFN5eUtYbTZwcjZHandUOWVmalVCVElJVjZpWWsxalRWUE1fRjVXd0pHZFRIbXhjbGRNOTE0TzdoNFlzdm5GbDJZZ0VJZFhSMVPSAfMBQVVfeXFMUHpBbmlCN0hmeUZuSG9LRFVQM2dWRU9CeG14SVJIVUxHb1h2VU1lc3Nwd2ZqcVVMMnNHQW9KRFpGUXUtelNlUHdfV1lLT0Z6c3lCcW12S1FYb0lZaTdhUTNadjI4NVdjLTRVbUV1X3JuMFBWdjFQZ2JRbE42SUdmRGtDR1VaYkNIVWhwNlhCQzlMdVc0eTBmSHhBSjh0ZnNSZ2FHTUZ0SWpwUGtfWHJtT28xaXRXRlAxQ1Z4cEY0M0xoWFp5Z3RPVDJRUVQwcTRpVld6cDZQcm9wRjNoZFdhZXVpUXM1SVJfQ1QyTU8yaGV1NG5B?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT0g2ZnlINE4xcHFlSDRLb3RlZDZtbGhnV0lsb0oxek5jNWcwUEQxU0FDNHNMcTItRHlqMHNBaXJDNEVuNVlhc0lTU09NRHA3enRoaTdUeEphd2YyWW10U3o1VEx1MnhZUzJfSDgwa3NmTjNXanU3TWJ5VEFXRHhjQXJ3dzQ5cWxLNzRzc2VGMFJUUjlRRlRZNWxRb2ZGNk5JTzFNdGNzdU9NMnBoNnZhQjRRc185LUhmY2xLTDk4bTJ4UWU2Unk4SGcxV29WU3RQWF9ONFJXcElEZ1V6YmpNWlRya1hweVpuZzJWVHo2a2FtMGR4SGJnM3lud3k4SGV0VzM2NzBWWXBYZG96TzR5eS1LOTlpUUVnX0FUaThMajJIT1o3Umxxb2FnWVg4TnRUbU9pREwyVmNQUnNP0gHXAkFVX3lxTE1IT1FEaDdRV3pGTlBHWXNEZk9mbnpWY3hyX0JOYUUwLUZDSjZheDIyNkllZU5ZT1dqSjVKTFl3ZTI2cGFBRXZoakJuMHFmX2VzUXRvZjcwd1EtSjhCUGpVeFJrRjR1WFN0VHBOZUc2ZW1rVTFQTlpub0s4R3VlX0xqVnlDSWlBQ21MaEJLZzRoNS14Sk5Rb1duVDdsbDI4V1ZzcVUyd0VQeDRpcE5pLTFONVdvc1JQNDNTVXVvQ2ZqRm1VOElTYkhEY0NJMEdCUTJlbU9HZmxpa0dHQVpvS2dlWXhweXFqbzVkSVlMMkNQRDFXVGRmNThsZzZKZS1lYkJWVV9oRVBNMm9GQk1pd0FfYTkxZVdESHVyZmMwdGlyaWlFX2FabHUxVGhseGRmRFg1U0U4U0RobWZjUDg0RGc2UklqRnh4MHcxYnpFOTFob3JCNkFQejg?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad"
+          "name": "cancer",
+          "keyword": "cáncer"
         }
       ]
-    },
-    {
-      "id": "4ddda2da92c8",
-      "title": "Espasticidad después de un ictus: qué es, tratamiento y dolor de hombro",
-      "published": "2026-12-22T08:44:00+00:00",
-      "summary": "Espasticidad después de un ictus: qué es, tratamiento y dolor de hombro&nbsp;&nbsp;CardioTeca",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2687c4e4634",
-      "title": "Retatrutida, orforglipron y los medicamentos para adelgazar que vienen: qué se sabe",
-      "published": "2026-12-19T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2d6eXQ5UUF4dFRLOVpNVFkzNnR2ZGltM3V0YW5vbFppLThhU1lRamJQY1UteWVwX3ZrNThkU1p2RTFJWkg4N0M5Y25tN190Q2M4UThiUktGWW5DbFBwX3NMZkZzekVsVndxa1RxSERtRjVtOGxQZDNBTnFhVzhTZUJXVGlZWXhETjUyTS1RbThlN0kyeEFjdVYydk8?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "25fff2bf90dd",
@@ -1672,19 +1752,6 @@
       "matched_keywords": []
     },
     {
-      "id": "534f48f2c0f3",
-      "title": "Cómo dejar de vapear: qué ayuda y qué medicamentos se han probado",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUFMYlc3SXNidnhsRV9aZ2dycVhhWm1lMDdiQUo3ZUJaT1JIYUFmNGd5TmVra2pDZ0F2d0hEcjVUVFltZUZUNzFXMWhZeXRJNE5JbmlsWDk2bnJzNHFSdmFUVGhkektWblVBUlFsR0VSb0FvcmdTUlpqTXFsSWdkM3JYTFRGRE9kTXRpU2NpYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "4a8f8feaa031",
       "title": "Salud recuerda que los medicamentos solo pueden venderse en farmacias habilitadas - Prensa Río Negro",
       "published": "2026-12-08T08:00:00+00:00",
@@ -1706,19 +1773,6 @@
         {
           "name": "Gobierno de Río Negro",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRHpSZFR0WUdCQUVxTWI1RVdXZ1pMUnMxanE1TERIdFllbko2NGxvaFpaeS1EeHhDd19rWEVMdE93RDBCM2lxaWkzajJjQnNEeVBMemlXZ1RNd2ZzMEtlcVFYRDZKbDR0bGtwOGxUVkt6dHhsYU53RXZMeVNfRnJRMzBXM1pZbUpOTDFvc2xRaUJHWk05a0R2bDhCZUx2dnVOOEhDc0o2ZWNLcWVsQktfcDlHNGVnWVhVS2JfWg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fd44a7a5ab58",
-      "title": "Medicamentos para la insuficiencia cardiaca: los cuatro que alargan la vida y por qué se combinan",
-      "published": "2026-12-05T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1B3SEw1NklnU1VGRFdIdm9NNmxkN3htWEw4Z0pjb0otbE9hZlRmMDgySmxGd3c4UkZmVk9mMnE4SDNKbi1qQTRkZ0RYeVhHN29aR2k4SnVVRE4xWXk5dGdkUGM0clp4b0hkcnQzRV9sNDdQeFFLQ1VLaDFldTJUX2lqVFVSN1lINnJ3TFNnOVM3UVE4VFRsdTlIWENCM2t6RGc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1774,6 +1828,201 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "5f6041f8d4e7",
+      "title": "Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia",
+      "published": "2026-12-29T04:00:56+00:00",
+      "summary": "Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas»&nbsp;&nbsp;La Voz de Galicia",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabaquismo"
+        }
+      ]
+    },
+    {
+      "id": "1138b1c0f801",
+      "title": "Un estudio reveló que fumar no solo causa cáncer de pulmón",
+      "published": "2026-12-28T18:00:00+00:00",
+      "summary": "Un estudio reveló que fumar no solo causa cáncer de pulmón&nbsp;&nbsp;InfoYa",
+      "sources": [
+        {
+          "name": "InfoYa",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFZoTTduQ3dBUFBvQ1FybW1tS2lMUmw2VFNLOEc2ZUdjT3J0d29UUGFhVUFGQlROZFdGY0RtNWVFbXpFVHFnUUFBNXdYYWcwOUlid2p6LVhBNHNCdjlobnJNc2pJU0o2M2NqVXRWcHprSGdZY3oyTi01eU82VlNFVDhNbjFOWlFpbV9jQ0d6Y00zYWxnVzZTdGZmZGRKdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "fefbda2caa2d",
+      "title": "El dilema presupuestario de los fármacos contra la obesidad: por qué solo 7 de 27 países los financian - Redacción Médica",
+      "published": "2026-12-28T16:47:37+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Redacción Médica",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGM2b19faG1ScW02X3JWdWdsR0lkV2Y0RDZMWGFwbVU2cFhMZG1OWjdERUFLUlYzMDlza2hzUHNWSFBVVmg0MEdLUjZ4SXpUZzI4TVJVNDAwOXNtMGVXZ0dJMWFJOU5JMEV5OEsxN3RJQmU1WW9kd3BHdUt2eG51TTBrQ3ZLOUZkNXVOeGlYS2JWQWhWNWhtZmt2QUM4eUt2aGpqNzNQSDZTSnQ0c2ZZNVg0TTRwZ0xURG1wdkthVHhQbEs3WVc0bG5xQzZmYjlnXzN5M2NVaEVYeTJYOExkTXlWRFlfOWV0RDR5TkZ4X0xEWldlRlN2V05xV1g1TGRMRmdwc3RxSdIBjAJBVV95cUxNcThJeFRiWEc3WmU3eGlQY3ZaSHRvR0Jmdk9yTkd0Y3dJNE14d01zR2hQbXd2MUpyMEt3c21GRGF5ZWc5aWJxdzBVRE5KOWRPRTRCNXpqTWlWWlBGMlJnRFVKam5JSW5jeFQ3ZThkZjctTUR4MDlNNnpLR0FYV0t0dS1vNWJKbUZWTUprRl9Ddi1TX2Rpdi1BUTBISEZiQjFfbFNwVnh1QkNfaC1ORlJibmE2QU5ISVhtX3FmM2UwVkpPWGdDcFJoUWstTWdZWFFSRDd0anQtU180YXNDRTlLZHgxc2x1Um1tSFJNSmRfUk1WZm5mLU5faUduLUlLWFFZdXNmcVFTQld5UG5V?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad"
+        }
+      ]
+    },
+    {
+      "id": "0f868aa66a15",
+      "title": "La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]",
+      "published": "2026-12-28T12:59:07+00:00",
+      "summary": "La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]&nbsp;&nbsp;스타뉴스",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "trastorno de ansiedad"
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad"
+        }
+      ]
+    },
+    {
+      "id": "916016900c92",
+      "title": "Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM - Antena San Luis",
+      "published": "2026-12-27T18:34:50+00:00",
+      "summary": "Distimia puede pasar inadvertida pese a la tristeza persistente, advierte la UNAM&nbsp;&nbsp;Antena San Luis",
+      "sources": [
+        {
+          "name": "Antena San Luis",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOXRmSzNTYXpsOUg5eFFWT3N3d3dNUzFBZkhxYVViV2FhM3NKb0UzVnA5MmFHcmhiaWFNR0d1YU9tUU9BVVVkVGlpT1hkdnVMYnV1UmlPT3A3RmR2SXF4SldiWnZaWVNDN1NYcTRCR01HbzVZaFJJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "dysthymic disorder",
+          "keyword": "distimia"
+        }
+      ]
+    },
+    {
+      "id": "076dd129dcaa",
+      "title": "Emma Stone cuenta cómo enfrentó la ansiedad y ataques de pánico que tiene desde niña - Soy Carmín",
+      "published": "2026-12-24T16:57:00+00:00",
+      "summary": "Emma Stone cuenta cómo enfrentó la ansiedad y ataques de pánico que tiene desde niña&nbsp;&nbsp;Soy Carmín",
+      "sources": [
+        {
+          "name": "Soy Carmín",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWpud01lTmRLTzN2SUtEMXE1b1J3XzBXVzlmLXFWeXk0aWNQSWIzUldWaEJHdDl6d3k0SjZjMFFGZXBCaWc3TTNMOERSc3dub0VCQXFTOUJsdG14Ync5OUlSbUVDUGpUaVhVMTJEN1M1R2FHaFNTb2stRUlLYkZUb00zZjVxLVN5aUw0eGpKZGN4OGVBTGxGVkFqZVVFaWZnbTZ6ZDQwWnRPRUFkNGlEdlU1OTVyWHNuV3JOSjJnbUJGY3BfUm50OG5zUDQxZTY5Tmc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad"
+        }
+      ]
+    },
+    {
+      "id": "efbb898990f9",
+      "title": "Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social",
+      "published": "2026-12-24T08:58:46+00:00",
+      "summary": "Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social&nbsp;&nbsp;ConSalud",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad"
+        }
+      ]
+    },
+    {
+      "id": "53c862d406bd",
+      "title": "Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos",
+      "published": "2026-12-24T07:19:49+00:00",
+      "summary": "Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA&nbsp;&nbsp;La Jornada Morelos",
+      "sources": [
+        {
+          "name": "La Jornada Morelos",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida"
+        }
+      ]
+    },
+    {
+      "id": "4ae315ee8047",
+      "title": "Ansiedad y adicción: el receptor cerebral que se investiga",
+      "published": "2026-12-23T23:43:58+00:00",
+      "summary": "Ansiedad y adicción: el receptor cerebral que se investiga&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad"
+        }
+      ]
+    },
+    {
+      "id": "078db7584710",
+      "title": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico",
+      "published": "2026-12-22T09:00:00+00:00",
+      "summary": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQklja0lSU196YThBa1NpbDJkX1d3UVhBZnl5QVZRTUF2T0o3SUs3aWU3OGZHQ0V5eEs2b1RManhYeURSRUJySG5zdUdlUVF0R0JBWVBPMjMzczE2bklpTWFTeEpobmNjdF9yN2ZidUt5cmkwTXE1ZUhqLUR2Q0dsaWFwTjBkcmJnWElOd29nUFN5eUtYbTZwcjZHandUOWVmalVCVElJVjZpWWsxalRWUE1fRjVXd0pHZFRIbXhjbGRNOTE0TzdoNFlzdm5GbDJZZ0VJZFhSMVPSAfMBQVVfeXFMUHpBbmlCN0hmeUZuSG9LRFVQM2dWRU9CeG14SVJIVUxHb1h2VU1lc3Nwd2ZqcVVMMnNHQW9KRFpGUXUtelNlUHdfV1lLT0Z6c3lCcW12S1FYb0lZaTdhUTNadjI4NVdjLTRVbUV1X3JuMFBWdjFQZ2JRbE42SUdmRGtDR1VaYkNIVWhwNlhCQzlMdVc0eTBmSHhBSjh0ZnNSZ2FHTUZ0SWpwUGtfWHJtT28xaXRXRlAxQ1Z4cEY0M0xoWFp5Z3RPVDJRUVQwcTRpVld6cDZQcm9wRjNoZFdhZXVpUXM1SVJfQ1QyTU8yaGV1NG5B?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad"
+        }
+      ]
     },
     {
       "id": "acd75fce8324",
@@ -6689,25 +6938,6 @@
       ]
     },
     {
-      "id": "caf5ac4b82f3",
-      "title": "Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México",
-      "published": "2026-12-24T11:10:12+00:00",
-      "summary": "Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad?&nbsp;&nbsp;El Sol de México",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis"
-        }
-      ]
-    },
-    {
       "id": "bd7ac9b7913c",
       "title": "Con recursos de carrera contra el cáncer, Grupo Caliente Ayuda dona 25 sillas-cama al IMSS - Grupo Animal",
       "published": "2026-12-24T11:07:53+00:00",
@@ -6879,25 +7109,6 @@
       ]
     },
     {
-      "id": "b691c3c1caf2",
-      "title": "Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición) - Fundació Puigvert",
-      "published": "2026-12-23T12:24:56+00:00",
-      "summary": "Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición)&nbsp;&nbsp;Fundació Puigvert",
-      "sources": [
-        {
-          "name": "Fundació Puigvert",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0phR0hoY0FNNEREa0dITVhKaEtiVTk1UHFXdm1kODhmV2NoR3JXVmV4RGd3VDdMLTB5cDZsYnVhZ2xkc0M4a2U4ak5CdkhMaWs4ZXZlczdaeUxLMWt0M3packI4OUM2Q1dpSmdfZVpBV3lwUnhCM3hOZHA0RlUyeHFFcWlObzRKQ0lLeUlubk1sMVgyb1dsMUdVTDdNRkZyMGt3S3dOSFVUSm1nMExzcUk2aWg2R2h6NEE3V0hiT3ZtVmo0anNkSUJrbHNZcGFKM3JSSHNDbTVmV29sNEVLUE1OdTR0Yk9pdldMWG1XWjBLdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "neoplasia"
-        }
-      ]
-    },
-    {
       "id": "8376795fd185",
       "title": "La Comisión de Asuntos de los Presos y Club de Presos Palestinos: Grave deterioro de la salud del detenido administrativo Shadi Hassasneh tras diagnóstico de cáncer - وكالة سبأ",
       "published": "2026-12-22T19:14:20+00:00",
@@ -6906,25 +7117,6 @@
         {
           "name": "وكالة سبأ",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubzVtMGdhT0Eyc2VYUE4tRmpNYlBGelA2aGNYa3phZDk4eTU5S0dYcU01eFpfNWxmcWFkaTFkclU4UFFwRTNFbXQyWWk4b3c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer"
-        }
-      ]
-    },
-    {
-      "id": "925209b9d42c",
-      "title": "Un paciente oncológico del Hospital Arnau de Vilanova de Lleida fue enviado “a casa a morir” en dos semanas: el centro abre una investigación tras superar el cáncer y reclamar 32.800 euros",
-      "published": "2026-12-22T19:06:39+00:00",
-      "summary": "Un paciente oncológico del Hospital Arnau de Vilanova de Lleida fue enviado “a casa a morir” en dos semanas: el centro abre una investigación tras superar el cáncer y reclamar 32.800 euros&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT0g2ZnlINE4xcHFlSDRLb3RlZDZtbGhnV0lsb0oxek5jNWcwUEQxU0FDNHNMcTItRHlqMHNBaXJDNEVuNVlhc0lTU09NRHA3enRoaTdUeEphd2YyWW10U3o1VEx1MnhZUzJfSDgwa3NmTjNXanU3TWJ5VEFXRHhjQXJ3dzQ5cWxLNzRzc2VGMFJUUjlRRlRZNWxRb2ZGNk5JTzFNdGNzdU9NMnBoNnZhQjRRc185LUhmY2xLTDk4bTJ4UWU2Unk4SGcxV29WU3RQWF9ONFJXcElEZ1V6YmpNWlRya1hweVpuZzJWVHo2a2FtMGR4SGJnM3lud3k4SGV0VzM2NzBWWXBYZG96TzR5eS1LOTlpUUVnX0FUaThMajJIT1o3Umxxb2FnWVg4TnRUbU9pREwyVmNQUnNP0gHXAkFVX3lxTE1IT1FEaDdRV3pGTlBHWXNEZk9mbnpWY3hyX0JOYUUwLUZDSjZheDIyNkllZU5ZT1dqSjVKTFl3ZTI2cGFBRXZoakJuMHFmX2VzUXRvZjcwd1EtSjhCUGpVeFJrRjR1WFN0VHBOZUc2ZW1rVTFQTlpub0s4R3VlX0xqVnlDSWlBQ21MaEJLZzRoNS14Sk5Rb1duVDdsbDI4V1ZzcVUyd0VQeDRpcE5pLTFONVdvc1JQNDNTVXVvQ2ZqRm1VOElTYkhEY0NJMEdCUTJlbU9HZmxpa0dHQVpvS2dlWXhweXFqbzVkSVlMMkNQRDFXVGRmNThsZzZKZS1lYkJWVV9oRVBNMm9GQk1pd0FfYTkxZVdESHVyZmMwdGlyaWlFX2FabHUxVGhseGRmRFg1U0U4U0RobWZjUDg0RGc2UklqRnh4MHcxYnpFOTFob3JCNkFQejg?oc=5"
         }
       ],
       "matched_keywords": [
@@ -26504,25 +26696,6 @@
       ]
     },
     {
-      "id": "748555bdc97d",
-      "title": "EPOC y tabaquismo: dejar de fumar es posible y pedir ayuda puede cambiar una vida - La Capital",
-      "published": "2026-11-29T12:37:05+00:00",
-      "summary": "EPOC y tabaquismo: dejar de fumar es posible y pedir ayuda puede cambiar una vida&nbsp;&nbsp;La Capital",
-      "sources": [
-        {
-          "name": "La Capital",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUG14WGxhMlVIUnJNaC1BdEMwYUVWYmgyX1IwOUVkNkI5VmE1RHhJV3IxUTlrQ01hRWtiU0JfS2FVODRSV3RuaVpNMTQyM2d1WTFzQldzRHdYeXU4THptOVY1b0hadzF0SHhmU0FRN0pTcEJoQmUtb2hPdFZYWUNPS04tckRPSTVGejVSVmtmQ29GRWg3bi1QWTlGMlRUVUJfcnZ1WnhpX3Ewa1B0ZGpaZUNJaHB5QlNuclVEX2tPaExoRk9aQmfSAcsBQVVfeXFMUDFUQXBmSEtqS0VoNG9IcXFCdXZYZ3N4RU9qY0MySlYyOF9nQmdWUjlJQWdvWXJkcTNldGN0Q09mVWhIam15OUgtaV9KUFY1MDVCY2FBSG0yVXBjUDNXYnMwYmg1bmwtMC1fY3g4UndYNWZqOUJKaU5jSkZNbkM1YTJCZ3VJRkE4MTJCT1FaU01BQVZRQmdpWmVVS2hZaERaN2pOakxsZUNRZ2lZZ1A3S25qNVBDcV9zaWtldDdUWUJsclU1NFNxT2JhWU0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabaquismo"
-        }
-      ]
-    },
-    {
       "id": "778aa2fd863e",
       "title": "Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación",
       "published": "2026-12-05T14:14:50+00:00",
@@ -27347,25 +27520,6 @@
           "type": "indication",
           "name": "brain aneurysm",
           "keyword": "aneurisma cerebral"
-        }
-      ]
-    },
-    {
-      "id": "ce5618129e5b",
-      "title": "La bipolaridad de Anthropic, reflejo de una situación cada vez más caótica",
-      "published": "2026-11-29T09:37:00+00:00",
-      "summary": "La bipolaridad de Anthropic, reflejo de una situación cada vez más caótica&nbsp;&nbsp;Página|12",
-      "sources": [
-        {
-          "name": "Página|12",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQUU1V1JtUElMaVZIZ1d2bFZBQ09LYWVsOWpuakwzZXJITHJJNFp2NDN6dm5fWmlyUEY3VGs0ZjJOUEkwY1Yzd2VuZVQzUWFXQ2REYVFKSFlmMy1YZnpubXNsbTZyNVZEQXU3MXBlc0xUbUpESFN6X3lCcWZlVEhBZzNGSWJXSFNUZ3FpWjdONy0wUDZ0S1ZLeXdseUt3UldJSXpEdG1lbWdzSkNyaFplMA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolaridad"
         }
       ]
     },

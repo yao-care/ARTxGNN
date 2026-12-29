@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ampicilina. 9 indicaciones predichas."
 permalink: /news/ampicilina/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Ampicilina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ampicilina?">
-<strong>Ampicilina</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Ampicilina</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ampicilina con las �
 <p><a href="{{ '/drugs/ampicilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjunctivitis» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+---
 
 ### [HRA incorpora nueva técnica quirúrgica para la sinusitis crónica](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
 

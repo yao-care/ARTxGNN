@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketorolac. 3 indicaciones predichas."
 permalink: /news/ketorolac/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Ketorolac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketorolac?">
-<strong>Ketorolac</strong> tiene actualmente <strong>31 noticias</strong> y 3 indicaciones predichas.
+<strong>Ketorolac</strong> tiene actualmente <strong>32 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
+
+### [La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación original</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+---
 
 ### [Un dolor de cabeza menos para Liga Gian Franco Allala rescindio los seis meses restantes de contrato](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampnUFdaNHpPWktRNlFOMllWck1kTWdKcklzLU50b0V4WDRrMC1fb0dqaXFnM0s5QmRwc25HM3EzeUU0Yjdud2kweTJlS1F3M1F0dmNpemxFY1R0c2hfZVBLdlRIaW9wREVTaTNFMmh1T25NR09MekVka3ZiY29UcVI5dWxZdHJFNU00Zm5rTDVDWmw5b015S0g5QkVyaHphWGdmc0MwZ00tcmtleTdDUl9TamxRUDlwTEo5aUNURHc4MUV5Z2xOM3BkdU5rMDlHTFV1QkFUSDd4RzJDdTZSZEJtcmk?oc=5)
 

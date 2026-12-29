@@ -3,12 +3,17 @@
     {
       "url": "/news/acetazolamida/",
       "title": "Noticias sobre Acetazolamida",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 12
+      "count": 13
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "Noticias sobre obstrucción intestinal (intestinal obstruction)",
+      "count": 7
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -16,26 +21,21 @@
       "count": 5
     },
     {
-      "url": "/news/intestinal-obstruction/",
-      "title": "Noticias sobre obstrucción intestinal (intestinal obstruction)",
-      "count": 4
-    },
-    {
       "url": "/news/hypertrophic-cardiomyopathy-due-to-intensive-athletic-training/",
       "title": "Noticias sobre corazón de atleta (hypertrophic cardiomyopathy due to intensive athletic training)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/acetilcisteína/": [
     {
       "url": "/news/acetilcisteína/",
       "title": "Noticias sobre Acetilcisteína",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -66,12 +66,12 @@
     {
       "url": "/news/agomelatina/",
       "title": "Noticias sobre Agomelatina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
@@ -148,12 +148,12 @@
     {
       "url": "/news/ampicilina/",
       "title": "Noticias sobre Ampicilina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -216,7 +216,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 17
+      "count": 16
     }
   ],
   "/drugs/bencidamina/": [
@@ -716,7 +716,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Noticias sobre trastorno bipolar (bipolar disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -938,17 +938,17 @@
     {
       "url": "/news/estreptomicina/",
       "title": "Noticias sobre Estreptomicina",
-      "count": 11
+      "count": 12
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 6
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Noticias sobre enfermedad de Lyme (lyme disease)",
       "count": 6
-    },
-    {
-      "url": "/news/conjunctivitis/",
-      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
     }
   ],
   "/drugs/etofenamato/": [
@@ -1384,12 +1384,12 @@
     {
       "url": "/news/isoniazid/",
       "title": "Noticias sobre Isoniazid",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/isoxsuprina/": [
@@ -1432,7 +1432,7 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/headache-disorder/",
@@ -1442,7 +1442,7 @@
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/lacosamida/": [
@@ -1519,12 +1519,12 @@
     {
       "url": "/news/loperamida/",
       "title": "Noticias sobre Loperamida",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/lornoxicam/": [
@@ -1688,12 +1688,12 @@
     {
       "url": "/news/mianserin/",
       "title": "Noticias sobre Mianserin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
@@ -1910,7 +1910,7 @@
     {
       "url": "/news/omeprazol/",
       "title": "Noticias sobre Omeprazol",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/orfenadrina/": [
@@ -1929,12 +1929,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Noticias sobre Orlistat",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/obesity/",
       "title": "Noticias sobre obesidad (obesity)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/oxazepam/": [
@@ -2188,12 +2188,12 @@
     {
       "url": "/news/rifampicin/",
       "title": "Noticias sobre Rifampicin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/rifaximin/": [
@@ -2398,7 +2398,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Noticias sobre trastorno bipolar (bipolar disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2667,7 +2667,7 @@
     {
       "url": "/news/zonisamide/",
       "title": "Noticias sobre Zonisamide",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2677,7 +2677,7 @@
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",

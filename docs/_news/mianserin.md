@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mianserin. 4 indicaciones predichas."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Mianserin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mianserin?">
-<strong>Mianserin</strong> tiene actualmente <strong>8 noticias</strong> y 4 indicaciones predichas.
+<strong>Mianserin</strong> tiene actualmente <strong>9 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Mianserin con las ú
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Neurosis y la banda de sonido del fin del mundo - Tiempo Argentino](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «neurotic disorder» (L5)</span>
+
+Fuente: [Tiempo Argentino](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5)
+
+---
 
 ### [Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5)
 

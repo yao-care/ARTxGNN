@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre neurosis (neurotic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre neurosis (neurotic disorder). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre neurosis (neurotic disorder). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre neurosis (neurotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «neurosis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Neurosis y la banda de sonido del fin del mundo - Tiempo Argentino](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5)
+
+2026-12-26
+
+Fuente: [Tiempo Argentino](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5)
+
+---
 
 ### [Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5)
 

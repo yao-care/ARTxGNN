@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omeprazol. 1 indicaciones predichas."
 permalink: /news/omeprazol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Omeprazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omeprazol?">
-<strong>Omeprazol</strong> tiene actualmente <strong>3 noticias</strong> y 1 indicaciones predichas.
+<strong>Omeprazol</strong> tiene actualmente <strong>4 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Esta página combina las indicaciones predichas por IA para Omeprazol con las ú
 <p><a href="{{ '/drugs/omeprazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Omeprazol</span>
+
+<span class="news-basis">Relación: “omeprazol” → la noticia menciona este medicamento</span>
+
+Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5)
+
+---
 
 ### [El COF de Gipuzkoa advierte de que el omeprazol no es un “protector de estómago” para las comidas copiosas - El Globalfarma](https://news.google.com/rss/articles/CBMingFBVV95cUxOU2VrTmN5RGVsVTZFNUdrdWpwZDRXVjBpN0xCTTR5VGFuMzc3UUxOQVh5WXBvNkxLOWdCckt5Y3ZkVDR5N1RLOURqb0E4cW9vdnpGVVNqVERKRTdKdlVPZE9uOEpETnAwbVU2YU1pdGQxSERXZE1vT2ZjMTZ5YTFoelB4V0RQSzNjNlZiSGNidUlBRGt6enEwaS1leGItUQ?oc=5)
 

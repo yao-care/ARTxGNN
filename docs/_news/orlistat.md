@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>29 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>30 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
 
 ### [El dilema presupuestario de los fármacos contra la obesidad: por qué solo 7 de 27 países los financian - Redacción Médica](https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGM2b19faG1ScW02X3JWdWdsR0lkV2Y0RDZMWGFwbVU2cFhMZG1OWjdERUFLUlYzMDlza2hzUHNWSFBVVmg0MEdLUjZ4SXpUZzI4TVJVNDAwOXNtMGVXZ0dJMWFJOU5JMEV5OEsxN3RJQmU1WW9kd3BHdUt2eG51TTBrQ3ZLOUZkNXVOeGlYS2JWQWhWNWhtZmt2QUM4eUt2aGpqNzNQSDZTSnQ0c2ZZNVg0TTRwZ0xURG1wdkthVHhQbEs3WVc0bG5xQzZmYjlnXzN5M2NVaEVYeTJYOExkTXlWRFlfOWV0RDR5TkZ4X0xEWldlRlN2V05xV1g1TGRMRmdwc3RxSdIBjAJBVV95cUxNcThJeFRiWEc3WmU3eGlQY3ZaSHRvR0Jmdk9yTkd0Y3dJNE14d01zR2hQbXd2MUpyMEt3c21GRGF5ZWc5aWJxdzBVRE5KOWRPRTRCNXpqTWlWWlBGMlJnRFVKam5JSW5jeFQ3ZThkZjctTUR4MDlNNnpLR0FYV0t0dS1vNWJKbUZWTUprRl9Ddi1TX2Rpdi1BUTBISEZiQjFfbFNwVnh1QkNfaC1ORlJibmE2QU5ISVhtX3FmM2UwVkpPWGdDcFJoUWstTWdZWFFSRDd0anQtU180YXNDRTlLZHgxc2x1Um1tSFJNSmRfUk1WZm5mLU5faUduLUlLWFFZdXNmcVFTQld5UG5V?oc=5)
 
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <span class="news-basis">Relación: “obesidad” → indicación original</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGM2b19faG1ScW02X3JWdWdsR0lkV2Y0RDZMWGFwbVU2cFhMZG1OWjdERUFLUlYzMDlza2hzUHNWSFBVVmg0MEdLUjZ4SXpUZzI4TVJVNDAwOXNtMGVXZ0dJMWFJOU5JMEV5OEsxN3RJQmU1WW9kd3BHdUt2eG51TTBrQ3ZLOUZkNXVOeGlYS2JWQWhWNWhtZmt2QUM4eUt2aGpqNzNQSDZTSnQ0c2ZZNVg0TTRwZ0xURG1wdkthVHhQbEs3WVc0bG5xQzZmYjlnXzN5M2NVaEVYeTJYOExkTXlWRFlfOWV0RDR5TkZ4X0xEWldlRlN2V05xV1g1TGRMRmdwc3RxSdIBjAJBVV95cUxNcThJeFRiWEc3WmU3eGlQY3ZaSHRvR0Jmdk9yTkd0Y3dJNE14d01zR2hQbXd2MUpyMEt3c21GRGF5ZWc5aWJxdzBVRE5KOWRPRTRCNXpqTWlWWlBGMlJnRFVKam5JSW5jeFQ3ZThkZjctTUR4MDlNNnpLR0FYV0t0dS1vNWJKbUZWTUprRl9Ddi1TX2Rpdi1BUTBISEZiQjFfbFNwVnh1QkNfaC1ORlJibmE2QU5ISVhtX3FmM2UwVkpPWGdDcFJoUWstTWdZWFFSRDd0anQtU180YXNDRTlLZHgxc2x1Um1tSFJNSmRfUk1WZm5mLU5faUduLUlLWFFZdXNmcVFTQld5UG5V?oc=5)
+
+---
+
+### [La obesidad se asocia al cáncer de estómago más frecuente, según The Lancet - Estrella Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">obesidad</span>
+
+<span class="news-basis">Relación: “obesidad” → indicación original</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5)
 
 ---
 

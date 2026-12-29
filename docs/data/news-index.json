@@ -1,7 +1,682 @@
 {
-  "generated": "2026-12-29T08:06:18.242542+00:00",
-  "count": 1375,
+  "generated": "2026-12-29T16:28:42.061857+00:00",
+  "count": 1392,
   "news": [
+    {
+      "id": "715b8d41bf67",
+      "title": "ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13",
+      "published": "2026-12-29T15:27:33+00:00",
+      "sources": [
+        {
+          "name": "Canal 13",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omeprazol",
+          "name": "Omeprazol",
+          "slug": "omeprazol",
+          "url": "/drugs/omeprazol/"
+        }
+      ]
+    },
+    {
+      "id": "cfc963fb07b6",
+      "title": "Supervivencia al cáncer alcanza el 70 %: cinco avances médicos que marcarán 2027",
+      "published": "2026-12-29T15:23:42+00:00",
+      "sources": [
+        {
+          "name": "surnoticias.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjFSTVE4SGR1T0pQU3hvUGpoWDBhaUtDVXJJUUZ6dXloMXRuRGlMVm1JdFFWanZ1UU5LbDJqMVBmMVFDR0NTV0Y4c2lNZ2hQSThiTUZLWTRKenJmMDBKdktEcDNnYmVoWGRYSEc0WkVFclNZdWZZdzFKd2xIOGxoT0x2US1tTzVDQ2dtYm1iT25XOVo4OXpiRUFsMHFsOWszc19XM0xzLWw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2dee8de8a74",
+      "title": "Nuevo centro de oncología e investigación amplía la oferta de servicios contra el cáncer en Carolina - Medicina y Salud Pública",
+      "published": "2026-12-29T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbGp4b2l0TXM2YS1WeTdRY0s0QWVDMmNhaVNvcW1xZHFWZDBFak1tZmtOQXVuRjFGdUl2UDBuSmtILVJ6VGI2a1hxOElINV9BdWNXUS1DWXp2dFdGT1VpMFZqMWZVT2ZTYTJGa0ZEd2hJYk9Hb29FYl8wUFNfY3gzTGVTV3d0Q0JJYXlwb0Vta08zdFM1MEhITGwwUHlZXzVRZHAwSTdkRVlGbFBsVUpjSm0xUV9uRC1zY19ZWDFJVm0yM3Nuc2tTeHN0YnRBNl9qa2haSExuT2xUeHczYVhtbGxsMVNwYTBHOHNuOXhuTEZHOHVRVlNSdW8wNVBOZy010gGGAkFVX3lxTE5UYkozam9VWjQ5VWJxNFF6ajRIU3R3a0pRM1JkNktMQVVwa3JvLThtNEdnYWtoZTE3MmRUNkZON1JCam1BR2JZYlRsZ0w0WVdXMGJ5YTdTTUJyazlxMDhjeGpqY0hEdnFFSk1Eang1R0VXcllMZmRsRXZSU0Q3RDFTdC1QdHJRb01wQ18za0lhR0lWWDJPOGd6N2tsc2FyUFp0QlBBbU1zSjRNSld5Wk0yaFFDSktxV3pUMGVmTEpqeW92bjJLRWYtMXgxeVpUYnZNNkctMFZjTnVFNlR6dVJMSXBGNGxLRG1BVk1GdGt5cTBFSnNRam11ZnpQeFl1UG9OdTgySmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d460c7009911",
+      "title": "La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas",
+      "published": "2026-12-29T13:03:31+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ada21172deed",
+      "title": "Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa",
+      "published": "2026-12-29T11:46:38+00:00",
+      "sources": [
+        {
+          "name": "La Prensa de Reynosa",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "481906d6b0f2",
+      "title": "El Hospital de Badajoz prepara una vacuna personalizada contra el cáncer de pulmón para un paciente extremeño",
+      "published": "2026-12-29T09:53:45+00:00",
+      "sources": [
+        {
+          "name": "Hoy",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXJ5TTJPMnE2NDl1RmV2emk0M1Y3Ynh1M2VTemJKaXRraTJBdExqbkN2amM0c1hpNWZCMEQ2UnRFOV81LU9Cc0FPRTBrZ1llcFQ3Ukp3a2xEb0IyanZOaUNiY2QyVnJQclpIZmp1V1BaX3ZNTmJVX0JNUGZ2SlVYVW9mNFlZUDlKVW9fdmRZV25rTlF0akpEa3NzNnY5TkpERkstXzlZSUozZGMzblHSAbMBQVVfeXFMUG8ydDNZSEhhM2pROG1CbmVWbk9ISjg1eHdyckNWRDBOd2dOQkdzN09wQWNVNXdHeHUxQmlXa2hQTjJtQ05GeEMtdmp2TjV6dXBWMGktbVNpeGk3ZjdpbHhFeklJM2ZROTBqWHVRYVNlWkRISVdzRnk1V1VMcU9uRS04NUlCWVViUW9hUE5nVmdtLTA2bWViS2dxOG9JT0wzZjJWMFhlVzQ4TVpVRURaWXRlbzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00375eb83e7e",
+      "title": "FERO Cáncer impulsa desde el Hospital 12 de Octubre una nueva oncología personalizada - Espacio Diario",
+      "published": "2026-12-29T09:33:40+00:00",
+      "sources": [
+        {
+          "name": "Espacio Diario",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ1YzdTg4OE9IcUVrWWtyRGxUWTBzd0ZQQjBTWDBxaEM5WGVqeTJpZHozdDViRGVUT3VGWWxabnZKWGZJR0dwMjBxRUdfSkVXNEVGUUxDWjRsLTY0OUR3bUxKZTllZHp3VFhUTGcxLXlRMEh1alFvVkFBSFNNWmZLX3hDY3dVSXVXWDF5V2d1MFAtZlBWcG5WcWRTcWdpRU40b3VWVjRkNDBfYnI3UERiei1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94f6cb9f3a4a",
+      "title": "Tiene 82 años y padece cáncer en la piel: logró ganarle un juicio a PAMI para tener la cobertura total de un remedio clave",
+      "published": "2026-12-29T09:26:23+00:00",
+      "sources": [
+        {
+          "name": "0264Noticias",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSTJkTW5reWVZMnJWVTV5SzJBdEpNblhlRTRiOXpROWhTVmpMTjVjSkVCdkFkT1Znd1VTNW1PVnJwTXRSUUtyRk9qdVk2WDQzYlhyRVNzVnZRbzNabzVxckUxSHM5TFJvNUV2LURocS16aEJDS2g0VmNJbm9ETENUOGc0NmNYbm14dDBvWlV3Nm93SXh4MW1pYTducS1XTEtRVWhvSzFKNTdLN0QtbUkyRmJkanhuemhSOGNGSUNJRDdiU1Q4R1lPN0tVRlNzWV9QcGtDUlNkdnlwNmNiSElMaE5UYXNtMDBjMDN6akpCcEVKOWdybk1KWUdkVElxczVmUmVTMVFteExuellp0gGSAkFVX3lxTE9WQ0JNUHk5a0JETjFqLXJYSlBESXpZVlBGai1rLWZtTGwwUGEtVDlDQkFaTnJIbkV1SmJkczJ6YkFGcW9oRm8xNVVIRmtkTHdSM2VCNng1NjJ6TGtLa1FycnFybWk1MUlOem9vcGJWaUx4Vm1icGRIWUxWNWpDSGRBMEU2amJwRWhVZEpwcEtyS05pVUVGSmk1Y1dLMXFPa0NUODRvOEhaWHN6OGJDU05ZMUZmVGhVQXhoajNyZnkxSTVDODNhNW5jTzNycmxYVmlnakNOQXg4a3pEdFcweUZfOGkzd3ZydFNwMkU4eU9TdGROZThyaFg4UVdGMTI5WER3RUhIck9fV2RLNWYxSGdidFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6524deef725",
+      "title": "(Entrevista en LA DORREGO) Braghero destacó el trabajo en las escuelas rurales y anticipó que la sala de oncología funcionará en el primer trimestre de 2027 – La Dorrego AM 1470 - La Dorrego",
+      "published": "2026-12-29T08:04:59+00:00",
+      "sources": [
+        {
+          "name": "La Dorrego",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUjctMGZaUTBVdW5EV01UTkZvOEFpRGZnV2NGTWNfcVVreS1pZXMzdFYxUW40NmV2U1lxTXF4RXczNUNQa1FPeVdlNWhMX2FCRkkwZFpGaHJNV0kwaW1xbG93Y3prNVBFQVhDSnV2a1R2OUhncjZXS0V5V3pULTB5d3I5N1JOM3JTRFdhSGVSTTkxUDhtZG5LcTJuS3RNejJCR1JiLUh3cWYzLTgtQlNYQ0V2elRZVV9nQTVBZUFWZEYyQTdQSkYtSFVQRmN6dmdrbUlhcmlPaEJxSGNiNGZVUTU1MmV6Yi03S2tXNFNHNEllWkh2UWpIclBQazBTOTlGUnNpM1RJUTJBX21VTU9YN2xCVXBXMjZZMzVz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncología",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04cdc7f2a96",
+      "title": "Canarias deja fuera a la Asociación Española contra el Cáncer en sus ayudas anuales a la infancia - La Provincia",
+      "published": "2026-12-29T07:00:30+00:00",
+      "sources": [
+        {
+          "name": "La Provincia",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDBsN1Y1TlNLVzlJQkxRN2oxNG5oUGtqMEE4VGp4TGZ3bmJVSXpUbTlIbm02Nm9FZWYwMjJsNEZkcVJCVXdGRFFGSkE5RXhrZGp4X1luaVg2Vk9VdnU3NUFoRG5fRE4tZWE0YjJBZHduR0ZSdE5GRFhLN0s3czFVaVBXc1hjdGJxdzhQYUFuaXdiamlXQTMzRlhnRGQyR21CYzBVS1psSUJKX0VEY0hRN0pQb9IBuAFBVV95cUxOY3hEOTVfNTVIdU4zSEMtYnJLekVVekQyczRTNGJ2Und2SUlpeHota1J5VF9UaF9pZF81Vjl6cW1rZG1XTW5yV3Y3d0dhWXRqYzZZX3NfM3V4TlJLMVBTS0k2ak1wcWxDQjZOdHdHTEEwQk9wZ2tzTzBfY292SDZiU3NmYXZzZjAyS2l4N1Z0aS1OZzllWTdGbXNTUW1yLWtPRGR5SmtCZ3dVSlI5bG1ja2o0SENad0Mt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5e04275aa6f",
+      "title": "Dos buenas noticias contra el cáncer para acabar el 2026 con más esperanza - Ara Balears",
+      "published": "2026-12-29T06:46:07+00:00",
+      "sources": [
+        {
+          "name": "Ara Balears",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0ZTOVRmZVZmQXU5SE1tbFRXd1BMckRJRDJxMF9Ec3kyOXhLamFVLUNLME5PSDBpX1pBaVlKYmN3bTZabHpFdzZFMkNDREVoZm5NeWY5ckloY2FUMkxTQkJFVFpkVnNSbkhkYUZGaHE2Mng0eWdnTXJKLUdVTnQ2d1F5SUs0STJoOFpLWjNOWjg0VnV1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "497b5f7f35e8",
+      "title": "Solti concede sus primeras becas de investigación en cáncer de mama para impulsar el talento investigador joven - Noroeste Madrid",
+      "published": "2026-12-29T06:31:59+00:00",
+      "sources": [
+        {
+          "name": "Noroeste Madrid",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUlPVi1oSDR2c1kyZGt1a0lnRXFLTjBwLThOTWhsVDBkQlhzdGNRNWpqN3ZrX3BvVWNpcWRleWVsc3k3Sjk4NjhJM0ZSQnFiQmJfRlczTUZFd2p0R3N6LTNOM2h5S0Q4N2cxWkRUck9HSFBzQmpWdmJWSm5PUjlQTkdvOEVEQ0R1UWc2RlloUjJ6Y1NLMDBjVW8yNzR4ZlBLWW1FR2w4UTNfUFE3bHlGSEwwYmlpRXpuVUFrdWlzRVRkbHFXR0c2VEc2Qkt3ZzJpV29zaEEtd3NGdWZ6OXhKRElGMUZ0QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba4686792e42",
+      "title": "Operan a Lupillo Rivera por obstrucción intestinal - Periódico AM",
+      "published": "2026-12-29T02:44:09+00:00",
+      "sources": [
+        {
+          "name": "Periódico AM",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVJ6eF96RTdqN2pwZVBGcjZldmhTOFFVcWxveW5pUUc5UFBiN2Fzc25lTkhsa0FlbS1CWHduZ25TbUxYbXBhdUE5c2R4SmxOODRKN24wcXFxc0ktS2VIc18yS1d1TmZ5UWR5bFJQYmhPQXJsLUM0ZmhUOXZEbnotRXVtZ2pkbnZzMWk5b0FiTUd4X1pSWlg5WlpNOVJmc2RRTnp2Q1Y5S0EwRkQwUmhtQm9KVmZFWHp5MGk3b3A1d1d1cFB0ZDRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f28c1f28e1c",
+      "title": "Operarán a Lupillo Rivera por obstrucción intestinal en San Pedro - El Porvenir",
+      "published": "2026-12-29T00:37:00+00:00",
+      "sources": [
+        {
+          "name": "El Porvenir",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVFZS1BqX2o3XzhZaW15cnZwZnd0Uk05VU5EczVBc0VEay1UOTdiZEdkODVLMm5qQjFPOUJMbHdJalRqYzF4VDZOSVJpRkZnZm12ZXpHRFd4ajJpemZEdnFTMDQzaWtmQUNtUEM4TG1VanlWNDBub1BFTFpLd2N5M2RTaHduWEFMNEFobVFlUnNwZWRHUHZGWTBjaFdsYzh2NmQ5UTZ1ONIBrAFBVV95cUxNRXpZWWMwcnJPWHQwY0hxYm9jMUc2d0hsQlV1YkRHMzN5TEMzYkdTUHEteHdSbHlXNWFrUER1aEhVcGFkTUlCY2hmRWxVQTBhdzNwbWp1eWNGWHM2UVNOU2xTY1RYeXBMTndQZDEtcWQ5enQyb1lPN3J4ZlVKdFBScG1JTlI2WU5Jbk5Ia3B0dElqNmxMM2RGLVM5NzQ4X3FoWTE2VmtreGNlRXpD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "obstrucción intestinal",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4a38f244c21",
+      "title": "Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español",
+      "published": "2026-12-28T00:38:42+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f05827b520d",
+      "title": "Neurosis y la banda de sonido del fin del mundo - Tiempo Argentino",
+      "published": "2026-12-26T21:51:04+00:00",
+      "sources": [
+        {
+          "name": "Tiempo Argentino",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kUEl4djk5TWtyZlFnMnlxQTQ4OFJlbWtfQUFGdnRfTW5yZktvYUswR2p3Z2UwQ255aklublp2ZkZsMDhrYzZyMmpyOHMtLXVfczlhQ2VNenFnNVB4dHBxMWJCSE1EZWVRLUHSAW9BVV95cUxPZnR1QWZBZnA4MWhtbmtuZFRNVVc5Ym1fZGhVXzAwbWdCRm93X3BpVEFXc3kzSzdmaVZxQzBGSUZONkVfVVBaak5HOHY4bmd5QkRocV9mMHBNVXA3THJGQ2tpZk9YZTUyazlwaFFVdzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b865ac78460",
+      "title": "La obesidad se asocia al cáncer de estómago más frecuente, según The Lancet - Estrella Digital",
+      "published": "2026-12-24T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesidad",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "caf5ac4b82f3",
+      "title": "Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México",
+      "published": "2026-12-24T11:10:12+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "agomelatina",
+              "name": "Agomelatina",
+              "url": "/drugs/agomelatina/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "021b66eb5e2b",
+      "title": "¿Una herida en la boca que no cicatriza? Las señales que podrían alertar sobre un cáncer oral - El MorroCotudo",
+      "published": "2026-12-23T15:46:11+00:00",
+      "sources": [
+        {
+          "name": "El MorroCotudo",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFZZYkJ5bVVTUTJYTVdoMGRUR3U0LXVvbWtpY3h1ZGdKT1c0NmdjNXZHVzBqZ3hBU1lvelpHeTV1Ui05V1Y2NHpTazcwaFBQNHJfd2FwMHh4LXZ1dkE0WTkwa0lXWFU1UTFYT3FuaVNMakNJZlI3ZG5CQWlUSENoN1BEMjlnSW1nZzFuQnhNanNHQVBoWnlKY3RxMGREVnNMWlNzRkFUajFieWszaldSdFFyU2YyU2pkLXRDVXo1NU96X0lmZ0ZEaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b691c3c1caf2",
+      "title": "Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición) - Fundació Puigvert",
+      "published": "2026-12-23T12:24:56+00:00",
+      "sources": [
+        {
+          "name": "Fundació Puigvert",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0phR0hoY0FNNEREa0dITVhKaEtiVTk1UHFXdm1kODhmV2NoR3JXVmV4RGd3VDdMLTB5cDZsYnVhZ2xkc0M4a2U4ak5CdkhMaWs4ZXZlczdaeUxLMWt0M3packI4OUM2Q1dpSmdfZVpBV3lwUnhCM3hOZHA0RlUyeHFFcWlObzRKQ0lLeUlubk1sMVgyb1dsMUdVTDdNRkZyMGt3S3dOSFVUSm1nMExzcUk2aWg2R2h6NEE3V0hiT3ZtVmo0anNkSUJrbHNZcGFKM3JSSHNDbTVmV29sNEVLUE1OdTR0Yk9pdldMWG1XWjBLdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "neoplasia",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c10b99cad1e9",
+      "title": "Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir",
+      "published": "2026-12-23T00:03:15+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy due to intensive athletic training",
+          "keyword": "corazón de atleta",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamida",
+              "name": "Acetazolamida",
+              "url": "/drugs/acetazolamida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "925209b9d42c",
+      "title": "Un paciente oncológico del Hospital Arnau de Vilanova de Lleida fue enviado “a casa a morir” en dos semanas: el centro abre una investigación tras superar el cáncer y reclamar 32.800 euros",
+      "published": "2026-12-22T19:06:39+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT0g2ZnlINE4xcHFlSDRLb3RlZDZtbGhnV0lsb0oxek5jNWcwUEQxU0FDNHNMcTItRHlqMHNBaXJDNEVuNVlhc0lTU09NRHA3enRoaTdUeEphd2YyWW10U3o1VEx1MnhZUzJfSDgwa3NmTjNXanU3TWJ5VEFXRHhjQXJ3dzQ5cWxLNzRzc2VGMFJUUjlRRlRZNWxRb2ZGNk5JTzFNdGNzdU9NMnBoNnZhQjRRc185LUhmY2xLTDk4bTJ4UWU2Unk4SGcxV29WU3RQWF9ONFJXcElEZ1V6YmpNWlRya1hweVpuZzJWVHo2a2FtMGR4SGJnM3lud3k4SGV0VzM2NzBWWXBYZG96TzR5eS1LOTlpUUVnX0FUaThMajJIT1o3Umxxb2FnWVg4TnRUbU9pREwyVmNQUnNP0gHXAkFVX3lxTE1IT1FEaDdRV3pGTlBHWXNEZk9mbnpWY3hyX0JOYUUwLUZDSjZheDIyNkllZU5ZT1dqSjVKTFl3ZTI2cGFBRXZoakJuMHFmX2VzUXRvZjcwd1EtSjhCUGpVeFJrRjR1WFN0VHBOZUc2ZW1rVTFQTlpub0s4R3VlX0xqVnlDSWlBQ21MaEJLZzRoNS14Sk5Rb1duVDdsbDI4V1ZzcVUyd0VQeDRpcE5pLTFONVdvc1JQNDNTVXVvQ2ZqRm1VOElTYkhEY0NJMEdCUTJlbU9HZmxpa0dHQVpvS2dlWXhweXFqbzVkSVlMMkNQRDFXVGRmNThsZzZKZS1lYkJWVV9oRVBNMm9GQk1pd0FfYTkxZVdESHVyZmMwdGlyaWlFX2FabHUxVGhseGRmRFg1U0U4U0RobWZjUDg0RGc2UklqRnh4MHcxYnpFOTFob3JCNkFQejg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5f6041f8d4e7",
       "title": "Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia",
@@ -9792,36 +10467,6 @@
       ]
     },
     {
-      "id": "caf5ac4b82f3",
-      "title": "Neurosis nuestra de cada día / ¿Tenemos que ser felices en Navidad? - El Sol de México",
-      "published": "2026-12-24T11:10:12+00:00",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDh2OXVWY0FSbEpoc0doT2JzNy0wbjdsMzQ2SWtRcllSVTI3WjJ5SXN0UDF0MUU5akM3cm4tQTN5S2JnYXcyNUxQemdBcU8zS2MxU3NvUTNHbjI2MTY3WUdyaEgyWjBvZGdVUE5BUzNLcWJwUWhzX200S3JaV0xBRUxCQkhjTVgwTmIyaUR4ZlBfc0k4dGQ5WkJTS29aZjVMaVhJR19FOFdZM0pfdUxYYzhMUG0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis",
-          "related_drugs": [
-            {
-              "slug": "agomelatina",
-              "name": "Agomelatina",
-              "url": "/drugs/agomelatina/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bd7ac9b7913c",
       "title": "Con recursos de carrera contra el cáncer, Grupo Caliente Ayuda dona 25 sillas-cama al IMSS - Grupo Animal",
       "published": "2026-12-24T11:07:53+00:00",
@@ -10102,36 +10747,6 @@
       ]
     },
     {
-      "id": "b691c3c1caf2",
-      "title": "Atención integral al paciente diagnosticado de neoplasia de vejiga. Práctica de enfermería en urología (5.ª edición) - Fundació Puigvert",
-      "published": "2026-12-23T12:24:56+00:00",
-      "sources": [
-        {
-          "name": "Fundació Puigvert",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0phR0hoY0FNNEREa0dITVhKaEtiVTk1UHFXdm1kODhmV2NoR3JXVmV4RGd3VDdMLTB5cDZsYnVhZ2xkc0M4a2U4ak5CdkhMaWs4ZXZlczdaeUxLMWt0M3packI4OUM2Q1dpSmdfZVpBV3lwUnhCM3hOZHA0RlUyeHFFcWlObzRKQ0lLeUlubk1sMVgyb1dsMUdVTDdNRkZyMGt3S3dOSFVUSm1nMExzcUk2aWg2R2h6NEE3V0hiT3ZtVmo0anNkSUJrbHNZcGFKM3JSSHNDbTVmV29sNEVLUE1OdTR0Yk9pdldMWG1XWjBLdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "neoplasia",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8376795fd185",
       "title": "La Comisión de Asuntos de los Presos y Club de Presos Palestinos: Grave deterioro de la salud del detenido administrativo Shadi Hassasneh tras diagnóstico de cáncer - وكالة سبأ",
       "published": "2026-12-22T19:14:20+00:00",
@@ -10139,36 +10754,6 @@
         {
           "name": "وكالة سبأ",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubzVtMGdhT0Eyc2VYUE4tRmpNYlBGelA2aGNYa3phZDk4eTU5S0dYcU01eFpfNWxmcWFkaTFkclU4UFFwRTNFbXQyWWk4b3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "925209b9d42c",
-      "title": "Un paciente oncológico del Hospital Arnau de Vilanova de Lleida fue enviado “a casa a morir” en dos semanas: el centro abre una investigación tras superar el cáncer y reclamar 32.800 euros",
-      "published": "2026-12-22T19:06:39+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNT0g2ZnlINE4xcHFlSDRLb3RlZDZtbGhnV0lsb0oxek5jNWcwUEQxU0FDNHNMcTItRHlqMHNBaXJDNEVuNVlhc0lTU09NRHA3enRoaTdUeEphd2YyWW10U3o1VEx1MnhZUzJfSDgwa3NmTjNXanU3TWJ5VEFXRHhjQXJ3dzQ5cWxLNzRzc2VGMFJUUjlRRlRZNWxRb2ZGNk5JTzFNdGNzdU9NMnBoNnZhQjRRc185LUhmY2xLTDk4bTJ4UWU2Unk4SGcxV29WU3RQWF9ONFJXcElEZ1V6YmpNWlRya1hweVpuZzJWVHo2a2FtMGR4SGJnM3lud3k4SGV0VzM2NzBWWXBYZG96TzR5eS1LOTlpUUVnX0FUaThMajJIT1o3Umxxb2FnWVg4TnRUbU9pREwyVmNQUnNP0gHXAkFVX3lxTE1IT1FEaDdRV3pGTlBHWXNEZk9mbnpWY3hyX0JOYUUwLUZDSjZheDIyNkllZU5ZT1dqSjVKTFl3ZTI2cGFBRXZoakJuMHFmX2VzUXRvZjcwd1EtSjhCUGpVeFJrRjR1WFN0VHBOZUc2ZW1rVTFQTlpub0s4R3VlX0xqVnlDSWlBQ21MaEJLZzRoNS14Sk5Rb1duVDdsbDI4V1ZzcVUyd0VQeDRpcE5pLTFONVdvc1JQNDNTVXVvQ2ZqRm1VOElTYkhEY0NJMEdCUTJlbU9HZmxpa0dHQVpvS2dlWXhweXFqbzVkSVlMMkNQRDFXVGRmNThsZzZKZS1lYkJWVV9oRVBNMm9GQk1pd0FfYTkxZVdESHVyZmMwdGlyaWlFX2FabHUxVGhseGRmRFg1U0U4U0RobWZjUDg0RGc2UklqRnh4MHcxYnpFOTFob3JCNkFQejg?oc=5"
         }
       ],
       "keywords": [
@@ -52568,31 +53153,6 @@
       ]
     },
     {
-      "id": "748555bdc97d",
-      "title": "EPOC y tabaquismo: dejar de fumar es posible y pedir ayuda puede cambiar una vida - La Capital",
-      "published": "2026-11-29T12:37:05+00:00",
-      "sources": [
-        {
-          "name": "La Capital",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUG14WGxhMlVIUnJNaC1BdEMwYUVWYmgyX1IwOUVkNkI5VmE1RHhJV3IxUTlrQ01hRWtiU0JfS2FVODRSV3RuaVpNMTQyM2d1WTFzQldzRHdYeXU4THptOVY1b0hadzF0SHhmU0FRN0pTcEJoQmUtb2hPdFZYWUNPS04tckRPSTVGejVSVmtmQ29GRWg3bi1QWTlGMlRUVUJfcnZ1WnhpX3Ewa1B0ZGpaZUNJaHB5QlNuclVEX2tPaExoRk9aQmfSAcsBQVVfeXFMUDFUQXBmSEtqS0VoNG9IcXFCdXZYZ3N4RU9qY0MySlYyOF9nQmdWUjlJQWdvWXJkcTNldGN0Q09mVWhIam15OUgtaV9KUFY1MDVCY2FBSG0yVXBjUDNXYnMwYmg1bmwtMC1fY3g4UndYNWZqOUJKaU5jSkZNbkM1YTJCZ3VJRkE4MTJCT1FaU01BQVZRQmdpWmVVS2hZaERaN2pOakxsZUNRZ2lZZ1A3S25qNVBDcV9zaWtldDdUWUJsclU1NFNxT2JhWU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabaquismo",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "778aa2fd863e",
       "title": "Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación",
       "published": "2026-12-05T14:14:50+00:00",
@@ -53987,36 +54547,6 @@
               "slug": "ciclosporina",
               "name": "Ciclosporina",
               "url": "/drugs/ciclosporina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ce5618129e5b",
-      "title": "La bipolaridad de Anthropic, reflejo de una situación cada vez más caótica",
-      "published": "2026-11-29T09:37:00+00:00",
-      "sources": [
-        {
-          "name": "Página|12",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQUU1V1JtUElMaVZIZ1d2bFZBQ09LYWVsOWpuakwzZXJITHJJNFp2NDN6dm5fWmlyUEY3VGs0ZjJOUEkwY1Yzd2VuZVQzUWFXQ2REYVFKSFlmMy1YZnpubXNsbTZyNVZEQXU3MXBlc0xUbUpESFN6X3lCcWZlVEhBZzNGSWJXSFNUZ3FpWjdONy0wUDZ0S1ZLeXdseUt3UldJSXpEdG1lbWdzSkNyaFplMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolaridad",
-          "related_drugs": [
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
             }
           ]
         }

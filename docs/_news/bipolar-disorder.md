@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 14 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre trastorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (13)
 
 ### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
 
@@ -134,14 +134,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0
 2026-12-01
 
 Fuente: [El Tribuno](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1J4UmVUTk1CVEFXdHE3Y2IyMmFIUUFVRlFhOTVZRWloQlZFVW9oMHd6bkhrdGo5dDI5Zk43aEl3bjhUdU5lS191ZjM5bVpGbmQxZ0JCQzRzWFZ1QXBtWFptZ0NhcVphX2tOY2RZZURZZEd4Rm1uWElYSjhFblhhVWo3VFQ0Q1N1aDVFSW9yeWVNUHdXWUZVcnFSWjZUS1ZsT1ZFcTBJTXpVN0I1aFHSAbMBQVVfeXFMTllhaks4UGJEWE52SDF1VWhuSlNaaG9vSU41Y3JkRWlaUFljOGtzcjEwal8xdXBaLWhxdUpObnRHSlVHMW9HMFNCSi1uci1CaFktcW1jaEhucWFEQXRha29fRjJfZXlPakpEc1FETlJMUXpYN2ZPQUt0Z3BMdTBlS2dKSWtEeGxVZXE2OWhCMHI2eUR5d2RTbVk1VXhLSWtTUXhPMXF2Tjc4VGw1WWJvZmtPSXc?oc=5)
-
----
-
-### [La bipolaridad de Anthropic, reflejo de una situación cada vez más caótica](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQUU1V1JtUElMaVZIZ1d2bFZBQ09LYWVsOWpuakwzZXJITHJJNFp2NDN6dm5fWmlyUEY3VGs0ZjJOUEkwY1Yzd2VuZVQzUWFXQ2REYVFKSFlmMy1YZnpubXNsbTZyNVZEQXU3MXBlc0xUbUpESFN6X3lCcWZlVEhBZzNGSWJXSFNUZ3FpWjdONy0wUDZ0S1ZLeXdseUt3UldJSXpEdG1lbWdzSkNyaFplMA?oc=5)
-
-2026-11-29
-
-Fuente: [Página|12](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUNSQUU1V1JtUElMaVZIZ1d2bFZBQ09LYWVsOWpuakwzZXJITHJJNFp2NDN6dm5fWmlyUEY3VGs0ZjJOUEkwY1Yzd2VuZVQzUWFXQ2REYVFKSFlmMy1YZnpubXNsbTZyNVZEQXU3MXBlc0xUbUpESFN6X3lCcWZlVEhBZzNGSWJXSFNUZ3FpWjdONy0wUDZ0S1ZLeXdseUt3UldJSXpEdG1lbWdzSkNyaFplMA?oc=5)
 
 ---
 
