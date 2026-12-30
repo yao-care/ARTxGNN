@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre obstrucción intestinal (intestinal obstruction)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre obstrucción intestinal (intestinal obstruction). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre obstrucción intestinal (intestinal obstruction)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre obstrucción intestinal (intestinal obstruction)?">
-<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>obstrucción intestinal (intestinal obstruction)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «obstrucción intestin
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Lupillo Rivera tuvo que ser operado por una obstrucción intestinal - 88.9 Noticias | Noticias en Vivo | Información Que Sirve](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkI0U2JiQ3NFNkg0b0ZkT1JycW10TmxGdVpRaWRMcXN5RXZUaGcwOHNfSDVrSzZpTldseEFVbEJlWTJ2Sll4aENabmdNd3VsSUlUaVlQdHNLbVBSNFhQUmpZZUtSZ1J6MEJqSDJZd2k3VlBuaDU4RE5sdTV0Z1BOVy1Ial9Gd0tkTVVtSVpuOEtrRHVvMkxlbFNHYzZhVl9P?oc=5)
+
+2026-12-29
+
+Fuente: [88.9 Noticias | Noticias en Vivo | Información Que Sirve](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkI0U2JiQ3NFNkg0b0ZkT1JycW10TmxGdVpRaWRMcXN5RXZUaGcwOHNfSDVrSzZpTldseEFVbEJlWTJ2Sll4aENabmdNd3VsSUlUaVlQdHNLbVBSNFhQUmpZZUtSZ1J6MEJqSDJZd2k3VlBuaDU4RE5sdTV0Z1BOVy1Ial9Gd0tkTVVtSVpuOEtrRHVvMkxlbFNHYzZhVl9P?oc=5)
+
+---
 
 ### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5)
 

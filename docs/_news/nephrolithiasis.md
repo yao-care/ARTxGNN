@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cálculos renales (nephrolithiasis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cálculos renales (nephrolithiasis). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cálculos renales (nephrolithiasis). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre cálculos renales (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cálculos renales (nephrolithiasis)?">
-<strong>cálculos renales (nephrolithiasis)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>cálculos renales (nephrolithiasis)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cálculos renales» y
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Una pequeña incisión y tecnología láser: la Corporació da un salto en urología y ya puede tratar los cálculos renales más complejos - Lloret Gaceta](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb3J4aWdfeGItZmxpWlQzNXo5aGVvY0RzNDhQdGpEX2Q1dVpBb2dDbVBwTjlCSGRKZ2FPOHJZZUQ4aXhIcWNibUtodDVRY2xTaExNeDc2VHhvNlBwemVUbjBCYUxocnhMSXVEZ0dOTE5aLTNodUpYaDdRMjQweWMtNEY0WGtMSjFXVjc3a1pFNjhWMGtKUGJUcTl6VTdWZVN5b0tiRjNaUzRVRm1hSWY3a0g4eWVoRjlOT0tKaE8wcTZPaGpRTGJxN3ZWcUR3LTJRb2tUdDV5aTNtdkVPV2F2WUU4NU5sTkg0UkFiVA?oc=5)
+
+2026-12-29
+
+Fuente: [Lloret Gaceta](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb3J4aWdfeGItZmxpWlQzNXo5aGVvY0RzNDhQdGpEX2Q1dVpBb2dDbVBwTjlCSGRKZ2FPOHJZZUQ4aXhIcWNibUtodDVRY2xTaExNeDc2VHhvNlBwemVUbjBCYUxocnhMSXVEZ0dOTE5aLTNodUpYaDdRMjQweWMtNEY0WGtMSjFXVjc3a1pFNjhWMGtKUGJUcTl6VTdWZVN5b0tiRjNaUzRVRm1hSWY3a0g4eWVoRjlOT0tKaE8wcTZPaGpRTGJxN3ZWcUR3LTJRb2tUdDV5aTNtdkVPV2F2WUU4NU5sTkg0UkFiVA?oc=5)
+
+---
 
 ### [¿Por qué los adultos mayores y las personas con diabetes deben tomar precauciones especiales contra los cálculos renales en climas fríos?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkVVMExRb2ZaM25qUUJ2Z0NQRGpjc1I0MXh0TlRqanozRXlsZkpNMS1pNUN0XzRkQjFyNW13dTJVb0RuU09ZMjRHOVdkYllJQlg0UGtiT21FZElmcmJGdTBOTWpnbkl4Wm43TGRCNS1mWDZQMER4YW9yRl9DV3J5SnFFY1Q1YnRxMGlYa0lBNnNjVXhBdnNXcWhYcFMwcWtZSFhwQXRBRlM?oc=5)
 

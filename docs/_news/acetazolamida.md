@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
 permalink: /news/acetazolamida/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Acetazolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>20 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
+
+### [Lupillo Rivera tuvo que ser operado por una obstrucción intestinal - 88.9 Noticias | Noticias en Vivo | Información Que Sirve](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkI0U2JiQ3NFNkg0b0ZkT1JycW10TmxGdVpRaWRMcXN5RXZUaGcwOHNfSDVrSzZpTldseEFVbEJlWTJ2Sll4aENabmdNd3VsSUlUaVlQdHNLbVBSNFhQUmpZZUtSZ1J6MEJqSDJZd2k3VlBuaDU4RE5sdTV0Z1BOVy1Ial9Gd0tkTVVtSVpuOEtrRHVvMkxlbFNHYzZhVl9P?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obstrucción intestinal</span>
+
+<span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
+
+Fuente: [88.9 Noticias | Noticias en Vivo | Información Que Sirve](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkI0U2JiQ3NFNkg0b0ZkT1JycW10TmxGdVpRaWRMcXN5RXZUaGcwOHNfSDVrSzZpTldseEFVbEJlWTJ2Sll4aENabmdNd3VsSUlUaVlQdHNLbVBSNFhQUmpZZUtSZ1J6MEJqSDJZd2k3VlBuaDU4RE5sdTV0Z1BOVy1Ial9Gd0tkTVVtSVpuOEtrRHVvMkxlbFNHYzZhVl9P?oc=5)
+
+---
 
 ### [Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHg1dmo5Rk11VHJPbDdFZGwyNnd5Wl9uT2YxbkhqM0hHRXVRVTJGWkwyWU4zVFV1ckJXRjY4OE9FUkNiMkUzLXR0V3RZN25NZTk3OVoxdUJfM1BidlJFZlMxZnNRTHN4enpDcmRRVGFJMTgweGpOaWtZclFSVDZ1U0d5T2ZBTnlrTHQxV1FQYUdQN3JsSDBxcmFlUU12aEFVRThjc0FhX1RBaExfUnNPd3JrcTlOVW9kTC1xZlF6bWF3bnBXZW91TnRDQ2xMRGs?oc=5)
 
