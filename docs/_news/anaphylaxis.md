@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anafilaxia (anaphylaxis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anafilaxia (anaphylaxis). 29 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre anafilaxia (anaphylaxis). 28 noticias, 3 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre anafilaxia (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anafilaxia (anaphylaxis)?">
-<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>29 noticias</strong> y 3 medicamentos relacionados.
+<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>28 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «anafilaxia» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (28)
+
+### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+2026-12-30
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
 
 ### [Un estudio identifica nuevos biomarcadores para diagnosticar y evaluar la gravedad de la anafilaxia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
 
@@ -247,22 +255,6 @@ Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPST
 2026-12-04
 
 Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
-
----
-
-### [Se conforma una nueva Asociación Civil para la prevención de la anafilaxia en Entre Ríos](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
-2026-11-30
-
-Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
----
-
-### [Desarrollo Humano acompañó la conformación de una nueva Asociación Civil dedicada a la prevención de la anafilaxia - La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
-
-2026-11-30
-
-Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
 
 ---
 

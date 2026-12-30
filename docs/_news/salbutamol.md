@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>41 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>40 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (40)
+
+### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
 
 ### [Dos farmacéuticas revelan qué tomar con gripe o catarro tras las subidas de precio de Frenadol - Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
 
@@ -429,26 +439,6 @@ Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGRPST
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3RQeU9RSnEyR3hMVGVjeExxYm8wQTMxaFNUSkxJZHpCeGQxQXI5bFMwcWlXWVRQb2JoYlR6ZWpweVFhQmNEY2tFLVFGODRFMWoyaVExeWliNmNnVEh3YXRWck4wQTN3MklWNFZlbU12Y0NpRFhndFpkLUhzdUhCYnpTdFdDNlBGemxyZ09JSXA2bnlLeEplZ1BfVlNXeFRlcjh3djFFYjl3SDN6Uk9V?oc=5)
-
----
-
-### [Se conforma una nueva Asociación Civil para la prevención de la anafilaxia en Entre Ríos](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUy1CcndxWDVVUWx6dWJkOUtCTW8tZ2doQkdtSTJDODU5YXROd1dTellLZWJpdkJoUXJNbFltLXBPTjVGSEp0bkhFR3dPa3IwY3NhV3VtTDJCMVJyMTktckY4bVd0SzhKRzh5aEJhVmJ1R2NGNTJuMXo4bHdMQURtTW1RQmFnZVJyR3poOTRYQ2RpZmZreVFHU0llVDJSc29fZWtaSDd4ODJibFNQRVpNcEhBendlYjdsMXJmc3ZuMmt2Z0FyU3Y5NWRn?oc=5)
-
----
-
-### [Desarrollo Humano acompañó la conformación de una nueva Asociación Civil dedicada a la prevención de la anafilaxia - La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilaxia</span>
-
-<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [La voz 90.1](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZ9IB2gFBVV95cUxPX2NXRjNYb0dOcW5heGplSG9Xb1YybklyRFNGaENxelBjcF9GOWdaYjM3QjNmUXRQQUJuYjFUMEJEM2IwOHVoS3VsdEk2bHpBX3A2OGZiTGEzQkhqTTdwWkNHajhIWGJvUzdpR0tmYkFHSjJMQnBhNHpJSzFRZkVFM0hyeWJmcmJETnBVS1gxX253RjZydEtXdklYaWY3WjNHd2xzaG1kdUx3a19PaXNIT2xEYnQwRFhDS3F1V2VnNWhyU05CVGZyd1RpWXkwdmhLNTIxeVlRcGJiZw?oc=5)
 
 ---
 

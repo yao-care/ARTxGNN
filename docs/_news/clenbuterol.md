@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clenbuterol. 2 indicaciones predichas."
 permalink: /news/clenbuterol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Clenbuterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clenbuterol?">
-<strong>Clenbuterol</strong> tiene actualmente <strong>48 noticias</strong> y 2 indicaciones predichas.
+<strong>Clenbuterol</strong> tiene actualmente <strong>49 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Clenbuterol con las 
 <p><a href="{{ '/drugs/clenbuterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [Se actualizan los criterios para tratar la migraña: «El objetivo es reducir a la mitad el número de episodios mensuales» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
+
+---
 
 ### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
 

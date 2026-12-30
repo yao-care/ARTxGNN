@@ -64,6 +64,16 @@ Fuente: [Diario de Jerez](https://news.google.com/rss/articles/CBMirAFBVV95cUxNa
 
 ---
 
+### [Se actualizan los criterios para tratar la migraña: «El objetivo es reducir a la mitad el número de episodios mensuales» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
+
+---
+
 ### [Proponen que se reconozca la Fibromialgia copmo una enfermedad "crónica y discapacitante"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qdjhrN0ZyR3dDWHRmQ2trczJWQjJzNFVfSTJjTTFJSTM2OEh2dzZhVk9pcDhTejBVVVREOWV5MWttMnFGdjNyV2loYzRaZDVXZGVsem1Lb0U4aEhLclE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">fibromialgia</span>
@@ -531,16 +541,6 @@ Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/article
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
-
----
-
-### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTUpmRUUxYzAwV3FHeGxHTHJVWHdka25ZazBTS1E3VUpLRFZSNWNrZF81eHk1bG5SYy16ZGgxMGV3NnRGOVY0bHM4MXlwUVhUVm5tZlliVng4RWM1MzVYUlRNWV9FanV0cjVUMW9icGI0Y3Z5M2RQRHdQMEoyNnFtdWI0NWJHWWdHNUVIRzhvY2YzWjJwVnlpWjEtYm5rTEczU2dUeElNY0hqbzJlVGRGMW1lNDA0bW5FY1B0SlBKLXdiV01UbTVLdW9LaHd2bFlrTWZyTWFxOFBMMVhabmJz?oc=5)
-
-2026-12-17 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTUpmRUUxYzAwV3FHeGxHTHJVWHdka25ZazBTS1E3VUpLRFZSNWNrZF81eHk1bG5SYy16ZGgxMGV3NnRGOVY0bHM4MXlwUVhUVm5tZlliVng4RWM1MzVYUlRNWV9FanV0cjVUMW9icGI0Y3Z5M2RQRHdQMEoyNnFtdWI0NWJHWWdHNUVIRzhvY2YzWjJwVnlpWjEtYm5rTEczU2dUeElNY0hqbzJlVGRGMW1lNDA0bW5FY1B0SlBKLXdiV01UbTVLdW9LaHd2bFlrTWZyTWFxOFBMMVhabmJz?oc=5)
 
 ---
 

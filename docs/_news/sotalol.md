@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sotalol. 6 indicaciones predichas."
 permalink: /news/sotalol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Sotalol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sotalol?">
-<strong>Sotalol</strong> tiene actualmente <strong>11 noticias</strong> y 6 indicaciones predichas.
+<strong>Sotalol</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Sotalol con las últ
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (10)
 
 ### [Dave Keuning, guitarrista de The Killers, será operado del corazón tras el infarto cerebral que sufrió en noviembre - El Club Del Rock](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRTVXUU91OWFLb1NJVldzMHdtTGszcHc0eU5vcUpxS0xLWTA1V2l3YkIxOExMMXc1S0dxWVlWV21URmhFeTM5OUp2RVFEeEEyRXpDcGRoMldJRi1KVG5hYk51WXBJVnJNU01CaGlOLTIxdkZSeVlYVk9XWEctb2tadjEtWFhXbmJlN3Y3LXlZZHlRLVRzU0JYVVZBS3NUREl2VWh5UzdrSjJiMlBFVWQ4UDRGWDRaQlB2TGk5aXl6ZmJzOXNEQ1BnWXJ2MU9USEY3ZlhWLTVaUlZzeERKTWM2RV9LMA?oc=5)
 
@@ -137,16 +137,6 @@ Fuente: [https://www.elexpres.com/](https://news.google.com/rss/articles/CBMiXkF
 <span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
 
 Fuente: [385 Grados](https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5)
-
----
-
-### [Piden oraciones por doña Juana, abuelita de "Ricardeateste", tras sufrir infarto cerebral](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5)
-
-2026-11-30 <span class="news-indication-tag">infarto cerebral</span>
-
-<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
-
-Fuente: [wapa.tv](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVBBRjRXVlJ3RUN3LU1DekZfQno2SU5KMHBTQ3ZSNEVjdHJDb3QxVHg2RGkyVlpTY0g2SFVfSDZseDU3UDVFczRHbDN2bGZEVUctaUNtanlCS2wwUUtOeVZkNVBNVVZ5eUt1djRwSGlwV2FGMEt2cF9VUzBpSE5XdjdpOHhoeTJ5SHctRU0yelROdWVJMHMtejBBRXk0bWtoUmZRaExoMjh6YXZwRHZMQlozNUE5Z1VPcER0bGgwYzRKTzZsUmVmMzJpSHBoTXhoWllRLVNyTlp6cVY5eWZ0ZnN3Z2VfR0FpVUo2a192VDVac01WdDZQN19KMUk?oc=5)
 
 ---
 

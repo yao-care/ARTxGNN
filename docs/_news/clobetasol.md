@@ -35,6 +35,36 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “carcinoma” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
+
+### [Imagen en carcinoma ductal in situ de mama](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSktJMkRhYUExV0MzbVlVQlM0cGpiSkgtdkZDM2M1bk5CdkJVakQwMEl6MkhRbXV2d1NDZnItSmFsX1ZHU3lzNGVFN2hwNUt2REdTMWpSRkZGMVQxSmRkSXM2UDZ4TnQ2NDN1Wm5rb0hPYTQyM1Nhb2VuQXhOQS03SUc4OG5PQzFuWVh4STczUDVzWnJtd0Z2S25yV3A2emt4SVNUa1p2SkVVY05XdHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Relación: “carcinoma” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSktJMkRhYUExV0MzbVlVQlM0cGpiSkgtdkZDM2M1bk5CdkJVakQwMEl6MkhRbXV2d1NDZnItSmFsX1ZHU3lzNGVFN2hwNUt2REdTMWpSRkZGMVQxSmRkSXM2UDZ4TnQ2NDN1Wm5rb0hPYTQyM1Nhb2VuQXhOQS03SUc4OG5PQzFuWVh4STczUDVzWnJtd0Z2S25yV3A2emt4SVNUa1p2SkVVY05XdHc?oc=5)
+
+---
+
+### [2 químicos eternos poco estudiados estarían vinculados con un mayor riesgo de cáncer de hígado, sugiere un estudio](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWTljMjltTk5sZVNXTHh0Q0h2N3Z5cklnRE1nN2dKUDIyMUlCbGp3ZXlGX3FXYjl1YWxjLTlFeXM3RmtUUzdqV2JrcWZxeDRhc1pwM1h0a0VVaGNqU2JuaFk5OEVPb3RrT3lpWlhvMy1scm9IWjNaZC1JS25xczZkY0R1b2xKZmFrVlR6OFNfd1VLWWFfbm5TanBhNVFDZFFjWEhvOWY0MGJ6MGFMRXJWOWRpWW5fQ0VlT1NESFBYZEVIam9zUlpMS2lqUl8yRlZhQ25NNzh1X1owVnJvdUgya0ZZd1ZfSFlVN1AyVVdNSkg1YldEX2fSAZACQVVfeXFMTWVLX0Z5dmt0cENJUUNnVU9Lc2RZQ05XLTNLZ0dnS1ZDNlVYdlRtb3J1UFJTTlBtY1V3QUhmRjF6anRTSDYtUTByd2tnUVQ2UFd0bzNvbk1MZ0l0aEYwaGVOeU4tSV9pbU0tY2lJeVhscVVDM1N2YU9qbFdOWkMzOVpzWFp1UlprVV9qX0V3d0I2bHhmRFZ2TlhXUVYwS29ya2tmRFdDa2VtVTRySE4xWTg5ZkItSnBQMFBmc25ienNYdzlqN0RPS1J4OHVuOEhmMDdtcExSWEQ0ME5FMXB5Yk9iWm5HOHN6UkVDV0FRV2pJTlJNS1Z4eVk0dndNR1JfVWszX3VsODZwLUlXS0N6VEg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWTljMjltTk5sZVNXTHh0Q0h2N3Z5cklnRE1nN2dKUDIyMUlCbGp3ZXlGX3FXYjl1YWxjLTlFeXM3RmtUUzdqV2JrcWZxeDRhc1pwM1h0a0VVaGNqU2JuaFk5OEVPb3RrT3lpWlhvMy1scm9IWjNaZC1JS25xczZkY0R1b2xKZmFrVlR6OFNfd1VLWWFfbm5TanBhNVFDZFFjWEhvOWY0MGJ6MGFMRXJWOWRpWW5fQ0VlT1NESFBYZEVIam9zUlpMS2lqUl8yRlZhQ25NNzh1X1owVnJvdUgya0ZZd1ZfSFlVN1AyVVdNSkg1YldEX2fSAZACQVVfeXFMTWVLX0Z5dmt0cENJUUNnVU9Lc2RZQ05XLTNLZ0dnS1ZDNlVYdlRtb3J1UFJTTlBtY1V3QUhmRjF6anRTSDYtUTByd2tnUVQ2UFd0bzNvbk1MZ0l0aEYwaGVOeU4tSV9pbU0tY2lJeVhscVVDM1N2YU9qbFdOWkMzOVpzWFp1UlprVV9qX0V3d0I2bHhmRFZ2TlhXUVYwS29ya2tmRFdDa2VtVTRySE4xWTg5ZkItSnBQMFBmc25ienNYdzlqN0RPS1J4OHVuOEhmMDdtcExSWEQ0ME5FMXB5Yk9iWm5HOHN6UkVDV0FRV2pJTlJNS1Z4eVk0dndNR1JfVWszX3VsODZwLUlXS0N6VEg?oc=5)
+
+---
+
 ### [Oncología sigue en cabeza como el área con más IPT elaborados por la AEMPS en 2026 - El Globalfarma](https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">oncología</span>
@@ -162,6 +192,16 @@ Fuente: [0264Noticias](https://news.google.com/rss/articles/CBMijAJBVV95cUxOSTJk
 <span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [La Dorrego](https://news.google.com/rss/articles/CBMimwJBVV95cUxPUjctMGZaUTBVdW5EV01UTkZvOEFpRGZnV2NGTWNfcVVreS1pZXMzdFYxUW40NmV2U1lxTXF4RXczNUNQa1FPeVdlNWhMX2FCRkkwZFpGaHJNV0kwaW1xbG93Y3prNVBFQVhDSnV2a1R2OUhncjZXS0V5V3pULTB5d3I5N1JOM3JTRFdhSGVSTTkxUDhtZG5LcTJuS3RNejJCR1JiLUh3cWYzLTgtQlNYQ0V2elRZVV9nQTVBZUFWZEYyQTdQSkYtSFVQRmN6dmdrbUlhcmlPaEJxSGNiNGZVUTU1MmV6Yi03S2tXNFNHNEllWkh2UWpIclBQazBTOTlGUnNpM1RJUTJBX21VTU9YN2xCVXBXMjZZMzVz?oc=5)
+
+---
+
+### [Datos clave: ONCY anuncia un contrasplit de 1 por 40, espera datos sobre cáncer colorrectal y planea un estudio sobre cáncer anal en el primer trimestre](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UaW9JRXNyNXA0ckZFZTZUYlQxM2tlbFFsYUZaZ3N0d3U3Sm9lOG1CNjJobkRFUW5ram5ZVVhscHlaSzVfbWR0QnFZRTZXdjJQd3RRNmIyY1VQaWE4TzhRUGZNLThTYUVkN09XeUNR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UaW9JRXNyNXA0ckZFZTZUYlQxM2tlbFFsYUZaZ3N0d3U3Sm9lOG1CNjJobkRFUW5ram5ZVVhscHlaSzVfbWR0QnFZRTZXdjJQd3RRNmIyY1VQaWE4TzhRUGZNLThTYUVkN09XeUNR?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdG1LSEY
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOE10Y29xZnpnY2ZhSXB3azdKeEJXQWhTOEVxQ3dNRnlsMk1aa3pUOFBkT3VSbldXNkRubjBkUFpNY2pBMF90TGdWdHNWc3hXV1ZOVXBIQnM0VDN2OF9xaFN4YkVJa1FWc2VDX29nTXNqSXNmTHlEdlVEX1I4SzRVLVVLOHJ5b2JPRi1PNlhpWHlkUVBLaXhlY04zTDl5dUZNRGM1LWMzRTBRY3RGc29OVGhFcmNnMHVhYk83MEFDejRfd9IBxwFBVV95cUxPUFhrWG5NNWw4YkF0b29wWTdaVXktdnVhYWMyWmVTb3hWYmVpd2diamVTdWFmbUI5ZE1SN2RnQi1RN1ZER2VDQ0hHcnpKYVlRN0dvMXJHa3N4TVRleFhEYjdqUldjZkg2dmJIM05RQ05KNUZ2V0x6OEVnUjFQQXAwVjhoQWhuNURmaS14dEVBY01DY0dYbnJZdHZJdmpZUEFuRlFDOFhwcklmYU9Hc2s4a2NhazBpVE4tWUJteXF0a3pGRVJHeW9V?oc=5)
-
----
-
-### [Hallazgo del CONICET: un fármaco digestivo debilita a un tumor cerebral agresivo](https://news.google.com/rss/articles/CBMivgFBVV95cUxQazlaNzZKV0ZFT3FDVGMxQVFIdTJ5dERsa1J5aHpoOHN1UTZZeGtabGtwSjVMSkEtUzZtOTdrQkhFa0t0OVdqSTJxa0d6NG5XYWVYVEsxUUMyN3h1WXZPeGhDZDNraUx6XzdQT3E5QlRiOXpmc0dIWVlhdW9EUmp1YTFkQ3FjX2VGSlpJc2d5MTlUMFlwTnk3X1hqUnVHM3F6ejZJc3lzZ0FWTDc1VExiQ1hEQ291emh4cHAtby130gHDAUFVX3lxTE12RlN1bGlteU1wOXlIYl9ZY2J1cnJXWjhvcG9yLV9SbGp6UnMwZVFrZXNNX2tVdTJBVy1LRnhsQlJuQW16c0R6eFJ0VWFTSGRIX1J5dEFMVXdhM1B5bG83cnh3ckJSUTlSdndzUE1pTDVLMDRxQ2FTUDBTZ0RuOWN4TnFpNEVHTWp3VTlnODNWUUxkaDZuMGtDMDNhRktMLU50U1dRVHlNRmxyNkphU0VhMHRYV2NISm1QYnUzWm43Q2REdw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [iProfesional](https://news.google.com/rss/articles/CBMivgFBVV95cUxQazlaNzZKV0ZFT3FDVGMxQVFIdTJ5dERsa1J5aHpoOHN1UTZZeGtabGtwSjVMSkEtUzZtOTdrQkhFa0t0OVdqSTJxa0d6NG5XYWVYVEsxUUMyN3h1WXZPeGhDZDNraUx6XzdQT3E5QlRiOXpmc0dIWVlhdW9EUmp1YTFkQ3FjX2VGSlpJc2d5MTlUMFlwTnk3X1hqUnVHM3F6ejZJc3lzZ0FWTDc1VExiQ1hEQ291emh4cHAtby130gHDAUFVX3lxTE12RlN1bGlteU1wOXlIYl9ZY2J1cnJXWjhvcG9yLV9SbGp6UnMwZVFrZXNNX2tVdTJBVy1LRnhsQlJuQW16c0R6eFJ0VWFTSGRIX1J5dEFMVXdhM1B5bG83cnh3ckJSUTlSdndzUE1pTDVLMDRxQ2FTUDBTZ0RuOWN4TnFpNEVHTWp3VTlnODNWUUxkaDZuMGtDMDNhRktMLU50U1dRVHlNRmxyNkphU0VhMHRYV2NISm1QYnUzWm43Q2REdw?oc=5)
-
----
-
-### [La obesidad se asocia al cáncer de estómago más frecuente, según The Lancet - Estrella Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">obesidad</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWc1WWc2NTVnZUpNX0pYN2R5UzNsNVNoeEV5cWpueW5aUmlGcEpINl93dkU3YW1OUWhoYUszNFpFTlB1MVozbkl4aVB5VEg3akZabjE0NVN0bHFhQklZZU1yNHgtOFJRR1M1OXMzYXlZUVA3cGVINmlvaE5xM2Q2NlFfY1lVTzdBbGxFRWt6bnV3MXZFR1gxLWRSNVM2UXd6QmNKbkE0WFItVGVtdDhRWkhnOG5rUEhqd2JUV19iUE_SAcYBQVVfeXFMTzJ1WFB3clZ4TnQzSFlzVU9QZ2dKYXY0eTE0UjctYjdxTVppNEQyXzRSQU1qNzlxTXRGUnJCUzNwelVqTnFxNDQwX0xJQWlraU95MV9qUmZGV1pSdTNOdHZyZjJVWWZVbWxGZ0RDWGE4MDVyV2ZYVzJCWlV5anh2Q2duRHU3MV9IU3FvbHRRS1lWQ2ZLNlcyN0p1Z3lvWmF6bVFoal9qNHZUQkJNUzBvUm9Nd05hb3p5OXd0YWcwRHFfN01WZ0p3?oc=5)
-
----
-
-### [Muere Horacio Beamonte a los 49 años tras luchar contra el cáncer: este fue su último nostálgico mensaje en redes - Radio Fórmula](https://news.google.com/rss/articles/CBMihwJBVV95cUxNYmFFYjNRVmtKT2Z5S2prTEc5aEJnbzloRWVZZ0ZDTUlrcEdscDRTR3pPekt5b1Q4anNYMTY0cGh2aVFVcHJOZ1NqdTAzcnA4bTh2THcyeUY3cWxCQTV3VWZYWEFwSldVRWxsQzRxM3FJMXBvUTVlc01fQXc3SkNwa2ViSkZvOWdBX3hPZ00yOUlLWVIxQS1seThic041WDQxOEpaclBraFRZVjVSV21oTEJuUE42QlV0dFp2NUlLVFQ5ZWhFandPVlZWLUphSzJBR1pDTjlKYUI2Z3EyY09kZ0NnN2haOGtmUG8zdHFYN3M5VU9zTXluYjdldzQ2bmpQUld6R09Ma9IBjAJBVV95cUxOemE1Q1Z5eC1hRFJJdHF2TUxfMGE4bGdYdkE1eUpRRnZnNWhReGVIMUdrbUtRLS1wa0ZhRTB5U1RsR2JCNk9aOFdmR1p2UHpWaFFTVGNDY0hpWHlDRXpMNmdFNWVrdHNYTnNkQkZWWWRpYzg4UGFteDR1bW43QkhrYzNGa0VYcHdwbm1NQmZNTTRBbWlQSDczVDdQenZ1dG4zc2VxNzJEU0ZHblp5a0hCWjFvUlY1OGpCQzBLNktSSTdKSXNBYW5uNThKbHc2QkM2MnRYRlZjYV9iaV9ocmQ0RkZ1b01rYklpUVpSOGdqOWUzb244MkVBS3dFSUhKMGJpaXNYeWFrTFZBdkVw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Radio Fórmula](https://news.google.com/rss/articles/CBMihwJBVV95cUxNYmFFYjNRVmtKT2Z5S2prTEc5aEJnbzloRWVZZ0ZDTUlrcEdscDRTR3pPekt5b1Q4anNYMTY0cGh2aVFVcHJOZ1NqdTAzcnA4bTh2THcyeUY3cWxCQTV3VWZYWEFwSldVRWxsQzRxM3FJMXBvUTVlc01fQXc3SkNwa2ViSkZvOWdBX3hPZ00yOUlLWVIxQS1seThic041WDQxOEpaclBraFRZVjVSV21oTEJuUE42QlV0dFp2NUlLVFQ5ZWhFandPVlZWLUphSzJBR1pDTjlKYUI2Z3EyY09kZ0NnN2haOGtmUG8zdHFYN3M5VU9zTXluYjdldzQ2bmpQUld6R09Ma9IBjAJBVV95cUxOemE1Q1Z5eC1hRFJJdHF2TUxfMGE4bGdYdkE1eUpRRnZnNWhReGVIMUdrbUtRLS1wa0ZhRTB5U1RsR2JCNk9aOFdmR1p2UHpWaFFTVGNDY0hpWHlDRXpMNmdFNWVrdHNYTnNkQkZWWWRpYzg4UGFteDR1bW43QkhrYzNGa0VYcHdwbm1NQmZNTTRBbWlQSDczVDdQenZ1dG4zc2VxNzJEU0ZHblp5a0hCWjFvUlY1OGpCQzBLNktSSTdKSXNBYW5uNThKbHc2QkM2MnRYRlZjYV9iaV9ocmQ0RkZ1b01rYklpUVpSOGdqOWUzb244MkVBS3dFSUhKMGJpaXNYeWFrTFZBdkVw?oc=5)
-
----
-
-### [🔴 Murió un histórico arquero de la Premier League tras una dura batalla contra el cáncer - La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
 
 ---
 

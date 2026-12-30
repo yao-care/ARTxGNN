@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre colangiocarcinoma (bile duct neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colangiocarcinoma (bile duct neoplasm). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre colangiocarcinoma (bile duct neoplasm). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre colangiocarcinoma (bile duct neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colangiocarcinoma (bile duct neoplasm)?">
-<strong>colangiocarcinoma (bile duct neoplasm)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>colangiocarcinoma (bile duct neoplasm)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «colangiocarcinoma» y
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Itrio-90 y colangiocarcinoma: identifican factores asociados a una mayor supervivencia - Sur Noticias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01BdzdWUzlUcHRRWXF1Y0IyVUplZTAxRlQ5S0M5NzQxNXhiSDRONFJkbXJQNFlRbEFwQjhJazV3c0RDRXZBbHNHcjd3SkJwZ2JJR25zZWozZzBueDhzUlVha1ljNGhDVHFWMHI3Ny02aXJfOE9DNElnb0dzbHBGSHE3VkE4RUU0N3NnSDlsbDFCSllLb3NRSkdzcXNfTWt4Y0lZZWtqN3FFWUtKTjM2eTRfSl9Xejhk?oc=5)
+
+2026-12-30
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01BdzdWUzlUcHRRWXF1Y0IyVUplZTAxRlQ5S0M5NzQxNXhiSDRONFJkbXJQNFlRbEFwQjhJazV3c0RDRXZBbHNHcjd3SkJwZ2JJR25zZWozZzBueDhzUlVha1ljNGhDVHFWMHI3Ny02aXJfOE9DNElnb0dzbHBGSHE3VkE4RUU0N3NnSDlsbDFCSllLb3NRSkdzcXNfTWt4Y0lZZWtqN3FFWUtKTjM2eTRfSl9Xejhk?oc=5)
+
+---
 
 ### [PLOD2: identifican una proteína asociada a un peor pronóstico del colangiocarcinoma - Sur Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2RTbm9Hb05WdFpwV0JadTBGd2JkYy00T2JfYjFzWmNHTHU5ZTVUYkZJLThsa2JpOUlfZkVPUlZ5TUk2a0lsb01iRWhHNHVBSWdvVEtvcnYwNkxFSnNUUjB1RUlmeUdRRGZNSlNWSWs4Z2N2Tmc2RnU1cEUyampJZTBLTHF0eWpOaTdRcU5tQjNQcVloQmJMNHRrbEt6amhCbFE?oc=5)
 

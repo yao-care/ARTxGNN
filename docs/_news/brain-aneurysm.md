@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre aneurisma cerebral (brain aneurysm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 27 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 26 noticias, 1 medicamentos relacionados."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre aneurisma cerebral (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre aneurisma cerebral (brain aneurysm)?">
-<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
+<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>26 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «aneurisma cerebral» 
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (26)
 
 ### [Profesora de inicial lucha por su vida tras sufrir aneurisma cerebral: familia denuncia falta de equipos y materiales para operarla](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDRBT3FzLWNfd1VpQTdNUlo5UU9NaDNBT2hSUl9lSmZfRmVIdXlvS095OW1QRk5pcVNBbUhfV1hJcnZkT2twRVR1WDVsTzBhTmVfeUltV210Z28yaUtsYnJOc2ZtVkFuSnNMRG1rWmxaWXllc2h1bGdpSzVoMUpuZm45UDlhVE1MazctU0lESmpHQ0w2aHpabmVzVU5hS2x2UllyMzlfZkV3RFlJVlFkeElvVC1nYjFQcHRGNUtfR1BFTnc0YUlzcUxuQl91Z3l4NlhqUVdzVHhHb2xfUnpuSHRQQVJVS3VaTkZVQ0lwNk1uaWJjdUZWal9PT080S0HSAZMCQVVfeXFMTnMzLWt2XzcxcGNIN24tX3U3RlRZRFhydkZBUkNpZG1uSlh3bVB6azFwSHFJbmQ0ZnZYdlJVRmNIcWIzQmVteC1RVW5EXzVuaU5NQjhyS2U5RUxRajdWbV9YY3QzZ0pBc0hGNEtISUw4ajJNaDU0VkJ0TGs3RkYwdEVHOTJGdElPLVFzcndaelBzZ1VvYzZYemdnc3ZoOWFpUWk1a3l2RzNXV0JmQnVWLWdISUd3a0wzdUYyR0NjRmFwaUxvMW9BQWtFYktUcDBFVGd2VW5CbjkwaW5SQlU0NlU5bDVkVjR3bkJxc1VjdllZTk52clh1V1Q3Q25MdU9WaUV2R0QzYnM0aVlqTmlGYTlGUzg?oc=5)
 
@@ -237,14 +237,6 @@ Fuente: [eltrecetv](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWWV3U0M
 2026-12-01
 
 Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMi9wJBVV95cUxPLUFoX3VIVzB0TmwzTEI2OWdUTUVZN1p5d0VyaDJlei1EVG50d2xwdndtTlBOeTJ5ZUh5MTBKM2J3cWdlMHp2UFQwenl1cV9aZnhmSFdDMk9PWDRHQnQxejlGcG1ub1F6ZUZ4VjVwUDF1QVpBUlNMQjNmdllPUThZVmpzX0V3VG5ieXZYZlc1WEc5SkVuMlNqU1ZxRmRYUGhrRE5wWEFUOTlPNTZSdGZYbHRhVEllZ2F1ZnVzWTIxTmdsOGYzYnZITVNneXl6bm1lSFVEU2J0U29UNVVmYjM4TGdfUWlhYUZ0X28teWNncGRrOVNoWWtUNjFwZkFNa0R1aVpha3FScno5RGNaQVZ4SmtlTWZ3YTR4WU9wb0M5S1VJVHVNTjZXM1YwWTlVcld1Vmcwc3BJMXJpZVBTaDVCSmFFYXJvZWpXMXlHY3BOY05JQS1nUVZULTJjeTdWQ2h4NGF6NGRHVlYxVzJGc3BFbXhEQ2FDZFnSAZIDQVVfeXFMUC0wbzlXREJva3lrR2Q3ZUdENkdJZ1JsMHNUeFYxQl8xU3RUbVhaTk1rZWpZTzZYcU82d3ItMjdiYkM4aGVVNGIxai1hM3ltWDF2cG1DYW1vZVl2cE85cVFQYVZZX25mXzdXYkNEQU9tMlUxR1ViV0pXQ25fMnNmQURULWFvaDlON2lJTDdkSndGSUFOT2JZX1F2TXhROUV3aWV6SXNnLVFrMU5wWnE1SmxienVCMmlGYmRTV1VNeVBmVkFTZGE0Ym50NlNNZDNXdDVJTlZyWFlhV0NGR3YtZUpTWENUU0k5MV90amRBYnN6VWFIRjZIV05GVGxGQ202a1ZXVGlyTHZNa0ZnT1ZLdm1GUG5BTW1qeGFyOGFVUkJLMWlFaTdFWVhKV2dxazN0OXBrRk9CUGxFd1VBMUwzSXpwUFRzRzRwUWVhQloxS1VjTkJ5U2pHMVFfUUd3WUFwY3FWcFVmUGhhMnBDWVRCWkhxLTRMQ0NEaE1HMTY3VnFhVy0zWjJhcWwzaUFnM3hFbWZ3?oc=5)
-
----
-
-### [Hospital Regional del ISSSTE en Acapulco realiza con éxito su primer clipaje de aneurisma cerebral roto](https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcGpfblo2NEtBYmdnQ3B5YmN5X0ZXMWkxYmp5V1dfb1hxdmNJZXNNelhhNkV1MlE2S1lobmhSNlpaLUtqTm5aRHFOb25lVmNSdVpfWVE0a3l3c21YX1ZFY2R1OHA0aG5XbXRoTUkyM0JVUGN0?oc=5)
-
-2026-11-30
-
-Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcGpfblo2NEtBYmdnQ3B5YmN5X0ZXMWkxYmp5V1dfb1hxdmNJZXNNelhhNkV1MlE2S1lobmhSNlpaLUtqTm5aRHFOb25lVmNSdVpfWVE0a3l3c21YX1ZFY2R1OHA0aG5XbXRoTUkyM0JVUGN0?oc=5)
 
 ---
 

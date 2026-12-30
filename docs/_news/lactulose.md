@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lactulose?">
-<strong>Lactulose</strong> tiene actualmente <strong>8 noticias</strong> y 8 indicaciones predichas.
+<strong>Lactulose</strong> tiene actualmente <strong>9 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Lactulose con las ú
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Itrio-90 y colangiocarcinoma: identifican factores asociados a una mayor supervivencia - Sur Noticias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01BdzdWUzlUcHRRWXF1Y0IyVUplZTAxRlQ5S0M5NzQxNXhiSDRONFJkbXJQNFlRbEFwQjhJazV3c0RDRXZBbHNHcjd3SkJwZ2JJR25zZWozZzBueDhzUlVha1ljNGhDVHFWMHI3Ny02aXJfOE9DNElnb0dzbHBGSHE3VkE4RUU0N3NnSDlsbDFCSllLb3NRSkdzcXNfTWt4Y0lZZWtqN3FFWUtKTjM2eTRfSl9Xejhk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">colangiocarcinoma</span>
+
+<span class="news-basis">Relación: “colangiocarcinoma” → indicación predicha «bile duct neoplasm» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01BdzdWUzlUcHRRWXF1Y0IyVUplZTAxRlQ5S0M5NzQxNXhiSDRONFJkbXJQNFlRbEFwQjhJazV3c0RDRXZBbHNHcjd3SkJwZ2JJR25zZWozZzBueDhzUlVha1ljNGhDVHFWMHI3Ny02aXJfOE9DNElnb0dzbHBGSHE3VkE4RUU0N3NnSDlsbDFCSllLb3NRSkdzcXNfTWt4Y0lZZWtqN3FFWUtKTjM2eTRfSl9Xejhk?oc=5)
+
+---
 
 ### [PLOD2: identifican una proteína asociada a un peor pronóstico del colangiocarcinoma - Sur Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2RTbm9Hb05WdFpwV0JadTBGd2JkYy00T2JfYjFzWmNHTHU5ZTVUYkZJLThsa2JpOUlfZkVPUlZ5TUk2a0lsb01iRWhHNHVBSWdvVEtvcnYwNkxFSnNUUjB1RUlmeUdRRGZNSlNWSWs4Z2N2Tmc2RnU1cEUyampJZTBLTHF0eWpOaTdRcU5tQjNQcVloQmJMNHRrbEt6amhCbFE?oc=5)
 
