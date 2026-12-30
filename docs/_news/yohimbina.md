@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Yohimbina. 9 indicaciones predichas."
 permalink: /news/yohimbina/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Yohimbina
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Yohimbina con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
+
+---
 
 ### [Dos farmacéuticas revelan qué tomar con gripe o catarro tras las subidas de precio de Frenadol - Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGlD
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El Vacanudo](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
-
----
-
-### [Presentaron en Mar del Plata avances científicos para el tratamiento del Parkinson y la migraña - El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
-
-2026-12-19 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [El Marplatense](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlWEM5a1J4TVpkenhnOVpFWng4cW90bkhGaWxMbXAzSGc4aFF5dXNTdU1YYnAwQ01wbUkzOVB3LUR0dzBNMHlEZkhCTFYwWmVCSjNrQWEtcm9Da1Raem91bmxsNnVkbWd0b3BKSmgtS2FpamF2RTg2d1FjemU1SnhBaHlBN2dhTS1YaDY2ckl5czdmWk9URnQwWG4wakViREx0V3F5MnNnVTJialM2RmVRSExMRjVzMFBCWHQ1WnFhQkU?oc=5)
 
 ---
 

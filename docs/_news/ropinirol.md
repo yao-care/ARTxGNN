@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ropinirol. 10 indicaciones predichas."
 permalink: /news/ropinirol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Ropinirol
@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Ropinirol con las ú
 
 ## Noticias relacionadas (50)
 
+### [La esquizofrenia, una vida con obstáculos y el rugby como refugio: la inspiradora historia de un referente de Los Dinos - Tiempo de San Juan](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Tiempo de San Juan](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5)
+
+---
+
+### [La esquizofrenia normativa: consumo permitido, provisión criminalizada y la paradoja insostenible del derecho penal - Ámbito Jurídico](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Ámbito Jurídico](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5)
+
+---
+
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -51,6 +71,16 @@ Esta página combina las indicaciones predichas por IA para Ropinirol con las ú
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
 
 Fuente: [La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
+
+---
+
+### [Esta es la historia de la docente barranquillera que duró dos años desaparecida: la educadora, que fue diagnosticada con esquizofrenia, contó qué hizo durante este tiempo en Bogotá](https://news.google.com/rss/articles/CBMixAJBVV95cUxORjV2Y3hJekROUlhvcnRGY19jWEM0TVZGcFpydFlYSTRuYjNrV3p1MHBqaldBRlBJVVBnUDBiM2RVa0VrRllZWEJwN2xrMzI0ZXk0MDN5RkRna0U5WmdLdGR4VEI0RFItaUJoZFZXVDZWeVdnd0ZoWjlrOXZNQVNPeTlyZkxXSTR5TTc3VFhVUEI5bWc5eWdnRGF5YWQxb1UwOU5FZm9ha2hKZTBnYi0yczNqZ2I4Q2NBazQyZkIwLV81RTFzNDF4VzVwUEpsY3lMdDdXQS0yYVZfQTVkSWN6bkNxcHMxMkhRMGllWHlmamU5c2RCWVoxSXRDQTMxRHRaT3d0c29VQW5Kbm5wOXFfQW0teF9QU3BnekpVU2Q3RlhWeVhHWUExb1J2R2gySFhCbGNOb3lMdUlfN1FLWnhMX3VDSG3SAd8CQVVfeXFMUFdwNUVKQVRCNEZzSzJNYnRMOUhuQmxzcVBEYmhBQlMzS2RmQTFqNW9ROTBDenhadGJTNWp6VERTcjR2MW5KNjJfTzNZZG5GM2k3TEJlUlpGWUhRNVJVQnZxSWx3akNMQ19KWldmQ3g2Nm9rbFN0MXBkVWpEcHBNSERTRXE1R0h1akhHNjFQSVZheWQ1cjA1Mk9XbTFVcENKS2YzSUxDVnpTQ0g1aEw1S0xLTF9rdWVHUl82Y3lRci1uTU90WlBGaWFndmtFUDYyTnlXN0RGMUhFSHJSTGJ6NlJTMXZYc1pyYW5tc1RjeS1Yc0lXUHZRZkhXZ29GTGJIUFRDZ0VvQjVaWGpZSldkYW5TS1BET2drNVNmdUdZNk83M3FEN2d4LWVMZUtWYjZVYjlWNEszZkhqX204WFpPZFVQSHpJMXhvTGxZcXZJNWExTnlKTXYyelZWMXR6YlRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMixAJBVV95cUxORjV2Y3hJekROUlhvcnRGY19jWEM0TVZGcFpydFlYSTRuYjNrV3p1MHBqaldBRlBJVVBnUDBiM2RVa0VrRllZWEJwN2xrMzI0ZXk0MDN5RkRna0U5WmdLdGR4VEI0RFItaUJoZFZXVDZWeVdnd0ZoWjlrOXZNQVNPeTlyZkxXSTR5TTc3VFhVUEI5bWc5eWdnRGF5YWQxb1UwOU5FZm9ha2hKZTBnYi0yczNqZ2I4Q2NBazQyZkIwLV81RTFzNDF4VzVwUEpsY3lMdDdXQS0yYVZfQTVkSWN6bkNxcHMxMkhRMGllWHlmamU5c2RCWVoxSXRDQTMxRHRaT3d0c29VQW5Kbm5wOXFfQW0teF9QU3BnekpVU2Q3RlhWeVhHWUExb1J2R2gySFhCbGNOb3lMdUlfN1FLWnhMX3VDSG3SAd8CQVVfeXFMUFdwNUVKQVRCNEZzSzJNYnRMOUhuQmxzcVBEYmhBQlMzS2RmQTFqNW9ROTBDenhadGJTNWp6VERTcjR2MW5KNjJfTzNZZG5GM2k3TEJlUlpGWUhRNVJVQnZxSWx3akNMQ19KWldmQ3g2Nm9rbFN0MXBkVWpEcHBNSERTRXE1R0h1akhHNjFQSVZheWQ1cjA1Mk9XbTFVcENKS2YzSUxDVnpTQ0g1aEw1S0xLTF9rdWVHUl82Y3lRci1uTU90WlBGaWFndmtFUDYyTnlXN0RGMUhFSHJSTGJ6NlJTMXZYc1pyYW5tc1RjeS1Yc0lXUHZRZkhXZ29GTGJIUFRDZ0VvQjVaWGpZSldkYW5TS1BET2drNVNmdUdZNk83M3FEN2d4LWVMZUtWYjZVYjlWNEszZkhqX204WFpPZFVQSHpJMXhvTGxZcXZJNWExTnlKTXYyelZWMXR6YlRB?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fuente: [Universidad de Valparaíso](https://news.google.com/rss/articles/CBMi5g
 <span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
 
 Fuente: [tvsantiago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEtrSl9QRVRTTVQtMXBJZmk4cXQ4V0tzV2t4MDFfLVpyRk9uSWxic0pham1taTBEdFZzNVQ2RnBVYkJ6ZmRuNFRSWnFyWGNHLXVSRVo3Ry1ULU9RSmJTMWNiQWJLdldCS3V5MlN2czVHZm5fN0R4dk83V25xR18tNEk4YnhVaTJubU11aEN0anR3UFVRSjN0WGF2VFhtNWRRV3Q5aEM1dzRBczJmcGxabGtHN0hsRkUyNGdrWFQ3S2FJaDQ4QUdjZzY3b3FkZzlub0xaTVBCUjJuNU42YlVlM3puT1dXU2lhWFY4?oc=5)
-
----
-
-### [Impulsan una Tarjeta Azul en la Provincia para garantizar atención prioritaria a personas con autismo, TDAH y TOD - Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
-
-2026-12-16 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
-
----
-
-### [Un conductor con esquizofrenia logra en Palencia la incapacidad absoluta que le negaba la Seguridad Social - Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">esquizofrenia</span>
-
-<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
-
-Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmZOa012ZktLVFh5SUhPcEVSSlQ5Vk1VM1RHMk5lam1UOFJKaHMxV2NleUlRcm1ZUXVoZGV2cmtxN2VpellKa2lXOW9DNk4tTFloc2tSbkJFZHZFQUNRMDJZNUpURkVwMmUzMlVUSEJQdXBpRm16cThJbV9BWE9GbVVva1pVVXRWbXNCVFdheVZUSFhudzlnRFRRek9hRHVobDl6alpzdEQyZlJocThHTkhsWDJwZC1hM2cxMmZKMjdFbDZKTmIzMGxtcGlJbW5OamI1b2tIRGhjVFZWdFlmWmx6cnBxOWJlalRKU3I2T2dTWmQwdWhqblRraUFZUdIBkgJBVV95cUxPdFJDQmJaMjI3MFp1cEVldUpHWVVDdjlKMU9sc040NC1hZFhhSS1LN3c1Q0ZrajhrNWZMVlBRMkxmajNockFYdHh1Zk8xcjNvUlVoVDZlMnVRa09JWUxtc25zRWhlV3hqalE4MmtNdHZFb0puTDR6YktkaHFPN19aUHo1TmlSTENkRkFlZEJsa3UxSGV3S2pnS1k2MzhmRHJNN1dnZWJuenpHVmNBbE5qN2l3RW5WRHJzZ0RCY2kwTVJXSEQzQXcwTzg3N3BOZDZnX2I2bU1kTUplU25CZUo0b21UVTdTZFlRQU9WQnVNSjQtMEtQTjFtelA5QVpGUnFkOGxSM3E3N1pLRV9xTTM0eWxB?oc=5)
-
----
-
-### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L2)</span>
-
-Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orfenadrina. 7 indicaciones predichas."
 permalink: /news/orfenadrina/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Orfenadrina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orfenadrina?">
-<strong>Orfenadrina</strong> tiene actualmente <strong>23 noticias</strong> y 7 indicaciones predichas.
+<strong>Orfenadrina</strong> tiene actualmente <strong>26 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Esta página combina las indicaciones predichas por IA para Orfenadrina con las 
 <p><a href="{{ '/drugs/orfenadrina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (26)
+
+### [La esquizofrenia, una vida con obstáculos y el rugby como refugio: la inspiradora historia de un referente de Los Dinos - Tiempo de San Juan](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Tiempo de San Juan](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5)
+
+---
+
+### [La esquizofrenia normativa: consumo permitido, provisión criminalizada y la paradoja insostenible del derecho penal - Ámbito Jurídico](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5)
+
+2026-12-29 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Ámbito Jurídico](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5)
+
+---
+
+### [Esta es la historia de la docente barranquillera que duró dos años desaparecida: la educadora, que fue diagnosticada con esquizofrenia, contó qué hizo durante este tiempo en Bogotá](https://news.google.com/rss/articles/CBMixAJBVV95cUxORjV2Y3hJekROUlhvcnRGY19jWEM0TVZGcFpydFlYSTRuYjNrV3p1MHBqaldBRlBJVVBnUDBiM2RVa0VrRllZWEJwN2xrMzI0ZXk0MDN5RkRna0U5WmdLdGR4VEI0RFItaUJoZFZXVDZWeVdnd0ZoWjlrOXZNQVNPeTlyZkxXSTR5TTc3VFhVUEI5bWc5eWdnRGF5YWQxb1UwOU5FZm9ha2hKZTBnYi0yczNqZ2I4Q2NBazQyZkIwLV81RTFzNDF4VzVwUEpsY3lMdDdXQS0yYVZfQTVkSWN6bkNxcHMxMkhRMGllWHlmamU5c2RCWVoxSXRDQTMxRHRaT3d0c29VQW5Kbm5wOXFfQW0teF9QU3BnekpVU2Q3RlhWeVhHWUExb1J2R2gySFhCbGNOb3lMdUlfN1FLWnhMX3VDSG3SAd8CQVVfeXFMUFdwNUVKQVRCNEZzSzJNYnRMOUhuQmxzcVBEYmhBQlMzS2RmQTFqNW9ROTBDenhadGJTNWp6VERTcjR2MW5KNjJfTzNZZG5GM2k3TEJlUlpGWUhRNVJVQnZxSWx3akNMQ19KWldmQ3g2Nm9rbFN0MXBkVWpEcHBNSERTRXE1R0h1akhHNjFQSVZheWQ1cjA1Mk9XbTFVcENKS2YzSUxDVnpTQ0g1aEw1S0xLTF9rdWVHUl82Y3lRci1uTU90WlBGaWFndmtFUDYyTnlXN0RGMUhFSHJSTGJ6NlJTMXZYc1pyYW5tc1RjeS1Yc0lXUHZRZkhXZ29GTGJIUFRDZ0VvQjVaWGpZSldkYW5TS1BET2drNVNmdUdZNk83M3FEN2d4LWVMZUtWYjZVYjlWNEszZkhqX204WFpPZFVQSHpJMXhvTGxZcXZJNWExTnlKTXYyelZWMXR6YlRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMixAJBVV95cUxORjV2Y3hJekROUlhvcnRGY19jWEM0TVZGcFpydFlYSTRuYjNrV3p1MHBqaldBRlBJVVBnUDBiM2RVa0VrRllZWEJwN2xrMzI0ZXk0MDN5RkRna0U5WmdLdGR4VEI0RFItaUJoZFZXVDZWeVdnd0ZoWjlrOXZNQVNPeTlyZkxXSTR5TTc3VFhVUEI5bWc5eWdnRGF5YWQxb1UwOU5FZm9ha2hKZTBnYi0yczNqZ2I4Q2NBazQyZkIwLV81RTFzNDF4VzVwUEpsY3lMdDdXQS0yYVZfQTVkSWN6bkNxcHMxMkhRMGllWHlmamU5c2RCWVoxSXRDQTMxRHRaT3d0c29VQW5Kbm5wOXFfQW0teF9QU3BnekpVU2Q3RlhWeVhHWUExb1J2R2gySFhCbGNOb3lMdUlfN1FLWnhMX3VDSG3SAd8CQVVfeXFMUFdwNUVKQVRCNEZzSzJNYnRMOUhuQmxzcVBEYmhBQlMzS2RmQTFqNW9ROTBDenhadGJTNWp6VERTcjR2MW5KNjJfTzNZZG5GM2k3TEJlUlpGWUhRNVJVQnZxSWx3akNMQ19KWldmQ3g2Nm9rbFN0MXBkVWpEcHBNSERTRXE1R0h1akhHNjFQSVZheWQ1cjA1Mk9XbTFVcENKS2YzSUxDVnpTQ0g1aEw1S0xLTF9rdWVHUl82Y3lRci1uTU90WlBGaWFndmtFUDYyTnlXN0RGMUhFSHJSTGJ6NlJTMXZYc1pyYW5tc1RjeS1Yc0lXUHZRZkhXZ29GTGJIUFRDZ0VvQjVaWGpZSldkYW5TS1BET2drNVNmdUdZNk83M3FEN2d4LWVMZUtWYjZVYjlWNEszZkhqX204WFpPZFVQSHpJMXhvTGxZcXZJNWExTnlKTXYyelZWMXR6YlRB?oc=5)
+
+---
 
 ### [Parricidio en La Plata: un hombre fue asesinado de varias cuchilladas por su hijo, que padece esquizofrenia - La Nación](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmtWR0Jscm55eC1ONEdCQnNRSWtsRGZnb2VQa3luekFDeHYzYkpWdXpJWW9ZeFQ2bnBRaHUwTEJ6eDNFbDhhMWVPcGtGQmJjSWcwZ3JRcVRKak95WEdJYW43NjBHc185RzZqNjRxVmNJZ1Z4TUs4Qjlnb0M4Z2VJSkk2SnN2dE8wRV9PdnNyQk0tTUYzVzhpa0VJMFJUNU95a1VQWTNPZUxHZ1hhTTJaUzFWWTA5MEtaazg1ckNkdXFhT2kzLXphYU85RFhvWklCcmlENUloMThjZw?oc=5)
 

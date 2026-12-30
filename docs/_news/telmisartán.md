@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartán. 9 indicaciones predichas."
 permalink: /news/telmisartán/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Telmisartán
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartán?">
-<strong>Telmisartán</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartán</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Telmisartán con las
 <p><a href="{{ '/drugs/telmisartán/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
+
+### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Periskopi](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
+
+---
 
 ### [Un agente de policía móvil dona plaquetas para salvar a un paciente en estado crítico con hemorragia cerebral.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHZ4RzdqX1N2cXlmWVAxeUpZaFRYOFBiMEpiWWNBaHc5Y3lUaUhORTB0X1NEdzFnMGlVcUVMcGFhTUpja29pdGVWSjFLd1ktaThuOEpEMzRXN1pVYVYxRGZkQTF4bUhEVVQyOUIxTWVpV2thVktycHVURXc1SXNRdVlTUHU1ZkNDckhFTDZBY1dLcnR4bWlVOHdRNFZrTTJvUzNJeTdRcVoyM2NP?oc=5)
 

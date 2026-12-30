@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia suprarrenal (adrenocortical insufficiency). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia suprarrenal (adrenocortical insufficiency)?">
-<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia suprarrenal (adrenocortical insufficiency)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia suprarr
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Una joven desarrolló insuficiencia suprarrenal aguda tras abusar de productos de belleza con ingredientes desconocidos.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWd1VWszcjFIbGlMbEZNSGVjUUoyOEZVdy16NFZ3VlozTnlzNUpjNGYzMzhxak9YbW10dS10QXlKUloyZ3dObnRCNi1kalBBMHZBQWRCZmlmdDFtV0RYbFpMQmlEcllzWlRPQ1Myb1FTX3JUOXN4UjNGenllNlExa3lIeXBxUDUyVWVReUJ6RTdteG9ZdHUzMllpVnNENGZJakh6UzRMaw?oc=5)
+
+2026-12-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWd1VWszcjFIbGlMbEZNSGVjUUoyOEZVdy16NFZ3VlozTnlzNUpjNGYzMzhxak9YbW10dS10QXlKUloyZ3dObnRCNi1kalBBMHZBQWRCZmlmdDFtV0RYbFpMQmlEcllzWlRPQ1Myb1FTX3JUOXN4UjNGenllNlExa3lIeXBxUDUyVWVReUJ6RTdteG9ZdHUzMllpVnNENGZJakh6UzRMaw?oc=5)
+
+---
 
 ### [Insuficiencia suprarrenal debida al abuso de analgésicos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
 

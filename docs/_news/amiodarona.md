@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amiodarona. 9 indicaciones predichas."
 permalink: /news/amiodarona/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Amiodarona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amiodarona?">
-<strong>Amiodarona</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
+<strong>Amiodarona</strong> tiene actualmente <strong>42 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Esta página combina las indicaciones predichas por IA para Amiodarona con las �
 <p><a href="{{ '/drugs/amiodarona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (42)
+
+### [Scarlett Johansson tiene el maquillaje perfecto para Navidad: natural, elegante y sin una gota de exceso - Europa Press](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWtZck5SdEUtYm53VGthVE1icWlYTGdhZWp2VjhtbmlGRURQSzAxaWZ0M3ZRZ0dTZWFQd2NEWXhSeTdCYVY5OElLdm5FVTh2ZXdBZVpWUGczZklYZ1FRX2E5dy1Fdk9Rb2tDZkNfTTZLM1h5LWllRHI0djRCdHdtcXN5S2Z3VFhvVVYwRVRrbGZhNUNTUjZ3VGdzYVFiLVgyenl5clM5ckFFSmtGRTB2N3JMUTRfaWh4U2ZOXzAtT25DU2VhdU1sc3ltV1hNd3pkYzdUX1FHc0lCSW1LeEswZ2hkYjZfZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWtZck5SdEUtYm53VGthVE1icWlYTGdhZWp2VjhtbmlGRURQSzAxaWZ0M3ZRZ0dTZWFQd2NEWXhSeTdCYVY5OElLdm5FVTh2ZXdBZVpWUGczZklYZ1FRX2E5dy1Fdk9Rb2tDZkNfTTZLM1h5LWllRHI0djRCdHdtcXN5S2Z3VFhvVVYwRVRrbGZhNUNTUjZ3VGdzYVFiLVgyenl5clM5ckFFSmtGRTB2N3JMUTRfaWh4U2ZOXzAtT25DU2VhdU1sc3ltV1hNd3pkYzdUX1FHc0lCSW1LeEswZ2hkYjZfZw?oc=5)
+
+---
+
+### [‘Gota’, the show that has sold out at the Principal Theatre in Palma for this weekend - Forbes España](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVVZU1hkeDdQUUlBTXJyY3U0YnlubHk1eUZpLU1CSm9aWFdVS0VoMkxYTFFoSjdyUHdCcVpPVjZfSFBVU2d4VFBCRHBKVVdHNEJiOVU0X1c3am9aNHlEM2pyQTdNaTA3UFJFZkhyQ0hJcUszbHN5QjRaTU5jZEJjR080Qlhvd1FPUG8zeDdrVFNRV25NeUZqczdPZ2VvVU1odHNLbWh0S05XRlVOc2hzUV91dk5OQ3dTQXIyUFN3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Forbes España](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVVZU1hkeDdQUUlBTXJyY3U0YnlubHk1eUZpLU1CSm9aWFdVS0VoMkxYTFFoSjdyUHdCcVpPVjZfSFBVU2d4VFBCRHBKVVdHNEJiOVU0X1c3am9aNHlEM2pyQTdNaTA3UFJFZkhyQ0hJcUszbHN5QjRaTU5jZEJjR080Qlhvd1FPUG8zeDdrVFNRV25NeUZqczdPZ2VvVU1odHNLbWh0S05XRlVOc2hzUV91dk5OQ3dTQXIyUFN3?oc=5)
+
+---
+
+### [‘Gota’ logra el octavo ‘sold out’ de la temporada para el Principal de Palma - Ultima Hora](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbF9QbGxJQ3kwaWQyRzM5MUM3VXF3WkMyeTBkVUxKNGN3MFBmX0E3Y0hlQ2c1Yk9udlZQdzJEbUwxa0NfcHJnZkJxcUM0UkhJcTQxd1U1VjRFMlYwYzV5TDRLd09ScWFRTWtNT0Q2OEw4d1ZjbzJUdTFEN2VINFV0ZTRYT045QUxsd3A5V2g0aWxKV2Nya0dfZk1uOGt0UVdLclpTMjFybDBubmw5NUdNX2gzYlhESnRtdExDTzFkNkh2Z9IBwgFBVV95cUxPVGJacmN4QzdQcVZtMkEyR2EyVjdqRzZuZWJMUF85d1dKLV9MdjFUT19Xd3R5cFczOVM2Qk5BRThjcmFNZ3p2ZXpRUE9XT1dPb3JHUXpuRXVwb1JTemFwbHM3LTU3d2NYMXVZRF9DZFpTb2h1dlFMeDVnWFp3bVE5M0FYeDlvMUxSUnVERTBGMEpjd1dsSVBSS3BieDVWTWx5YWhYM3hpYkhjSVBBajBrZ25aY0hXZ1hYSktMcU9SckxCZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbF9QbGxJQ3kwaWQyRzM5MUM3VXF3WkMyeTBkVUxKNGN3MFBmX0E3Y0hlQ2c1Yk9udlZQdzJEbUwxa0NfcHJnZkJxcUM0UkhJcTQxd1U1VjRFMlYwYzV5TDRLd09ScWFRTWtNT0Q2OEw4d1ZjbzJUdTFEN2VINFV0ZTRYT045QUxsd3A5V2g0aWxKV2Nya0dfZk1uOGt0UVdLclpTMjFybDBubmw5NUdNX2gzYlhESnRtdExDTzFkNkh2Z9IBwgFBVV95cUxPVGJacmN4QzdQcVZtMkEyR2EyVjdqRzZuZWJMUF85d1dKLV9MdjFUT19Xd3R5cFczOVM2Qk5BRThjcmFNZ3p2ZXpRUE9XT1dPb3JHUXpuRXVwb1JTemFwbHM3LTU3d2NYMXVZRF9DZFpTb2h1dlFMeDVnWFp3bVE5M0FYeDlvMUxSUnVERTBGMEpjd1dsSVBSS3BieDVWTWx5YWhYM3hpYkhjSVBBajBrZ25aY0hXZ1hYSktMcU9SckxCZw?oc=5)
+
+---
+
+### [Los drones: la gota que colmó el vaso de Trump - La Prensa Panamá](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUNRS2V2dk9LM2IzdkFxNnNuMERVOXQtaFQ0Y1J2dU84UUdyTmc4WV9hanctbjZmaG9TN29XVnNoTndQNkhGSC1XZ2hNb3dzWHZtY05xLXE4ZXBFcHRYeWhwMHFrMU5aY3lFaU9teDVqS0NJbG50TnAzdnFWWG5qQl9mdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [La Prensa Panamá](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUNRS2V2dk9LM2IzdkFxNnNuMERVOXQtaFQ0Y1J2dU84UUdyTmc4WV9hanctbjZmaG9TN29XVnNoTndQNkhGSC1XZ2hNb3dzWHZtY05xLXE4ZXBFcHRYeWhwMHFrMU5aY3lFaU9teDVqS0NJbG50TnAzdnFWWG5qQl9mdw?oc=5)
+
+---
+
+### [Colombiano vinculado con una red de “gota a gota” asesinó a padre e hijo en Bolivia y luego se enfrentó a bala con la Policía: murieron el delincuente y un suboficial](https://news.google.com/rss/articles/CBMisgJBVV95cUxPQUZoRmpTX1hUS1BsV1pRZlEzMlU3NGNEQjlFMmRLU1l1YXM3QndYYjFoYnlIVlBTQV85M0stZ1BWZkIta0h0NlFFcHNJZFg0QmUxWllkbVp3YUVLMU1BbzM1T0VpOXFDSUt1RW8tYzFzUFRxX25aUDN6OGRtdVFYWmxDZEJNQUxBaTJyQWFwS0h6NWdsUmdpazc0UkJnN2t2ZFltalg1NDRtZUVtaFEzaHU0OF85TUJvREZtWXM3eXl2ZXRlNWdGWHhPNkUtaHE4aGNla2JlVGxUT1FtRG5RZUo2OTAzYnJDU1ZFcDRveHprWjhkc2U4clBqbUlLa3VFUWJMV0xscjNpV2d5Z3IwSFo4cVJHbDYwTmZtTlU3al9wRldjWmEtVWd5UjU3YlRQUnfSAcwCQVVfeXFMTVNoamdnNDFUMUQwUXJOZmtCRmg1R3gyYWFySXBud3VGTmJnbmZqTVl2UU5CSDNSN1dPcW9xVG10a2pCZG53RE1DWDlEdThRUklQU0ZLRWcyMTlZZ0hGZzc1Y01HbVFmYUI4Mk9DWGNHS2N4WjNqQmJxUTNJTm12U1lhcl9hZy0yUEhnV3BIajZHcm1oRnB2NVBlTjZKa3JkM1Z0Y3VGS1VLTWdPREhUc0F1REdvbkFkY2ExNlc0dnlRR255eWdYQ1hnRG1rQ0RjR1BpdDktWDhmdUJTZGIyM0ZkT2VvQ3EwTHVTbmI4Vm8yNHhBc1gtYzlnS3NPWF95RWJEWW05WGZLNVN0ZnNJTWgxRE5VREFGTF9lY0Vlci1zUkw1U2tzMk5PR0hqWTlsQy04Rm9rYVhMcnZZMDA2WlgwSWRzSXU1SzhSWmo?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMisgJBVV95cUxPQUZoRmpTX1hUS1BsV1pRZlEzMlU3NGNEQjlFMmRLU1l1YXM3QndYYjFoYnlIVlBTQV85M0stZ1BWZkIta0h0NlFFcHNJZFg0QmUxWllkbVp3YUVLMU1BbzM1T0VpOXFDSUt1RW8tYzFzUFRxX25aUDN6OGRtdVFYWmxDZEJNQUxBaTJyQWFwS0h6NWdsUmdpazc0UkJnN2t2ZFltalg1NDRtZUVtaFEzaHU0OF85TUJvREZtWXM3eXl2ZXRlNWdGWHhPNkUtaHE4aGNla2JlVGxUT1FtRG5RZUo2OTAzYnJDU1ZFcDRveHprWjhkc2U4clBqbUlLa3VFUWJMV0xscjNpV2d5Z3IwSFo4cVJHbDYwTmZtTlU3al9wRldjWmEtVWd5UjU3YlRQUnfSAcwCQVVfeXFMTVNoamdnNDFUMUQwUXJOZmtCRmg1R3gyYWFySXBud3VGTmJnbmZqTVl2UU5CSDNSN1dPcW9xVG10a2pCZG53RE1DWDlEdThRUklQU0ZLRWcyMTlZZ0hGZzc1Y01HbVFmYUI4Mk9DWGNHS2N4WjNqQmJxUTNJTm12U1lhcl9hZy0yUEhnV3BIajZHcm1oRnB2NVBlTjZKa3JkM1Z0Y3VGS1VLTWdPREhUc0F1REdvbkFkY2ExNlc0dnlRR255eWdYQ1hnRG1rQ0RjR1BpdDktWDhmdUJTZGIyM0ZkT2VvQ3EwTHVTbmI4Vm8yNHhBc1gtYzlnS3NPWF95RWJEWW05WGZLNVN0ZnNJTWgxRE5VREFGTF9lY0Vlci1zUkw1U2tzMk5PR0hqWTlsQy04Rm9rYVhMcnZZMDA2WlgwSWRzSXU1SzhSWmo?oc=5)
+
+---
+
+### [Santa Cruz: vinculan el asesinato de un padre y su hijo con una deuda de $us 21.000 por un préstamo “gota a gota” - Radio Fides](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOWZYNE1yQ3dQX3FxSmZyck8zVW5pcFVoWUlaUnVBY2doSjgwaVhXclQ2Q1Z2dW5oZ2t5SWpFa3VKUXh2YW54TmJycE5EOUpZT25nY0lWT2U3R1hfWE94eldfMXBlblp2MldURFlJNWdvRHdYeC01NFpfcDJkaHNBM0Nma2JRYmFMZXFvcG54V0dtRzh5OHdidlF1eEZTazVTcmgzMFBWVkYzNUh0aEFRWWs2OUFXR1hTbTF3OHJFQ1U2M29ERzEyUUdwOEhpTU1FMC1CbTI4YUFEOElYSHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Radio Fides](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOWZYNE1yQ3dQX3FxSmZyck8zVW5pcFVoWUlaUnVBY2doSjgwaVhXclQ2Q1Z2dW5oZ2t5SWpFa3VKUXh2YW54TmJycE5EOUpZT25nY0lWT2U3R1hfWE94eldfMXBlblp2MldURFlJNWdvRHdYeC01NFpfcDJkaHNBM0Nma2JRYmFMZXFvcG54V0dtRzh5OHdidlF1eEZTazVTcmgzMFBWVkYzNUh0aEFRWWs2OUFXR1hTbTF3OHJFQ1U2M29ERzEyUUdwOEhpTU1FMC1CbTI4YUFEOElYSHc?oc=5)
+
+---
+
+### [SSC Alerta por Préstamos Engañosos y Extorsiones Mediante el Esquema 'Gota a Gota' | Video | FORO Tv](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc09YeDdNVm96YUZ1ZGk5b01uaFBOZmNXNVJNRHpSdWZycUl0WkprTEhpVEtXM1NzMUV0UXVLUnpLOHZnVjE3bV9abmRqNkY0MHlDazBwSml6YVo1M2hUamYxeHNvRmU0dFlRdkNmQWpmQWs0dUtxa0hoZm9BS1gyalBBcFJmcVZ0UkY3Y3ZqV19SODVkdGZPOWZWXzNKdUFYc0ZLTGJDd1FVUUwtSFN6amcyVWVZNVR1S2NMVW9lMF90SzVyZXpBN1NBMmJwMVlHdmVaME16MGVrbTdFWE93?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gota</span>
+
+<span class="news-basis">Relación: “gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [N+](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc09YeDdNVm96YUZ1ZGk5b01uaFBOZmNXNVJNRHpSdWZycUl0WkprTEhpVEtXM1NzMUV0UXVLUnpLOHZnVjE3bV9abmRqNkY0MHlDazBwSml6YVo1M2hUamYxeHNvRmU0dFlRdkNmQWpmQWs0dUtxa0hoZm9BS1gyalBBcFJmcVZ0UkY3Y3ZqV19SODVkdGZPOWZWXzNKdUFYc0ZLTGJDd1FVUUwtSFN6amcyVWVZNVR1S2NMVW9lMF90SzVyZXpBN1NBMmJwMVlHdmVaME16MGVrbTdFWE93?oc=5)
+
+---
 
 ### [La última gota - EL PAÍS](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWkxodXlqWkRkd2xXSHFoVEpOdFlmdUJ6aEx6Q0RVN3pMdGNsM21wU2d6bEpSc0JEWUxLRUpqYXFqd3lJZDFkZ2YteTBWOWJwUnJoWFlIWERFM19uUUg3NTZDVXNRUQ?oc=5)
 

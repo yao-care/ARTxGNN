@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Difluprednato. 10 indicaciones predichas."
 permalink: /news/difluprednato/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Difluprednato
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Difluprednato?">
-<strong>Difluprednato</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Difluprednato</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Difluprednato con la
 <p><a href="{{ '/drugs/difluprednato/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Una joven desarrolló insuficiencia suprarrenal aguda tras abusar de productos de belleza con ingredientes desconocidos.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWd1VWszcjFIbGlMbEZNSGVjUUoyOEZVdy16NFZ3VlozTnlzNUpjNGYzMzhxak9YbW10dS10QXlKUloyZ3dObnRCNi1kalBBMHZBQWRCZmlmdDFtV0RYbFpMQmlEcllzWlRPQ1Myb1FTX3JUOXN4UjNGenllNlExa3lIeXBxUDUyVWVReUJ6RTdteG9ZdHUzMllpVnNENGZJakh6UzRMaw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWd1VWszcjFIbGlMbEZNSGVjUUoyOEZVdy16NFZ3VlozTnlzNUpjNGYzMzhxak9YbW10dS10QXlKUloyZ3dObnRCNi1kalBBMHZBQWRCZmlmdDFtV0RYbFpMQmlEcllzWlRPQ1Myb1FTX3JUOXN4UjNGenllNlExa3lIeXBxUDUyVWVReUJ6RTdteG9ZdHUzMllpVnNENGZJakh6UzRMaw?oc=5)
+
+---
 
 ### [Insuficiencia suprarrenal debida al abuso de analgésicos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
 

@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Carbamazepina con la
 
 ## Noticias relacionadas (50)
 
+### [Oncología sigue en cabeza como el área con más IPT elaborados por la AEMPS en 2026 - El Globalfarma](https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5)
+
+---
+
 ### [Cáncer de esófago: INEN realiza primera cirugía robótica con reconstrucción digestiva en Perú](https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWtFU2JteEVTYXVNODRWSHhod1hrTElHMG1qOElGVEtJb1Z1U1J0VS1xSHB2ZXItY0xDTXFqMkRuZ1dhMTVQcWFra01oanVlYm80dVA4MU1LMEQ4d21zRDRybUV5QWRzbUtBYVZSamRDOTNNMmdFcEFNeGNReHlmc1F5Qy0yay1QLVE3Y3IwSGs3WW5sZ2FLSEpaaW9jMmRRZkhxd2s2clU2SFRlMmhORDNBTlAxU05FeFRuMjk3VVR6dGswMmZyUXdLY2xQQdIB6AFBVV95cUxNZmdoNkhFN1ZWTHZZcEtyUmVRalU1SlZIVlpkdGpZN2s0NmE4XzlzNGtVeWdBNWZ4SEZ4b2dvXzVPc0w2eGlVc3JWM01vUV9FNHFUZ1BzeXpTTF9wQTlfT25TMndOQlpnUkQ2bmt5amVYUEt4V2dwX3VFdlBFNmZWYXM0Q1ZaamVwbkRtOWhDNEJ5QnNOU0dWVlVoTFV3ZXdXbVl3Q0tIdDRwWGRqRC1JS0Q2MnR5WjVON244ZkxHNDlDeUx1bmhFVUNEMDhrT3ZHdWFJZnR3Q0lJbGZWUEUwRGZkUnFoQ2xu?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cáncer</span>
@@ -524,16 +534,6 @@ Fuente: [Radio Fórmula](https://news.google.com/rss/articles/CBMihwJBVV95cUxNYm
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
-
----
-
-### [El QKUK anuncia que impidió la administración de un medicamento sospechoso en Oncología](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFQ2aWYtRDVKSF9vSk1UZzQ2b183RTBMdkNvdF92eWhxamZ4Tlg4aGd4UXA4WkZaamlmRThqbHV2VU1QeWV5aWRPSGhka2drXzhpeGdvcXRYNFlGYU82aGVuODNxVU9qV2NPWVJTdHh5WVRpOUViUXlFVFdHWkhsTHg2TExIZ21HbG5PR2ZOT3g3MVVjNmhQSXRkWDZMM3BHRDZjM0VxSUloQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [www.dukagjini.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFQ2aWYtRDVKSF9vSk1UZzQ2b183RTBMdkNvdF92eWhxamZ4Tlg4aGd4UXA4WkZaamlmRThqbHV2VU1QeWV5aWRPSGhka2drXzhpeGdvcXRYNFlGYU82aGVuODNxVU9qV2NPWVJTdHh5WVRpOUViUXlFVFdHWkhsTHg2TExIZ21HbG5PR2ZOT3g3MVVjNmhQSXRkWDZMM3BHRDZjM0VxSUloQQ?oc=5)
 
 ---
 

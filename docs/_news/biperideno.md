@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Biperideno
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Vecinos grabaron el operativo policial contra el acusado del doble crimen del Plan Tres Mil (VIDEO) - Red Uno](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHc1bjJFWmV5dDFxdWE2S1NpaGNPTGhFVTBuR2JuaTJycUw5OVZtQXhKSkMxVTZfN2xTNFZrYjJxTDZWei1ScFNoNnE0LUVTOXN1Z012ZWhmZERXSl9tSXVyblZseEZxeW1neUVxLWVObGRLeHp0cTVDc09GNi0zVkN5ZmUtaTQxRTVaMXdXMTNxaW1taXhtYU9ZMTBoYVU0U1k4Y0NTUVVrSEp3M3F5SzZCT1g0SjZMVE5jazk5TEdYTGZZNXZpbk1sYm9LY0Q1dmtCd0lvUEY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Red Uno](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHc1bjJFWmV5dDFxdWE2S1NpaGNPTGhFVTBuR2JuaTJycUw5OVZtQXhKSkMxVTZfN2xTNFZrYjJxTDZWei1ScFNoNnE0LUVTOXN1Z012ZWhmZERXSl9tSXVyblZseEZxeW1neUVxLWVObGRLeHp0cTVDc09GNi0zVkN5ZmUtaTQxRTVaMXdXMTNxaW1taXhtYU9ZMTBoYVU0U1k4Y0NTUVVrSEp3M3F5SzZCT1g0SjZMVE5jazk5TEdYTGZZNXZpbk1sYm9LY0Q1dmtCd0lvUEY?oc=5)
+
+---
 
 ### [Casi 486.000 personas recibieron respuesta por medicamentos pendientes: así avanza el Plan de Choque en Salud](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOWFoX2pTejRXVTdVM3BOTFZlS2xUSjNkQXBtV2JYZk9zQkZwcGswN0ZRZmJTNUItZ1c2Mi1fQ2RPbWxvOW5DcG5Ga1VWaWNrYW5YRXhPX0c1R0VIdll1QnlmLWh4NGZhZm1CSk83MnVpbDQzX2V6OTBJc05xUy1FTm9iaFJxTkxQYzRJTlFLcWFTcG9hMS1tQi1GeGtkZnNpdmhTUjBScnE0T2ZOR3lDV0dzYUVRV2xRVkVNUEZrNnI2N1kyLXNObnp1RENIQmZxdDBEQ0F3WC1wV3VtRGRTVkdtTDYwUktJbDYxRXZRaEvSAfYBQVVfeXFMUDFZV0p3T3REMlJ3MWlFYmVqdTdYdzFTd3p1YkU0cUpqUnhRbUoyblZNNVUwS0R4cTRvNklDMlBsejlzc3p0eFVUTFVaSzBSbE43cThGbzZWUTY3eWtXRnR3U2tpMVJnM3VrQTh4anRpNTB2V0FVOHk0UG41YlBwNDRmd0F5Vzh3RGpDM3Bzek9uU184MTJOLVptc2MzTXk0djQwNjVKN19rWGM1SlhBc0hkeUx6aUhTMUI4VkJMZWtyX3NJWDFuYXV2VUp5enFmTXN5aXlGUlNvTHI1czE4QUJmcVlsMDJqX0Z3U2p3VThELTF6Z0hB?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Rafaela Noticias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQ
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Olé](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjJ4MVViTEhHU2FFQUNTM3R5R2JQYVJDVzdIeEtzdER6QWNoT1pMMjZ2VEZWamJMdC1qRDZMdWlWWU5yT1NVU0dIM0l4RF9YYk1TeC03cFFlUVliYTF2eDV6ZjRyX2JfS1llSEgtZmRsNzBOdTJlZmpHOWVrWW5DQWg1bFE2X3dTYTUwNmh2UDlKMEM5bDIza0p1dmo1ektWWEI3bkFiX3JOZnRr0gGyAUFVX3lxTFBOc1FUMW5TMGpJdUZMMzgyN1Z3aU1rVEM0WndlSEVsYm5rUzFEcGtnZklBT2lQX0FkbXZaenA0ZHBGNmZHa3YyeUJWQjc3VGdvbTZ5VDVkeHRWUVBuMWJSQ0hUMnNuYXF6cXl5ZG9NU1ZJTzU2MGd2NEtMTWQ3WUdNeWVEdGxvQUxRb0JoZTU3enRJWnM3bVFnamNHY2pSb0I4d0tZWndxOVNsSDVmdzFzVEE?oc=5)
-
----
-
-### [Damián Torres presentó su plan de gobierno para Viedma y dijo que quiere ser intendente en 2027](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGI1T0I4ZmQ5TktmMEtuamFoUzlraGNZMkRVU3JDZk1pNFI2Q2ZMd3JPaU15WWY0MkQ3cmphRVJMZ1lVV2FTZ3F6c3R4emJlbExRYks5SDBuMFMyME1QQk83SWwyZmVFQ1dwTDY5RnEtVk5zVEtrWXAyZGtZdlYwVmQ1VXJpTFlnV0NyRjNKNW5ReWQ2OV83SndmV2Y3WXNHQ2hleWtkcHJHaVJST21XcFJJc1Zod1NKdVdBc243ZmQ1Q0RzNDZRMHRBanRzbVZN?oc=5)
-
-2026-12-20 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Bache3000](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGI1T0I4ZmQ5TktmMEtuamFoUzlraGNZMkRVU3JDZk1pNFI2Q2ZMd3JPaU15WWY0MkQ3cmphRVJMZ1lVV2FTZ3F6c3R4emJlbExRYks5SDBuMFMyME1QQk83SWwyZmVFQ1dwTDY5RnEtVk5zVEtrWXAyZGtZdlYwVmQ1VXJpTFlnV0NyRjNKNW5ReWQ2OV83SndmV2Y3WXNHQ2hleWtkcHJHaVJST21XcFJJc1Zod1NKdVdBc243ZmQ1Q0RzNDZRMHRBanRzbVZN?oc=5)
 
 ---
 

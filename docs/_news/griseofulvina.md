@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Griseofulvina. 5 indicaciones predichas."
 permalink: /news/griseofulvina/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Griseofulvina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Griseofulvina?">
-<strong>Griseofulvina</strong> tiene actualmente <strong>16 noticias</strong> y 5 indicaciones predichas.
+<strong>Griseofulvina</strong> tiene actualmente <strong>17 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Griseofulvina con la
 <p><a href="{{ '/drugs/griseofulvina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [La gusanera - Línea Directa Portal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HRXlMWUFnVEZTTjhhLUY0ajFJX3hPYzZ3TFZkVV9URVlrbkVjcnp3R1V5SHNvd2hOdkx5SVFVRkxDNDZEMkR0VXo1Nm9qUzJvMHI3THBFcURPSmtJZGpR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gusanera</span>
+
+<span class="news-basis">Relación: “gusanera” → indicación predicha «wound myiasis» (L5)</span>
+
+Fuente: [Línea Directa Portal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HRXlMWUFnVEZTTjhhLUY0ajFJX3hPYzZ3TFZkVV9URVlrbkVjcnp3R1V5SHNvd2hOdkx5SVFVRkxDNDZEMkR0VXo1Nm9qUzJvMHI3THBFcURPSmtJZGpR?oc=5)
+
+---
 
 ### [Rescataron a un perro que presentaba "desnutrición extrema y miasis en ambas orejas" - Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
 
