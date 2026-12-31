@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 22 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 21 noticias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre hemorragia cerebral (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>22 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>21 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «hemorragia cerebral»
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (21)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -199,14 +199,6 @@ Fuente: [Vitónica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU9
 2026-12-02
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5)
-
----
-
-### [Caso Sandoval: la autopsia determinó que el policía murió por una hemorragia cerebral](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRJaFlpUFlnd1c2V09QeFVBMUpfSkpjRVc4OG1YeDdYUEFjZ29mUzlWaG1DQ21hdGxua1RpR3BINE5TbjNSTXh5NmdOX1ZGMHBYM1F3dmFCOXRqcWZqRnMtaUYwN3VMajBobXhKUHBUQzg5WEhGYmJRN2FFTjVta0RPOWJhdzB1NXAyX01FQ2ZSaERrQ1dPeDlOZmctUUdNMzlha3NDOXNtZl8z?oc=5)
-
-2026-12-01
-
-Fuente: [Infoqom](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRJaFlpUFlnd1c2V09QeFVBMUpfSkpjRVc4OG1YeDdYUEFjZ29mUzlWaG1DQ21hdGxua1RpR3BINE5TbjNSTXh5NmdOX1ZGMHBYM1F3dmFCOXRqcWZqRnMtaUYwN3VMajBobXhKUHBUQzg5WEhGYmJRN2FFTjVta0RPOWJhdzB1NXAyX01FQ2ZSaERrQ1dPeDlOZmctUUdNMzlha3NDOXNtZl8z?oc=5)
 
 ---
 

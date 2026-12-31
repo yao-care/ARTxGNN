@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (30)
 
 ### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
 
@@ -341,16 +341,6 @@ Fuente: [La Prensa Federal](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Campana Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkVmN2NoRjc3aXFLVG5BU0hLYmxOb3BsVDRuRFpxWjEtZmhrN0dKQkR5bWw3eS1oZThfaGo1NU5ZeU4xMW5zRW5abERHRDc4M2o0VWVweVp4NGtsOUdkM1U2NDJOZkRWcVlYQnMxcFhIUmJ6VzJVS1RkQ3hLR2YxM0dNaGhodWdHNVF4cnI1SXAtNVczWnVWaU9EV2w1bjBZaVMzVGd5NVJqMTk2ZXc?oc=5)
-
----
-
-### [Día Mundial de la Lucha contra el SIDA: aún hay personas sin acceso a métodos clave para la prevención del VIH - Médicos Sin Fronteras Argentina](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMDJRMG9zUDRUS0RGNW9ybFFEU3d1cS1leHNWV3F5Vk51ZHRib0xPRy0wYnBlcVVtZ2ZfOVV0MjRoalpnaHlKTzlmdHdhaEFNZUZHQU4teU1qdHhjMDIwSWhteEpOTEM1MFVPVFFzVnJTcnFfclVDVndmZy1lYVJRQWxrQkpJMmotWERWLVdfVlpqT3p6Ynp6Zk9ZdXdPQml5UzVHQTJLR3MzLVFnV01IY0prMVBfQ2pMM2RVUHkzTDh3dUxHZ2VuRnRpWXc4YkxVZFE2R29tWkxYQTdF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [Médicos Sin Fronteras Argentina](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMDJRMG9zUDRUS0RGNW9ybFFEU3d1cS1leHNWV3F5Vk51ZHRib0xPRy0wYnBlcVVtZ2ZfOVV0MjRoalpnaHlKTzlmdHdhaEFNZUZHQU4teU1qdHhjMDIwSWhteEpOTEM1MFVPVFFzVnJTcnFfclVDVndmZy1lYVJRQWxrQkpJMmotWERWLVdfVlpqT3p6Ynp6Zk9ZdXdPQml5UzVHQTJLR3MzLVFnV01IY0prMVBfQ2pMM2RVUHkzTDh3dUxHZ2VuRnRpWXc4YkxVZFE2R29tWkxYQTdF?oc=5)
 
 ---
 

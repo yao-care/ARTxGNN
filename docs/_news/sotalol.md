@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sotalol. 6 indicaciones predichas."
 permalink: /news/sotalol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Sotalol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sotalol?">
-<strong>Sotalol</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
+<strong>Sotalol</strong> tiene actualmente <strong>8 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Sotalol con las últ
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (8)
 
 ### [Dave Keuning, guitarrista de The Killers, será operado del corazón tras el infarto cerebral que sufrió en noviembre - El Club Del Rock](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRTVXUU91OWFLb1NJVldzMHdtTGszcHc0eU5vcUpxS0xLWTA1V2l3YkIxOExMMXc1S0dxWVlWV21URmhFeTM5OUp2RVFEeEEyRXpDcGRoMldJRi1KVG5hYk51WXBJVnJNU01CaGlOLTIxdkZSeVlYVk9XWEctb2tadjEtWFhXbmJlN3Y3LXlZZHlRLVRzU0JYVVZBS3NUREl2VWh5UzdrSjJiMlBFVWQ4UDRGWDRaQlB2TGk5aXl6ZmJzOXNEQ1BnWXJ2MU9USEY3ZlhWLTVaUlZzeERKTWM2RV9LMA?oc=5)
 
@@ -117,26 +117,6 @@ Fuente: [COPE](https://news.google.com/rss/articles/CBMiswJBVV95cUxNc09pcTdJb1c0
 <span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
 
 Fuente: [El Vocero de Puerto Rico](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5)
-
----
-
-### [IMSS llama a identificar señales de alerta del infarto cerebral](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">infarto cerebral</span>
-
-<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
-
-Fuente: [https://www.elexpres.com/](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9ncGZiRGFRcnVSZWctSHlYY256clFpVFk2bzBuanhJSlBCLXAydFFJWDdxNWpzNHFYbWt4bFFtYnctU0hCN0c1c1FUQy1GNzJ1VlJieHo4d3JJN1E?oc=5)
-
----
-
-### [Tlaxcala logra certificación internacional por salvar vidas ante un infarto cerebral - 385 Grados](https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">infarto cerebral</span>
-
-<span class="news-basis">Relación: “infarto cerebral” → indicación predicha «stroke disorder» (L5)</span>
-
-Fuente: [385 Grados](https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OGpHQ3U4Zm4wY2VLQW9tNG5UU3FNbTczallfTm5rN0ItaDZNeXYtOWlZRE9JZ2h3cWVCUmhQQUxEaFRsem9MLXVvUHcwSGt0ZnNCWA?oc=5)
 
 ---
 

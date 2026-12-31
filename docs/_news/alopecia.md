@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 46 noticias, 10 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 45 noticias, 10 medicamentos relacionados."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>46 noticias</strong> y 10 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>45 noticias</strong> y 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (45)
 
 ### [Esta empresa, valorada en 5.000 millones de dólares, quiere que su pastilla contra la calvicie sea el 'GLP-1 del cabello' - Forbes Chile](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdlFqOURlN2k5ZWdqZEpaamhGWGdYdjlwcmNFVVI3b0lveU1CZEZPRFhRNWQ2Q3pqRVEyZWl1SUpxbjVPNENoeDRmX1h1dHl5VnBpTEJ3RVdUOThqTy12aC1WeHFXS1BndjN0bnNCSm9HSE5rdXpFTl9IM0c1UEhFX3RZYzY4LWxDamQ0WDc1aHNQR0FNcjlTRUtjY2ZOODhPTlF6N0hrcmQ1RmpzTm5rbkJkb0xBZWhWTVlvVUVuQ3BzZ2VNd2ZqYkh5dDFuZnRYV2Z3dGpLQWwwNmNIUGJwcDUzbkxrNDVBQnptSA?oc=5)
 
@@ -398,14 +398,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJTcDZx
 2026-12-02
 
 Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
----
-
-### [Peine eléctrico contra la calvicie: el innovador desarrollo científico que puede recuperar casi el 98% del pelo](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1JtY2lIcEFISTlobzZxRG5aZURHdUFPREFpSm9yU0JhMS1tSnJFanR0Q2RsbFMzR2c4MjVQVnhHWmJsQnNJMjkxZG4xdVc4OUhNdDE0Q3E2QmpENHFtNF8zcThmakdmdVQ4dXlMMFBzRkpST2w3dDByVEgzMTRyaVU4a2pubjIxekpUa01VSE9vMU1CVHJxMkxnMEt1MXZOa3l3M0tXSDhXajI3V2dmd0NEWDRVUTc2SFBXV25adHpCaV9GWGtINFQ3SDdacUZnS0ZZdGNOM2xqc1drV3N0Z1ZXQS1mNDdlRC1Td2NsTTdVdjjSAfgBQVVfeXFMTngtWkV5cGJ4YmlJUjlveG9rcTF1bnd6cEpVWXJJVklNSTVua2p5RDI4RHZXM1R6SHd1RF8yQy1SbHVOVnhKZGFYLUZsbEtDVk9oYzNFUC13WU1saUVZcmlaaVRLVVQwajM0UW4tNHl1cEUyYm53Y29wSGM0Z1FFd3drZHNuclcxNlA3MUVHMGNsXzFXMGpEZjJORTNIZ0dfdUhUSnlwQUR6dERQNTdEa1cwYmVMNWtYM2ptUm9SbjBxczhmYVBVWTNaVjg0cTlOdkM4ZEs3d3loaDRtMExpX3U2azlZbjREN2VzS1ZVUWQ2LTV6VTlHblk?oc=5)
-
-2026-12-01
-
-Fuente: [Ambito](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1JtY2lIcEFISTlobzZxRG5aZURHdUFPREFpSm9yU0JhMS1tSnJFanR0Q2RsbFMzR2c4MjVQVnhHWmJsQnNJMjkxZG4xdVc4OUhNdDE0Q3E2QmpENHFtNF8zcThmakdmdVQ4dXlMMFBzRkpST2w3dDByVEgzMTRyaVU4a2pubjIxekpUa01VSE9vMU1CVHJxMkxnMEt1MXZOa3l3M0tXSDhXajI3V2dmd0NEWDRVUTc2SFBXV25adHpCaV9GWGtINFQ3SDdacUZnS0ZZdGNOM2xqc1drV3N0Z1ZXQS1mNDdlRC1Td2NsTTdVdjjSAfgBQVVfeXFMTngtWkV5cGJ4YmlJUjlveG9rcTF1bnd6cEpVWXJJVklNSTVua2p5RDI4RHZXM1R6SHd1RF8yQy1SbHVOVnhKZGFYLUZsbEtDVk9oYzNFUC13WU1saUVZcmlaaVRLVVQwajM0UW4tNHl1cEUyYm53Y29wSGM0Z1FFd3drZHNuclcxNlA3MUVHMGNsXzFXMGpEZjJORTNIZ0dfdUhUSnlwQUR6dERQNTdEa1cwYmVMNWtYM2ptUm9SbjBxczhmYVBVWTNaVjg0cTlOdkM4ZEs3d3loaDRtMExpX3U2azlZbjREN2VzS1ZVUWQ2LTV6VTlHblk?oc=5)
 
 ---
 
