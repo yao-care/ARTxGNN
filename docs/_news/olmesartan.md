@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Olmesartan con las �
 
 ## Noticias relacionadas (50)
 
+### [Esta empresa, valorada en 5.000 millones de dólares, quiere que su pastilla contra la calvicie sea el 'GLP-1 del cabello' - Forbes Chile](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdlFqOURlN2k5ZWdqZEpaamhGWGdYdjlwcmNFVVI3b0lveU1CZEZPRFhRNWQ2Q3pqRVEyZWl1SUpxbjVPNENoeDRmX1h1dHl5VnBpTEJ3RVdUOThqTy12aC1WeHFXS1BndjN0bnNCSm9HSE5rdXpFTl9IM0c1UEhFX3RZYzY4LWxDamQ0WDc1aHNQR0FNcjlTRUtjY2ZOODhPTlF6N0hrcmQ1RmpzTm5rbkJkb0xBZWhWTVlvVUVuQ3BzZ2VNd2ZqYkh5dDFuZnRYV2Z3dGpLQWwwNmNIUGJwcDUzbkxrNDVBQnptSA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Chile](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdlFqOURlN2k5ZWdqZEpaamhGWGdYdjlwcmNFVVI3b0lveU1CZEZPRFhRNWQ2Q3pqRVEyZWl1SUpxbjVPNENoeDRmX1h1dHl5VnBpTEJ3RVdUOThqTy12aC1WeHFXS1BndjN0bnNCSm9HSE5rdXpFTl9IM0c1UEhFX3RZYzY4LWxDamQ0WDc1aHNQR0FNcjlTRUtjY2ZOODhPTlF6N0hrcmQ1RmpzTm5rbkJkb0xBZWhWTVlvVUVuQ3BzZ2VNd2ZqYkh5dDFuZnRYV2Z3dGpLQWwwNmNIUGJwcDUzbkxrNDVBQnptSA?oc=5)
+
+---
+
+### [¿Una pastilla para recuperar el cabello? Así avanza el nuevo tratamiento contra la calvicie](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT0lQRGx0ZFVFXzdQRnNBcGJwUXVRQUpLb2V5a29jbUxkd0FVNVpSV0VHWWcyYl9wY2RjcHdtbHJab211aGdZektkVFpzenRCWWxTZXd2TFBzczJIT3hYbFpCR2N1VTQzMXhHajFHNWNMRlZ6azM2OGZkU1lLc3FlclJtUmhsTHRXZGU2WEE2WXhraGpRSzVNaU1ZdTBNTTByZ2JYUUQ1TzhzYknSAbABQVVfeXFMTzdIYTdvUTNLTWd4dUNTWUhTUDNsbWIwaHYxeTFubDNFczEzeVFSczhxT2ZXZHFNcXV6RWZmeGlPZHRTYUpFdl95dDhBQmlCWXAxZFppYmFuREdnTk9CbUtveW51Q2dFYU9PaHZyc2RXU0tjbkd3VmZxSUxEbUx5OS1LYXVNRUlqWlRLLVk0ZGZQZWtHQmlESHEzbnVuQnUxdnd3dzNpVWFfMDVSbTVObW4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT0lQRGx0ZFVFXzdQRnNBcGJwUXVRQUpLb2V5a29jbUxkd0FVNVpSV0VHWWcyYl9wY2RjcHdtbHJab211aGdZektkVFpzenRCWWxTZXd2TFBzczJIT3hYbFpCR2N1VTQzMXhHajFHNWNMRlZ6azM2OGZkU1lLc3FlclJtUmhsTHRXZGU2WEE2WXhraGpRSzVNaU1ZdTBNTTByZ2JYUUQ1TzhzYknSAbABQVVfeXFMTzdIYTdvUTNLTWd4dUNTWUhTUDNsbWIwaHYxeTFubDNFczEzeVFSczhxT2ZXZHFNcXV6RWZmeGlPZHRTYUpFdl95dDhBQmlCWXAxZFppYmFuREdnTk9CbUtveW51Q2dFYU9PaHZyc2RXU0tjbkd3VmZxSUxEbUx5OS1LYXVNRUlqWlRLLVk0ZGZQZWtHQmlESHEzbnVuQnUxdnd3dzNpVWFfMDVSbTVObW4?oc=5)
+
+---
+
 ### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
 
 2026-12-30 <span class="news-indication-tag">migraña</span>
@@ -521,26 +541,6 @@ Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
-
----
-
-### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
-
----
-
-### [Cómo evitar las crisis de migraña durante las fiestas navideñas - La Razón](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUNJa1BXSVpmXzJmWlF4NWlPbG5nbERiblB0clJKSzNNZTFwRjNrSnplSDBUbEIwVlJQSGVpMG1NRWM3Q2R5T2p0YkdtbzI1d3dieFJmNmFCYzQ3UDd5Y1FVVjJEelNNUUREXzVaR2U2RGhhZFp3QnBOaEx4eHFWY1h6MERUMWwycDA2bWg3NDFXeEZwWEZTWUJXT0lDQmplSkVDS3dxRzZKcTlvaNIBxAFBVV95cUxPV25EMDJDVy1mbFhIa29tS01aTWN5cm4xZG1xamxaaU9lUWlQakYySUYyd0VkS0h1QXQtbVl3TW5MYWxBbVI2T1RiYXhhaXFkRWpRNVVaSDg1a1c5c1hiYVpQUUM2ZTdIMk9kc1EwQ0JKNWFlRzNmbTU1dXo0VDJ4YlVpTVpUMXJfLUNVTkRyZF9PMUtWckwxYW55cmp1MFBOZkxscDJHcjZObjl0cXJfdnRwbU81WlpicVYyNmppSE9fSDZk?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUNJa1BXSVpmXzJmWlF4NWlPbG5nbERiblB0clJKSzNNZTFwRjNrSnplSDBUbEIwVlJQSGVpMG1NRWM3Q2R5T2p0YkdtbzI1d3dieFJmNmFCYzQ3UDd5Y1FVVjJEelNNUUREXzVaR2U2RGhhZFp3QnBOaEx4eHFWY1h6MERUMWwycDA2bWg3NDFXeEZwWEZTWUJXT0lDQmplSkVDS3dxRzZKcTlvaNIBxAFBVV95cUxPV25EMDJDVy1mbFhIa29tS01aTWN5cm4xZG1xamxaaU9lUWlQakYySUYyd0VkS0h1QXQtbVl3TW5MYWxBbVI2T1RiYXhhaXFkRWpRNVVaSDg1a1c5c1hiYVpQUUM2ZTdIMk9kc1EwQ0JKNWFlRzNmbTU1dXo0VDJ4YlVpTVpUMXJfLUNVTkRyZF9PMUtWckwxYW55cmp1MFBOZkxscDJHcjZObjl0cXJfdnRwbU81WlpicVYyNmppSE9fSDZk?oc=5)
 
 ---
 

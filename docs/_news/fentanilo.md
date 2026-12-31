@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fentanilo?">
-<strong>Fentanilo</strong> tiene actualmente <strong>5 noticias</strong> y 2 indicaciones predichas.
+<strong>Fentanilo</strong> tiene actualmente <strong>12 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,77 @@ Esta página combina las indicaciones predichas por IA para Fentanilo con las ú
 <p><a href="{{ '/drugs/fentanilo/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (12)
+
+### [La ANMAT retiró tres lotes de fentanilo y ranitidina por contaminación bacteriana - Telefe Córdoba](https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2NPSzJJbVJyemxtRlRLZEc4RFFkLXV3b3FiTjVqXzBxd1NzWm1Vck9QMHh5U2lWSGF2X2duaHlKRDdzYUdaX1h3d1ZUcVR6Qnk2VEZRdkI1RkR4bUVtUFNDVW9TcHFMWHBTZEJZRXR1RzFHUGVjdGIwU3ozZno5Y0JvRDZHWGwyV1dFNGhqYjNid1ZpWnptVFpGR1hMWlExRW1SWEVnS2ZveG9ZVGVnQ19NYzR2V2JrdnFYYVh4dlV5cmpuT3FmbEVhSlk?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [Telefe Córdoba](https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2NPSzJJbVJyemxtRlRLZEc4RFFkLXV3b3FiTjVqXzBxd1NzWm1Vck9QMHh5U2lWSGF2X2duaHlKRDdzYUdaX1h3d1ZUcVR6Qnk2VEZRdkI1RkR4bUVtUFNDVW9TcHFMWHBTZEJZRXR1RzFHUGVjdGIwU3ozZno5Y0JvRDZHWGwyV1dFNGhqYjNid1ZpWnptVFpGR1hMWlExRW1SWEVnS2ZveG9ZVGVnQ19NYzR2V2JrdnFYYVh4dlV5cmpuT3FmbEVhSlk?oc=5)
+
+---
+
+### [ANMAT confirmó contaminación bacteriana en un lote de fentanilo y retiró tres partidas](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjdvWWhJQ3JXdlNxTFZYNUY2QndiSmVmbl9CVThGb2JDQjZQUkNoSGRsQXptNEMyeGEycWxHbUYzQmJHVHNfcE1MTzdJRUdKTGNQdGNJVHhGbEsxb0hEQkdYOWs4clhzczJacnU2VzB2d0ItdlcwN2U4MU1ITk1QbHo5WWZycWRKN2gtSC1mUGxtWXlEbUJ6a1NjS21XcWc4SXR1TmdFVEVlUGhtbGJYb1pfV0ljdG1v?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [somosciclico.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjdvWWhJQ3JXdlNxTFZYNUY2QndiSmVmbl9CVThGb2JDQjZQUkNoSGRsQXptNEMyeGEycWxHbUYzQmJHVHNfcE1MTzdJRUdKTGNQdGNJVHhGbEsxb0hEQkdYOWs4clhzczJacnU2VzB2d0ItdlcwN2U4MU1ITk1QbHo5WWZycWRKN2gtSC1mUGxtWXlEbUJ6a1NjS21XcWc4SXR1TmdFVEVlUGhtbGJYb1pfV0ljdG1v?oc=5) · [MinutoYA](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlBWVnNIMURFN0RHVEkyTGpHbU1iVmdjWk9SM2pPSUxnWC00a1Bncm0xQTBlYngzTkNGZmt2NkRaQ3dRRkRlb3dLdE1sZGxJSGtGWHdqd3pYOUx5QUV2cGxvbG4xYmp6TnlHQ01hZG1GXzNoYXFVN2daVzBSZEVTTDJrUWNUWkVMVzRjV21QMkQ4eldtSWtIQVB3MmtlWm44TEtBTm9IdG4?oc=5)
+
+---
+
+### [ANMAT retira del mercado fentanilo por contaminación bacteriana detectada en ampollas - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdHRlQWJUb3E1VWdPTFdCdlBTYm9QLTcxdVh6TFhkYmU1RElxejc3S3B6YVJRdzh6NGVIQWE4Y1pBd3NOWHQ1WlB0TTdKazhKN3d4MG0td1l4M1FLUVItTnJvMzdQLTdPaG9XcE5yMS1PN2dQcFYyNmhBX1JYeXBjdEI1b1lMby1MYVg2MjcxX3A3ZWtjdXBYYnZQaFgzQVFFazZYVmZQcDEyb1VRQ2Z0Z0wzdWIyejBIbURxcW51c3g4TjhDaXF2blZwSmxTd9IB0wFBVV95cUxPX0haUEtWWmJuVUd6SmFfVjAzWERqWk50TWlzVnZDOHhQMmxPYmJIa2RPZ3pKdTVjTk9vcHNjS240OVNfLURkZHIydjZfZHVkeUo1R3hZakdHelctd01pLTFMRGp0c3BfOVl6MktobXk5S3pWd2JyUXplajRzVXJZSzBFeEJEUEhFQzl4TWVzMDVIX3kzb0k5Q1RiVHI3bkloMXZmNVE5Z184MlVSMlNzb0NkUUxLb1I0dlNIdmZ3ZEpCc3hHMEpPNzFtcEVXNFhqUmZ3?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdHRlQWJUb3E1VWdPTFdCdlBTYm9QLTcxdVh6TFhkYmU1RElxejc3S3B6YVJRdzh6NGVIQWE4Y1pBd3NOWHQ1WlB0TTdKazhKN3d4MG0td1l4M1FLUVItTnJvMzdQLTdPaG9XcE5yMS1PN2dQcFYyNmhBX1JYeXBjdEI1b1lMby1MYVg2MjcxX3A3ZWtjdXBYYnZQaFgzQVFFazZYVmZQcDEyb1VRQ2Z0Z0wzdWIyejBIbURxcW51c3g4TjhDaXF2blZwSmxTd9IB0wFBVV95cUxPX0haUEtWWmJuVUd6SmFfVjAzWERqWk50TWlzVnZDOHhQMmxPYmJIa2RPZ3pKdTVjTk9vcHNjS240OVNfLURkZHIydjZfZHVkeUo1R3hZakdHelctd01pLTFMRGp0c3BfOVl6MktobXk5S3pWd2JyUXplajRzVXJZSzBFeEJEUEhFQzl4TWVzMDVIX3kzb0k5Q1RiVHI3bkloMXZmNVE5Z184MlVSMlNzb0NkUUxLb1I0dlNIdmZ3ZEpCc3hHMEpPNzFtcEVXNFhqUmZ3?oc=5)
+
+---
+
+### [ANMAT retiró lotes de fentanilo por contaminación bacteriana - Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXd4V2JDdWR4Y3haTHp0cEtFRmZJM3BEdWFtOFZjLTV6N1VNUDc3RnhsUW94QmJzcjVxWWN6VDI0cTBDVV9aX21UY0l6NHhSbGpfdnRMN0NOMEo5UmpKei1DUXdJcVd6TEd3RDdtRXlkak9BSjRsUWxFdGYxTkk0WXNZVWVTSE9fVm5wa3N0NjFVTHU4b0NBUHdyVjZuZm1PU0JJODZQZ0hFUGdIbmtMMWphcENXcW1BQTNoUmltWnh2aEFicFNIZnpyVTBLX1doZUJz?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXd4V2JDdWR4Y3haTHp0cEtFRmZJM3BEdWFtOFZjLTV6N1VNUDc3RnhsUW94QmJzcjVxWWN6VDI0cTBDVV9aX21UY0l6NHhSbGpfdnRMN0NOMEo5UmpKei1DUXdJcVd6TEd3RDdtRXlkak9BSjRsUWxFdGYxTkk0WXNZVWVTSE9fVm5wa3N0NjFVTHU4b0NBUHdyVjZuZm1PU0JJODZQZ0hFUGdIbmtMMWphcENXcW1BQTNoUmltWnh2aEFicFNIZnpyVTBLX1doZUJz?oc=5)
+
+---
+
+### [La ANMAT confirmó una bacteria en un fentanilo elaborado por un laboratorio de La Pampa](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVdEeTM1TjAydmo1WGtod01RQ0xCbzJJMmg5QWpSa3Y5eUdmMFFRXzRYU3hUaXNQbHY2X24xdEozelZJOVRQUUVUMHZBcDRNSkViZkZaWXdfWDdlWDVwVUFibXlGakxqQm5kSFItZEplRVVRNXBGMm1lcnYtTl9mS2hEbC1yQXBmS01idlJHV2tSYmwzV0kyWkNNWkdRU2d4a1dVcHlnYTBwb3NtcTEzYVl0QTF5MG40aGRxZDN3?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [LA17](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVdEeTM1TjAydmo1WGtod01RQ0xCbzJJMmg5QWpSa3Y5eUdmMFFRXzRYU3hUaXNQbHY2X24xdEozelZJOVRQUUVUMHZBcDRNSkViZkZaWXdfWDdlWDVwVUFibXlGakxqQm5kSFItZEplRVVRNXBGMm1lcnYtTl9mS2hEbC1yQXBmS01idlJHV2tSYmwzV0kyWkNNWkdRU2d4a1dVcHlnYTBwb3NtcTEzYVl0QTF5MG40aGRxZDN3?oc=5)
+
+---
+
+### [La Anmat confirmó la contaminación de un lote de fentanilo y ratificó el retiro de tres partidas de medicamentos](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNDN3aDhUb0pTSXI3WUJfdjFuNHhkYWJHWXl6Y0t1emF0c3FVeHF6YWhUa0dIV3p4aGJXQUpaRGc1Zi1BYkFlM2QwOF9nM2hSUjFpREZueE1WSmhQYXE3QkRFOWRKUDVFU3RrZ2lJUjZDRVdpSzJHT09oeHBWbzkzeE93aXF5N1ppZGp2QWFUaVhKQ1FFdFJtaEtHWHdQTzI2MHBnd1FBaWF0blNEYkw5YUZoTjBkOW1QRzdUOHdfZVc4YTZVV09pNlgxSHEtVnlkS3RpV0U5UlZVV1VCNkE?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [DataChaco](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNDN3aDhUb0pTSXI3WUJfdjFuNHhkYWJHWXl6Y0t1emF0c3FVeHF6YWhUa0dIV3p4aGJXQUpaRGc1Zi1BYkFlM2QwOF9nM2hSUjFpREZueE1WSmhQYXE3QkRFOWRKUDVFU3RrZ2lJUjZDRVdpSzJHT09oeHBWbzkzeE93aXF5N1ppZGp2QWFUaVhKQ1FFdFJtaEtHWHdQTzI2MHBnd1FBaWF0blNEYkw5YUZoTjBkOW1QRzdUOHdfZVc4YTZVV09pNlgxSHEtVnlkS3RpV0U5UlZVV1VCNkE?oc=5)
+
+---
+
+### [Qué resolvió Anmat. Detectaron una bacteria en ampollas de fentanilo - La Voz del Interior](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWklhelgzWEJMbllhZEJ4NG1jamxkUjN5cDNrVkdjQ2JIN0NxMG9xOFYyVzZMVG0tUlBPRHhJU1IzTXZkYjZVQkI2bFMxRjFwU01VQlNWa3lVS2RWVFI4UFFUa0xXRlFOd2luVVppS1B1Z25OYTNrMDVOcnBMUTcyQWpBNjhwLXV1eUR2WHc5OHpVY3M?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [La Voz del Interior](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWklhelgzWEJMbllhZEJ4NG1jamxkUjN5cDNrVkdjQ2JIN0NxMG9xOFYyVzZMVG0tUlBPRHhJU1IzTXZkYjZVQkI2bFMxRjFwU01VQlNWa3lVS2RWVFI4UFFUa0xXRlFOd2luVVppS1B1Z25OYTNrMDVOcnBMUTcyQWpBNjhwLXV1eUR2WHc5OHpVY3M?oc=5)
+
+---
 
 ### [La Anmat confirmó la contaminación de un lote de fentanilo: cuáles son las tres partidas retiradas del mercado](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZnNwWHhWUDI4eUdwckg5ZkFrT1BNbnZ6N1YzREdDS05sbjc1SVotWk9wdnRHbmNRd2p6OGFobm9UQkZ5Nm0zNy00ZFU2djhoTE9BMGo3WmVVcG5PVUMzVEdodGFkZGo1RE5YTURVNldydFRoMklPcmloakNacE1KMUpPQlo5dU1JamxUQm5UcHJXRTZTUE1IM0hKQVNJMmo1M2tZNElILWdwbHU0Y2RLNHppR3hrTy1SbEM3ZG82OVM5NVNTVFNpUzQ1Y245VTVHQlBHajB4YUNVc1VkUkZYaUxn0gH2AUFVX3lxTE9NanFUM1ByNlNhbjZGaWNOeVNuallTOEc2MElZRi1YLVRwZUhaVmRBSzJINExDalFFd3F1Mjk3d2xnamNxbDlXVjBDWXV4ZTY2OTF0YTZhVWJTZVFLNVJuSnNvMjJOdW9aSU9iY1BZLTUyNEZHT3N6ejNadFJJS3lRRDY2d3Q4bDhFMG9BUks5ZUtDc052eWZCR2w2bldWRERPNHp4Zkt3bm5oaGJvejlKTk5NRk9BekxDZVNXU19JTXNNdmdSUU56cDQtNFZsUVlIWW9JdlJtY3NRWUJtMW4zNmhCdWVFZlVWRkE3TnAwNmdmYlplUQ?oc=5)
 

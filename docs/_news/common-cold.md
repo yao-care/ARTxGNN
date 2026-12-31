@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre catarro (common cold)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre catarro (common cold). 12 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre catarro (common cold). 13 noticias, 3 medicamentos relacionados."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre catarro (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre catarro (common cold)?">
-<strong>catarro (common cold)</strong> tiene actualmente <strong>12 noticias</strong> y 3 medicamentos relacionados.
+<strong>catarro (common cold)</strong> tiene actualmente <strong>13 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «catarro» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [¿Gripe, catarro o covid? 15 preguntas y respuestas para despejar dudas y desmontar mitos en plena temporada de virus - El HuffPost](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5)
+
+2026-12-30
+
+Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5)
+
+---
 
 ### [Dos farmacéuticas revelan qué tomar con gripe o catarro tras las subidas de precio de Frenadol - Consumidor Global](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlNfdkthN0xtTFF6WjZvN2NuaGZYeEJTZUM2OU1ibkpaUll1U1gwOFRLUEFVQ25IamQ3SWVoakkzTndndnQ5QXZiUnlRdGctQTlhQmQwOTFKOGhMWXI2MU1sektiUURrZmJ4MEFMSWJKYzE3WmRZT05kTVMzRmtXNmwyRUZySE1ESW40RmIxQ1Jaejl4blhPVndOeWhBcUkzMzhmaHp3dkxkbzVGdGFpQnlKNFJLcGVOc0JHQUdvQ1BjT1Y5QzZtMHFzR2RUWEtfbXNJemVnRzczcm5CSy1IeW5NRWVSa1HSAewBQVVfeXFMTi1NY0dsTk50aXM0Z0drY21TS2pkcW5CN1VzYTd5V01oakc4emtvYXQySGNZRWs0anBwVGJpV2NpeVRqVFM5SFVnWGtNbkZBRlp6cExUTEtVdjh0SmRKMXV2eGQ5QWp0Z05lUTlWaG1NOE0zdTZwWlBCS1NLNDBvWWRUU1JUaWVDZm4tcDFWcXNDZU5GM0lfNUFvNTh1UkJBZ1FVQTFURkJCeDhINGNRMDBpNWNMU25meDdqdXNpOTd2RnNUTTQ4RW1MR01UcVVab2JaYTdjTjBEN21lX1oyV2NOV1ZIYmtwbWVyNWE?oc=5)
 

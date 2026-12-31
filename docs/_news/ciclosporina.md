@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ciclosporina?">
-<strong>Ciclosporina</strong> tiene actualmente <strong>25 noticias</strong> y 7 indicaciones predichas.
+<strong>Ciclosporina</strong> tiene actualmente <strong>22 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Ciclosporina con las
 <p><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (22)
 
 ### [Profesora de inicial lucha por su vida tras sufrir aneurisma cerebral: familia denuncia falta de equipos y materiales para operarla](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDRBT3FzLWNfd1VpQTdNUlo5UU9NaDNBT2hSUl9lSmZfRmVIdXlvS095OW1QRk5pcVNBbUhfV1hJcnZkT2twRVR1WDVsTzBhTmVfeUltV210Z28yaUtsYnJOc2ZtVkFuSnNMRG1rWmxaWXllc2h1bGdpSzVoMUpuZm45UDlhVE1MazctU0lESmpHQ0w2aHpabmVzVU5hS2x2UllyMzlfZkV3RFlJVlFkeElvVC1nYjFQcHRGNUtfR1BFTnc0YUlzcUxuQl91Z3l4NlhqUVdzVHhHb2xfUnpuSHRQQVJVS3VaTkZVQ0lwNk1uaWJjdUZWal9PT080S0HSAZMCQVVfeXFMTnMzLWt2XzcxcGNIN24tX3U3RlRZRFhydkZBUkNpZG1uSlh3bVB6azFwSHFJbmQ0ZnZYdlJVRmNIcWIzQmVteC1RVW5EXzVuaU5NQjhyS2U5RUxRajdWbV9YY3QzZ0pBc0hGNEtISUw4ajJNaDU0VkJ0TGs3RkYwdEVHOTJGdElPLVFzcndaelBzZ1VvYzZYemdnc3ZoOWFpUWk1a3l2RzNXV0JmQnVWLWdISUd3a0wzdUYyR0NjRmFwaUxvMW9BQWtFYktUcDBFVGd2VW5CbjkwaW5SQlU0NlU5bDVkVjR3bkJxc1VjdllZTk52clh1V1Q3Q25MdU9WaUV2R0QzYnM0aVlqTmlGYTlGUzg?oc=5)
 
@@ -258,36 +258,6 @@ Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1X
 <span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
 
 Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZ9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
-
----
-
-### [La angustia de Penélope Cruz al revelar que le diagnosticaron un aneurisma cerebral mientras filmaba su última película: “Las dos palabras más aterradoras” - La 100](https://news.google.com/rss/articles/CBMinwJBVV95cUxNcWJqNWU4TTdaYldXV2trdjV5ejZwR0NFYVRrZ1ZQVVliMTVDQnhHXy1YNzlHRnNUZ05GMnZwcm82dmRkZFg3UnVUMC1uT21VajVPb2l0U05WMzR0cElQRmV0Vnk2dWhBOVhKdDZuMUFhREtSVWRqS3V6Y2RhbU9KVVpBN0FadWVMOXVIYU9jSkFGRVVmWmdOWUZWRWg2YlRqMGgyX1BaOVppMTNHRzAyMDRkaldpSktCZHc5Mm1RWE1Ta2k0cDJ3bi1qZjcxNXRBQU5sRmpqNlRrSDRjbEdyR09zZE91Q1gtUkdzSUNMdzhhSWJURzFBQXVhaUZlTUdhZDUyS1lSMjlWcjliUEF0c29ncTNlR25jeHVtejZUQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">aneurisma cerebral</span>
-
-<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
-
-Fuente: [La 100](https://news.google.com/rss/articles/CBMinwJBVV95cUxNcWJqNWU4TTdaYldXV2trdjV5ejZwR0NFYVRrZ1ZQVVliMTVDQnhHXy1YNzlHRnNUZ05GMnZwcm82dmRkZFg3UnVUMC1uT21VajVPb2l0U05WMzR0cElQRmV0Vnk2dWhBOVhKdDZuMUFhREtSVWRqS3V6Y2RhbU9KVVpBN0FadWVMOXVIYU9jSkFGRVVmWmdOWUZWRWg2YlRqMGgyX1BaOVppMTNHRzAyMDRkaldpSktCZHc5Mm1RWE1Ta2k0cDJ3bi1qZjcxNXRBQU5sRmpqNlRrSDRjbEdyR09zZE91Q1gtUkdzSUNMdzhhSWJURzFBQXVhaUZlTUdhZDUyS1lSMjlWcjliUEF0c29ncTNlR25jeHVtejZUQQ?oc=5)
-
----
-
-### [Penélope Cruz contó que le diagnosticaron un aneurisma cerebral durante un rodaje y que resultó ser una falsa alarma - Tendencia de Noticias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMG5oNGZkdHNKZkllOW1xNUFHVTVGbGxaYjEzb05nWWQxS3FySzJpbVZILUZJY2UxdVg5T19rRlZVRDBPaV9hRkgza2ZZV1JHcGhXQ0VBQXdoTUFJRjltTW9lMzFMZmVXRDNGVWJkNmN6OGlsYXB2eW1ZTngxUmoyS0pGS2paSlliVlRWNEdxMnFLS01nQmNvRkpXNXpNbU5QTHV6VW1TSVB5UnNIWkk0ZmQzdU1ldGc3czNtdGhQUzFTUE90Yjl0OTNYZnRRMzFNUFFtRUYxT1hzVmMzOU9ZTEdjSDJ4SmkxYVJpREdJeFZyQURk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">aneurisma cerebral</span>
-
-<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
-
-Fuente: [Tendencia de Noticias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMG5oNGZkdHNKZkllOW1xNUFHVTVGbGxaYjEzb05nWWQxS3FySzJpbVZILUZJY2UxdVg5T19rRlZVRDBPaV9hRkgza2ZZV1JHcGhXQ0VBQXdoTUFJRjltTW9lMzFMZmVXRDNGVWJkNmN6OGlsYXB2eW1ZTngxUmoyS0pGS2paSlliVlRWNEdxMnFLS01nQmNvRkpXNXpNbU5QTHV6VW1TSVB5UnNIWkk0ZmQzdU1ldGc3czNtdGhQUzFTUE90Yjl0OTNYZnRRMzFNUFFtRUYxT1hzVmMzOU9ZTEdjSDJ4SmkxYVJpREdJeFZyQURk?oc=5)
-
----
-
-### [Penélope Cruz reveló que le diagnosticaron un aneurisma cerebral mientras filmaba su última película](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWWV3U0M3cnlBVGRTNTEzT1NFVXRnT0h5enZCQ3dmWVo4UDJZRVZYZXlHOThRcEdCbGo4YVNqcHNtZzZSdjVQNDJBUTFuWFhGWkJ1SWwxQ040aTFiMzRWTVNlWmJhdkQ5NnNnZ0t0alEtS0J1WkxvMDgtNVROZ1FFTTUxYTNNTFRyT0g2NU4zTEQ0R1NTTTJCRG1NN2szSV8wUk5NTWRydVVTMEdMcWZRR3ViX3ByN2VtdGRFTTFJdnB5OWEzRzhYV0lCUW90cVhXdk1qWVllVkxnMzJFRTZXa0tROF_SAfgBQVVfeXFMT2RXY01zNHFlcWxBRzV1ZXNicU5nV2hUZGlIMmw5QTUxWGFISTFYeC1wX0htbzZTUFl5S2Izb3BVeWlDTWtiUThJRndJdFczNGo4a3k3SnFySEhpMnpsWEV4aHVYMEFBYkszMko0U0lDNlF1QWw0T1g1dVEzbUdiRG13VGxGNDhQdFoyUENyRXJjME1uTWpBMlpZajV1OTlTYWtRckFyb3VNVWVPNmhfU2JDYVVCekFpd1JxUjZmQVdrN0RvTUd0VldxTjY3T1Zybzk0dHV2cE5tWUxQV1d4VGNkYWJlQTBEV29RZTJlelpZOFlMeDhhRDU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">aneurisma cerebral</span>
-
-<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
-
-Fuente: [eltrecetv](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWWV3U0M3cnlBVGRTNTEzT1NFVXRnT0h5enZCQ3dmWVo4UDJZRVZYZXlHOThRcEdCbGo4YVNqcHNtZzZSdjVQNDJBUTFuWFhGWkJ1SWwxQ040aTFiMzRWTVNlWmJhdkQ5NnNnZ0t0alEtS0J1WkxvMDgtNVROZ1FFTTUxYTNNTFRyT0g2NU4zTEQ0R1NTTTJCRG1NN2szSV8wUk5NTWRydVVTMEdMcWZRR3ViX3ByN2VtdGRFTTFJdnB5OWEzRzhYV0lCUW90cVhXdk1qWVllVkxnMzJFRTZXa0tROF_SAfgBQVVfeXFMT2RXY01zNHFlcWxBRzV1ZXNicU5nV2hUZGlIMmw5QTUxWGFISTFYeC1wX0htbzZTUFl5S2Izb3BVeWlDTWtiUThJRndJdFczNGo4a3k3SnFySEhpMnpsWEV4aHVYMEFBYkszMko0U0lDNlF1QWw0T1g1dVEzbUdiRG13VGxGNDhQdFoyUENyRXJjME1uTWpBMlpZajV1OTlTYWtRckFyb3VNVWVPNmhfU2JDYVVCekFpd1JxUjZmQVdrN0RvTUd0VldxTjY3T1Zybzk0dHV2cE5tWUxQV1d4VGNkYWJlQTBEV29RZTJlelpZOFlMeDhhRDU?oc=5)
 
 ---
 

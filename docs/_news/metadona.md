@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metadona?">
-<strong>Metadona</strong> tiene actualmente <strong>42 noticias</strong> y 7 indicaciones predichas.
+<strong>Metadona</strong> tiene actualmente <strong>43 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <p><a href="{{ '/drugs/metadona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (43)
+
+### [¿Gripe, catarro o covid? 15 preguntas y respuestas para despejar dudas y desmontar mitos en plena temporada de virus - El HuffPost](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5)
+
+---
 
 ### [Qué alimentos ayudan a aliviar el dolor de cabeza tras las cenas de Fiestas - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlNYk5PMEFJZUFtVUVhTDBuT3BCVWNaQjZFMDJ2R3FFcnFMcnVfOXN2TWxsUzBFNzBuejMtVTZxRkwzNWpSLTEyV2VDc29vNnRNWjZOV28tUWpqWnJJd3d3Qnd4X0dTR2ZiUEEyeWZvd1JDVXpaQUxqQWd1ZWxIZXFVb2tCMGFSWkZzb0hwQUZ5REFwR2R4Zm03VlRJQUxaOGNHVFh3?oc=5)
 

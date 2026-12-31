@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>40 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>41 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (41)
+
+### [¿Gripe, catarro o covid? 15 preguntas y respuestas para despejar dudas y desmontar mitos en plena temporada de virus - El HuffPost](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5)
+
+---
 
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 

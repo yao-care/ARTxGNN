@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre acné (acne). 19 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre acné (acne). 18 noticias, 9 medicamentos relacionados."
 permalink: /news/acne/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre acné (acne)?">
-<strong>acné (acne)</strong> tiene actualmente <strong>19 noticias</strong> y 9 medicamentos relacionados.
+<strong>acné (acne)</strong> tiene actualmente <strong>18 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne las últimas noticias de salud sobre «acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (18)
 
 ### [Una mujer compra crema para el acné en la peluquería y le sale acné en la cara.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXRnRnk5QzZ5NE8tTk9yOXYtNEpKNlVRNlRsMlB1bzBuWEE4endOTlFhakt2UkRycnlCTG96cGExbUlaS2hldUg3Y0p5b3NuVVpoOUJZejR3ZVMzR0Y2R0VucVdDbzluOUYwZ0JFU1FvVGlFMXpJVUhCUHUtVXNZMTRuNUQ2X3M?oc=5)
 
@@ -181,14 +181,6 @@ Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUdxM1hQ
 2026-12-04
 
 Fuente: [Mujerhoy](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlZFSGtzdkRNUXNYdWttYXdpSkN2SlBjWGhWRWpjSGxRSUZ0N0ZOdVJGRm1YbEVMTnZIa0lJcWJEeUNBTjJMajBVZzNSRXVIaS1WNVpIZU1Pa2VIdzFCdDRoXy1LM3cwNk1ES2RWV2M0elpMY0FkUklyeVpmU2hFTl95LVB6T0pPN3lmenRwZV9aQVZ4ODhkbkJtVURIeF94Q3QybmpQVTBBajd1NmFjRVBwbUFmQmVWVDgtYndyNNIBxAFBVV95cUxQczJwTWtOWklSY25ZeFdrMzlMLVRiblFNU2lNLWIwVlFYY2pPYnN2c2x1V2FHRVJzQ2RHYnh3ZEw3Vk5aNkFQQl9vcm56V1QxZWEtMi0zVUhFQmxLdTFxVzNXd3hicUItYmt4aEs4VThMX2hjOXc3VFdKTjdOM3EwYURmSmU0WnR5WVdnbU5IaEpyRXU3TG9xNUVLYUZRaWFHQzc5QmMtbDM3QmpJNHU2LU1pODcyc1BFQXNvVDBoclh4b0Rr?oc=5)
-
----
-
-### [El acné en adultos: una afección que va más allá de la adolescencia y puede afectar la autoestima - N Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFM1em5IOFZobGZRNzgzQmVoVlR1NXBRdElLdjBjeXMyRnJROFd3WXJDX29lcW1KNlJjS0dMQjgwT1JvNUkxNUNzaUlERE1nUDVuTzVqOTJlRjFEQ0JqanI0TTd4VmJDeFAycTRGS1FKWDhfcHJUd0VDNHNqVXFaZmdLcEZtWTFuUUNYTUl1eHd5cFQtMm5zcV9hNFBneU5aV2Q5VEpFYk5lSzJNZXdmT2c1S2g2T21sb1d5UVpUeFhZbkU?oc=5)
-
-2026-12-01
-
-Fuente: [N Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFM1em5IOFZobGZRNzgzQmVoVlR1NXBRdElLdjBjeXMyRnJROFd3WXJDX29lcW1KNlJjS0dMQjgwT1JvNUkxNUNzaUlERE1nUDVuTzVqOTJlRjFEQ0JqanI0TTd4VmJDeFAycTRGS1FKWDhfcHJUd0VDNHNqVXFaZmdLcEZtWTFuUUNYTUl1eHd5cFQtMm5zcV9hNFBneU5aV2Q5VEpFYk5lSzJNZXdmT2c1S2g2T21sb1d5UVpUeFhZbkU?oc=5)
 
 ---
 

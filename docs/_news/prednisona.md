@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prednisona. 9 indicaciones predichas."
 permalink: /news/prednisona/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Prednisona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prednisona?">
-<strong>Prednisona</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Prednisona</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Prednisona con las �
 <p><a href="{{ '/drugs/prednisona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (8)
 
 ### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
 
@@ -120,16 +120,6 @@ Fuente: [Diario Castellanos](https://news.google.com/rss/articles/CBMi5wFBVV95cU
 <span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L3)</span>
 
 Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNDhuaTlWVmpKTkx2eGNVc2tvWkJlMGtSZk5Ua0J5WHA4bFhFeFp3X0hRMVQtaFRkRWtoN2V4S25leExWeE16OUcxckdfNVo1enFsUHFod1hmSUpEbnVMY2o1dTNheTNaUWxYaUN3bTVOTkMtVE1MMHpTVzlZMGRRcnlHQ3FFbnNZMWlrRmRVdFJUZ25HQnduUkJRNVphZFZLOFY1ZnlsaHhJdExFR0ZJaTBoSm8td0N6VkhhYzlQdFVWb3ZsS0tEbFp1bzkwSzcwWVE?oc=5)
-
----
-
-### [Caacupé: Pasó pelada en comunión y pa’i se disculpó - Diario Popular](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">pelada</span>
-
-<span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L3)</span>
-
-Fuente: [Diario Popular](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFk3UGE3V3NSRVgxX0F4M3dkbHIyU2Y0ekhiTXhrTU1Dai1RU09HRjU0Q1YzRTNINU44VTBCQzBYdkE2M1lKOEswZmpjUzc1NG5KbnMxbmxHRVktWnQ0VThKWU9PdzBRRHJuZk1wY0w4S3c5NVlvcE9QRzQwMGNUMHNyV3dVTEhlVkdpd1gwSEwtaURldENNaGJB?oc=5)
 
 ---
 
