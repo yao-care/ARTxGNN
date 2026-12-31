@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ibuprofeno. 7 indicaciones predichas."
 permalink: /news/ibuprofeno/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Ibuprofeno
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ibuprofeno?">
-<strong>Ibuprofeno</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Ibuprofeno</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Ibuprofeno con las �
 <p><a href="{{ '/drugs/ibuprofeno/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Resaca de Año Nuevo: cuánto hay que esperar para tomar ibuprofeno o paracetamol después de beber - MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR0NjUmc5ZUFBRjk4SENhZU1BTXZPMDVoTXJzeFZpSTZhQW83ZVhJTzRuY0xhODNWMk96QkxGQkNKTnNqOWh4MGZzc2Y2UlMweGVrYmJvd3Q4MWlVMlByZFRrTGNRQk1iWFdLTlR1UUZ2ZV9QMXg0aXJLY2xESlZaVEV3WUptQ29FX2p0dUpmS01XUG9RWmp6bVlUMmFpLTRIc3Btc2k3aUszQ2xGeWF4ZWR4U2JEdHBITmo1bnhvZkpCcHBDOWFrLTFLWVB1RElUYnNfTnZIVUREZzh2eEJwMWxIRi0?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Ibuprofeno</span>
+
+<span class="news-basis">Relación: “ibuprofeno” → la noticia menciona este medicamento</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR0NjUmc5ZUFBRjk4SENhZU1BTXZPMDVoTXJzeFZpSTZhQW83ZVhJTzRuY0xhODNWMk96QkxGQkNKTnNqOWh4MGZzc2Y2UlMweGVrYmJvd3Q4MWlVMlByZFRrTGNRQk1iWFdLTlR1UUZ2ZV9QMXg0aXJLY2xESlZaVEV3WUptQ29FX2p0dUpmS01XUG9RWmp6bVlUMmFpLTRIc3Btc2k3aUszQ2xGeWF4ZWR4U2JEdHBITmo1bnhvZkpCcHBDOWFrLTFLWVB1RElUYnNfTnZIVUREZzh2eEJwMWxIRi0?oc=5)
+
+---
 
 ### [La pregunta clave en estos días de virus y resfriados: ¿ibuprofeno o paracetamol? - 20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
 

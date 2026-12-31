@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <li>livedo reticularis</li>
 <li>vascular ectasia</li>
 <li>angiodysplasia</li>
-<li>venous thromboembolism</li>
+<li class="indication-matched">venous thromboembolism<span class="indication-tag">📰 enfermedad tromboembólica venosa</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Priapismo: aumentan los casos en jóvenes por el uso de inyecciones para prolongar la erección](https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <span class="news-basis">Relación: “priapismo” → indicación predicha «priapism» (L5)</span>
 
 Fuente: [ORAIN](https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5)
+
+---
+
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">enfermedad tromboembólica</span> <span class="news-indication-tag">enfermedad tromboembólica venosa</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica venosa” → indicación predicha «venous thromboembolism» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
 
 ---
 

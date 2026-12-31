@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fentanilo. 2 indicaciones predichas."
 permalink: /news/fentanilo/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Fentanilo
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fentanilo?">
-<strong>Fentanilo</strong> tiene actualmente <strong>4 noticias</strong> y 2 indicaciones predichas.
+<strong>Fentanilo</strong> tiene actualmente <strong>5 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Fentanilo con las ú
 <p><a href="{{ '/drugs/fentanilo/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [La Anmat confirmó la contaminación de un lote de fentanilo: cuáles son las tres partidas retiradas del mercado](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZnNwWHhWUDI4eUdwckg5ZkFrT1BNbnZ6N1YzREdDS05sbjc1SVotWk9wdnRHbmNRd2p6OGFobm9UQkZ5Nm0zNy00ZFU2djhoTE9BMGo3WmVVcG5PVUMzVEdodGFkZGo1RE5YTURVNldydFRoMklPcmloakNacE1KMUpPQlo5dU1JamxUQm5UcHJXRTZTUE1IM0hKQVNJMmo1M2tZNElILWdwbHU0Y2RLNHppR3hrTy1SbEM3ZG82OVM5NVNTVFNpUzQ1Y245VTVHQlBHajB4YUNVc1VkUkZYaUxn0gH2AUFVX3lxTE9NanFUM1ByNlNhbjZGaWNOeVNuallTOEc2MElZRi1YLVRwZUhaVmRBSzJINExDalFFd3F1Mjk3d2xnamNxbDlXVjBDWXV4ZTY2OTF0YTZhVWJTZVFLNVJuSnNvMjJOdW9aSU9iY1BZLTUyNEZHT3N6ejNadFJJS3lRRDY2d3Q4bDhFMG9BUks5ZUtDc052eWZCR2w2bldWRERPNHp4Zkt3bm5oaGJvejlKTk5NRk9BekxDZVNXU19JTXNNdmdSUU56cDQtNFZsUVlIWW9JdlJtY3NRWUJtMW4zNmhCdWVFZlVWRkE3TnAwNmdmYlplUQ?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [TN](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZnNwWHhWUDI4eUdwckg5ZkFrT1BNbnZ6N1YzREdDS05sbjc1SVotWk9wdnRHbmNRd2p6OGFobm9UQkZ5Nm0zNy00ZFU2djhoTE9BMGo3WmVVcG5PVUMzVEdodGFkZGo1RE5YTURVNldydFRoMklPcmloakNacE1KMUpPQlo5dU1JamxUQm5UcHJXRTZTUE1IM0hKQVNJMmo1M2tZNElILWdwbHU0Y2RLNHppR3hrTy1SbEM3ZG82OVM5NVNTVFNpUzQ1Y245VTVHQlBHajB4YUNVc1VkUkZYaUxn0gH2AUFVX3lxTE9NanFUM1ByNlNhbjZGaWNOeVNuallTOEc2MElZRi1YLVRwZUhaVmRBSzJINExDalFFd3F1Mjk3d2xnamNxbDlXVjBDWXV4ZTY2OTF0YTZhVWJTZVFLNVJuSnNvMjJOdW9aSU9iY1BZLTUyNEZHT3N6ejNadFJJS3lRRDY2d3Q4bDhFMG9BUks5ZUtDc052eWZCR2w2bldWRERPNHp4Zkt3bm5oaGJvejlKTk5NRk9BekxDZVNXU19JTXNNdmdSUU56cDQtNFZsUVlIWW9JdlJtY3NRWUJtMW4zNmhCdWVFZlVWRkE3TnAwNmdmYlplUQ?oc=5)
+
+---
 
 ### [Fentanilo: ANMAT suspendió laboratorio presidido por exfuncionario de Mauricio Macri](https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXBpdEs3ZGFmOGRjY3k0RmlUSDNPOTh0WjN0aC1uX2lGSFIxUFdKalRZVGp6WnZ6WlpMZ2dBYlltNXduSlhoVi1tVklXbi1xQzRSUUgyZnA1Z0c5NFo2cGI2M2Y3MWwzZllHMUNkc1ZDQ19kTDdSWTBYVE9EODh1UGRJLVRmbkpBdTRoUDdCSEhwc1NscnVhb29zTnQtMEVIZzZYOFRKa2NoLV8zcmFoUWZzamxrenRwNUNoYXM1NA?oc=5)
 

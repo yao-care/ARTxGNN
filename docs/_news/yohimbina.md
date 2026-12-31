@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Yohimbina. 9 indicaciones predichas."
 permalink: /news/yohimbina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Yohimbina
@@ -42,6 +42,26 @@ Esta página combina las indicaciones predichas por IA para Yohimbina con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
+
+### [Qué alimentos ayudan a aliviar el dolor de cabeza tras las cenas de Fiestas - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlNYk5PMEFJZUFtVUVhTDBuT3BCVWNaQjZFMDJ2R3FFcnFMcnVfOXN2TWxsUzBFNzBuejMtVTZxRkwzNWpSLTEyV2VDc29vNnRNWjZOV28tUWpqWnJJd3d3Qnd4X0dTR2ZiUEEyeWZvd1JDVXpaQUxqQWd1ZWxIZXFVb2tCMGFSWkZzb0hwQUZ5REFwR2R4Zm03VlRJQUxaOGNHVFh3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlNYk5PMEFJZUFtVUVhTDBuT3BCVWNaQjZFMDJ2R3FFcnFMcnVfOXN2TWxsUzBFNzBuejMtVTZxRkwzNWpSLTEyV2VDc29vNnRNWjZOV28tUWpqWnJJd3d3Qnd4X0dTR2ZiUEEyeWZvd1JDVXpaQUxqQWd1ZWxIZXFVb2tCMGFSWkZzb0hwQUZ5REFwR2R4Zm03VlRJQUxaOGNHVFh3?oc=5)
+
+---
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 
@@ -520,26 +540,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGkyYmRk
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5); “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
-
----
-
-### [Daniella Karagach cuenta cómo el baile la ayudó tras el TDAH](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
-
-2026-12-20 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [AhoraMismo.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
-
----
-
-### [Christiane Endler se pierde el Fleury por una migraña - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGlDZ3Nkd1p6R3VJaHhhMFpTOHlVSzNhZE14UG5yd0t2V0FrOFRiaXlVLWtqOGZ2dHpKbGhjWHZTNlVLOU9tV1hWS1h1SDVzbUc0ZHJBWDFaUW16bkJMaUhlWXVwM0RJdlNMX192YTFEWVpHMDlXU3lleVlWOEZmLXlEajBhU2N0cmxmTFVrZWtxZUtuT21ZYV9lR1lLVmc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGlDZ3Nkd1p6R3VJaHhhMFpTOHlVSzNhZE14UG5yd0t2V0FrOFRiaXlVLWtqOGZ2dHpKbGhjWHZTNlVLOU9tV1hWS1h1SDVzbUc0ZHJBWDFaUW16bkJMaUhlWXVwM0RJdlNMX192YTFEWVpHMDlXU3lleVlWOEZmLXlEajBhU2N0cmxmTFVrZWtxZUtuT21ZYV9lR1lLVmc?oc=5)
 
 ---
 

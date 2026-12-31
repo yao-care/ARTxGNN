@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amantadina. 4 indicaciones predichas."
 permalink: /news/amantadina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Amantadina
@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Amantadina con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La Libertad Avanza prepara un plan electoral para evitar divisiones provinciales y fortalecer la reelección de Milei - PINAMAR 24](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3l1Z20tOThhX0FfVk1ndXhKVlA2aW8xRVpvc19ieUhVOWVVczBGdnQ2YnI5aktES3BwR0lFTnlqYWlubGpUOWdMQXdaelRmNktKZEtkZHVMS1NWei1UOUktcURRZFJydVEzOGJxeVlxMmo5eC16YVhSWFVydHFOVW92ZlNMU1FNcG1WNThYVG1MNEJRNHg0M1FVbHRsbWNwZF9mSVVnV3FjZGpYampmc2VEaDVMNlk2NHN4clVIZ0VXRGxuNmZqUXplcDFYTWZBcUMyX2FoZFpMM2QzWlFxdm1od2o4U0Z0YmQ0aDhzakZ2c2J4WmRvZHhjOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [PINAMAR 24](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3l1Z20tOThhX0FfVk1ndXhKVlA2aW8xRVpvc19ieUhVOWVVczBGdnQ2YnI5aktES3BwR0lFTnlqYWlubGpUOWdMQXdaelRmNktKZEtkZHVMS1NWei1UOUktcURRZFJydVEzOGJxeVlxMmo5eC16YVhSWFVydHFOVW92ZlNMU1FNcG1WNThYVG1MNEJRNHg0M1FVbHRsbWNwZF9mSVVnV3FjZGpYampmc2VEaDVMNlk2NHN4clVIZ0VXRGxuNmZqUXplcDFYTWZBcUMyX2FoZFpMM2QzWlFxdm1od2o4U0Z0YmQ0aDhzakZ2c2J4WmRvZHhjOA?oc=5)
+
+---
 
 ### [Vecinos grabaron el operativo policial contra el acusado del doble crimen del Plan Tres Mil (VIDEO) - Red Uno](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHc1bjJFWmV5dDFxdWE2S1NpaGNPTGhFVTBuR2JuaTJycUw5OVZtQXhKSkMxVTZfN2xTNFZrYjJxTDZWei1ScFNoNnE0LUVTOXN1Z012ZWhmZERXSl9tSXVyblZseEZxeW1neUVxLWVObGRLeHp0cTVDc09GNi0zVkN5ZmUtaTQxRTVaMXdXMTNxaW1taXhtYU9ZMTBoYVU0U1k4Y0NTUVVrSEp3M3F5SzZCT1g0SjZMVE5jazk5TEdYTGZZNXZpbk1sYm9LY0Q1dmtCd0lvUEY?oc=5)
 
@@ -525,16 +535,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeHVmOVpfY
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Perfil](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDFVQ1pRdXZkOVIzTVZtcUFNRGZ4aDVjeVVZSWNWS1pYalZWUWhIc3NCbUFmNHdWZ3dmVGl2NEptUXRRSUxaRkpodi1xY1FLQ3FkdU9hVE92VkJWNUlEcnRQbDVUUnNBbXM0NDVEbmlMNHVlZ096akhaM3JCeXhrVEUzWER5ZDg3LUVJYk5nUmZOcGxjQzFpdDlZVjF4azR0SlMtUDl5dGdrcXVJNU5ZYlZDcmxMZENjQ25LOXlOYU9ZTzZ1R1N6WkEwVmN2ajFWdXh3VEFrTGd5bTdPeXhLY0xB?oc=5)
-
----
-
-### [Tribunal Supremo de Brasil aprueba plan para separar activos del BRB y evitar su liquidación - Bloomberg Línea](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2RaVkVjaWVGemgwRWhQeHQ5My1ySW1HWkxVLVJadlZ3NloxOUhZaC16MGJZVHRBajNlOWhLTWlFWFdISkZ4YUNKN2l6dktJSlloRmhfSDl1YUtPc2hHWmdnUUxoMzh1eUdUV3ZvdHNtV0daRVFqSjN1Ql9ZdFFCUWJESElCWFNMZmItMXMtZGpiR0ZSdWN1SGI5UzZSeWRsNEE3MjRHaG5yTmlYeWtGRUdCN1pTeng0b3Nlclc2NEpIYnUyZGt3MWU5dkdnVXpBLWVETnV3MnpuR3k3bGfSAfIBQVVfeXFMT0h5enN5RE1iaTBwN1JRQkk3RVE5Z1p4aW9JLTE3UnlWX3FVZ09YWDBhbzh2dGFPMUtZelZ0N0s1Rnk2U3hQSGRxTV9MN3NzSEZIdWJTNHNYcEpHVU5LQmNFMnlGSlQtQWtteWZveHdQVHZYNXpQcFFpdUR5Z0VZOEcyQndXMk51UmVkbkZrVmZYcWd4UEltU3FBbzZwcV9DWndZRC1ZY1pzYWllT3h1cHNzUlB5WjFUMGRyR3o2Mnp2X1pnWUJyZzhrUU5DZ1N3UGZWdG94SGZLcC1RVlN6WldhYmVKVzk3dEdFQ24yNjJtUVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Bloomberg Línea](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2RaVkVjaWVGemgwRWhQeHQ5My1ySW1HWkxVLVJadlZ3NloxOUhZaC16MGJZVHRBajNlOWhLTWlFWFdISkZ4YUNKN2l6dktJSlloRmhfSDl1YUtPc2hHWmdnUUxoMzh1eUdUV3ZvdHNtV0daRVFqSjN1Ql9ZdFFCUWJESElCWFNMZmItMXMtZGpiR0ZSdWN1SGI5UzZSeWRsNEE3MjRHaG5yTmlYeWtGRUdCN1pTeng0b3Nlclc2NEpIYnUyZGt3MWU5dkdnVXpBLWVETnV3MnpuR3k3bGfSAfIBQVVfeXFMT0h5enN5RE1iaTBwN1JRQkk3RVE5Z1p4aW9JLTE3UnlWX3FVZ09YWDBhbzh2dGFPMUtZelZ0N0s1Rnk2U3hQSGRxTV9MN3NzSEZIdWJTNHNYcEpHVU5LQmNFMnlGSlQtQWtteWZveHdQVHZYNXpQcFFpdUR5Z0VZOEcyQndXMk51UmVkbkZrVmZYcWd4UEltU3FBbzZwcV9DWndZRC1ZY1pzYWllT3h1cHNzUlB5WjFUMGRyR3o2Mnp2X1pnWUJyZzhrUU5DZ1N3UGZWdG94SGZLcC1RVlN6WldhYmVKVzk3dEdFQ24yNjJtUVE?oc=5)
 
 ---
 

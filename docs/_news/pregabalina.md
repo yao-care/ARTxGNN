@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pregabalina. 6 indicaciones predichas."
 permalink: /news/pregabalina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Pregabalina
@@ -39,6 +39,16 @@ Esta página combina las indicaciones predichas por IA para Pregabalina con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
 
 ### [Se actualizan los criterios para tratar la migraña: «El objetivo es reducir a la mitad el número de episodios mensuales» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimgJBVV95cUxNd204RHhYc2V1QnJqTjl6VnROUWN4Tzk3dEZBYWdEUWpzVTY3RW9jZE5wOFVTS2hGWHFjZHdGU0dEY2lRLWxGNjBCWWQtSjZ5cXAwamNTSlFtWV9DWEZrRk4tNTZYX2Y0Q1F0bllPMFQ1aFNBUTdIV0JEQU9vZzB3cEVSOUFiZjJDN0ZmZ0NZVVRTVnlKSERIbFFKRmxDZ2I0Ty1Ca19aWlZUREpvZDk0UHhGSlBVdld4MEE1V2Y0d09nSXhOUFlIV0Y2Ql8tN1JxTTFrLUY2SVQzUXZSZUJmMkduN09ER3EyNzNNSUFBMTB3U3hTMnZjd0xtXzRveTQyUzd1SzFsWGw0ZGFyN3p4dGh6ZEFOanJmbkHSAZ8CQVVfeXFMT3I4TG8wekN0U24tS1NUTzUzM2Zkd29VTDdrZ0ZrMUxLSXN0SXUwZkhoeUE2NE10VXB6bi1iTmxEWjhuajM5Z1ZMUWhMZVZ2dDBGT2lKUW80R2FjMTQ4UERSZjFBQ25KclBQdVdfSHRJVG5IR25JT202dGhuNzM3Um9LZXV2QkR3ZXRSd0RqZUpJblJsZVhRN1BNLVlwMm5SRGhtbV8yWFdRR2hKclFaRWVLNi1ob3VHX2JSUWhuR3ZlTldwOHFqdURweFZmYXh4R3ktRnFGUk1uYmFwV0J6ZWZkV2FialRWQThtSmxDd24ydWpxaTVnbFZUaGs0c29uVmFsM09US1JKOC1OaV9HSXJyamR0MnVQbFE2YWR6eTQ?oc=5)
 
@@ -528,16 +538,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjRDRG
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd19STkMxTUFTdVAwV2poajA5MkhGZ0VJY0RqVV9oYlU3U3BaLTdXUGZfcUd1RVZhajNYeU1WQXA0aEtaLXZVSkw4bVZIMTRwYWd4dWRLYTN1M2UwM2psRUdZRTRsSHExZXFOV3M1SEFENVR4cmNjZHhhRm5mUGFBR0IxU3JacjRyUE14ZDFweHRyR2dBX2hFRG9McUVZM0djV01NUDJUZE9PM3hWdVlVaVFfWE9zMTY1VHlqd3VScXNJSmd0c1BXRA?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraine disorder» (L5)</span>
-
-Fuente: [Diario del Cauca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0R1UU1OWFJRVkRBdzBaZWJocVg5cGJjdThOOUwzVXJaMlZQS1o1dlRyaW1feGZOQVlUYUlZZ0k5TnZBeUZ4VDdKV1V0UllMR3Z1el9UdUV6dFd2OVA0RnFnWDdfT1Y2UkxxQjNWOHVzOENUOHVvZVJpcUh4V3RpN1FLcktoT0N4dmlEbXhMSTQ3aWJpWWR3aWF6cjBEMUg4R2g1RkVR?oc=5)
 
 ---
 

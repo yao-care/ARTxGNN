@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Olmesartan. 10 indicaciones predichas."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Olmesartan
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Olmesartan con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
 
 ### [Un estudio identificó 10 proteínas en sangre que podrían anticipar el riesgo de hipertensión pulmonar](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTJKWlRlTGxwN2d3cE10OVpuUW9mbUVSNGozUUhLQk5tX0k4VVl6eVFqYmVmNUFHaFp3dnJnSDNVbDRiZXcyZlhjd2VLbXQtdVpkX2NpZEY1NUhBdW9yRk9xbVIyQ21fd2Y4Y1BJMUo5REw1cXZBSmk0ejI0ZjZEYW5YbHN5cWJDdGxWOGV3SW9RdUN6ZHZEallKSW1nVnlpTHA1NkdLSDdJeWFuNFVKNjVxbk5Xa25jUW1QVHg2eFlFRlNNUEhiOERUOWl4ZzUwZGdMMFVHdXlYSjN3bzhXWUEwY08zd9IBgAJBVV95cUxPVUtGeXZ6NWRjS3gxbUQ5OHlmdG0xbkZyZ3RzZm5UTVZCa3ZORVFRNWYwaTNKcmZNSTl3Z2ZJQ29Dd05ldDFoS0IzaU1SVTJxTE9uM2s4XzZQWC13ZHpVRk5MYmVGcVNnRFJLNUl5V282N3lfdm80c2VfblZYWmRUODd3NlR3R21LaTMzMTBnVnVURDQ3Tjk5UUl5YzhPOFRYSlEyQ2VWdmpRa1ZFNEYtbE9NS2lrRlN5TUdyVm1qa0JWVTF1UUJhdlVTLUEtY0t4bjkwRU11cmp1YS1iNXRtWjZCdGdYSk5laHhpMWlrYXh5M2oxUlV2UGE3SlUxbDZa?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2M
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkFwLUNJa1BXSVpmXzJmWlF4NWlPbG5nbERiblB0clJKSzNNZTFwRjNrSnplSDBUbEIwVlJQSGVpMG1NRWM3Q2R5T2p0YkdtbzI1d3dieFJmNmFCYzQ3UDd5Y1FVVjJEelNNUUREXzVaR2U2RGhhZFp3QnBOaEx4eHFWY1h6MERUMWwycDA2bWg3NDFXeEZwWEZTWUJXT0lDQmplSkVDS3dxRzZKcTlvaNIBxAFBVV95cUxPV25EMDJDVy1mbFhIa29tS01aTWN5cm4xZG1xamxaaU9lUWlQakYySUYyd0VkS0h1QXQtbVl3TW5MYWxBbVI2T1RiYXhhaXFkRWpRNVVaSDg1a1c5c1hiYVpQUUM2ZTdIMk9kc1EwQ0JKNWFlRzNmbTU1dXo0VDJ4YlVpTVpUMXJfLUNVTkRyZF9PMUtWckwxYW55cmp1MFBOZkxscDJHcjZObjl0cXJfdnRwbU81WlpicVYyNmppSE9fSDZk?oc=5)
-
----
-
-### [Migraña en Argentina: 4,3 millones de personas conviven con una enfermedad subdiagnosticada](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXbS1uUjlQZ0dHemFmVEJuclBvQzA1cll1QTBpWDFrYWRDMjRkZ2FHR1g0cEpOWW9oaEJWY0JrN1VfVFpzU3g3Y2lBcmJtSlBkbnNKMFRReWpEOEpuaFBkbUhkSl9KN3FXODNSNDFoNTlxNzNuZDdyV1A5Z25TMjAxNVZKa1JUOGNSY3NMQ0ZFTmJoMUJFSkdvam5RejczYjEyTDBnaHB1MmxUaHpGdlFhUGVjWk1nTHpWUXJR0gHDAUFVX3lxTE13Vm96VHE3dHZXd2w4YkpydmFYT2lBMUxCdkhBRGNjVTFLdnJGN2dhbkFHSjVFRmIzbzBreEswc0hSRWdsbVhVX3hJenlEblRxc0pmcTFRT3lfSElMRDZncm9jWmVkXzVVYW4tbXlpTEI1WXJvOF9IeUFzTlVRa05lUW1iOTZoTDdnMGhiamdGOVdoQWNDUXg5RHNZWUEtWHdYS0hnSnY4aEM2Y0Z5R1FhaVVQTWhmTGZfbUZOc2tSZXpKWQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Memo.com.ar](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJXbS1uUjlQZ0dHemFmVEJuclBvQzA1cll1QTBpWDFrYWRDMjRkZ2FHR1g0cEpOWW9oaEJWY0JrN1VfVFpzU3g3Y2lBcmJtSlBkbnNKMFRReWpEOEpuaFBkbUhkSl9KN3FXODNSNDFoNTlxNzNuZDdyV1A5Z25TMjAxNVZKa1JUOGNSY3NMQ0ZFTmJoMUJFSkdvam5RejczYjEyTDBnaHB1MmxUaHpGdlFhUGVjWk1nTHpWUXJR0gHDAUFVX3lxTE13Vm96VHE3dHZXd2w4YkpydmFYT2lBMUxCdkhBRGNjVTFLdnJGN2dhbkFHSjVFRmIzbzBreEswc0hSRWdsbVhVX3hJenlEblRxc0pmcTFRT3lfSElMRDZncm9jWmVkXzVVYW4tbXlpTEI1WXJvOF9IeUFzTlVRa05lUW1iOTZoTDdnMGhiamdGOVdoQWNDUXg5RHNZWUEtWHdYS0hnSnY4aEM2Y0Z5R1FhaVVQTWhmTGZfbUZOc2tSZXpKWQ?oc=5)
 
 ---
 

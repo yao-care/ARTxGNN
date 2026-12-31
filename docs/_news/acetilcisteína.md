@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetilcisteína?">
-<strong>Acetilcisteína</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetilcisteína</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteína con 
 <p><a href="{{ '/drugs/acetilcisteína/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (23)
 
 ### [Ojo seco: el calor, los ventiladores y las pantallas pueden afectar tu salud visual](https://news.google.com/rss/articles/CBMiggFBVV95cUxNT09NNXJjTTlTNS1DQjdReXcxYkJVN1lnYU5IcDZqUUZkek5XX19iOUtEX2xHLUlCWTk0N2xLSWgzMkpiMVVaZU1XNVIxZGxrRkdiQThwVEhRVlVnYmU0amdPOEpfcE95UGFpbFZicFh3dTAwakZoRnZnTjRHWVNEOUtn?oc=5)
 
@@ -64,6 +64,16 @@ Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV9
 
 ---
 
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">enfermedad tromboembólica</span> <span class="news-indication-tag">enfermedad tromboembólica venosa</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L2)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+---
+
 ### [La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
@@ -71,6 +81,16 @@ Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV9
 <span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+---
+
+### [“Un deportista joven y aparentemente sano también puede sufrir una enfermedad tromboembólica”](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
+
+2026-12-28 <span class="news-indication-tag">enfermedad tromboembólica</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L2)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
 
 ---
 

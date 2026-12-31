@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 24 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 23 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>24 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>23 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (23)
 
 ### [Analía Franchín reveló que atravesó una operación despierta por su fobia a la anestesia - Filo News](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRVX2FQUFREemlSNS1NYjFFeTJlM01BMlJteEpfYlRHUHJVY2pmMEVEVzZybEh0ZFU1M1MxYmVFdFg0MElZM2ZTTWRKanBFSUlkbHJpb2NzZUphVnc0aGJycmRCaV9iREUwX2NyWnZoaTlQcUFGb2V4NHU2MU0ydDNSZjdXVUNJNkVpOW9UckN3VnFEQnZ4c19WaEY1dWVNU0t0Q2tSUGY1eDBlMnIxMDZZcHJIbVJKOS1kUjhOMHZXZU8zX3Iw?oc=5)
 
@@ -214,14 +214,6 @@ Fuente: [Divinity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtD
 2026-12-02
 
 Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
-
----
-
-### [Nueva fobia desbloqueada: el momento en el que un bache oculto ‘devora’ a un motociclista (VIDEO)](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVRLWURTVFJfckRWU000ZU5aQ0FRVmVJSWJ6dHZZZG0zRlAwd1ZVXy1TNXVjdmxfSjNhdDUxbWxRMXZCUHdEUTVDZUFpdTV3NGtJemloaEdzUkhacWNqWkNvQXVmZUtBTFNFU2VRLXYweC0ySVltcnNlRG56OW1FWHM3WmE1VENvNDZ6alhSZXVuZzFEWUx0bXN2THd1WUowYkRHSWxsYmFCMlRRRmFCaVFXLXVZdEp5dUV4b2tJMjdsLVRZLVItWDJQSmZ3ZXp1T3BpWUhCM1VmS1JxYThXbVJEMk9JUG5JUjcyRg?oc=5)
-
-2026-12-01
-
-Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVRLWURTVFJfckRWU000ZU5aQ0FRVmVJSWJ6dHZZZG0zRlAwd1ZVXy1TNXVjdmxfSjNhdDUxbWxRMXZCUHdEUTVDZUFpdTV3NGtJemloaEdzUkhacWNqWkNvQXVmZUtBTFNFU2VRLXYweC0ySVltcnNlRG56OW1FWHM3WmE1VENvNDZ6alhSZXVuZzFEWUx0bXN2THd1WUowYkRHSWxsYmFCMlRRRmFCaVFXLXVZdEp5dUV4b2tJMjdsLVRZLVItWDJQSmZ3ZXp1T3BpWUhCM1VmS1JxYThXbVJEMk9JUG5JUjcyRg?oc=5)
 
 ---
 

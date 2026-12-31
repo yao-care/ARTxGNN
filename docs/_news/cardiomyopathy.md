@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre miocardiopatía (cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/cardiomyopathy/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
-<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y e
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (11)
 
 ### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjh3Q08ydGkxUWx2VWUxSUdDSjhBRW44VkhLTU1Ia0xtZzktcU9jX0syUmtDWFN6QkdkdFpKYmtqS0VuWWxwd2JmX3FmbWIwMXFSSzZ2SGVJRk5pc2Q3c1d3SmhBSjhiZFZ3WE5sdzh1TTNwa3NiUV8wWk5wUWl1bnBZSGVjZVNGWURFMGJuajRYUzJTeVBhdjRadkgtaUpDRXJKMktYWHZzeDlIbXlzdmNnR2lKUnl0TjRKamlJQm54SFlv?oc=5)
 
@@ -117,14 +117,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV1
 2026-12-12
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
-
----
-
-### [Nuevos Tratamientos para la Miocardiopatía Amiloide](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
-
-2026-12-01
-
-Fuente: [Cedars-Sinai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
 
 ---
 

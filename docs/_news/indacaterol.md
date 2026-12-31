@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Indacaterol
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
+
+### [Qué alimentos ayudan a aliviar el dolor de cabeza tras las cenas de Fiestas - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlNYk5PMEFJZUFtVUVhTDBuT3BCVWNaQjZFMDJ2R3FFcnFMcnVfOXN2TWxsUzBFNzBuejMtVTZxRkwzNWpSLTEyV2VDc29vNnRNWjZOV28tUWpqWnJJd3d3Qnd4X0dTR2ZiUEEyeWZvd1JDVXpaQUxqQWd1ZWxIZXFVb2tCMGFSWkZzb0hwQUZ5REFwR2R4Zm03VlRJQUxaOGNHVFh3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlNYk5PMEFJZUFtVUVhTDBuT3BCVWNaQjZFMDJ2R3FFcnFMcnVfOXN2TWxsUzBFNzBuejMtVTZxRkwzNWpSLTEyV2VDc29vNnRNWjZOV28tUWpqWnJJd3d3Qnd4X0dTR2ZiUEEyeWZvd1JDVXpaQUxqQWd1ZWxIZXFVb2tCMGFSWkZzb0hwQUZ5REFwR2R4Zm03VlRJQUxaOGNHVFh3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnB4MU
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
 
 Fuente: [ContraRéplica](https://news.google.com/rss/articles/CBMingFBVV95cUxPbXVNZW5od0dqYWNnMkR0dUxNM0R2ZUV2Uk1sbjY2QlZqNDNhUzlfTkxDbkd5Ukc2T0cwUzhuaVFqRFphTGh4OXYyZU5YLWpTZjRROTk1NFFDV3dSeERza2lWX051ZnVTMGRPSHNvSE9iLTV3aEVvTGNURmNZYnRoU0x4bHdzY3hCc1NiRjhLS0ZHZHR5TTNRQ19GbndWQQ?oc=5)
-
----
-
-### [Diez alimentos que pueden desencadenar dolor de cabeza y cuándo conviene evitarlos - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
 
 ---
 

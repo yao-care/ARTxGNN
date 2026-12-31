@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Biperideno
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La Libertad Avanza prepara un plan electoral para evitar divisiones provinciales y fortalecer la reelección de Milei - PINAMAR 24](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3l1Z20tOThhX0FfVk1ndXhKVlA2aW8xRVpvc19ieUhVOWVVczBGdnQ2YnI5aktES3BwR0lFTnlqYWlubGpUOWdMQXdaelRmNktKZEtkZHVMS1NWei1UOUktcURRZFJydVEzOGJxeVlxMmo5eC16YVhSWFVydHFOVW92ZlNMU1FNcG1WNThYVG1MNEJRNHg0M1FVbHRsbWNwZF9mSVVnV3FjZGpYampmc2VEaDVMNlk2NHN4clVIZ0VXRGxuNmZqUXplcDFYTWZBcUMyX2FoZFpMM2QzWlFxdm1od2o4U0Z0YmQ0aDhzakZ2c2J4WmRvZHhjOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [PINAMAR 24](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3l1Z20tOThhX0FfVk1ndXhKVlA2aW8xRVpvc19ieUhVOWVVczBGdnQ2YnI5aktES3BwR0lFTnlqYWlubGpUOWdMQXdaelRmNktKZEtkZHVMS1NWei1UOUktcURRZFJydVEzOGJxeVlxMmo5eC16YVhSWFVydHFOVW92ZlNMU1FNcG1WNThYVG1MNEJRNHg0M1FVbHRsbWNwZF9mSVVnV3FjZGpYampmc2VEaDVMNlk2NHN4clVIZ0VXRGxuNmZqUXplcDFYTWZBcUMyX2FoZFpMM2QzWlFxdm1od2o4U0Z0YmQ0aDhzakZ2c2J4WmRvZHhjOA?oc=5)
+
+---
 
 ### [Vecinos grabaron el operativo policial contra el acusado del doble crimen del Plan Tres Mil (VIDEO) - Red Uno](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHc1bjJFWmV5dDFxdWE2S1NpaGNPTGhFVTBuR2JuaTJycUw5OVZtQXhKSkMxVTZfN2xTNFZrYjJxTDZWei1ScFNoNnE0LUVTOXN1Z012ZWhmZERXSl9tSXVyblZseEZxeW1neUVxLWVObGRLeHp0cTVDc09GNi0zVkN5ZmUtaTQxRTVaMXdXMTNxaW1taXhtYU9ZMTBoYVU0U1k4Y0NTUVVrSEp3M3F5SzZCT1g0SjZMVE5jazk5TEdYTGZZNXZpbk1sYm9LY0Q1dmtCd0lvUEY?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [La Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2FsZ1lm
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Rafaela Noticias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXRHVHNERU5UZ1NHT01JRFJoMVh1bTlueGk0Nkl4MjRWeEFHQkFUaVlHYjZzRXdBc3Q3bXpYZDlQUDFzNjY2MHNKSGdNQXNnd1ZUWmJjNm05cFBZODg5MU1tUDJVb1Eta0Z1MGhYRWNjaXFaem9uVXNqR0ZKZFJZZmRWUF9fV0NhUjJ4MUFVSjRjLWQ3d1VLTExERmwtazdGanVHNmozRFMtVFVtdFNPWVlpYkpta25vZGxKVFYtZU1aUdIBvAFBVV95cUxPSGRzRWU2TExsTm1XaHQ3azVITW02YU1EZEN1ZFVjdEhxMUZOU2M0WndRczZyUVhSMzlhOWtVZTA1Z2wtU0wxVDJ0NC1MX09YX0tqRXp0OXJKS2NRZXpwMGhnZzlxSk94dHA2aW0tT0ZQSWlSaE01bWRzTGQtbDBfVkJseXc0bVhZcVgtUGlIS3AtYWxtcHJwQmkxSjdGZ21wNnVqc1paaFpmVU8xOUNsdk5ubXA2MlBuYUFEQw?oc=5)
-
----
-
-### [El campeón descansa: vacaciones y el plan de Ponzio para el inicio de la pretemporada de River](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjJ4MVViTEhHU2FFQUNTM3R5R2JQYVJDVzdIeEtzdER6QWNoT1pMMjZ2VEZWamJMdC1qRDZMdWlWWU5yT1NVU0dIM0l4RF9YYk1TeC03cFFlUVliYTF2eDV6ZjRyX2JfS1llSEgtZmRsNzBOdTJlZmpHOWVrWW5DQWg1bFE2X3dTYTUwNmh2UDlKMEM5bDIza0p1dmo1ektWWEI3bkFiX3JOZnRr0gGyAUFVX3lxTFBOc1FUMW5TMGpJdUZMMzgyN1Z3aU1rVEM0WndlSEVsYm5rUzFEcGtnZklBT2lQX0FkbXZaenA0ZHBGNmZHa3YyeUJWQjc3VGdvbTZ5VDVkeHRWUVBuMWJSQ0hUMnNuYXF6cXl5ZG9NU1ZJTzU2MGd2NEtMTWQ3WUdNeWVEdGxvQUxRb0JoZTU3enRJWnM3bVFnamNHY2pSb0I4d0tZWndxOVNsSDVmdzFzVEE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Olé](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjJ4MVViTEhHU2FFQUNTM3R5R2JQYVJDVzdIeEtzdER6QWNoT1pMMjZ2VEZWamJMdC1qRDZMdWlWWU5yT1NVU0dIM0l4RF9YYk1TeC03cFFlUVliYTF2eDV6ZjRyX2JfS1llSEgtZmRsNzBOdTJlZmpHOWVrWW5DQWg1bFE2X3dTYTUwNmh2UDlKMEM5bDIza0p1dmo1ektWWEI3bkFiX3JOZnRr0gGyAUFVX3lxTFBOc1FUMW5TMGpJdUZMMzgyN1Z3aU1rVEM0WndlSEVsYm5rUzFEcGtnZklBT2lQX0FkbXZaenA0ZHBGNmZHa3YyeUJWQjc3VGdvbTZ5VDVkeHRWUVBuMWJSQ0hUMnNuYXF6cXl5ZG9NU1ZJTzU2MGd2NEtMTWQ3WUdNeWVEdGxvQUxRb0JoZTU3enRJWnM3bVFnamNHY2pSb0I4d0tZWndxOVNsSDVmdzFzVEE?oc=5)
 
 ---
 

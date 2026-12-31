@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>34 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (34)
 
 ### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
 
@@ -381,16 +381,6 @@ Fuente: [Diario Libre](https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3Q5
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnlOalZkR29QdS1odTVUMlJxRmFQLTJOaDlPM0UxUFN6TVFCQ3Y0MzcxdG4tNFpXUW5KNV96X0NUWENuZGtqckZ1QVNJY1dTRWFueDlTUWotMTJMRFQ5SFZCT2g2WHZnZzh0dVhKWjhZc25pbGkzbmQ3M0FiZ19YNVB1MWZLOTBkQ1dtN1U1cVRxQUI4Qk82OHdPQ3ppelBXbG9LSnZiRGNtemswVllGb1NQVl9KRGFXNlU1dnlNTC1ybUU?oc=5)
-
----
-
-### [Día Mundial del Sida: Celebramos la llegada de los primeros genéricos de lenacapavir y pedimos al Gobierno que mantenga la financiación mundial contra el sida - Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
 
 ---
 

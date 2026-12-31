@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
-<strong>Acetazolamida</strong> tiene actualmente <strong>20 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamida</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamida con la
 <p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (19)
 
 ### [Lupillo Rivera tuvo que ser operado por una obstrucción intestinal - 88.9 Noticias | Noticias en Vivo | Información Que Sirve](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkI0U2JiQ3NFNkg0b0ZkT1JycW10TmxGdVpRaWRMcXN5RXZUaGcwOHNfSDVrSzZpTldseEFVbEJlWTJ2Sll4aENabmdNd3VsSUlUaVlQdHNLbVBSNFhQUmpZZUtSZ1J6MEJqSDJZd2k3VlBuaDU4RE5sdTV0Z1BOVy1Ial9Gd0tkTVVtSVpuOEtrRHVvMkxlbFNHYzZhVl9P?oc=5)
 
@@ -231,16 +231,6 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMilwJBVV95cUxPa2djc1M
 <span class="news-basis">Relación: “obstrucción intestinal” → indicación predicha «intestinal obstruction» (L5)</span>
 
 Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUJ4Y0JQbkR0d1prZ2lDc3QzeGFNa1g4a0pGeWlYV2dDYjB6V0p2T2tmN0h2NVlPeXY3ZkpxMUw5UmZwVTdCWFQ1cktFM2J6UENVUVJqdW81S0xJbGpNQllCZml2aXBORDZMRG5CaXNCT29rZlFRV1liWnAzM2VQQUs0eUwzRmFqWlF0NlROUFhxTHVrVlZEeVY4YURRMG9ZTFpieC0wdjbSAbwBQVVfeXFMTVBoVnZaRXNpUE1HMTZEMnRWN0ZyV1VlSjlVZGV2Z0ZZRm43WHJJOTZYd0VLMzlkb2FOWk9nOUVkQ2xEQkNnRGFKUmJBck10T0dCcVBsQzhOeFNiX1JkRFdvcHRHQTNMVHBXMTdKX01Jemw4NFBRSjRaanVqcC1oWVlGV2VEcUhncnVDaTV1Tm8tdUdBQTJHYVptNzcwLXdEeUxZY3NQOXI0YS1SR1ZrTFRHTXVXRGZSUUFVOEQ?oc=5)
-
----
-
-### [Nuevos Tratamientos para la Miocardiopatía Amiloide](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
-
-2026-12-01 <span class="news-indication-tag">miocardiopatía</span>
-
-<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
-
-Fuente: [Cedars-Sinai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 13 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 12 noticias, 2 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre trastorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>12 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (12)
 
 ### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
 
@@ -126,14 +126,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjN
 2026-12-02
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0QmY3MGRtOVNtWGduazNHNVlaeVVEOTZUUjM1M1JPbzQxZWNTZkE5VzdfcWUtdUJTeVZ6QW9icUVNWFBXR0tpWml2MXRjU2QyQ3hUbl84WjNxMTBXRjJ3Xzdmc0otZ1BmT3ItbEVGNXk4c3pET2RQVW5JY3p0TTN6QWwtek5XSEphX3JGM3pPUlVOUjVRT1h0N2h3QjJBcVJjb3BHbTBUM3M4RGFLdkpuTTNm0gG-AUFVX3lxTE54dXhwZEFCUHNHcEdYM202VUpUQ012TDJUaUdRTUlDazhUZ3JzU1VVZlI0bnJmVVMzTmU5ei11dUJqdEk4aU1uenoyV21haXJKV0RZeVFKa2lmX290SmQ5cElfZTdRTFB3czN6X19SYm5zMlktT0FsTnBlVi1tRzFJNjJzbjBValNWc1dHWDkzQ0pqUEVndG5DTEpoZ0QwZmkwNkFVNEdwaGxXLXNibm9TUXZ2YlpwV3VzZjJONnc?oc=5)
-
----
-
-### [La nueva bipolaridad: EEUU y China se necesitan mutuamente - El Tribuno](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1J4UmVUTk1CVEFXdHE3Y2IyMmFIUUFVRlFhOTVZRWloQlZFVW9oMHd6bkhrdGo5dDI5Zk43aEl3bjhUdU5lS191ZjM5bVpGbmQxZ0JCQzRzWFZ1QXBtWFptZ0NhcVphX2tOY2RZZURZZEd4Rm1uWElYSjhFblhhVWo3VFQ0Q1N1aDVFSW9yeWVNUHdXWUZVcnFSWjZUS1ZsT1ZFcTBJTXpVN0I1aFHSAbMBQVVfeXFMTllhaks4UGJEWE52SDF1VWhuSlNaaG9vSU41Y3JkRWlaUFljOGtzcjEwal8xdXBaLWhxdUpObnRHSlVHMW9HMFNCSi1uci1CaFktcW1jaEhucWFEQXRha29fRjJfZXlPakpEc1FETlJMUXpYN2ZPQUt0Z3BMdTBlS2dKSWtEeGxVZXE2OWhCMHI2eUR5d2RTbVk1VXhLSWtTUXhPMXF2Tjc4VGw1WWJvZmtPSXc?oc=5)
-
-2026-12-01
-
-Fuente: [El Tribuno](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1J4UmVUTk1CVEFXdHE3Y2IyMmFIUUFVRlFhOTVZRWloQlZFVW9oMHd6bkhrdGo5dDI5Zk43aEl3bjhUdU5lS191ZjM5bVpGbmQxZ0JCQzRzWFZ1QXBtWFptZ0NhcVphX2tOY2RZZURZZEd4Rm1uWElYSjhFblhhVWo3VFQ0Q1N1aDVFSW9yeWVNUHdXWUZVcnFSWjZUS1ZsT1ZFcTBJTXpVN0I1aFHSAbMBQVVfeXFMTllhaks4UGJEWE52SDF1VWhuSlNaaG9vSU41Y3JkRWlaUFljOGtzcjEwal8xdXBaLWhxdUpObnRHSlVHMW9HMFNCSi1uci1CaFktcW1jaEhucWFEQXRha29fRjJfZXlPakpEc1FETlJMUXpYN2ZPQUt0Z3BMdTBlS2dKSWtEeGxVZXE2OWhCMHI2eUR5d2RTbVk1VXhLSWtTUXhPMXF2Tjc4VGw1WWJvZmtPSXc?oc=5)
 
 ---
 
