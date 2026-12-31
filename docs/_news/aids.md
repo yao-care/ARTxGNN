@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 35 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 34 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>35 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>34 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (34)
 
 ### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
 
@@ -301,14 +301,6 @@ Fuente: [Primera Edición](https://news.google.com/rss/articles/CBMiwwFBVV95cUxN
 2026-12-01
 
 Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVG5NcktWXzg3YlVUSFBsekxNRW5MSm9ybTR5UWdOeWVYRXBUaDBuZElhdnJLaUR4c0x2czVCT2RIYjRRSzBvQW11UFZBZ19JSjlCQ2ltSFU2eXpOVGpDZXR0REdJdXJxZGJrMjU4SEdId19qdG9pREl1TXJERUlONDBn?oc=5)
-
----
-
-### [La Región alcanza la tasa más baja de nuevos casos de sida - Alcantarilla Digital](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSENicW1BNHRJMHgzWHlpcG5ZakxBNXdidUtMT19WcXVzcUZSc0hNSHdVRGFWTS05TTRPaGJMQnY4ZVA3aUpub1hBb0tYUnJRaUtvMG1acUtXUExWbVhINzc0ZlVkSG91VFh1R1ptNnZsaVZlMkMyZi1FY2FBR0I2cGdZcjM0TE1wb0JOcXo2UDdqVW5pSnE4S3RpNWk5d3Ftb0l6ag?oc=5)
-
-2026-11-30
-
-Fuente: [Alcantarilla Digital](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSENicW1BNHRJMHgzWHlpcG5ZakxBNXdidUtMT19WcXVzcUZSc0hNSHdVRGFWTS05TTRPaGJMQnY4ZVA3aUpub1hBb0tYUnJRaUtvMG1acUtXUExWbVhINzc0ZlVkSG91VFh1R1ptNnZsaVZlMkMyZi1FY2FBR0I2cGdZcjM0TE1wb0JOcXo2UDdqVW5pSnE4S3RpNWk5d3Ftb0l6ag?oc=5)
 
 ---
 

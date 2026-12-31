@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>4 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <li><strong>Indicaciones predichas (9)</strong>:<ul>
 <li>arteriosclerosis intracraneal (intracranial arteriosclerosis)</li>
 <li>Monckeberg arteriosclerosis</li>
-<li>priapism</li>
+<li class="indication-matched">priapism<span class="indication-tag">📰 priapismo</span></li>
 <li class="indication-matched">ischemic disease<span class="indication-tag">📰 isquemia</span></li>
 <li>May-Thurner syndrome</li>
 <li>livedo reticularis</li>
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Priapismo: aumentan los casos en jóvenes por el uso de inyecciones para prolongar la erección](https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">priapismo</span>
+
+<span class="news-basis">Relación: “priapismo” → indicación predicha «priapism» (L5)</span>
+
+Fuente: [ORAIN](https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5)
+
+---
 
 ### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
 

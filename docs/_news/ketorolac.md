@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketorolac. 3 indicaciones predichas."
 permalink: /news/ketorolac/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Ketorolac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketorolac?">
-<strong>Ketorolac</strong> tiene actualmente <strong>33 noticias</strong> y 3 indicaciones predichas.
+<strong>Ketorolac</strong> tiene actualmente <strong>34 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (33)
+## Noticias relacionadas (34)
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
 
 Fuente: [El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
+
+---
+
+### [Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación original</span>
+
+Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
 
 ---
 

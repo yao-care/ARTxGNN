@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Zonisamide. 9 indicaciones predichas."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Zonisamide?">
-<strong>Zonisamide</strong> tiene actualmente <strong>39 noticias</strong> y 9 indicaciones predichas.
+<strong>Zonisamide</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Zonisamide con las �
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (40)
+
+### [Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjuntivitis (conjunctivitis)» (L5)</span>
+
+Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
+
+---
 
 ### [La fibromialgia en Jerez: AFIJE culmina el año con mejoras en fisioterapia, psicología y empoderamiento femenino - Diario de Jerez](https://news.google.com/rss/articles/CBMirAFBVV95cUxNalREcDV4SGIydUlFbzJrdzVHR3pFS2ZHRFBPZl9DSkdRTG10V3F1VEFxUmUwZGNoeC1PYmFUa3pNTGQxdDVhM2F1TzRXWnMtTnhucHJBMklPQWplRm5vT2pDSXVSRG85S0hmY3lDRm1mRW52U0U5ektEa0xqTnBLR0gycUg1dzRaN3RFaGxtYllOZ29IUmxOZnB5Nk5OdWxNOWs2UXdFcTFqUk1k0gGyAUFVX3lxTFBBb2FPVENVME01UE84RGhnaS1XZHZxbzh4WlJxV0tpSlc0VW8zbjEzUWtCQmhxcllhRFR4U3JoaVBWd2ZNTVFkVGx1NGhLbGdBandEaXk5RnpwaGF0TVBwUFlTbmJHajFvTnRJZVlKUTZaZ0pPQ0JPQm45a1VodzRxT3ZjaHV4Z1lVNmxJNm13Q0J5NGtOZmZxRlpiaDIwdFlVS1kxLTFLYVZVMG1SakcydHc?oc=5)
 
