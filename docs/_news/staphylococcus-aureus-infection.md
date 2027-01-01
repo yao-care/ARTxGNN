@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Staphylococcus aureus (staphylococcus aureus infection). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre Staphylococcus aureus (staphylococcus aureus infection). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/staphylococcus-aureus-infection/
-last_modified_at: 2026-12-16
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Staphylococcus aureus (staphylococcus aureus infection)?">
-<strong>Staphylococcus aureus (staphylococcus aureus infection)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>Staphylococcus aureus (staphylococcus aureus infection)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «Staphylococcus aureus
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (3)
 
 ### [Una combinación con glicina y un antibiótico muestra actividad frente a Staphylococcus aureus - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1dnV0NUMEgyb3B4RzJ6RUJobUhJZm9PYnNBUm5kR0d6S2ItM1hqaGdqTG1LbmNHbkQzbzBHUHB6dGVvR3paRDdDUmhuTFVSbk1xT0M5QzdxS0t1YUtjX2stOFdrRUpqRG5hNnlicUVvdGJUTGhQRk1RVDZMT1E0RFFidHA0X2czZFJFMkFyX3pSRm1mNzg2Vll5b3JQczVIYXhVV05pYV9Uc1BiZXNCeDZ2eDZPS2oyN29WNklIb1A?oc=5)
 
@@ -53,14 +53,6 @@ Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUl8yb
 2026-12-12
 
 Fuente: [BeSoccer Livescore](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUUtNTNFeE1xQmRYaXl3TkhOdDRDMXV6WnV4QVJESTZwMFE0LVBHNjI4VTNGQ21CeEZMd0NuX1JxaHBnU0tJeGl4UWpTRlkzLVNvZk5LMElTN2E5cWJoTjRBeXMwM3I4RThLSGpHOU1iT1hNMGZRelBoTzFXdkVfRmZwTkw1RUltUlhMRUNVNlpGZHowRk04?oc=5)
-
----
-
-### [Retirado del mercado un lote de un cosmético debido a la presencia del microorganismo 'Staphylococcus aureus'](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGFVamJMWk1rbjRERmxmTDM2Q05CckRkQlVwblJmMWZRSXdIMHBpeTlaQk1xVnRIbG01aktqR1c1dWxTcWpNLXROOUNLX0VmSDdxMldmTFVuc0dQWURFbjExZldGa0duVk1zd2ZYYUlRcGxzMWpsU0hobEFtc0Z4dy0waw?oc=5)
-
-2026-12-02
-
-Fuente: [Zamora24horas](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGFVamJMWk1rbjRERmxmTDM2Q05CckRkQlVwblJmMWZRSXdIMHBpeTlaQk1xVnRIbG01aktqR1c1dWxTcWpNLXROOUNLX0VmSDdxMldmTFVuc0dQWURFbjExZldGa0duVk1zd2ZYYUlRcGxzMWpsU0hobEFtc0Z4dy0waw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre retinopatía diabética (diabetic retinopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre retinopatía diabética (diabetic retinopathy). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre retinopatía diabética (diabetic retinopathy). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre retinopatía diabética (diabetic retinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre retinopatía diabética (diabetic retinopathy)?">
-<strong>retinopatía diabética (diabetic retinopathy)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>retinopatía diabética (diabetic retinopathy)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «retinopatía diabéti
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Retinopatía diabética se asocia con más deterioro cognitivo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
 
@@ -69,14 +69,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMV
 2026-12-04
 
 Fuente: [Así es nuestra vida](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWNhM3JSbW9tWVFkRTR5azJlc0hDRmJGakR5YXB0OUcxYkVWV3lyck9McDBOTzNmSE9sczB6eUJmVGRveGtWc1ZIVGREN21nNVZaai1KaVZlWGlORGljMFpZRmRKeVEtaFlNWkVsQUFDRUxzVjJLdWFEVkpwQjNNWUx6U21sRFExLVhybnhEOWZ3TmNjODhPNzVvcW8xT182V2Nxa1QwYV9DODhXbHhIZWtKdGNYcE95M2c?oc=5)
-
----
-
-### [Retinopatía diabética: Daños ocultos incluso cuando la visión permanece nítida.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
-
-2026-12-02
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEdmV0dMVUdSWE1XTGVfV2xnTkF3UVFpeGFWazBtQVoxa3JQdEw5SDdMdGVoaTFySi1GdzFreFFQLU9yNmtwYnRtNUFpT09pbW5QX1BHeVJMem9GcDZSQUswMF9HcDVOVUFhNS1VVjJhcTZWTU5QcGVvY0I0bGdueGtfcGtBOTM2T2F6cUxCUTY?oc=5)
 
 ---
 

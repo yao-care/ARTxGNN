@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 26 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 25 noticias, 5 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>26 noticias</strong> y 5 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>25 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (25)
 
 ### [Danza mostró "foto" del Vilardebó: 50% de internos vivía en la calle, 38% fueron derivados por la Justicia y 35% estuvo preso; la mitad tiene esquizofrenia - El Observador](https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5)
 
@@ -233,14 +233,6 @@ Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMipgFBVV95cUxOO
 2026-12-02
 
 Fuente: [Médicos y Pacientes](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU4tVURJaWgyNmVuZzFwYm5pWFVqUFhYaENWczdxbkg1enJLbVJscUp2c1RfbU9zQTk4MDZnWGp5NDBSYWt6dU5lM1l2a2NOeGNKUE1udTZxakx3VXRRY0RxVGllRmVKQUw2a3k5eU1rTDl0WEZuUmxMTk1DSGJ1aEg1TGxaRWZzMUpHZ0t4WUQ5c2duZlpURUZDZ0FXTnliQVNwemRQM09GOV9CNGFmOEd4QldsX1R3ZUR2NVNKbw?oc=5)
-
----
-
-### [Crean un modelo de mini cerebro capaz de distinguir la esquizofrenia y bipolaridad con un 92% de precisión](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0QmY3MGRtOVNtWGduazNHNVlaeVVEOTZUUjM1M1JPbzQxZWNTZkE5VzdfcWUtdUJTeVZ6QW9icUVNWFBXR0tpWml2MXRjU2QyQ3hUbl84WjNxMTBXRjJ3Xzdmc0otZ1BmT3ItbEVGNXk4c3pET2RQVW5JY3p0TTN6QWwtek5XSEphX3JGM3pPUlVOUjVRT1h0N2h3QjJBcVJjb3BHbTBUM3M4RGFLdkpuTTNm0gG-AUFVX3lxTE54dXhwZEFCUHNHcEdYM202VUpUQ012TDJUaUdRTUlDazhUZ3JzU1VVZlI0bnJmVVMzTmU5ei11dUJqdEk4aU1uenoyV21haXJKV0RZeVFKa2lmX290SmQ5cElfZTdRTFB3czN6X19SYm5zMlktT0FsTnBlVi1tRzFJNjJzbjBValNWc1dHWDkzQ0pqUEVndG5DTEpoZ0QwZmkwNkFVNEdwaGxXLXNibm9TUXZ2YlpwV3VzZjJONnc?oc=5)
-
-2026-12-02
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGlaR3c0QmY3MGRtOVNtWGduazNHNVlaeVVEOTZUUjM1M1JPbzQxZWNTZkE5VzdfcWUtdUJTeVZ6QW9icUVNWFBXR0tpWml2MXRjU2QyQ3hUbl84WjNxMTBXRjJ3Xzdmc0otZ1BmT3ItbEVGNXk4c3pET2RQVW5JY3p0TTN6QWwtek5XSEphX3JGM3pPUlVOUjVRT1h0N2h3QjJBcVJjb3BHbTBUM3M4RGFLdkpuTTNm0gG-AUFVX3lxTE54dXhwZEFCUHNHcEdYM202VUpUQ012TDJUaUdRTUlDazhUZ3JzU1VVZlI0bnJmVVMzTmU5ei11dUJqdEk4aU1uenoyV21haXJKV0RZeVFKa2lmX290SmQ5cElfZTdRTFB3czN6X19SYm5zMlktT0FsTnBlVi1tRzFJNjJzbjBValNWc1dHWDkzQ0pqUEVndG5DTEpoZ0QwZmkwNkFVNEdwaGxXLXNibm9TUXZ2YlpwV3VzZjJONnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Priapismo: aumentan los casos en jóvenes por el uso de inyecciones para prolongar la erección](https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5)
 
@@ -90,16 +90,6 @@ Fuente: [Noticias Endovasculares](https://news.google.com/rss/articles/CBMikwFBV
 <span class="news-basis">Relación: “isquemia” → indicación predicha «ischemic disease» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWs0VUJoYkltY1gxNTlmenF5bXhwSk5lczVtemxRX2ZfaUtQNzktbk1mLWxHR2RUMlRWVlJmdDUtejRjQTc1T1JDYW43bUtvOWQ3cHpUN3VWUlh1N1VveVU1ZzAwS0NCSmJOMFpjV1RXcGtSSkJkdlNmRU96VTZLYkUyQ2x6NnYwZjA4VzVqLXl0TWV0X2dqcElfQUFrX20ydFg1Q2tydk9YaTdWRjAtUU0ybDQxYXlLNW8zYm5wONIBugFBVV95cUxNZk5mV0hidDFLeU8wM0IzRVZBQVJkZENDYnhjbU5waXk2em1TOWJIRDRQSmJiRkYyOFB2Q0ZvbkpaelZzSnhRLWpOd0RLVllhcV9yVzRwVF9jOXZuVy1hb19oX1lxU2o2NFluRGVwN1oyQV9waVFpRWY4WTEyLWtONVhnMTM2UWs3R0R3Ml82dkMyUUJFbUNkQ0h6UERuRGRTaXd6OHg4SHoxcnFVRHdmeUVaZkJhZGwtRWc?oc=5)
-
----
-
-### [Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">isquemia</span>
-
-<span class="news-basis">Relación: “isquemia” → indicación predicha «ischemic disease» (L5)</span>
-
-Fuente: [Cubalite](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
 
 ---
 

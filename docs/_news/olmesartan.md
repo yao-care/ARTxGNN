@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Olmesartan. 10 indicaciones predichas."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Olmesartan
@@ -151,6 +151,16 @@ Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### [Migraña: náuseas, irritabilidad y “niebla mental” también pueden ser parte de los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzO
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
-
----
-
-### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Dexketoprofen
@@ -171,6 +171,16 @@ Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkxhTGtS
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
 
 Fuente: [La 100](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU1VsR2pNSHV6YlJYeU5RTzV0U2t0Y2FqTUVhcXU1aThVV1hlLW5lVkxLRUVQMDNtY1YxZWlDOWJHbkFtaVM5emtjXzgzQ3dmb1hKVXlZMzd6ZThxRndZSGVkeG1jS1VwYW1jbjFpNmJUdE51MDhucDNXbmpubnF3M0JpWkRWSVJVbnN4YkhGTld1Z1JCUTlKcEw4d0t2Y1Y1S2hodmJpWW93R3hVX0otb2xzOWlHeHlySXV2dkRtaDcwWVFXajJTYkk3VjhsTEc0YU1xV05tTmh0cTR1Wk1udlkwUXRqMTFqb1ZvSjZ3bWdxWjhaZlE?oc=5)
+
+---
+
+### [Migraña: náuseas, irritabilidad y “niebla mental” también pueden ser parte de los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Universidad de Jaén](https://news.google.com/rss/articles/CBMixwFBVV95
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
-
----
-
-### [La justicia niega la incapacidad permanente a una cuidadora de Córdoba con discapacidad, fibromialgia y depresión](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNUdPcEwwUXZNeTJtQzF6QXdQRVpGYWtTeXc2Y0NiNFVqR0JSQ2JqYkZkOHo2QWdoaUtzc1NYQjFDOFV4VFVRT2pNdzlSWXRQSDJpR2R0QXdBMkp5Zk9QMFRDZlRhWC0tMFF1Y2VaWmVfWERpeXJLRmxlNjBxWFFMTmpLaG9NUXVtYWRDekJWY0dTY3NHV0NySlJVOUVSRFNkMDZ4MXEtQVVpa2NrN3N5LXNHNGV1QUd0QXhfb0hCS1ROeUY2azJ5T2lhWm1lLVhBLXFab2xYdVFPdEJLQTVWeTV4NEpNYTZLT0dHQ2lzV3JDWDA?oc=5)
 
 ---
 

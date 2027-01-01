@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Zonisamide. 9 indicaciones predichas."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Zonisamide?">
-<strong>Zonisamide</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
+<strong>Zonisamide</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Zonisamide con las �
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (41)
+
+### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
 
 ### [Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
 

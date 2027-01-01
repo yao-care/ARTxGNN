@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazol. 10 indicaciones predichas."
 permalink: /news/tinidazol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Tinidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazol?">
-<strong>Tinidazol</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazol</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazol con las ú
 <p><a href="{{ '/drugs/tinidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (28)
 
 ### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
 
@@ -321,26 +321,6 @@ Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43R1VPWUs
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tVVMteENiM1JJdUtZcHY1VHdiNmNUT0tPcDM4dFU3Q0JZLWZlNXFPR0xsNksxaFVId2NTXzRKSFppaWFmZ2hFbXVyRVNCeDAwU2c?oc=5)
-
----
-
-### [Concepción del Uruguay conmemoró el Día Mundial del Sida con una jornada de testeos rápidos y gratuitos - La Prensa Federal](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUhscmZROF9lX1drdll5VG5mRDVhM281WXNRNldzTjhCeW8yTWdJYVE4Uy1SYU05S2FsOUpfN05EYnhNU0RWc3FWSkU5MjJIMVR0WTdHM3R2bFdqb1QwdTVsWjZ1eWFLSE54b2wyVjhvNEVmSDkzQUJmSW16eXR3UTV6dGJfZ1kzVzFwdjk0M2N2ejQzYlJvOTBWUzlkcl9LTzVLSWNCZEVHMXcwMlJTLURPeG9la2tKSTMyUGdmb0R1NC1GZmt0UjR0aDB1WVQ4NnBQTmZ3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [La Prensa Federal](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUhscmZROF9lX1drdll5VG5mRDVhM281WXNRNldzTjhCeW8yTWdJYVE4Uy1SYU05S2FsOUpfN05EYnhNU0RWc3FWSkU5MjJIMVR0WTdHM3R2bFdqb1QwdTVsWjZ1eWFLSE54b2wyVjhvNEVmSDkzQUJmSW16eXR3UTV6dGJfZ1kzVzFwdjk0M2N2ejQzYlJvOTBWUzlkcl9LTzVLSWNCZEVHMXcwMlJTLURPeG9la2tKSTMyUGdmb0R1NC1GZmt0UjR0aDB1WVQ4NnBQTmZ3?oc=5) · [laGacetaOnline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTEdvVlB2N0xwU2VhYlg1Sy1mcUtacl9NOGZmOVZFYk9Zc0ZQR29Qc2ItUm5Yd1pWOFQxMGFTbmFlSlBaQmdCSEZIeGsyV3JudE9fSThZTDcybG9vMHBjSkw4Qk1xMDM4bGZTcTJpcG5iYTZCZk55RlZrVG80WFcwVXJwblRQM0RvazFrY2M0QWRtRG9aSXBYMkI4aTlvRDg0MEdDVUJfeGtCRkhxbEtyREhCMWV4aW15Mm9pdldKQTlfSlJKSHZia1JNeXJLN1FuY1h2bFh3NXBDQQ?oc=5)
-
----
-
-### [Se realizará un encuentro sobre VIH/SIDA para adolescentes y jóvenes - Campana Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkVmN2NoRjc3aXFLVG5BU0hLYmxOb3BsVDRuRFpxWjEtZmhrN0dKQkR5bWw3eS1oZThfaGo1NU5ZeU4xMW5zRW5abERHRDc4M2o0VWVweVp4NGtsOUdkM1U2NDJOZkRWcVlYQnMxcFhIUmJ6VzJVS1RkQ3hLR2YxM0dNaGhodWdHNVF4cnI1SXAtNVczWnVWaU9EV2w1bjBZaVMzVGd5NVJqMTk2ZXc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [Campana Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkVmN2NoRjc3aXFLVG5BU0hLYmxOb3BsVDRuRFpxWjEtZmhrN0dKQkR5bWw3eS1oZThfaGo1NU5ZeU4xMW5zRW5abERHRDc4M2o0VWVweVp4NGtsOUdkM1U2NDJOZkRWcVlYQnMxcFhIUmJ6VzJVS1RkQ3hLR2YxM0dNaGhodWdHNVF4cnI1SXAtNVczWnVWaU9EV2w1bjBZaVMzVGd5NVJqMTk2ZXc?oc=5)
 
 ---
 

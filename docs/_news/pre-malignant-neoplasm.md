@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre lesiones precancerosas (pre-malignant neoplasm). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre lesiones precancerosas (pre-malignant neoplasm). 1 noticias, 1 medicamentos relacionados."
 permalink: /news/pre-malignant-neoplasm/
-last_modified_at: 2026-12-05
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre lesiones precancerosas (pre-malignant neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre lesiones precancerosas (pre-malignant neoplasm)?">
-<strong>lesiones precancerosas (pre-malignant neoplasm)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>lesiones precancerosas (pre-malignant neoplasm)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,21 +30,13 @@ Esta página reúne las últimas noticias de salud sobre «lesiones precancerosa
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (1)
 
 ### [Cao Thien Trang: Diagnosticada con lesiones precancerosas, a sus 33 años disfruta de una vida plena junto a su marido.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNIbmJFRlNhMmFUeE84Zk9rRG92ZGxGQ1oyN2FSbzF0bmJNelhJZkxMZnBJT3JMTEhiOFNkVGcwRk4taUYzRGlLSTVSd1BEVk9CNVI2Z3VheDdkQ2I2MF9EeFN1bjhLdnU1STI2UHhNZ2lhazlfVWxvQ3JXcm5HeUYzWFk3T21EenF2U3VQQlprMVBpUzhLbUxxdzU?oc=5)
 
 2026-12-03
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNIbmJFRlNhMmFUeE84Zk9rRG92ZGxGQ1oyN2FSbzF0bmJNelhJZkxMZnBJT3JMTEhiOFNkVGcwRk4taUYzRGlLSTVSd1BEVk9CNVI2Z3VheDdkQ2I2MF9EeFN1bjhLdnU1STI2UHhNZ2lhazlfVWxvQ3JXcm5HeUYzWFk3T21EenF2U3VQQlprMVBpUzhLbUxxdzU?oc=5)
-
----
-
-### [¿Por qué las lesiones precancerosas del estómago no son visibles en la endoscopia después de un año?](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG92b3VmU1lJNDg5QXNhWVM3d243WGcwMzFEeV9DQkl5STZxNEdITWRLd19zM2l3NFNzZHBld0F1Zlpqc3UtalAxQ0NMR2RVU0ctYmxFdnFoM1FBLVNvOWpiOXlKTmpCRlJBdXV3N213amo5SDhpWVo3ZGd2a3dOZkRWNFRTdFRGd21jcm9XV2d2ZnUtNzJB?oc=5)
-
-2026-12-02
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG92b3VmU1lJNDg5QXNhWVM3d243WGcwMzFEeV9DQkl5STZxNEdITWRLd19zM2l3NFNzZHBld0F1Zlpqc3UtalAxQ0NMR2RVU0ctYmxFdnFoM1FBLVNvOWpiOXlKTmpCRlJBdXV3N213amo5SDhpWVo3ZGd2a3dOZkRWNFRTdFRGd21jcm9XV2d2ZnUtNzJB?oc=5)
 
 ---
 

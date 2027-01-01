@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre isquemia (ischemic disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre isquemia (ischemic disease). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre isquemia (ischemic disease). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/ischemic-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre isquemia (ischemic disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre isquemia (ischemic disease)?">
-<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>isquemia (ischemic disease)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «isquemia» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (3)
 
 ### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
 
@@ -53,14 +53,6 @@ Fuente: [Noticias Endovasculares](https://news.google.com/rss/articles/CBMikwFBV
 2026-12-10
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWs0VUJoYkltY1gxNTlmenF5bXhwSk5lczVtemxRX2ZfaUtQNzktbk1mLWxHR2RUMlRWVlJmdDUtejRjQTc1T1JDYW43bUtvOWQ3cHpUN3VWUlh1N1VveVU1ZzAwS0NCSmJOMFpjV1RXcGtSSkJkdlNmRU96VTZLYkUyQ2x6NnYwZjA4VzVqLXl0TWV0X2dqcElfQUFrX20ydFg1Q2tydk9YaTdWRjAtUU0ybDQxYXlLNW8zYm5wONIBugFBVV95cUxNZk5mV0hidDFLeU8wM0IzRVZBQVJkZENDYnhjbU5waXk2em1TOWJIRDRQSmJiRkYyOFB2Q0ZvbkpaelZzSnhRLWpOd0RLVllhcV9yVzRwVF9jOXZuVy1hb19oX1lxU2o2NFluRGVwN1oyQV9waVFpRWY4WTEyLWtONVhnMTM2UWs3R0R3Ml82dkMyUUJFbUNkQ0h6UERuRGRTaXd6OHg4SHoxcnFVRHdmeUVaZkJhZGwtRWc?oc=5)
-
----
-
-### [Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
-
-2026-12-02
-
-Fuente: [Cubalite](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
 
 ---
 

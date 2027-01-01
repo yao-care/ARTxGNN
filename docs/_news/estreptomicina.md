@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Estreptomicina. 10 indicaciones predichas."
 permalink: /news/estreptomicina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Estreptomicina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Estreptomicina?">
-<strong>Estreptomicina</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
+<strong>Estreptomicina</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Estreptomicina con l
 <p><a href="{{ '/drugs/estreptomicina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (12)
 
 ### [Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
 
@@ -161,16 +161,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTdJdF
 <span class="news-basis">Relación: “enfermedad de Lyme” → indicación predicha «Lyme disease» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZmYyR0RrTVdZcFNKNk9Jd0xxWjN0S3liQnVrelRPWUhNVnhpdUhZV1FJREZEWmYtc1Zmai1teWRlZF90c2xFdjFOWTVYQlFfcE42aXhiY3hpM3l0RUtPWHNUVnJ2a3A1ZGtKeUxR?oc=5)
-
----
-
-### [Video:El Dr. Bush habla sobre la enfermedad de Lyme-Manual MSD versión para público general - MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">enfermedad de Lyme</span>
-
-<span class="news-basis">Relación: “enfermedad de Lyme” → indicación predicha «Lyme disease» (L5)</span>
-
-Fuente: [MSD Manuals](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVZNSjg1N1ByYklVeDZ2ZjlZalNTaWZKVmNnZEJqVmprc1hYcEFRQnd5WXcxNDVuMGF3ME9LM19BMGl4bm1HZ0xLd19wcXBZTTVhWXh5MDlKRHY1Mk05N3Q0RGYxSmhHd2FWc2g1WGNOZ3JJS2tfUFlhcmhlSEtnQ19ORktKM2tpT05JTVNTWnVYaGZ2YVBma2ZR?oc=5)
 
 ---
 

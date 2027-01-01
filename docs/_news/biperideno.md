@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperideno. 10 indicaciones predichas."
 permalink: /news/biperideno/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Biperideno
@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 
 ## Noticias relacionadas (50)
 
+### [TDAH infantil: dos tipos de cerebros diferentes identificados](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUk5SRVVmRnhGU2psMno0djQtZGdKdU1odGJabUpibFZuMjRHdVFYUDhKbW5ZNkdTTW5XSHFYWF9RS3lLNjZhZl92UXVsLWFXeFJXRWlYWkUxNXFIZWlJSWJ0NU4tXzhKVDJYYUpCeXQwSzJPdTFnajh1QzBBZnBaUFNSM25ycmhqU2ZiQksyX2RKNnhLRmc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [www.24matins.es](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUk5SRVVmRnhGU2psMno0djQtZGdKdU1odGJabUpibFZuMjRHdVFYUDhKbW5ZNkdTTW5XSHFYWF9RS3lLNjZhZl92UXVsLWFXeFJXRWlYWkUxNXFIZWlJSWJ0NU4tXzhKVDJYYUpCeXQwSzJPdTFnajh1QzBBZnBaUFNSM25ycmhqU2ZiQksyX2RKNnhLRmc?oc=5)
+
+---
+
+### [Buscan a la gatita terapéutica de un niño con TDAH: "La necesita para estar tranquilo" - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVW9HSVB4R3Y3dFNVVXhxbmkwQ1BoWFZYaC1kb2xiSVQ1ZU1xc3Z3ZFVmMjU5Z0EzRjFYT1FEc0dEMEc5akJGeFF6Qm1NVTFfU2ZqVWdaYkFnakNkbm1KbUdGclp4ak5RM2NQRkc3T1pISy01ak1KTk5nWFcwNVduVkd3blljQ2Q5MmlyYkFRcmRCWW5Ud0xrYndqaDhXaVJqM19RbUR1YTRkS0J3RXgxVFdDZF9qRzdNUTNmT0k1NGphZVA2dzZJZ1lpckdtcW9vSThJ0gHYAUFVX3lxTFB2d1RTZGNHNHotU1VYN3NRMzFTTUhiOG9qTmxnNWZDT1NKcFVwMG90WEFyajNHejdNaVpnaUs4T01rNWpJVzJJQnZYWTQwOXF5RG5oN3hoc3dqMnFvaWR3M1AtaVg4OGQ5N3o4YnJjREhfQ25vU0hLSXdKQXdWNmxTcWNQc0JlVWVDdU14dVVLU0FsUXhrbVNVU1YwUVBsTmlYcl95T3JjRjJVTmJFcGJZWjF0MnUtZmxPMDktaWV2dHZIeDcxTGRLc0YweUFaa3B2UUNRbVhJUA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVW9HSVB4R3Y3dFNVVXhxbmkwQ1BoWFZYaC1kb2xiSVQ1ZU1xc3Z3ZFVmMjU5Z0EzRjFYT1FEc0dEMEc5akJGeFF6Qm1NVTFfU2ZqVWdaYkFnakNkbm1KbUdGclp4ak5RM2NQRkc3T1pISy01ak1KTk5nWFcwNVduVkd3blljQ2Q5MmlyYkFRcmRCWW5Ud0xrYndqaDhXaVJqM19RbUR1YTRkS0J3RXgxVFdDZF9qRzdNUTNmT0k1NGphZVA2dzZJZ1lpckdtcW9vSThJ0gHYAUFVX3lxTFB2d1RTZGNHNHotU1VYN3NRMzFTTUhiOG9qTmxnNWZDT1NKcFVwMG90WEFyajNHejdNaVpnaUs4T01rNWpJVzJJQnZYWTQwOXF5RG5oN3hoc3dqMnFvaWR3M1AtaVg4OGQ5N3o4YnJjREhfQ25vU0hLSXdKQXdWNmxTcWNQc0JlVWVDdU14dVVLU0FsUXhrbVNVU1YwUVBsTmlYcl95T3JjRjJVTmJFcGJZWjF0MnUtZmxPMDktaWV2dHZIeDcxTGRLc0YweUFaa3B2UUNRbVhJUA?oc=5)
+
+---
+
 ### [La Libertad Avanza prepara un plan electoral para evitar divisiones provinciales y fortalecer la reelección de Milei - PINAMAR 24](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3l1Z20tOThhX0FfVk1ndXhKVlA2aW8xRVpvc19ieUhVOWVVczBGdnQ2YnI5aktES3BwR0lFTnlqYWlubGpUOWdMQXdaelRmNktKZEtkZHVMS1NWei1UOUktcURRZFJydVEzOGJxeVlxMmo5eC16YVhSWFVydHFOVW92ZlNMU1FNcG1WNThYVG1MNEJRNHg0M1FVbHRsbWNwZF9mSVVnV3FjZGpYampmc2VEaDVMNlk2NHN4clVIZ0VXRGxuNmZqUXplcDFYTWZBcUMyX2FoZFpMM2QzWlFxdm1od2o4U0Z0YmQ0aDhzakZ2c2J4WmRvZHhjOA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">PLAN</span>
@@ -51,6 +71,36 @@ Esta página combina las indicaciones predichas por IA para Biperideno con las �
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [PINAMAR 24](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb3l1Z20tOThhX0FfVk1ndXhKVlA2aW8xRVpvc19ieUhVOWVVczBGdnQ2YnI5aktES3BwR0lFTnlqYWlubGpUOWdMQXdaelRmNktKZEtkZHVMS1NWei1UOUktcURRZFJydVEzOGJxeVlxMmo5eC16YVhSWFVydHFOVW92ZlNMU1FNcG1WNThYVG1MNEJRNHg0M1FVbHRsbWNwZF9mSVVnV3FjZGpYampmc2VEaDVMNlk2NHN4clVIZ0VXRGxuNmZqUXplcDFYTWZBcUMyX2FoZFpMM2QzWlFxdm1od2o4U0Z0YmQ0aDhzakZ2c2J4WmRvZHhjOA?oc=5)
+
+---
+
+### [Escáneres cerebrales revelan que niños con TDAH se dividen en dos perfiles neurológicos opuestos - ADN Radio](https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzJ6eUtoMmZHN3FoQmYydHdYdmdkcmYwdm1RekFPeWFhODRxbEt4LXphRUxDLUtTSUFfdGdUYlNMWmJmM0ZJWXMwSVFvQmxJY1hpTUJwR0t1WHp4ZEFYd2RtQVFhWnJPWkRGN1hZMlJUdGpnZGswb0tXc1o0cGNWLVM3cGxicUVUYU9OWjlSaFgwWVl3RHJLaHdYV0k3eEctUElMTTgtei1xXzVlVk5HRWg1WXRCTHRad3NlTi1IWjZ2dkZpY3RuajlQeGXSAeABQVVfeXFMTzR2dFJEVWJpSGYtcm5PaFpCTDFqMFlzLU9FcnFleGVqcVViRlhZNjBtTXpEazlVNU02RnVkVGtBWmdmQVdGc3UxZTNyOTZXd05JMkl3T0lINmwwZFhOdHJDbmt4Mms1XzFFU0N0SV9ENmswSlFXVGlvY3ZoUUFZUlozLTBKWDJOajdYR0VPNnlxdW9mTTEySENHX1ltS21vZjBjLUdDTlB1aTB2Njk3X29ER2JfVW9TV0hfbFlTNDYycUk1eFpad3ZKNURmbF9nV1BYS2ktUGN4MVdHa2lZRFY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzJ6eUtoMmZHN3FoQmYydHdYdmdkcmYwdm1RekFPeWFhODRxbEt4LXphRUxDLUtTSUFfdGdUYlNMWmJmM0ZJWXMwSVFvQmxJY1hpTUJwR0t1WHp4ZEFYd2RtQVFhWnJPWkRGN1hZMlJUdGpnZGswb0tXc1o0cGNWLVM3cGxicUVUYU9OWjlSaFgwWVl3RHJLaHdYV0k3eEctUElMTTgtei1xXzVlVk5HRWg1WXRCTHRad3NlTi1IWjZ2dkZpY3RuajlQeGXSAeABQVVfeXFMTzR2dFJEVWJpSGYtcm5PaFpCTDFqMFlzLU9FcnFleGVqcVViRlhZNjBtTXpEazlVNU02RnVkVGtBWmdmQVdGc3UxZTNyOTZXd05JMkl3T0lINmwwZFhOdHJDbmt4Mms1XzFFU0N0SV9ENmswSlFXVGlvY3ZoUUFZUlozLTBKWDJOajdYR0VPNnlxdW9mTTEySENHX1ltS21vZjBjLUdDTlB1aTB2Njk3X29ER2JfVW9TV0hfbFlTNDYycUk1eFpad3ZKNURmbF9nV1BYS2ktUGN4MVdHa2lZRFY?oc=5)
+
+---
+
+### [“Me entusiasma todo, me abruma todo”: diciembre desde la mirada del TDAH](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelNFU1ZmVzRzWnBTTmdKcVh0SHRaUU5qV1NkUlhSYS0zOGJiMWhST3ZXLVZTQzBPYkRJRjV5VzZQanNMMkFWakJSNjRLaGRYaFhPQ0ZyUFBUS3pMTmQzNFBCR3UtREF3YVJoaGFLQXZoTzFvQ0UyTmxwbEdFNFVUNVdacUFWaU9LYXlEeG9DNmRDQlJITHdjOTBwODZMb1dWRTlYYUxOLV9panVWY2xoRUE4M3RoZWRaSm1n?oc=5)
+
+2026-12-30 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Caras](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelNFU1ZmVzRzWnBTTmdKcVh0SHRaUU5qV1NkUlhSYS0zOGJiMWhST3ZXLVZTQzBPYkRJRjV5VzZQanNMMkFWakJSNjRLaGRYaFhPQ0ZyUFBUS3pMTmQzNFBCR3UtREF3YVJoaGFLQXZoTzFvQ0UyTmxwbEdFNFVUNVdacUFWaU9LYXlEeG9DNmRDQlJITHdjOTBwODZMb1dWRTlYYUxOLV9panVWY2xoRUE4M3RoZWRaSm1n?oc=5)
+
+---
+
+### [El TDAH, la menopausia, las pruebas de ITS o cómo actuar ante una picadura de garrapata son los temas más vistos del 2026 en Cuídate con tu Enfermera - Diario Enfermero](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VRkdrSHFha3RDRGNxZ1JkbVViRm9TLXJ4aFZQcURoNXVvWU9pOVVQUHRlNldoNFhIVVNENnZlTWNkU2E2QWV4bmdOUWpadHBDVXZ5QzAwNjEwU3NnbFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VRkdrSHFha3RDRGNxZ1JkbVViRm9TLXJ4aFZQcURoNXVvWU9pOVVQUHRlNldoNFhIVVNENnZlTWNkU2E2QWV4bmdOUWpadHBDVXZ5QzAwNjEwU3NnbFE?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Fuente: [HOLA](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHZnWUtsODNHYmVNMkQtNWpJZ2hPX25IcVpLZVVkVXJmRS1tX2phdUZ6YUlrOG9SZk5BTlVtZnNHUDRpWDRWNE1kOEpCVkctdkhFNnZ1UkpJZk5ZRkhVb1VuN0RuWGN6SjB2cmVZYmxvX0tIYlNWNjJURHAweDRJUnA0aGhkNUdGZXlXMEFOMEhycGJxTjRkRUZJLVRMak1PRDlQb0RWWVNURHJ3eUFRX1Fsd050NEFsT0xITm1vcWhfeHhmaHEyUndiRmxMUWx6VExHUzhZaHI?oc=5)
-
----
-
-### [El Gobierno reorganiza la ANMAT: cambio de nombre, nuevas funciones y un plan de modernización](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHFhZEY1U2dmcHJ1c3dlT05XWW1Qb3k4WWhTSWhVM0hCS2hSUGJUOVBCSXdQUlQ1MkJGN0JOX1VtdEd5WTdhNE1ta0hIb1pkaUtIMGxMSEI0WFZRREJtNHlOMHRfZkhLWFF0RWVoeE1ONGtTbTBWendkbzdtczctejlHSC1PMWUtNVoyQ1VZTkJVS2t2Tkx5dEhkOGIwd3YyY0Qzc051RkNoU2phc3YtVkszeHBLa0FhY0lpSHRoUXQ1bEJKbm5tdWZyS0tLaWPSAeoBQVVfeXFMT25PWGxVU3FhX2p6YkZfRXhIUEc5UWtxakdrRjFkYlIyRks4dU5fekR2ZDNCc1FyOEdSQWJHUjFiOGFUZGNhNXlVLVRWNDJjS1N0SXdGLWJkejBiNUtKcHpmUmc1bnJfQWJUMW44TUEtVm41WnItX3BwblpJNnNlN2ItY3diV1BNY01uRzgzeWozNmo1RE1HZ3RmR0JyQVdQTkVyTkk5aXNTRnJYR3pTX2U1OUNtbkdMSWg4NEVYakNoblJsaXQ1NW45MzNhYTdaNnVNNFd0b2xsSEY0ZnQxSnhjaG5pQ2M5WkZn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHFhZEY1U2dmcHJ1c3dlT05XWW1Qb3k4WWhTSWhVM0hCS2hSUGJUOVBCSXdQUlQ1MkJGN0JOX1VtdEd5WTdhNE1ta0hIb1pkaUtIMGxMSEI0WFZRREJtNHlOMHRfZkhLWFF0RWVoeE1ONGtTbTBWendkbzdtczctejlHSC1PMWUtNVoyQ1VZTkJVS2t2Tkx5dEhkOGIwd3YyY0Qzc051RkNoU2phc3YtVkszeHBLa0FhY0lpSHRoUXQ1bEJKbm5tdWZyS0tLaWPSAeoBQVVfeXFMT25PWGxVU3FhX2p6YkZfRXhIUEc5UWtxakdrRjFkYlIyRks4dU5fekR2ZDNCc1FyOEdSQWJHUjFiOGFUZGNhNXlVLVRWNDJjS1N0SXdGLWJkejBiNUtKcHpmUmc1bnJfQWJUMW44TUEtVm41WnItX3BwblpJNnNlN2ItY3diV1BNY01uRzgzeWozNmo1RE1HZ3RmR0JyQVdQTkVyTkk5aXNTRnJYR3pTX2U1OUNtbkdMSWg4NEVYakNoblJsaXQ1NW45MzNhYTdaNnVNNFd0b2xsSEY0ZnQxSnhjaG5pQ2M5WkZn?oc=5)
-
----
-
-### [El plan de Insua en San Lorenzo ante la salida de Auzmendi: dos viejos conocidos y un tapado](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVZyWUdLOXBEa3pJOW5JcTJicHhkbUl5UzRMQjJMRTVQNmozdkFocS0wTzVOdkM5NFpSbzRsRjFKenVwbS1VNGJwZndzeXluVDBJZDdNUkExZWpsOE9NeXRyZ2s3N2kxX0hFZ0dkT2tVVV9NZGZURWZ3RjBpREdMV3M3bDdlbGhhdEVwN2p4X0hwSGUwU2pBMTlGa19SalBlZ3hYUzJ0XzNvdV9CMzFfMFlibzhCZ9IBuwFBVV95cUxNN3pFVHh4Rl9KN21taFlvS05vMGVDMi03eDVTb0tOUFR0SEs5UUxaZlN4aGVSREY4RW45NU1nUWtFVkhDcXlDa0E2cWpsZ1JPMlVhTTdpM3lxb2stYmhkVVNFbHhCZ0cyYUxodW5lSmZUTG9Ba3pVd08yUFdWc0drT3dKOUw4ZkpJa1VfNXR5d2xLR1BTT0F2cDFGaHIyaVp4RkZzY1RIQU9JVVA1bmZwMGRycWVJZHdiTjZV?oc=5)
-
-2026-12-20 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Olé](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVZyWUdLOXBEa3pJOW5JcTJicHhkbUl5UzRMQjJMRTVQNmozdkFocS0wTzVOdkM5NFpSbzRsRjFKenVwbS1VNGJwZndzeXluVDBJZDdNUkExZWpsOE9NeXRyZ2s3N2kxX0hFZ0dkT2tVVV9NZGZURWZ3RjBpREdMV3M3bDdlbGhhdEVwN2p4X0hwSGUwU2pBMTlGa19SalBlZ3hYUzJ0XzNvdV9CMzFfMFlibzhCZ9IBuwFBVV95cUxNN3pFVHh4Rl9KN21taFlvS05vMGVDMi03eDVTb0tOUFR0SEs5UUxaZlN4aGVSREY4RW45NU1nUWtFVkhDcXlDa0E2cWpsZ1JPMlVhTTdpM3lxb2stYmhkVVNFbHhCZ0cyYUxodW5lSmZUTG9Ba3pVd08yUFdWc0drT3dKOUw4ZkpJa1VfNXR5d2xLR1BTT0F2cDFGaHIyaVp4RkZzY1RIQU9JVVA1bmZwMGRycWVJZHdiTjZV?oc=5)
-
----
-
-### [Daniella Karagach cuenta cómo el baile la ayudó tras el TDAH](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
-
-2026-12-20 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [AhoraMismo.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkVrWjBjVlhNUngweUZoYllEMUYyeU5JbThFYkNmX1JlQ0NTd181aDcxUk90b01sSVJDT3lhU0pFMHpESmlRcGlESWtVUlBXTUVoSVJYczMtVXMxcWtmTXdFSUEzOXdoVjdEYmI1X29Cako4NHQ2NFlUcDc1eFEzWnJpMEJNeVVqelE2bjU5cFI4VXpsR3UzOUFySzhXTmdmNjZEQ1Y5dHFYZEI2VElNTVNLMS1tX1A1MDcza09NRDA?oc=5)
-
----
-
-### [Construyen cinco viviendas del Plan "Mi Casa" en Embajador Martini - La Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2FsZ1lmOTBmdzlEU1RIcUtuclFkSkRiTDdyVG9qZnZ6YlIyY2g2ME8zcmtNVWsySVhXZnV0UWVJeG5ZWHp6ei1tWHpYVEFCQ3JpS3kzbGlieWQ5Q2RFamhxMTVaU2sySVpyTHNGaHU2d3ZzakJBZ1hBS2NzVHFGUDRFRkRScFREa2dxTHZmM3djd2pYT094VGN4Q1k2YndvRExsRUQxY2ctVHN3SnBLcVhWS3Q?oc=5)
-
-2026-12-20 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [La Arena](https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2FsZ1lmOTBmdzlEU1RIcUtuclFkSkRiTDdyVG9qZnZ6YlIyY2g2ME8zcmtNVWsySVhXZnV0UWVJeG5ZWHp6ei1tWHpYVEFCQ3JpS3kzbGlieWQ5Q2RFamhxMTVaU2sySVpyTHNGaHU2d3ZzakJBZ1hBS2NzVHFGUDRFRkRScFREa2dxTHZmM3djd2pYT094VGN4Q1k2YndvRExsRUQxY2ctVHN3SnBLcVhWS3Q?oc=5)
-
----
-
-### [Plan de alumbrado público: qué calles de la ciudad se sumaron a la tecnología LED - Rafaela Noticias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXRHVHNERU5UZ1NHT01JRFJoMVh1bTlueGk0Nkl4MjRWeEFHQkFUaVlHYjZzRXdBc3Q3bXpYZDlQUDFzNjY2MHNKSGdNQXNnd1ZUWmJjNm05cFBZODg5MU1tUDJVb1Eta0Z1MGhYRWNjaXFaem9uVXNqR0ZKZFJZZmRWUF9fV0NhUjJ4MUFVSjRjLWQ3d1VLTExERmwtazdGanVHNmozRFMtVFVtdFNPWVlpYkpta25vZGxKVFYtZU1aUdIBvAFBVV95cUxPSGRzRWU2TExsTm1XaHQ3azVITW02YU1EZEN1ZFVjdEhxMUZOU2M0WndRczZyUVhSMzlhOWtVZTA1Z2wtU0wxVDJ0NC1MX09YX0tqRXp0OXJKS2NRZXpwMGhnZzlxSk94dHA2aW0tT0ZQSWlSaE01bWRzTGQtbDBfVkJseXc0bVhZcVgtUGlIS3AtYWxtcHJwQmkxSjdGZ21wNnVqc1paaFpmVU8xOUNsdk5ubXA2MlBuYUFEQw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Rafaela Noticias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXRHVHNERU5UZ1NHT01JRFJoMVh1bTlueGk0Nkl4MjRWeEFHQkFUaVlHYjZzRXdBc3Q3bXpYZDlQUDFzNjY2MHNKSGdNQXNnd1ZUWmJjNm05cFBZODg5MU1tUDJVb1Eta0Z1MGhYRWNjaXFaem9uVXNqR0ZKZFJZZmRWUF9fV0NhUjJ4MUFVSjRjLWQ3d1VLTExERmwtazdGanVHNmozRFMtVFVtdFNPWVlpYkpta25vZGxKVFYtZU1aUdIBvAFBVV95cUxPSGRzRWU2TExsTm1XaHQ3azVITW02YU1EZEN1ZFVjdEhxMUZOU2M0WndRczZyUVhSMzlhOWtVZTA1Z2wtU0wxVDJ0NC1MX09YX0tqRXp0OXJKS2NRZXpwMGhnZzlxSk94dHA2aW0tT0ZQSWlSaE01bWRzTGQtbDBfVkJseXc0bVhZcVgtUGlIS3AtYWxtcHJwQmkxSjdGZ21wNnVqc1paaFpmVU8xOUNsdk5ubXA2MlBuYUFEQw?oc=5)
 
 ---
 

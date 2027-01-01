@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ciclosporina. 7 indicaciones predichas."
 permalink: /news/ciclosporina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Ciclosporina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ciclosporina?">
-<strong>Ciclosporina</strong> tiene actualmente <strong>22 noticias</strong> y 7 indicaciones predichas.
+<strong>Ciclosporina</strong> tiene actualmente <strong>20 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Ciclosporina con las
 <p><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (20)
 
 ### [Profesora de inicial lucha por su vida tras sufrir aneurisma cerebral: familia denuncia falta de equipos y materiales para operarla](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDRBT3FzLWNfd1VpQTdNUlo5UU9NaDNBT2hSUl9lSmZfRmVIdXlvS095OW1QRk5pcVNBbUhfV1hJcnZkT2twRVR1WDVsTzBhTmVfeUltV210Z28yaUtsYnJOc2ZtVkFuSnNMRG1rWmxaWXllc2h1bGdpSzVoMUpuZm45UDlhVE1MazctU0lESmpHQ0w2aHpabmVzVU5hS2x2UllyMzlfZkV3RFlJVlFkeElvVC1nYjFQcHRGNUtfR1BFTnc0YUlzcUxuQl91Z3l4NlhqUVdzVHhHb2xfUnpuSHRQQVJVS3VaTkZVQ0lwNk1uaWJjdUZWal9PT080S0HSAZMCQVVfeXFMTnMzLWt2XzcxcGNIN24tX3U3RlRZRFhydkZBUkNpZG1uSlh3bVB6azFwSHFJbmQ0ZnZYdlJVRmNIcWIzQmVteC1RVW5EXzVuaU5NQjhyS2U5RUxRajdWbV9YY3QzZ0pBc0hGNEtISUw4ajJNaDU0VkJ0TGs3RkYwdEVHOTJGdElPLVFzcndaelBzZ1VvYzZYemdnc3ZoOWFpUWk1a3l2RzNXV0JmQnVWLWdISUd3a0wzdUYyR0NjRmFwaUxvMW9BQWtFYktUcDBFVGd2VW5CbjkwaW5SQlU0NlU5bDVkVjR3bkJxc1VjdllZTk52clh1V1Q3Q25MdU9WaUV2R0QzYnM0aVlqTmlGYTlGUzg?oc=5)
 
@@ -238,26 +238,6 @@ Fuente: [Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
 
 Fuente: [Diario El Norte - San Nicolás](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDZNeFdTeGV0YmVNQzgtbkdGX0FqUW9OVzcyanI2d085VDUyTXpoeEZpWDdmWEVGZjd4MmtyX3QwVUFxMnAxcEd3ZUhfWThoRjhocDhCRVpzNjFDZkE2MkhlSm9VUlNQdTNUcFU1Nnp6YzBXNXBkQzNtODZNVDBkTzhjVmhqRkMzWFBBemhyaC1kb2k4bUJmVld6dXhjSHdsZXFsdjF0RHBHTm1sUlBRZWdqMzczaWF1Sk9RakRGaGVFT3hlWlRKbmJDaHYtMUo4dms4?oc=5)
-
----
-
-### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">aneurisma cerebral</span>
-
-<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
-
-Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
-
----
-
-### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZ9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">aneurisma cerebral</span>
-
-<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
-
-Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZ9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fentanilo?">
-<strong>Fentanilo</strong> tiene actualmente <strong>13 noticias</strong> y 2 indicaciones predichas.
+<strong>Fentanilo</strong> tiene actualmente <strong>15 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Fentanilo con las ú
 <p><a href="{{ '/drugs/fentanilo/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (15)
+
+### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Tourette syndrome» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
 
 ### [Detectaron una bacteria en otro lote de fentanilo y se vuelven a encender alarmas tras la tragedia en La Plata](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVd1XzNhdU5WNGdzWjlxRVZGY2R6cnlBcXpGWFgtNVJaOUFCRGJmMlVjMzZJZUdqVHdDQ0RaLTZrcVhQVlIzaTg5TUZ0cTVELUd6RVlpUkFydDBnMW5EekdkV254SE9IeWdzbFdpVlA3aU5iUXJ2VmNDMzkySDZLWnFnX0c4bE5UY01NX0E3Z3ZlX0hnbE5DdTNDWVRmWDVrbDEwZmZkNjhqRE9weW84STNtcTJncWJoUUxGeW1ac9IBxAFBVV95cUxPb3ZGbEhIdTcyQnd5cXoyMWUxY2NqVG9kel9ocnVFSG9vWS1tTzB3Y3BTSklldUlIWWNRN3ppWl9ZTUd6MEpCR3NzTWJUQldab2tzc1BLU3hpSThDRTJHc3gwVU1vcmI0bE82eGtKMkc4MEdIS1p5WXAzT2VMTnVDbnUxTkhCQmE4cGlyUFg4VVZWZVVyb2hRRHRUdWlaaEpGYW9LOHNYbUdoZ3lyVEVaNl82Tk1VbnNCdjdtTHJ3RnVBSWw1?oc=5)
 
@@ -73,6 +83,16 @@ Fuente: [somosciclico.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxP
 <span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
 
 Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdHRlQWJUb3E1VWdPTFdCdlBTYm9QLTcxdVh6TFhkYmU1RElxejc3S3B6YVJRdzh6NGVIQWE4Y1pBd3NOWHQ1WlB0TTdKazhKN3d4MG0td1l4M1FLUVItTnJvMzdQLTdPaG9XcE5yMS1PN2dQcFYyNmhBX1JYeXBjdEI1b1lMby1MYVg2MjcxX3A3ZWtjdXBYYnZQaFgzQVFFazZYVmZQcDEyb1VRQ2Z0Z0wzdWIyejBIbURxcW51c3g4TjhDaXF2blZwSmxTd9IB0wFBVV95cUxPX0haUEtWWmJuVUd6SmFfVjAzWERqWk50TWlzVnZDOHhQMmxPYmJIa2RPZ3pKdTVjTk9vcHNjS240OVNfLURkZHIydjZfZHVkeUo1R3hZakdHelctd01pLTFMRGp0c3BfOVl6MktobXk5S3pWd2JyUXplajRzVXJZSzBFeEJEUEhFQzl4TWVzMDVIX3kzb0k5Q1RiVHI3bkloMXZmNVE5Z184MlVSMlNzb0NkUUxLb1I0dlNIdmZ3ZEpCc3hHMEpPNzFtcEVXNFhqUmZ3?oc=5)
+
+---
+
+### [ANMAT confirmó fentanilo contaminado y ordenó retirar tres lotes de medicamentos - Noticias Tornquist](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZnAtSV9MUDJ0RlktVFlyeGtnMUZvdThydlZzSkstSVBBUzF6V2dhUExfNmpVRDdLblRtQmR6YldocExTRVdRbnQ0Y2cwM0s5TGhKTS1abmlPcXZEWjVDVkNmRnFNSU93UVNjbXAtT3F5amZuY2ZiVGNnMkJwX1ZCZVBXQWpEclpZQW1kaXFIbUExMmUwREE0aXpZLU45U2pOdXlhUEJNa0ZQdEdRdHFKMlhxOTNoa0VLRTlabkpiX25DbkJ2cDJiLWdkWQ?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [Noticias Tornquist](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZnAtSV9MUDJ0RlktVFlyeGtnMUZvdThydlZzSkstSVBBUzF6V2dhUExfNmpVRDdLblRtQmR6YldocExTRVdRbnQ0Y2cwM0s5TGhKTS1abmlPcXZEWjVDVkNmRnFNSU93UVNjbXAtT3F5amZuY2ZiVGNnMkJwX1ZCZVBXQWpEclpZQW1kaXFIbUExMmUwREE0aXpZLU45U2pOdXlhUEJNa0ZQdEdRdHFKMlhxOTNoa0VLRTlabkpiX25DbkJ2cDJiLWdkWQ?oc=5)
 
 ---
 
