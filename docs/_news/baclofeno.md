@@ -36,6 +36,26 @@ Esta página combina las indicaciones predichas por IA para Baclofeno con las ú
 
 ## Noticias relacionadas (50)
 
+### [En un intento de reducir los flagelos de tabaquismo, el Reino Unido prohibió la venta de cigarrillos a todo...](https://news.google.com/rss/articles/CBMingJBVV95cUxPWE1oSE5Kam03WDdYTlBGU29ZY0JfQkNGTHFOdktIdW5YTVo3d0xzd3ZEVTFHZ083TGZodXJEMFNaelQxY1RmNnRMTU5zZTFDaWdOdEM5SlZXc0FsclhJMWRMblVDTElrZFVFX1NQM1JJVmZ6NWo4YWY2X2RWWGlFbmxJOUZxOXRIRVhTbkpRYnprZEdpc1lsVDVaVmlDVlVNRE9aamxTUEptdFl6aFNtdkV0bmh4cHlzaGpqQ09kYUVSZHBMdlE5MjNpelB0ZGkwX3liaFByT1BVeENFeC0zZ2Y1YnZteUx0SktTSldPYnNXR0I3YlM2cXRuWXdKQjZiSEJCLVRqZWhybUF6WVRMYkxSZnJERDFuMXlqbE9n0gGeAkFVX3lxTE9YTWhITkpqbTdYN1hOUEZTb1ljQl9CQ0ZMcU52S0h1blhNWjd3THN3dkRVMUdnTzdMZmh1ckQwU1p6VDFjVGY2dExNTnNlMUNpZ050QzlKVldzQWxyWEkxZExuVUNMSWtkVUVfU1AzUklWZno1ajhhZjZfZFZYaUVubEk5RnE5dEhFWFNuSlFiemtkR2lzWWxUNVpWaUNWVU1ET1pqbFNQSm10WXpoU212RXRuaHhweXNoampDT2RhRVJkcEx2UTkyM2l6UHRkaTBfeWJoUHJPUFV4Q0V4LTNnZjVidm15THRKS1NKV09ic1dHQjdiUzZxdG5Zd0pCNmJIQkItVGplaHJtQXpZVExiTFJmckREMW4xeWpsT2c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Rosario3](https://news.google.com/rss/articles/CBMingJBVV95cUxPWE1oSE5Kam03WDdYTlBGU29ZY0JfQkNGTHFOdktIdW5YTVo3d0xzd3ZEVTFHZ083TGZodXJEMFNaelQxY1RmNnRMTU5zZTFDaWdOdEM5SlZXc0FsclhJMWRMblVDTElrZFVFX1NQM1JJVmZ6NWo4YWY2X2RWWGlFbmxJOUZxOXRIRVhTbkpRYnprZEdpc1lsVDVaVmlDVlVNRE9aamxTUEptdFl6aFNtdkV0bmh4cHlzaGpqQ09kYUVSZHBMdlE5MjNpelB0ZGkwX3liaFByT1BVeENFeC0zZ2Y1YnZteUx0SktTSldPYnNXR0I3YlM2cXRuWXdKQjZiSEJCLVRqZWhybUF6WVRMYkxSZnJERDFuMXlqbE9n0gGeAkFVX3lxTE9YTWhITkpqbTdYN1hOUEZTb1ljQl9CQ0ZMcU52S0h1blhNWjd3THN3dkRVMUdnTzdMZmh1ckQwU1p6VDFjVGY2dExNTnNlMUNpZ050QzlKVldzQWxyWEkxZExuVUNMSWtkVUVfU1AzUklWZno1ajhhZjZfZFZYaUVubEk5RnE5dEhFWFNuSlFiemtkR2lzWWxUNVpWaUNWVU1ET1pqbFNQSm10WXpoU212RXRuaHhweXNoampDT2RhRVJkcEx2UTkyM2l6UHRkaTBfeWJoUHJPUFV4Q0V4LTNnZjVidm15THRKS1NKV09ic1dHQjdiUzZxdG5Zd0pCNmJIQkItVGplaHJtQXpZVExiTFJmckREMW4xeWpsT2c?oc=5)
+
+---
+
+### [Reino Unido prohíbe la venta de cigarros a nuevas generaciones para combatir el tabaquismo - Noventa Grados](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVNaRVNKeFNFM2xFTzRGTFZmRlRyZDJHNVROR25mUVg0X0tlQ3ZYNFJqekVwOW90UjBPT3poUzh3RTdiMU42b1lLdS11NUsyZGQ0cUJYelIteTBhTXpHRXhLbV9VQzZfQWJHVTJUUnFZMlVJc0NIRk5mNjNwS0ljYmxhUnYyNjZlNTB2Q1E4UEotZlBmLXJCNERlVXJrdXJsQ1lpX0Z4TkZXVDNYaHNrUGlESUtjOVZlWElfc1VPOTNkdWVJbFBSbkdIRzVDTXpTUGRNRjhlOGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Noventa Grados](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVNaRVNKeFNFM2xFTzRGTFZmRlRyZDJHNVROR25mUVg0X0tlQ3ZYNFJqekVwOW90UjBPT3poUzh3RTdiMU42b1lLdS11NUsyZGQ0cUJYelIteTBhTXpHRXhLbV9VQzZfQWJHVTJUUnFZMlVJc0NIRk5mNjNwS0ljYmxhUnYyNjZlNTB2Q1E4UEotZlBmLXJCNERlVXJrdXJsQ1lpX0Z4TkZXVDNYaHNrUGlESUtjOVZlWElfc1VPOTNkdWVJbFBSbkdIRzVDTXpTUGRNRjhlOGs?oc=5)
+
+---
+
 ### [TDAH infantil: dos tipos de cerebros diferentes identificados](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUk5SRVVmRnhGU2psMno0djQtZGdKdU1odGJabUpibFZuMjRHdVFYUDhKbW5ZNkdTTW5XSHFYWF9RS3lLNjZhZl92UXVsLWFXeFJXRWlYWkUxNXFIZWlJSWJ0NU4tXzhKVDJYYUpCeXQwSzJPdTFnajh1QzBBZnBaUFNSM25ycmhqU2ZiQksyX2RKNnhLRmc?oc=5)
 
 2027-01-01 <span class="news-indication-tag">TDAH</span>
@@ -513,26 +533,6 @@ Fuente: [López-Dóriga Digital](https://news.google.com/rss/articles/CBMingFBVV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRE92Y2lXMVRnZjlMbHJlbE5hNXA1dnc1NlJzbVh1X3BmVC1Ucl9lT1R5LTFqY3o0dnVMbmVlWTVfTTJ6dDJvSXlPOU0yOHlJNWttcTdQWTFQMDJYbG9PaG42SExaSVdXekxIQXB0VDVKNzVGbHpvdkxPMVBFcEM3bHVPSTNDSlRWSHp2SU50QnVqRE5ZeXF6U1FmMTVUanR6eHlZY3hZcTQ5OVRpRTNNV0ZPdFZCQmVqbDRiVHAyUU1kZHA3UDhNNl9QNXlnZDhKMlZNMk1RX2JsalJHcVJYbWNNQUt0eTFjVHc?oc=5)
-
----
-
-### [Impulsan una Tarjeta Azul en la Provincia para garantizar atención prioritaria a personas con autismo, TDAH y TOD - Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
-
-2026-12-16 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVF9iV1ZEMTNBWWZXX0NENzFoSDV5U2draVByU29VZUplZjZjRHQyRERQS3JOQW5TNFpzSDJSUklSWWdJYUhkUUZLaU9GNnB0VHBLV04xQlJ1YjVkSzlkcDBUbmdkRnhjVWdudm5JNmxTWFR2Rl9xYlF3b2l2QWRZVndrdUZua1U4NVg5ZU9zZTl0ZEgwSjg2UVR3bENwSVgwNmxGTjU1YlZIWE9oUnFsUzgySVdZenhEbU56NGhGOENuQkdwOW1XNUZYSlNieTdvUGllZXVLb1RTaHNkd3hIem02Ti1RemNZQ2hTVHhSY1hFMms?oc=5)
-
----
-
-### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
 
 ---
 

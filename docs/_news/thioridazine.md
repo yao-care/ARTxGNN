@@ -104,6 +104,16 @@ Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1V
 
 ---
 
+### [¡Trastorno bipolar! Conoce los síntomas, tratamiento y cómo apoyar a quien lo padece - Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMiowFBVV95cUxORktZZ0VmSkd2YzBGSmlWN0tES3RMM2x0dXBTdGFRUURIZThNSmlBOHRuVGVYYTg2RXZ0RE5ndWF4RXh1NWtfeDRnWVAwdV9scmhmaUJHM0NtZi1WTTFPQ25TT0g2U0N1NG9nemhfTjJ4b0YybjQ1V0JLM1pFcV9BXzJQWksza2dXNEZ3YXN1UE9vMVdvb2xRb1l4d1FPNld0aE1F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMiowFBVV95cUxORktZZ0VmSkd2YzBGSmlWN0tES3RMM2x0dXBTdGFRUURIZThNSmlBOHRuVGVYYTg2RXZ0RE5ndWF4RXh1NWtfeDRnWVAwdV9scmhmaUJHM0NtZi1WTTFPQ25TT0g2U0N1NG9nemhfTjJ4b0YybjQ1V0JLM1pFcV9BXzJQWksza2dXNEZ3YXN1UE9vMVdvb2xRb1l4d1FPNld0aE1F?oc=5)
+
+---
+
 ### [Ordenan a colegio privado renovar la matrícula de un estudiante con TDAH - La Nación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnV4Z1pOTU5EYWZyMEluUmNCTW1Oc3NkeFBXY0dPX0dMNlotQXdGOTJybmdyN3pERGdKejY3OG04VHF2X05WMmJVcVRGWVh1V2NuZjExTHJ0R2Y1OUVMdnN1MVp0LXR0eFdFLVNKeU1VRUZDRjMwS3pHMkcwZlRxMTBfLV9ublAtQzFMNkdIN3dHeHRKUHZjSlpsd3RuM0xqOS15UDZmanUwOEFwY1E2cS1zTG95MEh1Qi1lV2tyN0M?oc=5)
 
 2026-12-28 <span class="news-indication-tag">TDAH</span>
@@ -531,16 +541,6 @@ Fuente: [Noticias Las Flores](https://news.google.com/rss/articles/CBMi8wFBVV95c
 <span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [Adamed TV](https://news.google.com/rss/articles/CBMijwJBVV95cUxQU09QX2cxY2poQlhoQzZaR1JMM2o1Z25NOVFlWlNnT05nTk15RnI5YzJ6aFNaZy1MSC11VVppeGZqQk1pWkJyanhkYXFBOFdtcEdCZGM4bzhRTGMyUVdLSUxqZkJHYWtlSWpxd2x0Zjl3eDkwekV0ajV3aGhCNDAwQkdnWWRIcTFRSnYwWWx4OFVWMmtQSEdmYUxrVGVUY1ZHaUtCNmQ2a2FraXBOWG5ScFBFeWJUZ2xISWZ1dmpvbzZZQ3R0VUcwQTNWcUN1RVk1aGp5WW1yV0RoVm1CT1BUUllPTHlzMElKUk5CNE50WHAwYmloa2FRMFRGSzFjQllZNUZKUnFMSi1rel9JTjd3?oc=5)
-
----
-
-### [Aumentan drásticamente las recetas de medicamentos para el TDAH en adultos: el número de pacientes de entre 40 y 49 años subió cerca de un 50% en dos años](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xUkJYRmpQeFNrQTJCS1QySjVVYXRtUnpmSktzenJENUc3MUYxbDd3OUs4YU9VZGg5aUJZMTJOeTdaRkJzTTFPbDdVbi1VSTlidW92YjYxZ1p0NkNTOFhqQ1d3?oc=5)
 
 ---
 

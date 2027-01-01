@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluoxetina. 8 indicaciones predichas."
 permalink: /news/fluoxetina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Fluoxetina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluoxetina?">
-<strong>Fluoxetina</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
+<strong>Fluoxetina</strong> tiene actualmente <strong>22 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Fluoxetina con las �
 <p><a href="{{ '/drugs/fluoxetina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (22)
 
 ### [Analía Franchín reveló que atravesó una operación despierta por su fobia a la anestesia - Filo News](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRVX2FQUFREemlSNS1NYjFFeTJlM01BMlJteEpfYlRHUHJVY2pmMEVEVzZybEh0ZFU1M1MxYmVFdFg0MElZM2ZTTWRKanBFSUlkbHJpb2NzZUphVnc0aGJycmRCaV9iREUwX2NyWnZoaTlQcUFGb2V4NHU2MU0ydDNSZjdXVUNJNkVpOW9UckN3VnFEQnZ4c19WaEY1dWVNU0t0Q2tSUGY1eDBlMnIxMDZZcHJIbVJKOS1kUjhOMHZXZU8zX3Iw?oc=5)
 
@@ -259,16 +259,6 @@ Fuente: [roams.es](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3JHQzdC
 <span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
 
 Fuente: [Divinity](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0xMSmtDa1pLYWpleXpBd0xfejh5Z1psdUZxenBUOXNsMFZjNEVsX291cVFfNjlwTXhlN1gyZV80VWw0WThMZGtnRDlyTjRGMXFrYkgyNnFGNUFsOElycjVKUzlKSmZya0g1a19Mem9PVkFmOVc3UjItTVQ5TmdwZDlvNl8tTEpMc2VMVnlRN1FHQkxnb2RpZ3pMZzFJX0ltZG11SjVENTJMTUkyMEJGZzFJV2o?oc=5)
-
----
-
-### [La insólita fobia que Soledad Pastorutti sufrió durante varios años: «Muy asquerosa» - El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">fobia</span>
-
-<span class="news-basis">Relación: “fobia” → indicación predicha «phobic disorder» (L5)</span>
-
-Fuente: [El Intransigente](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVlOVllIQ1MtOTFOTWVYdUt5RTRvQlpUWWtzOXVHREpfQ1dXVUZ4ajRGS25sZkFLaXB5SXdFVmhjdFZjaTJ4ZS1RdW95dnZEZHZHTUowbUZpMEgyUjduNXJKY0x2ZzJncEYzamNQVzlGZnJqeUFQS21PZEVuclhKdGt6ZnpWejdneWlFVnY0d09zNHc5UFB4Rk1jc1NkcVQzNUpjOEdlQWgtbW9ZVk5Kd3Z2djA?oc=5)
 
 ---
 

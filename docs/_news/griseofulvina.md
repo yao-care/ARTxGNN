@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Griseofulvina. 5 indicaciones predichas."
 permalink: /news/griseofulvina/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Griseofulvina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Griseofulvina?">
-<strong>Griseofulvina</strong> tiene actualmente <strong>17 noticias</strong> y 5 indicaciones predichas.
+<strong>Griseofulvina</strong> tiene actualmente <strong>16 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Griseofulvina con la
 <p><a href="{{ '/drugs/griseofulvina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (16)
 
 ### [La gusanera - Línea Directa Portal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HRXlMWUFnVEZTTjhhLUY0ajFJX3hPYzZ3TFZkVV9URVlrbkVjcnp3R1V5SHNvd2hOdkx5SVFVRkxDNDZEMkR0VXo1Nm9qUzJvMHI3THBFcURPSmtJZGpR?oc=5)
 
@@ -196,16 +196,6 @@ Fuente: [El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0
 <span class="news-basis">Relación: “miasis” → indicación predicha «miasis (myiasis)» (L5)</span>
 
 Fuente: [El Momento Quintana Roo |](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTV5SWxfUU9PNGd4MUJ1dGpHWFlpSmk5MEVnZDVVRVpya0RPSjZQYjJzclAzN3B4QTlxMGlDZ3BWcTZFZy12S0VwcXRWaFlWVldyaGVtRkEzZ2VsVDE0U21VMnFGal80X25UakVGNGhIV1czMk1UcEdOa204cGtGa3M0LTc3S0ljZ3Ntemg4UQ?oc=5)
-
----
-
-### [Suman 899 casos de miasis en humanos por gusano barrenador en México; dos estados, sin registros](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzNUUXFuTGRueGoxNHMxbUthMkExcTEycHdjOEpRc0plWEZWa09VRE9DdmpuRzhzZGZiSEhtYjFubHJiUmxzck9hRnQ0NUdRZG85REdYeTMyeTR2ekdMMXJVbzkzUEpKMEo5RTFmVUpCSlVEaG9lNDRtcW45T0ZhSHlCQ0pVTWFLS3MyNXVhdXHSAZYBQVVfeXFMTVRwSy10MFFFNjRuczhMUTNrd2MtY09paC1rbC1ZZlhkMENIS1V0dnktZG9Za0w5NE5fRU1mVmQ1X2Q2U05XaUpGU3Vyb3Q0bnZPcXpaMml3anU2ekxuV0dmb0toQzJ6UHdyb3dENlFWazVwbkRGWjVVOG13dFd4bnNqaHRGR2IwVnlTMk9MVlpWY0lXN2RR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">miasis</span>
-
-<span class="news-basis">Relación: “miasis” → indicación predicha «miasis (myiasis)» (L5)</span>
-
-Fuente: [Excélsior](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzNUUXFuTGRueGoxNHMxbUthMkExcTEycHdjOEpRc0plWEZWa09VRE9DdmpuRzhzZGZiSEhtYjFubHJiUmxzck9hRnQ0NUdRZG85REdYeTMyeTR2ekdMMXJVbzkzUEpKMEo5RTFmVUpCSlVEaG9lNDRtcW45T0ZhSHlCQ0pVTWFLS3MyNXVhdXHSAZYBQVVfeXFMTVRwSy10MFFFNjRuczhMUTNrd2MtY09paC1rbC1ZZlhkMENIS1V0dnktZG9Za0w5NE5fRU1mVmQ1X2Q2U05XaUpGU3Vyb3Q0bnZPcXpaMml3anU2ekxuV0dmb0toQzJ6UHdyb3dENlFWazVwbkRGWjVVOG13dFd4bnNqaHRGR2IwVnlTMk9MVlpWY0lXN2RR?oc=5)
 
 ---
 

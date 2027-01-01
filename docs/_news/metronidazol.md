@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metronidazol. 10 indicaciones predichas."
 permalink: /news/metronidazol/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Metronidazol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metronidazol?">
-<strong>Metronidazol</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+<strong>Metronidazol</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Metronidazol con las
 <p><a href="{{ '/drugs/metronidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (11)
 
 ### [Rescataron a un perro que presentaba "desnutrición extrema y miasis en ambas orejas" - Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
 
@@ -151,16 +151,6 @@ Fuente: [El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0
 <span class="news-basis">Relación: “miasis” → indicación predicha «myiasis» (L5)</span>
 
 Fuente: [El Momento Quintana Roo |](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTV5SWxfUU9PNGd4MUJ1dGpHWFlpSmk5MEVnZDVVRVpya0RPSjZQYjJzclAzN3B4QTlxMGlDZ3BWcTZFZy12S0VwcXRWaFlWVldyaGVtRkEzZ2VsVDE0U21VMnFGal80X25UakVGNGhIV1czMk1UcEdOa204cGtGa3M0LTc3S0ljZ3Ntemg4UQ?oc=5)
-
----
-
-### [Suman 899 casos de miasis en humanos por gusano barrenador en México; dos estados, sin registros](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzNUUXFuTGRueGoxNHMxbUthMkExcTEycHdjOEpRc0plWEZWa09VRE9DdmpuRzhzZGZiSEhtYjFubHJiUmxzck9hRnQ0NUdRZG85REdYeTMyeTR2ekdMMXJVbzkzUEpKMEo5RTFmVUpCSlVEaG9lNDRtcW45T0ZhSHlCQ0pVTWFLS3MyNXVhdXHSAZYBQVVfeXFMTVRwSy10MFFFNjRuczhMUTNrd2MtY09paC1rbC1ZZlhkMENIS1V0dnktZG9Za0w5NE5fRU1mVmQ1X2Q2U05XaUpGU3Vyb3Q0bnZPcXpaMml3anU2ekxuV0dmb0toQzJ6UHdyb3dENlFWazVwbkRGWjVVOG13dFd4bnNqaHRGR2IwVnlTMk9MVlpWY0lXN2RR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">miasis</span>
-
-<span class="news-basis">Relación: “miasis” → indicación predicha «myiasis» (L5)</span>
-
-Fuente: [Excélsior](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzNUUXFuTGRueGoxNHMxbUthMkExcTEycHdjOEpRc0plWEZWa09VRE9DdmpuRzhzZGZiSEhtYjFubHJiUmxzck9hRnQ0NUdRZG85REdYeTMyeTR2ekdMMXJVbzkzUEpKMEo5RTFmVUpCSlVEaG9lNDRtcW45T0ZhSHlCQ0pVTWFLS3MyNXVhdXHSAZYBQVVfeXFMTVRwSy10MFFFNjRuczhMUTNrd2MtY09paC1rbC1ZZlhkMENIS1V0dnktZG9Za0w5NE5fRU1mVmQ1X2Q2U05XaUpGU3Vyb3Q0bnZPcXpaMml3anU2ekxuV0dmb0toQzJ6UHdyb3dENlFWazVwbkRGWjVVOG13dFd4bnNqaHRGR2IwVnlTMk9MVlpWY0lXN2RR?oc=5)
 
 ---
 

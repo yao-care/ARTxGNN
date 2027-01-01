@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre hipotensión (hypotensive disorder)"
+title: "Noticias sobre tensión baja (hypotensive disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipotensión (hypotensive disorder). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tensión baja (hypotensive disorder). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 ---
 
-# Noticias sobre hipotensión (hypotensive disorder)
+# Noticias sobre tensión baja (hypotensive disorder)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre hipotensión (hypotensive disorder)?">
-<strong>hipotensión (hypotensive disorder)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre tensión baja (hypotensive disorder)?">
+<strong>tensión baja (hypotensive disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «hipotensión» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «tensión baja» y enumera por separado los medicamentos de la base de datos ARTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «hipotensión» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [José Abellán, cardiólogo: “Es mejor tener la tensión baja que alta”](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0dXSkNEZWltX2pfN3owVnlTWUpHYmFQb1Uxb0huWEpYZ1lKa1RkSDJibDUwN2FaUjVEMWstTzNqN0pkb3BUbmZSR2tPc252S08wV0M0eVdqdTdIX1pTZ0dzbHF6Slo2UnNZRUVLTDZCUWJZR1JRVHNXaUlhMjdJUFEyMEpLMHVROVVHbGlhdDVpUzMzRnNJR1FyU0RvR2hoOXlLYXg5UW5fQdIBxAFBVV95cUxPNmVkb3U5a21rU3ZkQVBqRGtsYzJGcElmeW43bEdpeVp0ZHpPbVYzdnVDSEtkNVcybXM5NU95Ty03b3JjUUQ3ZUJVOHF0ZExXQldoQ1RSNHZhU3VPblQ5MWp0MjhtYmhRQWR0U0Q4ZjdOUFNIdkJjbDFSbGktSkozR0doNzlTV3Q2UmRKVlNZT2h5TFlLV2J5TmlHQ2tLYm81eS1VbUd1UjFjSFJLTXcxUUtsRjFpT3lQRUNZNjE0elFHNmlO?oc=5)
+
+2026-12-31
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0dXSkNEZWltX2pfN3owVnlTWUpHYmFQb1Uxb0huWEpYZ1lKa1RkSDJibDUwN2FaUjVEMWstTzNqN0pkb3BUbmZSR2tPc252S08wV0M0eVdqdTdIX1pTZ0dzbHF6Slo2UnNZRUVLTDZCUWJZR1JRVHNXaUlhMjdJUFEyMEpLMHVROVVHbGlhdDVpUzMzRnNJR1FyU0RvR2hoOXlLYXg5UW5fQdIBxAFBVV95cUxPNmVkb3U5a21rU3ZkQVBqRGtsYzJGcElmeW43bEdpeVp0ZHpPbVYzdnVDSEtkNVcybXM5NU95Ty03b3JjUUQ3ZUJVOHF0ZExXQldoQ1RSNHZhU3VPblQ5MWp0MjhtYmhRQWR0U0Q4ZjdOUFNIdkJjbDFSbGktSkozR0doNzlTV3Q2UmRKVlNZT2h5TFlLV2J5TmlHQ2tLYm81eS1VbUd1UjFjSFJLTXcxUUtsRjFpT3lQRUNZNjE0elFHNmlO?oc=5)
+
+---
 
 ### [Hwang Jae-gyun, porcentaje de grasa corporal del 3,9%: asombro por la dieta... "Me dio hipotensión ortostática" [Radio Star]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWZpdWx5eGtCRmVxbzd6N2xvTE5KbDQ1cWdWOTdad0ljRVZiREU5ZkJCNGtIZUVNQm5pQlRMZ1VZa0VDaXQyNXBqM0xWeFNtMVFxRFJoT0hUbUdJYlptbVNIY19abkxBcDdGQS1yZ0JsUTJEd3NMVUNZell2RlhITC1hZU0?oc=5)
 

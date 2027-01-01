@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tramadol. 9 indicaciones predichas."
 permalink: /news/tramadol/
-last_modified_at: 2026-12-11
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Tramadol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tramadol?">
-<strong>Tramadol</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Tramadol</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Tramadol con las úl
 <p><a href="{{ '/drugs/tramadol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Las gotas oftálmicas de tramadol alivian el dolor en el síndrome del ojo seco refractario con dolor ocular crónico](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">síndrome del ojo seco</span>
+
+<span class="news-basis">Relación: “tramadol” → la noticia menciona este medicamento</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+---
 
 ### [Upadacitinib muestra eficacia y seguridad a largo plazo en artritis idiopática juvenil poliarticular - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnVPZ2lKbmowOFZSYW9MRnhickU3eUd0WWhBNmpCZkI5MVl2SllOUy1NeGZmcDFrMEJjWXFEZ29GcTIwZzk3S3M3dGVRQmpLakNFRFZsQVVUNF9ZQVgwS3R3VVlGVEFXU18tMHVESVR4VzlPWHdlYkw5R1NaX1paMEhMb0h1WUdhNjhaczlLUzh3WWFoeTB3ZmFFS19vbUlzVFhPblFuTi1oUWQxbldWVGJKQmtZVDEwLXh6cG1ITWtYOGPSAb4BQVVfeXFMUExub3FxTWViaEtad1UzSm1XeWl5eW9KUDJBTkF0UWQzQ3dWbkNjMnNPV3hzQWFPZ3p1ZVM0QUlaeHZSYlZjaTBJRmZsMnZkNVNlNVY4VUE4dHVWVHRiLWI4RDhqa20yclJWcGRkS1BFSEVXX0hJZHpNeDlnMm5vWjRqVUVaaTd4SU9EWldvVWtYSjZtTG9ERjJWVlhoeHEzOFZJWXZhMXBCZTlqVHpOQV9KRlpaSnZnUF9TQWxHQQ?oc=5)
 

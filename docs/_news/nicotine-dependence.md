@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 18 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
+
+### [En un intento de reducir los flagelos de tabaquismo, el Reino Unido prohibió la venta de cigarrillos a todo...](https://news.google.com/rss/articles/CBMingJBVV95cUxPWE1oSE5Kam03WDdYTlBGU29ZY0JfQkNGTHFOdktIdW5YTVo3d0xzd3ZEVTFHZ083TGZodXJEMFNaelQxY1RmNnRMTU5zZTFDaWdOdEM5SlZXc0FsclhJMWRMblVDTElrZFVFX1NQM1JJVmZ6NWo4YWY2X2RWWGlFbmxJOUZxOXRIRVhTbkpRYnprZEdpc1lsVDVaVmlDVlVNRE9aamxTUEptdFl6aFNtdkV0bmh4cHlzaGpqQ09kYUVSZHBMdlE5MjNpelB0ZGkwX3liaFByT1BVeENFeC0zZ2Y1YnZteUx0SktTSldPYnNXR0I3YlM2cXRuWXdKQjZiSEJCLVRqZWhybUF6WVRMYkxSZnJERDFuMXlqbE9n0gGeAkFVX3lxTE9YTWhITkpqbTdYN1hOUEZTb1ljQl9CQ0ZMcU52S0h1blhNWjd3THN3dkRVMUdnTzdMZmh1ckQwU1p6VDFjVGY2dExNTnNlMUNpZ050QzlKVldzQWxyWEkxZExuVUNMSWtkVUVfU1AzUklWZno1ajhhZjZfZFZYaUVubEk5RnE5dEhFWFNuSlFiemtkR2lzWWxUNVpWaUNWVU1ET1pqbFNQSm10WXpoU212RXRuaHhweXNoampDT2RhRVJkcEx2UTkyM2l6UHRkaTBfeWJoUHJPUFV4Q0V4LTNnZjVidm15THRKS1NKV09ic1dHQjdiUzZxdG5Zd0pCNmJIQkItVGplaHJtQXpZVExiTFJmckREMW4xeWpsT2c?oc=5)
+
+2027-01-01
+
+Fuente: [Rosario3](https://news.google.com/rss/articles/CBMingJBVV95cUxPWE1oSE5Kam03WDdYTlBGU29ZY0JfQkNGTHFOdktIdW5YTVo3d0xzd3ZEVTFHZ083TGZodXJEMFNaelQxY1RmNnRMTU5zZTFDaWdOdEM5SlZXc0FsclhJMWRMblVDTElrZFVFX1NQM1JJVmZ6NWo4YWY2X2RWWGlFbmxJOUZxOXRIRVhTbkpRYnprZEdpc1lsVDVaVmlDVlVNRE9aamxTUEptdFl6aFNtdkV0bmh4cHlzaGpqQ09kYUVSZHBMdlE5MjNpelB0ZGkwX3liaFByT1BVeENFeC0zZ2Y1YnZteUx0SktTSldPYnNXR0I3YlM2cXRuWXdKQjZiSEJCLVRqZWhybUF6WVRMYkxSZnJERDFuMXlqbE9n0gGeAkFVX3lxTE9YTWhITkpqbTdYN1hOUEZTb1ljQl9CQ0ZMcU52S0h1blhNWjd3THN3dkRVMUdnTzdMZmh1ckQwU1p6VDFjVGY2dExNTnNlMUNpZ050QzlKVldzQWxyWEkxZExuVUNMSWtkVUVfU1AzUklWZno1ajhhZjZfZFZYaUVubEk5RnE5dEhFWFNuSlFiemtkR2lzWWxUNVpWaUNWVU1ET1pqbFNQSm10WXpoU212RXRuaHhweXNoampDT2RhRVJkcEx2UTkyM2l6UHRkaTBfeWJoUHJPUFV4Q0V4LTNnZjVidm15THRKS1NKV09ic1dHQjdiUzZxdG5Zd0pCNmJIQkItVGplaHJtQXpZVExiTFJmckREMW4xeWpsT2c?oc=5)
+
+---
+
+### [Reino Unido prohíbe la venta de cigarros a nuevas generaciones para combatir el tabaquismo - Noventa Grados](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVNaRVNKeFNFM2xFTzRGTFZmRlRyZDJHNVROR25mUVg0X0tlQ3ZYNFJqekVwOW90UjBPT3poUzh3RTdiMU42b1lLdS11NUsyZGQ0cUJYelIteTBhTXpHRXhLbV9VQzZfQWJHVTJUUnFZMlVJc0NIRk5mNjNwS0ljYmxhUnYyNjZlNTB2Q1E4UEotZlBmLXJCNERlVXJrdXJsQ1lpX0Z4TkZXVDNYaHNrUGlESUtjOVZlWElfc1VPOTNkdWVJbFBSbkdIRzVDTXpTUGRNRjhlOGs?oc=5)
+
+2027-01-01
+
+Fuente: [Noventa Grados](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVNaRVNKeFNFM2xFTzRGTFZmRlRyZDJHNVROR25mUVg0X0tlQ3ZYNFJqekVwOW90UjBPT3poUzh3RTdiMU42b1lLdS11NUsyZGQ0cUJYelIteTBhTXpHRXhLbV9VQzZfQWJHVTJUUnFZMlVJc0NIRk5mNjNwS0ljYmxhUnYyNjZlNTB2Q1E4UEotZlBmLXJCNERlVXJrdXJsQ1lpX0Z4TkZXVDNYaHNrUGlESUtjOVZlWElfc1VPOTNkdWVJbFBSbkdIRzVDTXpTUGRNRjhlOGs?oc=5)
+
+---
 
 ### [Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
 
