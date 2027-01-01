@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxifloxacina. 9 indicaciones predichas."
 permalink: /news/moxifloxacina/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Moxifloxacina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxifloxacina?">
-<strong>Moxifloxacina</strong> tiene actualmente <strong>4 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxifloxacina</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Moxifloxacina con la
 <p><a href="{{ '/drugs/moxifloxacina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Combinación genética en células NK vinculada a mayor supervivencia en cáncer hematológico - Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer hematológico” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fuente: [Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
+
+---
+
+### [Una combinación genética en las células NK se asocia con mayor supervivencia en cáncer hematológico, según un estudio - ALERTA El Diario de Cantabria](https://news.google.com/rss/articles/CBMilwJBVV95cUxNa0dFS1RwN0M4bXN4VG9scnFxWXpnOFZpMWN4RVBKM2k0UWw0V2E5bmNxMEFTZ01IT3hweDNVZ1VFbXhIakViQXhYMTU4VmRqRWU1TXlHdFVUSWpDRXpNUTJicGNJM1hSOHRFcnFYdGFrS3lVYTJ6MktKZTBNZFdibE9jc2ozaldrMVRNSzR3WFhfWFRDX21yVVJqeGpGdWpZTE1uQVp1R0FWZTV3dDVidUQ3WXNRM1NwUGZJaEpIVlUxbjlQdkREdlh5clI3M2M0Y2NmQzJnMGpCOEVabEk5RUg2U3hFbllVWERPWVJNc29neGtSNzlRV0NwNk9vVFBWM3VkcXJWcDFDeVNEbklIMnpDNzFxVVHSAZwCQVVfeXFMTjlKWkJYWTB1NjBCTmRaemRZYl9Kb04ySExtcHdnV3dlODFQMlhWUE1TWVY1eDc5SkNkM3pYdi1yNU9SendLQXRZYjYzaGUwNGY4WVk1bU43ek1jSDUwREVwYWpJSUtqR1N2eFh3bTFsdXRTdXRSMlppM1hYdWlacWVsbWNuUy1hNEd1dDBMcXpXVHNmRDdWY0p0MXlDVlY5aUpwbUUzNHNBOGNDdnc3MmY0WmlaQmhZMjRvS09TbWtmeThldERTODlvN3FtOHBleFNJRlhqTDM2UVlhSUpTWlptTWZ2RnIyQzd4NzNZb2NZcWZiam9mUzA3djAxakoxYk9IbDNxMTdXU2FoclhYbDBCVmlDUUtHU005cm4?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer hematológico” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fuente: [ALERTA El Diario de Cantabria](https://news.google.com/rss/articles/CBMilwJBVV95cUxNa0dFS1RwN0M4bXN4VG9scnFxWXpnOFZpMWN4RVBKM2k0UWw0V2E5bmNxMEFTZ01IT3hweDNVZ1VFbXhIakViQXhYMTU4VmRqRWU1TXlHdFVUSWpDRXpNUTJicGNJM1hSOHRFcnFYdGFrS3lVYTJ6MktKZTBNZFdibE9jc2ozaldrMVRNSzR3WFhfWFRDX21yVVJqeGpGdWpZTE1uQVp1R0FWZTV3dDVidUQ3WXNRM1NwUGZJaEpIVlUxbjlQdkREdlh5clI3M2M0Y2NmQzJnMGpCOEVabEk5RUg2U3hFbllVWERPWVJNc29neGtSNzlRV0NwNk9vVFBWM3VkcXJWcDFDeVNEbklIMnpDNzFxVVHSAZwCQVVfeXFMTjlKWkJYWTB1NjBCTmRaemRZYl9Kb04ySExtcHdnV3dlODFQMlhWUE1TWVY1eDc5SkNkM3pYdi1yNU9SendLQXRZYjYzaGUwNGY4WVk1bU43ek1jSDUwREVwYWpJSUtqR1N2eFh3bTFsdXRTdXRSMlppM1hYdWlacWVsbWNuUy1hNEd1dDBMcXpXVHNmRDdWY0p0MXlDVlY5aUpwbUUzNHNBOGNDdnc3MmY0WmlaQmhZMjRvS09TbWtmeThldERTODlvN3FtOHBleFNJRlhqTDM2UVlhSUpTWlptTWZ2RnIyQzd4NzNZb2NZcWZiam9mUzA3djAxakoxYk9IbDNxMTdXU2FoclhYbDBCVmlDUUtHU005cm4?oc=5)
+
+---
 
 ### [Las acciones de Gilead suben tras la aprobación de la FDA a su terapia CAR-T contra el cáncer hematológico - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYnZSaVI2eFJsWUhObnB4OFpQb1R1UVJCc3d6a0xLdnhLSkhYWFdBS2w4SDFnVEdWT0twTWEtZ1VtNFJCZ2ZaWGxmcXhnaHdBeWJibkRwR2draHBERDNwaHhrUFlxeG5aQXZVaWl1SzBpMzlXTUgxMlVIdVF5SFc1MDkwYTEzTHlZRDlOYnVqcE8yZXZXR2VFWUk3dXptTXJGSHJkeVQ0ZWctaW1JdmExX3ZQRUVHcEZ3NkpFbkpwQkVlYkctcFpGOVhlSXNiY3dzWFhBRUNMblFQUllsOVZnU1N0Q3g1OXdOTFRwbA?oc=5)
 

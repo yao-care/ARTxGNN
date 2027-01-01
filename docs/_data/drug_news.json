@@ -52,12 +52,12 @@
     {
       "url": "/news/aciclovir/",
       "title": "Noticias sobre Aciclovir",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Noticias sobre covid persistente (sequela of covid-19)",
-      "count": 8
+      "count": 11
     }
   ],
   "/drugs/acitretina/": [
@@ -413,7 +413,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -575,7 +575,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -622,7 +622,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Noticias sobre trastorno de ansiedad (anxiety disorder)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -1052,7 +1052,7 @@
     {
       "url": "/news/fentanilo/",
       "title": "Noticias sobre Fentanilo",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1120,7 +1120,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Noticias sobre trastorno de ansiedad (anxiety disorder)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
@@ -1161,12 +1161,12 @@
     {
       "url": "/news/fluvoxamina/",
       "title": "Noticias sobre Fluvoxamina",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Noticias sobre trastorno de ansiedad (anxiety disorder)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/agoraphobia/",
@@ -1363,13 +1363,13 @@
       "count": 50
     },
     {
-      "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 28
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
       "count": 28
     }
   ],
@@ -1471,17 +1471,17 @@
     {
       "url": "/news/lactulose/",
       "title": "Noticias sobre Lactulose",
-      "count": 9
+      "count": 16
+    },
+    {
+      "url": "/news/nephrolithiasis/",
+      "title": "Noticias sobre cálculos renales (nephrolithiasis)",
+      "count": 11
     },
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
       "count": 5
-    },
-    {
-      "url": "/news/nephrolithiasis/",
-      "title": "Noticias sobre cálculos renales (nephrolithiasis)",
-      "count": 4
     }
   ],
   "/drugs/lamotrigina/": [
@@ -1734,12 +1734,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 4
+      "count": 2
     }
   ],
   "/drugs/montelukast/": [
@@ -1758,12 +1758,12 @@
     {
       "url": "/news/moxifloxacina/",
       "title": "Noticias sobre Moxifloxacina",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/naphazoline/": [

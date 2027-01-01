@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre covid persistente (sequela of covid-19)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre covid persistente (sequela of covid-19). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre covid persistente (sequela of covid-19). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre covid persistente (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre covid persistente (sequela of covid-19)?">
-<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «covid persistente» y
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
+
+### [Tres científicas investigan la microbiota intestinal para avanzar en el diagnóstico de la COVID persistente - Diario Feminista](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElRcmlhWDhNeUxLeGFwbk53SDdCU1dwekFydWtIV2JLN0RqWGhnRTZEWThrRVR2QUd1MC03bkxQRXRLaTBZRWU2ZlhIU1cwbGRFdng3U1QtcjY0dENQakswUWVUa2dCeFV5aXNIbHZ3aHdYUmZBeDQzMlVXX29oZTRpNEUtRjFXamhqZ0ZWTVlXMmZCYXJJTDQ1TnlGdlhZaDZBcVpDQjh0N0YxSUw0aC0wTnJPVWxjOFBOdVg2RmdYQm40Yjd0VTVlRzVsOHI3S0kyRG1qSDJqVUY3UVVoR2JUbW8?oc=5)
+
+2026-12-30
+
+Fuente: [Diario Feminista](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElRcmlhWDhNeUxLeGFwbk53SDdCU1dwekFydWtIV2JLN0RqWGhnRTZEWThrRVR2QUd1MC03bkxQRXRLaTBZRWU2ZlhIU1cwbGRFdng3U1QtcjY0dENQakswUWVUa2dCeFV5aXNIbHZ3aHdYUmZBeDQzMlVXX29oZTRpNEUtRjFXamhqZ0ZWTVlXMmZCYXJJTDQ1TnlGdlhZaDZBcVpDQjh0N0YxSUw0aC0wTnJPVWxjOFBOdVg2RmdYQm40Yjd0VTVlRzVsOHI3S0kyRG1qSDJqVUY3UVVoR2JUbW8?oc=5)
+
+---
+
+### [Ketamina contra el COVID persistente: estudio revela resultados prometedores - Sur Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxQaF94aDcyNVJodXNhcko4c1N1bWRNckFWZGZ1SjY5X0RNc0NEb1JpblhkbktNbWRkOVJjOTkwZ0ZodHBwSEJiTExqbXE0RDlXWVBaVTFmeGRwRUd1cm02UDJ1dUxFZkR4MnQ5cGYyd3NrT2poSEs0NmxHR0Z4c2ZfUmlCcURtckFxY0hKS0pWT1draHN0SzhvV1lRQ2l6ekJ6UGc?oc=5)
+
+2026-12-29
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMiogFBVV95cUxQaF94aDcyNVJodXNhcko4c1N1bWRNckFWZGZ1SjY5X0RNc0NEb1JpblhkbktNbWRkOVJjOTkwZ0ZodHBwSEJiTExqbXE0RDlXWVBaVTFmeGRwRUd1cm02UDJ1dUxFZkR4MnQ5cGYyd3NrT2poSEs0NmxHR0Z4c2ZfUmlCcURtckFxY0hKS0pWT1draHN0SzhvV1lRQ2l6ekJ6UGc?oc=5)
+
+---
+
+### [Covid persistente, una realidad para quienes siguen enfermos seis años después - Onda Cero](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZTJOODZuQXp3aDhiOW9mbXBkaVdMUnFRb0VWeGRQbTFkVU1rbk5RZ1IxTUdvZXZvZkQ0OFQyb0xxLTF1NnhWRkstRHducURuRS02NFctc2JldmhRcmhnWTRnUHJPSXUxY1BDV2VoY29jbFQzWkVUdk9BSDZ1Q0lhUTBWd0lrU3N3VWRtMjUteDNweUpJVHNRYmNJTWVDWmRqd21fRWNyeVhJMk9QMGRLdE1iYlY1U3IwM1htQnctdmpxS2FlSVFmRUJsN2ZIZ1RHeHVGbTNVRUlBXzUyaklSbkxMOWNGTmVKYU52NEJvV1pSd9IB8gFBVV95cUxQblYta3Y0U2NOX1FrQUZpMG50d29PcUtUeDBUYkNMVmFSS2NtVzVxYWRRcHBKR1BwZ29vb3V2VW5OM3JURVh0M1dELUgxYmx1eXBKRW9meFMteHE5RlM5WnhKTFpFeE5YSDFZZlQxUXNzbTV4a05jSTJROVI1V2dDM2dGcUQyNXVTNGxoYmdqc2ZlMTl5VUFjWGl2X19DNndiZFU3RGxGaXdpSGluS1ZPc0FNYkhUNmtRUHpJSC1saXctclpkeVkxMHp6ZDFKWXlENVJvcUg0RDVrZzY0NXhLY0JpTFFPZGYxQUxHdmVlZmxVdw?oc=5)
+
+2026-12-29
+
+Fuente: [Onda Cero](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZTJOODZuQXp3aDhiOW9mbXBkaVdMUnFRb0VWeGRQbTFkVU1rbk5RZ1IxTUdvZXZvZkQ0OFQyb0xxLTF1NnhWRkstRHducURuRS02NFctc2JldmhRcmhnWTRnUHJPSXUxY1BDV2VoY29jbFQzWkVUdk9BSDZ1Q0lhUTBWd0lrU3N3VWRtMjUteDNweUpJVHNRYmNJTWVDWmRqd21fRWNyeVhJMk9QMGRLdE1iYlY1U3IwM1htQnctdmpxS2FlSVFmRUJsN2ZIZ1RHeHVGbTNVRUlBXzUyaklSbkxMOWNGTmVKYU52NEJvV1pSd9IB8gFBVV95cUxQblYta3Y0U2NOX1FrQUZpMG50d29PcUtUeDBUYkNMVmFSS2NtVzVxYWRRcHBKR1BwZ29vb3V2VW5OM3JURVh0M1dELUgxYmx1eXBKRW9meFMteHE5RlM5WnhKTFpFeE5YSDFZZlQxUXNzbTV4a05jSTJROVI1V2dDM2dGcUQyNXVTNGxoYmdqc2ZlMTl5VUFjWGl2X19DNndiZFU3RGxGaXdpSGluS1ZPc0FNYkhUNmtRUHpJSC1saXctclpkeVkxMHp6ZDFKWXlENVJvcUg0RDVrZzY0NXhLY0JpTFFPZGYxQUxHdmVlZmxVdw?oc=5)
+
+---
 
 ### [De la prevención al tratamiento: nuevas directrices para abordar la Covid persistente](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUgwZF9sZ3F2YVNVN3JGTE1rcHI3a2w3Q0tSbDY5ejZWVGsxRllRT2FUV1BlLWJLLXliRlZrTWNrZXBiM1RRMF9MSEt0NFYzb0pvRDk4cVRHbDlGbEZYQkl0amtoTGg5SklZTFkzQ1psZzlvMFdUbFppb05KbGt5V3RkcmNCMlhVbjg3cThya3dvR2F4Q0FlajN6b3dmaEM3TWdvM2JwMy03NFFPUGN1dTE0U3BPQjVSQUdIZ21NLUQ?oc=5)
 

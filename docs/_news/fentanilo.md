@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fentanilo. 2 indicaciones predichas."
 permalink: /news/fentanilo/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Fentanilo
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fentanilo?">
-<strong>Fentanilo</strong> tiene actualmente <strong>12 noticias</strong> y 2 indicaciones predichas.
+<strong>Fentanilo</strong> tiene actualmente <strong>13 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Fentanilo con las ú
 <p><a href="{{ '/drugs/fentanilo/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Detectaron una bacteria en otro lote de fentanilo y se vuelven a encender alarmas tras la tragedia en La Plata](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVd1XzNhdU5WNGdzWjlxRVZGY2R6cnlBcXpGWFgtNVJaOUFCRGJmMlVjMzZJZUdqVHdDQ0RaLTZrcVhQVlIzaTg5TUZ0cTVELUd6RVlpUkFydDBnMW5EekdkV254SE9IeWdzbFdpVlA3aU5iUXJ2VmNDMzkySDZLWnFnX0c4bE5UY01NX0E3Z3ZlX0hnbE5DdTNDWVRmWDVrbDEwZmZkNjhqRE9weW84STNtcTJncWJoUUxGeW1ac9IBxAFBVV95cUxPb3ZGbEhIdTcyQnd5cXoyMWUxY2NqVG9kel9ocnVFSG9vWS1tTzB3Y3BTSklldUlIWWNRN3ppWl9ZTUd6MEpCR3NzTWJUQldab2tzc1BLU3hpSThDRTJHc3gwVU1vcmI0bE82eGtKMkc4MEdIS1p5WXAzT2VMTnVDbnUxTkhCQmE4cGlyUFg4VVZWZVVyb2hRRHRUdWlaaEpGYW9LOHNYbUdoZ3lyVEVaNl82Tk1VbnNCdjdtTHJ3RnVBSWw1?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Fentanilo</span>
+
+<span class="news-basis">Relación: “fentanilo” → la noticia menciona este medicamento</span>
+
+Fuente: [0221](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVd1XzNhdU5WNGdzWjlxRVZGY2R6cnlBcXpGWFgtNVJaOUFCRGJmMlVjMzZJZUdqVHdDQ0RaLTZrcVhQVlIzaTg5TUZ0cTVELUd6RVlpUkFydDBnMW5EekdkV254SE9IeWdzbFdpVlA3aU5iUXJ2VmNDMzkySDZLWnFnX0c4bE5UY01NX0E3Z3ZlX0hnbE5DdTNDWVRmWDVrbDEwZmZkNjhqRE9weW84STNtcTJncWJoUUxGeW1ac9IBxAFBVV95cUxPb3ZGbEhIdTcyQnd5cXoyMWUxY2NqVG9kel9ocnVFSG9vWS1tTzB3Y3BTSklldUlIWWNRN3ppWl9ZTUd6MEpCR3NzTWJUQldab2tzc1BLU3hpSThDRTJHc3gwVU1vcmI0bE82eGtKMkc4MEdIS1p5WXAzT2VMTnVDbnUxTkhCQmE4cGlyUFg4VVZWZVVyb2hRRHRUdWlaaEpGYW9LOHNYbUdoZ3lyVEVaNl82Tk1VbnNCdjdtTHJ3RnVBSWw1?oc=5)
+
+---
 
 ### [La ANMAT retiró tres lotes de fentanilo y ranitidina por contaminación bacteriana - Telefe Córdoba](https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2NPSzJJbVJyemxtRlRLZEc4RFFkLXV3b3FiTjVqXzBxd1NzWm1Vck9QMHh5U2lWSGF2X2duaHlKRDdzYUdaX1h3d1ZUcVR6Qnk2VEZRdkI1RkR4bUVtUFNDVW9TcHFMWHBTZEJZRXR1RzFHUGVjdGIwU3ozZno5Y0JvRDZHWGwyV1dFNGhqYjNid1ZpWnptVFpGR1hMWlExRW1SWEVnS2ZveG9ZVGVnQ19NYzR2V2JrdnFYYVh4dlV5cmpuT3FmbEVhSlk?oc=5)
 
