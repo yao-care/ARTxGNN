@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 22 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 21 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>22 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (21)
 
 ### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
 
@@ -197,14 +197,6 @@ Fuente: [Agencia Oaxaca MX](https://news.google.com/rss/articles/CBMirgFBVV95cUx
 2026-12-03
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3V0SFVLMUVVSlRZT0RTSFA3My0wN0V0UVlPRjhRQUg3c2RHblM1WklaRy0tS1VFcVV2d05qSVNQNmNmcHJNdGJaUERHdEY3RTZBQko5LW5zQkFyajRMQWdkanpHek1Yd1FJaVFjV0hCUnlxUEE2TDlHRjJELUkya1dlMXU2VVVFR2Etc3RycDRLNkZEN3J1Q0U2SG54ZVBkXzFCSlFVTlZwSTRnbzhLWkFaSjJ5aGhrU1htU0Q3Y2VOWFlxZS1rem44LWhPaEtXa0VVOENYONIB8gFBVV95cUxPN1I3RXdHNjlHY19hbUZOcmFwTkozdUNQOXhoRUJ2U2FwcEVOaUQ4N0tRRDdJM2hNdm0zSWljNTM3VlYzTG85dWNWb1B3eVlTdWRrRHZoRkdBcnFtOXVnOGxDb19yZmRxU0NxV3E4OU9SREZJVkc5YTl4ckt4dHJkdGdqcFlyemJ4eExNMW5od2l6Nk5KZmlyYWJPVXFLT0R6d3VZQ0pkU1F5ZzlRNnd3aE0xc2I4QXd4bUxLNGV2Mld0aXAycnBRbGR6cHZmdDU0SzVCdWJ1ZUtJQkRkY2RzeU00d01wWGRaS0hhMkZFY0o4Zw?oc=5)
-
----
-
-### [➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
-
-2026-12-02
-
-Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
 
 ---
 

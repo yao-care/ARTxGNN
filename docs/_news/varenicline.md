@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Varenicline. 10 indicaciones predichas."
 permalink: /news/varenicline/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Varenicline
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Varenicline con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Por qué no deberías tomar paracetamol para el dolor de cabeza por resaca?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGxBdVpJZW1OU2VhVi1aQlpHNXludlJQM1FsTFg2SXA5empkeTNNWGZtN3d2aVd5UUdYYjNCVzNBOFJrNEdqblNicHhuLUhyNURINW9zUk4yVXplcm5DZThLOUsxNm1fSVJpcW5qMFoxdGUzTy0xbUROdnNFdkhkSzdIRm96ZGlmTGdn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGxBdVpJZW1OU2VhVi1aQlpHNXludlJQM1FsTFg2SXA5empkeTNNWGZtN3d2aVd5UUdYYjNCVzNBOFJrNEdqblNicHhuLUhyNURINW9zUk4yVXplcm5DZThLOUsxNm1fSVJpcW5qMFoxdGUzTy0xbUROdnNFdkhkSzdIRm96ZGlmTGdn?oc=5)
+
+---
+
+### [Chiefs vs. Chargers: ¿Hay que apostarle a un dolor de cabeza de Mahomes en la próxima sede del Super Bowl?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWxTOW5LZmdwMjktQnRtSTYwaURzNGNSVmpUbTBKaXFQMGJVY1FkTnJZT242cTA4dG85TEJTQW9ZRGlXc3g0ZWJVUG1FRF9XRHZQM2ZKMG94aUJJMC1JTFQxM0FIeV85S0g3U2tFdEEtbXlpdXdRY1BIUkZfc3BpbU5PYjk2Z2kwU0JCWDFuNlJWdmFRUGQwNElneFY2ZGQyNEQ4TDUtcjcza2lMbG13cWk4M0F5VENNbGREQldRQ2dnWjUxMXA0ck55ME12eTMtbkN2bQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [MARCA](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWxTOW5LZmdwMjktQnRtSTYwaURzNGNSVmpUbTBKaXFQMGJVY1FkTnJZT242cTA4dG85TEJTQW9ZRGlXc3g0ZWJVUG1FRF9XRHZQM2ZKMG94aUJJMC1JTFQxM0FIeV85S0g3U2tFdEEtbXlpdXdRY1BIUkZfc3BpbU5PYjk2Z2kwU0JCWDFuNlJWdmFRUGQwNElneFY2ZGQyNEQ4TDUtcjcza2lMbG13cWk4M0F5VENNbGREQldRQ2dnWjUxMXA0ck55ME12eTMtbkN2bQ?oc=5)
+
+---
+
+### [Año Nuevo | Qué tomar para aliviar el dolor de cabeza, las náuseas y los mareos después de los festejos - El Cronista](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUlNUVRLQnNCUkN6dldtbFZ0T3gyNEllYlFfQV9mX1VlREk4TjIyM2dWM3d4OFhSUDNQSFVmc1FkeHlaWnUyNG0xc2M5R0h5TndDZ1BveFM5SzNmVkR2bW9YU1JQQmtJMmdZNlFJaVUxdnlkRzZXOE1wckRBMXdrN0hlc3BpbHpfTXFFbjRJMEl2akY3T29GbkotVmxVZkh6WVp6UkVISklfN3NHb1JQS1RkVXBRRy1YRWJQY3JtVm1NcXdPNy1Zb3lYbEczNk16M0ZBczNGd0x1Rm8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Cronista](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUlNUVRLQnNCUkN6dldtbFZ0T3gyNEllYlFfQV9mX1VlREk4TjIyM2dWM3d4OFhSUDNQSFVmc1FkeHlaWnUyNG0xc2M5R0h5TndDZ1BveFM5SzNmVkR2bW9YU1JQQmtJMmdZNlFJaVUxdnlkRzZXOE1wckRBMXdrN0hlc3BpbHpfTXFFbjRJMEl2akY3T29GbkotVmxVZkh6WVp6UkVISklfN3NHb1JQS1RkVXBRRy1YRWJQY3JtVm1NcXdPNy1Zb3lYbEczNk16M0ZBczNGd0x1Rm8?oc=5)
+
+---
 
 ### [Esta empresa, valorada en 5.000 millones de dólares, quiere que su pastilla contra la calvicie sea el 'GLP-1 del cabello' - Forbes Chile](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdlFqOURlN2k5ZWdqZEpaamhGWGdYdjlwcmNFVVI3b0lveU1CZEZPRFhRNWQ2Q3pqRVEyZWl1SUpxbjVPNENoeDRmX1h1dHl5VnBpTEJ3RVdUOThqTy12aC1WeHFXS1BndjN0bnNCSm9HSE5rdXpFTl9IM0c1UEhFX3RZYzY4LWxDamQ0WDc1aHNQR0FNcjlTRUtjY2ZOODhPTlF6N0hrcmQ1RmpzTm5rbkJkb0xBZWhWTVlvVUVuQ3BzZ2VNd2ZqYkh5dDFuZnRYV2Z3dGpLQWwwNmNIUGJwcDUzbkxrNDVBQnptSA?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [Tabasco HOY](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakR5V
 <span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
-
----
-
-### [El dolor de cabeza de los contenedores en Príncipe Benavides: vecinos y comerciantes denuncian deficiencias - La Ciutat](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUNkQzdvZF9BTG5uZHhNUTVIazd3OGlWbWt2LXVCWnJMVmUwYzgxOExHcDU1bkY0QWNhTTE0U0VuT1oyb05fVjdac1lOWkFXS2Rlb3BsWjZrNU9PR29oYXlqYmJ1S0IybDNZalBoZVJ4dms5Q3R2TG41RkhfYk5SeDRWOUY0cmxDcUd6MFVwRDlBbUsxSTBnRjhWWjV1cnhjWmo2UFRPWUVyQU4weENoaWhqUUIxbFhFY2JtU29OeHBFRG1STTFhYmdjQUpkb2ZrR1RTMlQyY09DRVRWN29xUNIB5gFBVV95cUxNeWZLY2ZCeDBpTl9zcXFSVDVTWER5aUlpZEdfVURUNTBwOXdGeG1fQ2NfLWJEVWFxUXFvcUNuYXdGVGZvalp3Vkt3T3BiTVZJVzNXOUFYSjExeFFWUWNsai1FMlpGMUVPYmhZWkpNVWhYRUlIR1NJVkJ2NEF1bW1yTUYxbklaRXZja1AwNWpESER6eWFiUGtwU1BZZGphZzdhaklOMEwzckxnY1pXX0owcmJsdjVyTU1QZzViRzJCZW04Q2VPc2tiU3RiSmNYbUwzODRmSDc1VTE0b1VFcFVTMXhTb19rUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
-
-Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUNkQzdvZF9BTG5uZHhNUTVIazd3OGlWbWt2LXVCWnJMVmUwYzgxOExHcDU1bkY0QWNhTTE0U0VuT1oyb05fVjdac1lOWkFXS2Rlb3BsWjZrNU9PR29oYXlqYmJ1S0IybDNZalBoZVJ4dms5Q3R2TG41RkhfYk5SeDRWOUY0cmxDcUd6MFVwRDlBbUsxSTBnRjhWWjV1cnhjWmo2UFRPWUVyQU4weENoaWhqUUIxbFhFY2JtU29OeHBFRG1STTFhYmdjQUpkb2ZrR1RTMlQyY09DRVRWN29xUNIB5gFBVV95cUxNeWZLY2ZCeDBpTl9zcXFSVDVTWER5aUlpZEdfVURUNTBwOXdGeG1fQ2NfLWJEVWFxUXFvcUNuYXdGVGZvalp3Vkt3T3BiTVZJVzNXOUFYSjExeFFWUWNsai1FMlpGMUVPYmhZWkpNVWhYRUlIR1NJVkJ2NEF1bW1yTUYxbklaRXZja1AwNWpESER6eWFiUGtwU1BZZGphZzdhaklOMEwzckxnY1pXX0owcmJsdjVyTU1QZzViRzJCZW04Q2VPc2tiU3RiSmNYbUwzODRmSDc1VTE0b1VFcFVTMXhTb19rUQ?oc=5)
-
----
-
-### [Un neurólogo y un paciente desmontan los mitos de la migraña: "Considerarla un dolor de cabeza es como decir que una neumonía es un ataque de tos"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5); “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
-
----
-
-### [Christiane Endler se pierde el Fleury por una migraña - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGlDZ3Nkd1p6R3VJaHhhMFpTOHlVSzNhZE14UG5yd0t2V0FrOFRiaXlVLWtqOGZ2dHpKbGhjWHZTNlVLOU9tV1hWS1h1SDVzbUc0ZHJBWDFaUW16bkJMaUhlWXVwM0RJdlNMX192YTFEWVpHMDlXU3lleVlWOEZmLXlEajBhU2N0cmxmTFVrZWtxZUtuT21ZYV9lR1lLVmc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «Trastorno de migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGlDZ3Nkd1p6R3VJaHhhMFpTOHlVSzNhZE14UG5yd0t2V0FrOFRiaXlVLWtqOGZ2dHpKbGhjWHZTNlVLOU9tV1hWS1h1SDVzbUc0ZHJBWDFaUW16bkJMaUhlWXVwM0RJdlNMX192YTFEWVpHMDlXU3lleVlWOEZmLXlEajBhU2N0cmxmTFVrZWtxZUtuT21ZYV9lR1lLVmc?oc=5)
 
 ---
 

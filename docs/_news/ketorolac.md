@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ketorolac. 3 indicaciones predichas."
 permalink: /news/ketorolac/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Ketorolac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ketorolac?">
-<strong>Ketorolac</strong> tiene actualmente <strong>35 noticias</strong> y 3 indicaciones predichas.
+<strong>Ketorolac</strong> tiene actualmente <strong>38 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Esta página combina las indicaciones predichas por IA para Ketorolac con las ú
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (38)
+
+### [¿Por qué no deberías tomar paracetamol para el dolor de cabeza por resaca?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGxBdVpJZW1OU2VhVi1aQlpHNXludlJQM1FsTFg2SXA5empkeTNNWGZtN3d2aVd5UUdYYjNCVzNBOFJrNEdqblNicHhuLUhyNURINW9zUk4yVXplcm5DZThLOUsxNm1fSVJpcW5qMFoxdGUzTy0xbUROdnNFdkhkSzdIRm96ZGlmTGdn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGxBdVpJZW1OU2VhVi1aQlpHNXludlJQM1FsTFg2SXA5empkeTNNWGZtN3d2aVd5UUdYYjNCVzNBOFJrNEdqblNicHhuLUhyNURINW9zUk4yVXplcm5DZThLOUsxNm1fSVJpcW5qMFoxdGUzTy0xbUROdnNFdkhkSzdIRm96ZGlmTGdn?oc=5)
+
+---
+
+### [Chiefs vs. Chargers: ¿Hay que apostarle a un dolor de cabeza de Mahomes en la próxima sede del Super Bowl?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWxTOW5LZmdwMjktQnRtSTYwaURzNGNSVmpUbTBKaXFQMGJVY1FkTnJZT242cTA4dG85TEJTQW9ZRGlXc3g0ZWJVUG1FRF9XRHZQM2ZKMG94aUJJMC1JTFQxM0FIeV85S0g3U2tFdEEtbXlpdXdRY1BIUkZfc3BpbU5PYjk2Z2kwU0JCWDFuNlJWdmFRUGQwNElneFY2ZGQyNEQ4TDUtcjcza2lMbG13cWk4M0F5VENNbGREQldRQ2dnWjUxMXA0ck55ME12eTMtbkN2bQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
+
+Fuente: [MARCA](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWxTOW5LZmdwMjktQnRtSTYwaURzNGNSVmpUbTBKaXFQMGJVY1FkTnJZT242cTA4dG85TEJTQW9ZRGlXc3g0ZWJVUG1FRF9XRHZQM2ZKMG94aUJJMC1JTFQxM0FIeV85S0g3U2tFdEEtbXlpdXdRY1BIUkZfc3BpbU5PYjk2Z2kwU0JCWDFuNlJWdmFRUGQwNElneFY2ZGQyNEQ4TDUtcjcza2lMbG13cWk4M0F5VENNbGREQldRQ2dnWjUxMXA0ck55ME12eTMtbkN2bQ?oc=5)
+
+---
+
+### [Año Nuevo | Qué tomar para aliviar el dolor de cabeza, las náuseas y los mareos después de los festejos - El Cronista](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUlNUVRLQnNCUkN6dldtbFZ0T3gyNEllYlFfQV9mX1VlREk4TjIyM2dWM3d4OFhSUDNQSFVmc1FkeHlaWnUyNG0xc2M5R0h5TndDZ1BveFM5SzNmVkR2bW9YU1JQQmtJMmdZNlFJaVUxdnlkRzZXOE1wckRBMXdrN0hlc3BpbHpfTXFFbjRJMEl2akY3T29GbkotVmxVZkh6WVp6UkVISklfN3NHb1JQS1RkVXBRRy1YRWJQY3JtVm1NcXdPNy1Zb3lYbEczNk16M0ZBczNGd0x1Rm8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «cefalea (headache disorder)» (L1)</span>
+
+Fuente: [El Cronista](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUlNUVRLQnNCUkN6dldtbFZ0T3gyNEllYlFfQV9mX1VlREk4TjIyM2dWM3d4OFhSUDNQSFVmc1FkeHlaWnUyNG0xc2M5R0h5TndDZ1BveFM5SzNmVkR2bW9YU1JQQmtJMmdZNlFJaVUxdnlkRzZXOE1wckRBMXdrN0hlc3BpbHpfTXFFbjRJMEl2akY3T29GbkotVmxVZkh6WVp6UkVISklfN3NHb1JQS1RkVXBRRy1YRWJQY3JtVm1NcXdPNy1Zb3lYbEczNk16M0ZBczNGd0x1Rm8?oc=5)
+
+---
 
 ### [Qué alimentos ayudan a aliviar el dolor de cabeza tras las cenas de Fiestas - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlNYk5PMEFJZUFtVUVhTDBuT3BCVWNaQjZFMDJ2R3FFcnFMcnVfOXN2TWxsUzBFNzBuejMtVTZxRkwzNWpSLTEyV2VDc29vNnRNWjZOV28tUWpqWnJJd3d3Qnd4X0dTR2ZiUEEyeWZvd1JDVXpaQUxqQWd1ZWxIZXFVb2tCMGFSWkZzb0hwQUZ5REFwR2R4Zm03VlRJQUxaOGNHVFh3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Pramipexol. 10 indicaciones predichas."
 permalink: /news/pramipexol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Pramipexol
@@ -64,6 +64,16 @@ Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0wFBVV95cU
 
 ---
 
+### [Reabren causa por violento robo en Feria Lorca de Punta Arenas: peritaje del SML confirma esquizofrenia severa en imputado - El Pingüino](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRW9tblg1QkVMUmdBSWpyNzM0T3lvQXZwbFFMbk9XUmtRMmRlTWN1aGpKWVlOV091UkxWWWJyamFyd1JvXzUwYlpqQzlqMG00bFFXWHlBZTVmandQOW9Mdjh5ZFh3U1ptTmN1X056YkR0aFFZdVRta1NPZDZSR01xbVZOdlR3U25nMjdNTjRxeDE5RTc3Q25Ud1ltbDBqa1YtSDVXYTdHTWtIRDdydldGNFc4UGZ4SWJWVGYtQ0h3XzdNS3ltVFR2VzJhQ1pKZW0wczg1MzdTNm9PS2NjVWdhd1o0MmpPRDROMXAwak1pRzJnZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [El Pingüino](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRW9tblg1QkVMUmdBSWpyNzM0T3lvQXZwbFFMbk9XUmtRMmRlTWN1aGpKWVlOV091UkxWWWJyamFyd1JvXzUwYlpqQzlqMG00bFFXWHlBZTVmandQOW9Mdjh5ZFh3U1ptTmN1X056YkR0aFFZdVRta1NPZDZSR01xbVZOdlR3U25nMjdNTjRxeDE5RTc3Q25Ud1ltbDBqa1YtSDVXYTdHTWtIRDdydldGNFc4UGZ4SWJWVGYtQ0h3XzdNS3ltVFR2VzJhQ1pKZW0wczg1MzdTNm9PS2NjVWdhd1o0MmpPRDROMXAwak1pRzJnZw?oc=5)
+
+---
+
 ### [Danza mostró "foto" del Vilardebó: 50% de internos vivía en la calle, 38% fueron derivados por la Justicia y 35% estuvo preso; la mitad tiene esquizofrenia - El Observador](https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5)
 
 2026-12-30 <span class="news-indication-tag">esquizofrenia</span>
@@ -101,6 +111,16 @@ Fuente: [Caras](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelNFU1ZmVzR
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VRkdrSHFha3RDRGNxZ1JkbVViRm9TLXJ4aFZQcURoNXVvWU9pOVVQUHRlNldoNFhIVVNENnZlTWNkU2E2QWV4bmdOUWpadHBDVXZ5QzAwNjEwU3NnbFE?oc=5)
+
+---
+
+### [TERROR: Kevin tiene esquizofrenia, se drogó y apuñaló su mamá y sobrina - Afondo Noticias -](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0VPekRRQ3hKckFxU3NGYzBRTHkxMk1iQy0wVzBPTW15SG5fY1ppM2Q1cWNkdFhWbm5VMHczdXJ4UWRxU05kTGpOY0hKYmhWc0JLR1hJRDBwZnphTVZJbHl0YkFWck0zU3J1TnNSQWpGVlFPTUhaRXBOSU1zQjlORUEydk9UMjhWYzEtTHBIUDRMNkE4WUxzSjFYN3BQeEk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Afondo Noticias -](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0VPekRRQ3hKckFxU3NGYzBRTHkxMk1iQy0wVzBPTW15SG5fY1ppM2Q1cWNkdFhWbm5VMHczdXJ4UWRxU05kTGpOY0hKYmhWc0JLR1hJRDBwZnphTVZJbHl0YkFWck0zU3J1TnNSQWpGVlFPTUhaRXBOSU1zQjlORUEydk9UMjhWYzEtTHBIUDRMNkE4WUxzSjFYN3BQeEk?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Revista Quórum](https://news.google.com/rss/articles/CBMixwFBVV95cUxON
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Telediario](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1B0Y043RWRWakZnMWg2SkxLWG9seEhzbVNVbzlVWDAwd1RXbWwyZ2dZX0dZM2lhejBzRFQwcTFHQ2hoZEN4b1E1c1FWRzl4a0tQVTdxY2x4OFpKNk82VmI4US0xWUFnUHZLcjFpcnJSenBUXzA1VFk5RWFCREZybVRIakk2S3pwTzJ6U0J0aHUxenZNeE1wNng3c9IBmwFBVV95cUxOeGZ6aHlLX2V4enBMbm9EZmxKSDJ2dll2Y3cxbXVjX0FyVGdwTGJQNzB2OThlclhhTE9BRlRuNF9BUUh0NUt6M2ZPVWhhLVRoYlNVM0ZEUlF4RjhpcWo0aURoTk9YSDdXSkZaQnJ4RWNFc0w2S0FQazB6NE5qYlpiaE5LcEZ3ZGhMVmFkMmd3WWRhMzMwNG1xLTJCQQ?oc=5)
-
----
-
-### [¿Puede un videojuego de realidad virtual ayudar a reducir la medicación en niños con TDAH? - El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
-
----
-
-### [La asociación TDAH organiza desayunos solidarios para suplir las ayudas de la Junta - Radio Comarca de Barros](https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1BiV1BaY1k1Q0dFQWllZUVUaFRPNW5qZEJ5alRmVlhhaFVmMVQxQ3A1ZjBYcnJIbllkLW9yemtPUXdjUUtuOHJYQTZ4UEtPamJGNTM5WmlrMWlURmRNUU1kMU0xVTdqeVBTYkF4NDJoSzB3WDJhX29LOTZBc1J2OTJNSjlTOU1pMW8wdkdTWGJRWlRPcGhHLXB4MGx1cWxMbWI2T1dWVVlwS3hiRDdpOA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1BiV1BaY1k1Q0dFQWllZUVUaFRPNW5qZEJ5alRmVlhhaFVmMVQxQ3A1ZjBYcnJIbllkLW9yemtPUXdjUUtuOHJYQTZ4UEtPamJGNTM5WmlrMWlURmRNUU1kMU0xVTdqeVBTYkF4NDJoSzB3WDJhX29LOTZBc1J2OTJNSjlTOU1pMW8wdkdTWGJRWlRPcGhHLXB4MGx1cWxMbWI2T1dWVVlwS3hiRDdpOA?oc=5)
 
 ---
 
