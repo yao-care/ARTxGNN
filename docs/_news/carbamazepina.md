@@ -187,6 +187,26 @@ Fuente: [www.tvpacifico.mx](https://news.google.com/rss/articles/CBMi0gFBVV95cUx
 
 ---
 
+### [El Gobierno de Mendoza destina fondos al programas de oncología y crea una red de atención en el sur provincial - Sitio Andino](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS0Y1RThHNFRxR2V4cEg2bXNneWhEa3hkSkVyUlhqUWlIcjdqU1FrY0hyMVhyY2gzYk5qVlZIU2FSdEluRzNvZ3d1RlI1cmVabERSTzZKQmRibTY3eFA1WEFpNWkxLU1feElPR0VrdzA4WFpybWFyZ1hnOEJaempUR0R0c2VfaEp6Y2FPWjVOVWNsYTd2VGFZMFZJZ05oazFobTlYNloyU0hlZTRfbFZodEU1bEdpbENvRkdjRThZSmRvSWpmcENQRzBhXzVZQ0xFVGQwZ2RJbTF1UWJCVFZhVm9R0gHnAUFVX3lxTE55UE9kenFTeDdub1ZBN3pNRWl1empkZUI0TURwbWI1T25od3d1UUZTZ0ZkYTlzb2ZPd3VyMUlSc1FXcHB6ME5UZjdHeHJDdHJIdzhLVDVCNU5xYV9kNy1UWGlqejNQaXVRdU15Q0doRnJsZVdIU1hGSWxKb1VTVkNlandIbHAxV2RFaENMUmxSS3lOcmRpMVowRk9QZ2RfNEozb2JzdnhpSExmSW44dWpRY1ZpQ2RMRzZvN0VsLUotZVpyQmhWZno4aDVpcVRNVFl6Ym56NlZfbU9VSGxYTDZVYlVBZWszTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Sitio Andino](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS0Y1RThHNFRxR2V4cEg2bXNneWhEa3hkSkVyUlhqUWlIcjdqU1FrY0hyMVhyY2gzYk5qVlZIU2FSdEluRzNvZ3d1RlI1cmVabERSTzZKQmRibTY3eFA1WEFpNWkxLU1feElPR0VrdzA4WFpybWFyZ1hnOEJaempUR0R0c2VfaEp6Y2FPWjVOVWNsYTd2VGFZMFZJZ05oazFobTlYNloyU0hlZTRfbFZodEU1bEdpbENvRkdjRThZSmRvSWpmcENQRzBhXzVZQ0xFVGQwZ2RJbTF1UWJCVFZhVm9R0gHnAUFVX3lxTE55UE9kenFTeDdub1ZBN3pNRWl1empkZUI0TURwbWI1T25od3d1UUZTZ0ZkYTlzb2ZPd3VyMUlSc1FXcHB6ME5UZjdHeHJDdHJIdzhLVDVCNU5xYV9kNy1UWGlqejNQaXVRdU15Q0doRnJsZVdIU1hGSWxKb1VTVkNlandIbHAxV2RFaENMUmxSS3lOcmRpMVowRk9QZ2RfNEozb2JzdnhpSExmSW44dWpRY1ZpQ2RMRzZvN0VsLUotZVpyQmhWZno4aDVpcVRNVFl6Ym56NlZfbU9VSGxYTDZVYlVBZWszTQ?oc=5)
+
+---
+
+### [Mendoza: Destinan más de $2.228 millones para Oncología y SIDA y crean una red en el Sur - Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">oncología</span> <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+---
+
 ### [Oncología 2026: 10 avances que dan esperanza](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFk3TmlOMTFncTV4bUZoVlF0d214eFhlMG9rOUdadl9xQ1BQV3JScUFFWWdYYlNSSXJOeWtNQ3NRWUs0d2puUTl5Z0tXNGxBNi1ablB2YThwUldLSWpnQWpjcUljczFDYjJMMVBaeFhTU09uMjJkWWxXem9kWEktUmxVZ194dlkxelZIUC1qYWs2T1hUdFhTR1RGdkNweEVRTWc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">oncología</span>
@@ -514,26 +534,6 @@ Fuente: [Ara Balears](https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0ZTO
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Noroeste Madrid](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUlPVi1oSDR2c1kyZGt1a0lnRXFLTjBwLThOTWhsVDBkQlhzdGNRNWpqN3ZrX3BvVWNpcWRleWVsc3k3Sjk4NjhJM0ZSQnFiQmJfRlczTUZFd2p0R3N6LTNOM2h5S0Q4N2cxWkRUck9HSFBzQmpWdmJWSm5PUjlQTkdvOEVEQ0R1UWc2RlloUjJ6Y1NLMDBjVW8yNzR4ZlBLWW1FR2w4UTNfUFE3bHlGSEwwYmlpRXpuVUFrdWlzRVRkbHFXR0c2VEc2Qkt3ZzJpV29zaEEtd3NGdWZ6OXhKRElGMUZ0QQ?oc=5)
-
----
-
-### [La vitamina D podría reducir muertes por cáncer en un 13% en personas deficientes - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0EyRGxCOUNwellVejhYMGYzYTVaNU02RmRFY3dJYnd2TnlscjhqRWxkejAwVDRnbzlqUXNKZ1k1V2lYV19vckhUMlk1bXFEbEpmX2hZV2FNWkJsSWpMd3FrLXZ4NjJEQTg5Nk8xN0JjWkJGWTFKWGRhRjkteWdvT1R4dU5INVNGbnpXSjItYlZtNVh1cmFvc1NfcGwyNkdUamRiancwNTRvTDdta01fWWs0QnZIb1JmcTg2bkhHak95b2I2Q0HSAcsBQVVfeXFMTUI5VTdwaXpNMW9TdzBKSE41Z2VaOFRCUFlSRi1ZZkFlRGhkQU5MVW9RcFFNd0c1a2xOWElDbzdMdEZ1X2tIOFpfYkdMa3lBT0NEOXZ3dGhVUjR1UGcyaklfRDBLSmRZa0dUa0dEcjN0VDlScUs2dk5mRFJZNkY3alUwaVVmd0Vqb2toZ1pXWGw3NFJkTmNHWHpzeDlvNy1iS2ZtaVdaZnRUUmw4WjA3YXdwNk9hVXhyVV9KNGFlNXk4VThXTmJ4MlFlams?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0EyRGxCOUNwellVejhYMGYzYTVaNU02RmRFY3dJYnd2TnlscjhqRWxkejAwVDRnbzlqUXNKZ1k1V2lYV19vckhUMlk1bXFEbEpmX2hZV2FNWkJsSWpMd3FrLXZ4NjJEQTg5Nk8xN0JjWkJGWTFKWGRhRjkteWdvT1R4dU5INVNGbnpXSjItYlZtNVh1cmFvc1NfcGwyNkdUamRiancwNTRvTDdta01fWWs0QnZIb1JmcTg2bkhHak95b2I2Q0HSAcsBQVVfeXFMTUI5VTdwaXpNMW9TdzBKSE41Z2VaOFRCUFlSRi1ZZkFlRGhkQU5MVW9RcFFNd0c1a2xOWElDbzdMdEZ1X2tIOFpfYkdMa3lBT0NEOXZ3dGhVUjR1UGcyaklfRDBLSmRZa0dUa0dEcjN0VDlScUs2dk5mRFJZNkY3alUwaVVmd0Vqb2toZ1pXWGw3NFJkTmNHWHpzeDlvNy1iS2ZtaVdaZnRUUmw4WjA3YXdwNk9hVXhyVV9KNGFlNXk4VThXTmJ4MlFlams?oc=5)
-
----
-
-### [La vitamina D podría reducir en un 13% las muertes por cáncer, pero solo en ciertos grupos de individuos - Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
 
 ---
 

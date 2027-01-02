@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ginseng. 10 indicaciones predichas."
 permalink: /news/ginseng/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Ginseng
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ginseng?">
-<strong>Ginseng</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Ginseng</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Ginseng con las últ
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Identifican una molécula con potencial para prevenir la pérdida de visión en la retinopatía diabética](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhuUWtJNEFwV0l4ZFdUTXBMUExoVjJMQ2xTOFhFNS1TWHRLZVZKeGhuRUNlMzVRbThOXzhTN3lYdnBHRGJ6NkJiNEJKLXI5SU1jRU5Lb3daZ2JhSG5VdWNxR3NtSzhQaUNCZS1RSjFBbXNkMmZNT3ZNaEJteWR6VUMtZElScExmR0pBcUZsU3E0UHhsY2dFeHpSUGpMRGlrR0g0bmN4X3FLeXV1bzhmYWF3cVJIZWxacmtzZVJLeUZYc2YwOFJBUVpTR3BSbG4zWFBudnE3Z0FBSlJhQUdaazA4LXRmd9IBgAJBVV95cUxNUWNxN1RiWmZiRFU3WERYVGtIYk94OHFlYXJKc3p0b1U4ZE5iT2w5RkJyNkNGSXItbHJhUThzbFhxbTI2aGxJQ3BtcUo4Q0haQ0d3TGtocGNxaXJaSnJCYjVvODFLTXFWdzd1THNBMTRNX0QwdXRJMG83MmNFc21VU0ktZDhzVkF0MHV2Q1UzQmlRbGtTOUlPeHhfLUQwUlAwY2s5YjgzakJOcWppT0p0UEVkMEFBbUZlZWZhYmRBQmhMdG9vTTQtZ25FT2lRMWhwMHhaRWtLNFZVaGpINndyVjNXVE9CU25kbUFqUlVzTTdMdXdyUzZzazB5TFdDV21q?oc=5)
+
+2026-12-31 <span class="news-indication-tag">retinopatía diabética</span>
+
+<span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhuUWtJNEFwV0l4ZFdUTXBMUExoVjJMQ2xTOFhFNS1TWHRLZVZKeGhuRUNlMzVRbThOXzhTN3lYdnBHRGJ6NkJiNEJKLXI5SU1jRU5Lb3daZ2JhSG5VdWNxR3NtSzhQaUNCZS1RSjFBbXNkMmZNT3ZNaEJteWR6VUMtZElScExmR0pBcUZsU3E0UHhsY2dFeHpSUGpMRGlrR0g0bmN4X3FLeXV1bzhmYWF3cVJIZWxacmtzZVJLeUZYc2YwOFJBUVpTR3BSbG4zWFBudnE3Z0FBSlJhQUdaazA4LXRmd9IBgAJBVV95cUxNUWNxN1RiWmZiRFU3WERYVGtIYk94OHFlYXJKc3p0b1U4ZE5iT2w5RkJyNkNGSXItbHJhUThzbFhxbTI2aGxJQ3BtcUo4Q0haQ0d3TGtocGNxaXJaSnJCYjVvODFLTXFWdzd1THNBMTRNX0QwdXRJMG83MmNFc21VU0ktZDhzVkF0MHV2Q1UzQmlRbGtTOUlPeHhfLUQwUlAwY2s5YjgzakJOcWppT0p0UEVkMEFBbUZlZWZhYmRBQmhMdG9vTTQtZ25FT2lRMWhwMHhaRWtLNFZVaGpINndyVjNXVE9CU25kbUFqUlVzTTdMdXdyUzZzazB5TFdDV21q?oc=5)
+
+---
 
 ### [Retinopatía diabética se asocia con más deterioro cognitivo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLURsT0pvUlVzWU1TSXdwQnduQ3RwRWVXTWNDYlktZ19hT0pGYmdKdldGNVlIZnEwNGxlU2U3OVBQYjVHbUVORUJ1dVBuYVpKQjdEcldpQ0QzdjNPQkNIUzNxSkhiV2lEUnNURm5VaERtZUg0MXE3eDlrcFRvTmlIUVBjT3RQUjBxNjZpRndNY2N0eGVEMUpJR0N6RGNVRURNZkcwSGhFZllQZjU0Nzdha05iWHI?oc=5)
 

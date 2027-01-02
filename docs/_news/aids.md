@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 21 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 27 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,61 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (27)
+
+### [Marta Borraz rescata en ‘Las leopardas’, la historia de mujeres que el sida no pudo definir](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tZWFJZU9KcHNYSjl1VEVnbDd0NlRSNzJnMlpUVFZINldLMEVmU1ljZklpYlY4QTkxc3pjZ1VUeXJtUTVzVURON3B2Wk9NQU5UekdBZEJVQ1RDWmJMaGpvZVE2ajR2VURqakthWXp0UWVMYVZjRGZXQg?oc=5)
+
+2026-12-31
+
+Fuente: [Villaviciosadigital](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tZWFJZU9KcHNYSjl1VEVnbDd0NlRSNzJnMlpUVFZINldLMEVmU1ljZklpYlY4QTkxc3pjZ1VUeXJtUTVzVURON3B2Wk9NQU5UekdBZEJVQ1RDWmJMaGpvZVE2ajR2VURqakthWXp0UWVMYVZjRGZXQg?oc=5)
+
+---
+
+### [Campagne Vih/sida - ANTARA Foto](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DQm1nNldRR1RIWHNwSHlWYnQ4WHF5dk5tNW0xUk1OZUxhODJzNHFxZm96TlN4bVRRME9rMFJMQ3BiRUlGTVdxNU1FUmdFb3RqVWJqQ19KaVpMWERaU3hOdHZkaVgxcktTd2c?oc=5)
+
+2026-12-31
+
+Fuente: [ANTARA Foto](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DQm1nNldRR1RIWHNwSHlWYnQ4WHF5dk5tNW0xUk1OZUxhODJzNHFxZm96TlN4bVRRME9rMFJMQ3BiRUlGTVdxNU1FUmdFb3RqVWJqQ19KaVpMWERaU3hOdHZkaVgxcktTd2c?oc=5)
+
+---
+
+### [VIH-ninos-con-vih-sida - Periódico elDinero](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYWpKY3VyWExEdzdTc0V6UUYxZWZ5dy02NnhsMk1naU4xcF9ieTFvM0ZZSTE4SldUWkVBa1JYek1PYmdRbHh5VjhpcUg2SzBpOG02RUhxdXM5RzFkTTc4WHNOdFZQRUl6dUd6dFNVZnNCQzFkRnNubFE5Q2t1NGk5TXVFOTdHQVQ3MzgwNjN1aTR5dFJGejZMZk1PY1VCaWgwcjJnaXcyR0lmNnpvMnpJTmJlWF9qVENpUHgyV0FqdXA5c1hmVHNwNmt2NXVjV1ZmajRYaHRRUno2dzdWVWZMMmxqT21Jbm8?oc=5)
+
+2026-12-31
+
+Fuente: [Periódico elDinero](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYWpKY3VyWExEdzdTc0V6UUYxZWZ5dy02NnhsMk1naU4xcF9ieTFvM0ZZSTE4SldUWkVBa1JYek1PYmdRbHh5VjhpcUg2SzBpOG02RUhxdXM5RzFkTTc4WHNOdFZQRUl6dUd6dFNVZnNCQzFkRnNubFE5Q2t1NGk5TXVFOTdHQVQ3MzgwNjN1aTR5dFJGejZMZk1PY1VCaWgwcjJnaXcyR0lmNnpvMnpJTmJlWF9qVENpUHgyV0FqdXA5c1hmVHNwNmt2NXVjV1ZmajRYaHRRUno2dzdWVWZMMmxqT21Jbm8?oc=5)
+
+---
+
+### [Mendoza: Destinan más de $2.228 millones para Oncología y SIDA y crean una red en el Sur - Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+2026-12-31
+
+Fuente: [Mnews diario digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVRSblJjWllBZFhpbVhHSUc2Rld5Y1dJb2VmSmJ1WHVEaGpWU1ZOelo2S09VLXBIZ0JvcVR6LWJXUXhwM05Ray0tUHJ4emdwMTh3OWZhUFRobEp1M3Ryem5CTkx0RFVod3FWc1psZHgzaXpaOWxjWkdCVjRUeUYzbWVmTjNwTldrRnVEekVoTHBxSHV3elVyOWhNZVdWTmVhRTNHOFBfbDhMZUd2Y3MzcG42WWtycEtpN1czNm9MMVkyRzdXcFpwUDU3WQ?oc=5)
+
+---
+
+### [Andrew Scott revive la historia de un actor que desafió al sida por amor al teatro en la película 'Elsinor'](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjVtX0JqYnZ3dnBCSFBQQzZycG8xaG50TUQ2aDc3S2h3M0RvZnZRRmF4cnNvZkx1SjF0WDFJcXBYY0U3czUycGdDZlBRR3BIN2pka0pqN2Y1eFNzM3AybWVxYWhMUnBEUXNPWWtHazhHdjE1d25HOU0xcU9KTjBwOUxPdFJxaUE?oc=5)
+
+2026-12-31
+
+Fuente: [Shangay](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjVtX0JqYnZ3dnBCSFBQQzZycG8xaG50TUQ2aDc3S2h3M0RvZnZRRmF4cnNvZkx1SjF0WDFJcXBYY0U3czUycGdDZlBRR3BIN2pka0pqN2Y1eFNzM3AybWVxYWhMUnBEUXNPWWtHazhHdjE1d25HOU0xcU9KTjBwOUxPdFJxaUE?oc=5)
+
+---
 
 ### [Al alza detección de casos de SIDA en San Luis Potosí - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
 
 2026-12-27
 
 Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMingFBVV95cUxNYi1XUmtIdVljVElkVER5Yi1aa0lHRnpDS1FydkRndGpOdnFNZExMWHRQalJ3cXhiNFcwNXhEN0xCVWNIOEo0VGgzZENMTjhDeW9FSU42V3doNmdYTVdsSVZiV0xCc2gyV2ZpdW5OR3N0T0hPemxYSTZ4YXExaW5YMmd4Wm5uc3gtajJkOV9IM3FlVC1WcjhNRjJEOXhFZw?oc=5)
+
+---
+
+### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
+
+2026-12-27
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
 
 ---
 
