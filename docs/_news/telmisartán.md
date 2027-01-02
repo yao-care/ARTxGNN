@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartán?">
-<strong>Telmisartán</strong> tiene actualmente <strong>19 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartán</strong> tiene actualmente <strong>16 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Telmisartán con las
 <p><a href="{{ '/drugs/telmisartán/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (16)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -200,36 +200,6 @@ Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMimgJBVV9
 <span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
 
 Fuente: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJOb0VCWlhOU0VpSFhjZEZodU1OaHY0aHU2R2ZCbWM4dWpHZmh0Q0QyVE1sZkNta2xIbkIzRVktUnVMMVozUVY1MklVQWh2MFVDdm5BV01ZSy12TDBHRVBXbjV2blpBd2I4LVNlRmRfT3JxaUVuNWdsMi1CWlYzUTZnZ0hvTVlLVDdGZXdybFBOODBKWHdWYXdLbWpQSGFoVXo0SXZhSEZ1bjlRTzA1MUVvRjl2a1ZLZTNhZ0p5Xy1GdGpaNmZGZzBnY0p6X0VMa20zR0JoeEtteF9VX21vYTFHYw?oc=5)
-
----
-
-### [La brutal llave que ha provocado la muerte de un luchador de 33 años en las MMA por hemorragia cerebral](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Telecinco](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5)
-
----
-
-### [José Juan Carrasco: de una hemorragia cerebral a Ingeniería en la UPCT - Cartagena Diario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Cartagena Diario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5)
-
----
-
-### [De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Universidad Politécnica de Cartagena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5)
 
 ---
 

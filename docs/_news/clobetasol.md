@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobetasol. 1 indicaciones predichas."
 permalink: /news/clobetasol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Clobetasol
@@ -35,6 +35,26 @@ Esta página combina las indicaciones predichas por IA para Clobetasol con las �
 
 ## Noticias relacionadas (50)
 
+### [La Fe abre una nueva vía en la lucha contra el cáncer infantil con el hallazgo de dos indicadores en sangre](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjFsRk1WTzJtdmZtQ1IxeE9Ya3VWQVpxVWlIMWJydldhQ1IxMFh5SGNCem84YkxzRzh6RERtdlJaV0hHRnFZRF9kc2tjN2pJVjJST1Z2N1JSS0Eyb2hzTGZpM3FXZEc1SnJ0LUZ1b2wtVDc0Zm5QVHVXd2VzYXlQM01XSGVIQ2VPZkF1Nm9fVW5PVXNhc0pmWkJuM256ZEhSUFl4dE1Dd3ltVTNleHlKMw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [elperiodic.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjFsRk1WTzJtdmZtQ1IxeE9Ya3VWQVpxVWlIMWJydldhQ1IxMFh5SGNCem84YkxzRzh6RERtdlJaV0hHRnFZRF9kc2tjN2pJVjJST1Z2N1JSS0Eyb2hzTGZpM3FXZEc1SnJ0LUZ1b2wtVDc0Zm5QVHVXd2VzYXlQM01XSGVIQ2VPZkF1Nm9fVW5PVXNhc0pmWkJuM256ZEhSUFl4dE1Dd3ltVTNleHlKMw?oc=5)
+
+---
+
+### [El Rey Melchor visita el área de oncología pediátrica del Hospital Torrecárdenas de Almería - Diario de Almería](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2d3YWV0c0pZUVhyUlpHdnZVWXZsTGt4ak93d2otN2M2cXpxdml6UEFaTGsxWUFTOFZCQ2VUdmlZSE5MR2h0OVVMNE9FWjdiemE2ZW1OSWdwR2ZtU1ZQMlI1cUx3eWl2RXFqMkxqTE1XZVF0Q29LUzg4Z21RaVZjTXlSWTFON3JWQzNXd0pkX0VnS1lkN2xZU1RkTEpIcUp6ZW9NNnhsWi1lekhDZ1NCTEJsakV6dzZfS2ZuNlE2SFEyYVdwNXfSAcsBQVVfeXFMUFh5bEdnaURjUGxRMnY5Wlc1ZDc5VjFRYkFINWVxcXo3cy1EWnJtWGxwMXY1RUVud2V4Uy1tQXhfZXBKZHpxWUVtQnZuX2JaNFNaNnQ1dE5neWxXVFNMa1VxVjcxeGJ2Z3hvenZsdElDcWE0UVRkcm1GcHNLUmQ2NDdreV9oV0ZKbEU0VzFNakVNZnoxYmIwalM1SG85MFNpUF9GSFdsTXYwVThVYXlvNlluNHdUX0pUVmJidmhJLVNhd3QxTHVzYkRMZUE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [Diario de Almería](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2d3YWV0c0pZUVhyUlpHdnZVWXZsTGt4ak93d2otN2M2cXpxdml6UEFaTGsxWUFTOFZCQ2VUdmlZSE5MR2h0OVVMNE9FWjdiemE2ZW1OSWdwR2ZtU1ZQMlI1cUx3eWl2RXFqMkxqTE1XZVF0Q29LUzg4Z21RaVZjTXlSWTFON3JWQzNXd0pkX0VnS1lkN2xZU1RkTEpIcUp6ZW9NNnhsWi1lekhDZ1NCTEJsakV6dzZfS2ZuNlE2SFEyYVdwNXfSAcsBQVVfeXFMUFh5bEdnaURjUGxRMnY5Wlc1ZDc5VjFRYkFINWVxcXo3cy1EWnJtWGxwMXY1RUVud2V4Uy1tQXhfZXBKZHpxWUVtQnZuX2JaNFNaNnQ1dE5neWxXVFNMa1VxVjcxeGJ2Z3hvenZsdElDcWE0UVRkcm1GcHNLUmQ2NDdreV9oV0ZKbEU0VzFNakVNZnoxYmIwalM1SG85MFNpUF9GSFdsTXYwVThVYXlvNlluNHdUX0pUVmJidmhJLVNhd3QxTHVzYkRMZUE?oc=5)
+
+---
+
 ### [Horóscopo de hoy para Cáncer: 01 de enero de 2027 - El Litoral](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkJyTFExNHd2Yk5TdTB1RjM4c3J5U1hoNU0wVTNEZXFjY1Q3VVdJeDIzMk1nMWtBNE4zZVZsTU9mLVJTZG8xTFd6c29Xa3NIM0ZqN3BDYkZWTE1CaDlRYnFITUpBakVEZThicHVhOHZKNVR5QlNOSllpWk90Z2JNX0hvaDlJNjJRS1BXRlg1cjVtUGZ5dTRVUEMtOWRWaW8?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cáncer</span>
@@ -52,6 +72,16 @@ Fuente: [El Litoral](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkJyTF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Diario Huarpe](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkxXdk11ZmpYX0Q2WjJ2Vm1tVldmelViSXFNZXdhcmdWTTByWVQ2czhNSVV3WGEzUzktT3R1TkRUTDJNaW8yNEEyZU1tblBjUk9OVVFCOVVxckRiZ1ZBdlpKdnVSeTh0QUJEMG9PeW1UbDJqRFd2RHFfWEhUSXBvcnZJWHRLS2tnT3BnUkNHNnhLVlAxZUd1TUhKbXlZQU11MHhOQUtmRmVaSFJmNHlsWGFqRVlfeVVCbHFxTHV4MlVkWW8?oc=5)
+
+---
+
+### [Pere Gascón, exjefe de oncología médica: "Con la angustia, el cerebro libera sustancias inflamatorias y el cáncer crece con la inflamación" - El Confidencial](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmcwdVNRMlNCaXl0WkhRN1ZNZmRoRXdsRXVRYVNMRkJyYjB5Z2ROUkhtbWJtNUUxQktUblR3eEJuRlhLOTJDN000UnNGRTZLWkZ4OUxvWHZ6OExsSnBPVkdpS25yWXlDRk9vTWZZOWpMd3QwM3NGeVBOSGg0a1JqWDJRV1hERG1UdFhDQS0yZ0NHZER0ei1TQjB2YlB5RVJoNHNxbEZ5Si1sMHc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmcwdVNRMlNCaXl0WkhRN1ZNZmRoRXdsRXVRYVNMRkJyYjB5Z2ROUkhtbWJtNUUxQktUblR3eEJuRlhLOTJDN000UnNGRTZLWkZ4OUxvWHZ6OExsSnBPVkdpS25yWXlDRk9vTWZZOWpMd3QwM3NGeVBOSGg0a1JqWDJRV1hERG1UdFhDQS0yZ0NHZER0ei1TQjB2YlB5RVJoNHNxbEZ5Si1sMHc?oc=5)
 
 ---
 
@@ -142,6 +172,16 @@ Fuente: [La Voz del Pueblo](https://news.google.com/rss/articles/CBMiekFVX3lxTE0
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMimwFBVV95cUxPb1ZUeUlDMVlabmRFNUVwSHpwTmZOVWhxeldsUmFvdUlFbVc1QWRtS213NW5RckppWHFFSUFBSldQWVYwLVQwR2s1OVkzMHFfTWZBRlRKUzYzdXZXUWN4Ynl5cXBZQWRPTFI4OW03Um1uaHpqUUphSkU4X3FPSmlUUHZCY0tiSTFraFo4R1hXT0xFNklyYkk0aklSYw?oc=5)
+
+---
+
+### [Beber café aumenta probabilidad de vencer a este tipo de cáncer: estudio en revista JAMA Oncology](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUNWSHFqdEM5R2NJczljb1VVOTRra05rc2FlU2lZQ0NPRThVY2RtcXd1TFBoSjdVSnZXMEVwZzRsT0VXZDQ2NzBxYkRGUHh3Zkt5MW5EdGhJMUNlaVh1OVdPTGFaeDh1RFp5ck1JNTBRbFlmSy1adVY2Ti15Ym5pUG1VZW9pd2VlYU9qbnY4N0tnOVhSSGEzWUhHXzRSV1MxM3JSLWQ5WG1ReTVkOXJndFp1ZlVzbEpGNVRpTXpKU0JRYUNYaE9JQ1FOQlFtb1oxVFE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fuente: [www.tvpacifico.mx](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUNWSHFqdEM5R2NJczljb1VVOTRra05rc2FlU2lZQ0NPRThVY2RtcXd1TFBoSjdVSnZXMEVwZzRsT0VXZDQ2NzBxYkRGUHh3Zkt5MW5EdGhJMUNlaVh1OVdPTGFaeDh1RFp5ck1JNTBRbFlmSy1adVY2Ti15Ym5pUG1VZW9pd2VlYU9qbnY4N0tnOVhSSGEzWUhHXzRSV1MxM3JSLWQ5WG1ReTVkOXJndFp1ZlVzbEpGNVRpTXpKU0JRYUNYaE9JQ1FOQlFtb1oxVFE?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMixgFBVV95cU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
-
----
-
-### [Corregir la deficiencia de vitamina D podría reducir un 13% las muertes por cáncer, según un modelo](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGkxUUo2el9xU1ZNMWtVSGdFNEtvc2xtTElWbjN5aWVOTlU2d2tmWVAwZDhZck1USFctTFJRdWRXQTFWbFFoMlVhN0l2M01kRU1fbVhRM2hfNzhMb0NpZXVBdmF5cDhGM2NNaVV4RGZqUUJmb2pLLTlvZW93WEFuaGJ0LWh6OVhUUkhPV1Y5bGEyRXprckNoWlBCdWhOc3hnX0E?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [www.dukagjini.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGkxUUo2el9xU1ZNMWtVSGdFNEtvc2xtTElWbjN5aWVOTlU2d2tmWVAwZDhZck1USFctTFJRdWRXQTFWbFFoMlVhN0l2M01kRU1fbVhRM2hfNzhMb0NpZXVBdmF5cDhGM2NNaVV4RGZqUUJmb2pLLTlvZW93WEFuaGJ0LWh6OVhUUkhPV1Y5bGEyRXprckNoWlBCdWhOc3hnX0E?oc=5)
-
----
-
-### [Un estudio reveló que fumar no solo causa cáncer de pulmón](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFZoTTduQ3dBUFBvQ1FybW1tS2lMUmw2VFNLOEc2ZUdjT3J0d29UUGFhVUFGQlROZFdGY0RtNWVFbXpFVHFnUUFBNXdYYWcwOUlid2p6LVhBNHNCdjlobnJNc2pJU0o2M2NqVXRWcHprSGdZY3oyTi01eU82VlNFVDhNbjFOWlFpbV9jQ0d6Y00zYWxnVzZTdGZmZGRKdw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [InfoYa](https://news.google.com/rss/articles/CBMingFBVV95cUxOMFZoTTduQ3dBUFBvQ1FybW1tS2lMUmw2VFNLOEc2ZUdjT3J0d29UUGFhVUFGQlROZFdGY0RtNWVFbXpFVHFnUUFBNXdYYWcwOUlid2p6LVhBNHNCdjlobnJNc2pJU0o2M2NqVXRWcHprSGdZY3oyTi01eU82VlNFVDhNbjFOWlFpbV9jQ0d6Y00zYWxnVzZTdGZmZGRKdw?oc=5)
-
----
-
-### [Revelan las claves del panorama cambiante del carcinoma hepatocelular - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1VYdTQ4OEJuZmptTWE3NVZDNWUtRVlGMXRJOVZWc2k1alVSVW14UnVCNHRHdGp4WkU4ekJlTmw2ZHJ4aXNqQ3lRSkJiYmVEcVZIMUg2a1g5dkxsREFOTHU4WHFwYWRLa1NJM2RjRldYV0lRZlNZTERkVVlmZWo2Uk54UHR2Ql90MDVGSEMwZEE5c0VfbXRyUHJYdGdVakZvT1FaU1pvQUtJRnk5VVlKZWtUb2V6T29pUEFSR0JaSTl2UdIBvAFBVV95cUxQRzhnMXF0aUpjbFZkMzBEekgxOGVaT0dfakwxUlVLbm1EenlyRkg0MUl5ZnZLRGpmUkF5ZXZyODVISmJ2Y3Z1QlBfdjl1SHZORDB6OEhBWmNkSnFmRXJ5RjlNNUptU2x4WnpFRXQwTVNDcG9ERU9pcDNvd0VSUHJrbXUzQnpIMzJMX0hzU3BUb01MSG5PWFlrSUpEZXR6bDNNZVhRUnRraUZMaVNYVkJGRGlSclRieWplUjRKMA?oc=5)
-
-2026-12-28 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Relación: “carcinoma” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1VYdTQ4OEJuZmptTWE3NVZDNWUtRVlGMXRJOVZWc2k1alVSVW14UnVCNHRHdGp4WkU4ekJlTmw2ZHJ4aXNqQ3lRSkJiYmVEcVZIMUg2a1g5dkxsREFOTHU4WHFwYWRLa1NJM2RjRldYV0lRZlNZTERkVVlmZWo2Uk54UHR2Ql90MDVGSEMwZEE5c0VfbXRyUHJYdGdVakZvT1FaU1pvQUtJRnk5VVlKZWtUb2V6T29pUEFSR0JaSTl2UdIBvAFBVV95cUxQRzhnMXF0aUpjbFZkMzBEekgxOGVaT0dfakwxUlVLbm1EenlyRkg0MUl5ZnZLRGpmUkF5ZXZyODVISmJ2Y3Z1QlBfdjl1SHZORDB6OEhBWmNkSnFmRXJ5RjlNNUptU2x4WnpFRXQwTVNDcG9ERU9pcDNvd0VSUHJrbXUzQnpIMzJMX0hzU3BUb01MSG5PWFlrSUpEZXR6bDNNZVhRUnRraUZMaVNYVkJGRGlSclRieWplUjRKMA?oc=5)
-
----
-
-### [Signos de alerta de cáncer de pene a partir de lesiones pequeñas y persistentes.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3JibjhpUksteFVyc1FDX3ZlalFncGg2dVpmczhHZmtmNVdDSWVXOGhVbjNZRFFhTVczUEVEQ25ya3FUVWhjQnBvUVROY29KSG5Wd2ZCWmhWNXh5eEk3RWptaFhyZnkyak5ib1dxUE5rYzgzRnBIdXRjLXpHRjZsbGlqMW8?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma cutáneo primario de células T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3JibjhpUksteFVyc1FDX3ZlalFncGg2dVpmczhHZmtmNVdDSWVXOGhVbjNZRFFhTVczUEVEQ25ya3FUVWhjQnBvUVROY29KSG5Wd2ZCWmhWNXh5eEk3RWptaFhyZnkyak5ib1dxUE5rYzgzRnBIdXRjLXpHRjZsbGlqMW8?oc=5)
 
 ---
 

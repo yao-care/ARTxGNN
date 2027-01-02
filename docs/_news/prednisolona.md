@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prednisolona. 9 indicaciones predichas."
 permalink: /news/prednisolona/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Prednisolona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prednisolona?">
-<strong>Prednisolona</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Prednisolona</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Prednisolona con las
 <p><a href="{{ '/drugs/prednisolona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Pósters de la película Serra Pelada, 2013 en el portal Kinoafisha](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBodXlTYVBaVnFINDRnT1ZXbWMwc0NBYm9vX2lJM2hJMkg0RVpoTnQ2b1JTMjVBSFNMVUhIMEhGVElqT3RJVGxEQ25qR2Y0OUdycFVHVVRxc3lZbUt2Z1Q5bElRd3Q?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pelada</span>
+
+<span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L2)</span>
+
+Fuente: [kinoafisha.info](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBodXlTYVBaVnFINDRnT1ZXbWMwc0NBYm9vX2lJM2hJMkg0RVpoTnQ2b1JTMjVBSFNMVUhIMEhGVElqT3RJVGxEQ25qR2Y0OUdycFVHVVRxc3lZbUt2Z1Q5bElRd3Q?oc=5)
+
+---
+
+### [¡A cara pelada y sin rodeos! La famosa entrevista de Ethel y Magaly](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNzVTWjRNV3JRaTY2ZGt2eW5RMnN1RFJESWNLZXNQX0JBUDV2S3R6WnRyNXctLU92b1drdV9McnJRYkdEM3lWOFNWMHJ1RnJaUWozZEtsbFZEeVJhcWhuZ04wRTZsTVI5WEdyWFRpaFY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pelada</span>
+
+<span class="news-basis">Relación: “pelada” → indicación predicha «Alopecia areata» (L2)</span>
+
+Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNzVTWjRNV3JRaTY2ZGt2eW5RMnN1RFJESWNLZXNQX0JBUDV2S3R6WnRyNXctLU92b1drdV9McnJRYkdEM3lWOFNWMHJ1RnJaUWozZEtsbFZEeVJhcWhuZ04wRTZsTVI5WEdyWFRpaFY?oc=5)
+
+---
 
 ### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
 

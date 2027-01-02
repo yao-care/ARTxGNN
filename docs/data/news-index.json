@@ -1,7 +1,538 @@
 {
-  "generated": "2027-01-02T09:08:31.364306+00:00",
-  "count": 1434,
+  "generated": "2027-01-02T15:50:41.219336+00:00",
+  "count": 1425,
   "news": [
+    {
+      "id": "259011c52bd4",
+      "title": "La Fe abre una nueva vía en la lucha contra el cáncer infantil con el hallazgo de dos indicadores en sangre",
+      "published": "2027-01-01T23:00:49+00:00",
+      "sources": [
+        {
+          "name": "elperiodic.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjFsRk1WTzJtdmZtQ1IxeE9Ya3VWQVpxVWlIMWJydldhQ1IxMFh5SGNCem84YkxzRzh6RERtdlJaV0hHRnFZRF9kc2tjN2pJVjJST1Z2N1JSS0Eyb2hzTGZpM3FXZEc1SnJ0LUZ1b2wtVDc0Zm5QVHVXd2VzYXlQM01XSGVIQ2VPZkF1Nm9fVW5PVXNhc0pmWkJuM256ZEhSUFl4dE1Dd3ltVTNleHlKMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a49702be9fb6",
+      "title": "El Rey Melchor visita el área de oncología pediátrica del Hospital Torrecárdenas de Almería - Diario de Almería",
+      "published": "2027-01-01T16:44:46+00:00",
+      "sources": [
+        {
+          "name": "Diario de Almería",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2d3YWV0c0pZUVhyUlpHdnZVWXZsTGt4ak93d2otN2M2cXpxdml6UEFaTGsxWUFTOFZCQ2VUdmlZSE5MR2h0OVVMNE9FWjdiemE2ZW1OSWdwR2ZtU1ZQMlI1cUx3eWl2RXFqMkxqTE1XZVF0Q29LUzg4Z21RaVZjTXlSWTFON3JWQzNXd0pkX0VnS1lkN2xZU1RkTEpIcUp6ZW9NNnhsWi1lekhDZ1NCTEJsakV6dzZfS2ZuNlE2SFEyYVdwNXfSAcsBQVVfeXFMUFh5bEdnaURjUGxRMnY5Wlc1ZDc5VjFRYkFINWVxcXo3cy1EWnJtWGxwMXY1RUVud2V4Uy1tQXhfZXBKZHpxWUVtQnZuX2JaNFNaNnQ1dE5neWxXVFNMa1VxVjcxeGJ2Z3hvenZsdElDcWE0UVRkcm1GcHNLUmQ2NDdreV9oV0ZKbEU0VzFNakVNZnoxYmIwalM1SG85MFNpUF9GSFdsTXYwVThVYXlvNlluNHdUX0pUVmJidmhJLVNhd3QxTHVzYkRMZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncología",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "088609c1f6e7",
+      "title": "Pere Gascón, exjefe de oncología médica: \"Con la angustia, el cerebro libera sustancias inflamatorias y el cáncer crece con la inflamación\" - El Confidencial",
+      "published": "2027-01-01T01:45:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmcwdVNRMlNCaXl0WkhRN1ZNZmRoRXdsRXVRYVNMRkJyYjB5Z2ROUkhtbWJtNUUxQktUblR3eEJuRlhLOTJDN000UnNGRTZLWkZ4OUxvWHZ6OExsSnBPVkdpS25yWXlDRk9vTWZZOWpMd3QwM3NGeVBOSGg0a1JqWDJRV1hERG1UdFhDQS0yZ0NHZER0ei1TQjB2YlB5RVJoNHNxbEZ5Si1sMHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48dff50967d1",
+      "title": "Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública",
+      "published": "2027-01-01T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8dad2f9e1265",
+      "title": "Ensayo de Oculis para el ojo seco no logra su objetivo principal - Investing.com España",
+      "published": "2026-12-31T21:09:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDA5RXVNc0dpYXA4dEVFR204WVRTOHdUZzFRRkN5Nk53Mkp6Wi13aGZnVGY0SDJpLXEybUhKZXV6YU9ydG12TXRmNXotam9QYWdHUjdaNUtyUklMSWpmZGV6WXY3SWxlcTRUdDlpT2xUbFkwUmJacG9JeWh3LXZuZFFsMHdaek5CTVB0Z1F4R0ZTOE9xNDFOb0dGUzl2bzhPRHo2RGk5M1hwWng4ajN5WFVtNUxLemI2clBydg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c434eb35ea13",
+      "title": "Beber café aumenta probabilidad de vencer a este tipo de cáncer: estudio en revista JAMA Oncology",
+      "published": "2026-12-31T17:40:00+00:00",
+      "sources": [
+        {
+          "name": "www.tvpacifico.mx",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUNWSHFqdEM5R2NJczljb1VVOTRra05rc2FlU2lZQ0NPRThVY2RtcXd1TFBoSjdVSnZXMEVwZzRsT0VXZDQ2NzBxYkRGUHh3Zkt5MW5EdGhJMUNlaVh1OVdPTGFaeDh1RFp5ck1JNTBRbFlmSy1adVY2Ti15Ym5pUG1VZW9pd2VlYU9qbnY4N0tnOVhSSGEzWUhHXzRSV1MxM3JSLWQ5WG1ReTVkOXJndFp1ZlVzbEpGNVRpTXpKU0JRYUNYaE9JQ1FOQlFtb1oxVFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepina",
+              "name": "Carbamazepina",
+              "url": "/drugs/carbamazepina/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bdeecdef03f",
+      "title": "Pósters de la película Serra Pelada, 2013 en el portal Kinoafisha",
+      "published": "2026-12-31T16:35:07+00:00",
+      "sources": [
+        {
+          "name": "kinoafisha.info",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBodXlTYVBaVnFINDRnT1ZXbWMwc0NBYm9vX2lJM2hJMkg0RVpoTnQ2b1JTMjVBSFNMVUhIMEhGVElqT3RJVGxEQ25qR2Y0OUdycFVHVVRxc3lZbUt2Z1Q5bElRd3Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "pelada",
+          "related_drugs": [
+            {
+              "slug": "flumethasone",
+              "name": "Flumethasone",
+              "url": "/drugs/flumethasone/"
+            },
+            {
+              "slug": "hidrocortisona",
+              "name": "Hidrocortisona",
+              "url": "/drugs/hidrocortisona/"
+            },
+            {
+              "slug": "prednisolona",
+              "name": "Prednisolona",
+              "url": "/drugs/prednisolona/"
+            },
+            {
+              "slug": "prednisona",
+              "name": "Prednisona",
+              "url": "/drugs/prednisona/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a61469e0caac",
+      "title": "La Anmat confirmó la contaminación de un lote de fentanilo y ratificó el retiro de tres partidas de medicamentos",
+      "published": "2026-12-31T12:02:44+00:00",
+      "sources": [
+        {
+          "name": "DataChaco",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNDN3aDhUb0pTSXI3WUJfdjFuNHhkYWJHWXl6Y0t1emF0c3FVeHF6YWhUa0dIV3p4aGJXQUpaRGc1Zi1BYkFlM2QwOF9nM2hSUjFpREZueE1WSmhQYXE3QkRFOWRKUDVFU3RrZ2lJUjZDRVdpSzJHT09oeHBWbzkzeE93aXF5N1ppZGp2QWFUaVhKQ1FFdFJtaEtHWHdQTzI2MHBnd1FBaWF0blNEYkw5YUZoTjBkOW1QRzdUOHdfZVc4YTZVV09pNlgxSHEtVnlkS3RpV0U5UlZVV1VCNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "fentanilo",
+          "name": "Fentanilo",
+          "slug": "fentanilo",
+          "url": "/drugs/fentanilo/"
+        }
+      ]
+    },
+    {
+      "id": "9159500dbe78",
+      "title": "¡A cara pelada y sin rodeos! La famosa entrevista de Ethel y Magaly",
+      "published": "2026-12-31T04:13:09+00:00",
+      "sources": [
+        {
+          "name": "ATV.pe",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNzVTWjRNV3JRaTY2ZGt2eW5RMnN1RFJESWNLZXNQX0JBUDV2S3R6WnRyNXctLU92b1drdV9McnJRYkdEM3lWOFNWMHJ1RnJaUWozZEtsbFZEeVJhcWhuZ04wRTZsTVI5WEdyWFRpaFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "pelada",
+          "related_drugs": [
+            {
+              "slug": "flumethasone",
+              "name": "Flumethasone",
+              "url": "/drugs/flumethasone/"
+            },
+            {
+              "slug": "hidrocortisona",
+              "name": "Hidrocortisona",
+              "url": "/drugs/hidrocortisona/"
+            },
+            {
+              "slug": "prednisolona",
+              "name": "Prednisolona",
+              "url": "/drugs/prednisolona/"
+            },
+            {
+              "slug": "prednisona",
+              "name": "Prednisona",
+              "url": "/drugs/prednisona/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e8e6c3cdff3",
+      "title": "Ojo seco: el calor, los ventiladores y las pantallas pueden afectar tu salud visual",
+      "published": "2026-12-30T19:16:03+00:00",
+      "sources": [
+        {
+          "name": "ATV.pe",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT09NNXJjTTlTNS1DQjdReXcxYkJVN1lnYU5IcDZqUUZkek5XX19iOUtEX2xHLUlCWTk0N2xLSWgzMkpiMVVaZU1XNVIxZGxrRkdiQThwVEhRVlVnYmU0amdPOEpfcE95UGFpbFZicFh3dTAwakZoRnZnTjRHWVNEOUtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8edb381fc440",
+      "title": "Las gotas oftálmicas de tramadol alivian el dolor en el síndrome del ojo seco refractario con dolor ocular crónico",
+      "published": "2026-12-30T13:18:45+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tramadol",
+          "name": "Tramadol",
+          "slug": "tramadol",
+          "url": "/drugs/tramadol/"
+        },
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "síndrome del ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b127bf479a8",
+      "title": "Priapismo: aumentan los casos en jóvenes por el uso de inyecciones para prolongar la erección",
+      "published": "2026-12-30T10:20:18+00:00",
+      "sources": [
+        {
+          "name": "ORAIN",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "priapism",
+          "keyword": "priapismo",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19770e56cfb6",
+      "title": "Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market",
+      "published": "2026-12-30T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Revista Pharma Market",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d460c7009911",
+      "title": "La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas",
+      "published": "2026-12-29T13:03:31+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Conjuntivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicilina",
+              "name": "Ampicilina",
+              "url": "/drugs/ampicilina/"
+            },
+            {
+              "slug": "estreptomicina",
+              "name": "Estreptomicina",
+              "url": "/drugs/estreptomicina/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamida",
+              "name": "Loperamida",
+              "url": "/drugs/loperamida/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a35f8d6ac36",
+      "title": "Una pequeña incisión y tecnología láser: la Corporació da un salto en urología y ya puede tratar los cálculos renales más complejos - Lloret Gaceta",
+      "published": "2026-12-29T02:08:56+00:00",
+      "sources": [
+        {
+          "name": "Lloret Gaceta",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb3J4aWdfeGItZmxpWlQzNXo5aGVvY0RzNDhQdGpEX2Q1dVpBb2dDbVBwTjlCSGRKZ2FPOHJZZUQ4aXhIcWNibUtodDVRY2xTaExNeDc2VHhvNlBwemVUbjBCYUxocnhMSXVEZ0dOTE5aLTNodUpYaDdRMjQweWMtNEY0WGtMSjFXVjc3a1pFNjhWMGtKUGJUcTl6VTdWZVN5b0tiRjNaUzRVRm1hSWY3a0g4eWVoRjlOT0tKaE8wcTZPaGpRTGJxN3ZWcUR3LTJRb2tUdDV5aTNtdkVPV2F2WUU4NU5sTkg0UkFiVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "cálculos renales",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4a38f244c21",
+      "title": "Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español",
+      "published": "2026-12-28T00:38:42+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteína",
+              "name": "Acetilcisteína",
+              "url": "/drugs/acetilcisteína/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "cd4d42d382a9",
       "title": "¿Por qué no deberías tomar paracetamol para el dolor de cabeza por resaca?",
@@ -192,36 +723,6 @@
               "slug": "yohimbina",
               "name": "Yohimbina",
               "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "48dff50967d1",
-      "title": "Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública",
-      "published": "2027-01-01T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medicina y Salud Pública",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
             }
           ]
         }
@@ -830,26 +1331,6 @@
       ]
     },
     {
-      "id": "a61469e0caac",
-      "title": "La Anmat confirmó la contaminación de un lote de fentanilo y ratificó el retiro de tres partidas de medicamentos",
-      "published": "2026-12-31T12:02:44+00:00",
-      "sources": [
-        {
-          "name": "DataChaco",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNDN3aDhUb0pTSXI3WUJfdjFuNHhkYWJHWXl6Y0t1emF0c3FVeHF6YWhUa0dIV3p4aGJXQUpaRGc1Zi1BYkFlM2QwOF9nM2hSUjFpREZueE1WSmhQYXE3QkRFOWRKUDVFU3RrZ2lJUjZDRVdpSzJHT09oeHBWbzkzeE93aXF5N1ppZGp2QWFUaVhKQ1FFdFJtaEtHWHdQTzI2MHBnd1FBaWF0blNEYkw5YUZoTjBkOW1QRzdUOHdfZVc4YTZVV09pNlgxSHEtVnlkS3RpV0U5UlZVV1VCNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "fentanilo",
-          "name": "Fentanilo",
-          "slug": "fentanilo",
-          "url": "/drugs/fentanilo/"
-        }
-      ]
-    },
-    {
       "id": "0a8622fefa00",
       "title": "El TSJPV reconoce el origen laboral de una baja por ansiedad en Osakidetza - Observatorio Vasco sobre Acoso y Discriminación",
       "published": "2026-12-30T17:34:52+00:00",
@@ -891,38 +1372,6 @@
           "name": "Bimatoprost",
           "slug": "bimatoprost",
           "url": "/drugs/bimatoprost/"
-        }
-      ]
-    },
-    {
-      "id": "8edb381fc440",
-      "title": "Las gotas oftálmicas de tramadol alivian el dolor en el síndrome del ojo seco refractario con dolor ocular crónico",
-      "published": "2026-12-30T13:18:45+00:00",
-      "sources": [
-        {
-          "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "tramadol",
-          "name": "Tramadol",
-          "slug": "tramadol",
-          "url": "/drugs/tramadol/"
-        },
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "síndrome del ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
         }
       ]
     },
@@ -3143,31 +3592,6 @@
       ]
     },
     {
-      "id": "2a35f8d6ac36",
-      "title": "Una pequeña incisión y tecnología láser: la Corporació da un salto en urología y ya puede tratar los cálculos renales más complejos - Lloret Gaceta",
-      "published": "2026-12-29T02:08:56+00:00",
-      "sources": [
-        {
-          "name": "Lloret Gaceta",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb3J4aWdfeGItZmxpWlQzNXo5aGVvY0RzNDhQdGpEX2Q1dVpBb2dDbVBwTjlCSGRKZ2FPOHJZZUQ4aXhIcWNibUtodDVRY2xTaExNeDc2VHhvNlBwemVUbjBCYUxocnhMSXVEZ0dOTE5aLTNodUpYaDdRMjQweWMtNEY0WGtMSjFXVjc3a1pFNjhWMGtKUGJUcTl6VTdWZVN5b0tiRjNaUzRVRm1hSWY3a0g4eWVoRjlOT0tKaE8wcTZPaGpRTGJxN3ZWcUR3LTJRb2tUdDV5aTNtdkVPV2F2WUU4NU5sTkg0UkFiVA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "cálculos renales",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "77bb4fff0eaa",
       "title": "La vitamina D podría reducir muertes por cáncer en un 13% en personas deficientes - Cadena 3 Argentina",
       "published": "2026-12-29T01:12:32+00:00",
@@ -5207,31 +5631,6 @@
       ]
     },
     {
-      "id": "6e8e6c3cdff3",
-      "title": "Ojo seco: el calor, los ventiladores y las pantallas pueden afectar tu salud visual",
-      "published": "2026-12-30T19:16:03+00:00",
-      "sources": [
-        {
-          "name": "ATV.pe",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT09NNXJjTTlTNS1DQjdReXcxYkJVN1lnYU5IcDZqUUZkek5XX19iOUtEX2xHLUlCWTk0N2xLSWgzMkpiMVVaZU1XNVIxZGxrRkdiQThwVEhRVlVnYmU0amdPOEpfcE95UGFpbFZicFh3dTAwakZoRnZnTjRHWVNEOUtn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a25f4cf11f6a",
       "title": "Cáncer y vacunas protagonizan los grandes avances médicos de 2026 - El Periodista",
       "published": "2026-12-30T19:02:43+00:00",
@@ -5382,31 +5781,6 @@
       ]
     },
     {
-      "id": "0b127bf479a8",
-      "title": "Priapismo: aumentan los casos en jóvenes por el uso de inyecciones para prolongar la erección",
-      "published": "2026-12-30T10:20:18+00:00",
-      "sources": [
-        {
-          "name": "ORAIN",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "priapism",
-          "keyword": "priapismo",
-          "related_drugs": [
-            {
-              "slug": "ticagrelor",
-              "name": "Ticagrelor",
-              "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "81b01792533e",
       "title": "Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista",
       "published": "2026-12-30T10:07:00+00:00",
@@ -5472,68 +5846,6 @@
       ]
     },
     {
-      "id": "19770e56cfb6",
-      "title": "Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market",
-      "published": "2026-12-30T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Revista Pharma Market",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicilina",
-              "name": "Ampicilina",
-              "url": "/drugs/ampicilina/"
-            },
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamida",
-              "name": "Loperamida",
-              "url": "/drugs/loperamida/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b2644f73db6f",
       "title": "Lupillo Rivera tuvo que ser operado por una obstrucción intestinal - 88.9 Noticias | Noticias en Vivo | Información Que Sirve",
       "published": "2026-12-29T22:58:58+00:00",
@@ -5589,68 +5901,6 @@
       ]
     },
     {
-      "id": "d460c7009911",
-      "title": "La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas",
-      "published": "2026-12-29T13:03:31+00:00",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Conjuntivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicilina",
-              "name": "Ampicilina",
-              "url": "/drugs/ampicilina/"
-            },
-            {
-              "slug": "estreptomicina",
-              "name": "Estreptomicina",
-              "url": "/drugs/estreptomicina/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamida",
-              "name": "Loperamida",
-              "url": "/drugs/loperamida/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ada21172deed",
       "title": "Lupillo Rivera enfrenta cirugía de emergencia en Monterrey tras sufrir una obstrucción intestinal - La Prensa de Reynosa",
       "published": "2026-12-29T11:46:38+00:00",
@@ -5695,31 +5945,6 @@
               "slug": "acetazolamida",
               "name": "Acetazolamida",
               "url": "/drugs/acetazolamida/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a4a38f244c21",
-      "title": "Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español",
-      "published": "2026-12-28T00:38:42+00:00",
-      "sources": [
-        {
-          "name": "El Español",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
             }
           ]
         }
@@ -52985,26 +53210,6 @@
       ]
     },
     {
-      "id": "a2e4a8148304",
-      "title": "¿Por qué está de moda el minoxidil? - EFE Salud",
-      "published": "2026-12-03T10:53:07+00:00",
-      "sources": [
-        {
-          "name": "EFE Salud",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCTFl1aXZjYjJXemFwenNoSzVSTDhnbkcyMG5mYUdIaWpPMlJFRmhsNGZfOHlvZmIwR0U0bVBBcU1ka09RMWlkMk9wZTU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
-        }
-      ]
-    },
-    {
       "id": "ff1a3e3cf65b",
       "title": "Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia",
       "published": "2026-12-07T11:56:16+00:00",
@@ -53499,71 +53704,6 @@
               "slug": "tinidazol",
               "name": "Tinidazol",
               "url": "/drugs/tinidazol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c5b8f2d32733",
-      "title": "Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve",
-      "published": "2026-12-03T12:12:50+00:00",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "sequedad ocular",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteína",
-              "name": "Acetilcisteína",
-              "url": "/drugs/acetilcisteína/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b108d97df020",
-      "title": "¿Puede el agua transmitir salmonela? Un estudio investiga una variante emergente de la bacteria en Europa - El Confidencial",
-      "published": "2026-12-03T11:59:00+00:00",
-      "sources": [
-        {
-          "name": "El Confidencial",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacina",
-              "name": "Amikacina",
-              "url": "/drugs/amikacina/"
-            },
-            {
-              "slug": "cilastatín",
-              "name": "Cilastatín",
-              "url": "/drugs/cilastatín/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
             }
           ]
         }
@@ -55199,36 +55339,6 @@
       ]
     },
     {
-      "id": "bd1d8d2c2248",
-      "title": "Detección precoz del cáncer basada en el modelo japonés: Resultados tras 5 años de implementación.",
-      "published": "2026-12-03T14:32:41+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NqdlhLb0hraVU0c2NFVTcyR3hZZHJQQ0twdWgyUDY1TmlBQVNBTGdOVlFOemI5cVNfaFplc0E2U1lyTk5GdlFXbEM4ZENCcVczN1hHbXRxZzlrd3NJU3ZIMUp3RUp4WnpDSGduQjJMWmVnaXdVc1V5bFpkelRoU0xxZC1tclJUcDM4dFlFVVRNRzF5Uk93ZDJMQTBGTkFY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepina",
-              "name": "Carbamazepina",
-              "url": "/drugs/carbamazepina/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "618eff49764c",
       "title": "Dolor de cabeza: síntomas de alarma que requieren atención urgente - Diario Tiempo de Honduras",
       "published": "2026-12-06T21:33:17+00:00",
@@ -55893,141 +56003,6 @@
               "slug": "vancomicina",
               "name": "Vancomicina",
               "url": "/drugs/vancomicina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d6c66cff7cac",
-      "title": "¿Cómo sigue la abuela de 97 años del influencer Ricardo García tras sufrir un infarto cerebral? - El Vocero de Puerto Rico",
-      "published": "2026-12-03T14:13:00+00:00",
-      "sources": [
-        {
-          "name": "El Vocero de Puerto Rico",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0RFMGRwOE1DMzN6cTZUNE9mRkxlU29FSG53XzZTVUI3OHExMzdWTGNiTnpxM1BCaG95c0N0RVFXT2szb0g3bTZPRDh2aU1yUG1tSnVZVUJ6SllpbkRubzhHZTlGQ0ZHa2wtQm5vcGFiY2N6UUNqUE9iMjlDUUZxdWRGY1QzS1BMRVhub0NRUm9CbkNUbm51WTFCcnFOa2trQzRNYW5yNEMwbEVxb0JjVzJUZWlTTTFzdVloeUFabzJaSmIyWE5rVFZtd1JxOS1yb0pNSDdJQXNIQ2lnOVNGX2I0dHlVUdIB6wFBVV95cUxOVlB3LUx6eUhNY3JiTmRXYVM1M0l0RTRXMDBFa2tzRFFVY1NRMjY4MHgxeVRGR002VEVUb29udFVEUWtMTjFncVgzTm9ydHl5Q3d3emMwTHV6VFRaNnZ3RWI1OTZlWHBLS3N6dnc4Y3lJZm5LRmZESnBvdWtTekM2c0JGNHVSRzQ1MnJibFN3WWxnT2ZEeTNxWDJwd3c3VmVBaG5hUTlnaHlzTHdWNWRySFdHbE83TXhMbjdHQmVUZTdWQUxaVlF3V0NfbUtPSHNvQTR6OHVkTkJRYjItRUZFYmphajJ0TDNFR0Nr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke disorder",
-          "keyword": "infarto cerebral",
-          "related_drugs": [
-            {
-              "slug": "flecainida",
-              "name": "Flecainida",
-              "url": "/drugs/flecainida/"
-            },
-            {
-              "slug": "sotalol",
-              "name": "Sotalol",
-              "url": "/drugs/sotalol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae27b4b1d4d5",
-      "title": "La brutal llave que ha provocado la muerte de un luchador de 33 años en las MMA por hemorragia cerebral",
-      "published": "2026-12-03T13:48:23+00:00",
-      "sources": [
-        {
-          "name": "Telecinco",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartán",
-              "name": "Telmisartán",
-              "url": "/drugs/telmisartán/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "24afd743f469",
-      "title": "José Juan Carrasco: de una hemorragia cerebral a Ingeniería en la UPCT - Cartagena Diario",
-      "published": "2026-12-03T11:09:59+00:00",
-      "sources": [
-        {
-          "name": "Cartagena Diario",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartán",
-              "name": "Telmisartán",
-              "url": "/drugs/telmisartán/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8c9094589f97",
-      "title": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena",
-      "published": "2026-12-03T09:08:49+00:00",
-      "sources": [
-        {
-          "name": "Universidad Politécnica de Cartagena",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartán",
-              "name": "Telmisartán",
-              "url": "/drugs/telmisartán/"
             }
           ]
         }
@@ -57068,365 +57043,6 @@
       ]
     },
     {
-      "id": "7c6d2b7c40f6",
-      "title": "La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables",
-      "published": "2026-12-03T12:35:40+00:00",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVJaV0NTejdpMGZ5S1doV2pQOE9Qd2h2dllrRGdLZFhaWGp1c2hsNDdSMWxyaGtKVTV2eDBvOENWeXRHQ2FHZndWVWhMQ2pSVVdoOE1uU1ZkeTZER1d5YXBBaG9yWXN5Y3UtNTktSUNZT3ZucVVwcjE4VWp2Z3BZVHN4ck9OMENlZmw1OGRPc0FnN0NKZHY1VGh1ckMwWmY4alBGR1Z2TmwyeHJQV0VCVnhhRUM1Y3V5eWlPOHJqTEs1UER1dmowNFFhelJGcDl2VkcwRnZCSVJIbkpFM2phVmhB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8a85a881433b",
-      "title": "Los futuros parques inundables de Valencia integrarán espacios terapéuticos para niños con TDAH, una apuesta por la inclusión nacida de la tragedia de la DANA - València Extra",
-      "published": "2026-12-03T11:49:08+00:00",
-      "sources": [
-        {
-          "name": "València Extra",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSThOTEI4ZDZnRHJXUUFHMl96bmNPelhfckhXSjNaYXZqN2tIaXVybTlqQ3plQTFYUmJwUG1rV3BoTGZLR2VDV3E1Z0VORDNSa0dDUnNXY3BRWmNKaGxoenBTTU9GMnM5Tk9QTnJGOVRyVnIwbUxNRXcwaXNEOW9GQ3ctdHRBa2ZkNnNTRTFWWnkwS1EwR3IyQUdaN2hGT2pLQXZtWXNFQ0FUWm1UMjQ5bVVvX0tuMTRDNWJPRkFDNXc5azhKY2s4bnJIYS0wMUltX3NjVFZEY3I3YXdPYkdHQ2tTbVN2bm9rNnRuenVwZklRV3Y0b25aSGJReEJROUFaZlBmRkVDeG1uaGQyMVFkRGtjNnZUc1F2Yy1mci1uaGpfSXJzcldSQWRTTDNWcy1HcEpPTU1WREhyWVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2668485ef6ea",
-      "title": "Sanidad financiará Mounjaro para los pacientes de diabetes que también tengan obesidad: “Permitirá a los que más lo necesitan acceder a un medicamento innovador”",
-      "published": "2026-12-03T11:39:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesidad",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f0cedc519d65",
-      "title": "Desayunos solidarios para apoyar a la Asociación TDAH - Radio Comarca de Barros",
-      "published": "2026-12-03T11:26:15+00:00",
-      "sources": [
-        {
-          "name": "Radio Comarca de Barros",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTRkM093eVhPQm5BZGRPSWFVMkMwQWlyR3kyWWx6dGx4eUl0bVBQRjhVWm1CVm1IbFk1VkcxdzVuaGV3WUlBN3d1Zm9Gc29UQW9CeWl3WFMxRkFuZFltYVN4TWlhSGl1MzVBSkZUbzUzUEdUN2FsVl9wVmEtNENhMWdrNWg1SlRqQnQwdUI3aVE5YkU3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "33908a478b99",
-      "title": "La Generalitat ha previsto espacios adaptados para terapias y actividades de TDAH en los futuros parques inundables metropolitanos - Alacant Extra",
-      "published": "2026-12-03T11:00:55+00:00",
-      "sources": [
-        {
-          "name": "Alacant Extra",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a4eb9556b6f6",
       "title": "El boom de la cerámica contra la ansiedad y la experiencia de un taller de La Plata - Diario El Día de La Plata",
       "published": "2026-12-06T02:59:14+00:00",
@@ -58224,221 +57840,6 @@
               "slug": "phenazopyridine",
               "name": "Phenazopyridine",
               "url": "/drugs/phenazopyridine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31440a78fcc1",
-      "title": "Un trabajador al que el INSS y el juzgado negaron la incapacidad acaba logrando la gran incapacidad por esquizofrenia: \"Necesitaba supervisión para asearse, cuidarse y tomar la medicación\"",
-      "published": "2026-12-03T11:16:00+00:00",
-      "sources": [
-        {
-          "name": "Expansión",
-          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "esquizofrenia",
-          "related_drugs": [
-            {
-              "slug": "orfenadrina",
-              "name": "Orfenadrina",
-              "url": "/drugs/orfenadrina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "selegilina",
-              "name": "Selegilina",
-              "url": "/drugs/selegilina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fc77563242d3",
-      "title": "La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables - Valencia Plaza",
-      "published": "2026-12-03T11:17:45+00:00",
-      "sources": [
-        {
-          "name": "Valencia Plaza",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWVNZE5DMFhNcTNCLWlFdjBjUVBfVGY0dGlDZEQ4WTd0QlJBaHpMbngyS3J3a1JRYXktUEhKdm5HdUh5TDFfNDNmS2t0Y1A4OU1qMTc5ajN4eVR0RzdBR1ZSRmZJZ1Z4WTdvaExKQm5aa09IMVBvX3Y4WFFkSEpYTHN4el8xUC1tVmEtcUg3bGpUa1JDcENOb1FQUzhPRWRRZTdmUDYwbFNCaVYxMVNNLVcyYmJQM1NjNWFkM1dwMlFENktZYmloaE9JZUNPNlNmdFhvWG1NTWRiWFBwRHRSa1pIa1c3em0tS05TMDF3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1ed1d1d81611",
-      "title": "Los futuros parques inundables de Valencia tendrán espacios terapéuticos para niños y personas con TDAH - Actualidad Valencia",
-      "published": "2026-12-03T11:09:45+00:00",
-      "sources": [
-        {
-          "name": "Actualidad Valencia",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvcTZSVDN6N0xjenQyODl5ekY3ZE5YTVY5T1Bha2JjZHNXWjljMEVpZmJYdWZZZFpFaVlaNWxsQm5PNVFNaEl1NnVpVU1tbzgzbVYwcTQ4SmdXOEdzalNHYkFaZjB0OHYyQ3ZuLWdEUC0tYTR1LWZ6b0VfcnlVdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofeno",
-              "name": "Baclofeno",
-              "url": "/drugs/baclofeno/"
-            },
-            {
-              "slug": "biperideno",
-              "name": "Biperideno",
-              "url": "/drugs/biperideno/"
-            },
-            {
-              "slug": "bupropión",
-              "name": "Bupropión",
-              "url": "/drugs/bupropión/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "pramipexol",
-              "name": "Pramipexol",
-              "url": "/drugs/pramipexol/"
-            },
-            {
-              "slug": "ropinirol",
-              "name": "Ropinirol",
-              "url": "/drugs/ropinirol/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "yohimbina",
-              "name": "Yohimbina",
-              "url": "/drugs/yohimbina/"
             }
           ]
         }

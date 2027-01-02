@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre pelada (alopecia areata)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre pelada (alopecia areata). 7 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre pelada (alopecia areata). 9 noticias, 4 medicamentos relacionados."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre pelada (alopecia areata)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre pelada (alopecia areata)?">
-<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>7 noticias</strong> y 4 medicamentos relacionados.
+<strong>pelada (alopecia areata)</strong> tiene actualmente <strong>9 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Esta página reúne las últimas noticias de salud sobre «pelada» y enumera po
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [Pósters de la película Serra Pelada, 2013 en el portal Kinoafisha](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBodXlTYVBaVnFINDRnT1ZXbWMwc0NBYm9vX2lJM2hJMkg0RVpoTnQ2b1JTMjVBSFNMVUhIMEhGVElqT3RJVGxEQ25qR2Y0OUdycFVHVVRxc3lZbUt2Z1Q5bElRd3Q?oc=5)
+
+2026-12-31
+
+Fuente: [kinoafisha.info](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBodXlTYVBaVnFINDRnT1ZXbWMwc0NBYm9vX2lJM2hJMkg0RVpoTnQ2b1JTMjVBSFNMVUhIMEhGVElqT3RJVGxEQ25qR2Y0OUdycFVHVVRxc3lZbUt2Z1Q5bElRd3Q?oc=5)
+
+---
+
+### [¡A cara pelada y sin rodeos! La famosa entrevista de Ethel y Magaly](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNzVTWjRNV3JRaTY2ZGt2eW5RMnN1RFJESWNLZXNQX0JBUDV2S3R6WnRyNXctLU92b1drdV9McnJRYkdEM3lWOFNWMHJ1RnJaUWozZEtsbFZEeVJhcWhuZ04wRTZsTVI5WEdyWFRpaFY?oc=5)
+
+2026-12-31
+
+Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNzVTWjRNV3JRaTY2ZGt2eW5RMnN1RFJESWNLZXNQX0JBUDV2S3R6WnRyNXctLU92b1drdV9McnJRYkdEM3lWOFNWMHJ1RnJaUWozZEtsbFZEeVJhcWhuZ04wRTZsTVI5WEdyWFRpaFY?oc=5)
+
+---
 
 ### [#La Pelada - Gente de Salta](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80REc5NEJsZlR4RnNvenFZZ2FQbzlLNjdBalMxVXZCekJ4Rk5nOTdsNFRqU1M2bGduNjJnb0Q3QVU0TU5XV29FQkdvYVBwMXdqT3F6OGFKQWwwZ0dGcjkw?oc=5)
 

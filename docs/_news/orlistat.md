@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Orlistat. 1 indicaciones predichas."
 permalink: /news/orlistat/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Orlistat?">
-<strong>Orlistat</strong> tiene actualmente <strong>29 noticias</strong> y 1 indicaciones predichas.
+<strong>Orlistat</strong> tiene actualmente <strong>28 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Orlistat con las úl
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (28)
 
 ### [El dilema presupuestario de los fármacos contra la obesidad: por qué solo 7 de 27 países los financian - Redacción Médica](https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGM2b19faG1ScW02X3JWdWdsR0lkV2Y0RDZMWGFwbVU2cFhMZG1OWjdERUFLUlYzMDlza2hzUHNWSFBVVmg0MEdLUjZ4SXpUZzI4TVJVNDAwOXNtMGVXZ0dJMWFJOU5JMEV5OEsxN3RJQmU1WW9kd3BHdUt2eG51TTBrQ3ZLOUZkNXVOeGlYS2JWQWhWNWhtZmt2QUM4eUt2aGpqNzNQSDZTSnQ0c2ZZNVg0TTRwZ0xURG1wdkthVHhQbEs3WVc0bG5xQzZmYjlnXzN5M2NVaEVYeTJYOExkTXlWRFlfOWV0RDR5TkZ4X0xEWldlRlN2V05xV1g1TGRMRmdwc3RxSdIBjAJBVV95cUxNcThJeFRiWEc3WmU3eGlQY3ZaSHRvR0Jmdk9yTkd0Y3dJNE14d01zR2hQbXd2MUpyMEt3c21GRGF5ZWc5aWJxdzBVRE5KOWRPRTRCNXpqTWlWWlBGMlJnRFVKam5JSW5jeFQ3ZThkZjctTUR4MDlNNnpLR0FYV0t0dS1vNWJKbUZWTUprRl9Ddi1TX2Rpdi1BUTBISEZiQjFfbFNwVnh1QkNfaC1ORlJibmE2QU5ISVhtX3FmM2UwVkpPWGdDcFJoUWstTWdZWFFSRDd0anQtU180YXNDRTlLZHgxc2x1Um1tSFJNSmRfUk1WZm5mLU5faUduLUlLWFFZdXNmcVFTQld5UG5V?oc=5)
 
@@ -312,16 +312,6 @@ Fuente: [Telemundo Dallas](https://news.google.com/rss/articles/CBMirwFBVV95cUxO
 <span class="news-basis">Relación: “obesidad” → indicación original</span>
 
 Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxQMHN4SUZKYU9UcXBKZXBQVWRyUEpFVHVXMzBVNGZ6bDRvRGlEZmdtd2FPdmh3akk3VEQ0bDNMbnIyck5nMzBJV2xrTXhqeFJjdFgycEhabjlTZ2JYLXBZRkZLVGpvSHVBQnMzdzBoWkRCMlJvM0ZhSUttZzk2cnNpUlRLNTkxbmpKNGhDZ2JLODFYVnVWVmZEek5DSkJSTlZMS0twYnk5ME1lNldkN2lvdVREVHVsemtFNjA0RWFNU0V2NUVGVTFrT3Zkdy0tNEFEQ3ZSYWYxWTY2bzdpRi0xSEhnSlQ4UEVlUVhKQ1dzZmlEeE1XYUJra3hzUnpKUlR5RHg2M21zb00zQlNiQ3BlZldhelPSAZoCQVVfeXFMTkNTYzJhZUxpN3ZkdFNfOHdjSWM0MzE1ZGttdUZzUmZzeTFvTjBmZmpZLWg2dHFMZVMzTm9GSXFSczliNTNOekxSZXB4OS1xUXVKNkxmSFVadlJYZkotS0p1X1pTanRLNXJ4NkoxN2FHX3VsUHR3QnczNkhQS3FqbHkwa0xjTGIwbkdnelpiNDVLdlNSZWpnUHNiUTJ2QWE0VWJJSTkzdUQtN2FsZzMtTGtwMWNRVkV5R2l4WlZqd2FCQl91b01hWThnNjEwYzFDbmpWN2hZRE81dGIyRzN0aHJMNUoxdG1JeUVWZ04zeTRrdlBlYWNkSGdSWW5nYjZ5ZFNjcXo5RUlLY1JMblZxUFlYU1gwaS1BY3pR?oc=5)
-
----
-
-### [Sanidad financiará Mounjaro para los pacientes de diabetes que también tengan obesidad: “Permitirá a los que más lo necesitan acceder a un medicamento innovador”](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">obesidad</span>
-
-<span class="news-basis">Relación: “obesidad” → indicación original</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdGNkLWliMWZNRTRvd2xKMWFPVXRFX2tjTF9SZ291eXlkN0x0WTVyZzZhVXVfVmk1YUtJRWNqb3lhM3dBYU00am5aTVRnNjBST1h0bjAxWHY2NEV4bGlCc1NjZGxfUEJFOVNGcDVLRk92TFdfNlBrVEVhd3ZuV242NzhHSFFyM01kLTRMVlBNaWZ1cVNzeFJIbVVjaVJiVVNLRVhPY19TWm4xZU9CUHhNMVpoX2Y5QkZzZkJzVlhEcFZOaGNlaG1lRWE3UkVZT2ZKbUdsODZJMHpfb2xqaEpNR1p4V1NuTEJMS2FpVVQxUFEteFpFS0pkSkdyOTZoRFljSmM2cmpjRDJSSWlkZ3MxNFJ6Qnp0aFVJcTdIam9zUUxHUVRuSnp6dtIBwwJBVV95cUxNdWFRUlZTMkNSX1hJanpySURqTlp1ZzhIQXRZaFNqcWc1c0RheGtaNXlDTkg2ZU1EdXJMUm0zOExXMFh2UWNHWXc5VjUtcW1mVFdralRhOHRkMG5XcmJWb3RxYVRSUENKQVE4b3JWcW1pTXFPc2ctdE81RHFmNUg3VWE3OXhxZHF2Z3g1X2NHQXN6SGhCU3JzVDVBTEVPbGc4VWdmOFg4ZkZPXzBJblpNRXQ3ZUROVEwyS0tZN21LRjdQaEh0RVdsYU53VDR6MUJLUU45WXFiZlpGZWhjcXlyY2I5ZzZhU2Z5M0lsUXZ4ZlZINllpaUI0Ukp4NEY4WGdGanlMbk5BTjZHYVRvSFZOOXh3NkRYdHdNcmFEb2JUSnN3UWlHQXNwR0p0S3pRSHI3SkVxVUg3aFhGc0J6U1FiWjNQZw?oc=5)
 
 ---
 
